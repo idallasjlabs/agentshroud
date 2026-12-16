@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/env_guard.py"
+source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "EnvironmentGuard"
-location: "L36"
+community: "deep_security_test"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/deep_security_test
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvironmentGuard]] - `method` [EXTRACTED]
+- [[TokenValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

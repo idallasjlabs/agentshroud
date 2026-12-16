@@ -1,17 +1,21 @@
 ---
-source_file: "gateway/tests/test_cli_coverage.py"
+source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "_patch_urlopen"
-location: "L36"
+community: "test_tool_chain_analyzer.py"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/test_tool_chain_analyzerpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeHTTPResponse]] - `method` [EXTRACTED]
+- [[dot-_load_custom_patterns()]] - `calls` [EXTRACTED]
+- [[dot-_load_default_patterns()]] - `calls` [EXTRACTED]
+- [[Any_76]] - `references` [EXTRACTED]
+- [[Initialize the tool chain analyzer. Args config Configuration dictionary with…]] - `rationale_for` [EXTRACTED]
+- [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/code #graphify/EXTRACTED #community/test_tool_chain_analyzerpy

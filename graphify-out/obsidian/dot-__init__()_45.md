@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "EgressFilter"
-location: "L91"
+community: "EdgeStore"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[EgressFilter]] - `method` [EXTRACTED]
-- [[EgressFilterConfig]] - `references` [EXTRACTED]
-- [[EgressPolicy]] - `calls` [EXTRACTED]
-- [[get_egress_config()]] - `calls` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
+- [[Path_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

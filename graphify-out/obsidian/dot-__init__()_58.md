@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/delegation.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Delegation"
-location: "L103"
+community: "ServiceManager"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Delegation
+  - community/ServiceManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load()]] - `calls` [EXTRACTED]
-- [[DelegationManager]] - `method` [EXTRACTED]
+- [[_FakeUnixSocket]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Delegation
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

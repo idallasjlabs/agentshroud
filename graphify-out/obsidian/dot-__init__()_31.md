@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "_skills_reload_impl"
-location: "L964"
+community: "EnvelopeSigner"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_skills_reload_impl
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_30]] - `calls` [EXTRACTED]
-- [[dot-__init__()_31]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[EnvelopeSigner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/mcp_audit.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "MCPAuditTrail"
-location: "L62"
+community: "test_edge_e2e_sdk.py"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPAuditTrail
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[MCPAuditTrail]] - `method` [EXTRACTED]
+- [[dot-__init__()_111]] - `calls` [EXTRACTED]
+- [[TokenRejected]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

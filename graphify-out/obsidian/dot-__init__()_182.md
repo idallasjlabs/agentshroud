@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "RBACConfig"
-location: "L141"
+community: "call_pipeline.py"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/call_pipelinepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[RBACManager]] - `references` [EXTRACTED]
-- [[Role]] - `references` [EXTRACTED]
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[dot-__init__()_183]] - `calls` [EXTRACTED]
+- [[_Denied]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

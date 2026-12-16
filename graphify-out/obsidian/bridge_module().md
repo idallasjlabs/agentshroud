@@ -12,7 +12,7 @@ tags:
 # bridge_module()
 
 ## Connections
-- [[fixture_128]] - `references` [EXTRACTED]
+- [[fixture_125]] - `references` [EXTRACTED]
 - [[test_hermes_dashboard_bridge.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders

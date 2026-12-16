@@ -12,8 +12,8 @@ tags:
 # compute_stats()
 
 ## Connections
-- [[Any_47]] - `references` [EXTRACTED]
-- [[main()_23]] - `calls` [EXTRACTED]
+- [[Any_44]] - `references` [EXTRACTED]
+- [[main()_22]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_analyze_request_for_rbac()]] - `calls` [EXTRACTED]
 - [[dot-process_request()]] - `calls` [EXTRACTED]
-- [[Any_77]] - `references` [EXTRACTED]
+- [[Any_48]] - `references` [EXTRACTED]
 - [[Check RBAC permissions for the request.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[MiddlewareResult]] - `calls` [EXTRACTED]

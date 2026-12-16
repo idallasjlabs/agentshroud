@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/collaborator_tracker.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "CollaboratorActivityTracker"
-location: "L54"
+community: "GatewayBackedProvider"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/GatewayBackedProvider
 ---
 
 # .__init__()
 
 ## Connections
-- [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
-- [[Path_44]] - `references` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayBackedProvider]] - `method` [EXTRACTED]
+- [[GatewayClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

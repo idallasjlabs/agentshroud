@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/dashboard/proxy_status.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "ProxyDashboard"
-location: "L83"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[ProxyDashboard]] - `method` [EXTRACTED]
+- [[dot-_load_config()_3]] - `calls` [EXTRACTED]
+- [[SecureBrowser_3]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

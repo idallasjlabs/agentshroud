@@ -11,6 +11,6 @@ tags:
 # callable
 
 ## Connections
-- [[dot-add_alert_callback()_1]] - `references` [EXTRACTED]
+- [[dot-add_alert_callback()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

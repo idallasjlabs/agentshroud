@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[EventBus]] - `uses` [INFERRED]
-- [[fixture_6]] - `references` [EXTRACTED]
+- [[fixture_4]] - `references` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

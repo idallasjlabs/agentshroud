@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/privacy_policy.py"
+source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "PrivacyPolicyEnforcer"
-location: "L181"
+community: "test_context_integrity.py"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/test_context_integritypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-default()]] - `calls` [EXTRACTED]
-- [[PrivacyPolicy]] - `references` [EXTRACTED]
-- [[PrivacyPolicyEnforcer]] - `method` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
+- [[ContextIntegrityScorer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/test_context_integritypy

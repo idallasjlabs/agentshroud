@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/proxy/forwarder.py"
+source_file: "gateway/proxy/sidecar.py"
 type: "code"
 community: "test_e2e_proxy.py"
-location: "L57"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[ForwarderConfig]] - `calls` [EXTRACTED]
-- [[HTTPForwarder]] - `method` [EXTRACTED]
+- [[SidecarScanner]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

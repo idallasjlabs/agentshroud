@@ -1,17 +1,17 @@
 ---
-source_file: "src/interfaces/text_control_center.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "ControlCenter"
-location: "L66"
+community: "AlertTelegramRelay"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[ControlCenter]] - `method` [EXTRACTED]
+- [[_SendSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ControlCenter
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

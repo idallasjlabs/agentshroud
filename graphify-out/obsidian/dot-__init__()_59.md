@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: "gateway/security/rate_limit_guard.py"
 type: "code"
-community: "ReportStore"
-location: "L66"
+community: "RateLimitGuard"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportStore
+  - community/RateLimitGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[ReportStore]] - `method` [EXTRACTED]
+- [[RateLimitConfig]] - `calls` [EXTRACTED]
+- [[RateLimitGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportStore
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

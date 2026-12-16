@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "ResourceGuard"
-location: "L88"
+community: "EgressFilter"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/EgressFilter
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
-- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
-- [[ResourceGuard]] - `method` [EXTRACTED]
-- [[ResourceLimits]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[EgressFilterConfig]] - `references` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[get_egress_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

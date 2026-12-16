@@ -1,25 +1,20 @@
 ---
-source_file: "gateway/tests/test_ssh_endpoints.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "load_config"
-location: "L79"
+community: "lifespan.py"
+location: "L51"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/load_config
+  - graphify/EXTRACTED
+  - community/lifespanpy
 ---
 
 # client()
 
 ## Connections
-- [[ApprovalQueue]] - `uses` [INFERRED]
-- [[DataLedger]] - `uses` [INFERRED]
-- [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[SSHProxy]] - `uses` [INFERRED]
-- [[Set up app state and provide TestClient.]] - `rationale_for` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
 - [[fixture_136]] - `references` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

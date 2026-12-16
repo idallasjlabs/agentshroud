@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "WebProxy"
-location: "L100"
+community: "_FakeWSConnect"
+location: "L745"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/_FakeWSConnect
 ---
 
 # .__init__()
 
 ## Connections
-- [[RateLimiter_1]] - `method` [EXTRACTED]
+- [[_FakeWSConnect]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect

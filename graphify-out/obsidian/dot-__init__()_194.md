@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "TestPromptGuard"
-location: "L584"
+community: "MemoryIntegrityMonitor"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/MemoryIntegrityMonitor
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args block_threshold Score at or above which input is blocked.…]] - `rationale_for` [EXTRACTED]
-- [[PatternRule]] - `references` [EXTRACTED]
-- [[PromptGuard]] - `method` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[dot-_load_write_windows()]] - `calls` [EXTRACTED]
+- [[MemoryIntegrityConfig]] - `references` [EXTRACTED]
+- [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
+- [[Path_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/MemoryIntegrityMonitor

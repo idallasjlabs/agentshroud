@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: ".analyze_tool_call"
+community: "test_tool_chain_analyzer.py"
 location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analyze_tool_call
+  - community/test_tool_chain_analyzerpy
 ---
 
 # ._calculate_risk_score()
@@ -18,4 +18,4 @@ tags:
 - [[ToolCall]] - `references` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analyze_tool_call
+#graphify/code #graphify/EXTRACTED #community/test_tool_chain_analyzerpy

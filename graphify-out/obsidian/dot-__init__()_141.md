@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L480"
+community: "A2AProxy"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/A2AProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_141]] - `calls` [EXTRACTED]
-- [[_SocketTransportWriter]] - `method` [EXTRACTED]
+- [[A2APolicyEngine]] - `references` [EXTRACTED]
+- [[A2AProxy]] - `method` [EXTRACTED]
+- [[Any_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "._load_rules"
-location: "L155"
+community: "._handle"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_load_rules
+  - community/_handle
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_rules()]] - `calls` [EXTRACTED]
-- [[EgressApprovalQueue]] - `method` [EXTRACTED]
-- [[Initialize the approval queue. Args rules_file Path to persistent rules…]] - `rationale_for` [EXTRACTED]
+- [[AlertTelegramRelay]] - `method` [EXTRACTED]
+- [[Any_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_load_rules
+#graphify/code #graphify/EXTRACTED #community/_handle

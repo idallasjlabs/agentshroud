@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/consent_framework.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "ServerConfig"
-location: "L71"
+community: "GatewayBackedProvider"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/GatewayBackedProvider
 ---
 
 # .__init__()
 
 ## Connections
-- [[ConsentFramework]] - `method` [EXTRACTED]
+- [[AsyncBaseTransport]] - `references` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "prompt_protection.py"
+community: "TestPromptProtection"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_protectionpy
+  - community/TestPromptProtection
 ---
 
 # ._calculate_similarity()
@@ -17,4 +17,4 @@ tags:
 - [[PromptProtection]] - `method` [EXTRACTED]
 - [[ProtectedContent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_protectionpy
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

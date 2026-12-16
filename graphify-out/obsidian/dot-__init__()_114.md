@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/output_schema.py"
+source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "OutputSchemaEnforcer"
-location: "L67"
+community: "test_edge_e2e_sdk.py"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_register_default_schema()]] - `calls` [EXTRACTED]
-- [[OutputSchemaEnforcer]] - `method` [EXTRACTED]
+- [[Clock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

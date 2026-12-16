@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[ApprovalDecision]] - `uses` [INFERRED]
 - [[Approve or reject a pending action Authentication required.]] - `rationale_for` [EXTRACTED]
-- [[AuthRequired_3]] - `references` [EXTRACTED]
-- [[Request_8]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
+- [[Request_4]] - `references` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
-- [[post_6]] - `references` [EXTRACTED]
+- [[post_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

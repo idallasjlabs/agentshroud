@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "TokenValidator"
-location: "L52"
+community: "EncodingDetector"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/EncodingDetector
 ---
 
 # .__init__()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[EncodingConfig]] - `calls` [EXTRACTED]
+- [[EncodingDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/EncodingDetector

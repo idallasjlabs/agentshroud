@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_intel_endpoint.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_intel_endpoint.py"
-location: "L29"
+community: "test_edge_facades.py"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/test_edge_facadespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeFetcher_1]] - `method` [EXTRACTED]
+- [[PkeStatus]] - `method` [EXTRACTED]
+- [[datetime_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

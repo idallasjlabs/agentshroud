@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
-location: "L613"
+community: "A2AProxy"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/A2AProxy
 ---
 
 # ._audit()
 
 ## Connections
-- [[dot-check_request()]] - `calls` [EXTRACTED]
-- [[dot-scan_response()_1]] - `calls` [EXTRACTED]
-- [[Any_15]] - `references` [EXTRACTED]
-- [[Record an audit entry in the hash chain.]] - `rationale_for` [EXTRACTED]
-- [[WebProxy]] - `method` [EXTRACTED]
+- [[dot-process_agent_card_request()]] - `calls` [EXTRACTED]
+- [[dot-process_inbound_request()]] - `calls` [EXTRACTED]
+- [[A2AProxy]] - `method` [EXTRACTED]
+- [[A2AProxyResult]] - `references` [EXTRACTED]
+- [[record_decision()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

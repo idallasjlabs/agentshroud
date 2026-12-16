@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_key_rotation.py"
+source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "test_key_rotation.py"
-location: "L30"
+community: "PrivacyPolicyEnforcer"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/PrivacyPolicyEnforcer
 ---
 
 # .__init__()
 
 ## Connections
-- [[MockValidator]] - `method` [EXTRACTED]
+- [[dot-default()]] - `calls` [EXTRACTED]
+- [[PrivacyPolicy]] - `references` [EXTRACTED]
+- [[PrivacyPolicyEnforcer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/cli/client.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "SCLClient"
-location: "L17"
+community: "_run_asgi"
+location: "L718"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/_run_asgi
 ---
 
 # .__init__()
 
 ## Connections
-- [[SCLClient]] - `method` [EXTRACTED]
+- [[_FakeUpstreamWS]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/_run_asgi

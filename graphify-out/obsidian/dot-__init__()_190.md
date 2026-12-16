@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/dns_filter.py"
+source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: ".__init__"
-location: "L78"
+community: "_patch_urlopen"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/_patch_urlopen
 ---
 
 # .__init__()
 
 ## Connections
-- [[DNSFilter]] - `method` [EXTRACTED]
-- [[DNSFilterConfig]] - `references` [EXTRACTED]
+- [[_FakeHTTPResponse]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/_patch_urlopen

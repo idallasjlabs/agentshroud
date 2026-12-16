@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/soc/websocket.py"
+source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "ws_soc_endpoint"
-location: "L38"
+community: "test_forward_stream.py"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ws_soc_endpoint
+  - community/test_forward_streampy
 ---
 
 # .__init__()
 
 ## Connections
-- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
-- [[WebSocket_8]] - `references` [EXTRACTED]
+- [[_PassthroughPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ws_soc_endpoint
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "EdgeStore"
-location: "L128"
+community: "A2APolicyEngine"
+location: "L388"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/A2APolicyEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_99]] - `calls` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[TokenService]] - `method` [EXTRACTED]
+- [[_LegacyStubApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/cron_state_monitor.py"
+source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L69"
+community: "lifespan.py"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/lifespanpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[CronStateMonitor]] - `method` [EXTRACTED]
+- [[DataLedger]] - `method` [EXTRACTED]
+- [[LedgerConfig]] - `references` [EXTRACTED]
+- [[Store configuration Actual database connection created in initialize(). Args…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

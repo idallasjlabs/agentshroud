@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_file_sandbox.py"
+source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "FileSandbox"
+community: "DNSFilterConfig"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/DNSFilterConfig
 ---
 
 # default_config()
 
 ## Connections
-- [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[fixture_84]] - `references` [EXTRACTED]
-- [[test_file_sandbox.py]] - `contains` [EXTRACTED]
+- [[DNSFilterConfig]] - `uses` [INFERRED]
+- [[fixture_108]] - `references` [EXTRACTED]
+- [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

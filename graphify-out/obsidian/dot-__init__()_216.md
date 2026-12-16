@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "LogSanitizer"
-location: "L20"
+community: "middleware.py"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/middlewarepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_216]] - `calls` [EXTRACTED]
-- [[dot-_compile_patterns()_1]] - `calls` [EXTRACTED]
-- [[LogSanitizer]] - `method` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
+- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - `rationale_for` [EXTRACTED]
+- [[OutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

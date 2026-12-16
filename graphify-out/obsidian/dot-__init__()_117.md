@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L194"
+community: "EdgeOAuthService"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EdgeOAuthService
 ---
 
 # .__init__()
 
 ## Connections
-- [[Raises]] - `method` [EXTRACTED]
+- [[dot-__init__()_116]] - `calls` [EXTRACTED]
+- [[OAuthFailure]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

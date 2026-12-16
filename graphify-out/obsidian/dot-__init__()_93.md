@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/approvals.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "EdgeStore"
-location: "L129"
+community: "_FakeAsyncClient"
+location: "L598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_FakeAsyncClient
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeApprovals]] - `method` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
-- [[Notifier]] - `references` [EXTRACTED]
+- [[_FakeAsyncClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_FakeAsyncClient

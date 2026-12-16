@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/soc/contributors.py"
+source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "ContributorManager"
-location: "L27"
+community: "TestConfigValidation"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/TestConfigValidation
 ---
 
 # .__init__()
 
 ## Connections
-- [[ContributorManager]] - `method` [EXTRACTED]
+- [[Initialize router Args config Router configuration]] - `rationale_for` [EXTRACTED]
+- [[MultiAgentRouter]] - `method` [EXTRACTED]
+- [[RouterConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

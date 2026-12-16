@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/context_integrity.py"
+source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "test_context_integrity.py"
-location: "L64"
+community: "ApprovalStore"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/ApprovalStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_76]] - `references` [EXTRACTED]
-- [[ContextIntegrityScorer]] - `method` [EXTRACTED]
+- [[ApprovalStore]] - `method` [EXTRACTED]
+- [[Path_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/code #graphify/EXTRACTED #community/ApprovalStore

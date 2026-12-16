@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Expected Behavior]] - `contains` [EXTRACTED]
-- [[Purpose_40]] - `contains` [EXTRACTED]
-- [[Related Notes_53]] - `contains` [EXTRACTED]
+- [[Purpose_38]] - `contains` [EXTRACTED]
+- [[Related Notes_51]] - `contains` [EXTRACTED]
 - [[Security Controls_1]] - `contains` [EXTRACTED]
 - [[browser-fetch.js]] - `contains` [EXTRACTED]
 

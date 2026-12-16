@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "SecurityConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SecurityConfig
 ---
 
 # dict
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_monitor_mode_warnings_all_modules()]] - `references` [EXTRACTED]
 - [[dot-test_monitor_mode_warnings_no_warnings_in_enforce()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

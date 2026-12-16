@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-_normalize()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[CanaryResult]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[CanaryResult_1]] - `calls` [EXTRACTED]
 - [[CanaryTripwire]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CanaryTripwire

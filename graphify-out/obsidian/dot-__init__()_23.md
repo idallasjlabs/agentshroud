@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_sanitizer.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "test_sanitizer.py"
-location: "L154"
+community: "TestPresidioPathContract"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/TestPresidioPathContract
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeAnalyzer]] - `method` [EXTRACTED]
+- [[_FakeRecognizerResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract

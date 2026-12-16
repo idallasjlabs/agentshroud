@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/xml_leak_filter.py"
+source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "MiddlewareManager"
-location: "L50"
+community: "CronStateMonitor"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/CronStateMonitor
 ---
 
 # .__init__()
 
 ## Connections
-- [[Initialize the filter with predefined patterns.]] - `rationale_for` [EXTRACTED]
-- [[XMLLeakFilter]] - `method` [EXTRACTED]
+- [[_DedupDispatchFake]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

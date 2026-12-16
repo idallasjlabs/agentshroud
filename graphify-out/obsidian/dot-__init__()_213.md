@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/approval_queue/group_router.py"
+source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L49"
+community: "middleware.py"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/middlewarepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_80]] - `references` [EXTRACTED]
-- [[GroupApprovalRouter]] - `method` [EXTRACTED]
+- [[BrowserSecurityGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

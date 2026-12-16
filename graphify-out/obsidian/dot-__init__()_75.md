@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[ConfigIntegrityMonitor]] - `method` [EXTRACTED]
-- [[Path_29]] - `references` [EXTRACTED]
+- [[Path_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ssh_proxy/proxy.py"
+source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "SSHProxy"
-location: "L138"
+community: "ApprovalRequest"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/ApprovalRequest
 ---
 
 # .__init__()
 
 ## Connections
-- [[SSHConfig]] - `references` [EXTRACTED]
-- [[SSHProxy]] - `method` [EXTRACTED]
+- [[Any_32]] - `references` [EXTRACTED]
+- [[GroupApprovalRouter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

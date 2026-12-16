@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_web_api_coverage.py"
+source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "_engine"
-location: "L59"
+community: "lifespan"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_engine
+  - community/lifespan
 ---
 
 # client()
 
 ## Connections
-- [[fixture_63]] - `references` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_56]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_engine
+#graphify/code #graphify/EXTRACTED #community/lifespan

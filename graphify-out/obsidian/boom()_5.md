@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "TestCollaboratorPersistence"
-location: "L717"
+community: "test_skill_guard.py"
+location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCollaboratorPersistence
+  - community/test_skill_guardpy
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_pause_returns_false_on_inner_write_error()]] - `contains` [EXTRACTED]
+- [[dot-test_main_unreadable_file_fails_closed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPersistence
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy
