@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "TeamsConfig"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/TeamsConfig
 ---
 
 # TestAuthorizationHelper
@@ -18,4 +18,4 @@ tags:
 - [[SharedMemoryManager]] - `uses` [INFERRED]
 - [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

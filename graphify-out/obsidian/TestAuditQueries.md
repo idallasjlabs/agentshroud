@@ -17,7 +17,7 @@ tags:
 - [[dot-test_filter_by_agent()]] - `method` [EXTRACTED]
 - [[dot-test_filter_by_server()]] - `method` [EXTRACTED]
 - [[dot-test_filter_by_tool()]] - `method` [EXTRACTED]
-- [[dot-test_generate_report()_1]] - `method` [EXTRACTED]
+- [[dot-test_generate_report()]] - `method` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAuditQueries

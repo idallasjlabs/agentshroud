@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "TestOutputCanary"
+community: "middleware.py"
 location: "L247"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutputCanary
+  - community/middlewarepy
 ---
 
 # Test that canaries work with different Unicode representations.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_unicode_normalization_resistance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

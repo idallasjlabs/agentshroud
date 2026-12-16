@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "rationale"
-community: "load_config"
+community: "lifespan.py"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/load_config
+  - community/lifespanpy
 ---
 
 # Test retrieving a ledger entry by ID
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_get_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/load_config
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "TestCollabLockdownNotifications"
+community: "test_progressive_lockdown.py"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCollabLockdownNotifications
+  - community/test_progressive_lockdownpy
 ---
 
 # TestCollabLockdownNotifications
@@ -22,4 +22,4 @@ tags:
 - [[Verify _quarantine_blocked_message sends threshold warnings to the collaborator.]] - `rationale_for` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCollabLockdownNotifications
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

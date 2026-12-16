@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "rationale"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L144"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # Test the complete approval workflow.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestApprovalWorkflow]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EdgeStore
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

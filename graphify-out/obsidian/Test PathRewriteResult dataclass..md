@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "PathRewriteResult"
+community: "middleware.py"
 location: "L318"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PathRewriteResult
+  - community/middlewarepy
 ---
 
 # Test PathRewriteResult dataclass.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPathRewriteResult]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PathRewriteResult
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

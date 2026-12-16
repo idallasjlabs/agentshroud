@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "test_router.py"
+community: "AgentTarget"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_routerpy
+  - community/AgentTarget
 ---
 
 # Test routing with explicit route_to
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resolve_target_explicit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_routerpy
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

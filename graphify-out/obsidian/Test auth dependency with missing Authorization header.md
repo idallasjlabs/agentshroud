@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "rationale"
-community: "fastapi.md"
+community: "test_security.py"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/test_securitypy
 ---
 
 # Test auth dependency with missing Authorization header
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_auth_dependency_missing_header()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/fastapimd
+#graphify/rationale #graphify/EXTRACTED #community/test_securitypy

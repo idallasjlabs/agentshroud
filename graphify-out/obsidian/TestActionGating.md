@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "TestActionGating"
+community: "TrustConfig"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestActionGating
+  - community/TrustConfig
 ---
 
 # TestActionGating
@@ -19,4 +19,4 @@ tags:
 - [[TrustLevel_1]] - `uses` [INFERRED]
 - [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestActionGating
+#graphify/code #graphify/EXTRACTED #community/TrustConfig

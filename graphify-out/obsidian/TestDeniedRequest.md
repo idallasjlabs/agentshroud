@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "test_approval_hardening.py"
+community: "TestApprovalHardening"
 location: "L449"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_approval_hardeningpy
+  - community/TestApprovalHardening
 ---
 
 # TestDeniedRequest
@@ -17,4 +17,4 @@ tags:
 - [[Test DeniedRequest dataclass.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_approval_hardeningpy
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

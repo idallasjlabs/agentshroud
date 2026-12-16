@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "test_router.py"
+community: "AgentTarget"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_routerpy
+  - community/AgentTarget
 ---
 
 # Test health check with healthy agent
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_health_check_healthy_agent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_routerpy
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

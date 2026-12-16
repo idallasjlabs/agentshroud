@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "InstructionEnvelope"
+community: "EnvelopeSigner"
 location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InstructionEnvelope
+  - community/EnvelopeSigner
 ---
 
 # TestEnvelopeSignerInPipeline
@@ -22,4 +22,4 @@ tags:
 - [[InstructionEnvelope]] - `uses` [INFERRED]
 - [[test_pipeline_unit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InstructionEnvelope
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "TestToolResultInjectionScanner"
+community: "ToolResultInjectionScanner"
 location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestToolResultInjectionScanner
+  - community/ToolResultInjectionScanner
 ---
 
 # Test cases for ToolResultInjectionScanner.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestToolResultInjectionScanner]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestToolResultInjectionScanner
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner

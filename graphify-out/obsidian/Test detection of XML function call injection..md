@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "TestToolResultInjectionScanner"
+community: "ToolResultInjectionScanner"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestToolResultInjectionScanner
+  - community/ToolResultInjectionScanner
 ---
 
 # Test detection of XML function call injection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_xml_function_injection_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestToolResultInjectionScanner
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner

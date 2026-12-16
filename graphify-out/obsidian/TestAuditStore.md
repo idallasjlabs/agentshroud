@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "TestAuditStore"
+community: "AuditStore"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuditStore
+  - community/AuditStore
 ---
 
 # TestAuditStore
@@ -16,9 +16,9 @@ tags:
 - [[dot-test_hash_chain_integrity()]] - `method` [EXTRACTED]
 - [[dot-test_log_event()]] - `method` [EXTRACTED]
 - [[dot-test_query_events()]] - `method` [EXTRACTED]
-- [[dot-test_stats()]] - `method` [EXTRACTED]
+- [[dot-test_stats()_2]] - `method` [EXTRACTED]
 - [[AuditStore]] - `uses` [INFERRED]
 - [[Test AuditStore functionality.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuditStore
+#graphify/code #graphify/EXTRACTED #community/AuditStore

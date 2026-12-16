@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-setUp()_1]] - `method` [EXTRACTED]
 - [[dot-test_billion_laughs_detected()]] - `method` [EXTRACTED]
-- [[dot-test_case_insensitive()_1]] - `method` [EXTRACTED]
+- [[dot-test_case_insensitive()]] - `method` [EXTRACTED]
 - [[dot-test_detected_in_svg()]] - `method` [EXTRACTED]
 - [[dot-test_detected_when_mislabelled_as_text()]] - `method` [EXTRACTED]
 - [[dot-test_doctype_internal_subset_detected()]] - `method` [EXTRACTED]
