@@ -12,7 +12,7 @@ tags:
 # MCPPolicyConfig
 
 ## Connections
-- [[dot-__init__()_131]] - `calls` [EXTRACTED]
+- [[dot-__init__()_108]] - `calls` [EXTRACTED]
 - [[dot-__post_init__()_4]] - `method` [EXTRACTED]
 - [[dot-from_dict()_6]] - `method` [EXTRACTED]
 - [[Declarative MCP security policy. Loaded from the ``mcp_policy`` section of…]] - `rationale_for` [EXTRACTED]

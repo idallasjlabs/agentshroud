@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "EdgeStore"
-location: "L101"
+community: "GatewayBackedProvider"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/GatewayBackedProvider
 ---
 
 # GatewayClient
 
 ## Connections
-- [[dot-__init__()_97]] - `references` [EXTRACTED]
-- [[dot-__init__()_98]] - `method` [EXTRACTED]
+- [[dot-__init__()_173]] - `references` [EXTRACTED]
+- [[dot-__init__()_174]] - `method` [EXTRACTED]
 - [[dot-aclose()]] - `method` [EXTRACTED]
 - [[dot-call()]] - `method` [EXTRACTED]
 - [[The edge's only client the gateway's edgev1rpc door.]] - `rationale_for` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[edge_app.py]] - `contains` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

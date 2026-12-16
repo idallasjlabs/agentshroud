@@ -12,7 +12,7 @@ tags:
 # LoginRequest
 
 ## Connections
-- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[auth_login()]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 

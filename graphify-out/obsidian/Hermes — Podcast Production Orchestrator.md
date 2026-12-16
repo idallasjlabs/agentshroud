@@ -12,7 +12,7 @@ tags:
 # Hermes — Podcast Production Orchestrator
 
 ## Connections
-- [[Purpose_53]] - `contains` [EXTRACTED]
+- [[Purpose_50]] - `contains` [EXTRACTED]
 - [[Related Skills_15]] - `contains` [EXTRACTED]
 - [[Usage_21]] - `contains` [EXTRACTED]
 - [[hermesREADME]] - `contains` [EXTRACTED]

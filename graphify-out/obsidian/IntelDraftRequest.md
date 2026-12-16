@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A draft competitive-intel report submitted for citation verification.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_6]] - `inherits` [EXTRACTED]
+- [[BaseModel_4]] - `inherits` [EXTRACTED]
 - [[api.py_2]] - `contains` [EXTRACTED]
 - [[submit_competitive_intel()]] - `references` [EXTRACTED]
 

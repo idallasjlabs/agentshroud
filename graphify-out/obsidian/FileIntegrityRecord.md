@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-from_dict()_1]] - `method` [EXTRACTED]
 - [[dot-scan_file()_1]] - `calls` [EXTRACTED]
-- [[dot-to_dict()_3]] - `method` [EXTRACTED]
+- [[dot-to_dict()_4]] - `method` [EXTRACTED]
 - [[Record of a file's integrity state.]] - `rationale_for` [EXTRACTED]
 - [[memory_integrity.py]] - `contains` [EXTRACTED]
 

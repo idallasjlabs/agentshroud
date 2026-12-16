@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "load_config"
+community: "lifespan.py"
 location: "L326"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/load_config
+  - community/lifespanpy
 ---
 
 # Forget this' - permanently delete a ledger entry Implements right to erasure.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-delete_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/load_config
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

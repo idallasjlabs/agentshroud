@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: "AuditExporter"
+community: ".export_events"
 location: "L250"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditExporter
+  - community/export_events
 ---
 
 # Export events in standard JSON format.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_export_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditExporter
+#graphify/rationale #graphify/EXTRACTED #community/export_events

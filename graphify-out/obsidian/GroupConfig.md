@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "telegram_proxy.py"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/telegram_proxypy
 ---
 
 # GroupConfig
@@ -20,15 +20,15 @@ tags:
 - [[dot-test_group_config_safe_response_prefix_set()]] - `calls` [EXTRACTED]
 - [[dot-validate_mode()]] - `method` [EXTRACTED]
 - [[A team group with members, admin, projects, and collab mode.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_2]] - `inherits` [EXTRACTED]
+- [[BaseModel_7]] - `inherits` [EXTRACTED]
 - [[TestGroupSafeResponsePrefix]] - `uses` [INFERRED]
 - [[_apply_persisted_overrides()]] - `calls` [EXTRACTED]
 - [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[create_group()]] - `uses` [INFERRED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[teams()_1]] - `uses` [INFERRED]
+- [[teams()]] - `uses` [INFERRED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[test_group_config.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/telegram_proxypy

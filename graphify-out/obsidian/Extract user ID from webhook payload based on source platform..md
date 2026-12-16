@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "rationale"
-community: "middleware.py"
+community: "UserSessionManager"
 location: "L304"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/UserSessionManager
 ---
 
 # Extract user ID from webhook payload based on source platform.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_extract_user_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

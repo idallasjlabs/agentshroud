@@ -12,9 +12,9 @@ tags:
 # NetworkValidator
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_119]] - `calls` [EXTRACTED]
-- [[dot-__init__()_169]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_177]] - `calls` [EXTRACTED]
+- [[dot-__init__()_179]] - `method` [EXTRACTED]
 - [[dot-_parse_service_network_config()]] - `method` [EXTRACTED]
 - [[dot-_validate_container_runtime_config()]] - `method` [EXTRACTED]
 - [[dot-_validate_dns_configuration()]] - `method` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[dot-_validate_privileged_containers()]] - `method` [EXTRACTED]
 - [[dot-_validate_service_network_isolation()]] - `method` [EXTRACTED]
 - [[dot-get_security_report()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_27]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_26]] - `calls` [EXTRACTED]
 - [[dot-test_network_validator_init()]] - `calls` [EXTRACTED]
 - [[dot-test_validator_knows_the_two_real_networks()]] - `calls` [EXTRACTED]
 - [[dot-validate_docker_compose_config()]] - `method` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[WebProxy]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
 - [[network_validator.py]] - `contains` [EXTRACTED]
 - [[test_network_validator.py]] - `imports` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `imports` [EXTRACTED]

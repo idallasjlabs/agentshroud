@@ -17,6 +17,6 @@ tags:
 - [[DriftDetector.check_drift(current)]] - `contains` [EXTRACTED]
 - [[DriftDetector.get_alerts(container_id, unacknowledged_only, limit)]] - `contains` [EXTRACTED]
 - [[DriftDetector.set_baseline(snapshot)]] - `contains` [EXTRACTED]
-- [[drift_detector.py_1]] - `contains` [EXTRACTED]
+- [[drift_detector.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/drift_detectorpy

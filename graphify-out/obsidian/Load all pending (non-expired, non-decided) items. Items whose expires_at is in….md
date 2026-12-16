@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "ApprovalStore"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/ApprovalStore
 ---
 
 # Load all pending (non-expired, non-decided) items. Items whose expires_at is in…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-load_pending()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalStore

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "TestPromptGuardEvasion"
+community: "PromptGuard"
 location: "L835"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPromptGuardEvasion
+  - community/PromptGuard
 ---
 
 # Mix of Latin and Cyrillic should trigger homoglyph detection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_homoglyph_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPromptGuardEvasion
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

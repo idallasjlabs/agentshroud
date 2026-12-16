@@ -1,17 +1,17 @@
 ---
-source_file: "dashboard/README.md"
+source_file: "scripts/README.md"
 type: "document"
-community: "Features"
-location: "L55"
+community: "Contributing to AgentShroud™"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/Contributing_to_AgentShroud
 ---
 
 # Implementation Status
 
 ## Connections
-- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
+- [[Utility Scripts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/Contributing_to_AgentShroud

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "BrowserSecurityGuard"
+community: "TestSocialEngineeringDetection"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/TestSocialEngineeringDetection
 ---
 
 # IntEnum
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThreatLevel_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/TestSocialEngineeringDetection

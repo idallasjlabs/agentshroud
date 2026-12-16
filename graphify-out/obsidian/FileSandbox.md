@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "middleware.py"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/middlewarepy
 ---
 
 # FileSandbox
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_135]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_215]] - `method` [EXTRACTED]
 - [[dot-_check()]] - `method` [EXTRACTED]
 - [[dot-_detect_raw_traversal()]] - `method` [EXTRACTED]
 - [[dot-_is_immutable_file()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-check_read()]] - `method` [EXTRACTED]
 - [[dot-check_write()]] - `method` [EXTRACTED]
 - [[dot-detect_staging_patterns()]] - `method` [EXTRACTED]
-- [[dot-get_audit_log()_6]] - `method` [EXTRACTED]
+- [[dot-get_audit_log()_8]] - `method` [EXTRACTED]
 - [[dot-get_security_violations()]] - `method` [EXTRACTED]
 - [[dot-get_temp_files()]] - `method` [EXTRACTED]
 - [[dot-monitor_sandbox()]] - `calls` [EXTRACTED]
@@ -43,8 +43,8 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[sandbox()]] - `uses` [INFERRED]
 - [[strict_sandbox()]] - `uses` [INFERRED]
 - [[strict_sandbox()_1]] - `uses` [INFERRED]
@@ -54,4 +54,4 @@ tags:
 - [[test_privilege_separation.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

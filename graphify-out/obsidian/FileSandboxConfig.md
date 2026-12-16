@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "middleware.py"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/middlewarepy
 ---
 
 # FileSandboxConfig
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_135]] - `references` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_215]] - `references` [EXTRACTED]
 - [[dot-monitor_sandbox()]] - `calls` [EXTRACTED]
 - [[dot-sandbox()]] - `calls` [EXTRACTED]
-- [[dot-test_default_mode_is_enforce()_3]] - `calls` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_instantiates()]] - `calls` [EXTRACTED]
 - [[dot-test_file_sandbox_mcp_write()]] - `calls` [INFERRED]
 - [[dot-test_file_sandbox_staging_detection()]] - `calls` [INFERRED]
@@ -29,14 +29,14 @@ tags:
 - [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
 - [[TestNormalFileOperations]] - `uses` [INFERRED]
 - [[deep_security_test()]] - `uses` [INFERRED]
-- [[default_config()_1]] - `uses` [INFERRED]
+- [[default_config()_3]] - `uses` [INFERRED]
 - [[enforce_config()]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
-- [[strict_config()_1]] - `uses` [INFERRED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
+- [[strict_config()_3]] - `uses` [INFERRED]
 - [[t_sandbox()]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_file_sandbox.py]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[test_round2_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

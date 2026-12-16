@@ -1,8 +1,8 @@
 ---
-source_file: "dashboard/README.md"
+source_file: "browser-extension/README.md"
 type: "document"
 community: "Features"
-location: "L20"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,11 +12,11 @@ tags:
 # Features
 
 ## Connections
-- [[Action Feed]] - `contains` [EXTRACTED]
-- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
-- [[Data Ledger Viewer]] - `contains` [EXTRACTED]
-- [[Kill Switch_1]] - `contains` [EXTRACTED]
-- [[Memory Browser]] - `contains` [EXTRACTED]
-- [[Network Inspector]] - `contains` [EXTRACTED]
+- [[1. URL Forwarder]] - `contains` [EXTRACTED]
+- [[2. Page Clipper]] - `contains` [EXTRACTED]
+- [[3. Form Fill Request (Reverse Flow)]] - `contains` [EXTRACTED]
+- [[4. Tab Session Exporter]] - `contains` [EXTRACTED]
+- [[5. Reading List Queue]] - `contains` [EXTRACTED]
+- [[Browser Extension_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Features

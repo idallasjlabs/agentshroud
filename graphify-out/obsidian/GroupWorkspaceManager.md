@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "code"
-community: "GroupWorkspaceManager"
+community: "TeamsConfig"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/TeamsConfig
 ---
 
 # GroupWorkspaceManager
 
 ## Connections
-- [[dot-__init__()_203]] - `method` [EXTRACTED]
+- [[dot-__init__()_119]] - `method` [EXTRACTED]
 - [[dot-_group_workspace_manager()]] - `calls` [EXTRACTED]
-- [[dot-_is_owner()]] - `method` [EXTRACTED]
+- [[dot-_is_owner()_1]] - `method` [EXTRACTED]
 - [[dot-_require_memory()]] - `method` [EXTRACTED]
 - [[dot-append_dm_memory()]] - `method` [EXTRACTED]
 - [[dot-append_group_memory()]] - `method` [EXTRACTED]
@@ -39,8 +39,8 @@ tags:
 - [[TestMembersShareGroupWorkspace]] - `uses` [INFERRED]
 - [[TestNonMemberDenied]] - `uses` [INFERRED]
 - [[group_workspace.py]] - `contains` [EXTRACTED]
-- [[manager()_4]] - `uses` [INFERRED]
+- [[manager()_3]] - `uses` [INFERRED]
 - [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

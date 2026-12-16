@@ -12,7 +12,7 @@ tags:
 # KeyRotationConfig
 
 ## Connections
-- [[dot-__init__()_175]] - `references` [EXTRACTED]
+- [[dot-__init__()_151]] - `references` [EXTRACTED]
 - [[dot-add_custom_policy()]] - `method` [EXTRACTED]
 - [[dot-get_op_reference()]] - `method` [EXTRACTED]
 - [[dot-get_policy()_1]] - `method` [EXTRACTED]

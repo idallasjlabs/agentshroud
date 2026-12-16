@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "ModeRequest"
+community: "test_observatory_mode.py"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ModeRequest
+  - community/test_observatory_modepy
 ---
 
 # ModeRequest
@@ -22,7 +22,7 @@ tags:
 - [[dot-test_set_mode_clamps_high_revert()]] - `calls` [EXTRACTED]
 - [[dot-test_set_mode_enforce_revert_task_is_noop()]] - `calls` [EXTRACTED]
 - [[dot-test_set_mode_monitor_auto_reverts()]] - `calls` [EXTRACTED]
-- [[BaseModel_6]] - `inherits` [EXTRACTED]
+- [[BaseModel_4]] - `inherits` [EXTRACTED]
 - [[TestAutoRevert]] - `uses` [INFERRED]
 - [[TestMode]] - `uses` [INFERRED]
 - [[TestModeRequestModel]] - `uses` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 - [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ModeRequest
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

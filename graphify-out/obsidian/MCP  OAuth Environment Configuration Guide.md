@@ -26,6 +26,6 @@ tags:
 - [[MCP_README]] - `contains` [EXTRACTED]
 - [[Overview_6]] - `contains` [EXTRACTED]
 - [[Prerequisites_3]] - `contains` [EXTRACTED]
-- [[Summary_7]] - `contains` [EXTRACTED]
+- [[Summary_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

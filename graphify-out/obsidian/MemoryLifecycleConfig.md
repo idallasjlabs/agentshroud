@@ -12,8 +12,8 @@ tags:
 # MemoryLifecycleConfig
 
 ## Connections
-- [[dot-__init__()_187]] - `references` [EXTRACTED]
-- [[dot-setup_method()_11]] - `calls` [EXTRACTED]
+- [[dot-__init__()_171]] - `references` [EXTRACTED]
+- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
 - [[Configuration for memory lifecycle management.]] - `rationale_for` [EXTRACTED]
 - [[MemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]

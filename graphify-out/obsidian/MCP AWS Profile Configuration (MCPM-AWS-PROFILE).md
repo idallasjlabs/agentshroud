@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-mcpm-aws-profileREADME]] - `contains` [EXTRACTED]
-- [[Purpose_28]] - `contains` [EXTRACTED]
+- [[Purpose_26]] - `contains` [EXTRACTED]
 - [[Related Skills_1]] - `contains` [EXTRACTED]
 - [[Usage_4]] - `contains` [EXTRACTED]
 

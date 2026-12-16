@@ -12,7 +12,7 @@ tags:
 # Incident Response (INCIDENT)
 
 ## Connections
-- [[Purpose_86]] - `contains` [EXTRACTED]
+- [[Purpose_83]] - `contains` [EXTRACTED]
 - [[Related Skills_48]] - `contains` [EXTRACTED]
 - [[Usage_54]] - `contains` [EXTRACTED]
 - [[hermesskillsi-productionREADME]] - `contains` [EXTRACTED]

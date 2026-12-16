@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/proxy/web_proxy.py"
 type: "rationale"
-community: "._extract_egress_targets"
-location: "L841"
+community: "WebProxyResult"
+location: "L629"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/WebProxyResult
 ---
 
 # Get proxy statistics.
 
 ## Connections
-- [[dot-get_stats()_13]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()_17]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/rationale #graphify/EXTRACTED #community/WebProxyResult
