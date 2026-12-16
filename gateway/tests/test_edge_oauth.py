@@ -153,6 +153,15 @@ class TestRegistration:
 
 
 class TestAuthorizeAndConsent:
+    async def test_expires_in_is_the_issued_lifetime_even_when_the_clock_ticks(self, svc):
+        # CI hit 899 == 900: expires_in was exp minus a second, later clock read.
+        ticks = iter(range(1_900_000_000, 1_900_001_000))
+        svc._clock = lambda: float(next(ticks))
+        svc.tokens._clock = svc._clock
+        info, code, _ = await _linked(svc)
+        tok = await svc.exchange_authorization_code(info["client_id"], code)
+        assert tok["expires_in"] == svc.tokens.ttl_s
+
     async def test_full_flow_issues_working_tokens(self, svc):
         info, code, back = await _linked(svc)
         assert back.startswith(CALLBACK) and "state=st-1" in back

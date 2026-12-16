@@ -139,7 +139,7 @@ class EdgeOAuthService:
         family: Optional[str] = None,
     ) -> Dict[str, Any]:
         await self._refuse_if_killed(step, vendor, client_id)
-        access, _, exp = await self.tokens.mint_access(client_id, vendor, scopes)
+        access, _, _exp = await self.tokens.mint_access(client_id, vendor, scopes)
         refresh = secrets.token_urlsafe(32)
         await self.store.put_refresh(
             refresh,
@@ -152,7 +152,9 @@ class EdgeOAuthService:
         return {
             "access_token": access,
             "token_type": "Bearer",
-            "expires_in": exp - int(self._clock()),
+            # exp = mint time + ttl_s, so the lifetime as issued is ttl_s. Re-reading the
+            # clock here under-reported it by a second whenever the clock ticked.
+            "expires_in": self.tokens.ttl_s,
             "scope": " ".join(scopes) or None,
             "refresh_token": refresh,
         }
