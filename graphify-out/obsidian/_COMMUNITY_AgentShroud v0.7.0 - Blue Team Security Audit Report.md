@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 34
 ---
 
 # AgentShroud v0.7.0 - Blue Team Security Audit Report
 
-**Members:** 38 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[1. Security Module Analysis]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
@@ -39,10 +39,6 @@ members: 38
 - [[8.1 Attack Surface Hardening]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[8.2 Monitoring & Detection]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[8.3 Resilience Testing]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[9. Final Assessment]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[9.1 Security Maturity Level]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[9.2 Threat Model Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[9.3 GONO-GO Decision]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[AgentShroud v0.7.0 - Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[Executive Summary_6]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[blue-team-audit-v0.7.0]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
@@ -55,11 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_AgentShroud v0.7.0 Enforcement Audit Results]]
+- 10 edges to [[_COMMUNITY_AgentShroud v0.7.0 Enforcement Audit Results]]
+- 1 edge to [[_COMMUNITY_9. Final Assessment]]
 
 ## Top bridge nodes
+- [[AgentShroud v0.7.0 - Blue Team Security Audit Report]] - degree 12, connects to 1 community
 - [[7. Recommendations by Severity]] - degree 6, connects to 1 community
 - [[2. Steve Hay Heat Map Assessment]] - degree 5, connects to 1 community
 - [[3. Critical Findings & Risks]] - degree 5, connects to 1 community
 - [[4. Configuration Security Assessment]] - degree 5, connects to 1 community
-- [[8. Red Team Readiness Assessment]] - degree 5, connects to 1 community

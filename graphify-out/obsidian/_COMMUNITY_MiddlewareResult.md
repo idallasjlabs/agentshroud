@@ -1,44 +1,52 @@
 ---
 type: community
-members: 31
+members: 39
 ---
 
 # MiddlewareResult
 
-**Members:** 31 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[dot-test_default_collab_outbound_still_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_default_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_defaults()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_defaults()_2]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_denied_with_reason()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-test_full_access_collaborator_passes_despite_middleware_block()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_full_access_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_full_access_outbound_not_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_per_user_mode_override_controls_outbound_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_project_scoped_collaborator_still_blocked_by_middleware()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Middleware block must be bypassed for full_access collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[dot-test_empty_tool_calls_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_empty_tool_results_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_non_owner_cross_path_plain_message_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_owner_message_mentioning_other_users_file_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_owner_plain_message_with_path_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_plain_chat_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_plain_message_mentioning_config_yaml_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_plain_message_mentioning_etc_passwd_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_plain_message_mentioning_memory_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_tool_call_with_unauthorized_path_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_tool_calls_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_tool_results_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_type_field_message_not_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[dot-test_type_field_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[FileSandbox must NOT block plain chat messages that mention file-like words.]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[MiddlewareManager with real session_manager, all other deps mocked. Uses…]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
 - [[MiddlewareResult]] - code - gateway/ingest_api/middleware.py
-- [[Per-user mode override is respected by the outbound filter. A collaborator…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner (8096968754) must not be blocked by content-pattern scanning. They should…]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
 - [[Result from middleware processing.]] - rationale - gateway/ingest_api/middleware.py
-- [[TestFullAccessMiddlewareBypass]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TDD — FileSandbox message-gating and owner bypass. Root cause of the BLOCKED BY…]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestFileSandboxSkippedForPlainMessages]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestIsToolCallRequest]] - code - gateway/tests/test_file_sandbox_message_gate.py
 - [[TestMiddlewareResult]] - code - gateway/tests/test_middleware_coverage.py
-- [[fake_notify_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notify_blocked()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_notify_blocked()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send_text()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[full_access bypass applies even when the message has no interrogative marker.…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[full_access collaborator must receive the general-access disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[full_access collaborator outbound must pass through even when leakage filter…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[full_access collaborators must pass through middleware and secondary pipeline…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[local_only collaborator must receive the restricted-scope disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[local_only collaborators must still be blocked by the leakage filter.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestOwnerBypassContentPatternChecks]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[Unit tests for the _is_tool_call_request helper (TDD RED phase).]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[_plain_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_call_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_result_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[asyncio_48]] - code
+- [[fixture_82]] - code
+- [[manager()_2]] - code - gateway/tests/test_file_sandbox_message_gate.py
 - [[process_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[process_request()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[process_request()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[project_scoped collaborators are still blocked when middleware blocks (non-…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[session_manager()_1]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[temp_workspace()_1]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[test_file_sandbox_message_gate.py]] - code - gateway/tests/test_file_sandbox_message_gate.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,22 +56,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY__wrap_response]]
-- 8 edges to [[_COMMUNITY_asyncio_5]]
-- 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY_test_main_endpoints.py]]
-- 3 edges to [[_COMMUNITY__make_update]]
-- 3 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 2 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
-- 2 edges to [[_COMMUNITY_test_middleware_coverage.py]]
-- 2 edges to [[_COMMUNITY_dot-_make_proxy]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
+- 6 edges to [[_COMMUNITY_MiddlewareManager]]
+- 4 edges to [[_COMMUNITY_TestFullAccessMiddlewareBypass]]
+- 3 edges to [[_COMMUNITY_UserSessionManager]]
+- 2 edges to [[_COMMUNITY_TestForwardEndpoint]]
+- 2 edges to [[_COMMUNITY__req]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
 
 ## Top bridge nodes
-- [[MiddlewareResult]] - degree 20, connects to 6 communities
-- [[dot-test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - degree 10, connects to 4 communities
-- [[dot-test_project_scoped_collaborator_still_blocked_by_middleware()]] - degree 9, connects to 3 communities
-- [[dot-test_full_access_collaborator_passes_despite_middleware_block()]] - degree 8, connects to 3 communities
-- [[dot-test_default_collab_outbound_still_blocked_by_leakage_filter()]] - degree 5, connects to 3 communities
+- [[MiddlewareResult]] - degree 20, connects to 7 communities
+- [[test_file_sandbox_message_gate.py]] - degree 15, connects to 3 communities
+- [[TestMiddlewareResult]] - degree 4, connects to 1 community
+- [[manager()_2]] - degree 4, connects to 1 community
+- [[session_manager()_1]] - degree 3, connects to 1 community

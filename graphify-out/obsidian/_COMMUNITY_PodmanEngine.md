@@ -8,7 +8,7 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[dot-__init__()_135]] - code - gateway/runtime/podman_engine.py
+- [[dot-__init__()_144]] - code - gateway/runtime/podman_engine.py
 - [[dot-_cmd()_1]] - code - gateway/runtime/podman_engine.py
 - [[dot-_detect_compose()]] - code - gateway/runtime/podman_engine.py
 - [[dot-build()_2]] - code - gateway/runtime/podman_engine.py
@@ -16,7 +16,7 @@ members: 27
 - [[dot-compose_up()_2]] - code - gateway/runtime/podman_engine.py
 - [[dot-exec()_2]] - code - gateway/runtime/podman_engine.py
 - [[dot-generate_systemd()]] - code - gateway/runtime/podman_engine.py
-- [[dot-health_check()_3]] - code - gateway/runtime/podman_engine.py
+- [[dot-health_check()_2]] - code - gateway/runtime/podman_engine.py
 - [[dot-inspect()_2]] - code - gateway/runtime/podman_engine.py
 - [[dot-logs()_2]] - code - gateway/runtime/podman_engine.py
 - [[dot-network_create()_2]] - code - gateway/runtime/podman_engine.py
@@ -44,10 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_patch]]
 - 5 edges to [[_COMMUNITY_ContainerEngine]]
-- 2 edges to [[_COMMUNITY_patch]]
-- 2 edges to [[_COMMUNITY_get_engine]]
-- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
 
 ## Top bridge nodes
-- [[PodmanEngine]] - degree 33, connects to 4 communities
+- [[PodmanEngine]] - degree 33, connects to 2 communities

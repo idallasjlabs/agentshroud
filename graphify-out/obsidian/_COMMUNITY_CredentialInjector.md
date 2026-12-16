@@ -44,9 +44,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_TestOAuthInjection]]
 - 2 edges to [[_COMMUNITY_middleware.py]]
 - 2 edges to [[_COMMUNITY_test_credential_injector.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_TestLeakDetection]]
 - 1 edge to [[_COMMUNITY_load_all_secret_file_values]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_test_credential_isolation.py]]
 
 ## Top bridge nodes

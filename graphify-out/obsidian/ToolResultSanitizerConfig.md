@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-__init__()_233]] - `references` [EXTRACTED]
-- [[dot-setup_method()_16]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_15]] - `calls` [EXTRACTED]
 - [[dot-test_convenience_function()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()_1]] - `calls` [EXTRACTED]
 - [[dot-test_default_config()_6]] - `calls` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[TestIntegration_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizerConfig]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[sanitize_tool_result()]] - `references` [EXTRACTED]
 - [[test_tool_result_sanitizer_enhanced.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]

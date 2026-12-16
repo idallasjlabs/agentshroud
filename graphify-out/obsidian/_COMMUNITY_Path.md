@@ -1,24 +1,37 @@
 ---
 type: community
-members: 11
+members: 24
 ---
 
 # Path
 
-**Members:** 11 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Path_31]] - code
-- [[_block()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[_lock_script()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[_run_apply_guard()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[_tool()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[test_docker_output_and_exit_code_pass_through()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[test_dry_run_sends_no_alert()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[test_hung_docker_call_is_stopped()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[test_normal_connections_raise_no_alert()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[test_owner_is_alerted_once_when_connections_stay_high()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[test_unknown_connection_count_is_not_reported_as_fine()]] - code - gateway/tests/test_docker_overload_guards.py
+- [[dot-_run_sync()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-client()_5]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_main_clean_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_main_dangerous_tree_returns_blocked()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_main_empty_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_main_flag_only_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_main_missing_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_main_unreadable_file_fails_closed()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_reload_allows_clean_skill()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_reload_blocks_dangerous_skill()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_reload_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_sync_aborts_on_dangerous_tree()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_sync_allows_clean_tree()]] - code - gateway/tests/test_skill_guard.py
+- [[dot-test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
+- [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
+- [[Path_34]] - code
+- [[TestClient]] - code
+- [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
+- [[TestScanEntrypointInProcess]] - code - gateway/tests/test_skill_guard.py
+- [[TestSyncScriptPreflight]] - code - gateway/tests/test_skill_guard.py
+- [[The parallel bash sync path must invoke SkillGuard before copying.]] - rationale - gateway/tests/test_skill_guard.py
+- [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
+- [[boom()_4]] - code - gateway/tests/test_skill_guard.py
+- [[boom()_5]] - code - gateway/tests/test_skill_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +41,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_test_docker_overload_guards.py]]
-- 4 edges to [[_COMMUNITY__bash]]
-- 2 edges to [[_COMMUNITY__run_lock]]
-- 1 edge to [[_COMMUNITY__gate_fakes]]
-- 1 edge to [[_COMMUNITY__prepare]]
-- 1 edge to [[_COMMUNITY_fixture_1]]
-- 1 edge to [[_COMMUNITY__colima]]
+- 13 edges to [[_COMMUNITY_test_skill_guard.py]]
 
 ## Top bridge nodes
-- [[_tool()]] - degree 8, connects to 5 communities
-- [[Path_31]] - degree 8, connects to 3 communities
-- [[_run_apply_guard()]] - degree 8, connects to 2 communities
-- [[_lock_script()]] - degree 4, connects to 2 communities
-- [[test_docker_output_and_exit_code_pass_through()]] - degree 4, connects to 2 communities
+- [[Path_34]] - degree 19, connects to 1 community
+- [[_write_tree()]] - degree 15, connects to 1 community
+- [[TestScanEntrypointInProcess]] - degree 8, connects to 1 community
+- [[TestSyncScriptPreflight]] - degree 6, connects to 1 community
+- [[TestReloadIntegration]] - degree 5, connects to 1 community

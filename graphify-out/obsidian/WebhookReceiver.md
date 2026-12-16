@@ -12,10 +12,10 @@ tags:
 # WebhookReceiver
 
 ## Connections
-- [[dot-__init__()_12]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `method` [EXTRACTED]
 - [[dot-_can_create_directory()]] - `method` [EXTRACTED]
 - [[dot-_extract_message()]] - `method` [EXTRACTED]
-- [[dot-_extract_user_id()]] - `method` [EXTRACTED]
+- [[dot-_extract_user_id()_1]] - `method` [EXTRACTED]
 - [[dot-_extract_username()]] - `method` [EXTRACTED]
 - [[dot-_prepare_session_payload()]] - `method` [EXTRACTED]
 - [[dot-_replace_message()]] - `method` [EXTRACTED]

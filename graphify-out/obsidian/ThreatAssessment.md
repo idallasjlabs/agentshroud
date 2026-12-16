@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "TestSocialEngineeringDetection"
+community: "BrowserSecurityGuard"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSocialEngineeringDetection
+  - community/BrowserSecurityGuard
 ---
 
 # ThreatAssessment
@@ -21,4 +21,4 @@ tags:
 - [[browser_security.py]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSocialEngineeringDetection
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

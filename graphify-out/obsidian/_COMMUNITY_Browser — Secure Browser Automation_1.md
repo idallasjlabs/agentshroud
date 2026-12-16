@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Browser — Secure Browser Automation_1]] - document - docker/config/hermes/skills/i-browser/README.md
-- [[Purpose_71]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Purpose_72]] - document - docker/config/hermes/skills/i-browser/README.md
 - [[Related Skills_36]] - document - docker/config/hermes/skills/i-browser/README.md
 - [[Usage_42]] - document - docker/config/hermes/skills/i-browser/README.md
 - [[hermesskillsi-browserREADME]] - document - docker/config/hermes/skills/i-browser/README.md

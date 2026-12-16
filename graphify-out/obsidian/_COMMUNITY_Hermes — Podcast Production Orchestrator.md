@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Hermes — Podcast Production Orchestrator]] - document - .agents/skills/hermes/README.md
-- [[Purpose_50]] - document - .agents/skills/hermes/README.md
+- [[Purpose_51]] - document - .agents/skills/hermes/README.md
 - [[Related Skills_15]] - document - .agents/skills/hermes/README.md
 - [[Usage_21]] - document - .agents/skills/hermes/README.md
 - [[hermesREADME]] - document - .agents/skills/hermes/README.md

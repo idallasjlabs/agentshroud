@@ -8,7 +8,7 @@ members: 28
 **Members:** 28 nodes
 
 ## Members
-- [[dot-__init__()_132]] - code - src/interfaces/text_control_center.py
+- [[dot-__init__()_141]] - code - src/interfaces/text_control_center.py
 - [[dot-clear_screen()]] - code - src/interfaces/text_control_center.py
 - [[dot-draw_approvals()]] - code - src/interfaces/text_control_center.py
 - [[dot-draw_dashboard()]] - code - src/interfaces/text_control_center.py
@@ -34,7 +34,7 @@ members: 28
 - [[Get gateway authentication]] - rationale - src/interfaces/text_control_center.py
 - [[Main control center loop]] - rationale - src/interfaces/text_control_center.py
 - [[Make authenticated API request to gateway]] - rationale - src/interfaces/text_control_center.py
-- [[main()_24]] - code - src/interfaces/text_control_center.py
+- [[main()_26]] - code - src/interfaces/text_control_center.py
 - [[text_control_center.py_1]] - code - src/interfaces/text_control_center.py
 
 ## Live Query (requires Dataview plugin)

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "test_tool_acl.py"
+community: "ToolACLEnforcer"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/ToolACLEnforcer
 ---
 
 # ToolACLConfig
 
 ## Connections
-- [[dot-__init__()_125]] - `calls` [EXTRACTED]
+- [[dot-__init__()_131]] - `calls` [EXTRACTED]
 - [[dot-effective_admin()]] - `method` [EXTRACTED]
 - [[dot-effective_collaborator_allowed()]] - `method` [EXTRACTED]
 - [[dot-effective_private()]] - `method` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

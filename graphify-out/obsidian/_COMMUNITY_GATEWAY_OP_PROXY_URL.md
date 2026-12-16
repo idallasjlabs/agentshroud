@@ -11,7 +11,7 @@ members: 8
 - [[Description_5]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
 - [[GATEWAY_OP_PROXY_URL_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
 - [[GATEWAY_OP_PROXY_URL]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
-- [[Related Notes_31]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[Related Notes_32]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
 - [[Security_2]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
 - [[Set In]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
 - [[Usage Flow]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "PIIConfig"
+community: "MiddlewareManager"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/MiddlewareManager
 ---
 
 # ToolResultPIIConfig
 
 ## Connections
-- [[dot-__init__()_2]] - `references` [EXTRACTED]
-- [[dot-__init__()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()]] - `method` [EXTRACTED]
 - [[dot-get_config_for_tool()]] - `method` [EXTRACTED]
 - [[dot-set_config()]] - `calls` [EXTRACTED]
 - [[dot-test_default_config()]] - `calls` [EXTRACTED]
@@ -30,8 +30,8 @@ tags:
 - [[TestRealWorldScenarios]] - `uses` [INFERRED]
 - [[TestToolResultPIIConfig]] - `uses` [INFERRED]
 - [[TestToolResultSanitizer]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

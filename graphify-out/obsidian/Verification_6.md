@@ -2,7 +2,7 @@
 source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
 type: "document"
 community: "Plan: AgentShroud Security Hardening — Real Agent Containment"
-location: "L166"
+location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Verification
 
 ## Connections
-- [[P3 Channel Ownership — Telegram + Email]] - `contains` [EXTRACTED]
+- [[P2 Credential Isolation (op-proxy)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment

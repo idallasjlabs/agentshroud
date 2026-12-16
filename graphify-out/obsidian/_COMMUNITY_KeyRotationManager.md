@@ -8,7 +8,7 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[dot-__init__()_151]] - code - gateway/security/key_rotation.py
+- [[dot-__init__()_160]] - code - gateway/security/key_rotation.py
 - [[dot-_generate_new_credential()]] - code - gateway/security/key_rotation.py
 - [[dot-_read_credential_from_1password()]] - code - gateway/security/key_rotation.py
 - [[dot-_retire_old_credential_after_grace_period()]] - code - gateway/security/key_rotation.py
@@ -64,5 +64,5 @@ SORT file.name ASC
 - [[KeyRotationManager]] - degree 33, connects to 6 communities
 - [[dot-register_credential()]] - degree 5, connects to 1 community
 - [[dot-validate()_2]] - degree 3, connects to 1 community
-- [[dot-__init__()_151]] - degree 3, connects to 1 community
+- [[dot-__init__()_160]] - degree 3, connects to 1 community
 - [[dot-register_validator()]] - degree 3, connects to 1 community

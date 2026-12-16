@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "rationale"
-community: "test_context_integrity.py"
+community: "ContextGuard"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/ContextGuard
 ---
 
 # Tests for ContextIntegrityScorer (C21).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_context_integrity.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

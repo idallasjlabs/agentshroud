@@ -1,27 +1,18 @@
 ---
 type: community
-members: 49
+members: 40
 ---
 
 # EgressPolicy
 
-**Members:** 49 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[dot-matches_domain()]] - code - gateway/security/egress_filter.py
 - [[dot-matches_ip()]] - code - gateway/security/egress_filter.py
 - [[dot-matches_port()]] - code - gateway/security/egress_filter.py
 - [[dot-set_agent_policy()]] - code - gateway/security/egress_filter.py
-- [[dot-setup_method()_5]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_connect_proxy_policy_allows_smtp_gmail_465()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_connect_proxy_policy_allows_smtp_mail_me_587()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
@@ -50,11 +41,11 @@ members: 49
 - [[Ports 465 (SMTPS), 587 (SMTP submission), 993 (IMAPS) must be allowed by the…]] - rationale - gateway/tests/test_egress_filter.py
 - [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
 - [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
-- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
 - [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
 - [[TestSMTPIMAPPorts]] - code - gateway/tests/test_egress_filter.py
-- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
+- [[egress_filter()]] - code - gateway/tests/test_e2e_proxy.py
+- [[egress_filter()_1]] - code - gateway/tests/test_security_integration.py
 - [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
 - [[http_connect_proxy policy allows CONNECT smtp.mail.me.com587.]] - rationale - gateway/tests/test_egress_filter.py
 
@@ -66,24 +57,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_EgressFilter]]
-- 11 edges to [[_COMMUNITY__make_filter]]
+- 16 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 9 edges to [[_COMMUNITY_EgressFilter]]
+- 6 edges to [[_COMMUNITY__make_filter]]
+- 3 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 3 edges to [[_COMMUNITY_test_security_integration.py]]
+- 3 edges to [[_COMMUNITY_asyncio_7]]
 - 2 edges to [[_COMMUNITY_deep_security_test]]
 - 2 edges to [[_COMMUNITY_test_redteam_probes.py]]
 - 2 edges to [[_COMMUNITY_MetadataGuard]]
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_TestInteractiveApproval]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_TestEgressSSRF]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_PromptGuard]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_test_security_audit.py]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_AgentRegistry]]
 
 ## Top bridge nodes
-- [[EgressPolicy]] - degree 58, connects to 14 communities
-- [[TestEgressSSRF]] - degree 14, connects to 2 communities
+- [[EgressPolicy]] - degree 58, connects to 15 communities
+- [[egress_filter()]] - degree 5, connects to 3 communities
+- [[egress_filter()_1]] - degree 5, connects to 3 communities
 - [[TestSMTPIMAPPorts]] - degree 12, connects to 2 communities
-- [[TestPerAgentPolicy]] - degree 5, connects to 2 communities
 - [[TestEgressPolicy]] - degree 10, connects to 1 community

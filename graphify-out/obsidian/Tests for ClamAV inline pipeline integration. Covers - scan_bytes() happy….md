@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "rationale"
-community: "PipelineAction"
+community: "test_security_audit.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/test_security_auditpy
 ---
 
 # Tests for ClamAV inline pipeline integration. Covers: - scan_bytes() happy…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_clamav_pipeline.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PipelineAction
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

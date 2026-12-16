@@ -12,9 +12,9 @@ tags:
 # ThreatLevel
 
 ## Connections
-- [[Enum_3]] - `inherits` [EXTRACTED]
+- [[Enum_4]] - `inherits` [EXTRACTED]
 - [[Threat levels for detected issues.]] - `rationale_for` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
-- [[str_2]] - `inherits` [EXTRACTED]
+- [[str_3]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GitGuard

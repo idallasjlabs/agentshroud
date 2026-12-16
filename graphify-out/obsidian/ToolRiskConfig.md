@@ -12,9 +12,9 @@ tags:
 # ToolRiskConfig
 
 ## Connections
-- [[dot-__init__()_185]] - `references` [EXTRACTED]
+- [[dot-__init__()_35]] - `references` [EXTRACTED]
 - [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
-- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[BaseModel_13]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestPersistence_1]] - `uses` [INFERRED]
 - [[Tool risk tier configuration]] - `rationale_for` [EXTRACTED]

@@ -1,14 +1,14 @@
 ---
 type: community
-members: 129
+members: 130
 ---
 
 # LLMProxy
 
-**Members:** 129 nodes
+**Members:** 130 nodes
 
 ## Members
-- [[dot-__init__()_78]] - code - gateway/proxy/llm_proxy.py
+- [[dot-__init__()_79]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_apply_filters()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_build_timeout_fallback_response()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_emit_failover_notice()]] - code - gateway/proxy/llm_proxy.py
@@ -34,12 +34,12 @@ members: 129
 - [[dot-_scan_request_data()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_strip_fieldflare_unsupported_fields()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_widen_optional_tool_param_types()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-get_stats()_9]] - code - gateway/proxy/llm_proxy.py
+- [[dot-get_stats()_8]] - code - gateway/proxy/llm_proxy.py
 - [[dot-proxy_messages()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-proxy_messages_streaming()]] - code - gateway/proxy/llm_proxy.py
 - [[A Gemma model that is NOT Turbo Fieldflare's exact ID still falls through to…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Add 'null' as an accepted type for every non-required tool parameter, in place.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Any_28]] - code
+- [[Any_27]] - code
 - [[Apply XML and credential filters to text.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Apply outbound text filters to known streaming response formats. Also enforces…]] - rationale - gateway/proxy/llm_proxy.py
 - [[Attempt a cloud→local failover dispatch. Returns (status, headers, body) from…]] - rationale - gateway/proxy/llm_proxy.py
@@ -101,6 +101,7 @@ members: 129
 - [[test_fieldflare_shim_collapses_type_list_to_one_concrete_type_plus_null()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_fieldflare_shim_degenerate_unions()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_fieldflare_shim_drops_parallel_tool_calls_true_and_false()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_fieldflare_shim_drops_reasoning_effort()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_fieldflare_shim_inlines_allof_and_recurses_into_nested_nodes()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_fieldflare_shim_is_noop_without_the_fields()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[test_fieldflare_shim_keeps_first_branch_of_scalar_union()]] - code - gateway/tests/test_llm_proxy_local_parity.py
@@ -146,26 +147,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY__make_proxy_1]]
-- 27 edges to [[_COMMUNITY_test_llm_proxy.py]]
-- 14 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 33 edges to [[_COMMUNITY__make_proxy_2]]
+- 26 edges to [[_COMMUNITY_test_llm_proxy.py]]
 - 12 edges to [[_COMMUNITY_dot-_suppress_qwen3_thinking]]
+- 11 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 - 7 edges to [[_COMMUNITY_ResourceGuard]]
 - 6 edges to [[_COMMUNITY_test_gemini_openai_translator.py]]
-- 4 edges to [[_COMMUNITY_is_overloaded]]
+- 5 edges to [[_COMMUNITY_is_quota_exhausted]]
 - 4 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
 - 3 edges to [[_COMMUNITY_test_proxy_gemini_translation_failure_falls_through_gracefully]]
-- 2 edges to [[_COMMUNITY_VRAMHeadroomError]]
+- 2 edges to [[_COMMUNITY_test_resource_guard_limits.py]]
 - 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_is_overloaded]]
 - 1 edge to [[_COMMUNITY__FakeStreamClient]]
 - 1 edge to [[_COMMUNITY__FakeStreamResponse]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_StreamHead]]
 - 1 edge to [[_COMMUNITY_BotConfig]]
 
 ## Top bridge nodes
-- [[LLMProxy]] - degree 117, connects to 8 communities
-- [[test_llm_proxy_local_parity.py]] - degree 83, connects to 6 communities
-- [[dot-proxy_messages()]] - degree 29, connects to 4 communities
-- [[_stream()]] - degree 15, connects to 4 communities
+- [[LLMProxy]] - degree 118, connects to 8 communities
+- [[test_llm_proxy_local_parity.py]] - degree 84, connects to 6 communities
+- [[dot-proxy_messages()]] - degree 29, connects to 5 communities
+- [[_stream()]] - degree 15, connects to 5 communities
 - [[dot-_failover_request()]] - degree 13, connects to 2 communities

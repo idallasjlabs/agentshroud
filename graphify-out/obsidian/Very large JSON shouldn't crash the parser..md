@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "middleware.py"
+community: "PromptGuard"
 location: "L157"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PromptGuard
 ---
 
 # Very large JSON shouldn't crash the parser.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_oversized_json_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "rationale"
-community: "test_forward_stream.py"
+community: "AgentTarget"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/AgentTarget
 ---
 
 # Tests for POST /forward/stream — the streaming voice pipeline. Covers the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_forward_stream.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

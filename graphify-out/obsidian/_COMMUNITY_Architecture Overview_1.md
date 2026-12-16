@@ -80,7 +80,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_drift_detector.py_1]]
 - 1 edge to [[_COMMUNITY_egress_filter.py]]
 - 1 edge to [[_COMMUNITY_encrypted_store.py]]
-- 1 edge to [[_COMMUNITY_env_guard.py_1]]
+- 1 edge to [[_COMMUNITY_env_guard.py]]
 - 1 edge to [[_COMMUNITY_input_normalizer.py]]
 - 1 edge to [[_COMMUNITY_prompt_guard.py]]
 - 1 edge to [[_COMMUNITY_trust_manager.py]]

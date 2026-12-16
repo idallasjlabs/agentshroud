@@ -1,19 +1,36 @@
 ---
 type: community
-members: 6
+members: 23
 ---
 
 # Features
 
-**Members:** 6 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[1. URL Forwarder]] - document - browser-extension/README.md
-- [[2. Page Clipper]] - document - browser-extension/README.md
-- [[3. Form Fill Request (Reverse Flow)]] - document - browser-extension/README.md
-- [[4. Tab Session Exporter]] - document - browser-extension/README.md
-- [[5. Reading List Queue]] - document - browser-extension/README.md
-- [[Features]] - document - browser-extension/README.md
+- [[1. Install Dependencies]] - document - gateway/README.md
+- [[2. Configure]] - document - gateway/README.md
+- [[3. Run]] - document - gateway/README.md
+- [[4. Test]] - document - gateway/README.md
+- [[Approval Queue]] - document - gateway/README.md
+- [[Authentication_2]] - document - gateway/README.md
+- [[Data Ledger]] - document - gateway/README.md
+- [[Dependency Graph_1]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Dependency Graph]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Features_3]] - document - gateway/README.md
+- [[Gateway Layer]] - document - gateway/README.md
+- [[Gateway Module Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Gateway Startup Initialization Order]] - concept - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Implementation Status_3]] - document - gateway/README.md
+- [[Ingest API]] - document - gateway/README.md
+- [[Key Initialization Order (main.py lifespan)]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[PII Sanitizer]] - document - gateway/README.md
+- [[Python Package Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Related Notes_60]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Setup_11]] - document - gateway/README.md
+- [[Structure]] - document - gateway/README.md
+- [[Tech Stack_1]] - document - gateway/README.md
+- [[gatewayREADME]] - document - gateway/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +38,3 @@ members: 6
 TABLE source_file, type FROM #community/Features
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Browser Extension]]
-
-## Top bridge nodes
-- [[Features]] - degree 6, connects to 1 community

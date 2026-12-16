@@ -1,30 +1,27 @@
 ---
 type: community
-members: 60
+members: 56
 ---
 
 # EnvelopeSigner
 
-**Members:** 60 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[dot-__init__()_29]] - code - gateway/inbound_edge/facades.py
-- [[dot-__init__()_30]] - code - gateway/inbound_edge/facades.py
-- [[dot-__init__()_31]] - code - gateway/security/instruction_envelope.py
+- [[dot-__init__()_31]] - code - gateway/inbound_edge/facades.py
+- [[dot-__init__()_32]] - code - gateway/inbound_edge/facades.py
+- [[dot-__init__()_33]] - code - gateway/security/instruction_envelope.py
 - [[dot-_compute_signature()]] - code - gateway/security/instruction_envelope.py
 - [[dot-run()]] - code - gateway/inbound_edge/facades.py
 - [[dot-sign()]] - code - gateway/security/instruction_envelope.py
 - [[dot-test_different_keys_fail_verification()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_different_signers_same_key_verify()]] - code - gateway/tests/test_instruction_envelope.py
-- [[dot-test_envelope_metadata_in_audit_entry()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_envelope_wraps_system_prompt()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_envelope_wraps_tool_result()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_outbound_response_is_signed_and_verifiable()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_sign_and_verify_roundtrip()]] - code - gateway/tests/test_instruction_envelope.py
-- [[dot-test_signer_failure_never_blocks()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-test_tampered_content_fails()]] - code - gateway/tests/test_instruction_envelope.py
 - [[dot-test_tampered_signature_fails()]] - code - gateway/tests/test_instruction_envelope.py
-- [[dot-test_tool_result_uses_wrap_tool_result()]] - code - gateway/tests/test_pipeline_unit.py
 - [[dot-verify()]] - code - gateway/security/instruction_envelope.py
 - [[dot-wrap_system_prompt()]] - code - gateway/security/instruction_envelope.py
 - [[dot-wrap_tool_result()]] - code - gateway/security/instruction_envelope.py
@@ -50,9 +47,8 @@ members: 60
 - [[Two signers sharing the same key can cross-verify envelopes.]] - rationale - gateway/tests/test_instruction_envelope.py
 - [[_defang()]] - code - gateway/security/instruction_envelope.py
 - [[_id()]] - code - gateway/tests/test_untrusted_envelope.py
-- [[_make_signer_pipeline()]] - code - gateway/tests/test_pipeline_unit.py
 - [[date]] - code
-- [[fixture_18]] - code
+- [[fixture_19]] - code
 - [[handler()]] - code - gateway/tests/test_edge_facades.py
 - [[instruction_envelope.py]] - code - gateway/security/instruction_envelope.py
 - [[sign() + verify() should return True for unmodified content.]] - rationale - gateway/tests/test_instruction_envelope.py
@@ -77,21 +73,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_SecurityPipeline]]
-- 8 edges to [[_COMMUNITY_ObsidianVault]]
-- 6 edges to [[_COMMUNITY_test_edge_facades.py]]
+- 10 edges to [[_COMMUNITY_facades.py]]
+- 9 edges to [[_COMMUNITY_asyncio_1]]
 - 5 edges to [[_COMMUNITY_test_edge_fuzz.py]]
-- 4 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 4 edges to [[_COMMUNITY_EdgeStore]]
 - 4 edges to [[_COMMUNITY_test_edge_obsidian_vault.py]]
+- 4 edges to [[_COMMUNITY_ObsidianVault]]
 - 3 edges to [[_COMMUNITY_test_edge_pipeline.py]]
 - 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[EnvelopeSigner]] - degree 41, connects to 10 communities
-- [[HermesDelegate]] - degree 10, connects to 5 communities
-- [[instruction_envelope.py]] - degree 13, connects to 4 communities
+- [[EnvelopeSigner]] - degree 41, connects to 9 communities
+- [[HermesDelegate]] - degree 10, connects to 4 communities
+- [[instruction_envelope.py]] - degree 13, connects to 3 communities
+- [[wrap_untrusted()]] - degree 12, connects to 2 communities
 - [[unwrap_untrusted()]] - degree 10, connects to 2 communities
-- [[_make_signer_pipeline()]] - degree 7, connects to 2 communities

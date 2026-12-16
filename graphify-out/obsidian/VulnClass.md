@@ -12,10 +12,10 @@ tags:
 # VulnClass
 
 ## Connections
-- [[Enum_41]] - `inherits` [EXTRACTED]
+- [[Enum_42]] - `inherits` [EXTRACTED]
 - [[Fixed taxonomy of advisory vulnerability classes.]] - `rationale_for` [EXTRACTED]
 - [[classify()_2]] - `references` [EXTRACTED]
-- [[str_24]] - `inherits` [EXTRACTED]
+- [[str_25]] - `inherits` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

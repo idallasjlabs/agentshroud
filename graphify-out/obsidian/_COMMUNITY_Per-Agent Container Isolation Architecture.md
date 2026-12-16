@@ -14,7 +14,7 @@ members: 13
 - [[Docker Compose Template]] - document - docs/architecture/per-agent-isolation.md
 - [[Future Enhancements_2]] - document - docs/architecture/per-agent-isolation.md
 - [[IsolationVerifier Class]] - concept - docs/architecture/per-agent-isolation.md
-- [[Overview_49]] - document - docs/architecture/per-agent-isolation.md
+- [[Overview_48]] - document - docs/architecture/per-agent-isolation.md
 - [[Per-Agent Audit Trails]] - document - docs/architecture/per-agent-isolation.md
 - [[Per-Agent Container Isolation Architecture]] - document - docs/architecture/per-agent-isolation.md
 - [[Request Routing]] - document - docs/architecture/per-agent-isolation.md
@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_PHASE_3A_3B_IMPLEMENTATION]]
-- 1 edge to [[_COMMUNITY_1Password op-proxy (POST credentialsop-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)]]
+- 1 edge to [[_COMMUNITY_AgentShroud Gateway (Trust Zone 1) holds 1Password service account, enforces policy, signs ledger entries, controls approval queue, HMACJWT validation]]
 
 ## Top bridge nodes
 - [[Shared-Nothing Isolation Design Principle]] - degree 3, connects to 2 communities

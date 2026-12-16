@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "VRAMHeadroomError"
+community: "test_resource_guard_limits.py"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VRAMHeadroomError
+  - community/test_resource_guard_limitspy
 ---
 
 # VRAMHeadroomError
@@ -23,4 +23,4 @@ tags:
 - [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - `uses` [INFERRED]
 - [[test_vram_headroom_error_is_not_resource_warning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VRAMHeadroomError
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

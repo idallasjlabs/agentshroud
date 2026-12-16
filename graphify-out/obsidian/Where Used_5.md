@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "ApprovalRequest"
-location: "L24"
+community: "telegram_proxy.py"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/telegram_proxypy
 ---
 
 # Where Used
 
 ## Connections
-- [[FastAPI_3]] - `contains` [EXTRACTED]
+- [[Pydantic_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/document #graphify/EXTRACTED #community/telegram_proxypy

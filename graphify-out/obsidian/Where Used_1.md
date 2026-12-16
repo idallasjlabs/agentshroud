@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/spacy.md"
+source_file: "docs/vault/05 - Dependencies/presidio-analyzer.md"
 type: "document"
-community: "spaCy"
-location: "L27"
+community: "Presidio Analyzer"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/Presidio_Analyzer
 ---
 
 # Where Used
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[Presidio Analyzer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/Presidio_Analyzer

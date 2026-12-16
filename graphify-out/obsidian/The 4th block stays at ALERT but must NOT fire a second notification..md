@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "rationale"
-community: "test_progressive_lockdown.py"
+community: "TestCollabLockdownNotifications"
 location: "L235"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/TestCollabLockdownNotifications
 ---
 
 # The 4th block stays at ALERT but must NOT fire a second notification.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_collab_notified_only_once_per_level()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/rationale #graphify/EXTRACTED #community/TestCollabLockdownNotifications

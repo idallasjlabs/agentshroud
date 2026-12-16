@@ -8,7 +8,7 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-__init__()_42]] - code - gateway/security/key_vault.py
+- [[dot-__init__()_47]] - code - gateway/security/key_vault.py
 - [[dot-inject_for_request()]] - code - gateway/security/key_vault.py
 - [[dot-test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
 - [[dot-test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
@@ -24,10 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_key_vault.py]]
-- 2 edges to [[_COMMUNITY_KeyVault]]
+- 3 edges to [[_COMMUNITY_test_key_vault.py]]
+- 1 edge to [[_COMMUNITY_KeyVault]]
 
 ## Top bridge nodes
-- [[KeyInjector]] - degree 8, connects to 2 communities
+- [[KeyInjector]] - degree 8, connects to 1 community
 - [[TestKeyInjection]] - degree 5, connects to 1 community
-- [[dot-__init__()_42]] - degree 2, connects to 1 community
+- [[dot-__init__()_47]] - degree 2, connects to 1 community

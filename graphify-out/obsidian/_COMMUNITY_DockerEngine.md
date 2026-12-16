@@ -8,13 +8,13 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[dot-__init__()_118]] - code - gateway/runtime/docker_engine.py
+- [[dot-__init__()_124]] - code - gateway/runtime/docker_engine.py
 - [[dot-_cmd()]] - code - gateway/runtime/docker_engine.py
 - [[dot-build()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-compose_down()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-compose_up()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-exec()_1]] - code - gateway/runtime/docker_engine.py
-- [[dot-health_check()_2]] - code - gateway/runtime/docker_engine.py
+- [[dot-health_check()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-inspect()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-logs()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-network_create()_1]] - code - gateway/runtime/docker_engine.py
@@ -24,12 +24,12 @@ members: 24
 - [[dot-push()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-rm()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-run()_2]] - code - gateway/runtime/docker_engine.py
-- [[dot-setup_method()_18]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-setup_method()_16]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-stop()_5]] - code - gateway/runtime/docker_engine.py
 - [[dot-unpause()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-volume_create()_1]] - code - gateway/runtime/docker_engine.py
 - [[dot-volume_rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[Any_49]] - code
+- [[Any_46]] - code
 - [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
 - [[DockerEngine]] - code - gateway/runtime/docker_engine.py
 
@@ -41,11 +41,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_patch]]
 - 5 edges to [[_COMMUNITY_ContainerEngine]]
-- 2 edges to [[_COMMUNITY_patch]]
-- 2 edges to [[_COMMUNITY_get_engine]]
-- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
 
 ## Top bridge nodes
-- [[DockerEngine]] - degree 31, connects to 4 communities
-- [[dot-setup_method()_18]] - degree 2, connects to 1 community
+- [[DockerEngine]] - degree 31, connects to 2 communities
+- [[dot-setup_method()_16]] - degree 2, connects to 1 community

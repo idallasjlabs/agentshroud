@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_update_request_defaults()]] - `calls` [EXTRACTED]
-- [[BaseModel_4]] - `inherits` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[TestAgentshroudUpdates]] - `uses` [INFERRED]
 - [[api.py_2]] - `contains` [EXTRACTED]
 - [[test_web_api_coverage.py]] - `imports` [EXTRACTED]

@@ -8,7 +8,7 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[dot-__init__()_95]] - code - gateway/security/output_schema.py
+- [[dot-__init__()_97]] - code - gateway/security/output_schema.py
 - [[dot-_register_default_schema()]] - code - gateway/security/output_schema.py
 - [[dot-register_schema()]] - code - gateway/security/output_schema.py
 - [[dot-test_custom_schema_enforced()]] - code - gateway/tests/test_output_schema.py
@@ -39,7 +39,7 @@ members: 34
 - [[Validate output against the named schema. Args output The agent response text…]] - rationale - gateway/security/output_schema.py
 - [[Validates outbound responses against structural schemas. Usage enforcer =…]] - rationale - gateway/security/output_schema.py
 - [[enforcer()]] - code - gateway/tests/test_output_schema.py
-- [[fixture_69]] - code
+- [[fixture_67]] - code
 - [[output_schema.py]] - code - gateway/security/output_schema.py
 - [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
 
@@ -51,8 +51,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[OutputSchemaEnforcer]] - degree 10, connects to 2 communities
+- [[OutputSchemaEnforcer]] - degree 10, connects to 1 community

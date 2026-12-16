@@ -1,14 +1,14 @@
 ---
 type: community
-members: 84
+members: 75
 ---
 
 # NetworkValidator
 
-**Members:** 84 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[dot-__init__()_179]] - code - gateway/security/network_validator.py
+- [[dot-__init__()_187]] - code - gateway/security/network_validator.py
 - [[dot-_parse_service_network_config()]] - code - gateway/security/network_validator.py
 - [[dot-_validate_container_runtime_config()]] - code - gateway/security/network_validator.py
 - [[dot-_validate_dns_configuration()]] - code - gateway/security/network_validator.py
@@ -18,20 +18,13 @@ members: 84
 - [[dot-_validate_privileged_containers()]] - code - gateway/security/network_validator.py
 - [[dot-_validate_service_network_isolation()]] - code - gateway/security/network_validator.py
 - [[dot-get_security_report()]] - code - gateway/security/network_validator.py
-- [[dot-setup_method()_26]] - code - gateway/tests/test_network_validator.py
-- [[dot-test_agent_isolation_module()]] - code - gateway/tests/test_security_audit.py
+- [[dot-setup_method()_27]] - code - gateway/tests/test_network_validator.py
 - [[dot-test_clean_compose_yields_zero_critical()]] - code - gateway/tests/test_network_validator_gate.py
 - [[dot-test_gateway_network_bridging_validation()]] - code - gateway/tests/test_network_validator.py
 - [[dot-test_get_security_report_shape()]] - code - gateway/tests/test_network_validator_gate.py
 - [[dot-test_network_security_finding_structure()]] - code - gateway/tests/test_network_validator.py
 - [[dot-test_network_validation_comprehensive_rules()]] - code - gateway/tests/test_network_validator.py
-- [[dot-test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_privileged_service_is_critical()]] - code - gateway/tests/test_network_validator_gate.py
-- [[dot-test_security_toolchain_clamav()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_security_toolchain_falco()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_security_toolchain_trivy()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_security_toolchain_wazuh()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_validate_docker_compose_config_empty_config()]] - code - gateway/tests/test_network_validator.py
 - [[dot-test_validate_docker_compose_config_host_network_flagged()]] - code - gateway/tests/test_network_validator.py
 - [[dot-test_validate_docker_compose_config_invalid_file()]] - code - gateway/tests/test_network_validator.py
@@ -45,7 +38,7 @@ members: 84
 - [[dot-validate_runtime_configuration()]] - code - gateway/security/network_validator.py
 - [[A network security finding.]] - rationale - gateway/security/network_validator.py
 - [[A privileged container is the textbook escape-the-sandbox finding — validator…]] - rationale - gateway/tests/test_network_validator_gate.py
-- [[Any_68]] - code
+- [[Any_70]] - code
 - [[Container Network Isolation Validator - Security Hardening Module Validate…]] - rationale - gateway/security/network_validator.py
 - [[Container network configuration.]] - rationale - gateway/security/network_validator.py
 - [[Convenience function to validate network security.]] - rationale - gateway/security/network_validator.py
@@ -55,10 +48,9 @@ members: 84
 - [[NetworkSecurityFinding]] - code - gateway/security/network_validator.py
 - [[NetworkValidator]] - code - gateway/security/network_validator.py
 - [[Parse network configuration for a service.]] - rationale - gateway/security/network_validator.py
-- [[Path_53]] - code
+- [[Path_57]] - code
 - [[Test NetworkSecurityFinding dataclass structure.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test comprehensive network validation rules.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test container hardening and runtime security.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test detection of multiple configuration violations.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test handling of empty configuration.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test handling of invalidnon-existent files.]] - rationale - gateway/tests/test_network_validator.py
@@ -68,7 +60,6 @@ members: 84
 - [[Test that host network mode is flagged.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test that missing internal network is flagged.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test that privileged containers are flagged.]] - rationale - gateway/tests/test_network_validator.py
-- [[TestContainerSecurity]] - code - gateway/tests/test_security_audit.py
 - [[TestExpectedNetworksAllowlist]] - code - gateway/tests/test_network_validator_gate.py
 - [[TestGateScope]] - code - gateway/tests/test_network_validator_gate.py
 - [[TestNetworkValidator]] - code - gateway/tests/test_network_validator.py
@@ -85,7 +76,7 @@ members: 84
 - [[Validate service network isolation.]] - rationale - gateway/security/network_validator.py
 - [[Validate that no containers are running in privileged mode.]] - rationale - gateway/security/network_validator.py
 - [[_write()_2]] - code - gateway/tests/test_network_validator_gate.py
-- [[fixture_109]] - code
+- [[fixture_112]] - code
 - [[network_validator.py]] - code - gateway/security/network_validator.py
 - [[post-deploy-check.sh fails ONLY on critical. These tests pin that contract.]] - rationale - gateway/tests/test_network_validator_gate.py
 - [[test_network_validator.py]] - code - gateway/tests/test_network_validator.py
@@ -101,20 +92,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_test_security_audit.py]]
 - 3 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_WebProxy]]
-- 3 edges to [[_COMMUNITY_parse_clamscan_output]]
-- 2 edges to [[_COMMUNITY_test_security_audit.py]]
+- 3 edges to [[_COMMUNITY_web_proxy.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_DNSFilterConfig]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_HTTPConnectProxy]]
 - 1 edge to [[_COMMUNITY_MetadataGuard]]
-- 1 edge to [[_COMMUNITY_run_trivy_scan]]
 
 ## Top bridge nodes
-- [[NetworkValidator]] - degree 33, connects to 8 communities
-- [[TestContainerSecurity]] - degree 14, connects to 3 communities
+- [[NetworkValidator]] - degree 33, connects to 7 communities
 - [[network_validator.py]] - degree 9, connects to 2 communities
-- [[dot-test_trivy_binary_not_found()]] - degree 2, connects to 1 community

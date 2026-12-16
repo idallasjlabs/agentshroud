@@ -12,8 +12,8 @@ tags:
 # TrustConfig
 
 ## Connections
-- [[dot-__init__()_5]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_162]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_1]] - `method` [EXTRACTED]
 - [[dot-_pipeline_with_trust()]] - `calls` [EXTRACTED]
 - [[dot-_shared_tm()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_points()]] - `calls` [EXTRACTED]
@@ -47,8 +47,8 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
-- [[trust_manager()]] - `uses` [INFERRED]
-- [[trust_manager()_4]] - `uses` [INFERRED]
+- [[trust_manager()_1]] - `uses` [INFERRED]
+- [[trust_manager()_3]] - `uses` [INFERRED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustConfig

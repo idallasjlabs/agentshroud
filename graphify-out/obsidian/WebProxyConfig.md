@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "code"
-community: "WebProxy"
+community: "WebProxyConfig"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/WebProxyConfig
 ---
 
 # WebProxyConfig
 
 ## Connections
-- [[dot-__init__()_229]] - `calls` [EXTRACTED]
-- [[dot-__init__()_177]] - `references` [EXTRACTED]
+- [[dot-__init__()_208]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `references` [EXTRACTED]
 - [[dot-allowlist_config()]] - `calls` [EXTRACTED]
 - [[dot-get_domain_settings()]] - `method` [EXTRACTED]
 - [[dot-is_domain_allowed()]] - `method` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[web_config.py_2]] - `contains` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

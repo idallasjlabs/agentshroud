@@ -9,7 +9,7 @@ members: 28
 
 ## Members
 - [[dot-__call__()_11]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[dot-__init__()_152]] - code - gateway/tests/test_alert_telegram_relay.py
+- [[dot-__init__()_161]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[Alert → owner Telegram relay (SCRUM-61). Event-bus subscriber that forwards…]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[AlertTelegramRelay]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[Subscribe to the gateway EventBus; relay security alerts to Telegram.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
@@ -47,13 +47,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 7 edges to [[_COMMUNITY_dot-_handle]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_test_api_alerts_endpoint_emits_bus_event]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_dot-flush]]
-- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[AlertTelegramRelay]] - degree 29, connects to 4 communities
+- [[AlertTelegramRelay]] - degree 29, connects to 3 communities
 - [[test_alert_telegram_relay.py]] - degree 26, connects to 2 communities
 - [[asyncio_62]] - degree 17, connects to 1 community
 - [[_alert_event()]] - degree 16, connects to 1 community

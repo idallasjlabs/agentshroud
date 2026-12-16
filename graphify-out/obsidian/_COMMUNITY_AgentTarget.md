@@ -1,155 +1,106 @@
 ---
 type: community
-members: 150
+members: 101
 ---
 
 # AgentTarget
 
-**Members:** 150 nodes
+**Members:** 101 nodes
 
 ## Members
+- [[dot-__init__()_230]] - code - gateway/tests/test_forward_stream.py
 - [[dot-_build_forward_payload()]] - code - gateway/ingest_api/router.py
 - [[dot-forward_to_agent()]] - code - gateway/ingest_api/router.py
 - [[dot-forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
-- [[dot-health_check()_1]] - code - gateway/ingest_api/router.py
+- [[dot-health_check()_5]] - code - gateway/ingest_api/router.py
 - [[dot-list_targets()]] - code - gateway/ingest_api/router.py
-- [[dot-register_bots()]] - code - gateway/ingest_api/router.py
+- [[dot-process_inbound()_9]] - code - gateway/tests/test_forward_stream.py
+- [[dot-process_outbound()_5]] - code - gateway/tests/test_forward_stream.py
+- [[dot-process_outbound()_6]] - code - gateway/tests/test_forward_stream.py
 - [[dot-resolve_target()]] - code - gateway/ingest_api/router.py
-- [[dot-test_agent_id_propagated_for_hermes()]] - code - gateway/tests/test_forward_routing.py
-- [[dot-test_agent_id_propagated_for_openclaw()]] - code - gateway/tests/test_forward_routing.py
-- [[dot-test_default_not_used_in_pipeline()]] - code - gateway/tests/test_forward_routing.py
+- [[2-sentence sliding window over `sentences` each window (previous + current,…]] - rationale - gateway/ingest_api/routes/forward.py
 - [[AgentTarget]] - code - gateway/ingest_api/models.py
 - [[AgentTarget accepts custom chat_path and health_path.]] - rationale - gateway/tests/test_router.py
 - [[AgentTarget defaults chat_path and health_path correctly.]] - rationale - gateway/tests/test_router.py
-- [[Any_27]] - code
-- [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
-- [[Build a fake httpx.Response whose .json() returns body.]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[Any_91]] - code
+- [[Buffer streamed text deltas and yield each complete sentence as soon as its…]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Build a mock app_state whose router streams `sentences_out` as raw text deltas…]] - rationale - gateway/tests/test_forward_stream.py
 - [[Build the outbound payload for `target`, shared by the blocking and streaming…]] - rationale - gateway/ingest_api/router.py
 - [[Check health of one or all agent targets Args target Specific target to…]] - rationale - gateway/ingest_api/router.py
-- [[Collaborator daily greeting — fires on the first inbound Telegram message from…]] - rationale - gateway/proxy/collaborator_greeter.py
-- [[Create a router configuration for testing]] - rationale - gateway/tests/test_router.py
-- [[Create a router instance for testing]] - rationale - gateway/tests/test_router.py
 - [[Determine which agent should receive this content Args request Forward…]] - rationale - gateway/ingest_api/router.py
 - [[Downstream agent target]] - rationale - gateway/ingest_api/models.py
-- [[Empty choices list raises ForwardError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Exception_9]] - code
+- [[Exception_21]] - code
 - [[Forward sanitized content to agent via HTTP POST Args target Agent target to…]] - rationale - gateway/ingest_api/router.py
 - [[ForwardError]] - code - gateway/ingest_api/router.py
-- [[ForwardRequest]] - code - gateway/ingest_api/models.py
-- [[Key Features Used]] - document - docs/vault/05 - Dependencies/httpx.md
 - [[Live regression 2026-08-07 Hermes's own internal LLM failover (Anthropic…]] - rationale - gateway/tests/test_router_streaming.py
-- [[Malformed OpenAI response (missing choices) raises ForwardError, not KeyError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[MultiAgentRouter]] - code - gateway/ingest_api/router.py
-- [[Pipeline receives 'hermes' as agent_id when routed to hermes.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Pipeline receives 'openclaw' as agent_id when routed to openclaw.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Populate routing targets from the bots registry. Iterates all BotConfig entries…]] - rationale - gateway/ingest_api/router.py
-- [[Purpose_121]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Mock pipeline that blocks any window containing the word 'secret'.]] - rationale - gateway/tests/test_forward_stream.py
+- [[Mock pipeline whose process_outbound returns the window text unchanged —…]] - rationale - gateway/tests/test_forward_stream.py
 - [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
 - [[Raised when no valid routing target found]] - rationale - gateway/ingest_api/router.py
-- [[Regression 'default' must never appear in agent_id when a named target is…]] - rationale - gateway/tests/test_forward_routing.py
-- [[Related Notes_57]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[Request to forward content through the gateway Received from iOS Shortcuts,…]] - rationale - gateway/ingest_api/models.py
+- [[Resolve the outbound trust level for `request`, shared by the blocking and…]] - rationale - gateway/ingest_api/routes/forward.py
 - [[Return all configured agent targets Returns List of AgentTarget objects]] - rationale - gateway/ingest_api/router.py
 - [[RouterError]] - code - gateway/ingest_api/router.py
-- [[Routes content to appropriate agent containers Routing priority 1. Explicit…]] - rationale - gateway/ingest_api/router.py
-- [[Security Note_2]] - document - docs/vault/05 - Dependencies/httpx.md
 - [[Stream sanitized content to an OpenAI-compatible agent, yielding text deltas as…]] - rationale - gateway/ingest_api/router.py
-- [[Test forwarding handles HTTP error responses]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding handles timeout exception]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding handles unexpected exceptions]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding to offline agent raises ForwardError]] - rationale - gateway/tests/test_router.py
-- [[Test health check for offline agent]] - rationale - gateway/tests/test_router.py
-- [[Test health check for single target]] - rationale - gateway/tests/test_router.py
-- [[Test health check with healthy agent]] - rationale - gateway/tests/test_router.py
-- [[Test listing all configured targets]] - rationale - gateway/tests/test_router.py
-- [[Test routing to default target]] - rationale - gateway/tests/test_router.py
-- [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
-- [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
-- [[TestAgentIdPropagatedFromTarget]] - code - gateway/tests/test_forward_routing.py
-- [[Tests for MultiAgentRouter.forward_to_agent_stream — SSE relay to an OpenAI-…]] - rationale - gateway/tests/test_router_streaming.py
-- [[Tests for multi-agent router]] - rationale - gateway/tests/test_router.py
-- [[Tests for §2.2 OpenAI-compatible target translation in MultiAgentRouter.…]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[The OpenAI payload must include a non-empty model field.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Verify that the resolved target.name is used as agent_id in pipeline calls.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Where Used_4]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[_aiter_lines()_2]] - code - gateway/tests/test_router_streaming.py
-- [[_mock_response()]] - code - gateway/tests/test_router_openai_translation.py
+- [[Tests for POST forwardstream — the streaming voice pipeline. Covers the…]] - rationale - gateway/tests/test_forward_stream.py
+- [[_BlockingPipeline]] - code - gateway/tests/test_forward_stream.py
+- [[_PassthroughPipeline]] - code - gateway/tests/test_forward_stream.py
+- [[_aiter()]] - code - gateway/tests/test_forward_stream.py
+- [[_aiter_lines()_3]] - code - gateway/tests/test_router_streaming.py
+- [[_event_stream()]] - code - gateway/ingest_api/routes/forward.py
+- [[_filtered_sentence_stream()]] - code - gateway/ingest_api/routes/forward.py
+- [[_make_stream_app_state()]] - code - gateway/tests/test_forward_stream.py
 - [[_mock_stream_response()]] - code - gateway/tests/test_router_streaming.py
-- [[_raise_connect()]] - code - gateway/tests/test_router.py
+- [[_parse_sse_events()]] - code - gateway/tests/test_forward_stream.py
+- [[_post_stream()]] - code - gateway/tests/test_forward_stream.py
+- [[_queued()]] - code - gateway/tests/test_forward_stream.py
+- [[_raise_forward_error()]] - code - gateway/tests/test_forward_stream.py
+- [[_raise_unexpected()]] - code - gateway/tests/test_forward_stream.py
+- [[_request()]] - code - gateway/tests/test_forward_stream.py
+- [[_resolve_user_trust_level()]] - code - gateway/ingest_api/routes/forward.py
+- [[_sentences_from_deltas()]] - code - gateway/ingest_api/routes/forward.py
 - [[_sse_lines()]] - code - gateway/tests/test_router_streaming.py
-- [[asyncio_31]] - code
-- [[asyncio_32]] - code
-- [[asyncio_33]] - code
-- [[collaborator_greeter.py]] - code - gateway/proxy/collaborator_greeter.py
-- [[fixture_52]] - code
-- [[fixture_53]] - code
-- [[fixture_54]] - code
-- [[forward_to_agent builds URL from target.chat_path.]] - rationale - gateway/tests/test_router.py
-- [[forward_to_agent extracts choices0.message.content and returns a string.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent passes response.json() through unchanged for chat targets.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends the generic {content, ledger_id, ...} body for chat…]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends {model, messages} when chat_path ends…]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[health_check builds URL from target.health_path.]] - rationale - gateway/tests/test_router.py
-- [[httpx_1]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[httpx]] - document - docs/vault/05 - Dependencies/httpx.md
-- [[ingest_apirouter.py]] - code - gateway/ingest_api/router.py
-- [[json()_2]] - code - gateway/tests/test_router.py
-- [[load_config computes CORS origins from the configured port.]] - rationale - gateway/tests/test_router.py
-- [[mock_get()]] - code - gateway/tests/test_router.py
-- [[mock_get()_1]] - code - gateway/tests/test_router.py
-- [[mock_post()]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_1]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_2]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_3]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_4]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_5]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_6]] - code - gateway/tests/test_router_openai_translation.py
-- [[mock_post()_7]] - code - gateway/tests/test_router.py
-- [[mock_post()_8]] - code - gateway/tests/test_router.py
-- [[mock_post()_9]] - code - gateway/tests/test_router.py
-- [[mock_post()_10]] - code - gateway/tests/test_router.py
-- [[mock_stream()_10]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_11]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_12]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_13]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_14]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_15]] - code - gateway/tests/test_router_streaming.py
-- [[mock_stream()_16]] - code - gateway/tests/test_router_streaming.py
-- [[raise_for_status()]] - code - gateway/tests/test_router.py
-- [[raise_for_status()_1]] - code - gateway/tests/test_router.py
-- [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
-- [[router()]] - code - gateway/tests/test_router_openai_translation.py
-- [[router()_1]] - code - gateway/tests/test_router.py
-- [[router()_2]] - code - gateway/tests/test_router_streaming.py
-- [[router_config()]] - code - gateway/tests/test_router.py
+- [[_stream()_1]] - code - gateway/tests/test_forward_stream.py
+- [[_target()]] - code - gateway/tests/test_forward_stream.py
+- [[asyncio_87]] - code
+- [[asyncio_88]] - code
+- [[mock_stream()_22]] - code - gateway/tests/test_router_streaming.py
+- [[mock_stream()_23]] - code - gateway/tests/test_router_streaming.py
+- [[mock_stream()_24]] - code - gateway/tests/test_router_streaming.py
+- [[mock_stream()_25]] - code - gateway/tests/test_router_streaming.py
+- [[mock_stream()_26]] - code - gateway/tests/test_router_streaming.py
+- [[mock_stream()_27]] - code - gateway/tests/test_router_streaming.py
+- [[mock_stream()_28]] - code - gateway/tests/test_router_streaming.py
+- [[parametrize_37]] - code
+- [[process_outbound()_21]] - code - gateway/tests/test_forward_stream.py
+- [[process_outbound()_22]] - code - gateway/tests/test_forward_stream.py
 - [[test_agent_target_custom_paths()]] - code - gateway/tests/test_router.py
 - [[test_agent_target_default_paths()]] - code - gateway/tests/test_router.py
-- [[test_cors_origins_include_configured_port()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_http_error()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_offline()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_timeout()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_unexpected_error()]] - code - gateway/tests/test_router.py
-- [[test_forward_uses_chat_path()]] - code - gateway/tests/test_router.py
-- [[test_generic_target_returns_json_as_is()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_generic_target_sends_content_body()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_health_check_healthy_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_offline_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_single_target()]] - code - gateway/tests/test_router.py
-- [[test_health_check_uses_health_path()]] - code - gateway/tests/test_router.py
-- [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
-- [[test_list_targets()]] - code - gateway/tests/test_router.py
-- [[test_openai_empty_choices_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_malformed_response_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_payload_includes_model()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_target_returns_content_string()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_target_sends_messages_body()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
-- [[test_resolves_hermes_target()]] - code - gateway/tests/test_router.py
-- [[test_router.py]] - code - gateway/tests/test_router.py
-- [[test_router_openai_translation.py]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_router_streaming.py]] - code - gateway/tests/test_router_streaming.py
+- [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_redaction_applies_to_released_sentence()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_releases_sentences_in_order()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_single_sentence_flushed_alone()]] - code - gateway/tests/test_forward_stream.py
+- [[test_filtered_stream_windows_are_pairs_joined_by_sentinel()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream.py]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_503_when_no_pipeline_configured()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_drops_credential_bearing_sentence()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_emits_sentence_events_then_done()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_forward_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_ledger_failure_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_records_ledger_entry_with_full_assembled_text()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_rejects_non_openai_compat_target()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_returns_early_response_when_queued_for_approval()]] - code - gateway/tests/test_forward_stream.py
+- [[test_forward_stream_unexpected_error_still_emits_done_event()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_maps_trust_score_to_tier()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_no_trust_info_for_target_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_no_trust_manager_defaults_untrusted()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_non_owner_user_id_does_not_upgrade()]] - code - gateway/tests/test_forward_stream.py
+- [[test_resolve_trust_level_owner_user_id_upgrades_to_full()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_empty_stream_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_flushes_trailing_fragment_without_punctuation()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_single_delta_full_sentence()]] - code - gateway/tests/test_forward_stream.py
+- [[test_sentences_from_deltas_splits_on_boundaries()]] - code - gateway/tests/test_forward_stream.py
 - [[test_stream_ignores_lines_without_data_prefix()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_payload_sets_stream_true()]] - code - gateway/tests/test_router_streaming.py
 - [[test_stream_raises_forward_error_on_connect_failure()]] - code - gateway/tests/test_router_streaming.py
@@ -167,34 +118,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_test_forward_stream.py]]
-- 23 edges to [[_COMMUNITY_lifespan.py]]
-- 16 edges to [[_COMMUNITY_TestConfigValidation]]
-- 13 edges to [[_COMMUNITY_app]]
-- 13 edges to [[_COMMUNITY_ApprovalRequest]]
-- 9 edges to [[_COMMUNITY_test_security.py]]
-- 3 edges to [[_COMMUNITY_test_collaborator_greeter.py]]
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_lifespan]]
-- 2 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
-- 1 edge to [[_COMMUNITY_test_dns_canvas_coverage.py]]
-- 1 edge to [[_COMMUNITY_ApprovalMode]]
-- 1 edge to [[_COMMUNITY_server.py]]
-- 1 edge to [[_COMMUNITY_GatewayBackedProvider]]
-- 1 edge to [[_COMMUNITY_ObsidianVault]]
-- 1 edge to [[_COMMUNITY_canvas_proxy.py]]
-- 1 edge to [[_COMMUNITY_test_edge_facades.py]]
-- 1 edge to [[_COMMUNITY_test_edge_fuzz.py]]
-- 1 edge to [[_COMMUNITY_test_edge_obsidian_vault.py]]
-- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
-- 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
-- 1 edge to [[_COMMUNITY_test_soc_edge.py]]
-- 1 edge to [[_COMMUNITY_test_soc_egress_endpoints.py]]
-- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 28 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 13 edges to [[_COMMUNITY_forward.py]]
+- 10 edges to [[_COMMUNITY_asyncio_8]]
+- 9 edges to [[_COMMUNITY_test_forward_routing.py]]
+- 9 edges to [[_COMMUNITY__mock_response]]
+- 4 edges to [[_COMMUNITY_TestConfigValidation]]
+- 4 edges to [[_COMMUNITY_AsyncMock]]
+- 3 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 2 edges to [[_COMMUNITY_app]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[httpx]] - degree 28, connects to 20 communities
-- [[ForwardRequest]] - degree 42, connects to 5 communities
-- [[ingest_apirouter.py]] - degree 17, connects to 4 communities
-- [[AgentTarget]] - degree 53, connects to 3 communities
-- [[MultiAgentRouter]] - degree 33, connects to 3 communities
+- [[AgentTarget]] - degree 53, connects to 6 communities
+- [[test_forward_stream.py]] - degree 44, connects to 4 communities
+- [[ForwardError]] - degree 24, connects to 4 communities
+- [[_resolve_user_trust_level()]] - degree 12, connects to 2 communities
+- [[dot-resolve_target()]] - degree 5, connects to 2 communities

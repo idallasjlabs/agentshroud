@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "TrustLevel"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolACLEnforcer
+  - community/TrustLevel
 ---
 
 # TrustLevel
 
 ## Connections
-- [[dot-__init__()_5]] - `references` [EXTRACTED]
+- [[dot-__init__()_162]] - `references` [EXTRACTED]
 - [[dot-_force_demotion()]] - `calls` [EXTRACTED]
 - [[dot-_promotion_allowed()]] - `references` [EXTRACTED]
 - [[dot-_score_to_level()]] - `calls` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/TrustLevel

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "middleware.py"
+community: "ToolChainAnalyzer"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ToolChainAnalyzer
 ---
 
 # ToolChainAnalyzer
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_200]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_37]] - `method` [EXTRACTED]
 - [[dot-_calculate_risk_score()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_chain_patterns()]] - `method` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[dot-get_session_stats()_1]] - `method` [EXTRACTED]
 - [[dot-sanitize_tool_params()]] - `method` [EXTRACTED]
 - [[dot-score_reversibility()]] - `method` [EXTRACTED]
-- [[dot-test_custom_patterns()]] - `calls` [EXTRACTED]
+- [[dot-test_custom_patterns()_1]] - `calls` [EXTRACTED]
 - [[dot-test_disabled_analyzer()]] - `calls` [EXTRACTED]
 - [[dot-test_tool_chain_analyzer_instantiates()]] - `calls` [EXTRACTED]
 - [[Main tool chain analysis engine. Tracks sequences of tool calls and identifies…]] - `rationale_for` [EXTRACTED]
@@ -41,10 +41,10 @@ tags:
 - [[TestReversibilityScoring]] - `uses` [INFERRED]
 - [[TestShellBleedPatterns]] - `uses` [INFERRED]
 - [[TestToolChainAnalyzer]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer()]] - `uses` [INFERRED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

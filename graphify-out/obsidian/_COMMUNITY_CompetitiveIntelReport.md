@@ -38,7 +38,7 @@ members: 34
 - [[Tests for Pydantic model validation.]] - rationale - gateway/tests/test_intel_pipeline.py
 - [[_compute_hash()]] - code - gateway/security/intel_report.py
 - [[citation_verifier.py]] - code - gateway/security/citation_verifier.py
-- [[field_validator_2]] - code
+- [[field_validator_1]] - code
 - [[intel_report.py]] - code - gateway/security/intel_report.py
 - [[model_validator]] - code
 - [[test_intel_pipeline.py]] - code - gateway/tests/test_intel_pipeline.py
@@ -57,8 +57,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_dot-verify_entry]]
 - 2 edges to [[_COMMUNITY_TestIntelReportHashIntegrity]]
 - 2 edges to [[_COMMUNITY_test_intel_endpoint.py]]
-- 2 edges to [[_COMMUNITY_EgressFilter]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 2 edges to [[_COMMUNITY_telegram_proxy.py]]
 - 1 edge to [[_COMMUNITY_make_httpx_fetcher]]
 
 ## Top bridge nodes

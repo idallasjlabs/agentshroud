@@ -12,7 +12,7 @@ tags:
 # ThresholdConfig
 
 ## Connections
-- [[dot-__init__()_51]] - `calls` [EXTRACTED]
+- [[dot-__init__()_15]] - `calls` [EXTRACTED]
 - [[Configuration for alert thresholds.]] - `rationale_for` [EXTRACTED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
 

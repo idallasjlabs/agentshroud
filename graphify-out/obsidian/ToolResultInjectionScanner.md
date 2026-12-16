@@ -12,8 +12,8 @@ tags:
 # ToolResultInjectionScanner
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_189]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_199]] - `method` [EXTRACTED]
 - [[dot-_detect_encoded_injection()]] - `method` [EXTRACTED]
 - [[dot-_detect_unicode_obfuscation()]] - `method` [EXTRACTED]
 - [[dot-scan_tool_result()_3]] - `method` [EXTRACTED]
@@ -21,12 +21,12 @@ tags:
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[Scanner for detecting prompt injection in tool results.]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultInjectionScanner]] - `uses` [INFERRED]
-- [[_make_pipeline()]] - `calls` [EXTRACTED]
+- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[scanner()]] - `uses` [INFERRED]
 - [[test_tool_injection_encoded_check_uses_full_ruleset()]] - `calls` [EXTRACTED]
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - `calls` [EXTRACTED]

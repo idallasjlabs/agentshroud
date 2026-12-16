@@ -43,17 +43,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_KillSwitchConfig]]
-- 13 edges to [[_COMMUNITY_Any_1]]
+- 13 edges to [[_COMMUNITY_Any_2]]
 - 8 edges to [[_COMMUNITY_dot-verify_killswitch]]
 - 2 edges to [[_COMMUNITY_TestKillSwitchVerification]]
 - 2 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[KillSwitchMonitor]] - degree 62, connects to 9 communities
+- [[KillSwitchMonitor]] - degree 62, connects to 8 communities
 - [[_fake_stats()]] - degree 10, connects to 1 community
 - [[TestAnomalyDetection_1]] - degree 8, connects to 1 community
 - [[TestVerifyKillswitch]] - degree 6, connects to 1 community

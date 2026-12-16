@@ -51,13 +51,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_AgentShroud v0.7.0 - Blue Team Security Audit Report]]
+- 10 edges to [[_COMMUNITY_AgentShroud v0.7.0 - Blue Team Security Audit Report]]
 - 2 edges to [[_COMMUNITY_Approval Queue (human-in-the-loop)]]
 - 1 edge to [[_COMMUNITY_README]]
+- 1 edge to [[_COMMUNITY_9. Final Assessment]]
 - 1 edge to [[_COMMUNITY_docsREADME]]
 
 ## Top bridge nodes
+- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - degree 18, connects to 2 communities
 - [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - degree 5, connects to 2 communities
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - degree 18, connects to 1 community
 - [[AgentShroud White Paper v1.1 (Feb 2026)]] - degree 12, connects to 1 community
 - [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - degree 11, connects to 1 community

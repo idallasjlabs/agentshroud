@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "code"
-community: "TestXMLLeakFilter"
+community: "run"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestXMLLeakFilter
+  - community/run
 ---
 
 # TestXMLLeakFilter
@@ -21,4 +21,4 @@ tags:
 - [[XMLLeakFilter]] - `uses` [INFERRED]
 - [[test_xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestXMLLeakFilter
+#graphify/code #graphify/EXTRACTED #community/run

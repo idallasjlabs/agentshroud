@@ -8,7 +8,7 @@ members: 64
 **Members:** 64 nodes
 
 ## Members
-- [[dot-__init__()_201]] - code - gateway/proxy/dns_blocklist.py
+- [[dot-__init__()_212]] - code - gateway/proxy/dns_blocklist.py
 - [[dot-_periodic_update_loop()]] - code - gateway/proxy/dns_blocklist.py
 - [[dot-download_blocklist()]] - code - gateway/proxy/dns_blocklist.py
 - [[dot-is_blocked()_2]] - code - gateway/proxy/dns_blocklist.py
@@ -54,7 +54,7 @@ members: 64
 - [[Lifecycle start_periodic_updates()stop() task management.]] - rationale - gateway/tests/test_dns_blocklist.py
 - [[Parse a single line from a hosts-format or domain-only blocklist. Supports -…]] - rationale - gateway/proxy/dns_blocklist.py
 - [[Parse blocklist text and add domains. Returns count of new domains.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Path_63]] - code
+- [[Path_66]] - code
 - [[Return blocklist statistics.]] - rationale - gateway/proxy/dns_blocklist.py
 - [[Start background task for periodic blocklist updates.]] - rationale - gateway/proxy/dns_blocklist.py
 - [[Stop periodic updates.]] - rationale - gateway/proxy/dns_blocklist.py
@@ -66,7 +66,7 @@ members: 64
 - [[TestLoadFromText]] - code - gateway/tests/test_dns_blocklist.py
 - [[TestStats]] - code - gateway/tests/test_dns_blocklist.py
 - [[Tests for the in-process DNS blocklist (replaced Pi-hole integration).]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[asyncio_79]] - code
+- [[asyncio_81]] - code
 - [[is_blocked() — exact match, parent-domain wildcard, allowlist, denylist, case.]] - rationale - gateway/tests/test_dns_blocklist.py
 - [[load_from_text() — multi-line parsing, dedup, allowlist skip.]] - rationale - gateway/tests/test_dns_blocklist.py
 - [[stats() returns the expected keys.]] - rationale - gateway/tests/test_dns_blocklist.py
@@ -84,11 +84,10 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
 - 4 edges to [[_COMMUNITY_AsyncMock]]
 - 3 edges to [[_COMMUNITY_TestParseHostsLine]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[DNSBlocklist]] - degree 42, connects to 4 communities
+- [[DNSBlocklist]] - degree 42, connects to 3 communities
 - [[test_dns_blocklist.py]] - degree 9, connects to 2 communities
 - [[TestBlocklistDownload]] - degree 5, connects to 1 community
 - [[TestBlocklistWildcardsAndAllowlist]] - degree 5, connects to 1 community

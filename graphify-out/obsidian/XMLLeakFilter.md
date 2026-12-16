@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "middleware.py"
+community: "run"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/run
 ---
 
 # XMLLeakFilter
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_218]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_10]] - `method` [EXTRACTED]
 - [[dot-filter_function_calls_only()]] - `method` [EXTRACTED]
-- [[dot-filter_response()_2]] - `method` [EXTRACTED]
+- [[dot-filter_response()]] - `method` [EXTRACTED]
 - [[dot-scan_command_injection()]] - `method` [EXTRACTED]
 - [[dot-setup_method()_4]] - `calls` [EXTRACTED]
 - [[dot-xml_filter()]] - `calls` [EXTRACTED]
@@ -26,9 +26,9 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
 - [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/run

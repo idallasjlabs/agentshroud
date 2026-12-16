@@ -8,10 +8,10 @@ members: 79
 **Members:** 79 nodes
 
 ## Members
-- [[dot-__init__()_141]] - code - gateway/proxy/a2a_proxy.py
-- [[dot-__init__()_142]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_143]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_144]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_150]] - code - gateway/proxy/a2a_proxy.py
+- [[dot-__init__()_151]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_152]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_153]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-_audit()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-_record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
@@ -48,10 +48,10 @@ members: 79
 - [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_jsonrpc()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
-- [[asyncio_55]] - code
-- [[fixture_93]] - code
+- [[asyncio_56]] - code
+- [[fixture_97]] - code
 - [[forwarder()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[proxy()]] - code - gateway/tests/test_a2a_proxy.py
+- [[proxy()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_agent_card_discovery_is_never_policy_gated()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_agent_card_discovery_is_still_audited()]] - code - gateway/tests/test_a2a_proxy.py
@@ -96,15 +96,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_A2APolicyConfig]]
+- 23 edges to [[_COMMUNITY_A2APolicyConfig]]
 - 14 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 7 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
 - 3 edges to [[_COMMUNITY_DifferentialPIIDetector]]
 - 3 edges to [[_COMMUNITY_test_differential_pii_detector.py]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
 - 1 edge to [[_COMMUNITY_test_module_stats.py]]
 
 ## Top bridge nodes
-- [[test_a2a_proxy.py]] - degree 51, connects to 5 communities
+- [[test_a2a_proxy.py]] - degree 51, connects to 4 communities
 - [[A2AProxy]] - degree 58, connects to 3 communities
 - [[dot-parse_jsonrpc_request()]] - degree 14, connects to 2 communities
 - [[_base_policy_engine()]] - degree 10, connects to 2 communities
