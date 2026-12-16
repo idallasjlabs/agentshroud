@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Quickstart"
+community: "README.md"
 location: "L370"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quickstart
+  - community/READMEmd
 ---
 
 # `asb` reference
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Quickstart]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quickstart
+#graphify/document #graphify/EXTRACTED #community/READMEmd

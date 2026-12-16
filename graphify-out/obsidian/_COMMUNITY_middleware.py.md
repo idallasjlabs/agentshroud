@@ -1,159 +1,274 @@
 ---
 type: community
-members: 146
+members: 261
 ---
 
 # middleware.py
 
-**Members:** 146 nodes
+**Members:** 261 nodes
 
 ## Members
-- [[dot-__init__()_141]] - code - gateway/security/memory_integrity.py
-- [[dot-__init__()_142]] - code - gateway/security/memory_lifecycle.py
-- [[dot-__post_init__()_4]] - code - gateway/security/memory_lifecycle.py
-- [[dot-__post_init__()_5]] - code - gateway/security/memory_lifecycle.py
-- [[dot-_cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-_cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-_compute_file_hash()]] - code - gateway/security/memory_integrity.py
-- [[dot-_detect_modification_source()]] - code - gateway/security/memory_integrity.py
-- [[dot-_is_in_write_window()]] - code - gateway/security/memory_integrity.py
-- [[dot-_load_integrity_database()]] - code - gateway/security/memory_integrity.py
-- [[dot-_load_write_windows()]] - code - gateway/security/memory_integrity.py
-- [[dot-_save_integrity_database()]] - code - gateway/security/memory_integrity.py
-- [[dot-_save_write_windows()]] - code - gateway/security/memory_integrity.py
-- [[dot-archive_file()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-enforce_daily_notes_retention()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-enforce_memory_md_size_limit()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-from_dict()_6]] - code - gateway/security/memory_integrity.py
-- [[dot-from_env()_2]] - code - gateway/security/memory_config.py
-- [[dot-get_integrity_status()]] - code - gateway/security/memory_integrity.py
-- [[dot-get_lifecycle_status()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-get_recent_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-get_recent_alerts()]] - code - gateway/security/memory_integrity.py
-- [[dot-get_recent_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-register_expected_write()]] - code - gateway/security/memory_integrity.py
-- [[dot-run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-sanitize_content()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-scan_all_monitored_files()]] - code - gateway/security/memory_integrity.py
-- [[dot-scan_content_for_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[dot-scan_file()_1]] - code - gateway/security/memory_integrity.py
-- [[dot-setup_method()_18]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-setup_method()_19]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-setup_method()_20]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-teardown_method()_2]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-teardown_method()_3]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-teardown_method()_4]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_config_from_env()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_content_sanitization()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_daily_notes_retention()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_default_config()_7]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_expected_write_window()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_file_monitoring_new_file()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_hash_computation()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_integrated_memory_protection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_integrity_database_persistence()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_lifecycle_maintenance()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_memory_md_size_limit()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_memory_write_validation()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_pii_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_prompt_injection_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_status_reporting()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_tampering_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-test_threat_cleanup()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[dot-to_dict()_8]] - code - gateway/security/memory_integrity.py
-- [[dot-validate_memory_write()]] - code - gateway/security/memory_lifecycle.py
-- [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Any_48]] - code
-- [[Any_49]] - code
-- [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Attempt to detect the source of a file modification. Detection strategy (in…]] - rationale - gateway/security/memory_integrity.py
-- [[Check if a file is currently in a write grace window.]] - rationale - gateway/security/memory_integrity.py
-- [[Clean up integration test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Clean up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Combined memory security configuration.]] - rationale - gateway/security/memory_config.py
-- [[Compute SHA-256 hash of a file.]] - rationale - gateway/security/memory_integrity.py
-- [[Configuration for memory file integrity monitoring.]] - rationale - gateway/security/memory_config.py
-- [[Configuration for memory lifecycle management.]] - rationale - gateway/security/memory_config.py
-- [[ContentThreat]] - code - gateway/security/memory_lifecycle.py
-- [[ContentThreatType]] - code - gateway/security/memory_lifecycle.py
-- [[Convert to dictionary for JSON serialization.]] - rationale - gateway/security/memory_integrity.py
-- [[Create configuration from environment variables.]] - rationale - gateway/security/memory_config.py
-- [[Create from dictionary for JSON deserialization.]] - rationale - gateway/security/memory_integrity.py
-- [[Detected threat in memory file content.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enum_24]] - code
-- [[Enum_25]] - code
-- [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py
-- [[Get alerts from the last N hours.]] - rationale - gateway/security/memory_integrity.py
-- [[Get current integrity monitoring status.]] - rationale - gateway/security/memory_integrity.py
-- [[Get current lifecycle management status.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get retention actions taken in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get threats detected in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Load active write windows from disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Manages memory file lifecycle and content security.]] - rationale - gateway/security/memory_lifecycle.py
-- [[MemoryIntegrityConfig]] - code - gateway/security/memory_config.py
-- [[MemoryIntegrityMonitor]] - code - gateway/security/memory_integrity.py
-- [[MemoryLifecycleConfig]] - code - gateway/security/memory_config.py
-- [[MemoryLifecycleManager]] - code - gateway/security/memory_lifecycle.py
-- [[MemorySecurityConfig]] - code - gateway/security/memory_config.py
+- [[dot-__init__()_13]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-__init__()_14]] - code - gateway/security/session_manager.py
+- [[dot-_can_create_directory()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_extract_message()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_extract_user_id()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_extract_username()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_load_sessions()]] - code - gateway/security/session_manager.py
+- [[dot-_prepare_session_payload()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_replace_message()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-_save_sessions()]] - code - gateway/security/session_manager.py
+- [[dot-_session_key()]] - code - gateway/security/session_manager.py
+- [[dot-_validate_bot_id()]] - code - gateway/security/session_manager.py
+- [[dot-_validate_user_id()]] - code - gateway/security/session_manager.py
+- [[dot-add_conversation_message()]] - code - gateway/security/session_manager.py
+- [[dot-can_user_access_session()]] - code - gateway/security/session_manager.py
+- [[dot-from_dict()]] - code - gateway/security/session_manager.py
+- [[dot-get_or_create_group_session()]] - code - gateway/security/session_manager.py
+- [[dot-get_or_create_session()]] - code - gateway/security/session_manager.py
+- [[dot-get_session_context()]] - code - gateway/security/session_manager.py
+- [[dot-get_session_prompt_addition()]] - code - gateway/security/session_manager.py
+- [[dot-get_stats()_2]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-get_user_workspace_path()]] - code - gateway/security/session_manager.py
+- [[dot-list_sessions_for_user()]] - code - gateway/security/session_manager.py
+- [[dot-middleware_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-mock_forwarder()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-mock_pipeline()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-process_webhook()]] - code - gateway/proxy/webhook_receiver.py
+- [[dot-reanchor_system_prompt()]] - code - gateway/security/session_manager.py
+- [[dot-session_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-session_manager()_1]] - code - gateway/tests/test_session_isolation.py
+- [[dot-temp_workspace()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-temp_workspace()_1]] - code - gateway/tests/test_session_isolation.py
+- [[dot-temp_workspace()_2]] - code - gateway/tests/test_session_isolation.py
+- [[dot-temp_workspace()_3]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_add_message()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_atomic_save_never_leaves_partial_registry_on_crash()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_complete_user_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_concurrent_saves_do_not_lose_entries()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_conversation_histories_are_bot_scoped()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_conversation_history_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_conversation_history_limit()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_default_bot_id_is_openclaw()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_default_trust_level_is_untrusted()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_different_bots_get_different_memory_files()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_different_bots_get_different_workspace_dirs()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_empty_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_extract_user_id_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_user_id_slack_missing_event()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_user_id_telegram_unchanged()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_username_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_extract_username_slack_fallback_to_user_id()]] - code - gateway/tests/test_slack_proxy.py
+- [[dot-test_get_or_create_returns_same_session()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_get_session_context_contains_user_id()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_group_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_hermes_dashboard_forwarder_bind_address_is_documented()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_hermes_dashboard_stays_loopback_and_gateway_uses_the_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_invalid_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_lazy_migration_copies_legacy_memory()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_legacy_session_promoted_on_load()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_load_tolerates_corrupt_registry()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_load_tolerates_empty_registry()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_long_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_long_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_memory_file_created()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_memory_file_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_middleware_cross_session_blocking()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_middleware_file_path_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_middleware_normalizes_invisible_unicode()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_middleware_own_workspace_allowed()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_middleware_owner_bypass()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_middleware_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_middleware_user_identification()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_multi_turn_block_reason_hides_score()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_no_temp_files_left_behind()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_non_owner_cannot_view_other_sessions()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_non_owner_empty_when_no_session()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_owner_access_control()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_owner_admin_access()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_owner_can_access_any_session()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_owner_can_view_all_sessions()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_path_traversal_rejected()_1]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_prompt_addition_mentions_isolation()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_run_standalone_sets_matching_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_same_bot_same_user_returns_same_session()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_save_uses_atomic_replace()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_session_bot_id_stored_correctly()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_session_context_generation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_session_context_includes_bot_id()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_session_creation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_session_isolation_directories()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_session_listing_authorization()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_session_persistence()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_session_prompt_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_session_registry_uses_compound_key()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_session_to_dict_and_back()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_sessions_are_isolated()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_special_chars_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_trust_level_per_user()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_update_trust_level()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_user_can_access_own_session()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_user_cannot_access_other_session()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_user_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_webhook_conversation_logging()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_webhook_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_webhook_user_id_extraction()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-test_workspace_directory_created()]] - code - gateway/tests/test_session_manager.py
+- [[dot-test_workspace_paths_under_bot_namespace()]] - code - gateway/tests/test_session_manager.py
+- [[dot-to_dict()_1]] - code - gateway/security/session_manager.py
+- [[dot-update_user_trust_level()]] - code - gateway/security/session_manager.py
+- [[A corruptpartial registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
+- [[A single message in a conversation.]] - rationale - gateway/security/session_manager.py
+- [[A successful save leaves only the final registry file, no .tmp.]] - rationale - gateway/tests/test_session_manager.py
+- [[Add a message to the user's conversation history for a specific bot.]] - rationale - gateway/security/session_manager.py
+- [[An empty registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
+- [[Any_4]] - code
+- [[Any_5]] - code
+- [[Atomically persist current sessions to the metadata file. Writes are serialized…]] - rationale - gateway/security/session_manager.py
+- [[BT-M1 The Hermes TCP dashboard forwarder (port 9119) binds on 0.0.0.0. This is…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-M1 Verify the forwarder bind address — currently 0.0.0.0 (accepted risk).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Blocked multi-turn sessions should not disclose scoring details.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Check if a user can access another user's session.]] - rationale - gateway/security/session_manager.py
+- [[Check if we can create the given directory path.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Concurrent add_conversation_message calls (each of which saves) must not drop…]] - rationale - gateway/tests/test_session_manager.py
+- [[ConversationMessage]] - code - gateway/security/session_manager.py
+- [[Convert session to dictionary for serialization.]] - rationale - gateway/security/session_manager.py
+- [[Create a UserSessionManager with a temp base workspace and an owner.]] - rationale - gateway/tests/test_session_manager.py
+- [[Create a mock forwarder.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a mock security pipeline.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a session manager with temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a session manager.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create session from dictionary.]] - rationale - gateway/security/session_manager.py
+- [[End-to-end integration tests for session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Existing plain user_id keys (no separator) are promoted to useropenclaw.]] - rationale - gateway/tests/test_session_manager.py
+- [[Extract display name from webhook payload.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Extract message text from webhook payload (Telegram format).]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Extract user ID from webhook payload based on source platform.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Get existing session or create a new one for the (user_id, bot_id) pair. Each…]] - rationale - gateway/security/session_manager.py
+- [[Get or create a shared workspace + MEMORY.md for a group.]] - rationale - gateway/security/session_manager.py
+- [[Get session context for injection into agent request.]] - rationale - gateway/security/session_manager.py
+- [[Get session-specific prompt addition for the agent.]] - rationale - gateway/security/session_manager.py
+- [[Get the workspace path for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
+- [[Group Shared Memory Manager (v0.9.0 Tranche 1) Provides a high-level API for…]] - rationale - gateway/security/shared_memory.py
+- [[GroupSession]] - code - gateway/security/session_manager.py
+- [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor hermes-…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[History should be capped at 1000 messages.]] - rationale - gateway/tests/test_session_manager.py
+- [[If legacy users{uid}MEMORY.md exists, first openclaw session copies it.]] - rationale - gateway/tests/test_session_manager.py
+- [[If the underlying session store raises, the authorized write reports failure…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[If the write to the temp file fails mid-flight, the existing registry on disk…]] - rationale - gateway/tests/test_session_manager.py
+- [[Initialize session manager. Args base_workspace Base directory for user…]] - rationale - gateway/security/session_manager.py
+- [[Input normalization should strip zero-width obfuscation before guards run.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Isolated temporary workspace for session manager.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[List session keys that the requesting user is allowed to see. Returns the full…]] - rationale - gateway/security/session_manager.py
+- [[Load existing sessions from metadata file. Handles both the new…]] - rationale - gateway/security/session_manager.py
+- [[Manages per-user, per-bot session isolation. Sessions are keyed by (user_id,…]] - rationale - gateway/security/session_manager.py
 - [[Middleware Manager - P1 Security Hardening Orchestrates security modules for…]] - rationale - gateway/ingest_api/middleware.py
-- [[ModificationSource]] - code - gateway/security/memory_integrity.py
-- [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
-- [[Path_44]] - code
-- [[Path_45]] - code
-- [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
-- [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
-- [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
-- [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Sanitize content by removingredacting threats.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan a single file for integrity changes.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan all configured monitored files and directories.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan memory file content for security threats.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Set up integration test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Set up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Set up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Source of a file modification.]] - rationale - gateway/security/memory_integrity.py
-- [[Test MEMORY.md size limit enforcement.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test Memory Lifecycle and Integrity]] - code - gateway/tests/test_memory_lifecycle.py
-- [[Test PII detection in memory content.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test cleanup of old threat records.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test complete lifecycle maintenance run.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test complete memory protection workflow.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test configuration from environment variables.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test content sanitization removes threats.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test default configuration values._4]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test detection of unauthorized modifications.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test file hash computation.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test integration of memory security components.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test integrity database saves and loads correctly.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory integrity configuration.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory integrity monitoring.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory lifecycle management.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test monitoring a new file.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test prompt injection detection.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test retention policy for daily notes.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test status reporting from both components.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test validation before writing to memory files.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test write grace window prevents false alerts.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryIntegrityConfig]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryIntegrityMonitor]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryLifecycleManager]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemorySecurityIntegration]] - code - gateway/tests/test_memory_lifecycle.py
-- [[Tests for memory lifecycle and integrity management.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Types of content threats detected in memory files.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Validate content before writing to memory file.]] - rationale - gateway/security/memory_lifecycle.py
-- [[memory_config.py]] - code - gateway/security/memory_config.py
-- [[memory_integrity.py]] - code - gateway/security/memory_integrity.py
-- [[memory_lifecycle.py]] - code - gateway/security/memory_lifecycle.py
+- [[Path]] - code
+- [[Path_1]] - code
+- [[Prepare payload with session context injection.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Process an incoming webhook through the security pipeline.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Receives webhooks and routes them through the security pipeline. In production,…]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Registry writes must be atomic (os.replace) and serialized (lock). The session…]] - rationale - gateway/tests/test_session_manager.py
+- [[Replace message text in payload with sanitized version.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Represents a shared workspace + memory for a group.]] - rationale - gateway/security/session_manager.py
+- [[Represents an isolated session for a user within a specific bot workspace. Each…]] - rationale - gateway/security/session_manager.py
+- [[Return the cache key string for a (user_id, bot_id) pair.]] - rationale - gateway/security/session_manager.py
+- [[Return the system prompt with a re-anchoring preamble prepended. Called after a…]] - rationale - gateway/security/session_manager.py
+- [[Session Manager - Per-User Session Isolation Implements per-user session…]] - rationale - gateway/security/session_manager.py
+- [[TDD — WS-E finding RT-5 (HIGH) shared-memory write access control. Before this…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[TDD — Workstream A (v1.2.0) Group memory namespace isolation. Tests that -…]] - rationale - gateway/tests/test_group_isolation.py
+- [[Test Session Isolation - Comprehensive tests for per-user session isolation.…]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test WebhookReceiver integration with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test complete isolation between two users.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test middleware enforcement of session boundaries.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that conversation histories are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that conversations are logged per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that each user gets isolated directories.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that memory files are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware blocks access to sensitive system files.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware blocks cross-session access attempts.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware injects session context.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware requires user identification.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owner can access all sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owner can perform cross-session actions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owneradmin can access all user sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session context is injected into forwarded requests.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session context is properly generated.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session listing respects authorization.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session prompts include isolation instructions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that sessions persist across manager restarts.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that trust levels are tracked per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that user IDs are properly extracted from webhook payloads.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that user sessions are created properly.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that users can access their own workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test the UserSessionManager for per-user isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[TestAccessControl]] - code - gateway/tests/test_session_manager.py
+- [[TestAtomicRegistryWrites]] - code - gateway/tests/test_session_manager.py
+- [[TestConversationHistory]] - code - gateway/tests/test_session_manager.py
+- [[TestHermesDashboardBridgeReachability]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesDashboardForwarderBinding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestInputValidation]] - code - gateway/tests/test_session_manager.py
+- [[TestMiddlewareSessionEnforcement]] - code - gateway/tests/test_session_isolation.py
+- [[TestMultiBotIsolation]] - code - gateway/tests/test_session_manager.py
+- [[TestSerialization]] - code - gateway/tests/test_session_manager.py
+- [[TestSessionContext]] - code - gateway/tests/test_session_manager.py
+- [[TestSessionIsolation]] - code - gateway/tests/test_session_manager.py
+- [[TestSessionIsolationEndToEnd]] - code - gateway/tests/test_session_isolation.py
+- [[TestTrustLevel]] - code - gateway/tests/test_session_manager.py
+- [[TestUserSessionManager]] - code - gateway/tests/test_session_isolation.py
+- [[TestWebhookReceiverIntegration]] - code - gateway/tests/test_session_isolation.py
+- [[TestWebhookReceiverSlackExtraction]] - code - gateway/tests/test_slack_proxy.py
+- [[TestWriteFailurePath]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[Tests for gatewaysecuritysession_manager.py — session isolation and security.]] - rationale - gateway/tests/test_session_manager.py
+- [[Update the trust level for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
+- [[UserSession]] - code - gateway/security/session_manager.py
+- [[UserSessionManager]] - code - gateway/security/session_manager.py
+- [[Validate and sanitize bot_id to prevent path traversal. Allows alphanumeric…]] - rationale - gateway/security/session_manager.py
+- [[Validate and sanitize user_id to prevent path traversal. Only allows…]] - rationale - gateway/security/session_manager.py
+- [[Verify that different bots get independent workspaces per user.]] - rationale - gateway/tests/test_session_manager.py
+- [[WebhookReceiver]] - code - gateway/proxy/webhook_receiver.py
+- [[_boom()_1]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[_boom()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[_save_sessions must go through os.replace(tmp, final), never a partial in-place…]] - rationale - gateway/tests/test_session_manager.py
+- [[asyncio_7]] - code
+- [[boom()]] - code - gateway/tests/test_session_manager.py
+- [[fixture_11]] - code
+- [[fixture_12]] - code
+- [[fixture_13]] - code
+- [[fixture_14]] - code
+- [[fixture_15]] - code
+- [[mgr()]] - code - gateway/tests/test_session_manager.py
 - [[middleware.py]] - code - gateway/ingest_api/middleware.py
-- [[test_memory_lifecycle.py]] - code - gateway/tests/test_memory_lifecycle.py
+- [[openclaw and hermes sessions for the same user must not share a directory.]] - rationale - gateway/tests/test_session_manager.py
+- [[rbac()]] - code - gateway/tests/test_group_isolation.py
+- [[rbac()_1]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[run-standalone.sh is the actual deploy path for Hermes (docker run, not compose…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()]] - code - gateway/tests/test_group_isolation.py
+- [[session_manager()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[session_manager.py]] - code - gateway/security/session_manager.py
+- [[shared_memory()]] - code - gateway/tests/test_group_isolation.py
+- [[shared_memory()_1]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[shared_memory.py]] - code - gateway/security/shared_memory.py
+- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[spy_replace()]] - code - gateway/tests/test_session_manager.py
+- [[teams()]] - code - gateway/tests/test_group_isolation.py
+- [[test_group_isolation.py]] - code - gateway/tests/test_group_isolation.py
+- [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[test_session_isolation.py]] - code - gateway/tests/test_session_isolation.py
+- [[test_session_manager.py]] - code - gateway/tests/test_session_manager.py
+- [[test_shared_memory_write_acl.py]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[tmp_workspace()]] - code - gateway/tests/test_group_isolation.py
+- [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[trust_manager()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[webhook_receiver.py]] - code - gateway/proxy/webhook_receiver.py
+- [[worker()]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -163,64 +278,89 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 18 edges to [[_COMMUNITY_RBACConfig]]
+- 12 edges to [[_COMMUNITY_SharedMemoryManager]]
 - 10 edges to [[_COMMUNITY_lifespan.py]]
-- 8 edges to [[_COMMUNITY_MiddlewareManager]]
-- 4 edges to [[_COMMUNITY_lifespan]]
-- 4 edges to [[_COMMUNITY_RBACConfig]]
-- 3 edges to [[_COMMUNITY_UserSessionManager]]
-- 3 edges to [[_COMMUNITY_EgressEvent]]
-- 3 edges to [[_COMMUNITY_FileSandbox]]
-- 3 edges to [[_COMMUNITY_PathIsolationManager]]
-- 3 edges to [[_COMMUNITY_run]]
+- 10 edges to [[_COMMUNITY_MiddlewareManager]]
+- 7 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 6 edges to [[_COMMUNITY_TeamsConfig]]
+- 4 edges to [[_COMMUNITY_AsyncMock]]
+- 4 edges to [[_COMMUNITY_dot-__init__]]
+- 4 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
+- 4 edges to [[_COMMUNITY_GroupWorkspaceManager]]
+- 4 edges to [[_COMMUNITY_test_middleware_coverage.py]]
+- 4 edges to [[_COMMUNITY_AgentRegistry]]
+- 4 edges to [[_COMMUNITY_ApprovalRequest]]
+- 3 edges to [[_COMMUNITY_forward.py]]
 - 3 edges to [[_COMMUNITY_web_proxy.py]]
+- 3 edges to [[_COMMUNITY_FileSandbox]]
+- 3 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
 - 3 edges to [[_COMMUNITY_SubagentMonitor]]
-- 3 edges to [[_COMMUNITY_test_security_audit.py]]
-- 2 edges to [[_COMMUNITY_OAuthSecurityValidator]]
+- 3 edges to [[_COMMUNITY_socrouter.py]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
+- 2 edges to [[_COMMUNITY_AlertDispatcher]]
 - 2 edges to [[_COMMUNITY_GitGuard]]
-- 2 edges to [[_COMMUNITY_ContextGuard]]
+- 2 edges to [[_COMMUNITY_ContainerConfig]]
+- 2 edges to [[_COMMUNITY_ResourceGuard]]
 - 2 edges to [[_COMMUNITY_TokenValidator]]
 - 2 edges to [[_COMMUNITY_BrowserSecurityGuard]]
-- 2 edges to [[_COMMUNITY_AgentRegistry]]
 - 2 edges to [[_COMMUNITY_ServerConfig]]
 - 2 edges to [[_COMMUNITY_SessionManager]]
-- 2 edges to [[_COMMUNITY_NetworkValidator]]
 - 2 edges to [[_COMMUNITY_MetadataGuard]]
-- 2 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
 - 2 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
 - 2 edges to [[_COMMUNITY_LogSanitizer]]
-- 2 edges to [[_COMMUNITY_socrouter.py]]
+- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_ApprovalHardeningConfig]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryWriteACL]]
+- 1 edge to [[_COMMUNITY_test_collaborator_tracker.py]]
+- 1 edge to [[_COMMUNITY_test_webhook_receiver_passes_agent_id_as_bot_id]]
+- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryNamespaceIsolation]]
+- 1 edge to [[_COMMUNITY_TestHermesEgressAllowlist]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryInvisibleFromDM]]
+- 1 edge to [[_COMMUNITY_TestBotIdIsolationInSharedMemory]]
+- 1 edge to [[_COMMUNITY_TestUserMemoryWriteACL]]
+- 1 edge to [[_COMMUNITY_TestCrossBotTrustPivot]]
+- 1 edge to [[_COMMUNITY_TestSystemPromptReanchoring]]
+- 1 edge to [[_COMMUNITY_TestHermesTrustSeeding]]
+- 1 edge to [[_COMMUNITY_PathIsolationManager]]
+- 1 edge to [[_COMMUNITY_TestSessionPathSeparation]]
 - 1 edge to [[_COMMUNITY_OutputCanary]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_MultiTurnTracker]]
+- 1 edge to [[_COMMUNITY_NetworkValidator]]
 - 1 edge to [[_COMMUNITY_ApprovalHardening]]
 - 1 edge to [[_COMMUNITY_KeyRotationManager]]
 - 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_MiddlewareResult]]
 - 1 edge to [[_COMMUNITY_ToolChainAnalyzer]]
-- 1 edge to [[_COMMUNITY_MultiTurnTracker]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_MemoryLifecycleManager]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_EnvironmentGuard]]
 - 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_CredentialInjector]]
-- 1 edge to [[_COMMUNITY_normalize_input]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_test_approval_hardening.py]]
-- 1 edge to [[_COMMUNITY_multi_turn_tracker.py]]
+- 1 edge to [[_COMMUNITY_context_guard.py]]
 - 1 edge to [[_COMMUNITY_CredentialInjectorConfig]]
-- 1 edge to [[_COMMUNITY_test_alert_dispatcher_retry.py]]
-- 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_KillSwitchConfig]]
-- 1 edge to [[_COMMUNITY_output_canary.py]]
-- 1 edge to [[_COMMUNITY_KeyRotationConfig]]
-- 1 edge to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
 - 1 edge to [[_COMMUNITY_check_command]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_test_resource_guard_limits.py]]
+- 1 edge to [[_COMMUNITY_KeyRotationConfig]]
+- 1 edge to [[_COMMUNITY_KillSwitchConfig]]
+- 1 edge to [[_COMMUNITY_MemoryLifecycleConfig]]
+- 1 edge to [[_COMMUNITY_multi_turn_tracker.py]]
+- 1 edge to [[_COMMUNITY_NetworkSecurityFinding]]
+- 1 edge to [[_COMMUNITY_TestOutputCanary]]
+- 1 edge to [[_COMMUNITY_PathRewriteResult]]
 - 1 edge to [[_COMMUNITY_tool_chain_analyzer.py]]
-- 1 edge to [[_COMMUNITY_test_middleware_coverage.py]]
+- 1 edge to [[_COMMUNITY_tool_result_injection.py]]
+- 1 edge to [[_COMMUNITY_fastapi]]
 - 1 edge to [[_COMMUNITY_test_privilege_separation.py]]
 
 ## Top bridge nodes
-- [[middleware.py]] - degree 98, connects to 53 communities
-- [[MemoryIntegrityMonitor]] - degree 29, connects to 3 communities
-- [[MemoryLifecycleManager]] - degree 28, connects to 3 communities
-- [[MemoryIntegrityConfig]] - degree 12, connects to 2 communities
-- [[MemoryLifecycleConfig]] - degree 10, connects to 2 communities
+- [[middleware.py]] - degree 98, connects to 57 communities
+- [[test_security_regressions_v1_2.py]] - degree 19, connects to 9 communities
+- [[UserSessionManager]] - degree 64, connects to 8 communities
+- [[test_group_isolation.py]] - degree 20, connects to 7 communities
+- [[WebhookReceiver]] - degree 30, connects to 6 communities

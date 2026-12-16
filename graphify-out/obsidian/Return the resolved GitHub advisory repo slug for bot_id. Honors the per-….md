@@ -2,7 +2,7 @@
 source_file: "gateway/security/agent_cve_registry.py"
 type: "rationale"
 community: "sync-cve-registry.py"
-location: "L18863"
+location: "L19295"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

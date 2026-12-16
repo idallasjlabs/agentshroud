@@ -1,12 +1,12 @@
 ---
 source_file: "docs/user-guide.md"
 type: "document"
-community: "FAQ"
+community: "AgentShroud User Guide"
 location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FAQ
+  - community/AgentShroud_User_Guide
 ---
 
 # Q: Can I request the AI to do something on the server?
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FAQ_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FAQ
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

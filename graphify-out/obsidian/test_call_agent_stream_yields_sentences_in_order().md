@@ -16,8 +16,8 @@ tags:
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
 - [[_sse_body()]] - `calls` [EXTRACTED]
 - [[asyncio_48]] - `references` [EXTRACTED]
-- [[mock_stream()_8]] - `contains` [EXTRACTED]
-- [[mock_stream()_9]] - `indirect_call` [INFERRED]
+- [[mock_stream()_7]] - `contains` [EXTRACTED]
+- [[mock_stream()_12]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

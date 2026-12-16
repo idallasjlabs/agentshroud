@@ -33,7 +33,7 @@ members: 32
 - [[Step 3 Verify Authentication_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Step 4 Restart Claude Code_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Troubleshooting_26]] - document - .github/agents/i-mcpm-auth-reset.agent.md
-- [[Usage_98]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Usage_96]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Verification Checklist_5]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Verify Authentication_8]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 - [[Verify Authentication_9]] - document - .github/agents/i-mcpm-auth-reset.agent.md

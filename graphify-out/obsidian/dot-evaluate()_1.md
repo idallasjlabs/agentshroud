@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_decide()_1]] - `calls` [EXTRACTED]
 - [[dot-enforce()_1]] - `calls` [EXTRACTED]
-- [[Any_39]] - `references` [EXTRACTED]
+- [[Any_44]] - `references` [EXTRACTED]
 - [[Evaluate a single MCP tool call. Pure — no IO, no side effects beyond best-…]] - `rationale_for` [EXTRACTED]
 - [[MCPPolicyDecision]] - `references` [EXTRACTED]
 - [[MCPPolicyEngine]] - `method` [EXTRACTED]

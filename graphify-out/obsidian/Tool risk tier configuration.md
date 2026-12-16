@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "rationale"
-community: "EnhancedApprovalQueue"
+community: "EdgeStore"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # Tool risk tier configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ToolRiskConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/EdgeStore

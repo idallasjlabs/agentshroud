@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressPolicy"
+community: "GitGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/GitGuard
 ---
 
 # Enum
 
 ## Connections
-- [[EgressAction]] - `inherits` [EXTRACTED]
-- [[egress_filter.py]] - `imports_from` [EXTRACTED]
+- [[ThreatLevel]] - `inherits` [EXTRACTED]
+- [[git_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressPolicy
+#graphify/code #graphify/EXTRACTED #community/GitGuard

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "test_docker_overload_guards.py"
-location: "L51"
+community: "fixture"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docker_overload_guardspy
+  - community/fixture
 ---
 
 # bindir()
 
 ## Connections
 - [[_start()]] - `indirect_call` [INFERRED]
-- [[fixture_71]] - `references` [EXTRACTED]
+- [[fixture_68]] - `references` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docker_overload_guardspy
+#graphify/code #graphify/EXTRACTED #community/fixture

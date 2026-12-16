@@ -15,7 +15,7 @@ tags:
 - [[appendLog()]] - `contains` [EXTRACTED]
 - [[browserFetch()]] - `indirect_call` [INFERRED]
 - [[fs_1]] - `contains` [EXTRACTED]
-- [[path_21]] - `contains` [EXTRACTED]
+- [[path_20]] - `contains` [EXTRACTED]
 - [[{ chromium }]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/browser/browsejs

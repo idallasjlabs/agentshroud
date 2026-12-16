@@ -12,6 +12,6 @@ tags:
 # Return current lockdown state for a principal (for /collabs or owner…
 
 ## Connections
-- [[dot-get_status()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-get_status()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/get_status

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "URLAnalyzer"
+community: "test_delegation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/test_delegationpy
 ---
 
 # fixture
 
 ## Connections
-- [[analyzer()]] - `references` [EXTRACTED]
+- [[mgr()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/test_delegationpy

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Purpose_38]] - `contains` [EXTRACTED]
 - [[Related Skills_4]] - `contains` [EXTRACTED]
-- [[Usage_11]] - `contains` [EXTRACTED]
+- [[Usage_9]] - `contains` [EXTRACTED]
 - [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcpmREADME]] - `contains` [EXTRACTED]
 

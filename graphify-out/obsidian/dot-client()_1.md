@@ -12,9 +12,9 @@ tags:
 # .client()
 
 ## Connections
-- [[Path_76]] - `references` [EXTRACTED]
+- [[Path_78]] - `references` [EXTRACTED]
 - [[TestClient]] - `references` [EXTRACTED]
 - [[TestSkillsReloadEndpoint]] - `method` [EXTRACTED]
-- [[fixture_42]] - `references` [EXTRACTED]
+- [[fixture_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint

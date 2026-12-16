@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "test_soc_edge.py"
+community: "EdgeStore"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/EdgeStore
 ---
 
 # ._authenticate()
@@ -19,4 +19,4 @@ tags:
 - [[VendorProfile]] - `references` [EXTRACTED]
 - [[_Denied]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

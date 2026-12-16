@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[_compose()]] - `references` [EXTRACTED]
+- [[proxy()_2]] - `references` [EXTRACTED]
+- [[ssh_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/load_config

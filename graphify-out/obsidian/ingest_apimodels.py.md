@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "AgentTarget"
+community: "ApprovalRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ApprovalRequest
 ---
 
 # ingest_api/models.py
@@ -23,7 +23,7 @@ tags:
 - [[LedgerEntry]] - `contains` [EXTRACTED]
 - [[LedgerQueryResponse]] - `contains` [EXTRACTED]
 - [[RedactionDetail]] - `contains` [EXTRACTED]
-- [[RedactionResult]] - `contains` [EXTRACTED]
+- [[RedactionResult_1]] - `contains` [EXTRACTED]
 - [[SSHExecRequest]] - `contains` [EXTRACTED]
 - [[SSHExecResponse]] - `contains` [EXTRACTED]
 - [[SSHWriteFileRequest]] - `contains` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apirouter.py]] - `imports_from` [EXTRACTED]
 - [[ledger.py_2]] - `imports_from` [EXTRACTED]
-- [[pydantic_1]] - `imports_from` [EXTRACTED]
+- [[pydantic]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_approval_queue.py]] - `imports_from` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[test_tool_result_pii.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

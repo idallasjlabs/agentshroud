@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L77"
+community: "EdgeStore"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # .close()
 
 ## Connections
-- [[EdgeService]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

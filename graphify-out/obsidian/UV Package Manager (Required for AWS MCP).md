@@ -12,6 +12,6 @@ tags:
 # UV Package Manager (Required for AWS MCP)
 
 ## Connections
-- [[Prerequisites_2]] - `contains` [EXTRACTED]
+- [[Prerequisites_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

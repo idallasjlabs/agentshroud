@@ -8,7 +8,7 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[dot-__init__()_166]] - code - gateway/security/collaborator_tracker.py
+- [[dot-__init__()_173]] - code - gateway/security/collaborator_tracker.py
 - [[dot-_coerce_timestamp()]] - code - gateway/security/collaborator_tracker.py
 - [[dot-get_activity()]] - code - gateway/security/collaborator_tracker.py
 - [[dot-get_activity_summary()]] - code - gateway/security/collaborator_tracker.py
@@ -20,7 +20,7 @@ members: 25
 - [[CollaboratorActivityTracker]] - code - gateway/security/collaborator_tracker.py
 - [[CollaboratorActivityTracker.get_health() must return accurate counters.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Owner's Telegram first_name with pipe chars is replaced by owner_display_name.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[Path_50]] - code
+- [[Path_44]] - code
 - [[Return a health snapshot suitable for statusdetail.]] - rationale - gateway/security/collaborator_tracker.py
 - [[Return activity entries sorted newest-first. Args since Unix timestamp — only…]] - rationale - gateway/security/collaborator_tracker.py
 - [[Return aggregated statistics over all recorded activity. Returns Dict with…]] - rationale - gateway/security/collaborator_tracker.py

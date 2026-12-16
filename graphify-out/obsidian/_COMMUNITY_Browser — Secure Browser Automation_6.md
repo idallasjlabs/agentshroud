@@ -36,7 +36,7 @@ members: 30
 - [[Security Guarantees_5]] - document - docker/config/hermes/skills/i-browser/SKILL.md
 - [[Take Screenshot_4]] - document - docker/config/hermes/skills/i-browser/SKILL.md
 - [[Troubleshooting_34]] - document - docker/config/hermes/skills/i-browser/SKILL.md
-- [[Usage_105]] - document - docker/config/hermes/skills/i-browser/SKILL.md
+- [[Usage_103]] - document - docker/config/hermes/skills/i-browser/SKILL.md
 - [[hermesskillsi-browserSKILL]] - document - docker/config/hermes/skills/i-browser/SKILL.md
 
 ## Live Query (requires Dataview plugin)

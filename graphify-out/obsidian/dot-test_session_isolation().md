@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestContextGuard"
+community: "TestFileSandbox"
 location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestContextGuard
+  - community/TestFileSandbox
 ---
 
 # .test_session_isolation()
@@ -15,4 +15,4 @@ tags:
 - [[Different sessions should not share state unsafely.]] - `rationale_for` [EXTRACTED]
 - [[TestContextGuard_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestContextGuard
+#graphify/code #graphify/EXTRACTED #community/TestFileSandbox

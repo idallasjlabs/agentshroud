@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/ingest_api/mainpy
 ---
 
 # put
 
 ## Connections
-- [[set_mode()]] - `references` [EXTRACTED]
-- [[update_config()]] - `references` [EXTRACTED]
+- [[set_user_role()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

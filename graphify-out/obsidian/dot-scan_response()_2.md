@@ -12,7 +12,7 @@ tags:
 # .scan_response()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[CanaryTripwire]] - `method` [EXTRACTED]
 - [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - `rationale_for` [EXTRACTED]
 - [[TripwireResponse]] - `calls` [EXTRACTED]

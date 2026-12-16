@@ -2,7 +2,7 @@
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
 community: "discover_upstream_versions.py"
-location: "L176"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # fetch_dockerhub_tags()
 
 ## Connections
-- [[Any_61]] - `references` [EXTRACTED]
+- [[Any_54]] - `references` [EXTRACTED]
 - [[Tag records for a Docker Hub repository, newest first (via curl). curl, not…]] - `rationale_for` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-21]] - `references` [EXTRACTED]

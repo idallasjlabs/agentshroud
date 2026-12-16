@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/tts.py"
 type: "code"
-community: "tts.py"
+community: "test_voice_gateway.py"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ttspy
+  - community/test_voice_gatewaypy
 ---
 
 # normalize_for_speech()
@@ -19,4 +19,4 @@ tags:
 - [[test_voice_gateway.py]] - `imports` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ttspy
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

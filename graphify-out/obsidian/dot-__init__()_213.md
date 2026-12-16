@@ -12,7 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[Any_81]] - `references` [EXTRACTED]
+- [[Any_80]] - `references` [EXTRACTED]
 - [[GroupApprovalRouter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

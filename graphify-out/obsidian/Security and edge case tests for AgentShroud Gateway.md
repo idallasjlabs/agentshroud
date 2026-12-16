@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "rationale"
-community: "AgentTarget"
+community: "fastapi.md"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/fastapimd
 ---
 
 # Security and edge case tests for AgentShroud Gateway
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_security.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/fastapimd

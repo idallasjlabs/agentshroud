@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_output_canary.py"
+source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "CanaryConfig"
-location: "L20"
+community: "TestToolResultInjectionScanner"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/TestToolResultInjectionScanner
 ---
 
 # .setup_method()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[OutputCanary]] - `calls` [EXTRACTED]
-- [[Set up test fixtures._1]] - `rationale_for` [EXTRACTED]
-- [[TestOutputCanary]] - `method` [EXTRACTED]
+- [[Set up test fixtures.]] - `rationale_for` [EXTRACTED]
+- [[TestToolResultInjectionScanner]] - `method` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryConfig
+#graphify/code #graphify/EXTRACTED #community/TestToolResultInjectionScanner

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "PipelineResult"
-location: "L88"
+community: "AuditEvent"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineResult
+  - community/AuditEvent
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_66]] - `references` [EXTRACTED]
-- [[PipelineResult]] - `method` [EXTRACTED]
+- [[AuditEvent]] - `method` [EXTRACTED]
+- [[Convert to dictionary representation.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineResult
+#graphify/code #graphify/EXTRACTED #community/AuditEvent

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L194"
+community: "EdgeStore"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[Raises]] - `method` [EXTRACTED]
+- [[Clock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

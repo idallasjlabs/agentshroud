@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `calls` [INFERRED]
 - [[PIISanitizer]] - `calls` [EXTRACTED]
-- [[TestPIIDetection]] - `method` [EXTRACTED]
-- [[fixture_91]] - `references` [EXTRACTED]
+- [[TestPIIDetection_1]] - `method` [EXTRACTED]
+- [[fixture_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

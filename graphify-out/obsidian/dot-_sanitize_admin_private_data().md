@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-process_tool_call()]] - `calls` [EXTRACTED]
 - [[dot-process_tool_result()]] - `calls` [EXTRACTED]
-- [[Any_41]] - `references` [EXTRACTED]
+- [[Any_48]] - `references` [EXTRACTED]
 - [[MCPProxy]] - `method` [EXTRACTED]
 - [[Redact admin-private data from tool results for non-owner agents.]] - `rationale_for` [EXTRACTED]
 - [[_scrub()]] - `contains` [EXTRACTED]

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()_1]] - `references` [EXTRACTED]
-- [[queue_config()]] - `references` [EXTRACTED]
+- [[ledger()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/load_config

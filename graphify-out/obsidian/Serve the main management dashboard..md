@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "get"
+community: "management.py"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get
+  - community/managementpy
 ---
 
 # Serve the main management dashboard.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dashboard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get
+#graphify/rationale #graphify/EXTRACTED #community/managementpy

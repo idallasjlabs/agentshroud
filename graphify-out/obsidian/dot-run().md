@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L77"
+community: "EnvelopeSigner"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/EnvelopeSigner
 ---
 
 # .run()
 
 ## Connections
-- [[Any_18]] - `references` [EXTRACTED]
-- [[Facade]] - `method` [EXTRACTED]
+- [[Any_11]] - `references` [EXTRACTED]
+- [[HermesDelegate]] - `method` [EXTRACTED]
+- [[wrap_untrusted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

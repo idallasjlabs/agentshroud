@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "rationale"
-community: "test_agentshroud_manager.py"
+community: "version_routes.py"
 location: "L81"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_agentshroud_managerpy
+  - community/version_routespy
 ---
 
 # Upgrade to a target version. Requires approval_id unless dry_run.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[upgrade_version()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_agentshroud_managerpy
+#graphify/rationale #graphify/EXTRACTED #community/version_routespy

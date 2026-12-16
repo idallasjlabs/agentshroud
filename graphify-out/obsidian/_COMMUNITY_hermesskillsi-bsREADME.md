@@ -42,18 +42,18 @@ members: 60
 - [[Security Review (SEC)_2]] - document - docker/config/hermes/skills/i-sec/README.md
 - [[System Audit Vault_2]] - document - docker/config/hermes/skills/i-sav/README.md
 - [[Technical Writer (TW)_1]] - document - docker/config/hermes/skills/i-tw/README.md
-- [[Usage_129]] - document - docker/config/hermes/skills/i-aws/README.md
-- [[Usage_130]] - document - docker/config/hermes/skills/i-bs/README.md
-- [[Usage_131]] - document - docker/config/hermes/skills/i-data/README.md
-- [[Usage_132]] - document - docker/config/hermes/skills/i-eightd/README.md
-- [[Usage_133]] - document - docker/config/hermes/skills/i-gg/README.md
-- [[Usage_134]] - document - docker/config/hermes/skills/i-hermes/README.md
-- [[Usage_135]] - document - docker/config/hermes/skills/i-mac/README.md
-- [[Usage_136]] - document - docker/config/hermes/skills/i-sav/README.md
-- [[Usage_137]] - document - docker/config/hermes/skills/i-sec-offense/README.md
-- [[Usage_138]] - document - docker/config/hermes/skills/i-sec/README.md
-- [[Usage_139]] - document - docker/config/hermes/skills/i-tw/README.md
-- [[Usage_140]] - document - docker/config/hermes/skills/i-vulcan/README.md
+- [[Usage_128]] - document - docker/config/hermes/skills/i-aws/README.md
+- [[Usage_129]] - document - docker/config/hermes/skills/i-bs/README.md
+- [[Usage_130]] - document - docker/config/hermes/skills/i-data/README.md
+- [[Usage_131]] - document - docker/config/hermes/skills/i-eightd/README.md
+- [[Usage_132]] - document - docker/config/hermes/skills/i-gg/README.md
+- [[Usage_133]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[Usage_134]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[Usage_135]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[Usage_136]] - document - docker/config/hermes/skills/i-sec-offense/README.md
+- [[Usage_137]] - document - docker/config/hermes/skills/i-sec/README.md
+- [[Usage_138]] - document - docker/config/hermes/skills/i-tw/README.md
+- [[Usage_139]] - document - docker/config/hermes/skills/i-vulcan/README.md
 - [[Vulcan — Subject Matter Auditor_10]] - document - docker/config/hermes/skills/i-vulcan/README.md
 - [[hermesskillsi-awsREADME]] - document - docker/config/hermes/skills/i-aws/README.md
 - [[hermesskillsi-bsREADME]] - document - docker/config/hermes/skills/i-bs/README.md

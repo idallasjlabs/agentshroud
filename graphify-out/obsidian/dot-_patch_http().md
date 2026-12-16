@@ -16,6 +16,6 @@ tags:
 - [[dot-test_running_container_returns_true()]] - `calls` [EXTRACTED]
 - [[dot-test_stopped_container_returns_false()]] - `calls` [EXTRACTED]
 - [[TestIsContainerRunning]] - `method` [EXTRACTED]
-- [[_FakeResp]] - `calls` [EXTRACTED]
+- [[_FakeResp_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestIsContainerRunning

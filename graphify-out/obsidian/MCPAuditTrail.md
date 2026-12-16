@@ -12,8 +12,8 @@ tags:
 # MCPAuditTrail
 
 ## Connections
-- [[dot-__init__()_84]] - `references` [EXTRACTED]
-- [[dot-__init__()_95]] - `method` [EXTRACTED]
+- [[dot-__init__()_87]] - `references` [EXTRACTED]
+- [[dot-__init__()_110]] - `method` [EXTRACTED]
 - [[dot-__len__()]] - `method` [EXTRACTED]
 - [[dot-_compute_chain_hash()]] - `method` [EXTRACTED]
 - [[dot-entries()]] - `method` [EXTRACTED]

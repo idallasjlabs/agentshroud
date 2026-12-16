@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "asyncio"
+community: "EgressAction"
 location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/EgressAction
 ---
 
 # .test_emits_egress_event_to_event_bus()
 
 ## Connections
 - [[TestInteractiveApproval]] - `method` [EXTRACTED]
-- [[__init__()_14]] - `contains` [EXTRACTED]
+- [[__init__()_9]] - `contains` [EXTRACTED]
 - [[_make_filter()]] - `calls` [EXTRACTED]
-- [[asyncio_50]] - `references` [EXTRACTED]
-- [[emit()_3]] - `contains` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
+- [[emit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/EgressAction

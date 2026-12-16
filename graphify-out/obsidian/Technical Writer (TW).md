@@ -12,9 +12,9 @@ tags:
 # Technical Writer (TW)
 
 ## Connections
-- [[Purpose_119]] - `contains` [EXTRACTED]
+- [[Purpose_121]] - `contains` [EXTRACTED]
 - [[Related Skills_83]] - `contains` [EXTRACTED]
-- [[Usage_91]] - `contains` [EXTRACTED]
+- [[Usage_89]] - `contains` [EXTRACTED]
 - [[openclawskillsi-twREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Writer_TW

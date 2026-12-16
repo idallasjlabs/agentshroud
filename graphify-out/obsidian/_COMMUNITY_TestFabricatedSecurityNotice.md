@@ -1,14 +1,15 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # TestFabricatedSecurityNotice
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[dot-_has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-setup_method()_24]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_case_insensitive()_2]] - code - gateway/tests/test_outbound_filter.py
@@ -44,8 +45,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_outbound_filter.py]]
-- 2 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[TestFabricatedSecurityNotice]] - degree 19, connects to 2 communities
+- [[TestFabricatedSecurityNotice]] - degree 19, connects to 1 community
+- [[dot-setup_method()_24]] - degree 2, connects to 1 community

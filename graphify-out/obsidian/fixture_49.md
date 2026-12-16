@@ -11,7 +11,7 @@ tags:
 # fixture
 
 ## Connections
-- [[bypass_auth()]] - `references` [EXTRACTED]
+- [[bypass_auth()_1]] - `references` [EXTRACTED]
 - [[client()_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

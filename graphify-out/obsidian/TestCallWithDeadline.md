@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "_guarded_fetch"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/_guarded_fetch
 ---
 
 # TestCallWithDeadline
@@ -18,4 +18,4 @@ tags:
 - [[A fetch that never returns must not hang the unattended run. 2026-10-16 the…]] - `rationale_for` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/_guarded_fetch

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "tts.py"
+community: "test_voice_gateway.py"
 location: "L1987"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ttspy
+  - community/test_voice_gatewaypy
 ---
 
 # Kaiser-windowed sinc anti-aliasing filter suppresses content above the output…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resample_antialias_attenuates_above_nyquist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ttspy
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy

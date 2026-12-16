@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "TestWebhookReceiverIntegration"
+community: "middleware.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebhookReceiverIntegration
+  - community/middlewarepy
 ---
 
 # .session_manager()
@@ -15,6 +15,6 @@ tags:
 - [[Create a session manager with temporary workspace.]] - `rationale_for` [EXTRACTED]
 - [[TestUserSessionManager]] - `method` [EXTRACTED]
 - [[UserSessionManager]] - `calls` [EXTRACTED]
-- [[fixture_103]] - `references` [EXTRACTED]
+- [[fixture_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebhookReceiverIntegration
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

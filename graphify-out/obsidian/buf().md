@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[UpdateReplayBuffer]] - `uses` [INFERRED]
-- [[fixture_26]] - `references` [EXTRACTED]
+- [[fixture_24]] - `references` [EXTRACTED]
 - [[test_telegram_replay.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

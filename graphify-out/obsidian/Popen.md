@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_docker_overload_guards.py"
+community: "_bash"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docker_overload_guardspy
+  - community/_bash
 ---
 
 # Popen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_exited()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docker_overload_guardspy
+#graphify/code #graphify/EXTRACTED #community/_bash

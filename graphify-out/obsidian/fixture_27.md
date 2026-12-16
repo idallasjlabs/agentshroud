@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EnvelopeSigner"
+community: "test_url_analyzer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/test_url_analyzerpy
 ---
 
 # fixture
 
 ## Connections
-- [[signer()]] - `references` [EXTRACTED]
+- [[analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy

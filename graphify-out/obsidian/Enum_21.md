@@ -11,7 +11,7 @@ tags:
 # Enum
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
-- [[egress_monitor.py]] - `imports_from` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/web_proxypy

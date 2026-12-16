@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "ProgressiveTrustConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/ProgressiveTrustConfig
 ---
 
 # Enum
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
+- [[TrustLevel]] - `inherits` [EXTRACTED]
+- [[ViolationType]] - `inherits` [EXTRACTED]
+- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
 community: "._make_proxy"
-location: "L9322"
+location: "L9438"
 tags:
   - graphify/code
   - graphify/EXTRACTED

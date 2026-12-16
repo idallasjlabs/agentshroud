@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-_load_custom_patterns()]] - `calls` [EXTRACTED]
-- [[Enum_35]] - `inherits` [EXTRACTED]
+- [[Enum_34]] - `inherits` [EXTRACTED]
 - [[Risk levels for tool call chains.]] - `rationale_for` [EXTRACTED]
 - [[TestToolChainAnalyzer]] - `uses` [INFERRED]
-- [[str_21]] - `inherits` [EXTRACTED]
+- [[str_20]] - `inherits` [EXTRACTED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 

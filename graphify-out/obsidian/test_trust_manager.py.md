@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "TrustLevel"
+community: "TrustManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/TrustManager
 ---
 
 # test_trust_manager.py
@@ -21,7 +21,7 @@ tags:
 - [[TestTrustProgression]] - `contains` [EXTRACTED]
 - [[Tests for Progressive Trust System.]] - `rationale_for` [EXTRACTED]
 - [[TrustConfig]] - `imports` [EXTRACTED]
-- [[TrustLevel]] - `imports` [EXTRACTED]
+- [[TrustLevel_1]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[manager()]] - `contains` [EXTRACTED]
 - [[strict_config()]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[trust_db()]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/TrustManager

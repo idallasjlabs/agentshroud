@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "DelegationPrivilege"
+community: "._cleanup_expired"
 location: "L199"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/_cleanup_expired
 ---
 
 # Return True if the user currently holds the delegated privilege.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-is_delegated()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/rationale #graphify/EXTRACTED #community/_cleanup_expired

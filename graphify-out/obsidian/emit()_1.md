@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L102"
+community: "EdgeStore"
+location: "L120"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # emit()
 
 ## Connections
-- [[edge()_1]] - `indirect_call` [INFERRED]
+- [[stack()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/EnhancedApprovalQueue
+#graphify/code #graphify/INFERRED #community/EdgeStore

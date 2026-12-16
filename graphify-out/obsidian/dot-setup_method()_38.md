@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "test_security_audit.py"
+community: "ContainerSnapshot"
 location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/ContainerSnapshot
 ---
 
 # .setup_method()
@@ -16,4 +16,4 @@ tags:
 - [[DriftDetector]] - `calls` [EXTRACTED]
 - [[TestDriftDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

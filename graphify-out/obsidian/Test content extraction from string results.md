@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "lifespan.py"
+community: "ApprovalRequest"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ApprovalRequest
 ---
 
 # Test content extraction from string results
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_extract_scannable_content_string()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

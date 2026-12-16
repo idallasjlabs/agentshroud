@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "TestUserSessionManager"
+community: "middleware.py"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestUserSessionManager
+  - community/middlewarepy
 ---
 
 # .test_memory_file_isolation()
@@ -15,4 +15,4 @@ tags:
 - [[Test that memory files are isolated per user.]] - `rationale_for` [EXTRACTED]
 - [[TestUserSessionManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestUserSessionManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "AsyncMock"
-location: "L8636"
+community: "test_edge_service_routes.py"
+location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/test_edge_service_routespy
 ---
 
 # .__call__()
 
 ## Connections
-- [[AsyncMock]] - `method` [EXTRACTED]
+- [[dot-_send_plain()]] - `calls` [EXTRACTED]
+- [[EdgeGuard]] - `method` [EXTRACTED]
+- [[replay()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

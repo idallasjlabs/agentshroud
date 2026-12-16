@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "DifferentialPIIDetector"
+community: "test_context_integrity.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/test_context_integritypy
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()_3]] - `references` [EXTRACTED]
-- [[detector()]] - `references` [EXTRACTED]
+- [[guard()_4]] - `references` [EXTRACTED]
+- [[scorer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/code #graphify/EXTRACTED #community/test_context_integritypy

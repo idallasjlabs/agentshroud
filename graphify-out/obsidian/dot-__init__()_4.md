@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/cross_bot_trust_ledger.py"
+source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "TrustManager"
-location: "L148"
+community: "ingest_api/main.py"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/ingest_api/mainpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[CrossBotTrustLedger]] - `method` [EXTRACTED]
-- [[TrustDecayPolicy]] - `calls` [EXTRACTED]
+- [[EventBus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

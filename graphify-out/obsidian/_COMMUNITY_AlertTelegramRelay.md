@@ -1,42 +1,25 @@
 ---
 type: community
-members: 45
+members: 28
 ---
 
 # AlertTelegramRelay
 
-**Members:** 45 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-__call__()_12]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[dot-__call__()_13]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[dot-__init__()_169]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-__init__()_170]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[dot-_clean_tool()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-_coerce()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-_dedup_key()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-_handle()_1]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-_spawn_send()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-flush()]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[dot-summary()]] - code - gateway/web/dashboard_endpoints.py
-- [[Accept GatewayEvent objects or plain dicts from legacy emitters.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
+- [[dot-__init__()_176]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[Alert → owner Telegram relay (SCRUM-61). Event-bus subscriber that forwards…]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[AlertTelegramRelay]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[Any_59]] - code
-- [[Await in-flight sends (testshutdown helper).]] - rationale - gateway/ingest_api/alert_telegram_relay.py
-- [[Regression (SCRUM-61) apialerts used to call event_bus.publish(), a method…]] - rationale - gateway/tests/test_alert_telegram_relay.py
 - [[Subscribe to the gateway EventBus; relay security alerts to Telegram.]] - rationale - gateway/ingest_api/alert_telegram_relay.py
 - [[Tests for AlertTelegramRelay (SCRUM-61) — security_alert events → owner…]] - rationale - gateway/tests/test_alert_telegram_relay.py
 - [[_SendSpy]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[_alert_event()]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[_capture()_7]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[_do_send()]] - code - gateway/ingest_api/alert_telegram_relay.py
 - [[_san()_3]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[alert_telegram_relay.py]] - code - gateway/ingest_api/alert_telegram_relay.py
-- [[asyncio_59]] - code
-- [[json()_2]] - code - gateway/tests/test_alert_telegram_relay.py
+- [[asyncio_60]] - code
 - [[test_alert_telegram_relay.py]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[test_api_alerts_endpoint_emits_bus_event()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_async_sanitizer_supported()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_critical_alert_relayed_to_owner()]] - code - gateway/tests/test_alert_telegram_relay.py
 - [[test_dedup_key_includes_source()]] - code - gateway/tests/test_alert_telegram_relay.py
@@ -62,18 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_make_event]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
+- 7 edges to [[_COMMUNITY_dot-_handle]]
+- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_test_api_alerts_endpoint_emits_bus_event]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_dot-flush]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_socmodels.py]]
-- 1 edge to [[_COMMUNITY_Request]]
-- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
+- [[AlertTelegramRelay]] - degree 29, connects to 4 communities
 - [[test_alert_telegram_relay.py]] - degree 26, connects to 3 communities
-- [[AlertTelegramRelay]] - degree 29, connects to 2 communities
-- [[test_api_alerts_endpoint_emits_bus_event()]] - degree 7, connects to 2 communities
-- [[dot-summary()]] - degree 3, connects to 2 communities
+- [[asyncio_60]] - degree 17, connects to 1 community
 - [[_alert_event()]] - degree 16, connects to 1 community
+- [[test_subscribed_relay_receives_bus_emissions()]] - degree 6, connects to 1 community

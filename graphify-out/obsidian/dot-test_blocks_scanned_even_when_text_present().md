@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "_make_proxy"
+community: "AsyncMock"
 location: "L566"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/AsyncMock
 ---
 
 # .test_blocks_scanned_even_when_text_present()
@@ -16,7 +16,7 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestMultiFieldOutboundScanning]] - `method` [EXTRACTED]
 - [[_make_proxy()_3]] - `calls` [EXTRACTED]
-- [[asyncio_56]] - `references` [EXTRACTED]
-- [[scan()_1]] - `indirect_call` [INFERRED]
+- [[asyncio_57]] - `references` [EXTRACTED]
+- [[scan()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/AsyncMock

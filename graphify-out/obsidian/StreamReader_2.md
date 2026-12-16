@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "HTTPConnectProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/HTTPConnectProxy
 ---
 
 # StreamReader
 
 ## Connections
-- [[_make_stream()]] - `references` [EXTRACTED]
+- [[dot-_handle_client()]] - `references` [EXTRACTED]
+- [[dot-_process_connect()]] - `references` [EXTRACTED]
+- [[dot-_relay()]] - `references` [EXTRACTED]
+- [[dot-_relay_and_scan()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

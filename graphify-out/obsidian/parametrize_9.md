@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestComplianceMaths"
+community: "TestConfigValidation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestComplianceMaths
+  - community/TestConfigValidation
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_compliance_levels()]] - `references` [EXTRACTED]
+- [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestComplianceMaths
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

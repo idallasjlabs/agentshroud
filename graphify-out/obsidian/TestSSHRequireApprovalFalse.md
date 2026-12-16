@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "lifespan.py"
+community: "load_config"
 location: "L354"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # TestSSHRequireApprovalFalse
@@ -30,4 +30,4 @@ tags:
 - [[Test require_approval=false executes directly (Finding 5)]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/load_config

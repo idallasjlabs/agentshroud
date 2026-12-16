@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "test_shared_memory_write_acl.py"
+community: "TestGroupMemoryWriteACL"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_shared_memory_write_aclpy
+  - community/TestGroupMemoryWriteACL
 ---
 
 # .test_member_write_succeeds()
@@ -15,4 +15,4 @@ tags:
 - [[A legitimate group member's write lands.]] - `rationale_for` [EXTRACTED]
 - [[TestGroupMemoryWriteACL]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_shared_memory_write_aclpy
+#graphify/code #graphify/EXTRACTED #community/TestGroupMemoryWriteACL

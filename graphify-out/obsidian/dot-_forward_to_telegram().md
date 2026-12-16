@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "TelegramAPIProxy"
-location: "L8178"
+location: "L8248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,5 +17,6 @@ tags:
 - [[dot-_telegram_kick_member()]] - `calls` [EXTRACTED]
 - [[Forward request to real Telegram API and return parsed response.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
+- [[_open_once_retried()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

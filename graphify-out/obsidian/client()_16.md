@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_intel_endpoint.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "test_intel_endpoint.py"
-location: "L38"
+community: "load_config"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/load_config
 ---
 
 # client()
 
 ## Connections
-- [[fixture_101]] - `references` [EXTRACTED]
-- [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_134]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/load_config

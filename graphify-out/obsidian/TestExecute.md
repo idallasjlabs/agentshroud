@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "TestExecute"
+community: "SSHProxy"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestExecute
+  - community/SSHProxy
 ---
 
 # TestExecute
@@ -20,4 +20,4 @@ tags:
 - [[SSHResult]] - `uses` [INFERRED]
 - [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestExecute
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

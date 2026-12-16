@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "normalize_input"
+community: "HeuristicClassifier"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/normalize_input
+  - community/HeuristicClassifier
 ---
 
 # Pattern
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[dot-_score_signal()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/normalize_input
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

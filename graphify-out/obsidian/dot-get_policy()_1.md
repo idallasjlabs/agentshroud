@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/security/key_rotation_config.py"
 type: "code"
-community: "EgressFilter"
-location: "L145"
+community: "KeyRotationConfig"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/KeyRotationConfig
 ---
 
 # .get_policy()
 
 ## Connections
-- [[dot-_check_impl()]] - `calls` [EXTRACTED]
-- [[EgressFilter]] - `method` [EXTRACTED]
-- [[EgressPolicy]] - `references` [EXTRACTED]
-- [[Get effective policy for an agent.]] - `rationale_for` [EXTRACTED]
+- [[CredentialRotationPolicy]] - `references` [EXTRACTED]
+- [[Get rotation policy for a credential type, falling back to api_key default.]] - `rationale_for` [EXTRACTED]
+- [[KeyRotationConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

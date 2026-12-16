@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/approval_hardening.py"
+source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "ApprovalHardeningConfig"
-location: "L114"
+community: "EncryptedStore"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalHardeningConfig
+  - community/EncryptedStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[ApprovalHardening]] - `method` [EXTRACTED]
-- [[ApprovalHardeningConfig]] - `references` [EXTRACTED]
+- [[dot-_resolve_secret()]] - `calls` [EXTRACTED]
+- [[EncryptedStore]] - `method` [EXTRACTED]
+- [[Initialize the encrypted store. Args master_secret The master secret string.…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalHardeningConfig
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

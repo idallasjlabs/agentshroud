@@ -8,9 +8,9 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_192]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-__init__()_193]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-check_permission()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-check_tool_permission()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-check_tool_permission()_2]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-get_user_role()_3]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_mm_fixture_without_failed_guards_attr_is_safe()]] - code - gateway/tests/test_middleware_coverage.py

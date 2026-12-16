@@ -12,9 +12,9 @@ tags:
 # Red Team Adversarial Tester (SEC-OFFENSE)
 
 ## Connections
-- [[Purpose_66]] - `contains` [EXTRACTED]
+- [[Purpose_68]] - `contains` [EXTRACTED]
 - [[Related Skills_30]] - `contains` [EXTRACTED]
-- [[Usage_38]] - `contains` [EXTRACTED]
+- [[Usage_36]] - `contains` [EXTRACTED]
 - [[sec-offenseREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Red_Team_Adversarial_Tester_SEC-OFFENSE

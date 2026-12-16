@@ -12,10 +12,10 @@ tags:
 # .test_notify_user_blocked_uses_owner_fallback_when_send_fails()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Owner block notice should retry with owner-specific fallback when first send…]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 - [[fake_send()_15]] - `contains` [EXTRACTED]
 - [[fake_send()_14]] - `indirect_call` [INFERRED]
 

@@ -1,20 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "test_us_ssn_regex_tightened.py"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_us_ssn_regex_tightenedpy
+  - community/ingest_api/mainpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_cve_dense_report_body_preserved()]] - `references` [EXTRACTED]
-- [[test_cve_pattern_not_flagged_as_ssn()]] - `references` [EXTRACTED]
-- [[test_cve_with_five_digit_suffix_not_flagged()]] - `references` [EXTRACTED]
-- [[test_real_ssn_still_flagged()]] - `references` [EXTRACTED]
-- [[test_ssn_at_start_of_string_still_flagged()]] - `references` [EXTRACTED]
+- [[test_async_subscriber()]] - `references` [EXTRACTED]
+- [[test_auth_failure_escalation()]] - `references` [EXTRACTED]
+- [[test_emit_no_subscribers_no_error()]] - `references` [EXTRACTED]
+- [[test_emit_to_multiple_subscribers()]] - `references` [EXTRACTED]
+- [[test_event_has_required_fields()]] - `references` [EXTRACTED]
+- [[test_get_recent()]] - `references` [EXTRACTED]
+- [[test_get_stats()]] - `references` [EXTRACTED]
+- [[test_subscribe_receive_events()]] - `references` [EXTRACTED]
+- [[test_unsubscribe_stops_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_us_ssn_regex_tightenedpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

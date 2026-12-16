@@ -12,8 +12,8 @@ tags:
 # _FakeUnixSocket
 
 ## Connections
-- [[dot-__init__()_47]] - `method` [EXTRACTED]
-- [[dot-close()_7]] - `method` [EXTRACTED]
+- [[dot-__init__()_55]] - `method` [EXTRACTED]
+- [[dot-close()_6]] - `method` [EXTRACTED]
 - [[dot-connect()]] - `method` [EXTRACTED]
 - [[dot-settimeout()]] - `method` [EXTRACTED]
 - [[Stand-in for socket.socket — records calls, never opens a real fd.]] - `rationale_for` [EXTRACTED]

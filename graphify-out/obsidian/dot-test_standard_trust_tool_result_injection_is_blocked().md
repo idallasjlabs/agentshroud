@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "asyncio"
+community: "TestKeyLeakDetection"
 location: "L712"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestKeyLeakDetection
 ---
 
 # .test_standard_trust_tool_result_injection_is_blocked()
@@ -17,6 +17,6 @@ tags:
 - [[STANDARD-trust source also blocked — only FULL bypasses the block.]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
 - [[TestPromptGuardToolResultTrustGate]] - `method` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestKeyLeakDetection

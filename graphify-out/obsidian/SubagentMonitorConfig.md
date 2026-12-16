@@ -12,12 +12,12 @@ tags:
 # SubagentMonitorConfig
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
 - [[dot-__init__()_212]] - `references` [EXTRACTED]
 - [[dot-test_subagent_monitor_default_enforce()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestModuleConfigDefaults]] - `uses` [INFERRED]
-- [[default_config()_4]] - `uses` [INFERRED]
+- [[default_config()_3]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_config()_2]] - `uses` [INFERRED]
 - [[strict_config()_3]] - `uses` [INFERRED]

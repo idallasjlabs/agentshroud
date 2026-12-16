@@ -12,7 +12,7 @@ tags:
 # RateLimitDecision
 
 ## Connections
-- [[dot-check()]] - `calls` [EXTRACTED]
+- [[dot-check()_2]] - `calls` [EXTRACTED]
 - [[Structured verdict returned by meth`RateLimitGuard.check`.]] - `rationale_for` [EXTRACTED]
 - [[rate_limit_guard.py]] - `contains` [EXTRACTED]
 

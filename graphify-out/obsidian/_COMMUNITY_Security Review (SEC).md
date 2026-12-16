@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[dot-agentsskillsi-secREADME]] - document - .agents/skills/i-sec/README.md
-- [[Purpose_16]] - document - .agents/skills/i-sec/README.md
+- [[Purpose_15]] - document - .agents/skills/i-sec/README.md
 - [[Related Skills]] - document - .agents/skills/i-sec/README.md
 - [[Security Review (SEC)]] - document - .agents/skills/i-sec/README.md
 - [[Usage_2]] - document - .agents/skills/i-sec/README.md

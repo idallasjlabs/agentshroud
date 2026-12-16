@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestContextGuard"
+community: "TestFileSandbox"
 location: "L344"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestContextGuard
+  - community/TestFileSandbox
 ---
 
 # Different sessions should not share state unsafely.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_session_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/TestFileSandbox

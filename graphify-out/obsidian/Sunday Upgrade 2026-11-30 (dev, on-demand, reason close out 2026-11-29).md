@@ -12,13 +12,13 @@ tags:
 # Sunday Upgrade 2026-11-30 (dev, on-demand, reason: close out 2026-11-29)
 
 ## Connections
-- [[1. Summary line_3]] - `contains` [EXTRACTED]
-- [[2. Environment mapping_3]] - `contains` [EXTRACTED]
+- [[1. Summary line_2]] - `contains` [EXTRACTED]
+- [[2. Environment mapping_2]] - `contains` [EXTRACTED]
 - [[3. Upgrade table (dev)]] - `contains` [EXTRACTED]
-- [[3a. Per-component change report_1]] - `contains` [EXTRACTED]
+- [[3a. Per-component change report]] - `contains` [EXTRACTED]
 - [[3b. Not updated  not done this run]] - `contains` [EXTRACTED]
-- [[4. Security findings_4]] - `contains` [EXTRACTED]
-- [[7. Rollback_2]] - `contains` [EXTRACTED]
+- [[4. Security findings_3]] - `contains` [EXTRACTED]
+- [[7. Rollback_1]] - `contains` [EXTRACTED]
 - [[Discovery (scriptsdiscover_upstream_versions.py, 2026-11-30 0920 ET)]] - `contains` [EXTRACTED]
 - [[Discovery for other components (gh release list --exclude-pre-releases, 2026-11-30)]] - `contains` [EXTRACTED]
 - [[Merge evidence (appended post-merge, local only)]] - `contains` [EXTRACTED]

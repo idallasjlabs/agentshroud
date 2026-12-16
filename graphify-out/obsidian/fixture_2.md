@@ -11,6 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[sanitizer()_1]] - `references` [EXTRACTED]
+- [[sanitizer()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

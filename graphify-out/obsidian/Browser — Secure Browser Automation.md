@@ -12,9 +12,9 @@ tags:
 # Browser — Secure Browser Automation
 
 ## Connections
-- [[Purpose_49]] - `contains` [EXTRACTED]
+- [[Purpose_50]] - `contains` [EXTRACTED]
 - [[Related Skills_12]] - `contains` [EXTRACTED]
-- [[Usage_19]] - `contains` [EXTRACTED]
+- [[Usage_18]] - `contains` [EXTRACTED]
 - [[browserREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

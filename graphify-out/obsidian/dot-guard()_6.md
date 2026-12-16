@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[MetadataGuard]] - `calls` [EXTRACTED]
 - [[TestDocumentTagging]] - `method` [EXTRACTED]
-- [[fixture_123]] - `references` [EXTRACTED]
+- [[fixture_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MetadataGuard

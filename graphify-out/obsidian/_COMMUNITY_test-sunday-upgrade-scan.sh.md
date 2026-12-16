@@ -48,7 +48,7 @@ members: 43
 - [[test-sunday-upgrade-scan.sh script]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
 - [[tg_flag()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
 - [[w40()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[waitf()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
+- [[waitd()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
 - [[write_dev_result()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
 - [[write_fake()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
 

@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_shared_memory.py"
+community: "TestRewriteRequestHeaders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_shared_memorypy
+  - community/TestRewriteRequestHeaders
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_5]] - `references` [EXTRACTED]
-- [[session_mgr()]] - `references` [EXTRACTED]
-- [[smm()_1]] - `references` [EXTRACTED]
-- [[tmp_workspace()_2]] - `references` [EXTRACTED]
+- [[bridge_module()]] - `references` [EXTRACTED]
+- [[relay_module()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_shared_memorypy
+#graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders

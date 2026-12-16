@@ -8,8 +8,8 @@ members: 77
 **Members:** 77 nodes
 
 ## Members
-- [[dot-__init__()_194]] - code - gateway/approval_queue/queue.py
-- [[dot-__init__()_195]] - code - gateway/security/mfa_guard.py
+- [[dot-__init__()_195]] - code - gateway/approval_queue/queue.py
+- [[dot-__init__()_196]] - code - gateway/security/mfa_guard.py
 - [[dot-_decode_secret()]] - code - gateway/security/mfa_guard.py
 - [[dot-_load_pending_store()]] - code - gateway/approval_queue/queue.py
 - [[dot-_prune_used()]] - code - gateway/security/mfa_guard.py
@@ -38,10 +38,10 @@ members: 77
 - [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
 - [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[asyncio_70]] - code
-- [[fixture_122]] - code
+- [[asyncio_69]] - code
+- [[fixture_112]] - code
 - [[now()_11]] - code - gateway/tests/test_mfa_guard.py
-- [[parametrize_29]] - code
+- [[parametrize_31]] - code
 - [[spy()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
@@ -94,14 +94,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 9 edges to [[_COMMUNITY_lifespan.py]]
-- 4 edges to [[_COMMUNITY_ApprovalRequest]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 27 edges to [[_COMMUNITY_EdgeStore]]
+- 13 edges to [[_COMMUNITY_ApprovalRequest]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[test_mfa_guard.py]] - degree 63, connects to 4 communities
+- [[test_mfa_guard.py]] - degree 63, connects to 3 communities
 - [[MFAGuard]] - degree 50, connects to 2 communities
 - [[_queue()]] - degree 10, connects to 2 communities
-- [[_submit_high_risk()]] - degree 9, connects to 2 communities
-- [[dot-__init__()_194]] - degree 6, connects to 2 communities
+- [[dot-__init__()_195]] - degree 6, connects to 2 communities
+- [[_submit_enhanced_high_risk()]] - degree 6, connects to 2 communities

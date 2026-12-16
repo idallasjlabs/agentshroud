@@ -1,24 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "TestWebhookReceiverIntegration"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebhookReceiverIntegration
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-middleware_manager()]] - `references` [EXTRACTED]
-- [[dot-mock_forwarder()]] - `references` [EXTRACTED]
-- [[dot-mock_pipeline()]] - `references` [EXTRACTED]
-- [[dot-session_manager()]] - `references` [EXTRACTED]
-- [[dot-session_manager()_1]] - `references` [EXTRACTED]
-- [[dot-temp_workspace()]] - `references` [EXTRACTED]
-- [[dot-temp_workspace()_1]] - `references` [EXTRACTED]
-- [[dot-temp_workspace()_2]] - `references` [EXTRACTED]
-- [[dot-temp_workspace()_3]] - `references` [EXTRACTED]
+- [[acl_config()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[group_role_resolver()]] - `references` [EXTRACTED]
+- [[rbac()_3]] - `references` [EXTRACTED]
+- [[teams()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebhookReceiverIntegration
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

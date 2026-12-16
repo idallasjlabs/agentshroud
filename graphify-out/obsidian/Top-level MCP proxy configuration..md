@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "rationale"
-community: "test_mcp_proxy.py"
+community: "MCPPermissionManager"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPPermissionManager
 ---
 
 # Top-level MCP proxy configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCPProxyConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/MCPPermissionManager

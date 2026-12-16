@@ -1,27 +1,27 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "wazuh_client.py"
+community: "get_wazuh_summary"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wazuh_clientpy
+  - community/get_wazuh_summary
 ---
 
 # wazuh_client.py
 
 ## Connections
-- [[datetime_9]] - `imports_from` [EXTRACTED]
-- [[generate_summary()_3]] - `contains` [EXTRACTED]
+- [[datetime_8]] - `imports_from` [EXTRACTED]
+- [[generate_summary()_2]] - `contains` [EXTRACTED]
 - [[get_fim_events()]] - `contains` [EXTRACTED]
 - [[get_rootkit_events()]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[level_to_severity()]] - `contains` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[parse_alert()_1]] - `contains` [EXTRACTED]
-- [[read_alerts()_1]] - `contains` [EXTRACTED]
+- [[parse_alert()]] - `contains` [EXTRACTED]
+- [[read_alerts()]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wazuh_clientpy
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

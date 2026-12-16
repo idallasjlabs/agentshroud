@@ -1,19 +1,19 @@
 ---
 source_file: "voice_gateway/tts.py"
 type: "code"
-community: "tts.py"
+community: "test_voice_gateway.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ttspy
+  - community/test_voice_gatewaypy
 ---
 
 # _get_pipeline()
 
 ## Connections
-- [[Any_85]] - `references` [EXTRACTED]
+- [[Any_45]] - `references` [EXTRACTED]
 - [[synthesize()]] - `calls` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ttspy
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

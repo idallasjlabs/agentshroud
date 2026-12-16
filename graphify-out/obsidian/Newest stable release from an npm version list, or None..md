@@ -2,7 +2,7 @@
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
 community: "pick_latest_stable"
-location: "L126"
+location: "L128"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

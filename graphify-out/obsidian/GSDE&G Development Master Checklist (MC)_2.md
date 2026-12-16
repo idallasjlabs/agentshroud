@@ -12,9 +12,9 @@ tags:
 # GSDE&G Development Master Checklist (MC)
 
 ## Connections
-- [[Purpose_76]] - `contains` [EXTRACTED]
+- [[Purpose_77]] - `contains` [EXTRACTED]
 - [[Related Skills_39]] - `contains` [EXTRACTED]
-- [[Usage_46]] - `contains` [EXTRACTED]
+- [[Usage_45]] - `contains` [EXTRACTED]
 - [[hermesskillsi-mcREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_MC

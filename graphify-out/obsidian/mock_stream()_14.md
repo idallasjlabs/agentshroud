@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_voice_latency_guard.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_voice_latency_guard.py"
-location: "L148"
+community: "mock_stream"
+location: "L940"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_latency_guardpy
+  - community/mock_stream
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_stream_resp()_1]] - `calls` [EXTRACTED]
-- [[_sse_body()_1]] - `calls` [EXTRACTED]
-- [[test_call_agent_no_memory_on_adds_ephemeral_tag()]] - `contains` [EXTRACTED]
+- [[_mock_stream_resp()]] - `calls` [EXTRACTED]
+- [[_sse_body()]] - `calls` [EXTRACTED]
+- [[test_ws_full_utterance_state_sequence()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy
+#graphify/code #graphify/EXTRACTED #community/mock_stream

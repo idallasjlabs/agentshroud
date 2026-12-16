@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[client()_20]] - `references` [EXTRACTED]
-- [[reset_env_and_task()]] - `references` [EXTRACTED]
+- [[auth_headers()_4]] - `references` [EXTRACTED]
+- [[client()_19]] - `references` [EXTRACTED]
+- [[ssh_config()_2]] - `references` [EXTRACTED]
+- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/load_config

@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_filter_xml_blocks.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIIConfig"
-location: "L19"
+community: "lifespan.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/lifespanpy
 ---
 
 # sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[fixture_1]] - `references` [EXTRACTED]
-- [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

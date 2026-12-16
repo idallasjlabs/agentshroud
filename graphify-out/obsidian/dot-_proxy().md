@@ -12,7 +12,7 @@ tags:
 # ._proxy()
 
 ## Connections
-- [[dot-_run()_2]] - `calls` [EXTRACTED]
+- [[dot-_run()_3]] - `calls` [EXTRACTED]
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TelegramAPIProxy]] - `calls` [EXTRACTED]
 - [[TestTelegramDispatch]] - `method` [EXTRACTED]

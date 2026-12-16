@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "asyncio"
+community: "lifespan.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/lifespanpy
 ---
 
 # test_pipeline_unit.py
@@ -24,15 +24,15 @@ tags:
 - [[PIIConfig]] - `imports` [EXTRACTED]
 - [[PIISanitizer]] - `imports` [EXTRACTED]
 - [[PipelineAction]] - `imports` [EXTRACTED]
-- [[ScanResult_1]] - `imports` [EXTRACTED]
+- [[ScanResult]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
-- [[TestAuditChain_1]] - `contains` [EXTRACTED]
+- [[TestAuditChain]] - `contains` [EXTRACTED]
 - [[TestAuditChainBounded]] - `contains` [EXTRACTED]
 - [[TestContextGuardInPipeline]] - `contains` [EXTRACTED]
 - [[TestContextIntegrityInPipeline]] - `contains` [EXTRACTED]
 - [[TestEnvelopeSignerInPipeline]] - `contains` [EXTRACTED]
 - [[TestInboundPIIOwnerExemption]] - `contains` [EXTRACTED]
-- [[TestKeyLeakDetection]] - `contains` [EXTRACTED]
+- [[TestKeyLeakDetection_1]] - `contains` [EXTRACTED]
 - [[TestOutboundFilterResultBinding]] - `contains` [EXTRACTED]
 - [[TestPIIBlockModeInPipeline]] - `contains` [EXTRACTED]
 - [[TestPromptGuardToolResultTrustGate]] - `contains` [EXTRACTED]
@@ -44,8 +44,8 @@ tags:
 - [[_FakeAttack]] - `contains` [EXTRACTED]
 - [[_FakeIntegrityScore]] - `contains` [EXTRACTED]
 - [[_make_integrity_pipeline()]] - `contains` [EXTRACTED]
-- [[_make_pipeline()_1]] - `contains` [EXTRACTED]
+- [[_make_pipeline()_2]] - `contains` [EXTRACTED]
 - [[_make_signer_pipeline()]] - `contains` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

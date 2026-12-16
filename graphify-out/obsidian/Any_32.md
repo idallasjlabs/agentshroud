@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[dot-broadcast()_1]] - `references` [EXTRACTED]
-- [[dot-submit_tool_request()_2]] - `references` [EXTRACTED]
+- [[_decode()]] - `references` [EXTRACTED]
+- [[verify_signature_only()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

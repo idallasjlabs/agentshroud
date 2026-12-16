@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/proxy/telegram_proxy.py"
+source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "TelegramAPIProxy"
-location: "L1020"
+community: "TestWebProxySecurityIntegration"
+location: "L628"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/TestWebProxySecurityIntegration
 ---
 
 # .get_stats()
 
 ## Connections
-- [[TelegramAPIProxy]] - `method` [EXTRACTED]
+- [[Any_15]] - `references` [EXTRACTED]
+- [[Get proxy statistics.]] - `rationale_for` [EXTRACTED]
+- [[WebProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

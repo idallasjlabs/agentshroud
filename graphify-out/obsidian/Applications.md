@@ -12,6 +12,6 @@ tags:
 # Applications
 
 ## Connections
-- [[Usage Guidelines]] - `contains` [EXTRACTED]
+- [[Usage Guidelines_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Color_Palette

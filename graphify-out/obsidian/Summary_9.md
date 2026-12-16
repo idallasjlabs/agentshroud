@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
 type: "document"
-community: "[Unreleased] — feat/http-connect-proxy + feat/credential-isolation"
-location: "L946"
+community: "AgentShroud Session Issue Register — 2026-03-14"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+  - community/AgentShroud_Session_Issue_Register__2026-03-14
 ---
 
 # Summary
 
 ## Connections
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[AgentShroud Session Issue Register — 2026-03-14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Session_Issue_Register__2026-03-14

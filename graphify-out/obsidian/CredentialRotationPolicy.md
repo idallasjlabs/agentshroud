@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-add_custom_policy()]] - `references` [EXTRACTED]
-- [[dot-get_policy()]] - `references` [EXTRACTED]
+- [[dot-get_policy()_1]] - `references` [EXTRACTED]
 - [[dot-should_rotate()]] - `references` [EXTRACTED]
 - [[dot-should_warn()]] - `references` [EXTRACTED]
 - [[dot-test_add_custom_policy()]] - `calls` [EXTRACTED]

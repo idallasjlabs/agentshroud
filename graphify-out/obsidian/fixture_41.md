@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_benchmark_regression.py"
+community: ".config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - community/config
 ---
 
 # fixture
 
 ## Connections
-- [[_write_results()]] - `references` [EXTRACTED]
+- [[dot-config()]] - `references` [EXTRACTED]
+- [[dot-manager()_1]] - `references` [EXTRACTED]
+- [[dot-temp_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/config

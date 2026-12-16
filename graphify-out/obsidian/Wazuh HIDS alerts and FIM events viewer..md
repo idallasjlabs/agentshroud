@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "get"
+community: "management.py"
 location: "L538"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get
+  - community/managementpy
 ---
 
 # Wazuh HIDS alerts and FIM events viewer.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[wazuh_dashboard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get
+#graphify/rationale #graphify/EXTRACTED #community/managementpy

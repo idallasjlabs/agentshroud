@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
+source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L158"
+community: "FalcoAlertWatcher"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/FalcoAlertWatcher
 ---
 
 # .stop()
 
 ## Connections
-- [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[Stop the CONNECT proxy server.]] - `rationale_for` [EXTRACTED]
+- [[FalcoAlertWatcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

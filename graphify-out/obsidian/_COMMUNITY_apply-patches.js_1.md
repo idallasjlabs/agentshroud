@@ -14,8 +14,8 @@ members: 12
 - [[Patch 2 Telegram Binding]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[Patch 3 Telegram Bot Token (if $TELEGRAM_BOT_TOKEN is set)]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[Patches Applied]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
-- [[Purpose_9]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
-- [[Related Notes_9]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Purpose_8]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
+- [[Related Notes_8]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[Usage_1]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[Why Required]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md
 - [[apply-patches.js_1]] - document - docs/vault/02 - Modules/JavaScript/apply-patches.js.md

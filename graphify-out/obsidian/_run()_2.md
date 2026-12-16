@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L2833"
+community: "_retry"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/_retry
 ---
 
 # _run()
 
 ## Connections
-- [[dot-_token()]] - `indirect_call` [INFERRED]
-- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
-- [[trigger_cve_report()]] - `contains` [EXTRACTED]
+- [[_call_with_deadline()]] - `contains` [EXTRACTED]
+- [[fn()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/_retry

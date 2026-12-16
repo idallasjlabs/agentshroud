@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "CompetitiveIntelReport"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/CompetitiveIntelReport
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-expand_key_path()]] - `references` [EXTRACTED]
-- [[dot-expand_known_hosts()]] - `references` [EXTRACTED]
+- [[dot-report_id_not_empty()]] - `references` [EXTRACTED]
+- [[dot-source_not_empty()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport

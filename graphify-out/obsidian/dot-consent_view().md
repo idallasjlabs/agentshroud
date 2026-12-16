@@ -12,7 +12,7 @@ tags:
 # .consent_view()
 
 ## Connections
-- [[Any_43]] - `references` [EXTRACTED]
+- [[Any_33]] - `references` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

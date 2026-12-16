@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "BrowserSecurityGuard"
+community: "test_privilege_separation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/test_privilege_separationpy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_3]] - `references` [EXTRACTED]
+- [[enforce_config()]] - `references` [EXTRACTED]
+- [[middleware_manager()]] - `references` [EXTRACTED]
+- [[strict_sandbox()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy

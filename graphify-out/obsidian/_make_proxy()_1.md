@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "_make_proxy"
+community: "test_progressive_lockdown.py"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/test_progressive_lockdownpy
 ---
 
 # _make_proxy()
@@ -24,10 +24,10 @@ tags:
 - [[dot-test_unlock_known_user_succeeds()]] - `calls` [EXTRACTED]
 - [[dot-test_unlock_unknown_user_reports_no_state()]] - `calls` [EXTRACTED]
 - [[dot-test_unlock_without_user_id_shows_usage()]] - `calls` [EXTRACTED]
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[Return a TelegramAPIProxy wired with fake deps (no real HTTP).]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `calls` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

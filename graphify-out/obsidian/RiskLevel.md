@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_assess_risk()]] - `references` [EXTRACTED]
-- [[Enum_1]] - `inherits` [EXTRACTED]
+- [[Enum_2]] - `inherits` [EXTRACTED]
 - [[Risk assessment levels for egress requests.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]

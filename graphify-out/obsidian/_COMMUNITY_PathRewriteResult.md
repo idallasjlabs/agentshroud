@@ -28,10 +28,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_PathIsolationManager]]
-- 3 edges to [[_COMMUNITY_PathIsolationConfig]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_TestPathIsolationManager]]
 - 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
 
 ## Top bridge nodes
 - [[path_isolation.py]] - degree 6, connects to 4 communities

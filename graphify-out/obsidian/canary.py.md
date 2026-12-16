@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[CanaryCheck]] - `contains` [EXTRACTED]
-- [[CanaryResult_2]] - `contains` [EXTRACTED]
+- [[CanaryResult_1]] - `contains` [EXTRACTED]
 - [[run_canary()]] - `contains` [EXTRACTED]
 - [[test_canary.py]] - `imports_from` [EXTRACTED]
 

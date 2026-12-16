@@ -16,7 +16,7 @@ tags:
 - [[Configuration_4]] - `contains` [EXTRACTED]
 - [[Integration_2]] - `contains` [EXTRACTED]
 - [[Key Features_2]] - `contains` [EXTRACTED]
-- [[License_5]] - `contains` [EXTRACTED]
+- [[License_4]] - `contains` [EXTRACTED]
 - [[Limitations]] - `contains` [EXTRACTED]
 - [[Overview_11]] - `contains` [EXTRACTED]
 - [[Publishing to ClawHub]] - `contains` [EXTRACTED]

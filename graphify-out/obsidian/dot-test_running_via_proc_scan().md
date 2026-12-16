@@ -16,6 +16,6 @@ tags:
 - [[__init__()_3]] - `contains` [EXTRACTED]
 - [[_patch_open()]] - `calls` [EXTRACTED]
 - [[connect()_1]] - `contains` [EXTRACTED]
-- [[settimeout()_1]] - `contains` [EXTRACTED]
+- [[settimeout()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

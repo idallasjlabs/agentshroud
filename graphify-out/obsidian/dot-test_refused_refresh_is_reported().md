@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "EdgeStore"
+community: "_linked"
 location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_linked
 ---
 
 # .test_refused_refresh_is_reported()
@@ -15,4 +15,4 @@ tags:
 - [[TestKilledAuthIsAuditedAndRecoverable]] - `method` [EXTRACTED]
 - [[_linked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_linked

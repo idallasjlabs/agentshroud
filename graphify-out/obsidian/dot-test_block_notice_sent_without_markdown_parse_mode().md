@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Block notices should be sent as plain text to avoid Telegram Markdown 400…]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
-- [[fake_urlopen()_1]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_19]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_urlopen()_2]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_update

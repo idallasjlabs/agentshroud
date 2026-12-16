@@ -12,8 +12,8 @@ tags:
 # ToolChainAnalyzer
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_10]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_11]] - `method` [EXTRACTED]
 - [[dot-_calculate_risk_score()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_chain_patterns()]] - `method` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-_load_default_patterns()]] - `method` [EXTRACTED]
 - [[dot-_matches_source_pattern()]] - `method` [EXTRACTED]
 - [[dot-_trigger_alert()_1]] - `method` [EXTRACTED]
-- [[dot-add_alert_callback()]] - `method` [EXTRACTED]
+- [[dot-add_alert_callback()_2]] - `method` [EXTRACTED]
 - [[dot-analyze_tool_call()]] - `method` [EXTRACTED]
 - [[dot-analyzer()]] - `calls` [EXTRACTED]
 - [[dot-analyzer()_1]] - `calls` [EXTRACTED]

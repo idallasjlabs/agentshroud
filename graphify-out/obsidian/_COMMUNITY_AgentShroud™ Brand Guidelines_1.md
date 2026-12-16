@@ -14,7 +14,7 @@ members: 14
 - [[Communication Templates_1]] - document - docker/config/openclaw/workspace/BRAND.md
 - [[Elevator pitch_1]] - document - docker/config/openclaw/workspace/BRAND.md
 - [[Key Messaging_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[License_9]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[License_8]] - document - docker/config/openclaw/workspace/BRAND.md
 - [[Logo Usage_3]] - document - docker/config/openclaw/workspace/BRAND.md
 - [[One-liner_1]] - document - docker/config/openclaw/workspace/BRAND.md
 - [[Social Handles_1]] - document - docker/config/openclaw/workspace/BRAND.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard.py"
 type: "rationale"
-community: "TestResourceGuard"
+community: "ResourceGuard"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestResourceGuard
+  - community/ResourceGuard
 ---
 
 # Tests for Resource Exhaustion Guard
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resource_guard.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

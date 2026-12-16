@@ -20,7 +20,7 @@ members: 23
 - [[Gateway Authentication]] - document - docs/archive/README.md
 - [[Getting Help_2]] - document - docs/archive/README.md
 - [[Important Files]] - document - docs/archive/README.md
-- [[License_6]] - document - docs/archive/README.md
+- [[License_5]] - document - docs/archive/README.md
 - [[Our Solution Isolation Layers]] - document - docs/archive/README.md
 - [[Project Philosophy]] - document - docs/archive/README.md
 - [[Quick Reference_17]] - document - docs/archive/README.md

@@ -1,17 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: ".config"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/config
+  - community/test_e2e_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()_3]] - `references` [EXTRACTED]
-- [[dot-hardening()]] - `references` [EXTRACTED]
+- [[egress_filter()]] - `references` [EXTRACTED]
+- [[forwarder()]] - `references` [EXTRACTED]
+- [[pii_config()_1]] - `references` [EXTRACTED]
+- [[pipeline()_2]] - `references` [EXTRACTED]
+- [[prompt_guard()_2]] - `references` [EXTRACTED]
+- [[sanitizer()_4]] - `references` [EXTRACTED]
+- [[trust_manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/config
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

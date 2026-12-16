@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_skill_guard.py"
+community: "OutputSchemaEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_skill_guardpy
+  - community/OutputSchemaEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_2]] - `references` [EXTRACTED]
-- [[guard()_2]] - `references` [EXTRACTED]
+- [[enforcer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

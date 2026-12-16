@@ -12,8 +12,8 @@ tags:
 # FetchOutcome
 
 ## Connections
-- [[dot-__call__()_10]] - `calls` [EXTRACTED]
-- [[dot-__call__()_8]] - `references` [EXTRACTED]
+- [[dot-__call__()_11]] - `calls` [EXTRACTED]
+- [[dot-__call__()_10]] - `references` [EXTRACTED]
 - [[dot-ok()]] - `method` [EXTRACTED]
 - [[Result of re-fetching a candidate citation URL through the web proxy.]] - `rationale_for` [EXTRACTED]
 - [[TestFetchOutcome]] - `uses` [INFERRED]

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "EnhancedApprovalQueue"
-location: "L57"
+community: "SSHProxy"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/SSHProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Facade_1]] - `method` [EXTRACTED]
+- [[SSHConfig]] - `references` [EXTRACTED]
+- [[SSHProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

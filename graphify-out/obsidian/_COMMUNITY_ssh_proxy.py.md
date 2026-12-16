@@ -10,8 +10,8 @@ members: 9
 ## Members
 - [[Configured Hosts]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
 - [[Key Class `SSHProxy`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Purpose_17]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Related Notes_21]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Purpose_16]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Related Notes_20]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
 - [[Responsibilities_11]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
 - [[Security Notes]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
 - [[`execute(host str, command str, session_id str) → SSHExecResult`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md

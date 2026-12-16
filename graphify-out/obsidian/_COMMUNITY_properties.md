@@ -21,10 +21,10 @@ members: 17
 - [[per_client_per_minute]] - code - config/inbound-edge/schema.json
 - [[properties_1]] - code - config/inbound-edge/schema.json
 - [[required_2]] - code - config/inbound-edge/schema.json
+- [[type_16]] - code - config/inbound-edge/schema.json
+- [[type_17]] - code - config/inbound-edge/schema.json
+- [[type_18]] - code - config/inbound-edge/schema.json
 - [[type_19]] - code - config/inbound-edge/schema.json
-- [[type_20]] - code - config/inbound-edge/schema.json
-- [[type_21]] - code - config/inbound-edge/schema.json
-- [[type_22]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[SessionManager]] - `uses` [INFERRED]
-- [[fixture_103]] - `references` [EXTRACTED]
+- [[fixture_100]] - `references` [EXTRACTED]
 - [[test_session_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

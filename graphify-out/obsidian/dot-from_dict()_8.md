@@ -1,42 +1,31 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "A2APolicyConfig"
-location: "L210"
+community: "PrivacyPolicyEnforcer"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/PrivacyPolicyEnforcer
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_configured_allowlist_still_works_alongside_fail_closed_default()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_empty_dict_is_fail_closed()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_none_is_fail_closed()]] - `calls` [EXTRACTED]
-- [[dot-test_invalid_default_action_string_falls_back_to_deny()]] - `calls` [EXTRACTED]
-- [[dot-test_owner_bypass_is_always_false_regardless_of_input()]] - `calls` [EXTRACTED]
-- [[A2APolicyAction]] - `calls` [EXTRACTED]
-- [[A2APolicyConfig]] - `method` [EXTRACTED]
-- [[Any_54]] - `references` [EXTRACTED]
-- [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - `rationale_for` [EXTRACTED]
-- [[_base_config()]] - `calls` [EXTRACTED]
-- [[_base_policy_engine()]] - `calls` [EXTRACTED]
-- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `calls` [EXTRACTED]
-- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `calls` [EXTRACTED]
-- [[test_default_action_allow_lets_unlisted_peers_through_to_risk_tier_check()]] - `calls` [EXTRACTED]
-- [[test_deny_wins_over_allow_for_a_peer_on_both_lists()]] - `calls` [EXTRACTED]
-- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `calls` [EXTRACTED]
-- [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - `calls` [EXTRACTED]
-- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - `calls` [EXTRACTED]
-- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - `calls` [EXTRACTED]
-- [[test_owner_bypass_defaults_false_and_does_not_bypass_a2a_high_risk()]] - `calls` [EXTRACTED]
-- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - `calls` [EXTRACTED]
-- [[test_process_inbound_request_task_ownership_violation_blocked()]] - `calls` [EXTRACTED]
-- [[test_proxy_without_trust_manager_does_not_raise()]] - `calls` [EXTRACTED]
-- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `calls` [EXTRACTED]
-- [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - `calls` [EXTRACTED]
-- [[test_task_ownership_violation_records_a2a_violation_type()]] - `calls` [EXTRACTED]
+- [[dot-default()]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
+- [[dot-test_audit_disabled_globally()]] - `calls` [EXTRACTED]
+- [[dot-test_collaborator_allowed_shared_service()]] - `calls` [EXTRACTED]
+- [[dot-test_extra_pattern_redacted()]] - `calls` [EXTRACTED]
+- [[dot-test_extra_redact_patterns_loaded()]] - `calls` [EXTRACTED]
+- [[dot-test_from_dict_adds_new_service()]] - `calls` [EXTRACTED]
+- [[dot-test_from_dict_overrides_existing()]] - `calls` [EXTRACTED]
+- [[dot-test_from_dict_unknown_privacy_defaults_to_private()]] - `calls` [EXTRACTED]
+- [[dot-test_group_member_allowed_group_only_service()]] - `calls` [EXTRACTED]
+- [[dot-test_invalid_extra_pattern_does_not_crash()]] - `calls` [EXTRACTED]
+- [[dot-test_non_group_member_blocked_from_group_only_service()]] - `calls` [EXTRACTED]
+- [[Parse from a YAMLdict representation. Example YAML privacy services gmail…]] - `rationale_for` [EXTRACTED]
+- [[PrivacyPolicy]] - `method` [EXTRACTED]
+- [[ServicePolicy]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

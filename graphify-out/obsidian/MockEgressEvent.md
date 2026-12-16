@@ -12,7 +12,7 @@ tags:
 # MockEgressEvent
 
 ## Connections
-- [[dot-__init__()_38]] - `method` [EXTRACTED]
+- [[dot-__init__()_43]] - `method` [EXTRACTED]
 - [[test_web_proxy_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

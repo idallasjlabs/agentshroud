@@ -12,8 +12,8 @@ tags:
 # write_gallery()
 
 ## Connections
-- [[Path_9]] - `references` [EXTRACTED]
+- [[Path_13]] - `references` [EXTRACTED]
 - [[gen.py]] - `contains` [EXTRACTED]
-- [[main()_8]] - `calls` [EXTRACTED]
+- [[main()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/genpy

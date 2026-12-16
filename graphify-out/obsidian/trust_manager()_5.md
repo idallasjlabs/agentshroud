@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_115]] - `references` [EXTRACTED]
+- [[fixture_99]] - `references` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

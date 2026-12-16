@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # IntEnum
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BotIncidentSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -35,7 +35,7 @@ members: 48
 - [[Expected keys are present in docker.env after a switch.]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[HERMES_MAIN_MODEL and OPENCLAW_MAIN_MODEL must reference the same model.]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[Parse a docker.env file into a dict.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[Path_9]] - code
+- [[Path_10]] - code
 - [[Returns (env_after_first_run, env_after_second_run).]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[Run switch_model.sh with mocked external commands.]] - rationale - gateway/tests/test_switch_model_idempotent.py
 - [[TestSwitchModelBothBots]] - code - gateway/tests/test_switch_model_idempotent.py

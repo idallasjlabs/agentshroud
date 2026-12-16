@@ -1,18 +1,25 @@
 ---
-source_file: "gateway/tests/test_web_api_coverage.py"
+source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "test_web_api_coverage.py"
-location: "L59"
+community: "load_config"
+location: "L79"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_web_api_coveragepy
+  - graphify/INFERRED
+  - community/load_config
 ---
 
 # client()
 
 ## Connections
-- [[fixture_114]] - `references` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
+- [[ApprovalQueue]] - `uses` [INFERRED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[MultiAgentRouter]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[SSHProxy]] - `uses` [INFERRED]
+- [[Set up app state and provide TestClient.]] - `rationale_for` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_136]] - `references` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_web_api_coveragepy
+#graphify/code #graphify/INFERRED #community/load_config

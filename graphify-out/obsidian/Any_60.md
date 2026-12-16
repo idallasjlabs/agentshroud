@@ -1,17 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "ApprovalHardening"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/ApprovalHardening
 ---
 
 # Any
 
 ## Connections
-- [[dot-check_permission()]] - `references` [EXTRACTED]
-- [[dot-get_user_permissions_summary()]] - `references` [EXTRACTED]
+- [[dot-_check_description_parameter_mismatch()]] - `references` [EXTRACTED]
+- [[dot-_check_parameter_obfuscation()]] - `references` [EXTRACTED]
+- [[dot-_check_repeat_request_patterns()]] - `references` [EXTRACTED]
+- [[dot-_create_parameter_fingerprint()]] - `references` [EXTRACTED]
+- [[dot-_format_parameters_with_highlighting()]] - `references` [EXTRACTED]
+- [[dot-analyze_request()]] - `references` [EXTRACTED]
+- [[dot-format_hardened_message()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_18]] - `references` [EXTRACTED]
+- [[dot-is_request_in_cooldown()]] - `references` [EXTRACTED]
+- [[dot-record_denied_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/ApprovalHardening

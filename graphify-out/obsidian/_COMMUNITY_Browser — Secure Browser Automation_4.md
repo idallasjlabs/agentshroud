@@ -36,7 +36,7 @@ members: 30
 - [[Security Guarantees_3]] - document - .agents/skills/browser/SKILL.md
 - [[Take Screenshot_2]] - document - .agents/skills/browser/SKILL.md
 - [[Troubleshooting_32]] - document - .agents/skills/browser/SKILL.md
-- [[Usage_103]] - document - .agents/skills/browser/SKILL.md
+- [[Usage_101]] - document - .agents/skills/browser/SKILL.md
 - [[browserSKILL]] - document - .agents/skills/browser/SKILL.md
 
 ## Live Query (requires Dataview plugin)

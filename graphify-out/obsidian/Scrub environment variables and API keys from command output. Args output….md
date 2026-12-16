@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "deep_security_test"
+community: "EnvironmentGuard"
 location: "L217"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/EnvironmentGuard
 ---
 
 # Scrub environment variables and API keys from command output. Args: output:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-scrub_command_output()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/EnvironmentGuard

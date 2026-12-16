@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/encoding_detector.py"
+source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "test_redteam_probes.py"
-location: "L69"
+community: "test_http_proxy.py"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/test_http_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EncodingConfig]] - `calls` [EXTRACTED]
-- [[EncodingDetector]] - `method` [EXTRACTED]
+- [[_MockWriter_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

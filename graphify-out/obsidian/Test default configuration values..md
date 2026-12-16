@@ -12,6 +12,6 @@ tags:
 # Test default configuration values.
 
 ## Connections
-- [[dot-test_default_config()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ApprovalHardeningConfig

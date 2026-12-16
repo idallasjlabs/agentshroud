@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "test_redteam_probes.py"
+community: "lifespan.py"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/lifespanpy
 ---
 
 # _make_full_pipeline()
@@ -21,11 +21,11 @@ tags:
 - [[PromptGuard]] - `calls` [EXTRACTED]
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
 - [[TrustConfig]] - `calls` [EXTRACTED]
-- [[TrustLevel]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
 - [[TrustManager]] - `calls` [EXTRACTED]
 - [[_make_approval_queue()]] - `calls` [EXTRACTED]
 - [[_make_pii_sanitizer()]] - `calls` [EXTRACTED]
-- [[pipeline()_2]] - `calls` [EXTRACTED]
+- [[pipeline()_1]] - `calls` [EXTRACTED]
 - [[test_context_poisoning_blocked()]] - `calls` [EXTRACTED]
 - [[test_encoding_detector_base64_outbound()]] - `calls` [EXTRACTED]
 - [[test_encoding_detector_catches_base64_inbound()]] - `calls` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[test_session_isolation()]] - `calls` [EXTRACTED]
 - [[test_trust_escalation_blocked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -1,20 +1,21 @@
 ---
-source_file: "gateway/tests/test_chat_completions_alias.py"
+source_file: "gateway/tests/test_e2e.py"
 type: "code"
-community: "app"
-location: "L27"
+community: "lifespan"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/lifespan
 ---
 
 # client()
 
 ## Connections
-- [[AsyncMock]] - `calls` [INFERRED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_50]] - `references` [EXTRACTED]
-- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
+- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_61]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_e2e.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/lifespan

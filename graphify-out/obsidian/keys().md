@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/routes.py"
 type: "code"
-community: "EdgeOAuthService"
+community: "test_edge_service_routes.py"
 location: "L46"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EdgeOAuthService
+  - community/test_edge_service_routespy
 ---
 
 # keys()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_methods()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/EdgeOAuthService
+#graphify/code #graphify/INFERRED #community/test_edge_service_routespy

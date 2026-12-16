@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MCP-Specific]] - `contains` [EXTRACTED]
 - [[Organization]] - `contains` [EXTRACTED]
-- [[Security_7]] - `contains` [EXTRACTED]
+- [[Security_4]] - `contains` [EXTRACTED]
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE

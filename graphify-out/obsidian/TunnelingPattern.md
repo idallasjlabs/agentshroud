@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "web_proxy.py"
+community: ".__init__"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/__init__
 ---
 
 # TunnelingPattern
@@ -15,4 +15,4 @@ tags:
 - [[dot-_detect_tunneling()]] - `calls` [EXTRACTED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/__init__

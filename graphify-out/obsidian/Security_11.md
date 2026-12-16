@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: ".omp/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "[1.3.0] \"Reliability\" (2026-07-21)"
-location: "L436"
+community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
+location: "L300"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/130_Reliability_2026-07-21
+  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
 ---
 
 # Security
 
 ## Connections
-- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - `contains` [EXTRACTED]
+- [[Best Practices_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/130_Reliability_2026-07-21
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE

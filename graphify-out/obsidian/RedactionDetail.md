@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "AgentTarget"
+community: "ApprovalRequest"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ApprovalRequest
 ---
 
 # RedactionDetail
@@ -18,15 +18,15 @@ tags:
 - [[dot-test_process_tool_result_success()]] - `calls` [EXTRACTED]
 - [[dot-test_sanitize_dict_with_pii()]] - `calls` [EXTRACTED]
 - [[dot-test_sanitize_string_with_pii()]] - `calls` [EXTRACTED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[Individual redaction record]] - `rationale_for` [EXTRACTED]
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[TestMiddlewareIntegration]] - `uses` [INFERRED]
 - [[TestRealWorldScenarios]] - `uses` [INFERRED]
-- [[TestToolResultSanitizer]] - `uses` [INFERRED]
+- [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[_analyze_and_anonymize()]] - `calls` [EXTRACTED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 - [[sanitizer.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

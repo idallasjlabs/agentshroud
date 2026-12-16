@@ -19,7 +19,7 @@ tags:
 - [[dot-test_disallowed_vault_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_empty_reference_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_missing_op_prefix_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_path_traversal_blocked()]] - `method` [EXTRACTED]
+- [[dot-test_path_traversal_blocked()_1]] - `method` [EXTRACTED]
 - [[test_op_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

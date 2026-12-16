@@ -1,30 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "test_dashboard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/test_dashboardpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_approval_decision_valid()]] - `references` [EXTRACTED]
-- [[test_approval_request_valid()]] - `references` [EXTRACTED]
-- [[test_forward_request_valid()]] - `references` [EXTRACTED]
-- [[test_forward_request_validation_empty_content()]] - `references` [EXTRACTED]
-- [[test_forward_request_validation_invalid_source()]] - `references` [EXTRACTED]
-- [[test_global_exception_handler()]] - `references` [EXTRACTED]
-- [[test_global_exception_handler_http_exception()]] - `references` [EXTRACTED]
-- [[test_lifespan_initialization()]] - `references` [EXTRACTED]
-- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - `references` [EXTRACTED]
-- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - `references` [EXTRACTED]
-- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - `references` [EXTRACTED]
-- [[test_log_requests_middleware()]] - `references` [EXTRACTED]
-- [[test_security_headers_middleware_catches_exception_group()]] - `references` [EXTRACTED]
-- [[test_security_headers_middleware_normal_response()]] - `references` [EXTRACTED]
-- [[test_security_headers_middleware_reraises_non_group()]] - `references` [EXTRACTED]
+- [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - `references` [EXTRACTED]
+- [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - `references` [EXTRACTED]
+- [[test_dashboard.py]] - `imports` [EXTRACTED]
+- [[test_dashboard_has_csp_header()]] - `references` [EXTRACTED]
+- [[test_dashboard_requires_auth()]] - `references` [EXTRACTED]
+- [[test_dashboard_serves_html()]] - `references` [EXTRACTED]
+- [[test_dashboard_stats_endpoint()]] - `references` [EXTRACTED]
+- [[test_dashboard_stats_requires_auth()]] - `references` [EXTRACTED]
+- [[test_dashboard_xss_prevention()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

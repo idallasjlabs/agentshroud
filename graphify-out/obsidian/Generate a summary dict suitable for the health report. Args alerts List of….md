@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/security/wazuh_client.py"
 type: "rationale"
-community: "test_security_toolchain.py"
-location: "L269"
+community: "get_wazuh_summary"
+location: "L176"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/get_wazuh_summary
 ---
 
 # Generate a summary dict suitable for the health report. Args: alerts: List of…
 
 ## Connections
-- [[generate_summary()]] - `rationale_for` [EXTRACTED]
+- [[generate_summary()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/rationale #graphify/EXTRACTED #community/get_wazuh_summary

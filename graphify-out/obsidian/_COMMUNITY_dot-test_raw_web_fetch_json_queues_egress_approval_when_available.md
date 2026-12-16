@@ -22,7 +22,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_7]]
+- 1 edge to [[_COMMUNITY_asyncio_6]]
 
 ## Top bridge nodes
 - [[dot-test_raw_web_fetch_json_queues_egress_approval_when_available()]] - degree 5, connects to 3 communities

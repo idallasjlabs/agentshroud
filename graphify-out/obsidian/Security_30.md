@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Fixed"
-location: "L1082"
+community: "Changelog — AgentShroud™"
+location: "L618"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fixed
+  - community/Changelog__AgentShroud
 ---
 
 # Security
 
 ## Connections
-- [[Fixed_13]] - `contains` [EXTRACTED]
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fixed
+#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud

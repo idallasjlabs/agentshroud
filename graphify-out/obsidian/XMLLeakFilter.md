@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "run"
+community: "MiddlewareManager"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/MiddlewareManager
 ---
 
 # XMLLeakFilter
 
 ## Connections
-- [[dot-__init__()_208]] - `calls` [EXTRACTED]
-- [[dot-__init__()_183]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_210]] - `method` [EXTRACTED]
 - [[dot-filter_function_calls_only()]] - `method` [EXTRACTED]
-- [[dot-filter_response()_1]] - `method` [EXTRACTED]
+- [[dot-filter_response()_2]] - `method` [EXTRACTED]
 - [[dot-scan_command_injection()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_25]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_31]] - `calls` [EXTRACTED]
 - [[dot-xml_filter()]] - `calls` [EXTRACTED]
 - [[Filter to remove sensitive XML and path information from outbound responses.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
 - [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

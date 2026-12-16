@@ -34,7 +34,7 @@ members: 36
 - [[Related Skills_88]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Role_113]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Scenario Development → Production_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Security_15]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Security_9]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Switch AWS Profile for MCP_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 - [[Troubleshooting_15]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md

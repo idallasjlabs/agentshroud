@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "web_proxy.py"
+community: ".__init__"
 location: "L226"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/__init__
 ---
 
 # Known private ranges should be detected.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_private_ip_detection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/web_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/__init__

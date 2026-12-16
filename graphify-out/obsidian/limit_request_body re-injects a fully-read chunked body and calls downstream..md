@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "rationale"
-community: "test_main_simple.py"
+community: "ApprovalRequest"
 location: "L137"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_main_simplepy
+  - community/ApprovalRequest
 ---
 
 # limit_request_body re-injects a fully-read chunked body and calls downstream.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

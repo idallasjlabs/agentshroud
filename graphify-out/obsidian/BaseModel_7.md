@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_is_op_reference_allowed"
+community: "CompetitiveIntelReport"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/CompetitiveIntelReport
 ---
 
 # BaseModel
 
 ## Connections
-- [[MCPProxyRequest]] - `inherits` [EXTRACTED]
-- [[MCPResultRequest]] - `inherits` [EXTRACTED]
-- [[OpProxyRequest]] - `inherits` [EXTRACTED]
+- [[Citation]] - `inherits` [EXTRACTED]
+- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
+- [[CompetitorEntry]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport

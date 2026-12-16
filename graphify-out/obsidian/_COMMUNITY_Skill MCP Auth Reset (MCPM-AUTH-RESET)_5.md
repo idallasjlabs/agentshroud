@@ -34,7 +34,7 @@ members: 32
 - [[Step 3 Verify Authentication_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Step 4 Restart Claude Code_5]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Troubleshooting_27]] - document - .omp/agents/i-mcpm-auth-reset.md
-- [[Usage_99]] - document - .omp/agents/i-mcpm-auth-reset.md
+- [[Usage_97]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Verification Checklist_6]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_10]] - document - .omp/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_11]] - document - .omp/agents/i-mcpm-auth-reset.md

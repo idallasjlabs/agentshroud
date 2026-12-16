@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "DataLedger"
+community: "load_config"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/load_config
 ---
 
 # sanitizer()
@@ -16,6 +16,6 @@ tags:
 - [[GatewayConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_133]] - `references` [EXTRACTED]
+- [[fixture_132]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataLedger
+#graphify/code #graphify/EXTRACTED #community/load_config

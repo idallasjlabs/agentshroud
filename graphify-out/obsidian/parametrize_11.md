@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_write"
+community: "TestComplianceMaths"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_write
+  - community/TestComplianceMaths
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_invalid_profile_refuses_to_load()]] - `references` [EXTRACTED]
+- [[dot-test_compliance_levels()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_write
+#graphify/code #graphify/EXTRACTED #community/TestComplianceMaths

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ServiceManager]] - `calls` [EXTRACTED]
 - [[TestServiceManagerGetLogs]] - `method` [EXTRACTED]
-- [[fixture_39]] - `references` [EXTRACTED]
+- [[fixture_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

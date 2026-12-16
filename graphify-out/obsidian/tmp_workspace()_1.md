@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_shared_memory.py"
+source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L55"
+community: "middleware.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/middlewarepy
 ---
 
 # tmp_workspace()
 
 ## Connections
-- [[fixture_87]] - `references` [EXTRACTED]
-- [[test_shared_memory.py]] - `contains` [EXTRACTED]
+- [[Isolated temporary workspace for session manager.]] - `rationale_for` [EXTRACTED]
+- [[fixture_12]] - `references` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

@@ -15,6 +15,6 @@ tags:
 - [[TestCheckClamd]] - `method` [EXTRACTED]
 - [[__init__()_5]] - `contains` [EXTRACTED]
 - [[connect()_3]] - `contains` [EXTRACTED]
-- [[settimeout()_3]] - `contains` [EXTRACTED]
+- [[settimeout()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

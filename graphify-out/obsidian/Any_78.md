@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/MiddlewareManager
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_208]] - `references` [EXTRACTED]
-- [[dot-_default_send()]] - `references` [EXTRACTED]
+- [[dot-__init__()_209]] - `references` [EXTRACTED]
+- [[dot-get_protection_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

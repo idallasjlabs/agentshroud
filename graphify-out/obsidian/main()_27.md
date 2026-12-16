@@ -2,7 +2,7 @@
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
 community: "discover_upstream_versions.py"
-location: "L349"
+location: "L1348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,5 +14,6 @@ tags:
 ## Connections
 - [[discover()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
+- [[run_inventory()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

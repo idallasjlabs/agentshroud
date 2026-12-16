@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "code"
-community: "run_canary"
+community: "lifespan"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_canary
+  - community/lifespan
 ---
 
 # CanaryCheck
@@ -16,4 +16,4 @@ tags:
 - [[canary.py]] - `contains` [EXTRACTED]
 - [[run_canary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_canary
+#graphify/code #graphify/EXTRACTED #community/lifespan

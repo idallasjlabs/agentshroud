@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/approval_queue/queue.py"
+source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: ".connect"
-location: "L350"
+community: "EdgeStore"
+location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/connect
+  - community/EdgeStore
 ---
 
 # .connect()
 
 ## Connections
-- [[Accept a WebSocket connection and add to connected set Args websocket…]] - `rationale_for` [EXTRACTED]
-- [[ApprovalQueue]] - `method` [EXTRACTED]
-- [[WebSocket_5]] - `references` [EXTRACTED]
+- [[Accept a WebSocket connection and add to connected set.]] - `rationale_for` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
+- [[WebSocket_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/connect
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

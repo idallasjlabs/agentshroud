@@ -12,7 +12,7 @@ tags:
 # .start()
 
 ## Connections
-- [[dot-_run()_3]] - `calls` [EXTRACTED]
+- [[dot-_run()_4]] - `calls` [EXTRACTED]
 - [[CronStateMonitor]] - `method` [EXTRACTED]
 - [[Start the poll loop as an asyncio task (idempotent).]] - `rationale_for` [EXTRACTED]
 - [[Task]] - `references` [EXTRACTED]

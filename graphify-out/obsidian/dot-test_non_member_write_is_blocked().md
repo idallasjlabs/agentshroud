@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "test_shared_memory_write_acl.py"
+community: "TestGroupMemoryWriteACL"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_shared_memory_write_aclpy
+  - community/TestGroupMemoryWriteACL
 ---
 
 # .test_non_member_write_is_blocked()
@@ -15,4 +15,4 @@ tags:
 - [[A user who is NOT a member of the target group cannot poison its memory.]] - `rationale_for` [EXTRACTED]
 - [[TestGroupMemoryWriteACL]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_shared_memory_write_aclpy
+#graphify/code #graphify/EXTRACTED #community/TestGroupMemoryWriteACL

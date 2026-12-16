@@ -1,20 +1,24 @@
 ---
-source_file: "gateway/proxy/sidecar.py"
+source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "SidecarScanner"
-location: "L66"
+community: "lifespan.py"
+location: "L705"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SidecarScanner
+  - community/lifespanpy
 ---
 
 # .scan()
 
 ## Connections
-- [[Scan a message through the security pipeline.]] - `rationale_for` [EXTRACTED]
-- [[ScanRequest]] - `references` [EXTRACTED]
-- [[ScanResponse]] - `calls` [EXTRACTED]
-- [[SidecarScanner]] - `method` [EXTRACTED]
+- [[dot-_check_encoded_content()]] - `calls` [EXTRACTED]
+- [[dot-_check_unicode_tricks()]] - `calls` [EXTRACTED]
+- [[dot-scan_tool_result()]] - `calls` [EXTRACTED]
+- [[PromptGuard]] - `method` [EXTRACTED]
+- [[Scan input text for prompt injection patterns. Args text The user input to…]] - `rationale_for` [EXTRACTED]
+- [[ScanResult]] - `calls` [EXTRACTED]
+- [[detect_base64_payloads()]] - `calls` [EXTRACTED]
+- [[normalize_input()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SidecarScanner
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

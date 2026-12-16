@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/soc/services.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "ServiceManager"
-location: "L218"
+community: "EgressFilter"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/EgressFilter
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_15]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `method` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[EgressFilterConfig]] - `references` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[get_egress_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

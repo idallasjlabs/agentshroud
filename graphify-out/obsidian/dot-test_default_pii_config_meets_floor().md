@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "lifespan.py"
+community: "ApprovalRequest"
 location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ApprovalRequest
 ---
 
 # .test_default_pii_config_meets_floor()
@@ -15,4 +15,4 @@ tags:
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[TestConfidenceFloor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

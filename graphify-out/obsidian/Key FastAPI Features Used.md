@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "ingest_api/main.py"
+community: "fastapi.md"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/fastapimd
 ---
 
 # Key FastAPI Features Used
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FastAPI_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/document #graphify/EXTRACTED #community/fastapimd

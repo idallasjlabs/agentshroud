@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "soc/models.py"
+community: "ContributorManager"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/ContributorManager
 ---
 
 # ContributorManager
 
 ## Connections
-- [[dot-__init__()_170]] - `method` [EXTRACTED]
+- [[dot-__init__()_50]] - `method` [EXTRACTED]
 - [[dot-_build_record()]] - `method` [EXTRACTED]
 - [[dot-_ensure_rbac()]] - `method` [EXTRACTED]
 - [[dot-_ensure_teams()]] - `method` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[test_soc_contributors.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/ContributorManager

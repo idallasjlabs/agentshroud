@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "DifferentialPIIDetector"
-location: "L277"
+community: "HTTPConnectProxy"
+location: "L180"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/DifferentialPIIDetector
+  - community/HTTPConnectProxy
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_presidio_exception_falls_back_to_regex()]] - `indirect_call` [INFERRED]
+- [[test_handle_client_swallows_generic_exception()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/DifferentialPIIDetector
+#graphify/code #graphify/INFERRED #community/HTTPConnectProxy

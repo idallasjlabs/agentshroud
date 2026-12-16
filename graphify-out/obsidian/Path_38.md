@@ -11,6 +11,6 @@ tags:
 # Path
 
 ## Connections
-- [[_write()_2]] - `references` [EXTRACTED]
+- [[_write()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

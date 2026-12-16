@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "rationale"
-community: "AgentTarget"
+community: "TestConfigValidation"
 location: "L121"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/TestConfigValidation
 ---
 
 # Test that invalid source is rejected
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_invalid_source_rejection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

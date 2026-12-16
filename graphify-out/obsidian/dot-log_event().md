@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "_StubAuditStore"
-location: "L452"
+community: "EgressAction"
+location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_StubAuditStore
+  - community/EgressAction
 ---
 
 # .log_event()
 
 ## Connections
-- [[_Event]] - `calls` [EXTRACTED]
-- [[_StubAuditStore]] - `method` [EXTRACTED]
+- [[FakeAuditStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_StubAuditStore
+#graphify/code #graphify/EXTRACTED #community/EgressAction

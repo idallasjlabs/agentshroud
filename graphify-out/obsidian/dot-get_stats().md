@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/ingest_api/ledger.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
 community: "lifespan.py"
-location: "L347"
+location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Any]] - `references` [EXTRACTED]
-- [[DataLedger]] - `method` [EXTRACTED]
-- [[Get aggregate statistics Returns Dictionary with total entries, by source, etc.]] - `rationale_for` [EXTRACTED]
+- [[Get filter statistics.]] - `rationale_for` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

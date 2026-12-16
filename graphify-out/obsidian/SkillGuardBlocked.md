@@ -12,10 +12,10 @@ tags:
 # SkillGuardBlocked
 
 ## Connections
-- [[dot-__init__()_27]] - `method` [EXTRACTED]
+- [[dot-__init__()_31]] - `method` [EXTRACTED]
 - [[Exception_3]] - `inherits` [EXTRACTED]
 - [[Raised when SkillGuard blocks a dangerous skill tree before deploy.]] - `rationale_for` [EXTRACTED]
 - [[_skills_reload_impl()]] - `calls` [EXTRACTED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_skills_reload_impl

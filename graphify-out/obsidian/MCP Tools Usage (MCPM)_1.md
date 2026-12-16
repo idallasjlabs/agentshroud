@@ -12,9 +12,9 @@ tags:
 # MCP Tools Usage (MCPM)
 
 ## Connections
-- [[Purpose_79]] - `contains` [EXTRACTED]
+- [[Purpose_81]] - `contains` [EXTRACTED]
 - [[Related Skills_43]] - `contains` [EXTRACTED]
-- [[Usage_51]] - `contains` [EXTRACTED]
+- [[Usage_49]] - `contains` [EXTRACTED]
 - [[hermesskillsi-mcpmREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_Tools_Usage_MCPM

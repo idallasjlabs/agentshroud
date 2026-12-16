@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_update"
-location: "L1728"
+community: "_run_forward"
+location: "L5431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_update
+  - community/_run_forward
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_allowed_collaborator_model_command_with_mention_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[_FakeResp]] - `calls` [EXTRACTED]
+- [[_run_forward()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_update
+#graphify/code #graphify/EXTRACTED #community/_run_forward

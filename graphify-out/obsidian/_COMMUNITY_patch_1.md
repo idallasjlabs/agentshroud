@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_resource_guard_limits.py]]
+- 2 edges to [[_COMMUNITY_ResourceGuard]]
 
 ## Top bridge nodes
 - [[TestCpuMemoryDiskLimits]] - degree 9, connects to 1 community

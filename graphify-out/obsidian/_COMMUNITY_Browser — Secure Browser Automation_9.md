@@ -37,7 +37,7 @@ members: 30
 - [[Security Guarantees_8]] - document - .omp/agents/browser.md
 - [[Take Screenshot_7]] - document - .omp/agents/browser.md
 - [[Troubleshooting_37]] - document - .omp/agents/browser.md
-- [[Usage_108]] - document - .omp/agents/browser.md
+- [[Usage_106]] - document - .omp/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

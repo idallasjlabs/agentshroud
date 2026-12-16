@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_web_api_coverage.py"
+source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "TestAgentshroudUpdates"
-location: "L668"
+community: "_get_gmail_app_password"
+location: "L131"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/TestAgentshroudUpdates
+  - graphify/EXTRACTED
+  - community/_get_gmail_app_password
 ---
 
 # fake_run()
 
 ## Connections
-- [[dot-test_check_updates_reports_behind()]] - `indirect_call` [INFERRED]
-- [[_gitless_run()]] - `indirect_call` [INFERRED]
+- [[dot-test_uses_existing_session_when_op_read_succeeds()]] - `contains` [EXTRACTED]
+- [[_completed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestAgentshroudUpdates
+#graphify/code #graphify/EXTRACTED #community/_get_gmail_app_password

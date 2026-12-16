@@ -12,17 +12,17 @@ tags:
 # MCPProxy
 
 ## Connections
-- [[dot-__init__()_84]] - `method` [EXTRACTED]
+- [[dot-__init__()_87]] - `method` [EXTRACTED]
 - [[dot-_emit_privacy_event()]] - `method` [EXTRACTED]
 - [[dot-_execute_tool_call()]] - `method` [EXTRACTED]
 - [[dot-_extract_egress_targets()]] - `method` [EXTRACTED]
 - [[dot-_sanitize_admin_private_data()]] - `method` [EXTRACTED]
 - [[dot-check_approval_required()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_9]] - `method` [EXTRACTED]
+- [[dot-get_stats()_13]] - `method` [EXTRACTED]
 - [[dot-mcp_proxy_with_approval()]] - `calls` [EXTRACTED]
 - [[dot-process_tool_call()]] - `method` [EXTRACTED]
 - [[dot-process_tool_result()]] - `method` [EXTRACTED]
-- [[dot-set_event_bus()]] - `method` [EXTRACTED]
+- [[dot-set_event_bus()_2]] - `method` [EXTRACTED]
 - [[dot-shutdown()]] - `method` [EXTRACTED]
 - [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
 - [[dot-test_egress_allows_non_url_tool_call()]] - `calls` [EXTRACTED]

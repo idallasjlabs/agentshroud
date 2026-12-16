@@ -12,10 +12,10 @@ members: 41
 - [[Build a system message with the current datetime for voice context.]] - rationale - voice_gateway/server.py
 - [[Build the per-device OTA token allowlist (SCRUM-58). Owner-gated rollout only…]] - rationale - voice_gateway/server.py
 - [[Constant-time allowlist check for an OTA ``token=`` value. Returns True when…]] - rationale - voice_gateway/server.py
-- [[Enum_14]] - code
+- [[Enum_16]] - code
 - [[FastAPI_2]] - code
 - [[Parse a spoken usetellaskswitch to modelagent command. Returns (kind,…]] - rationale - voice_gateway/server.py
-- [[Request_1]] - code
+- [[Request_2]] - code
 - [[Response]] - code
 - [[Return the requested volume (0-100, clamped) for a spoken set the volume…]] - rationale - voice_gateway/server.py
 - [[Send a heartbeat every 4 s to keep Tailscale Funnel relay and hotspot NAT alive.]] - rationale - voice_gateway/server.py
@@ -23,7 +23,7 @@ members: 41
 - [[Spoken answer for a volume READ query the tracked level, or a calibration hint…]] - rationale - voice_gateway/server.py
 - [[True for a spoken READ of the current volume (what's the volume, current…]] - rationale - voice_gateway/server.py
 - [[Voice Gateway — FastAPI app exposing GET health and WebSocket voice. Per-…]] - rationale - voice_gateway/server.py
-- [[WebSocket_2]] - code
+- [[WebSocket]] - code
 - [[_State]] - code - voice_gateway/server.py
 - [[__main__.py]] - code - voice_gateway/__main__.py
 - [[_answer_volume_query()]] - code - voice_gateway/server.py
@@ -42,7 +42,7 @@ members: 41
 - [[_voice_system_message()]] - code - voice_gateway/server.py
 - [[_warm()]] - code - voice_gateway/server.py
 - [[_watch_for_stop()]] - code - voice_gateway/server.py
-- [[api_route]] - code
+- [[api_route_1]] - code
 - [[firmware_bin()]] - code - voice_gateway/server.py
 - [[health()]] - code - voice_gateway/server.py
 - [[server.py]] - code - voice_gateway/server.py
@@ -59,15 +59,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_test_voice_latency_guard.py]]
-- 3 edges to [[_COMMUNITY__call_llm_stream]]
+- 3 edges to [[_COMMUNITY_mock_stream]]
+- 2 edges to [[_COMMUNITY_test_voice_gateway.py]]
 - 1 edge to [[_COMMUNITY_hermes_dashboard_ws_proxy]]
 - 1 edge to [[_COMMUNITY_test_voice_stt_model_ab.py]]
-- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_tts.py]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
-- [[server.py]] - degree 31, connects to 6 communities
+- [[server.py]] - degree 31, connects to 5 communities
 - [[voice_endpoint()]] - degree 15, connects to 2 communities
 - [[_effective_voice_model()]] - degree 4, connects to 1 community
 - [[health()]] - degree 3, connects to 1 community

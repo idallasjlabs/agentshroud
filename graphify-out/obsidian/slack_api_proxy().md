@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Request"
+community: "ingest_api/main.py"
 location: "L4721"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Request
+  - community/ingest_api/mainpy
 ---
 
 # slack_api_proxy()
 
 ## Connections
 - [[Proxy bot Slack Web API calls through SecurityPipeline. Restricted to the…]] - `rationale_for` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
-- [[api_route_1]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
+- [[api_route]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Request
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

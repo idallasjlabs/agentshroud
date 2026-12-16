@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_op_proxy.py"
+source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "_is_op_reference_allowed"
-location: "L121"
+community: "test_observatory_mode.py"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/test_observatory_modepy
 ---
 
 # client()
 
 ## Connections
-- [[auth_dep()_3]] - `indirect_call` [INFERRED]
-- [[fixture_98]] - `references` [EXTRACTED]
-- [[test_op_proxy.py]] - `contains` [EXTRACTED]
+- [[_make_app()]] - `calls` [EXTRACTED]
+- [[fixture_107]] - `references` [EXTRACTED]
+- [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

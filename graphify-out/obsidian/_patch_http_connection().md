@@ -23,7 +23,7 @@ tags:
 - [[Replace http.client.HTTPConnection so the in-function _UnixHTTP subclass…]] - `rationale_for` [EXTRACTED]
 - [[__init__()_2]] - `contains` [EXTRACTED]
 - [[getresponse()]] - `contains` [EXTRACTED]
-- [[request()]] - `contains` [EXTRACTED]
+- [[request()_1]] - `contains` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

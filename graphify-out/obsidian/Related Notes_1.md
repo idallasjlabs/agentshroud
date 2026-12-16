@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/pydantic.md"
+source_file: "docs/vault/06 - Containers & Services/volumes.md"
 type: "document"
-community: "ingest_api/main.py"
-location: "L53"
+community: "Docker Volumes"
+location: "L90"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Docker_Volumes
 ---
 
 # Related Notes
 
 ## Connections
-- [[Pydantic_1]] - `contains` [EXTRACTED]
+- [[Docker Volumes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/document #graphify/EXTRACTED #community/Docker_Volumes

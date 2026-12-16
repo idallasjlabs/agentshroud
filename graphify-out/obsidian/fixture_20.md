@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_group_isolation.py"
+community: "test_api_contract_fuzz.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_group_isolationpy
+  - community/test_api_contract_fuzzpy
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_1]] - `references` [EXTRACTED]
-- [[session_manager()_1]] - `references` [EXTRACTED]
-- [[shared_memory()_1]] - `references` [EXTRACTED]
-- [[teams()]] - `references` [EXTRACTED]
-- [[tmp_workspace()]] - `references` [EXTRACTED]
+- [[client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_group_isolationpy
+#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy

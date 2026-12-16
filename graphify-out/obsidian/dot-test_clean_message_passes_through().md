@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[BlockingPipeline]] - `calls` [EXTRACTED]
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Normal messages must pass through the pipeline unmodified.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockingPipeline

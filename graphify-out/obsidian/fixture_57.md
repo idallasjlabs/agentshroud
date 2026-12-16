@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_write"
+community: "TestProductionCompose"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_write
+  - community/TestProductionCompose
 ---
 
 # fixture
 
 ## Connections
-- [[_no_enable_env()]] - `references` [EXTRACTED]
+- [[dot-compose()]] - `references` [EXTRACTED]
+- [[dot-compose()_1]] - `references` [EXTRACTED]
+- [[dot-compose()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_write
+#graphify/code #graphify/EXTRACTED #community/TestProductionCompose

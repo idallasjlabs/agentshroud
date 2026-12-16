@@ -2,7 +2,7 @@
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
 community: "test_agent_cve_registry.py"
-location: "L18900"
+location: "L19332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # get_agent_cve_summary()
 
 ## Connections
-- [[Any_50]] - `references` [EXTRACTED]
+- [[Any_53]] - `references` [EXTRACTED]
 - [[Return a summary of the advisory registry for the specified agent. Counts are…]] - `rationale_for` [EXTRACTED]
 - [[_resolve_registries()]] - `calls` [EXTRACTED]
 - [[agent_cve_registry.py]] - `contains` [EXTRACTED]
@@ -25,7 +25,6 @@ tags:
 - [[test_empty_bot_id_raises_key_error()]] - `calls` [EXTRACTED]
 - [[test_hermes_by_severity_totals_match()]] - `calls` [EXTRACTED]
 - [[test_hermes_by_status_totals_match()]] - `calls` [EXTRACTED]
-- [[test_hermes_summary_count_is_fourteen()]] - `calls` [EXTRACTED]
 - [[test_hermes_summary_count_matches_registry()]] - `calls` [EXTRACTED]
 - [[test_hermes_summary_cves_is_hermes_list()]] - `calls` [EXTRACTED]
 - [[test_hermes_summary_keys()]] - `calls` [EXTRACTED]

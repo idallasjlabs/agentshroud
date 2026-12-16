@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "discover"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/discover
 ---
 
 # .test_retry_attempt_runs_with_ipv4_forced()
@@ -16,7 +16,7 @@ tags:
 - [[discover()]] - `calls` [INFERRED]
 - [[hub()_3]] - `contains` [EXTRACTED]
 - [[hub()_1]] - `indirect_call` [INFERRED]
-- [[recorder()]] - `contains` [EXTRACTED]
-- [[recorder()_3]] - `indirect_call` [INFERRED]
+- [[recorder()_4]] - `contains` [EXTRACTED]
+- [[recorder()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/discover

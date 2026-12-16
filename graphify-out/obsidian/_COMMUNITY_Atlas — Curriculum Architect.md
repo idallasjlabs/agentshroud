@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[Atlas — Curriculum Architect]] - document - .agents/skills/atlas/README.md
-- [[Purpose_46]] - document - .agents/skills/atlas/README.md
+- [[Purpose_48]] - document - .agents/skills/atlas/README.md
 - [[Related Skills_10]] - document - .agents/skills/atlas/README.md
-- [[Usage_18]] - document - .agents/skills/atlas/README.md
+- [[Usage_16]] - document - .agents/skills/atlas/README.md
 - [[atlasREADME]] - document - .agents/skills/atlas/README.md
 
 ## Live Query (requires Dataview plugin)

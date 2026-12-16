@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "EdgeStore"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/EdgeStore
 ---
 
 # ApprovalStore
 
 ## Connections
-- [[dot-__init__()_188]] - `references` [EXTRACTED]
-- [[dot-__init__()_91]] - `method` [EXTRACTED]
-- [[dot-close()_9]] - `method` [EXTRACTED]
+- [[dot-__init__()_91]] - `references` [EXTRACTED]
+- [[dot-__init__()_92]] - `method` [EXTRACTED]
+- [[dot-close()_8]] - `method` [EXTRACTED]
 - [[dot-initialize()_1]] - `method` [EXTRACTED]
-- [[dot-load_all()]] - `method` [EXTRACTED]
+- [[dot-load_all()_1]] - `method` [EXTRACTED]
 - [[dot-load_pending()]] - `method` [EXTRACTED]
 - [[dot-save()_2]] - `method` [EXTRACTED]
 - [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
@@ -37,8 +37,8 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
-- [[store()_1]] - `uses` [INFERRED]
 - [[store()_2]] - `uses` [INFERRED]
+- [[store()_3]] - `uses` [INFERRED]
 - [[temp_store()]] - `uses` [INFERRED]
 - [[test_approval_store.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

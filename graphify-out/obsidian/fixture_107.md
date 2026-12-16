@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/test_observatory_modepy
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()_4]] - `references` [EXTRACTED]
-- [[client()_17]] - `references` [EXTRACTED]
+- [[client()_15]] - `references` [EXTRACTED]
+- [[reset_env_and_task()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

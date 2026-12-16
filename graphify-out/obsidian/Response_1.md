@@ -11,6 +11,6 @@ tags:
 # Response
 
 ## Connections
-- [[dot-_handle()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

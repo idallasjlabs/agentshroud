@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestPostDeployDnsServers]] - `method` [EXTRACTED]
-- [[_block()]] - `calls` [EXTRACTED]
+- [[_block()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy

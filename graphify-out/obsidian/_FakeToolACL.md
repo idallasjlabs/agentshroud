@@ -12,8 +12,8 @@ tags:
 # _FakeToolACL
 
 ## Connections
-- [[dot-__init__()_144]] - `method` [EXTRACTED]
-- [[dot-can_use_tool()]] - `method` [EXTRACTED]
+- [[dot-__init__()_148]] - `method` [EXTRACTED]
+- [[dot-can_use_tool()_1]] - `method` [EXTRACTED]
 - [[Minimal ToolACLEnforcer stub that denies a named tool.]] - `rationale_for` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 - [[test_streaming_tool_acl_allows_permitted_tool()]] - `calls` [EXTRACTED]

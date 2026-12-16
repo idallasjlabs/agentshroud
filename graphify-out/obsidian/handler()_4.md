@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_fuzz.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L151"
+community: "EdgeStore"
+location: "L406"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_edge_service_routespy
+  - graphify/EXTRACTED
+  - community/EdgeStore
 ---
 
 # handler()
 
 ## Connections
-- [[test_shellish_input_never_executes()]] - `indirect_call` [INFERRED]
+- [[test_consent_route_error_paths()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

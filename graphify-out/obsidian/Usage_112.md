@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
+source_file: ".agents/agents/graphify.md"
 type: "document"
 community: "What You Must Do When Invoked"
-location: "L10"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Usage
 
 ## Connections
-- [[graphify_1]] - `contains` [EXTRACTED]
+- [[graphify_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

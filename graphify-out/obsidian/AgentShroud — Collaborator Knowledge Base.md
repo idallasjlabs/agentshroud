@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Collaboration Guidelines]] - `contains` [EXTRACTED]
-- [[Contact_1]] - `contains` [EXTRACTED]
+- [[Contact_2]] - `contains` [EXTRACTED]
 - [[Project Goals]] - `contains` [EXTRACTED]
 - [[What Does It Do]] - `contains` [EXTRACTED]
 - [[What is AgentShroud_1]] - `contains` [EXTRACTED]

@@ -8,11 +8,11 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[1. Summary line_12]] - document - reports/upgrade-2026-09-20-dev.md
-- [[2. Environment mapping_13]] - document - reports/upgrade-2026-09-20-dev.md
-- [[3. Upgrade table_8]] - document - reports/upgrade-2026-09-20-dev.md
-- [[4. Security findings_13]] - document - reports/upgrade-2026-09-20-dev.md
-- [[5. Verification evidence_12]] - document - reports/upgrade-2026-09-20-dev.md
+- [[1. Summary line_10]] - document - reports/upgrade-2026-09-20-dev.md
+- [[2. Environment mapping_11]] - document - reports/upgrade-2026-09-20-dev.md
+- [[3. Upgrade table_6]] - document - reports/upgrade-2026-09-20-dev.md
+- [[4. Security findings_11]] - document - reports/upgrade-2026-09-20-dev.md
+- [[5. Verification evidence_10]] - document - reports/upgrade-2026-09-20-dev.md
 - [[6. Breaking changes  manual follow-ups_6]] - document - reports/upgrade-2026-09-20-dev.md
 - [[7. Rollback instructions_7]] - document - reports/upgrade-2026-09-20-dev.md
 - [[8. Time spent_7]] - document - reports/upgrade-2026-09-20-dev.md

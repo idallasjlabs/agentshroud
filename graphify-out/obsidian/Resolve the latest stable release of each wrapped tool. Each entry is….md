@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
-community: "discover_upstream_versions.py"
-location: "L305"
+community: "discover"
+location: "L319"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/discover
 ---
 
 # Resolve the latest stable release of each wrapped tool. Each entry is…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[discover()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/rationale #graphify/EXTRACTED #community/discover

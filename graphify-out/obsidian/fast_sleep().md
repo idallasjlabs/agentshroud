@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "set_mode"
+community: "ModeRequest"
 location: "L220"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/set_mode
+  - community/ModeRequest
 ---
 
 # fast_sleep()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_auto_revert_restores_enforce()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/set_mode
+#graphify/code #graphify/INFERRED #community/ModeRequest

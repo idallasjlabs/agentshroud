@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "[1.2.3] — release/v1.2.3 (2026-06-29)"
-location: "L436"
+community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
+location: "L298"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/123__release/v123_2026-06-29
+  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
 ---
 
 # Security
 
 ## Connections
-- [[1.2.3 — releasev1.2.3 (2026-06-29)]] - `contains` [EXTRACTED]
+- [[Best Practices_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/123__release/v123_2026-06-29
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE

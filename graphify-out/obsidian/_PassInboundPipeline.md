@@ -12,7 +12,7 @@ tags:
 # _PassInboundPipeline
 
 ## Connections
-- [[dot-__init__()_56]] - `method` [EXTRACTED]
+- [[dot-__init__()_68]] - `method` [EXTRACTED]
 - [[dot-process_inbound()]] - `method` [EXTRACTED]
 - [[dot-process_outbound()]] - `method` [EXTRACTED]
 - [[Pipeline stub inbound passes through; outbound behavior injectable.]] - `rationale_for` [EXTRACTED]

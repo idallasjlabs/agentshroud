@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "._s"
+community: "TelegramAPIProxy"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_s
+  - community/TelegramAPIProxy
 ---
 
 # .test_per_chunk_normalisation()
@@ -16,4 +16,4 @@ tags:
 - [[TestSplitForSpeech]] - `method` [EXTRACTED]
 - [[split_for_speech normalises the full text so no markdown or tokens survive.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_s
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

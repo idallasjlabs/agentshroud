@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationConfig"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/test_edge_service_routespy
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_1]] - `references` [EXTRACTED]
+- [[secrets_dir()_1]] - `references` [EXTRACTED]
+- [[signed_descriptors()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

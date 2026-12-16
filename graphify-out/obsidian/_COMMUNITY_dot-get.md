@@ -11,7 +11,7 @@ members: 5
 - [[dot-_valid_id()]] - code - gateway/security/report_store.py
 - [[dot-get()]] - code - gateway/security/report_store.py
 - [[dot-list()]] - code - gateway/security/report_store.py
-- [[Any_8]] - code
+- [[Any_12]] - code
 - [[Metadata (no content) for all reports, newest first. O(n) file reads per call;…]] - rationale - gateway/security/report_store.py
 
 ## Live Query (requires Dataview plugin)

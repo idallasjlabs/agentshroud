@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "FakeCaller"
-location: "L58"
+community: ".get_role"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeCaller
+  - community/get_role
 ---
 
 # .is_owner()
 
 ## Connections
-- [[FakeCaller]] - `method` [EXTRACTED]
+- [[dot-get_role()]] - `calls` [EXTRACTED]
+- [[GroupRoleResolver]] - `method` [EXTRACTED]
+- [[Return True if user_id is the owner in group_chat_id.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeCaller
+#graphify/code #graphify/EXTRACTED #community/get_role

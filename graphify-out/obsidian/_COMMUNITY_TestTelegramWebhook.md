@@ -30,8 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_main_endpoints.py]]
-- 1 edge to [[_COMMUNITY_app]]
+- 2 edges to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
 - [[TestTelegramWebhook]] - degree 7, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "rationale"
-community: "soc/models.py"
+community: "ServiceManager"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/ServiceManager
 ---
 
 # Coverage tests for gateway/soc/services.py — ServiceManager, socket fallbacks,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_soc_services_coverage.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/soc/modelspy
+#graphify/rationale #graphify/EXTRACTED #community/ServiceManager

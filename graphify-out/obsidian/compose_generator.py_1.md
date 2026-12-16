@@ -16,7 +16,7 @@ tags:
 - [[Default Service Configuration]] - `contains` [EXTRACTED]
 - [[Function Details_3]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_3]] - `contains` [EXTRACTED]
-- [[Purpose_5]] - `contains` [EXTRACTED]
+- [[Purpose_3]] - `contains` [EXTRACTED]
 - [[Related_3]] - `contains` [EXTRACTED]
 - [[Responsibilities_3]] - `contains` [EXTRACTED]
 - [[compose_generator.py]] - `contains` [EXTRACTED]

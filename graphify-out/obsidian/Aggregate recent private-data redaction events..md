@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: ".get_private_redaction_events"
+community: "MCPPermissionManager"
 location: "L346"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get_private_redaction_events
+  - community/MCPPermissionManager
 ---
 
 # Aggregate recent private-data redaction events.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_private_redaction_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get_private_redaction_events
+#graphify/rationale #graphify/EXTRACTED #community/MCPPermissionManager

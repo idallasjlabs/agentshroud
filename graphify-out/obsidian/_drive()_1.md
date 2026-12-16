@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_fake_mtime()]] - `indirect_call` [INFERRED]
 - [[_on_reload()]] - `indirect_call` [INFERRED]
-- [[_write()_1]] - `calls` [EXTRACTED]
+- [[_write()_3]] - `calls` [EXTRACTED]
 - [[config_watcher()]] - `calls` [EXTRACTED]
 - [[test_watcher_reloads_on_mtime_change()]] - `contains` [EXTRACTED]
 

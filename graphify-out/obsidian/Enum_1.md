@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalMode"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/lifespanpy
 ---
 
 # Enum
 
 ## Connections
-- [[ApprovalMode]] - `inherits` [EXTRACTED]
-- [[ApprovalResult]] - `inherits` [EXTRACTED]
-- [[RiskLevel]] - `inherits` [EXTRACTED]
-- [[egress_approval.py]] - `imports_from` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalMode
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

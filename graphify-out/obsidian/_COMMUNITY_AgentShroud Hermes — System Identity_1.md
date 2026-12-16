@@ -13,7 +13,7 @@ members: 8
 - [[Core Behaviors_1]] - document - docker/config/openclaw/agents/hermes-soul.md
 - [[Owner_1]] - document - docker/config/openclaw/agents/hermes-soul.md
 - [[Remote Hosts (SSH via gateway)_1]] - document - docker/config/openclaw/agents/hermes-soul.md
-- [[Trademark Notice_1]] - document - docker/config/openclaw/agents/hermes-soul.md
+- [[Trademark Notice_2]] - document - docker/config/openclaw/agents/hermes-soul.md
 - [[Your Role_1]] - document - docker/config/openclaw/agents/hermes-soul.md
 - [[openclawagentshermes-soul]] - document - docker/config/openclaw/agents/hermes-soul.md
 

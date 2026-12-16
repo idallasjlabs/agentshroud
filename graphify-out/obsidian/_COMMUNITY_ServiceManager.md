@@ -1,25 +1,23 @@
 ---
 type: community
-members: 143
+members: 138
 ---
 
 # ServiceManager
 
-**Members:** 143 nodes
+**Members:** 138 nodes
 
 ## Members
-- [[dot-__init__()_45]] - code - gateway/soc/services.py
-- [[dot-__init__()_46]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-__init__()_47]] - code - gateway/tests/test_soc_services_coverage.py
+- [[dot-__init__()_53]] - code - gateway/soc/services.py
+- [[dot-__init__()_54]] - code - gateway/tests/test_soc_services_coverage.py
+- [[dot-__init__()_55]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-_get_engine()]] - code - gateway/soc/services.py
 - [[dot-_logs_via_socket()]] - code - gateway/soc/services.py
-- [[dot-close()_7]] - code - gateway/tests/test_soc_services_coverage.py
+- [[dot-close()_6]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-connect()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-get_logs()]] - code - gateway/soc/services.py
-- [[dot-get_service()]] - code - gateway/soc/services.py
-- [[dot-list_services()]] - code - gateway/soc/services.py
 - [[dot-mgr_with_engine()]] - code - gateway/tests/test_soc_services.py
-- [[dot-read()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[dot-read()_2]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-restart_service()]] - code - gateway/soc/services.py
 - [[dot-settimeout()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-start_service()]] - code - gateway/soc/services.py
@@ -85,7 +83,7 @@ members: 143
 - [[dot-test_uses_resolved_container_name_from_real_config()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-test_zero_started_at_skips_uptime()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-update_service()]] - code - gateway/soc/services.py
-- [[Any_15]] - code
+- [[Any_18]] - code
 - [[Build one Docker multiplexed-log frame (stdout).]] - rationale - gateway/tests/test_soc_services_coverage.py
 - [[Coverage tests for gatewaysocservices.py — ServiceManager, socket fallbacks,…]] - rationale - gateway/tests/test_soc_services_coverage.py
 - [[EPERM means the process exists but is owned by another user.]] - rationale - gateway/tests/test_soc_services_coverage.py
@@ -93,9 +91,7 @@ members: 143
 - [[Pull the latest image then restart the container.]] - rationale - gateway/soc/services.py
 - [[Read container logs via Docker Unix socket — fallback when engine unavailable.…]] - rationale - gateway/soc/services.py
 - [[Replace http.client.HTTPConnection so the in-function _UnixHTTP subclass…]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[Return ServiceDescriptor for each known container plus internal gateway…]] - rationale - gateway/soc/services.py
 - [[Return the container engine from app_state if not injected.]] - rationale - gateway/soc/services.py
-- [[Return the gateway's own container plus each configured bot's real container…]] - rationale - gateway/soc/services.py
 - [[ServiceManager]] - code - gateway/soc/services.py
 - [[Stale PID (ESRCH) is not EPERM — falls through to proc scan, then standby.]] - rationale - gateway/tests/test_soc_services_coverage.py
 - [[Stand-in for socket.socket — records calls, never opens a real fd.]] - rationale - gateway/tests/test_soc_services_coverage.py
@@ -122,34 +118,33 @@ members: 143
 - [[__init__()_3]] - code - gateway/tests/test_soc_services_coverage.py
 - [[__init__()_4]] - code - gateway/tests/test_soc_services_coverage.py
 - [[__init__()_5]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_boom()_5]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_boom()_6]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_boom()_7]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_boom()_8]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_exists()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_fake_socket_logs()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_frame()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_full_inspect_info()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_kill()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_kill()_1]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_known_services()]] - code - gateway/soc/services.py
 - [[_known_services() must resolve each bot's real container name — not a hardcoded…]] - rationale - gateway/tests/test_soc_services_coverage.py
 - [[_open()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_patch_exists()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_patch_http_connection()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[_patch_open()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[asyncio_18]] - code
-- [[close()_1]] - code - gateway/tests/test_soc_services_coverage.py
+- [[asyncio_23]] - code
+- [[close()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[connect()]] - code - gateway/soc/services.py
 - [[connect()_1]] - code - gateway/tests/test_soc_services_coverage.py
 - [[connect()_2]] - code - gateway/tests/test_soc_services_coverage.py
 - [[connect()_3]] - code - gateway/tests/test_soc_services_coverage.py
-- [[fixture_39]] - code
+- [[fixture_38]] - code
 - [[getresponse()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[os.path.exists override for specific paths only.]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[request()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[request()_1]] - code - gateway/tests/test_soc_services_coverage.py
+- [[settimeout()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[settimeout()_1]] - code - gateway/tests/test_soc_services_coverage.py
 - [[settimeout()_2]] - code - gateway/tests/test_soc_services_coverage.py
-- [[settimeout()_3]] - code - gateway/tests/test_soc_services_coverage.py
 - [[test_soc_services_coverage.py]] - code - gateway/tests/test_soc_services_coverage.py
 
 ## Live Query (requires Dataview plugin)
@@ -160,15 +155,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_socmodels.py]]
+- 23 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 - 10 edges to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_asyncio_4]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_get_engine]]
+- 1 edge to [[_COMMUNITY_asyncio_3]]
+- 1 edge to [[_COMMUNITY_patch]]
 
 ## Top bridge nodes
 - [[ServiceManager]] - degree 68, connects to 2 communities
-- [[_known_services()]] - degree 4, connects to 2 communities
+- [[dot-_get_engine()]] - degree 11, connects to 2 communities
 - [[test_soc_services_coverage.py]] - degree 26, connects to 1 community
 - [[_FakeResponse]] - degree 12, connects to 1 community
 - [[TestDescribeService]] - degree 12, connects to 1 community

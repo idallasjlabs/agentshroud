@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "tool_result_injection.py"
+community: "TestToolResultInjectionScanner"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_result_injectionpy
+  - community/TestToolResultInjectionScanner
 ---
 
 # norm_ws()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_clean_content_passes_through()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy
+#graphify/code #graphify/EXTRACTED #community/TestToolResultInjectionScanner

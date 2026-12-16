@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_isolation.py"
+source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "TeamsConfig"
-location: "L71"
+community: "RBACConfig"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/RBACConfig
 ---
 
 # teams()
 
 ## Connections
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_20]] - `references` [EXTRACTED]
-- [[test_group_isolation.py]] - `contains` [EXTRACTED]
+- [[fixture_103]] - `references` [EXTRACTED]
+- [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

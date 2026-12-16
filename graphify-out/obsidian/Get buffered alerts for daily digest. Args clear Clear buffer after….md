@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "ContainerSnapshot"
+community: "AlertDispatcher"
 location: "L207"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/AlertDispatcher
 ---
 
 # Get buffered alerts for daily digest. Args: clear: Clear buffer after…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_digest()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/rationale #graphify/EXTRACTED #community/AlertDispatcher

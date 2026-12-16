@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "SSHWriteResult"
+community: "SSHProxy"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHWriteResult
+  - community/SSHProxy
 ---
 
 # SSHWriteResult
@@ -23,4 +23,4 @@ tags:
 - [[proxy.py]] - `contains` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHWriteResult
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

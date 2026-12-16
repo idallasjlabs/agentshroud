@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "MCPPermissionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/MCPPermissionManager
 ---
 
 # fixture
 
 ## Connections
-- [[router()_1]] - `references` [EXTRACTED]
-- [[router_config()]] - `references` [EXTRACTED]
+- [[config()]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

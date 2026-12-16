@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "set_mode"
+community: "ModeRequest"
 location: "L541"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/set_mode
+  - community/ModeRequest
 ---
 
 # .test_set_observatory_mode_endpoint()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test POST managemode endpoint requestresponse.]] - `rationale_for` [EXTRACTED]
 - [[TestObservatoryModeAPI]] - `method` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
+- [[asyncio_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/set_mode
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

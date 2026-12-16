@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/metadata_guard.py"
+source_file: "gateway/security/mfa_guard.py"
 type: "code"
-community: "MetadataGuard"
-location: "L39"
+community: "test_mfa_guard.py"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/test_mfa_guardpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[MetadataGuard]] - `method` [EXTRACTED]
+- [[dot-_decode_secret()]] - `calls` [EXTRACTED]
+- [[MFAGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

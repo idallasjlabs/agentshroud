@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "TrustLevel"
 location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/TrustLevel
 ---
 
 # TestToolGating
@@ -18,7 +18,7 @@ tags:
 - [[dot-test_unknown_tool_returns_none()]] - `method` [EXTRACTED]
 - [[dot-test_unregistered_agent_returns_none()]] - `method` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
-- [[TrustLevel]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "EdgeStore"
+community: "TestRejected"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/TestRejected
 ---
 
 # .test_kill_takes_effect_within_one_second()
@@ -15,4 +15,4 @@ tags:
 - [[TestRevocationAndKill]] - `method` [EXTRACTED]
 - [[_token()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/TestRejected

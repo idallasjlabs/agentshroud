@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[A real production incident a stalled chunked response from a local model…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_86]] - `references` [EXTRACTED]
+- [[asyncio_85]] - `references` [EXTRACTED]
 - [[canary()_1]] - `contains` [EXTRACTED]
 - [[close()_5]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_82]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_80]] - `indirect_call` [INFERRED]
+- [[fake_urlopen()_83]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_81]] - `indirect_call` [INFERRED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[read()_11]] - `contains` [EXTRACTED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]

@@ -10,19 +10,19 @@ members: 16
 ## Members
 - [[connection_3]] - code - config/inbound-edge/schema.json
 - [[display_name]] - code - config/inbound-edge/schema.json
-- [[enabled_9]] - code - config/inbound-edge/schema.json
+- [[enabled_6]] - code - config/inbound-edge/schema.json
+- [[enum_36]] - code - config/inbound-edge/schema.json
 - [[enum_37]] - code - config/inbound-edge/schema.json
-- [[enum_38]] - code - config/inbound-edge/schema.json
 - [[maxLength_1]] - code - config/inbound-edge/schema.json
 - [[minLength]] - code - config/inbound-edge/schema.json
 - [[monitor_ack]] - code - config/inbound-edge/schema.json
-- [[pattern_3]] - code - config/inbound-edge/schema.json
+- [[pattern_4]] - code - config/inbound-edge/schema.json
 - [[properties_2]] - code - config/inbound-edge/schema.json
 - [[support_1]] - code - config/inbound-edge/schema.json
+- [[type_20]] - code - config/inbound-edge/schema.json
+- [[type_21]] - code - config/inbound-edge/schema.json
+- [[type_22]] - code - config/inbound-edge/schema.json
 - [[type_23]] - code - config/inbound-edge/schema.json
-- [[type_24]] - code - config/inbound-edge/schema.json
-- [[type_25]] - code - config/inbound-edge/schema.json
-- [[type_26]] - code - config/inbound-edge/schema.json
 - [[vendor]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)

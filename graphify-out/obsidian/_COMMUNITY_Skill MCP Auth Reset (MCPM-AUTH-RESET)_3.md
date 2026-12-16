@@ -33,7 +33,7 @@ members: 32
 - [[Step 3 Verify Authentication_3]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Step 4 Restart Claude Code_3]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Troubleshooting_25]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_97]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Usage_95]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Verification Checklist_4]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Verify Authentication_6]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Verify Authentication_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md

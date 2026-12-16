@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e.py"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2epy
+  - community/ProxyResult
 ---
 
 # fixture
 
 ## Connections
-- [[client()_4]] - `references` [EXTRACTED]
+- [[client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2epy
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

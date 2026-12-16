@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "MCPToolCall"
-location: "L498"
+community: "test_http_proxy.py"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/test_http_proxypy
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - `contains` [EXTRACTED]
+- [[test_connect_denied_by_egress_filter_returns_403()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

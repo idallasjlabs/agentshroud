@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 2 edges to [[_COMMUNITY_MCPPermissionManager]]
 
 ## Top bridge nodes
 - [[TestTrustMapping]] - degree 6, connects to 1 community

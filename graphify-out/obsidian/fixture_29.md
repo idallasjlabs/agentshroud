@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestMinimalConfig"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMinimalConfig
+  - community/TeamsConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()]] - `references` [EXTRACTED]
-- [[dot-config()_1]] - `references` [EXTRACTED]
-- [[dot-config()_2]] - `references` [EXTRACTED]
+- [[teams()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

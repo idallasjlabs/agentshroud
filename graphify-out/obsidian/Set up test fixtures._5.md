@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "test_ws_e_rt2_inbound_encoding.py"
-location: "L24"
+community: "TestOutputCanary"
+location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/TestOutputCanary
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_29]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_34]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/rationale #graphify/EXTRACTED #community/TestOutputCanary

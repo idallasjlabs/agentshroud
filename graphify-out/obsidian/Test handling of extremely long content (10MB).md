@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "rationale"
-community: "AgentTarget"
+community: "fastapi.md"
 location: "L263"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/fastapimd
 ---
 
 # Test handling of extremely long content (10MB)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_extremely_long_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/fastapimd

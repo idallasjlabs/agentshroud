@@ -19,8 +19,8 @@ tags:
 - [[Related Skills_100]] - `contains` [EXTRACTED]
 - [[Related Skills_101]] - `contains` [EXTRACTED]
 - [[Test-Driven Development (TDD) Coach]] - `references` [EXTRACTED]
-- [[Usage_120]] - `contains` [EXTRACTED]
-- [[Usage_121]] - `contains` [EXTRACTED]
+- [[Usage_118]] - `contains` [EXTRACTED]
+- [[Usage_119]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README

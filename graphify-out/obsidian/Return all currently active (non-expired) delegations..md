@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "rationale"
-community: "DelegationPrivilege"
+community: "._cleanup_expired"
 location: "L208"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/_cleanup_expired
 ---
 
 # Return all currently active (non-expired) delegations.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_active_delegations()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/rationale #graphify/EXTRACTED #community/_cleanup_expired

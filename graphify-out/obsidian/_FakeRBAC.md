@@ -12,7 +12,7 @@ tags:
 # _FakeRBAC
 
 ## Connections
-- [[dot-__init__()_132]] - `method` [EXTRACTED]
+- [[dot-__init__()_51]] - `method` [EXTRACTED]
 - [[dot-get_user_role()]] - `method` [EXTRACTED]
 - [[dot-test_build_record_defaults_to_normal_when_no_lockdown_state()]] - `calls` [EXTRACTED]
 - [[dot-test_build_record_does_not_crash_if_lockdown_missing()]] - `calls` [EXTRACTED]

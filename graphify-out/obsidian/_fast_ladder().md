@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "TrustLevel"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/TrustLevel
 ---
 
 # _fast_ladder()
@@ -23,7 +23,7 @@ tags:
 - [[A ladder with thresholds small enough for unit tests.]] - `rationale_for` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `calls` [EXTRACTED]
 - [[PromotionThreshold]] - `calls` [EXTRACTED]
-- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

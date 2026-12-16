@@ -2,7 +2,7 @@
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
 community: "discover_upstream_versions.py"
-location: "L162"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED

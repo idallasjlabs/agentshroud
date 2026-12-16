@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "TestUserSessionManager"
+community: "middleware.py"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestUserSessionManager
+  - community/middlewarepy
 ---
 
 # Test that session context is properly generated.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_session_context_generation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestUserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

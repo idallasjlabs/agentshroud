@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "TelegramAPIProxy"
-location: "L395"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # TelegramAPIProxy
 
 ## Connections
-- [[dot-__init__()_176]] - `method` [EXTRACTED]
+- [[dot-__init__()_179]] - `method` [EXTRACTED]
 - [[dot-_active_bot_id()]] - `method` [EXTRACTED]
 - [[dot-_active_send_token()]] - `method` [EXTRACTED]
 - [[dot-_answer_callback_query()]] - `method` [EXTRACTED]
@@ -37,8 +37,9 @@ tags:
 - [[dot-_extract_owner_target()]] - `method` [EXTRACTED]
 - [[dot-_extract_owner_target_resolved()]] - `method` [EXTRACTED]
 - [[dot-_filter_inbound_updates()]] - `method` [EXTRACTED]
-- [[dot-_filter_outbound()_1]] - `method` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `method` [EXTRACTED]
 - [[dot-_filter_outbound_multipart()]] - `method` [EXTRACTED]
+- [[dot-_find_blocked_group_command()]] - `method` [EXTRACTED]
 - [[dot-_forward_file_download()]] - `method` [EXTRACTED]
 - [[dot-_forward_to_telegram()]] - `method` [EXTRACTED]
 - [[dot-_get_user_projects()]] - `method` [EXTRACTED]
@@ -100,6 +101,7 @@ tags:
 - [[dot-_looks_like_unicode_obfuscation_bypass_request()]] - `method` [EXTRACTED]
 - [[dot-_looks_like_unsafe_scheme_request()]] - `method` [EXTRACTED]
 - [[dot-_looks_like_web_access_request()]] - `method` [EXTRACTED]
+- [[dot-_make_proxy()_5]] - `references` [EXTRACTED]
 - [[dot-_make_proxy()]] - `references` [EXTRACTED]
 - [[dot-_make_proxy()_1]] - `references` [EXTRACTED]
 - [[dot-_make_proxy()_2]] - `references` [EXTRACTED]
@@ -157,7 +159,7 @@ tags:
 - [[dot-_trigger_web_search_log()]] - `method` [EXTRACTED]
 - [[dot-_username_for_bot()]] - `method` [EXTRACTED]
 - [[dot-attach_lockdown()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_4]] - `method` [EXTRACTED]
+- [[dot-get_stats()_7]] - `method` [EXTRACTED]
 - [[dot-proxy()]] - `calls` [EXTRACTED]
 - [[dot-proxy_request()]] - `method` [EXTRACTED]
 - [[ApprovalMode]] - `uses` [INFERRED]
@@ -180,6 +182,7 @@ tags:
 - [[TestFileDownload]] - `uses` [INFERRED]
 - [[TestForwardToTelegramTimeouts]] - `uses` [INFERRED]
 - [[TestFullAccessMiddlewareBypass]] - `uses` [INFERRED]
+- [[TestGroupCollaboratorCommandBlock]] - `uses` [INFERRED]
 - [[TestGroupMentionFilter]] - `uses` [INFERRED]
 - [[TestGroupPresenceProbe]] - `uses` [INFERRED]
 - [[TestInboundChokepointWiring]] - `uses` [INFERRED]
@@ -214,6 +217,7 @@ tags:
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[_make_proxy()_2]] - `calls` [EXTRACTED]
 - [[_no_owner_mirror()]] - `uses` [INFERRED]
+- [[_proxy_for_forward()]] - `uses` [INFERRED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[slack_proxy.py]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py]] - `contains` [EXTRACTED]

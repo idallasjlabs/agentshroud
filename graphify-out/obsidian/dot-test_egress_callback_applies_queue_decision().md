@@ -12,12 +12,12 @@ tags:
 # .test_egress_callback_applies_queue_decision()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Telegram egress inline callback should update egress approval queue.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[answer_callback()]] - `contains` [EXTRACTED]
 - [[approve()]] - `contains` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 - [[deny()]] - `contains` [EXTRACTED]
 - [[handle_callback()]] - `contains` [EXTRACTED]
 

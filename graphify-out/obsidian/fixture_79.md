@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "TestContributingMdAccuracy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/TestContributingMdAccuracy
 ---
 
 # fixture
 
 ## Connections
-- [[bus()]] - `references` [EXTRACTED]
+- [[dot-contributing()]] - `references` [EXTRACTED]
+- [[dot-readme()]] - `references` [EXTRACTED]
+- [[dot-security_md()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/TestContributingMdAccuracy

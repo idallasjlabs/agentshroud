@@ -12,6 +12,6 @@ tags:
 # Create a test FastAPI app with version routes.
 
 ## Connections
-- [[app()]] - `rationale_for` [EXTRACTED]
+- [[app()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/app

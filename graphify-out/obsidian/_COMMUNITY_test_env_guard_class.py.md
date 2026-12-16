@@ -42,7 +42,7 @@ members: 37
 - [[TestMonitorEnvironmentAccess]] - code - gateway/tests/test_env_guard_class.py
 - [[TestScrubCommandOutput]] - code - gateway/tests/test_env_guard_class.py
 - [[TestSummaryAndExport]] - code - gateway/tests/test_env_guard_class.py
-- [[fixture_60]] - code
+- [[fixture_58]] - code
 - [[guard()_1]] - code - gateway/tests/test_env_guard_class.py
 - [[test_env_guard_class.py]] - code - gateway/tests/test_env_guard_class.py
 
@@ -54,7 +54,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_deep_security_test]]
+- 2 edges to [[_COMMUNITY_EnvironmentGuard]]
 - 1 edge to [[_COMMUNITY_check_command]]
 
 ## Top bridge nodes

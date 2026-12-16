@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "EdgeStore"
+community: "_linked"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_linked
 ---
 
 # .test_dcr_off_in_profile()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestRegistration]] - `method` [EXTRACTED]
 - [[_client_info()]] - `calls` [EXTRACTED]
-- [[_profile()_1]] - `calls` [EXTRACTED]
+- [[_profile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_linked

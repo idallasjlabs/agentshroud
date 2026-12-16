@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc_correlation.py"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/test_e2e_proxypy
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_4]] - `references` [EXTRACTED]
+- [[dot-get_stats()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

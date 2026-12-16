@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "LogSanitizer"
-location: "L20"
+community: "ApprovalRequest"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/ApprovalRequest
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_214]] - `calls` [EXTRACTED]
-- [[dot-_compile_patterns()_1]] - `calls` [EXTRACTED]
-- [[LogSanitizer]] - `method` [EXTRACTED]
+- [[Any_82]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `references` [EXTRACTED]
+- [[ToolResultPIIConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

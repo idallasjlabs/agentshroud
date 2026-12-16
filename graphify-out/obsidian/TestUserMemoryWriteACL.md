@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "test_shared_memory_write_acl.py"
+community: "TestUserMemoryWriteACL"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_shared_memory_write_aclpy
+  - community/TestUserMemoryWriteACL
 ---
 
 # TestUserMemoryWriteACL
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_self_write_succeeds()]] - `method` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_shared_memory_write_aclpy
+#graphify/code #graphify/EXTRACTED #community/TestUserMemoryWriteACL

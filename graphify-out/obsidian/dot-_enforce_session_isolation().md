@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-process_request()]] - `calls` [EXTRACTED]
-- [[Any_78]] - `references` [EXTRACTED]
+- [[Any_77]] - `references` [EXTRACTED]
 - [[Enforce per-user, per-bot session isolation rules. Each (user_id, bot_id) pair…]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[MiddlewareResult]] - `calls` [EXTRACTED]

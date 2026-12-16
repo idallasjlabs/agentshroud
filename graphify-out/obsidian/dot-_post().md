@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "AgentTarget"
+community: "_PipelineCaptor"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/_PipelineCaptor
 ---
 
 # ._post()
@@ -17,6 +17,6 @@ tags:
 - [[dot-test_non_owner_body_user_id_passes_through()]] - `calls` [EXTRACTED]
 - [[TestOwnerSpoofingViaForwardBody]] - `method` [EXTRACTED]
 - [[_make_mock_app_state()]] - `calls` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/_PipelineCaptor

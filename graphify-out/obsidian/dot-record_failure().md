@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustManager"
+community: "TrustLevel"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/TrustLevel
 ---
 
 # .record_failure()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_update_score()]] - `calls` [EXTRACTED]
 - [[Record a failedblocked action, decreasing trust.]] - `rationale_for` [EXTRACTED]
-- [[TrustLevel]] - `references` [EXTRACTED]
+- [[TrustLevel_1]] - `references` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

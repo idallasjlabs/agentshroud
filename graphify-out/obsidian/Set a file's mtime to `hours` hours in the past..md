@@ -12,6 +12,6 @@ tags:
 # Set a file's mtime to `hours` hours in the past.
 
 ## Connections
-- [[_age()]] - `rationale_for` [EXTRACTED]
+- [[_age()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/_age

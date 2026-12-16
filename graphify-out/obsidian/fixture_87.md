@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_voice_gateway.py"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/BrowserSecurityGuard
 ---
 
 # fixture
 
 ## Connections
-- [[_reset_reply_resume()]] - `references` [EXTRACTED]
+- [[guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

@@ -13,11 +13,8 @@ tags:
 
 ## Connections
 - [[atlassian-agentshroud_2]] - `contains` [EXTRACTED]
-- [[atlassian-idallasj_2]] - `contains` [EXTRACTED]
 - [[devonthink_2]] - `contains` [EXTRACTED]
-- [[github_2]] - `contains` [EXTRACTED]
 - [[github-agentshroud_2]] - `contains` [EXTRACTED]
-- [[github-idallasj_2]] - `contains` [EXTRACTED]
 - [[home-assistant_2]] - `contains` [EXTRACTED]
 - [[safari_2]] - `contains` [EXTRACTED]
 - [[xmind_2]] - `contains` [EXTRACTED]

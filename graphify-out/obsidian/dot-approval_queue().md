@@ -15,6 +15,6 @@ tags:
 - [[Create EgressApprovalQueue instance for testing.]] - `rationale_for` [EXTRACTED]
 - [[EgressApprovalQueue]] - `calls` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `method` [EXTRACTED]
-- [[fixture_32]] - `references` [EXTRACTED]
+- [[fixture_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fixture

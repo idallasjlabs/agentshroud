@@ -11,7 +11,7 @@ members: 7
 - [[Contributing_1]] - document - docs/archive/README.md
 - [[Getting Started]] - document - docs/archive/README.md
 - [[Quick Navigation]] - document - docs/archive/README.md
-- [[Security_6]] - document - docs/archive/README.md
+- [[Security_3]] - document - docs/archive/README.md
 - [[Technical Documentation_1]] - document - docs/archive/README.md
 - [[Understanding the Project]] - document - docs/archive/README.md
 - [[Usage Guides]] - document - docs/archive/README.md

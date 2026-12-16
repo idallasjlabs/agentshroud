@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "_call_llm_stream"
+community: "mock_stream"
 location: "L595"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_call_llm_stream
+  - community/mock_stream
 ---
 
 # test_call_llm_stream_flushes_trailing_fragment()
@@ -16,8 +16,8 @@ tags:
 - [[_call_llm_stream()]] - `calls` [EXTRACTED]
 - [[_openai_delta_lines()]] - `calls` [EXTRACTED]
 - [[asyncio_48]] - `references` [EXTRACTED]
-- [[mock_stream()_24]] - `contains` [EXTRACTED]
-- [[mock_stream()_9]] - `indirect_call` [INFERRED]
+- [[mock_stream()_8]] - `contains` [EXTRACTED]
+- [[mock_stream()_12]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_call_llm_stream
+#graphify/code #graphify/EXTRACTED #community/mock_stream

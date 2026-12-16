@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "_make_cve"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/_make_cve
 ---
 
 # Path
 
 ## Connections
-- [[dispatcher()]] - `references` [EXTRACTED]
+- [[dot-_run_generate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/_make_cve

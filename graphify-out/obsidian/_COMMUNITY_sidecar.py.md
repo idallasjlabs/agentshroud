@@ -11,7 +11,7 @@ members: 11
 - [[Configuration  Environment Variables_6]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Function Details_7]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Key Classes  Functions_8]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Purpose_13]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Purpose_12]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Related_9]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Responsibilities_9]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Security Limitation Warning]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md

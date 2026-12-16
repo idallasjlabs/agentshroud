@@ -19,7 +19,7 @@ tags:
 - [[Brand Personality]] - `contains` [EXTRACTED]
 - [[Co-Branding Guidelines]] - `contains` [EXTRACTED]
 - [[Color Usage]] - `contains` [EXTRACTED]
-- [[Contact]] - `contains` [EXTRACTED]
+- [[Contact_1]] - `contains` [EXTRACTED]
 - [[File Formats & Deliverables]] - `contains` [EXTRACTED]
 - [[Logo Usage]] - `contains` [EXTRACTED]
 - [[Press Kit]] - `contains` [EXTRACTED]

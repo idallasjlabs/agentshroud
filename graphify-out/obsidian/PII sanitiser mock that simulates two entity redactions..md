@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "TestInboundPIIOwnerExemption"
+community: "lifespan.py"
 location: "L742"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestInboundPIIOwnerExemption
+  - community/lifespanpy
 ---
 
 # PII sanitiser mock that simulates two entity redactions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_redacting_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestInboundPIIOwnerExemption
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

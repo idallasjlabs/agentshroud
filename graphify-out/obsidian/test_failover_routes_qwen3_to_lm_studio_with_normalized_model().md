@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Failover for a qwen3 local ref must dispatch to LM Studio (not Ollama, which…]] - `rationale_for` [EXTRACTED]
 - [[_call_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_86]] - `references` [EXTRACTED]
+- [[asyncio_85]] - `references` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[mock_forward()_8]] - `contains` [EXTRACTED]
 - [[mock_forward()_12]] - `indirect_call` [INFERRED]

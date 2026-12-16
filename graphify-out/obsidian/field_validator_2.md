@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/load_config
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-coerce_members()]] - `references` [EXTRACTED]
-- [[dot-normalise_topics()]] - `references` [EXTRACTED]
-- [[dot-validate_mode()]] - `references` [EXTRACTED]
+- [[dot-validate_default_url()]] - `references` [EXTRACTED]
+- [[dot-validate_targets()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/load_config

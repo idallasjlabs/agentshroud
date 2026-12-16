@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "fastapi.md"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/fastapimd
 ---
 
 # get
 
 ## Connections
-- [[alerts_summary()]] - `references` [EXTRACTED]
-- [[logs_recent()]] - `references` [EXTRACTED]
-- [[proxy_status()_1]] - `references` [EXTRACTED]
-- [[ssh_hosts()_1]] - `references` [EXTRACTED]
+- [[health_check()]] - `references` [EXTRACTED]
+- [[health_check_detail()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/fastapimd

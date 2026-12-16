@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/ingest_api/mainpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[GroupConfig]] - `inherits` [EXTRACTED]
-- [[ProjectConfig]] - `inherits` [EXTRACTED]
-- [[TeamsConfig]] - `inherits` [EXTRACTED]
+- [[MCPProxyRequest]] - `inherits` [EXTRACTED]
+- [[MCPResultRequest]] - `inherits` [EXTRACTED]
+- [[OpProxyRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

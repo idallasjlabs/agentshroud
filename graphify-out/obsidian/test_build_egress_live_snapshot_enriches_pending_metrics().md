@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[_build_egress_live_snapshot()]] - `calls` [EXTRACTED]
 - [[_get_recent()]] - `indirect_call` [INFERRED]
-- [[asyncio_25]] - `references` [EXTRACTED]
+- [[asyncio_30]] - `references` [EXTRACTED]
 - [[get_emergency_status()]] - `contains` [EXTRACTED]
 - [[get_log()]] - `contains` [EXTRACTED]
-- [[get_pending_requests()]] - `contains` [EXTRACTED]
+- [[get_pending_requests()_3]] - `contains` [EXTRACTED]
 - [[get_stats()]] - `contains` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 

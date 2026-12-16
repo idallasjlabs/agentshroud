@@ -22,6 +22,7 @@ tags:
 - [[sunday_prune_rollback_anchors()]] - `calls` [EXTRACTED]
 - [[sunday_resolve_scan_image()]] - `calls` [EXTRACTED]
 - [[sunday_restore_stack()]] - `calls` [EXTRACTED]
+- [[sunday_run_built_image_gate()]] - `calls` [EXTRACTED]
 - [[sunday_run_scan_gate()]] - `calls` [EXTRACTED]
 - [[sunday_stop_apply()]] - `calls` [EXTRACTED]
 - [[sunday_wait_docker()]] - `calls` [EXTRACTED]

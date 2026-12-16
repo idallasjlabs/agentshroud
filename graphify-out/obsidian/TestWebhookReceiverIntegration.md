@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "TestWebhookReceiverIntegration"
+community: "middleware.py"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebhookReceiverIntegration
+  - community/middlewarepy
 ---
 
 # TestWebhookReceiverIntegration
@@ -24,4 +24,4 @@ tags:
 - [[WebhookReceiver]] - `uses` [INFERRED]
 - [[test_session_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebhookReceiverIntegration
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

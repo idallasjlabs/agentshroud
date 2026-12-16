@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: "create_auth_dependency"
+community: "ApprovalRequest"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/create_auth_dependency
+  - community/ApprovalRequest
 ---
 
 # Approval system routes. Human approval system endpoints: - /approve - Submit…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[approval.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/create_auth_dependency
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

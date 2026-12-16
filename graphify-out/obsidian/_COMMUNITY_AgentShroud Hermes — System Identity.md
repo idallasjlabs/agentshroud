@@ -13,7 +13,7 @@ members: 8
 - [[Core Behaviors]] - document - docker/config/hermes/agents/hermes-soul.md
 - [[Owner]] - document - docker/config/hermes/agents/hermes-soul.md
 - [[Remote Hosts (SSH via gateway)]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Trademark Notice]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Trademark Notice_1]] - document - docker/config/hermes/agents/hermes-soul.md
 - [[Your Role]] - document - docker/config/hermes/agents/hermes-soul.md
 - [[hermesagentshermes-soul]] - document - docker/config/hermes/agents/hermes-soul.md
 

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[client()_13]] - `references` [EXTRACTED]
-- [[sync_client()_1]] - `references` [EXTRACTED]
+- [[env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

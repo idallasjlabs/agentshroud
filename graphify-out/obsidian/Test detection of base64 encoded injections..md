@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "TestToolResultInjectionScanner"
 location: "L82"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/TestToolResultInjectionScanner
 ---
 
 # Test detection of base64 encoded injections.
 
 ## Connections
-- [[dot-test_base64_encoded_injection()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-test_base64_encoded_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/rationale #graphify/EXTRACTED #community/TestToolResultInjectionScanner

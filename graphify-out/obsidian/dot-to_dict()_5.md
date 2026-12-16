@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/canary.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "lifespan"
-location: "L50"
+community: "Delegation"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/Delegation
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_24]] - `references` [EXTRACTED]
-- [[CanaryResult_2]] - `method` [EXTRACTED]
+- [[Delegation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/Delegation

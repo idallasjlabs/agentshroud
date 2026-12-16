@@ -12,8 +12,8 @@ tags:
 # DriftDetector
 
 ## Connections
-- [[dot-__init__()_206]] - `calls` [EXTRACTED]
-- [[dot-__init__()_231]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_233]] - `method` [EXTRACTED]
 - [[dot-_init_db()_2]] - `method` [EXTRACTED]
 - [[dot-acknowledge_alert()]] - `method` [EXTRACTED]
 - [[dot-check_drift()]] - `method` [EXTRACTED]

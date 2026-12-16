@@ -44,11 +44,11 @@ members: 41
 - [[SSN without dashes 123456789 — Presidio+spaCy only (regex needs dashes).]] - rationale - gateway/tests/test_security_audit.py
 - [[Standard email address.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback…]] - rationale - gateway/tests/test_security_audit.py
-- [[TestPIIDetection]] - code - gateway/tests/test_security_audit.py
+- [[TestPIIDetection_1]] - code - gateway/tests/test_security_audit.py
 - [[US phone (555) 867-5309.]] - rationale - gateway/tests/test_security_audit.py
 - [[Visa card 4111-1111-1111-1111.]] - rationale - gateway/tests/test_security_audit.py
 - [[ZIP codes should not be flagged as SSNphoneCC.]] - rationale - gateway/tests/test_security_audit.py
-- [[asyncio_23]] - code
+- [[asyncio_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,4 +62,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_security_audit.py]]
 
 ## Top bridge nodes
-- [[TestPIIDetection]] - degree 23, connects to 2 communities
+- [[TestPIIDetection_1]] - degree 23, connects to 2 communities

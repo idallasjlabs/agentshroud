@@ -12,7 +12,7 @@ tags:
 # clamd_sock_path()
 
 ## Connections
-- [[fixture_17]] - `references` [EXTRACTED]
+- [[fixture_16]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

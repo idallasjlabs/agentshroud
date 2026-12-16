@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "AgentRegistry"
+community: "ContainerConfig"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/ContainerConfig
 ---
 
 # ContainerConfig
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
-- [[dot-get()_2]] - `references` [EXTRACTED]
+- [[dot-from_dict()_2]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `references` [EXTRACTED]
 - [[dot-register()]] - `references` [EXTRACTED]
-- [[dot-setup_method()_20]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_9]] - `calls` [EXTRACTED]
 - [[dot-test_container_config_defaults()]] - `calls` [EXTRACTED]
 - [[dot-test_group_agents_are_isolatable()]] - `calls` [EXTRACTED]
 - [[dot-test_group_and_collab_identities_coexist()]] - `calls` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_group_isolation.py]] - `imports` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/ContainerConfig

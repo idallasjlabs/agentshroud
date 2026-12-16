@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "run"
+community: "MiddlewareManager"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/MiddlewareManager
 ---
 
 # .add_protected_content()
@@ -18,4 +18,4 @@ tags:
 - [[ProtectedContent]] - `calls` [EXTRACTED]
 - [[run()_5]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

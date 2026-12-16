@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Load contributor logs from multiple directories with de-dup by filename.]] - `rationale_for` [EXTRACTED]
-- [[Path_27]] - `references` [EXTRACTED]
+- [[Path_25]] - `references` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
 - [[get_collaborators()]] - `calls` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]

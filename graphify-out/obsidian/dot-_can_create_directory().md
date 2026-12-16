@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "WebhookReceiver"
+community: "middleware.py"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebhookReceiver
+  - community/middlewarepy
 ---
 
 # ._can_create_directory()
 
 ## Connections
-- [[dot-__init__()_163]] - `calls` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[Check if we can create the given directory path.]] - `rationale_for` [EXTRACTED]
-- [[Path_49]] - `references` [EXTRACTED]
+- [[Path]] - `references` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebhookReceiver
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

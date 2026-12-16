@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_privilege_separation.py"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[enforce_config()]] - `references` [EXTRACTED]
-- [[middleware_manager()]] - `references` [EXTRACTED]
-- [[strict_sandbox()_1]] - `references` [EXTRACTED]
+- [[dot-enforcer()]] - `references` [EXTRACTED]
+- [[enforcer()_2]] - `references` [EXTRACTED]
+- [[rbac()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "test_resource_guard_limits.py"
+community: "TestTempFiles"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_resource_guard_limitspy
+  - community/TestTempFiles
 ---
 
 # .test_register_under_limit()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestTempFiles]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy
+#graphify/code #graphify/EXTRACTED #community/TestTempFiles

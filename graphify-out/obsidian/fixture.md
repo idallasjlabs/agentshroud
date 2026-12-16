@@ -11,11 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[_ensure_agentshroud_config_resolvable()]] - `references` [EXTRACTED]
-- [[auth_headers()]] - `references` [EXTRACTED]
 - [[sanitizer()]] - `references` [EXTRACTED]
-- [[test_client()]] - `references` [EXTRACTED]
-- [[test_config()]] - `references` [EXTRACTED]
-- [[test_ledger()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

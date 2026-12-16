@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_session_manager.py"
+source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "TestAtomicRegistryWrites"
-location: "L384"
+community: "test_edge_fuzz.py"
+location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestAtomicRegistryWrites
+  - community/test_edge_fuzzpy
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_atomic_save_never_leaves_partial_registry_on_crash()]] - `indirect_call` [INFERRED]
+- [[no_exec()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TestAtomicRegistryWrites
+#graphify/code #graphify/INFERRED #community/test_edge_fuzzpy

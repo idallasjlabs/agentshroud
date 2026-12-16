@@ -34,7 +34,7 @@ members: 32
 - [[Step 3 Verify Authentication_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Step 4 Restart Claude Code_1]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Troubleshooting_23]] - document - .cursor/agents/i-mcpm-auth-reset.md
-- [[Usage_95]] - document - .cursor/agents/i-mcpm-auth-reset.md
+- [[Usage_93]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Verification Checklist_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_2]] - document - .cursor/agents/i-mcpm-auth-reset.md
 - [[Verify Authentication_3]] - document - .cursor/agents/i-mcpm-auth-reset.md

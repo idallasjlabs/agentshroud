@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "rationale"
-community: "run_canary"
+community: "lifespan"
 location: "L83"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run_canary
+  - community/lifespan
 ---
 
 # Canary should verify audit chain integrity.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_canary_verifies_audit_chain()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run_canary
+#graphify/rationale #graphify/EXTRACTED #community/lifespan

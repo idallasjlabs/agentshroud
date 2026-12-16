@@ -12,7 +12,7 @@ tags:
 # TestManagementPage
 
 ## Connections
-- [[dot-client()_5]] - `method` [EXTRACTED]
+- [[dot-client()_6]] - `method` [EXTRACTED]
 - [[dot-test_dashboard_page()]] - `method` [EXTRACTED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 

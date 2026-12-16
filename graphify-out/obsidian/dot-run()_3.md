@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L175"
+community: "SlackSocketClient"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/SlackSocketClient
 ---
 
 # .run()
 
 ## Connections
-- [[Any_33]] - `references` [EXTRACTED]
-- [[HermesDelegate]] - `method` [EXTRACTED]
-- [[wrap_untrusted()]] - `calls` [EXTRACTED]
+- [[dot-_connect_and_handle()]] - `calls` [EXTRACTED]
+- [[dot-_get_wss_url()]] - `calls` [EXTRACTED]
+- [[Main reconnect loop. Runs until stop() is called.]] - `rationale_for` [EXTRACTED]
+- [[SlackSocketClient]] - `method` [EXTRACTED]
+- [[compute_backoff()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/SlackSocketClient

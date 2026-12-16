@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "asyncio"
+community: "EgressAction"
 location: "L494"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/EgressAction
 ---
 
 # flush_notifications with no notifier set should not crash.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_egress_filter_flush_without_notifier()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/EgressAction

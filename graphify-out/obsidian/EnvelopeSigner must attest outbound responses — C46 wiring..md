@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "asyncio"
+community: "InstructionEnvelope"
 location: "L503"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/InstructionEnvelope
 ---
 
 # EnvelopeSigner must attest outbound responses — C46 wiring.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEnvelopeSignerInPipeline]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/InstructionEnvelope

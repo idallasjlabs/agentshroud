@@ -22,9 +22,9 @@ members: 19
 - [[Related Skills_103]] - document - .agents/skills/i-qa/README.md
 - [[Related Skills_104]] - document - docker/config/hermes/skills/i-ps/README.md
 - [[Related Skills_105]] - document - docker/config/hermes/skills/i-qa/README.md
-- [[Usage_122]] - document - .agents/skills/i-qa/README.md
-- [[Usage_123]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Usage_124]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Usage_120]] - document - .agents/skills/i-qa/README.md
+- [[Usage_121]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Usage_122]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[hermesskillsi-psREADME]] - document - docker/config/hermes/skills/i-ps/README.md
 - [[hermesskillsi-qaREADME]] - document - docker/config/hermes/skills/i-qa/README.md
 

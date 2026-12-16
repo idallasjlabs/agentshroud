@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/security/tool_result_sanitizer.py"
+source_file: "gateway/security/encoding_detector.py"
 type: "code"
 community: "lifespan.py"
-location: "L28"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[Any_11]] - `references` [EXTRACTED]
-- [[PIIConfig]] - `references` [EXTRACTED]
-- [[ToolResultPIIConfig]] - `method` [EXTRACTED]
+- [[EncodingConfig]] - `calls` [EXTRACTED]
+- [[EncodingDetector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespanpy

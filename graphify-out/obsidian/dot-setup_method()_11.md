@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "app"
-location: "L663"
+community: "MemoryLifecycleConfig"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/MemoryLifecycleConfig
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[MemoryLifecycleConfig]] - `calls` [EXTRACTED]
+- [[MemoryLifecycleManager]] - `calls` [EXTRACTED]
+- [[Set up test environment._1]] - `rationale_for` [EXTRACTED]
+- [[TestMemoryLifecycleManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleConfig

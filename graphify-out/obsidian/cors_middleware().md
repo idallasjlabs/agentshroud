@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Request"
+community: "ingest_api/main.py"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Request
+  - community/ingest_api/mainpy
 ---
 
 # cors_middleware()
 
 ## Connections
 - [[CORS middleware that uses config from app_state]] - `rationale_for` [EXTRACTED]
-- [[Request_10]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[middleware]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Request
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

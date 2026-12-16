@@ -12,7 +12,7 @@ tags:
 # .process_tool_result()
 
 ## Connections
-- [[Any_78]] - `references` [EXTRACTED]
+- [[Any_77]] - `references` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[Process tool result through PII sanitization before it reaches agent Args…]] - `rationale_for` [EXTRACTED]
 

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestNvdAppend"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestNvdAppend
+  - community/archive_old_events
 ---
 
 # fixture
 
 ## Connections
-- [[dot-registry()]] - `references` [EXTRACTED]
+- [[now()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestNvdAppend
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

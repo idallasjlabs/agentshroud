@@ -11,7 +11,7 @@ members: 4
 - [[max_concurrency]] - code - config/inbound-edge/schema.json
 - [[maximum_1]] - code - config/inbound-edge/schema.json
 - [[minimum]] - code - config/inbound-edge/schema.json
-- [[type_16]] - code - config/inbound-edge/schema.json
+- [[type_13]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 

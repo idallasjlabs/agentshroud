@@ -12,7 +12,7 @@ tags:
 # TestOutputCanary
 
 ## Connections
-- [[dot-setup_method()_6]] - `method` [EXTRACTED]
+- [[dot-setup_method()_34]] - `method` [EXTRACTED]
 - [[dot-test_canary_cleanup()]] - `method` [EXTRACTED]
 - [[dot-test_canary_generation_per_session()]] - `method` [EXTRACTED]
 - [[dot-test_clean_response_passes()]] - `method` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[dot-test_status_reporting()_1]] - `method` [EXTRACTED]
 - [[dot-test_unicode_normalization_resistance()]] - `method` [EXTRACTED]
 - [[dot-test_zero_width_character_detection()]] - `method` [EXTRACTED]
-- [[CanaryConfig]] - `uses` [INFERRED]
+- [[CanaryConfig_1]] - `uses` [INFERRED]
 - [[OutputCanary]] - `uses` [INFERRED]
 - [[Test cases for the Output Canary System.]] - `rationale_for` [EXTRACTED]
 - [[test_output_canary.py]] - `contains` [EXTRACTED]

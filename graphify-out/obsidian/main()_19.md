@@ -1,18 +1,19 @@
 ---
-source_file: "skills/openclaw/nano-banana-pro/scripts/generate_image.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "generate_image.py"
-location: "L32"
+community: "test_cli_coverage.py"
+location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_imagepy
+  - community/test_cli_coveragepy
 ---
 
 # main()
 
 ## Connections
-- [[generate_image.py]] - `contains` [EXTRACTED]
-- [[get_api_key()]] - `calls` [EXTRACTED]
+- [[cli()]] - `calls` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[test_main_entrypoint_runs_cli_group()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_imagepy
+#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy

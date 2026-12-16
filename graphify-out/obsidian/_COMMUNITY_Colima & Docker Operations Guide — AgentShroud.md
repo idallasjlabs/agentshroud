@@ -55,8 +55,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_8. Docker System Pruning]]
 - 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
+- 1 edge to [[_COMMUNITY_8. Docker System Pruning]]
 
 ## Top bridge nodes
 - [[Colima & Docker Operations Guide — AgentShroud]] - degree 13, connects to 2 communities

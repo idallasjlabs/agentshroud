@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_shared_memory_write_acl.py"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_shared_memory_write_aclpy
+  - community/middlewarepy
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()]] - `references` [EXTRACTED]
-- [[session_manager()]] - `references` [EXTRACTED]
-- [[shared_memory()]] - `references` [EXTRACTED]
+- [[rbac()_1]] - `references` [EXTRACTED]
+- [[session_manager()_2]] - `references` [EXTRACTED]
+- [[shared_memory()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_shared_memory_write_aclpy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

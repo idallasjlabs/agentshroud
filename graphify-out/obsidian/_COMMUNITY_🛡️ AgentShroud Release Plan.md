@@ -22,7 +22,7 @@ members: 29
 - [[Current hard gate]] - document - docs/planning/RELEASE-PLAN.md
 - [[Current status snapshot]] - document - docs/planning/RELEASE-PLAN.md
 - [[Dependencies_9]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Features_1]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[Features_2]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
 - [[Goal]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
 - [[Live tracker files]] - document - docs/planning/RELEASE-PLAN.md
 - [[Milestones]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
@@ -59,5 +59,5 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[🛡️ AgentShroud Release Plan]] - degree 18, connects to 7 communities
 - [[AgentShroud v0.8.0 — Release Plan]] - degree 7, connects to 1 community
-- [[Features_1]] - degree 6, connects to 1 community
+- [[Features_2]] - degree 6, connects to 1 community
 - [[Risk Register]] - degree 5, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "rationale"
-community: "run"
+community: "MiddlewareManager"
 location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/MiddlewareManager
 ---
 
 # Result from XML leak filtering.
 
 ## Connections
-- [[FilterResult]] - `rationale_for` [EXTRACTED]
+- [[FilterResult_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

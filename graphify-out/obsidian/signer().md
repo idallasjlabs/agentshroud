@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[EnvelopeSigner]] - `uses` [INFERRED]
-- [[fixture_15]] - `references` [EXTRACTED]
+- [[fixture_25]] - `references` [EXTRACTED]
 - [[test_instruction_envelope.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

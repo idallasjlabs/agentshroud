@@ -44,7 +44,7 @@ members: 56
 - [[Copy all files in manifest from source to each per-bot destination.…]] - rationale - gateway/skills/manifest.py
 - [[In-memory representation of the skillsagentsMCP manifest.]] - rationale - gateway/skills/manifest.py
 - [[One unit of work in a deploy plan (canonical entry - per-bot path). ``action``…]] - rationale - gateway/skills/manifest.py
-- [[Path_76]] - code
+- [[Path_78]] - code
 - [[PlannedAction]] - code - gateway/skills/manifest.py
 - [[Return names of entries that are missing or hash-mismatched in dest. Returns…]] - rationale - gateway/skills/manifest.py
 - [[Skills manifest — build, deploy, and validate the canonical skillsagentsMCP…]] - rationale - gateway/skills/manifest.py
@@ -75,13 +75,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_ManifestEntry]]
 - 7 edges to [[_COMMUNITY_TestSkillsReloadEndpoint]]
-- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 3 edges to [[_COMMUNITY_ScanResult]]
+- 3 edges to [[_COMMUNITY_api.py]]
 - 3 edges to [[_COMMUNITY__skills_reload_impl]]
+- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY_fastapi]]
 
 ## Top bridge nodes
 - [[SkillsManifest]] - degree 20, connects to 5 communities
+- [[test_skills_manifest_sync.py]] - degree 20, connects to 5 communities
 - [[dot-from_source()]] - degree 33, connects to 4 communities
 - [[deploy_manifest()]] - degree 24, connects to 4 communities
-- [[test_skills_manifest_sync.py]] - degree 20, connects to 3 communities
-- [[Path_76]] - degree 33, connects to 2 communities
+- [[Path_78]] - degree 33, connects to 2 communities

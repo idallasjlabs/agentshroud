@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/__init__.py"
 type: "code"
-community: "get_engine"
+community: "patch"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_engine
+  - community/patch
 ---
 
 # get_engine()
@@ -25,11 +25,11 @@ tags:
 - [[PodmanEngine]] - `uses` [INFERRED]
 - [[Return an appropriate container engine instance. Args preference Explicit…]] - `rationale_for` [EXTRACTED]
 - [[_get_engine()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
+- [[api.py_2]] - `imports` [EXTRACTED]
 - [[detect_runtime()]] - `calls` [EXTRACTED]
 - [[get_status()]] - `calls` [EXTRACTED]
 - [[health.py]] - `imports` [EXTRACTED]
 - [[runtime__init__.py]] - `contains` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_engine
+#graphify/code #graphify/EXTRACTED #community/patch

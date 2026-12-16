@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
+community: "SlackSocketClient"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/SlackSocketClient
 ---
 
 # SlackSocketClient
 
 ## Connections
-- [[dot-__init__()_204]] - `method` [EXTRACTED]
+- [[dot-__init__()_39]] - `method` [EXTRACTED]
 - [[dot-_connect_and_handle()]] - `method` [EXTRACTED]
 - [[dot-_get_wss_url()]] - `method` [EXTRACTED]
-- [[dot-run()_12]] - `method` [EXTRACTED]
-- [[dot-stop()_9]] - `method` [EXTRACTED]
+- [[dot-run()_3]] - `method` [EXTRACTED]
+- [[dot-stop()_2]] - `method` [EXTRACTED]
 - [[Maintains a persistent Socket Mode WebSocket connection to Slack. Call run() as…]] - `rationale_for` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
 - [[slack_socket_client.py]] - `contains` [EXTRACTED]
 - [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/SlackSocketClient

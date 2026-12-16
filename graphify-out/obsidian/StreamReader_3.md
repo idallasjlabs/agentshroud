@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "._relay"
+community: "HTTPConnectProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_relay
+  - community/HTTPConnectProxy
 ---
 
 # StreamReader
 
 ## Connections
-- [[dot-_handle_client()]] - `references` [EXTRACTED]
-- [[dot-_process_connect()]] - `references` [EXTRACTED]
-- [[dot-_relay()]] - `references` [EXTRACTED]
-- [[dot-_relay_and_scan()]] - `references` [EXTRACTED]
+- [[_make_stream()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_relay
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "SSHWriteResult"
+community: "SSHProxy"
 location: "L681"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHWriteResult
+  - community/SSHProxy
 ---
 
 # TestSSHWriteFileLedgerAudit
@@ -18,4 +18,4 @@ tags:
 - [[SSHWriteResult]] - `uses` [INFERRED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHWriteResult
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

@@ -36,7 +36,7 @@ members: 30
 - [[Security Guarantees_6]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
 - [[Take Screenshot_5]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
 - [[Troubleshooting_35]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Usage_106]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[Usage_104]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
 - [[openclawskillsi-browserSKILL]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
 
 ## Live Query (requires Dataview plugin)

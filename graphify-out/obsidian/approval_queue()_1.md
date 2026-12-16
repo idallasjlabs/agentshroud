@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[Create approval queue instance for testing]] - `rationale_for` [EXTRACTED]
-- [[fixture_133]] - `references` [EXTRACTED]
+- [[fixture_122]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

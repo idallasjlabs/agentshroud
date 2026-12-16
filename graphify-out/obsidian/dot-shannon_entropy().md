@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "web_proxy.py"
+community: ".__init__"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/__init__
 ---
 
 # .shannon_entropy()
@@ -21,4 +21,4 @@ tags:
 - [[dot-test_low_entropy_string()]] - `calls` [EXTRACTED]
 - [[EntropyCalculator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/__init__

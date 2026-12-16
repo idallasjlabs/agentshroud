@@ -8,7 +8,7 @@ members: 45
 **Members:** 45 nodes
 
 ## Members
-- [[dot-__init__()_34]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[dot-__init__()_40]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_classify_risk()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_domain_matches()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_init_browser()_3]] - code - skills/custom/securebrowser/scripts/browse.py
@@ -19,7 +19,7 @@ members: 45
 - [[dot-_take_screenshot()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_validate_url()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-click()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[dot-close()_6]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[dot-close()_5]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-extract()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-fill_field()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-get_audit_log()_3]] - code - skills/custom/securebrowser/scripts/browse.py

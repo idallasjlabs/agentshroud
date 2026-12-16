@@ -15,7 +15,7 @@ tags:
 - [[dot-scan_file()]] - `calls` [EXTRACTED]
 - [[Finding]] - `calls` [EXTRACTED]
 - [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - `rationale_for` [EXTRACTED]
-- [[ScanResult]] - `references` [EXTRACTED]
+- [[ScanResult_1]] - `references` [EXTRACTED]
 - [[SkillGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

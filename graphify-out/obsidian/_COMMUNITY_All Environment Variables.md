@@ -23,7 +23,7 @@ members: 16
 - [[Required Secrets (as Docker secret files)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Security Notes_8]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Set in `docker-compose.yml`]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Summary_40]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Summary_37]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 
 ## Live Query (requires Dataview plugin)
 

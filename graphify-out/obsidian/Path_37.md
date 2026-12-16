@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_scanner_integration.py"
+community: "parse_trivy_output"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integrationpy
+  - community/parse_trivy_output
 ---
 
 # Path
 
 ## Connections
-- [[_write_image_report()]] - `references` [EXTRACTED]
+- [[save_report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

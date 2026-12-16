@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "ApprovalRequest"
 location: "L334"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/ApprovalRequest
 ---
 
 # Test middleware configuration with missing tool_result_pii config
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_middleware_set_config_missing()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

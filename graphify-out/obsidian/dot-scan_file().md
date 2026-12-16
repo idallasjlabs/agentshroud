@@ -17,7 +17,7 @@ tags:
 - [[dot-scan_skill_tree()]] - `calls` [EXTRACTED]
 - [[Finding]] - `calls` [EXTRACTED]
 - [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - `rationale_for` [EXTRACTED]
-- [[ScanResult]] - `calls` [EXTRACTED]
+- [[ScanResult_1]] - `calls` [EXTRACTED]
 - [[SkillGuard]] - `method` [EXTRACTED]
 - [[SkillScanError]] - `calls` [EXTRACTED]
 

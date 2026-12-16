@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "run"
+community: "MiddlewareManager"
 location: "L20"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/MiddlewareManager
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_25]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_31]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/ingest_api/routes/dashboard.py"
+source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: "test_dashboard.py"
-location: "L386"
+community: "ApprovalRequest"
+location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/ApprovalRequest
 ---
 
 # Auth dependency that uses the app state config.
 
 ## Connections
-- [[auth_dep()_2]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

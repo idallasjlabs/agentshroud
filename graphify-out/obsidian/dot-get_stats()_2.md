@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/sidecar.py"
+source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "SidecarScanner"
-location: "L93"
+community: "middleware.py"
+location: "L363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SidecarScanner
+  - community/middlewarepy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_9]] - `references` [EXTRACTED]
-- [[SidecarScanner]] - `method` [EXTRACTED]
+- [[Any_4]] - `references` [EXTRACTED]
+- [[WebhookReceiver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SidecarScanner
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

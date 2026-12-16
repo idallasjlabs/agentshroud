@@ -12,7 +12,7 @@ tags:
 # .test_owner_tap_reaches_edge_and_is_not_forwarded()
 
 ## Connections
-- [[dot-_run()_2]] - `calls` [EXTRACTED]
+- [[dot-_run()_3]] - `calls` [EXTRACTED]
 - [[TestTelegramDispatch]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTelegramDispatch

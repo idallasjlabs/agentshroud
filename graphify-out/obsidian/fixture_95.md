@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PathIsolationManager"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/A2APolicyConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()_4]] - `references` [EXTRACTED]
-- [[dot-manager()_1]] - `references` [EXTRACTED]
-- [[dot-temp_dir()]] - `references` [EXTRACTED]
+- [[test_double_peer()]] - `references` [EXTRACTED]
+- [[trust_manager()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

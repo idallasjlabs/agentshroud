@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
 type: "document"
-community: "ingest_api/main.py"
-location: "L15"
+community: "router.py"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/routerpy
 ---
 
 # Purpose
 
 ## Connections
-- [[FastAPI_1]] - `contains` [EXTRACTED]
+- [[router.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/document #graphify/EXTRACTED #community/routerpy

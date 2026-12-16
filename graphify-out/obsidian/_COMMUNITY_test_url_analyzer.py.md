@@ -11,12 +11,12 @@ members: 10
 - [[dot-test_credit_card_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[dot-test_email_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
 - [[dot-test_phone_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ssn_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
+- [[dot-test_ssn_in_url_flagged()_1]] - code - gateway/tests/test_url_analyzer.py
 - [[PII detection in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[TestPIIInURLs]] - code - gateway/tests/test_url_analyzer.py
 - [[Tests for URL Analyzer — SSRF detection, PII in URLs, data exfiltration.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
-- [[fixture_17]] - code
+- [[fixture_27]] - code
 - [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
 
 ## Live Query (requires Dataview plugin)

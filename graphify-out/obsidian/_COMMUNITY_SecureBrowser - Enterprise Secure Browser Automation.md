@@ -38,7 +38,7 @@ members: 32
 - [[See Also]] - document - skills/custom/securebrowser/SKILL.md
 - [[Take Screenshot]] - document - skills/custom/securebrowser/SKILL.md
 - [[Troubleshooting_29]] - document - skills/custom/securebrowser/SKILL.md
-- [[Usage_101]] - document - skills/custom/securebrowser/SKILL.md
+- [[Usage_99]] - document - skills/custom/securebrowser/SKILL.md
 - [[securebrowserSKILL]] - document - skills/custom/securebrowser/SKILL.md
 
 ## Live Query (requires Dataview plugin)

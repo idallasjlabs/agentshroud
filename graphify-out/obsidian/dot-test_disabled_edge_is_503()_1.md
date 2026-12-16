@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "TestEdgeEnroll"
-location: "L620"
+community: "test_soc_edge.py"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEdgeEnroll
+  - community/test_soc_edgepy
 ---
 
 # .test_disabled_edge_is_503()
 
 ## Connections
-- [[TestEdgeEnroll]] - `method` [EXTRACTED]
+- [[TestEdgeKill]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEdgeEnroll
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

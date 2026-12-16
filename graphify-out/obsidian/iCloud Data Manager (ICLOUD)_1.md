@@ -12,9 +12,9 @@ tags:
 # iCloud Data Manager (ICLOUD)
 
 ## Connections
-- [[Purpose_74]] - `contains` [EXTRACTED]
+- [[Purpose_76]] - `contains` [EXTRACTED]
 - [[Related Skills_38]] - `contains` [EXTRACTED]
-- [[Usage_46]] - `contains` [EXTRACTED]
+- [[Usage_44]] - `contains` [EXTRACTED]
 - [[hermesskillsi-icloudREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Data_Manager_ICLOUD

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docker/config/openclaw/skills/i-tw/README.md"
 type: "document"
-community: "test_edge_service_routes.py"
-location: "L15"
+community: "Technical Writer (TW)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/Technical_Writer_TW
 ---
 
 # Purpose
 
 ## Connections
-- [[httpx_1]] - `contains` [EXTRACTED]
+- [[Technical Writer (TW)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/document #graphify/EXTRACTED #community/Technical_Writer_TW

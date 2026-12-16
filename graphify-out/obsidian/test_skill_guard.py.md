@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Recommendation]] - `imports` [EXTRACTED]
-- [[ScanResult]] - `imports` [EXTRACTED]
+- [[ScanResult_1]] - `imports` [EXTRACTED]
 - [[Severity]] - `imports` [EXTRACTED]
 - [[SkillGuard]] - `imports` [EXTRACTED]
 - [[SkillScanError]] - `imports` [EXTRACTED]
@@ -36,8 +36,8 @@ tags:
 - [[_run_scan_cli()]] - `contains` [EXTRACTED]
 - [[_write_tree()]] - `contains` [EXTRACTED]
 - [[api.py_2]] - `imports_from` [EXTRACTED]
-- [[fastapi_4]] - `imports_from` [EXTRACTED]
-- [[guard()_3]] - `contains` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
+- [[guard()_2]] - `contains` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]
 - [[scan.py]] - `imports_from` [EXTRACTED]
 - [[skill_guard.py]] - `imports_from` [EXTRACTED]

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolACLEnforcer"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/MiddlewareManager
 ---
 
 # fixture
 
 ## Connections
-- [[trust_manager()_4]] - `references` [EXTRACTED]
+- [[dot-xml_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

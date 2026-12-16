@@ -12,16 +12,16 @@ tags:
 # .test_revoked_user_messages_require_owner_reapproval()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[Revoked users should be routed into owner re-approval workflow.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_58]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_19]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
-- [[fake_pending_notice()_1]] - `contains` [EXTRACTED]
-- [[fake_pending_notice()_2]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_18]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_6]] - `indirect_call` [INFERRED]
+- [[fake_pending_notice()]] - `contains` [EXTRACTED]
+- [[fake_pending_notice()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/fake_owner_notice

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "_skills_reload_impl"
-location: "L117"
+community: "EnvelopeSigner"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_skills_reload_impl
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_27]] - `calls` [EXTRACTED]
-- [[KillSwitchError]] - `method` [EXTRACTED]
+- [[EnvelopeSigner]] - `references` [EXTRACTED]
+- [[HermesDelegate]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

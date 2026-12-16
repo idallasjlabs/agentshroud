@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[background.js]] - `references` [EXTRACTED]
 - [[popup.html (toolbar popup UI)]] - `references` [EXTRACTED]
-- [[send()_3]] - `contains` [EXTRACTED]
+- [[send()_5]] - `contains` [EXTRACTED]
 - [[setStatus()]] - `contains` [EXTRACTED]
 - [[statusEl]] - `contains` [EXTRACTED]
 

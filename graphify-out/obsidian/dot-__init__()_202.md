@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/group_workspace.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "GroupWorkspaceManager"
-location: "L95"
+community: "_FakeWSConnect"
+location: "L745"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/_FakeWSConnect
 ---
 
 # .__init__()
 
 ## Connections
-- [[GroupWorkspaceManager]] - `method` [EXTRACTED]
+- [[_FakeWSConnect]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect

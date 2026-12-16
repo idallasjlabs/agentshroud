@@ -35,7 +35,7 @@ tags:
 - [[t20_run()]] - `calls` [EXTRACTED]
 - [[test-sunday-upgrade-scan.sh]] - `contains` [EXTRACTED]
 - [[w40()]] - `calls` [EXTRACTED]
-- [[waitf()]] - `calls` [EXTRACTED]
+- [[waitd()]] - `calls` [EXTRACTED]
 - [[write_dev_result()]] - `calls` [EXTRACTED]
 - [[write_fake()]] - `calls` [EXTRACTED]
 

@@ -20,7 +20,7 @@ tags:
 - [[License_7]] - `contains` [EXTRACTED]
 - [[Logo Usage_1]] - `contains` [EXTRACTED]
 - [[Social Handles]] - `contains` [EXTRACTED]
-- [[Trademark]] - `contains` [EXTRACTED]
+- [[Trademark_1]] - `contains` [EXTRACTED]
 - [[Voice & Tone_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

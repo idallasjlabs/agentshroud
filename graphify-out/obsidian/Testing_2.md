@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Fixed"
+community: "Changelog — AgentShroud™"
 location: "L110"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fixed
+  - community/Changelog__AgentShroud
 ---
 
 # Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.6.0 (2026-08-28)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fixed
+#graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud

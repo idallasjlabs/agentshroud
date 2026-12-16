@@ -35,7 +35,7 @@ members: 29
 - [[TestRotateGuardBranches]] - code - gateway/tests/test_key_rotation_internals.py
 - [[TestStoreIn1Password]] - code - gateway/tests/test_key_rotation_internals.py
 - [[_old_cred()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[asyncio_40]] - code
+- [[asyncio_42]] - code
 - [[validate()]] - code - gateway/tests/test_key_rotation_internals.py
 
 ## Live Query (requires Dataview plugin)

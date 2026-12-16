@@ -16,6 +16,6 @@ tags:
 - [[MiddlewareResult]] - `calls` [EXTRACTED]
 - [[Test that middleware can block requests with HTTP 403.]] - `rationale_for` [EXTRACTED]
 - [[TestForwardEndpoint]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/app

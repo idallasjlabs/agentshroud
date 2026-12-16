@@ -16,7 +16,7 @@ tags:
 - [[Core Behaviors_1]] - `contains` [EXTRACTED]
 - [[Owner_1]] - `contains` [EXTRACTED]
 - [[Remote Hosts (SSH via gateway)_1]] - `contains` [EXTRACTED]
-- [[Trademark Notice_1]] - `contains` [EXTRACTED]
+- [[Trademark Notice_2]] - `contains` [EXTRACTED]
 - [[Your Role_1]] - `contains` [EXTRACTED]
 - [[openclawagentshermes-soul]] - `contains` [EXTRACTED]
 

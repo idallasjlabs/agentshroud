@@ -12,7 +12,7 @@ members: 6
 - [[CICD Pipeline Advisor (README)]] - document - docker/config/hermes/skills/i-cicd/README.md
 - [[Purpose_39]] - document - docker/config/hermes/skills/i-cicd/README.md
 - [[Related Skills_5]] - document - docker/config/hermes/skills/i-cicd/README.md
-- [[Usage_13]] - document - docker/config/hermes/skills/i-cicd/README.md
+- [[Usage_11]] - document - docker/config/hermes/skills/i-cicd/README.md
 - [[hermesskillsi-cicdREADME]] - document - docker/config/hermes/skills/i-cicd/README.md
 
 ## Live Query (requires Dataview plugin)

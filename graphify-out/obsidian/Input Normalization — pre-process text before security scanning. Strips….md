@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "rationale"
-community: "PromptGuard"
+community: "TelegramAPIProxy"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/TelegramAPIProxy
 ---
 
 # Input Normalization — pre-process text before security scanning. Strips…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[input_normalizer.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "_retry"
 location: "L199"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/discover_upstream_versionspy
+  - community/_retry
 ---
 
 # fn()
 
 ## Connections
 - [[dot-test_passes_zero_based_attempt_index()]] - `indirect_call` [INFERRED]
-- [[_run()_7]] - `calls` [INFERRED]
+- [[_run()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/discover_upstream_versionspy
+#graphify/code #graphify/INFERRED #community/_retry

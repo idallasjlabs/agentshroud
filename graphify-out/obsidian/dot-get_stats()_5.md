@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/security/outbound_filter.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: ".__init__"
-location: "L471"
+community: "EgressFilter"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/EgressFilter
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_16]] - `references` [EXTRACTED]
-- [[Get filter statistics.]] - `rationale_for` [EXTRACTED]
-- [[OutboundInfoFilter]] - `method` [EXTRACTED]
+- [[dot-get_log()]] - `calls` [EXTRACTED]
+- [[dot-get_top_destinations()]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[Get summary statistics of egress attempts.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

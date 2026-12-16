@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestContainerRuntimeIsolation"
+community: "_w"
 location: "L925"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestContainerRuntimeIsolation
+  - community/_w
 ---
 
 # .test_shared_mount_namespace_returns_one()
@@ -15,4 +15,4 @@ tags:
 - [[TestContainerRuntimeIsolation]] - `method` [EXTRACTED]
 - [[_w()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestContainerRuntimeIsolation
+#graphify/code #graphify/EXTRACTED #community/_w

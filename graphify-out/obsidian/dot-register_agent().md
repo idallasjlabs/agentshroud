@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustManager"
+community: "TrustLevel"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/TrustLevel
 ---
 
 # .register_agent()
@@ -15,7 +15,7 @@ tags:
 - [[dot-_score_to_level()]] - `calls` [EXTRACTED]
 - [[dot-_update_score()]] - `calls` [EXTRACTED]
 - [[Register a new agent with initial trust.]] - `rationale_for` [EXTRACTED]
-- [[TrustLevel]] - `references` [EXTRACTED]
+- [[TrustLevel_1]] - `references` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "code"
-community: "lifespan.py"
+community: "BotConfig"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/BotConfig
 ---
 
 # test_bot_config_resolved_container_name_uses_explicit_override()
@@ -16,4 +16,4 @@ tags:
 - [[Explicit container_name wins over the 'agentshroud-{id}' convention —…]] - `rationale_for` [EXTRACTED]
 - [[test_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/BotConfig

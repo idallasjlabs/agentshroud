@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "rationale"
-community: "AgentTarget"
+community: "fastapi.md"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/fastapimd
 ---
 
 # Test overlapping or nested PII patterns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_nested_pii_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/fastapimd

@@ -12,7 +12,7 @@ tags:
 # lifespan()
 
 ## Connections
-- [[FastAPI_3]] - `references` [EXTRACTED]
+- [[FastAPI_5]] - `references` [EXTRACTED]
 - [[FastAPI lifespan - initialize OpenAI client and persona once.]] - `rationale_for` [EXTRACTED]
 - [[TestLifespan]] - `calls` [EXTRACTED]
 - [[_get_auth_token()]] - `calls` [EXTRACTED]

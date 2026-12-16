@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[TestCheckClamd]] - `method` [EXTRACTED]
 - [[__init__()_4]] - `contains` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
+- [[close()]] - `contains` [EXTRACTED]
 - [[connect()_2]] - `contains` [EXTRACTED]
-- [[settimeout()_2]] - `contains` [EXTRACTED]
+- [[settimeout()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

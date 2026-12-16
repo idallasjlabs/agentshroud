@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-test_killswitch_action_default_unconfirmed()]] - `calls` [EXTRACTED]
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel_6]] - `inherits` [EXTRACTED]
 - [[TestKillSwitch]] - `uses` [INFERRED]
-- [[api.py]] - `contains` [EXTRACTED]
+- [[api.py_2]] - `contains` [EXTRACTED]
 - [[killswitch()_1]] - `references` [EXTRACTED]
 - [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 

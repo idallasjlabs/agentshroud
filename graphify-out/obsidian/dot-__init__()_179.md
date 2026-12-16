@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "RBACConfig"
-location: "L141"
+location: "L419"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,10 @@ tags:
 # .__init__()
 
 ## Connections
-- [[RBACManager]] - `references` [EXTRACTED]
-- [[Role]] - `references` [EXTRACTED]
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[ProgressiveLockdown]] - `calls` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[TelegramAPIProxy]] - `method` [EXTRACTED]
+- [[load_paused_collaborator_ids()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

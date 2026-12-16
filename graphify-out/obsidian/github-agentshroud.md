@@ -2,7 +2,7 @@
 source_file: "opencode.json"
 type: "code"
 community: "mcp"
-location: "L18"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # github-agentshroud
 
 ## Connections
-- [[command_3]] - `contains` [EXTRACTED]
-- [[enabled_3]] - `contains` [EXTRACTED]
+- [[command_2]] - `contains` [EXTRACTED]
+- [[enabled_2]] - `contains` [EXTRACTED]
 - [[mcp]] - `contains` [EXTRACTED]
-- [[type_8]] - `contains` [EXTRACTED]
+- [[type_7]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp

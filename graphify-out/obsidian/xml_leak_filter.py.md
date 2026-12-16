@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "SecurityPipeline"
+community: "MiddlewareManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/MiddlewareManager
 ---
 
 # xml_leak_filter.py
@@ -18,4 +18,4 @@ tags:
 - [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_xml_leak_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

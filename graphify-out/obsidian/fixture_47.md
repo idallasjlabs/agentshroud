@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "app"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/app
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()]] - `references` [EXTRACTED]
+- [[bypass_auth()]] - `references` [EXTRACTED]
+- [[client()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/app

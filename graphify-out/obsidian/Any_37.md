@@ -1,20 +1,31 @@
 ---
 source_file: ""
 type: "code"
-community: "SCLClient"
+community: "test_scanner_integration.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/test_scanner_integrationpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_request()]] - `references` [EXTRACTED]
-- [[dot-delete()_1]] - `references` [EXTRACTED]
-- [[dot-get()_1]] - `references` [EXTRACTED]
-- [[dot-post()]] - `references` [EXTRACTED]
-- [[dot-put()]] - `references` [EXTRACTED]
+- [[_clamav_clean()]] - `references` [EXTRACTED]
+- [[_clamav_infected()]] - `references` [EXTRACTED]
+- [[_clean_trivy_report()]] - `references` [EXTRACTED]
+- [[_critical_trivy_report()]] - `references` [EXTRACTED]
+- [[_falco_clean()]] - `references` [EXTRACTED]
+- [[_falco_critical()]] - `references` [EXTRACTED]
+- [[_falco_not_run()]] - `references` [EXTRACTED]
+- [[_openscap_clean()]] - `references` [EXTRACTED]
+- [[_openscap_not_run()]] - `references` [EXTRACTED]
+- [[_openscap_warn()]] - `references` [EXTRACTED]
+- [[_trivy_clean()]] - `references` [EXTRACTED]
+- [[_trivy_critical()]] - `references` [EXTRACTED]
+- [[_trivy_not_run()]] - `references` [EXTRACTED]
+- [[_wazuh_clean()]] - `references` [EXTRACTED]
+- [[_wazuh_not_run()]] - `references` [EXTRACTED]
+- [[_write_image_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "DNSFilterConfig"
+community: ".__init__"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/__init__
 ---
 
 # DNSFilter
 
 ## Connections
-- [[dot-__init__()_206]] - `calls` [EXTRACTED]
-- [[dot-__init__()_108]] - `calls` [EXTRACTED]
-- [[dot-__init__()_182]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_119]] - `calls` [EXTRACTED]
+- [[dot-__init__()_190]] - `method` [EXTRACTED]
 - [[dot-_cleanup_rate_window()]] - `method` [EXTRACTED]
 - [[dot-_detect_tunneling()]] - `method` [EXTRACTED]
 - [[dot-_domain_in_allowlist()]] - `method` [EXTRACTED]
 - [[dot-_is_private_ip()_2]] - `method` [EXTRACTED]
-- [[dot-check()_5]] - `method` [EXTRACTED]
+- [[dot-check()_4]] - `method` [EXTRACTED]
 - [[dot-dns_filter()]] - `calls` [EXTRACTED]
 - [[dot-get_audit_log()_7]] - `method` [EXTRACTED]
 - [[dot-get_flagged_queries()]] - `method` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[test_dns_filter.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/__init__

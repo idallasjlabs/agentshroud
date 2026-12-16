@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/tests/test_version_routes.py"
+source_file: "gateway/tests/test_v1_models_synthetic.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L28"
+community: "test_v1_models_synthetic.py"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_v1_models_syntheticpy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_11]] - `references` [EXTRACTED]
-- [[test_version_routes.py]] - `contains` [EXTRACTED]
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - `rationale_for` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_33]] - `references` [EXTRACTED]
+- [[test_v1_models_synthetic.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_v1_models_syntheticpy

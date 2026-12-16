@@ -10,9 +10,9 @@ members: 5
 ## Members
 - [[dot-agentsskillsi-prREADME]] - document - .agents/skills/i-pr/README.md
 - [[Pull Request Generator (PR)]] - document - .agents/skills/i-pr/README.md
-- [[Purpose_56]] - document - .agents/skills/i-pr/README.md
+- [[Purpose_58]] - document - .agents/skills/i-pr/README.md
 - [[Related Skills_20]] - document - .agents/skills/i-pr/README.md
-- [[Usage_28]] - document - .agents/skills/i-pr/README.md
+- [[Usage_26]] - document - .agents/skills/i-pr/README.md
 
 ## Live Query (requires Dataview plugin)
 

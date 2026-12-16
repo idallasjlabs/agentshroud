@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "get_trivy_image_summaries"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/get_trivy_image_summaries
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_199]] - `references` [EXTRACTED]
-- [[read_alerts()]] - `references` [EXTRACTED]
+- [[_write_image_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/get_trivy_image_summaries

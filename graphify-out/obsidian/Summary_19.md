@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/cve-registry-manual-review.md"
+source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "CVE Registry — Manual Review List"
-location: "L14"
+community: "Credential Security Policy"
+location: "L383"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE_Registry__Manual_Review_List
+  - community/Credential_Security_Policy
 ---
 
 # Summary
 
 ## Connections
-- [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
+- [[Credential Security Policy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE_Registry__Manual_Review_List
+#graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

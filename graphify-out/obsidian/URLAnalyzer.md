@@ -12,13 +12,13 @@ tags:
 # URLAnalyzer
 
 ## Connections
-- [[dot-__init__()_187]] - `references` [EXTRACTED]
-- [[dot-__init__()_14]] - `method` [EXTRACTED]
+- [[dot-__init__()_119]] - `references` [EXTRACTED]
+- [[dot-__init__()_22]] - `method` [EXTRACTED]
 - [[dot-_check_base64()]] - `method` [EXTRACTED]
 - [[dot-_is_private_ip()]] - `method` [EXTRACTED]
 - [[dot-_is_ssrf()]] - `method` [EXTRACTED]
 - [[dot-_resolve_host()]] - `method` [EXTRACTED]
-- [[dot-analyze()]] - `method` [EXTRACTED]
+- [[dot-analyze()_1]] - `method` [EXTRACTED]
 - [[Analyze URLs for SSRF, data exfiltration, and suspicious patterns.]] - `rationale_for` [EXTRACTED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[analyzer()]] - `uses` [INFERRED]

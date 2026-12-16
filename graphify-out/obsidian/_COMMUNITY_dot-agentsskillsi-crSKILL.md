@@ -57,11 +57,11 @@ members: 54
 - [[Skill sdlc_7]] - document - .agents/skills/i-sdlc/SKILL.md
 - [[Skill sre_7]] - document - .agents/skills/i-sre/SKILL.md
 - [[Technical Writer (TW)_2]] - document - .agents/skills/i-tw/README.md
-- [[Usage_144]] - document - .agents/skills/i-data/README.md
-- [[Usage_145]] - document - .agents/skills/i-gg/README.md
-- [[Usage_146]] - document - .agents/skills/i-mcpm-doctor/README.md
-- [[Usage_147]] - document - .agents/skills/i-mcpm/README.md
-- [[Usage_148]] - document - .agents/skills/i-tw/README.md
+- [[Usage_143]] - document - .agents/skills/i-data/README.md
+- [[Usage_144]] - document - .agents/skills/i-gg/README.md
+- [[Usage_145]] - document - .agents/skills/i-mcpm-doctor/README.md
+- [[Usage_146]] - document - .agents/skills/i-mcpm/README.md
+- [[Usage_147]] - document - .agents/skills/i-tw/README.md
 
 ## Live Query (requires Dataview plugin)
 

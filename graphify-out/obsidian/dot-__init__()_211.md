@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[DNSBlocklist]] - `method` [EXTRACTED]
-- [[Path_66]] - `references` [EXTRACTED]
+- [[Path_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSBlocklist

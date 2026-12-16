@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - `rationale_for` [EXTRACTED]
 - [[Recommendation]] - `references` [EXTRACTED]
-- [[ScanResult]] - `method` [EXTRACTED]
+- [[ScanResult_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

@@ -12,7 +12,7 @@ tags:
 # ._vendor_of()
 
 ## Connections
-- [[dot-authorize()_1]] - `calls` [EXTRACTED]
+- [[dot-authorize()]] - `calls` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 - [[OAuthFailure]] - `calls` [EXTRACTED]
 

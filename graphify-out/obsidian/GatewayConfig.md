@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "lifespan.py"
+community: "load_config"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/load_config
 ---
 
 # GatewayConfig
@@ -19,7 +19,7 @@ tags:
 - [[dot-test_get_module_mode_no_env_override()]] - `calls` [EXTRACTED]
 - [[dot-test_global_monitor_override_downgrades_all()]] - `calls` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
-- [[BaseModel_4]] - `inherits` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[BotConfig]] - `uses` [INFERRED]
 - [[Complete gateway configuration]] - `rationale_for` [EXTRACTED]
 - [[SSHConfig]] - `uses` [INFERRED]
@@ -29,7 +29,7 @@ tags:
 - [[TestGetModuleModeEnforceDefault]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
-- [[_load()]] - `uses` [INFERRED]
+- [[_load()_1]] - `uses` [INFERRED]
 - [[apply_reloadable_config()]] - `references` [EXTRACTED]
 - [[config_watcher()]] - `references` [EXTRACTED]
 - [[conftest.py]] - `imports` [EXTRACTED]
@@ -44,8 +44,8 @@ tags:
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_client()]] - `uses` [INFERRED]
-- [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config()]] - `uses` [INFERRED]
+- [[test_config()_1]] - `uses` [INFERRED]
 - [[test_config.py]] - `imports` [EXTRACTED]
 - [[test_config_defaults()]] - `calls` [EXTRACTED]
 - [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/load_config

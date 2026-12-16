@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestAgentsRegistry]] - `method` [EXTRACTED]
 - [[_bot()]] - `calls` [EXTRACTED]
-- [[_rows()]] - `calls` [EXTRACTED]
+- [[_rows()_1]] - `calls` [EXTRACTED]
 - [[_timeout()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAgentsRegistry

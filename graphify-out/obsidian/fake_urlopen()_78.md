@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: ".test_stranger_within_limit_triggers_approval_workflow"
-location: "L7828"
+community: "_patch_urlopen"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_stranger_within_limit_triggers_approval_workflow
+  - community/_patch_urlopen
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_stranger_rate_limit_notice_includes_reset_time()]] - `contains` [EXTRACTED]
-- [[__enter__()_4]] - `contains` [EXTRACTED]
-- [[__exit__()_4]] - `contains` [EXTRACTED]
-- [[read()_9]] - `contains` [EXTRACTED]
+- [[_FakeHTTPResponse]] - `calls` [EXTRACTED]
+- [[_patch_urlopen()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow
+#graphify/code #graphify/EXTRACTED #community/_patch_urlopen

@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[_sunday_count_severity()]] - `calls` [EXTRACTED]
+- [[_sunday_critical_ids()]] - `calls` [EXTRACTED]
 - [[_sunday_load_ignore_register()]] - `calls` [EXTRACTED]
 - [[_sunday_refresh_db_logged()]] - `calls` [EXTRACTED]
 - [[_sunday_trivy_json()]] - `calls` [EXTRACTED]

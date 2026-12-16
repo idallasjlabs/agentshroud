@@ -1,23 +1,19 @@
 ---
-source_file: "gateway/tests/test_e2e_watchtower.py"
+source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "test_e2e_watchtower.py"
-location: "L67"
+community: "lifespan.py"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_e2e_watchtowerpy
+  - graphify/EXTRACTED
+  - community/lifespanpy
 ---
 
 # pipeline()
 
 ## Connections
-- [[CanaryTripwire]] - `uses` [INFERRED]
-- [[ContextGuard]] - `uses` [INFERRED]
-- [[EncodingDetector]] - `uses` [INFERRED]
-- [[PromptGuard]] - `uses` [INFERRED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[fixture_105]] - `references` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
+- [[_make_full_pipeline()]] - `calls` [EXTRACTED]
+- [[fixture_5]] - `references` [EXTRACTED]
+- [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

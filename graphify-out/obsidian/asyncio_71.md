@@ -1,24 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "test_key_rotation.py"
+community: "FalcoAlertWatcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/FalcoAlertWatcher
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_check_and_rotate_due_credentials()]] - `references` [EXTRACTED]
-- [[dot-test_emergency_rotation()]] - `references` [EXTRACTED]
-- [[dot-test_grace_period_cleanup()]] - `references` [EXTRACTED]
-- [[dot-test_rotation_with_validation_failure()]] - `references` [EXTRACTED]
-- [[dot-test_successful_rotation_workflow()]] - `references` [EXTRACTED]
-- [[test_credentials_health_endpoint()]] - `references` [EXTRACTED]
-- [[test_credentials_status_endpoint()]] - `references` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
-- [[test_rotate_credential_endpoint()]] - `references` [EXTRACTED]
+- [[test_critical_alert_triggers_lockdown()]] - `references` [EXTRACTED]
+- [[test_deduplication_same_alert_twice()]] - `references` [EXTRACTED]
+- [[test_missing_alert_dir_noop()]] - `references` [EXTRACTED]
+- [[test_multiple_critical_alerts()]] - `references` [EXTRACTED]
+- [[test_no_progressive_lockdown_configured()]] - `references` [EXTRACTED]
+- [[test_stop_halts_run_loop()]] - `references` [EXTRACTED]
+- [[test_warning_alert_not_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

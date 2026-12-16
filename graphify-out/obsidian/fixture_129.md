@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_redteam_probes.py"
+community: "test_edge_network_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/test_edge_network_isolationpy
 ---
 
 # fixture
 
 ## Connections
-- [[pii_config()_1]] - `references` [EXTRACTED]
-- [[pipeline()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_5]] - `references` [EXTRACTED]
-- [[trust_manager()_5]] - `references` [EXTRACTED]
+- [[_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy

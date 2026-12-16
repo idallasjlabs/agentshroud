@@ -12,8 +12,8 @@ tags:
 # TestToolResultSanitizerConfig
 
 ## Connections
-- [[dot-test_custom_config()_3]] - `method` [EXTRACTED]
-- [[dot-test_default_config()_8]] - `method` [EXTRACTED]
+- [[dot-test_custom_config()_2]] - `method` [EXTRACTED]
+- [[dot-test_default_config()_6]] - `method` [EXTRACTED]
 - [[Test ToolResultSanitizerConfig.]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizerConfig]] - `uses` [INFERRED]
 - [[test_tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]

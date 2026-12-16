@@ -9,7 +9,7 @@ members: 63
 
 ## Members
 - [[A sequence tagged ``!override`` — replaces instead of merging.]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[Any_84]] - code
+- [[Any_85]] - code
 - [[IPv4Network]] - code
 - [[Minimal compose merge mappings deep-merge, ``!override`` replaces,…]] - rationale - gateway/tests/test_edge_network_isolation.py
 - [[Node]] - code
@@ -25,7 +25,7 @@ members: 63
 - [[_env_key()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[_environment()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[_handlers()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_load()_1]] - code - gateway/tests/test_edge_network_isolation.py
+- [[_load()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[_members()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[_merge()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[_networks()]] - code - gateway/tests/test_edge_network_isolation.py
@@ -58,10 +58,10 @@ members: 63
 - [[check_issuer_matches()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[check_proxy_allowlist_excludes_dmz()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[check_serve_config_exposes_only_edge()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[fixture_137]] - code
+- [[fixture_129]] - code
 - [[list]] - code
 - [[mutate()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[parametrize_31]] - code
+- [[parametrize_33]] - code
 - [[service.py reads AGENTSHROUD_EDGE_PKE_FEEDS; without the passthrough the…]] - rationale - gateway/tests/test_edge_network_isolation.py
 - [[test_check_fails_when_control_removed()]] - code - gateway/tests/test_edge_network_isolation.py
 - [[test_dev_and_prod_dmz_subnets_differ()]] - code - gateway/tests/test_edge_network_isolation.py

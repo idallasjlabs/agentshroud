@@ -25,7 +25,7 @@ tags:
 - [[Security Guarantees_1]] - `contains` [EXTRACTED]
 - [[See Also]] - `contains` [EXTRACTED]
 - [[Troubleshooting_29]] - `contains` [EXTRACTED]
-- [[Usage_101]] - `contains` [EXTRACTED]
+- [[Usage_99]] - `contains` [EXTRACTED]
 - [[securebrowserSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automation

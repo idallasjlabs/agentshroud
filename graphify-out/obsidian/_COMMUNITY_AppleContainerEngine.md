@@ -8,13 +8,13 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[dot-__init__()_181]] - code - gateway/runtime/apple_engine.py
+- [[dot-__init__()_184]] - code - gateway/runtime/apple_engine.py
 - [[dot-_cmd()_2]] - code - gateway/runtime/apple_engine.py
 - [[dot-build()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-compose_down()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-compose_up()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-exec()_3]] - code - gateway/runtime/apple_engine.py
-- [[dot-health_check()_4]] - code - gateway/runtime/apple_engine.py
+- [[dot-health_check()_5]] - code - gateway/runtime/apple_engine.py
 - [[dot-inspect()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-logs()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-network_create()_3]] - code - gateway/runtime/apple_engine.py
@@ -23,12 +23,12 @@ members: 23
 - [[dot-pull()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-push()_4]] - code - gateway/runtime/apple_engine.py
 - [[dot-rm()_3]] - code - gateway/runtime/apple_engine.py
-- [[dot-run()_10]] - code - gateway/runtime/apple_engine.py
-- [[dot-stop()_7]] - code - gateway/runtime/apple_engine.py
+- [[dot-run()_11]] - code - gateway/runtime/apple_engine.py
+- [[dot-stop()_9]] - code - gateway/runtime/apple_engine.py
 - [[dot-unpause()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-volume_create()_3]] - code - gateway/runtime/apple_engine.py
 - [[dot-volume_rm()_3]] - code - gateway/runtime/apple_engine.py
-- [[Any_67]] - code
+- [[Any_66]] - code
 - [[AppleContainerEngine]] - code - gateway/runtime/apple_engine.py
 - [[Container engine backed by Apple's `container` CLI.]] - rationale - gateway/runtime/apple_engine.py
 
@@ -41,9 +41,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_ContainerEngine]]
-- 2 edges to [[_COMMUNITY_patch]]
-- 2 edges to [[_COMMUNITY_get_engine]]
+- 4 edges to [[_COMMUNITY_patch]]
 - 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
 
 ## Top bridge nodes
-- [[AppleContainerEngine]] - degree 31, connects to 4 communities
+- [[AppleContainerEngine]] - degree 31, connects to 3 communities

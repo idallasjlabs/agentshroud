@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "deep_security_test"
+community: "EnvironmentGuard"
 location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/EnvironmentGuard
 ---
 
 # ._record_leakage()
@@ -19,4 +19,4 @@ tags:
 - [[EnvironmentLeakage]] - `calls` [EXTRACTED]
 - [[Record a detected environment leakage.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

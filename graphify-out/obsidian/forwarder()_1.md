@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_StubForwarder_1]] - `calls` [EXTRACTED]
-- [[fixture_105]] - `references` [EXTRACTED]
+- [[fixture_94]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

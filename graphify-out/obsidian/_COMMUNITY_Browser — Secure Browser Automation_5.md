@@ -37,7 +37,7 @@ members: 30
 - [[Security Guarantees_4]] - document - .cursor/agents/browser.md
 - [[Take Screenshot_3]] - document - .cursor/agents/browser.md
 - [[Troubleshooting_33]] - document - .cursor/agents/browser.md
-- [[Usage_104]] - document - .cursor/agents/browser.md
+- [[Usage_102]] - document - .cursor/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 

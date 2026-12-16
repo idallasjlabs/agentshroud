@@ -2,7 +2,7 @@
 source_file: "scripts/smoke.d/test-sunday-upgrade-scan.sh"
 type: "code"
 community: "test-sunday-upgrade-scan.sh"
-location: "L1298"
+location: "L1302"
 tags:
   - graphify/code
   - graphify/EXTRACTED

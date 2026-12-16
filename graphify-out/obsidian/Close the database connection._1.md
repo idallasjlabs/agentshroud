@@ -12,6 +12,6 @@ tags:
 # Close the database connection.
 
 ## Connections
-- [[dot-close()_18]] - `rationale_for` [EXTRACTED]
+- [[dot-close()_17]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/AuditStore

@@ -1,27 +1,19 @@
 ---
-source_file: "gateway/proxy/mcp_config.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L98"
+community: "Delegation"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/Delegation
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_from_dict_basic()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_defaults()]] - `calls` [EXTRACTED]
-- [[dot-test_from_dict_http_transport()]] - `calls` [EXTRACTED]
-- [[Any_26]] - `references` [EXTRACTED]
-- [[MCPProxyConfig]] - `method` [EXTRACTED]
-- [[MCPServerConfig]] - `calls` [EXTRACTED]
-- [[MCPToolConfig]] - `calls` [EXTRACTED]
-- [[MCPTransport]] - `calls` [EXTRACTED]
-- [[Parse config from a dictionary (e.g. loaded from YAML).]] - `rationale_for` [EXTRACTED]
-- [[PermissionLevel]] - `calls` [EXTRACTED]
-- [[lifespan()]] - `calls` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[dot-test_delegation_to_dict_and_back()]] - `calls` [EXTRACTED]
+- [[Delegation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/Delegation

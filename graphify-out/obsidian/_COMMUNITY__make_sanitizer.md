@@ -95,7 +95,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 78 edges to [[_COMMUNITY_TestOutboundPipelineIntegration]]
-- 71 edges to [[_COMMUNITY_asyncio_7]]
+- 71 edges to [[_COMMUNITY_asyncio_6]]
 - 12 edges to [[_COMMUNITY__mock_forward]]
 - 9 edges to [[_COMMUNITY__make_multipart_body]]
 - 7 edges to [[_COMMUNITY_TestOutboundScanUnification]]

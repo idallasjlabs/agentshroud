@@ -12,9 +12,9 @@ tags:
 # EgressMonitor
 
 ## Connections
-- [[dot-__init__()_206]] - `calls` [EXTRACTED]
-- [[dot-__init__()_108]] - `calls` [EXTRACTED]
-- [[dot-__init__()_109]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_119]] - `calls` [EXTRACTED]
+- [[dot-__init__()_120]] - `method` [EXTRACTED]
 - [[dot-check_anomalies()]] - `method` [EXTRACTED]
 - [[dot-daily_summary()]] - `method` [EXTRACTED]
 - [[dot-get_events()]] - `method` [EXTRACTED]

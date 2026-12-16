@@ -15,6 +15,6 @@ tags:
 - [[CI runs black on gateway; an appended registry block must already be clean.]] - `rationale_for` [EXTRACTED]
 - [[TestSerialization_2]] - `method` [EXTRACTED]
 - [[_sync()]] - `calls` [EXTRACTED]
-- [[parametrize_33]] - `references` [EXTRACTED]
+- [[parametrize_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_sync

@@ -12,13 +12,13 @@ tags:
 # AppleContainerEngine
 
 ## Connections
-- [[dot-__init__()_175]] - `method` [EXTRACTED]
+- [[dot-__init__()_184]] - `method` [EXTRACTED]
 - [[dot-_cmd()_2]] - `method` [EXTRACTED]
 - [[dot-build()_3]] - `method` [EXTRACTED]
 - [[dot-compose_down()_3]] - `method` [EXTRACTED]
 - [[dot-compose_up()_3]] - `method` [EXTRACTED]
 - [[dot-exec()_3]] - `method` [EXTRACTED]
-- [[dot-health_check()_4]] - `method` [EXTRACTED]
+- [[dot-health_check()_5]] - `method` [EXTRACTED]
 - [[dot-inspect()_3]] - `method` [EXTRACTED]
 - [[dot-logs()_3]] - `method` [EXTRACTED]
 - [[dot-network_create()_3]] - `method` [EXTRACTED]
@@ -28,9 +28,9 @@ tags:
 - [[dot-pull()_3]] - `method` [EXTRACTED]
 - [[dot-push()_4]] - `method` [EXTRACTED]
 - [[dot-rm()_3]] - `method` [EXTRACTED]
-- [[dot-run()_10]] - `method` [EXTRACTED]
-- [[dot-setup_method()_3]] - `calls` [EXTRACTED]
-- [[dot-stop()_7]] - `method` [EXTRACTED]
+- [[dot-run()_11]] - `method` [EXTRACTED]
+- [[dot-setup_method()_4]] - `calls` [EXTRACTED]
+- [[dot-stop()_9]] - `method` [EXTRACTED]
 - [[dot-unpause()_3]] - `method` [EXTRACTED]
 - [[dot-volume_create()_3]] - `method` [EXTRACTED]
 - [[dot-volume_rm()_3]] - `method` [EXTRACTED]

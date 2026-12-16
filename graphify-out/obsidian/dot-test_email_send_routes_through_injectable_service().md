@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[POST emailsend to the owner sends via forward._email_service — proving the…]] - `rationale_for` [EXTRACTED]
 - [[TestEndpointUsesService]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[auth_dep()_3]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[auth_dep()_2]] - `indirect_call` [INFERRED]
 - [[send()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

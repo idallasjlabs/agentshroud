@@ -1,19 +1,17 @@
 ---
-source_file: "browser-extension/popup.js"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "background.js"
-location: "L15"
+community: "_run_asgi"
+location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backgroundjs
+  - community/_run_asgi
 ---
 
 # send()
 
 ## Connections
-- [[background.js]] - `references` [EXTRACTED]
-- [[popup.js]] - `contains` [EXTRACTED]
-- [[setStatus()]] - `calls` [EXTRACTED]
+- [[_run_asgi()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backgroundjs
+#graphify/code #graphify/EXTRACTED #community/_run_asgi

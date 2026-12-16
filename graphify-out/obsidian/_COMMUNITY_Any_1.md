@@ -8,7 +8,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[dot-__init__()_10]] - code - gateway/security/tool_chain_analyzer.py
+- [[dot-__init__()_11]] - code - gateway/security/tool_chain_analyzer.py
 - [[dot-_load_default_patterns()]] - code - gateway/security/tool_chain_analyzer.py
 - [[dot-get_global_stats()]] - code - gateway/security/tool_chain_analyzer.py
 - [[dot-get_session_stats()]] - code - gateway/security/tool_chain_analyzer.py
@@ -35,7 +35,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_dot-analyze_tool_call]]
 
 ## Top bridge nodes
-- [[dot-__init__()_10]] - degree 5, connects to 2 communities
+- [[dot-__init__()_11]] - degree 5, connects to 2 communities
 - [[dot-_load_default_patterns()]] - degree 4, connects to 2 communities
 - [[dot-sanitize_tool_params()]] - degree 4, connects to 2 communities
 - [[dot-score_reversibility()]] - degree 4, connects to 2 communities

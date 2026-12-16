@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_progressive_trust_integration.py"
+source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "ToolACLEnforcer"
-location: "L345"
+community: ".__init__"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/__init__
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[TestEnforcementMode]] - `method` [EXTRACTED]
+- [[Default mode is enforce after v0.8.0 enforcement hardening._1]] - `rationale_for` [EXTRACTED]
+- [[TestDNSFilterConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/__init__

@@ -8,7 +8,7 @@ members: 45
 **Members:** 45 nodes
 
 ## Members
-- [[dot-__init__()_29]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[dot-__init__()_33]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_classify_risk()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_domain_matches()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_init_browser()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
@@ -19,7 +19,7 @@ members: 45
 - [[dot-_take_screenshot()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-_validate_url()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-click()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[dot-close()_4]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[dot-close()_3]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-extract()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-fill_field()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[dot-get_audit_log()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
@@ -30,7 +30,7 @@ members: 45
 - [[Classify action risk level Security Determines if approval is needed_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Clean up browser resources_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Click an element Security Risk classification for destructive actions_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Enum_8]] - code
+- [[Enum_7]] - code
 - [[Exception_5]] - code
 - [[Extract data from page Security No credential extraction allowed_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
 - [[Fill a single form field Security Risk classification, approval for sensitive…_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "SecurityPipeline"
+community: "MiddlewareManager"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/MiddlewareManager
 ---
 
 # Compile regex patterns for detecting disclosure attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_compile_detection_patterns()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
