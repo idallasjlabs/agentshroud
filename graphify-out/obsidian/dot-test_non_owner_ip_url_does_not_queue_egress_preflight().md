@@ -16,9 +16,9 @@ tags:
 - [[Literal IP URL targets should not enter domain approval preflight.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
-- [[check_async()_31]] - `contains` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
+- [[check_async()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

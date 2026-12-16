@@ -15,8 +15,8 @@ tags:
 - [[dot-_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[DMs don't interact with the group eligibility map.]] - `rationale_for` [EXTRACTED]
 - [[TestGroupMentionFilter]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

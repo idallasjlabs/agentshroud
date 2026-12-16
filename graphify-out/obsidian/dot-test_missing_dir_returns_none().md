@@ -12,6 +12,6 @@ tags:
 # .test_missing_dir_returns_none()
 
 ## Connections
-- [[TestLoadLatestJson]] - `method` [EXTRACTED]
+- [[TestLoadLatestJson_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestLoadLatestJson

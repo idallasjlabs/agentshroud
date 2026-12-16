@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "GroupConfig"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupConfig
 ---
 
 # .test_persist_user_collab_mode()
@@ -16,4 +16,4 @@ tags:
 - [[persist_user_collab_mode writes under __user_overrides__ key.]] - `rationale_for` [EXTRACTED]
 - [[persist_user_collab_mode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/GroupConfig

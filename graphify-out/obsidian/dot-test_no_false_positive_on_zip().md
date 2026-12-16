@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestPIIDetection]] - `method` [EXTRACTED]
 - [[ZIP codes should not be flagged as SSNphoneCC.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_27]] - `references` [EXTRACTED]
+- [[asyncio_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

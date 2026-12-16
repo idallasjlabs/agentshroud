@@ -16,6 +16,6 @@ tags:
 - [[Connection failure → {'ok' False, 'error' exc} (no exception leaks).]] - `rationale_for` [EXTRACTED]
 - [[TestCallSlackApi]] - `method` [EXTRACTED]
 - [[_make_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_43]] - `references` [EXTRACTED]
+- [[asyncio_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AsyncMock

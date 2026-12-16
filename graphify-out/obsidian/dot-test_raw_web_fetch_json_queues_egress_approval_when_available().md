@@ -15,7 +15,7 @@ tags:
 - [[Raw web_fetch JSON should queue interactive egress approval for the destination.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_47]] - `references` [EXTRACTED]
-- [[check_async()_2]] - `contains` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[check_async()_11]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_queues_egress_approval_when_available

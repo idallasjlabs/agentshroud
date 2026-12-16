@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "compute_scorecard"
+community: "scanner_integration.py"
 location: "L1017"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compute_scorecard
+  - community/scanner_integrationpy
 ---
 
 # .test_network_segmentation_baseline_three()
@@ -16,4 +16,4 @@ tags:
 - [[TestComputeScorecard_1]] - `method` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/compute_scorecard
+#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

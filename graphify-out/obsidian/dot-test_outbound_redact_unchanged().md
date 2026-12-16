@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[TestPIIBlockModeInPipeline]] - `method` [EXTRACTED]
-- [[asyncio_22]] - `references` [EXTRACTED]
+- [[asyncio_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

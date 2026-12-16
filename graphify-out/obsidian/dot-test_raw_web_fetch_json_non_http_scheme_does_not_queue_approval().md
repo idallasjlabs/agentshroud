@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_sanitizer"
+community: ".test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval"
 location: "L3268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval
 ---
 
 # .test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval()
@@ -15,7 +15,7 @@ tags:
 - [[Non-http schemes should never queue web-fetch approvals.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_47]] - `references` [EXTRACTED]
-- [[check_async()_54]] - `contains` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[check_async()_6]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval

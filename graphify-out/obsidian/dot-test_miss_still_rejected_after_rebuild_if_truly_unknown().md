@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "code"
-community: "telegram_api_proxy"
+community: "TestTelegramTokenRegistryRebuildOnMiss"
 location: "L419"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_api_proxy
+  - community/TestTelegramTokenRegistryRebuildOnMiss
 ---
 
 # .test_miss_still_rejected_after_rebuild_if_truly_unknown()
@@ -18,4 +18,4 @@ tags:
 - [[TestTelegramTokenRegistryRebuildOnMiss]] - `method` [EXTRACTED]
 - [[telegram_api_proxy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_api_proxy
+#graphify/code #graphify/EXTRACTED #community/TestTelegramTokenRegistryRebuildOnMiss

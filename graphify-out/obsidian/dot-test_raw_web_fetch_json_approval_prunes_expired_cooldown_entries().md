@@ -15,7 +15,7 @@ tags:
 - [[Cooldown cache should prune expired entries when size exceeds threshold.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_47]] - `references` [EXTRACTED]
-- [[check_async()_19]] - `contains` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[check_async()_24]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries

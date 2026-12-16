@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestEnvelopeSignerInPipeline]] - `method` [EXTRACTED]
 - [[_make_pipeline()_1]] - `calls` [EXTRACTED]
-- [[asyncio_22]] - `references` [EXTRACTED]
+- [[asyncio_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

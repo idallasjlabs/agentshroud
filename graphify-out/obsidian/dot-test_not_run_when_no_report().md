@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Any"
-location: "L248"
+community: "test_scanner_integration.py"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/test_scanner_integrationpy
 ---
 
 # .test_not_run_when_no_report()
 
 ## Connections
-- [[TestGetClamavSummary]] - `method` [EXTRACTED]
-- [[get_clamav_summary()]] - `calls` [EXTRACTED]
+- [[TestGetOpenscapSummary]] - `method` [EXTRACTED]
+- [[get_openscap_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy
