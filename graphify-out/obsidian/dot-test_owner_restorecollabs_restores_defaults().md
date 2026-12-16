@@ -12,14 +12,14 @@ tags:
 # .test_owner_restorecollabs_restores_defaults()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Owner restorecollabs should restore baseline collaborator IDs.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_17]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_6]] - `indirect_call` [INFERRED]
+- [[asyncio_14]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_18]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/fake_owner_notice

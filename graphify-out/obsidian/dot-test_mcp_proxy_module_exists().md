@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "middleware.py"
+community: "PromptGuard"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PromptGuard
 ---
 
 # .test_mcp_proxy_module_exists()
@@ -15,4 +15,4 @@ tags:
 - [[MCP proxy module should be importable.]] - `rationale_for` [EXTRACTED]
 - [[TestMCPSecurity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

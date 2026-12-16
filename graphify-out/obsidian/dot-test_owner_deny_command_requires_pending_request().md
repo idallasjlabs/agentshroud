@@ -12,14 +12,14 @@ tags:
 # .test_owner_deny_command_requires_pending_request()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Owner deny should fail closed when target has no pending request.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_14]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_6]] - `indirect_call` [INFERRED]
+- [[asyncio_14]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_15]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/fake_owner_notice

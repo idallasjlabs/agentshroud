@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_ollama_tools_unsupported_error_is_sanitized"
+community: "TestOutboundPipelineIntegration"
 location: "L737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ollama_tools_unsupported_error_is_sanitized
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_ollama_tools_unsupported_error_is_sanitized()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ollama_tools_unsupported_error_is_sanitized
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "KeyLeakDetector"
+community: "test_key_vault.py"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyLeakDetector
+  - community/test_key_vaultpy
 ---
 
 # .test_no_leak_clean_message()
@@ -15,4 +15,4 @@ tags:
 - [[KeyLeakDetector]] - `calls` [EXTRACTED]
 - [[TestKeyLeakDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyLeakDetector
+#graphify/code #graphify/EXTRACTED #community/test_key_vaultpy

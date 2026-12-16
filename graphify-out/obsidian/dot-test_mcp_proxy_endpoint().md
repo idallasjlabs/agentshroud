@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "test_main_endpoints.py"
+community: ".test_mcp_proxy_endpoint"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/test_mcp_proxy_endpoint
 ---
 
 # .test_mcp_proxy_endpoint()
@@ -17,4 +17,4 @@ tags:
 - [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxy_endpoint

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "TestIsPathAllowedForUser"
+community: "TestAnalyzeRequestForRBAC"
 location: "L787"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestIsPathAllowedForUser
+  - community/TestAnalyzeRequestForRBAC
 ---
 
 # .test_other_user_under_users_base_denied()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestIsPathAllowedForUser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestIsPathAllowedForUser
+#graphify/code #graphify/EXTRACTED #community/TestAnalyzeRequestForRBAC

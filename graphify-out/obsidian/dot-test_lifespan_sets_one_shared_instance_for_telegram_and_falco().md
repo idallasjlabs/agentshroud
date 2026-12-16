@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "ProgressiveLockdown"
+community: "test_progressive_lockdown.py"
 location: "L608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/test_progressive_lockdownpy
 ---
 
 # .test_lifespan_sets_one_shared_instance_for_telegram_and_falco()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestLifespanWiring]] - `method` [EXTRACTED]
 - [[__init__()]] - `contains` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
+community: ".test_memory_provider_error_variant_is_rewritten_for_form_payload"
 location: "L1484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_memory_provider_error_variant_is_rewritten_for_form_payload
 ---
 
 # .test_memory_provider_error_variant_is_rewritten_for_form_payload()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_memory_provider_error_variant_is_rewritten_for_form_payload

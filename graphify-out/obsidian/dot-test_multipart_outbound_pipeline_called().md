@@ -17,6 +17,6 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 - [[process_outbound must run on multipart caption text.]] - `rationale_for` [EXTRACTED]
-- [[process_outbound()_11]] - `contains` [EXTRACTED]
+- [[process_outbound()_10]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_multipart_body

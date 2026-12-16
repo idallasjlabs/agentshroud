@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "_ctx"
+community: "EdgeStore"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_ctx
+  - community/EdgeStore
 ---
 
 # .test_large_args_truncated_with_full_hash()
@@ -16,4 +16,4 @@ tags:
 - [[TestApprovalCard]] - `method` [EXTRACTED]
 - [[args_sha256()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_ctx
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

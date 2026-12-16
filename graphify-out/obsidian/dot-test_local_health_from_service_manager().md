@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestAgentsRegistry]] - `method` [EXTRACTED]
-- [[_bot()]] - `calls` [EXTRACTED]
+- [[_bot()_1]] - `calls` [EXTRACTED]
 - [[_rows()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

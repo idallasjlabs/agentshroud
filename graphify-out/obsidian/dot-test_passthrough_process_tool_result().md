@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "MCPToolCall"
+community: "MCPProxy"
 location: "L660"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/MCPProxy
 ---
 
 # .test_passthrough_process_tool_result()
@@ -16,4 +16,4 @@ tags:
 - [[TestPassthrough]] - `method` [EXTRACTED]
 - [[make_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_scanner_integration_coverage.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "TestWazuhSummary"
-location: "L405"
+community: "ServiceManager"
+location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWazuhSummary
+  - community/ServiceManager
 ---
 
 # .test_not_installed()
 
 ## Connections
-- [[TestWazuhSummary]] - `method` [EXTRACTED]
+- [[TestCheckOpenscap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWazuhSummary
+#graphify/code #graphify/EXTRACTED #community/ServiceManager
