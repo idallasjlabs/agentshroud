@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_heuristic_classifier.py"
+source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "HeuristicClassifier"
-location: "L13"
+community: "RBACConfig"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HeuristicClassifier
+  - community/RBACConfig
 ---
 
 # .setup_method()
 
 ## Connections
-- [[HeuristicClassifier]] - `calls` [EXTRACTED]
-- [[TestHeuristicClassifier]] - `method` [EXTRACTED]
+- [[RBACManager]] - `calls` [EXTRACTED]
+- [[Set up test environment._3]] - `rationale_for` [EXTRACTED]
+- [[TestRBACManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

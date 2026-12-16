@@ -12,7 +12,7 @@ tags:
 # .process_agent_card_request()
 
 ## Connections
-- [[dot-_audit()_1]] - `calls` [EXTRACTED]
+- [[dot-_audit()]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `method` [EXTRACTED]
 - [[A2AProxyResult]] - `calls` [EXTRACTED]
 - [[GET .well-knownagent-card.json — never policy-gated (the A2A spec requires…]] - `rationale_for` [EXTRACTED]

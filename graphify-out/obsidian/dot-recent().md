@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[AlertStore]] - `method` [EXTRACTED]
-- [[Any_19]] - `references` [EXTRACTED]
+- [[Any_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LogBuffer

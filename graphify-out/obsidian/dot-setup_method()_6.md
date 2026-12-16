@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestToolResultInjectionScanner"
-location: "L23"
+community: "EgressFilter"
+location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestToolResultInjectionScanner
+  - community/EgressFilter
 ---
 
 # .setup_method()
 
 ## Connections
-- [[Set up test fixtures.]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultInjectionScanner]] - `method` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `calls` [EXTRACTED]
+- [[EgressFilterConfig]] - `calls` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[TestEgressFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

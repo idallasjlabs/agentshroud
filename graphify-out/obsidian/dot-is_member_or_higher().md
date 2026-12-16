@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: ".get_role"
+community: "GroupRoleResolver"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_role
+  - community/GroupRoleResolver
 ---
 
 # .is_member_or_higher()
@@ -16,4 +16,4 @@ tags:
 - [[GroupRoleResolver]] - `method` [EXTRACTED]
 - [[Return True if user_id is at least a member (member or owner).]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_role
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "EdgeStore"
-location: "L62"
+community: "test_edge_facades.py"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_edge_facadespy
 ---
 
 # .run()
 
 ## Connections
-- [[Facade_1]] - `method` [EXTRACTED]
+- [[Any_90]] - `references` [EXTRACTED]
+- [[LabSearch]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

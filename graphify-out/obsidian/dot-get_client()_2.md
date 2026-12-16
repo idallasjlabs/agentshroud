@@ -2,7 +2,7 @@
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
 community: "GatewayBackedProvider"
-location: "L149"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED

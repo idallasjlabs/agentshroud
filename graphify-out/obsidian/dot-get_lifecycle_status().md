@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-get_recent_actions()]] - `calls` [EXTRACTED]
 - [[dot-get_recent_threats()]] - `calls` [EXTRACTED]
-- [[Any_69]] - `references` [EXTRACTED]
+- [[Any_66]] - `references` [EXTRACTED]
 - [[Get current lifecycle management status.]] - `rationale_for` [EXTRACTED]
 - [[MemoryLifecycleManager]] - `method` [EXTRACTED]
 

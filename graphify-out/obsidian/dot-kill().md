@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "MCPPermissionManager"
-location: "L112"
+community: "EdgeStore"
+location: "L335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/EdgeStore
 ---
 
 # .kill()
 
 ## Connections
-- [[FakeProcess]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

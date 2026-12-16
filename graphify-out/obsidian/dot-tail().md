@@ -12,7 +12,7 @@ tags:
 # .tail()
 
 ## Connections
-- [[Any_19]] - `references` [EXTRACTED]
+- [[Any_9]] - `references` [EXTRACTED]
 - [[LogBuffer]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LogBuffer

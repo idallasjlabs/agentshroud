@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "EdgeStore"
-location: "L48"
+community: "test_edge_facades.py"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_edge_facadespy
 ---
 
 # .run()
 
 ## Connections
-- [[FakeFacade]] - `method` [EXTRACTED]
+- [[dot-_age_hours()]] - `calls` [EXTRACTED]
+- [[dot-_parse()]] - `calls` [EXTRACTED]
+- [[Any_90]] - `references` [EXTRACTED]
+- [[PkeStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/security/killswitch_monitor.py"
+source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "Any"
-location: "L295"
+community: "middleware.py"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/middlewarepy
 ---
 
 # .get_status()
 
 ## Connections
-- [[dot-_count_recent_events()]] - `calls` [EXTRACTED]
-- [[dot-_get_system_stats()]] - `calls` [EXTRACTED]
-- [[Any_57]] - `references` [EXTRACTED]
-- [[Get current kill switch monitor status. Returns Dict containing current status…]] - `rationale_for` [EXTRACTED]
-- [[KillSwitchMonitor]] - `method` [EXTRACTED]
+- [[Any_86]] - `references` [EXTRACTED]
+- [[OutputCanary]] - `method` [EXTRACTED]
+- [[Return canary status for dashboard. Args session_id Session identifier…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

@@ -1,23 +1,17 @@
 ---
-source_file: "gateway/ingest_api/sanitizer.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L195"
+community: "test_e2e_watchtower.py"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/test_e2e_watchtowerpy
 ---
 
 # .sanitize()
 
 ## Connections
-- [[dot-_apply_enforcement()]] - `calls` [EXTRACTED]
-- [[dot-_resolve_threshold()]] - `calls` [EXTRACTED]
-- [[dot-_sanitize_presidio()]] - `calls` [EXTRACTED]
-- [[dot-_sanitize_regex()]] - `calls` [EXTRACTED]
-- [[Detect PII in content and apply the enforcement action Args content Text to…]] - `rationale_for` [EXTRACTED]
-- [[PIISanitizer]] - `method` [EXTRACTED]
-- [[RedactionResult_1]] - `references` [EXTRACTED]
+- [[_BrokenSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

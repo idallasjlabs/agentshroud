@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestCryptography"
+community: "TestPromptGuard"
 location: "L693"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCryptography
+  - community/TestPromptGuard
 ---
 
 # .store()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[EncryptedStore]] - `calls` [EXTRACTED]
 - [[TestCryptography]] - `method` [EXTRACTED]
-- [[fixture_80]] - `references` [EXTRACTED]
+- [[fixture_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCryptography
+#graphify/code #graphify/EXTRACTED #community/TestPromptGuard

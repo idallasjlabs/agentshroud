@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "FalcoAlertWatcher"
-location: "L206"
+community: "ObsidianVault"
+location: "L747"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/ObsidianVault
 ---
 
 # .run()
 
 ## Connections
-- [[dot-_process_new_alerts()]] - `calls` [EXTRACTED]
-- [[FalcoAlertWatcher]] - `method` [EXTRACTED]
-- [[Poll Falco alert files until stopped.]] - `rationale_for` [EXTRACTED]
+- [[Any_90]] - `references` [EXTRACTED]
+- [[VaultTool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

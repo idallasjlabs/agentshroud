@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestFileSandbox"
+community: "middleware.py"
 location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/middlewarepy
 ---
 
 # .sandbox()
@@ -15,6 +15,6 @@ tags:
 - [[FileSandbox]] - `calls` [EXTRACTED]
 - [[FileSandboxConfig]] - `calls` [EXTRACTED]
 - [[TestFileSandbox]] - `method` [EXTRACTED]
-- [[fixture_80]] - `references` [EXTRACTED]
+- [[fixture_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

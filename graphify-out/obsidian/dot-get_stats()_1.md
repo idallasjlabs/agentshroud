@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L95"
+community: "UserSessionManager"
+location: "L363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/UserSessionManager
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
-- [[EventBus]] - `method` [EXTRACTED]
+- [[Any_6]] - `references` [EXTRACTED]
+- [[WebhookReceiver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

@@ -1,21 +1,26 @@
 ---
-source_file: "gateway/proxy/slack_socket_client.py"
+source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "SlackSocketClient"
-location: "L66"
+community: "ControlCenter"
+location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SlackSocketClient
+  - community/ControlCenter
 ---
 
 # .run()
 
 ## Connections
-- [[dot-_connect_and_handle()]] - `calls` [EXTRACTED]
-- [[dot-_get_wss_url()]] - `calls` [EXTRACTED]
-- [[Main reconnect loop. Runs until stop() is called.]] - `rationale_for` [EXTRACTED]
-- [[SlackSocketClient]] - `method` [EXTRACTED]
-- [[compute_backoff()]] - `calls` [EXTRACTED]
+- [[dot-draw_approvals()]] - `calls` [EXTRACTED]
+- [[dot-draw_dashboard()]] - `calls` [EXTRACTED]
+- [[dot-draw_kill_switch()]] - `calls` [EXTRACTED]
+- [[dot-draw_log()]] - `calls` [EXTRACTED]
+- [[dot-draw_modules()]] - `calls` [EXTRACTED]
+- [[dot-draw_ssh_hosts()]] - `calls` [EXTRACTED]
+- [[dot-get_key()_1]] - `calls` [EXTRACTED]
+- [[dot-make_api_request()]] - `calls` [EXTRACTED]
+- [[ControlCenter]] - `method` [EXTRACTED]
+- [[Main control center loop]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SlackSocketClient
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

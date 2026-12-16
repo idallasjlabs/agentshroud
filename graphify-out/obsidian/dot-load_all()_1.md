@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "ApprovalRequest"
+community: "ApprovalStore"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/ApprovalStore
 ---
 
 # .load_all()
@@ -16,4 +16,4 @@ tags:
 - [[ApprovalStore]] - `method` [EXTRACTED]
 - [[Load all items (for auditdebugging).]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/ApprovalStore

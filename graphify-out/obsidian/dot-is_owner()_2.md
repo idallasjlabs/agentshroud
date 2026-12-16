@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "test_progressive_lockdown.py"
-location: "L42"
+community: "GroupRoleResolver"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/GroupRoleResolver
 ---
 
 # .is_owner()
 
 ## Connections
-- [[FakeRBAC]] - `method` [EXTRACTED]
+- [[dot-get_role()]] - `calls` [EXTRACTED]
+- [[GroupRoleResolver]] - `method` [EXTRACTED]
+- [[Return True if user_id is the owner in group_chat_id.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

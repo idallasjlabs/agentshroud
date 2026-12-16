@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "TokenValidator"
-location: "L142"
+community: "DNSFilterConfig"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/DNSFilterConfig
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[dot-get_flagged_queries()]] - `calls` [EXTRACTED]
+- [[DNSFilter]] - `method` [EXTRACTED]
+- [[DNSQuery]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

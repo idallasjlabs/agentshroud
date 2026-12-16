@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
-location: "L628"
+community: "SecurityPipeline"
+location: "L1689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/SecurityPipeline
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_15]] - `references` [EXTRACTED]
-- [[Get proxy statistics.]] - `rationale_for` [EXTRACTED]
-- [[WebProxy]] - `method` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

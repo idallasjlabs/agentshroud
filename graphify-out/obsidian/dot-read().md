@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_run_forward"
+community: "test_telegram_proxy_outbound.py"
 location: "L5412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_forward
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # .read()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeResp]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_forward
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy

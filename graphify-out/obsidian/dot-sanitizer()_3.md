@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_result_pii.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L88"
+community: "TestPromptGuard"
+location: "L955"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/TestPromptGuard
 ---
 
 # .sanitizer()
 
 ## Connections
-- [[TestToolResultSanitizer_1]] - `method` [EXTRACTED]
-- [[Tool result sanitizer instance for tests]] - `rationale_for` [EXTRACTED]
-- [[ToolResultSanitizer]] - `calls` [EXTRACTED]
-- [[fixture_126]] - `references` [EXTRACTED]
+- [[LogSanitizer]] - `calls` [EXTRACTED]
+- [[TestLoggingSecurity]] - `method` [EXTRACTED]
+- [[fixture_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/TestPromptGuard

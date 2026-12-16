@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L56"
+community: "test_edge_e2e_sdk.py"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .run()
 
 ## Connections
-- [[Any_11]] - `references` [EXTRACTED]
-- [[LabSearch]] - `method` [EXTRACTED]
+- [[Facade]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

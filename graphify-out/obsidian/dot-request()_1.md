@@ -1,17 +1,28 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
-location: "L609"
+community: "test_edge_e2e_sdk.py"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .request()
 
 ## Connections
-- [[_FakeAsyncClient]] - `method` [EXTRACTED]
+- [[dot-_idem_key()]] - `calls` [EXTRACTED]
+- [[dot-_status()]] - `calls` [EXTRACTED]
+- [[ApprovalContext]] - `references` [EXTRACTED]
+- [[ApprovalRequest]] - `calls` [EXTRACTED]
+- [[EdgeApprovals]] - `method` [EXTRACTED]
+- [[PendingApproval]] - `calls` [EXTRACTED]
+- [[Queue (or re-use) the approval for this exact call and issue a ticket.]] - `rationale_for` [EXTRACTED]
+- [[ToolRiskPolicy]] - `calls` [EXTRACTED]
+- [[_iso()]] - `calls` [EXTRACTED]
+- [[_request_token()]] - `indirect_call` [INFERRED]
+- [[args_sha256()]] - `calls` [EXTRACTED]
+- [[render_card()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

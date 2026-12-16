@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "middleware.py"
+community: "UserSessionManager"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/UserSessionManager
 ---
 
 # .from_dict()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-_load_sessions()]] - `calls` [EXTRACTED]
 - [[dot-test_session_to_dict_and_back()]] - `calls` [EXTRACTED]
-- [[Any_5]] - `references` [EXTRACTED]
+- [[Any_7]] - `references` [EXTRACTED]
 - [[ConversationMessage]] - `calls` [EXTRACTED]
 - [[Create session from dictionary.]] - `rationale_for` [EXTRACTED]
 - [[UserSession]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

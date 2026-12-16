@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # .sanitizer()
@@ -15,6 +15,6 @@ tags:
 - [[PIIConfig]] - `calls` [INFERRED]
 - [[PIISanitizer]] - `calls` [EXTRACTED]
 - [[TestPIIDetection_1]] - `method` [EXTRACTED]
-- [[fixture_80]] - `references` [EXTRACTED]
+- [[fixture_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

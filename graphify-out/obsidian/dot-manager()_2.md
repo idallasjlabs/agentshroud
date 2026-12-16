@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_session_security.py"
+source_file: "gateway/tests/test_path_isolation.py"
 type: "code"
-community: "SessionManager"
-location: "L152"
+community: "TestPathIsolationManager"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/TestPathIsolationManager
 ---
 
 # .manager()
 
 ## Connections
-- [[SessionManager]] - `calls` [INFERRED]
-- [[TestInstructionNonce]] - `method` [EXTRACTED]
+- [[Create path isolation manager for testing.]] - `rationale_for` [EXTRACTED]
+- [[PathIsolationManager]] - `calls` [EXTRACTED]
+- [[TestPathIsolationManager]] - `method` [EXTRACTED]
 - [[fixture_100]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/TestPathIsolationManager

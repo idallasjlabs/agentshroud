@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_security_hardening.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "TestPromptGuardEvasion"
-location: "L800"
+community: "MemoryLifecycleConfig"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuardEvasion
+  - community/MemoryLifecycleConfig
 ---
 
 # .setup_method()
 
 ## Connections
-- [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TestPromptGuardEvasion]] - `method` [EXTRACTED]
+- [[MemoryLifecycleConfig]] - `calls` [EXTRACTED]
+- [[MemoryLifecycleManager]] - `calls` [EXTRACTED]
+- [[Set up test environment._1]] - `rationale_for` [EXTRACTED]
+- [[TestMemoryLifecycleManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuardEvasion
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleConfig

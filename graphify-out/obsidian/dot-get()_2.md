@@ -1,29 +1,19 @@
 ---
-source_file: "gateway/cli/client.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "SCLClient"
-location: "L55"
+community: "AgentRegistry"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/AgentRegistry
 ---
 
 # .get()
 
 ## Connections
-- [[dot-_request()]] - `calls` [EXTRACTED]
-- [[dot-edge_status()]] - `calls` [EXTRACTED]
-- [[dot-get_correlation()]] - `calls` [EXTRACTED]
-- [[dot-get_egress_pending()]] - `calls` [EXTRACTED]
-- [[dot-get_events()_1]] - `calls` [EXTRACTED]
-- [[dot-get_groups()]] - `calls` [EXTRACTED]
-- [[dot-get_health()]] - `calls` [EXTRACTED]
-- [[dot-get_logs()_1]] - `calls` [EXTRACTED]
-- [[dot-get_risk()]] - `calls` [EXTRACTED]
-- [[dot-get_services()]] - `calls` [EXTRACTED]
-- [[dot-get_users()]] - `calls` [EXTRACTED]
-- [[Any_40]] - `references` [EXTRACTED]
-- [[SCLClient]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `method` [EXTRACTED]
+- [[ContainerConfig]] - `references` [EXTRACTED]
+- [[Get container config for an agent.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry
