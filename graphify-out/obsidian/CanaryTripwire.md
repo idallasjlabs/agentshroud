@@ -12,7 +12,7 @@ tags:
 # CanaryTripwire
 
 ## Connections
-- [[dot-__init__()_206]] - `method` [EXTRACTED]
+- [[dot-__init__()_207]] - `method` [EXTRACTED]
 - [[dot-_check_encoded()]] - `method` [EXTRACTED]
 - [[dot-_check_plain()]] - `method` [EXTRACTED]
 - [[dot-_normalize()]] - `method` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-register_canary()]] - `method` [EXTRACTED]
 - [[dot-scan()_4]] - `method` [EXTRACTED]
 - [[dot-scan_response()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_30]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_26]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()_2]] - `calls` [EXTRACTED]
 - [[dot-test_no_canaries()]] - `calls` [EXTRACTED]
 - [[dot-test_scan_response_no_block_when_block_disabled()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "code"
-community: "test_canary.py"
+community: "test_e2e_proxy.py"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/test_e2e_proxypy
 ---
 
 # CanaryCheck
@@ -16,4 +16,4 @@ tags:
 - [[canary.py]] - `contains` [EXTRACTED]
 - [[run_canary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

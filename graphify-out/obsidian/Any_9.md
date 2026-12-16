@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MultiTurnTracker"
+community: ".get"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/get
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_17]] - `references` [EXTRACTED]
-- [[dot-get_global_stats()]] - `references` [EXTRACTED]
-- [[dot-get_session_stats()]] - `references` [EXTRACTED]
+- [[dot-get()]] - `references` [EXTRACTED]
+- [[dot-list()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/get

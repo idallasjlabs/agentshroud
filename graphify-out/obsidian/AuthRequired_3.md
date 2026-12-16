@@ -1,17 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "ForwardRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/ForwardRequest
 ---
 
 # AuthRequired
 
 ## Connections
-- [[dashboard_stats()]] - `references` [EXTRACTED]
-- [[get_collaborators()]] - `references` [EXTRACTED]
+- [[email_send()]] - `references` [EXTRACTED]
+- [[email_send_owner()]] - `references` [EXTRACTED]
+- [[forward_content()]] - `references` [EXTRACTED]
+- [[forward_content_stream()]] - `references` [EXTRACTED]
+- [[telegram_webhook()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

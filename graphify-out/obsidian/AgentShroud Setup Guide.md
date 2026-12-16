@@ -19,7 +19,7 @@ tags:
 - [[Quick Start (5 minutes)]] - `contains` [EXTRACTED]
 - [[Security Verification]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
-- [[Troubleshooting_4]] - `contains` [EXTRACTED]
+- [[Troubleshooting_5]] - `contains` [EXTRACTED]
 - [[Updating]] - `contains` [EXTRACTED]
 - [[What is AgentShroud]] - `contains` [EXTRACTED]
 - [[What's Next]] - `contains` [EXTRACTED]

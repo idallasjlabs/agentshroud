@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "tts.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/ttspy
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_214]] - `references` [EXTRACTED]
+- [[_get_pipeline()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/ttspy

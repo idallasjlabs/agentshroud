@@ -12,7 +12,7 @@ tags:
 # A2APolicyConfig
 
 ## Connections
-- [[dot-__init__()_199]] - `calls` [EXTRACTED]
+- [[dot-__init__()_200]] - `calls` [EXTRACTED]
 - [[dot-__post_init__()_5]] - `method` [EXTRACTED]
 - [[dot-from_dict()_9]] - `method` [EXTRACTED]
 - [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]

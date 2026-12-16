@@ -1,58 +1,58 @@
 # Graph Report - agentshroud-wt-graph  (2026-12-16)
 
 ## Corpus Check
-- 2010 files · ~2,885,402 words
+- 2010 files · ~2,886,076 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 89 file(s) not represented in the graph (top: (none) 51, .done 6, .toml 5)
 
 ## Summary
-- 42716 nodes · 63259 edges · 3009 communities (1953 shown, 1056 thin omitted)
+- 42719 nodes · 63262 edges · 2970 communities (1934 shown, 1036 thin omitted)
 - Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 4469 edges (avg confidence: 0.9)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `380406a8`
+- Built from commit: `d3542a5c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- MiddlewareManager
-- AuthRequired
+- PIIConfig
+- ingest_api/main.py
 - AgentTarget
 - EdgeOAuthService
-- _wrap_response
-- RBACConfig
-- make_event
+- FakeRBAC
+- Role
+- test_dashboard.py
 - TelegramAPIProxy
 - soc/router.py
 - test_soc_router_coverage.py
 - TrustManager
-- _make_update
+- fake_urlopen
 - ._make_proxy
-- TeamsConfig
+- GroupConfig
 - TestConfigValidation
 - ServiceManager
 - TestCollaboratorPromptClassifiers
 - test_e2e_proxy.py
 - app
 - test_discover_upstream_versions.py
-- .proxy_messages
+- LLMProxy
 - test_mcp_proxy.py
 - api.py
 - KeyRotationManager
-- create_auth_dependency
+- TrustLevel
 - EgressEvent
 - A2APolicyEngine
 - AsyncMock
 - MCPPolicyEngine
 - test_voice_gateway.py
 - SSHProxy
-- SharedMemoryManager
+- RBACConfig
 - test_http_proxy_coverage.py
 - asyncio
-- ToolACLEnforcer
+- test_tool_acl.py
 - asyncio
-- LLMProxy
+- test_llm_proxy.py
 - test_agent_cve_registry.py
 - AgentRegistry
 - discover_upstream_versions.py
@@ -61,24 +61,24 @@
 - soc.js
 - A2AProxy
 - _make_proxy
-- .test_collaborator_revoke_command_is_blocked
-- AlertTelegramRelay
-- ProgressiveTrustConfig
-- _guarded_fetch
-- test_soc_realtime_coverage.py
 - asyncio
-- test_llm_proxy_local_parity.py
+- AlertTelegramRelay
+- ToolACLEnforcer
+- _guarded_fetch
+- soc/models.py
+- asyncio
+- _make_proxy
 - _make_sanitizer
 - TestOutboundPipelineIntegration
-- compute_scorecard
+- call_pipeline.py
 - MCPToolCall
-- test_all_modules_enforce.py
+- deep_security_test
 - NetworkValidator
 - _patch_open
 - main.rs
 - test_mfa_guard.py
-- _h
-- tool_result_injection.py
+- test_collaborator_responses.py
+- test_ws_e_rt2_inbound_encoding.py
 - chatbot/main.py
 - sync-cve-registry.py
 - A2APolicyConfig
@@ -91,10 +91,10 @@
 - cli/main.py
 - DNSBlocklist
 - SubagentMonitor
-- EgressPolicy
+- test_redteam_probes.py
 - test_edge_network_isolation.py
 - sunday-upgrade-apply.sh
-- deep_security_test
+- LogSanitizer
 - test_anthropic_openai_translator.py
 - TestInjectionDetection
 - ._filter_outbound
@@ -108,7 +108,7 @@
 - mock_stream
 - triage-cve-mitigations.py
 - .from_source
-- soc/auth.py
+- test_soc_realtime_coverage.py
 - test_forward_stream.py
 - WebProxy
 - .test_write_file_non_numeric_stdout_falls_back_to_zero_bytes
@@ -117,13 +117,13 @@
 - .agents/skills/i-cr/SKILL.md
 - TestOutboundClassifierHelpers
 - EncryptedStore
-- SecurityEvent
+- _audit_entry
 - patch
 - _stub_client
 - test_hermes_model_resolver.py
 - OAuthSecurityValidator
 - DockerEngine
-- lifespan.py
+- UserSessionManager
 - upgrade-2026-09-21.md
 - test_clamav_pipeline.py
 - MemoryLifecycleManager
@@ -140,20 +140,20 @@
 - test_telegram_replay.py
 - EnvelopeSigner
 - test_jira_dev_ticket.py
-- _PipelineCaptor
+- _wrap_response
 - test_voice_latency_guard.py
 - SecureBrowser
 - hermes/skills/i-cr/SKILL.md
 - SecureBrowser
 - SecureBrowser
 - ProgressiveLockdown
-- test_security.py
+- ForwardRequest
 - FakeKeychain
 - SecureBrowser
 - ProxyDashboard
-- test_forward_routing.py
+- _TrustCaptor
 - TestWebProxySecurityIntegration
-- EgressFilter
+- ._check_impl
 - test_bots_ssh_exec_wrapper.py
 - _make_cve
 - TestMultiTurnTracker
@@ -163,7 +163,7 @@
 - 2. Security Analysis
 - Step-by-Step Deployment
 - archive_old_events
-- ResourceGuard
+- ._get_disk_io_stats
 - _ctx
 - SecurityPipeline
 - SecureBrowser Skill
@@ -190,12 +190,12 @@
 - AgentShroud Security Architecture
 - AgentShroud Access Control Matrix
 - wakeword.c
-- TestManagementWSTokenScoping
+- test_filter_xml_blocks.py
 - _linked
 - DataExfilVolumeGuard
 - _b64
-- generate_report
-- EgressFilterConfig
+- test_security_toolchain.py
+- EgressFilter
 - sunday-scan.sh
 - TestParanoidConfig
 - TestEgressTelegramNotify
@@ -207,7 +207,7 @@
 - test_module_stats.py
 - llm-init.sh
 - _write
-- TestPromptProtection
+- TestMultilingualInjection
 - TestToolChainAnalyzer
 - AgentShroud v0.7.0 - Blue Team Security Audit Report
 - Colima & Docker Operations Guide — AgentShroud
@@ -219,15 +219,15 @@
 - Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
 - Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
 - Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
-- SecurityConfig
+- test_all_modules_enforce.py
 - Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
 - Telegram & Gmail Integration Guide
 - test_cli_coverage.py
 - GatewayEmailService
-- .test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise
+- _DropInvalidHTTPRequestFilter
 - KillSwitchConfig
 - TestFabricatedSecurityNotice
-- Request
+- TestAuth
 - _mock_forward
 - _engine
 - Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
@@ -246,7 +246,7 @@
 - Path
 - MCPAuditTrail
 - CompetitiveIntelReport
-- KeyVault
+- ScanResult
 - OutputSchemaEnforcer
 - GroupRegistry
 - test_scanner_integration.py
@@ -266,7 +266,7 @@
 - TestCredentialInjector
 - asyncio
 - _req
-- test_soc_egress_endpoints.py
+- make_event
 - Sunday Upgrade 2026-11-15 — DEV run (agentshroud-bot), 01:00–02:25 ET
 - xurl — Agent Skill Reference
 - ADR-006: Multi-Runtime Container Support
@@ -291,11 +291,11 @@
 - ApprovalHardening
 - TestBuildCollaboratorSafeInfoResponse
 - WebContentScanner
-- generate_compose
+- test_runtime_engines.py
 - Applies to: Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)
 - parse_trivy_output
-- TestContributingMdAccuracy
-- TestFileSandbox
+- MiddlewareManager
+- detect_runtime
 - AWS Cloud Management & FinOps Agent
 - Skill: MCP Auth Reset (MCPM-AUTH-RESET)
 - AWS Cloud Management & FinOps Agent
@@ -337,7 +337,7 @@
 - 3. Brutally Honest Self-Assessment
 - AgentShroud Security Value Proposition - Revised
 - test_playback_state.c
-- TestSocialEngineeringDetection
+- BrowserSecurityGuard
 - test-sunday-upgrade-scan.sh
 - BlockingPipeline
 - TestToolResultSanitizer
@@ -351,23 +351,23 @@
 - AgentShroud v0.9.0 — Human Interface Testing Guide
 - 10. Troubleshooting
 - agentshroud-blueteam/SKILL.md
-- AgentShroud Gateway (Trust Zone 1): holds 1Password service account, enforces policy, signs ledger entries, controls approval queue, HMAC/JWT validation
+- 1Password op-proxy (POST /credentials/op-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)
 - parse_clamscan_output
 - AgentShroud™ — Project Knowledge Base
-- Skills by Category
+- GSDE&G Skills Reference
 - graphify reference: extra exports and benchmark
-- Skills by Category
+- GSDE&G Skills Reference
 - API Keys Setup Guide
 - daily_cve_report.py
 - test_memory_lifecycle.py
 - MemoryIntegrityMonitor
 - _run_asgi
 - TestNewPatternsV080
-- TestNetworkValidator
+- _call_llm_stream
 - GroupApprovalRouter
 - _run_4b
 - 🛡️ AgentShroud Release Plan
-- AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)
+- AgentShroud Sunday Upgrade — 2026-09-27, 08:00 ET verification pass (DEV run, session #2)
 - Security Module Inventory
 - SecureBrowser Security Policies
 - Skill Creation Process
@@ -416,7 +416,7 @@
 - TestEgressApprovalQueue
 - descriptors.py
 - classify
-- TestLLMProxyEndpoints
+- test_round2_hardening.py
 - AuditEvent
 - test_telegram_pipeline.py
 - SecurityFinding
@@ -452,8 +452,8 @@
 - asyncio
 - HeuristicClassifier
 - pick_latest_stable
-- OutboundInfoFilter
-- test_canary.py
+- .setup_method
+- test_daily_cve_report.py
 - i-tw.agent.md
 - .omp/agents/i-tw.md
 - .opencode/agents/i-tw.md
@@ -463,20 +463,20 @@
 - The 8D Investigation Process
 - The 8D Investigation Process
 - Canvas Skill
-- ResourceLimits
+- ResourceGuard
 - The 8D Investigation Process
 - graphify reference: extra exports and benchmark
 - AgentShroud v0.8.0 "Watchtower" — Execution Summary (Draft)
 - Phase 3A/3B Implementation Verification Results
 - test_dashboard_endpoints.py
-- test_runtime_engines.py
-- forward.py
+- TestSecurityFeatures
+- .new
 - CollaboratorActivityTracker
 - ServerConfig
 - Any
 - KillSwitchMonitor
 - AuditExporter
-- asyncio
+- MiddlewareResult
 - .test_short_text_passes_through_unchanged
 - test_hermes_cron_seed.py
 - TestPromptGuard
@@ -503,9 +503,9 @@
 - http_proxy.py
 - SessionManager
 - DNSForwarderProtocol
-- FalcoAlertWatcher
+- TestPrivateContentDetection
 - PromptGuard
-- test_edge_facades.py
+- facades.py
 - get_trivy_image_summaries
 - test_deployment_mode.py
 - TestMultiBotContextvarRouting
@@ -531,7 +531,7 @@
 - PermissionCheck
 - EgressTelegramNotifier
 - AppleContainerEngine
-- aggregate_results
+- asyncio
 - Claude Code: Production-Ready TDD Workflow (Python + Next.js)
 - setup-secrets.sh
 - AWS Cloud Management & FinOps Agent
@@ -557,12 +557,12 @@
 - Skill: Technical Illustrator (TI)
 - AgentShroud Security Scripts Reference
 - canvas_proxy.py
-- test_security_toolchain.py
+- FalcoAlertWatcher
 - test_image_verifier.py
 - test_middleware_coverage.py
 - test_edge_service_routes.py
 - _FakeRBAC
-- TestToolPermission
+- PermissionLevel
 - test_soc_edge.py
 - TestSSRFDetection
 - test_observatory_mode.py
@@ -596,12 +596,12 @@
 - DifferentialPIIDetector
 - test_edge_fuzz.py
 - read_secret
-- generate_summary
+- get_wazuh_summary
 - FileSandbox
 - TestEmailSend
 - test_check_benchmark_regression.py
 - .test_gives_up_and_marks_sent_after_max_retries
-- test_config_hot_reload.py
+- ingest_api/config.py
 - is_quota_exhausted
 - MultiHostResult
 - Security Guide - Fluence GSDE&G Team
@@ -634,12 +634,12 @@
 - AgentShroud v0.9.0
 - Currently Unmitigable Residual Class
 - Incident Response Playbook — AgentShroud
-- voice_task
-- asyncio
-- asyncio
+- ws_client.c
+- XMLLeakFilter
+- TestMCPProxyEndpoint
 - ToolResultSanitizerConfig
 - _patch_urlopen
-- StatusResponse
+- BaseModel
 - TestObservatoryMode
 - TestOutboundScanUnification
 - Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT
@@ -727,7 +727,7 @@
 - trust_manager.py
 - test_alert_dispatcher_retry.py
 - MCPInspector
-- generate-cve-page.py
+- list_cve_agents
 - parse_query
 - .analyze_tool_call
 - WebProxyResult
@@ -767,15 +767,15 @@
 - prompt_guard.py
 - Function Details
 - Gateway Python Dependencies (`gateway/requirements.txt`)
-- Any
-- test_channel_ownership.py
+- get_clamav_summary
+- .process_webhook
 - version_routes.py
-- EgressAction
+- asyncio
 - format_upstream_cve_alert
 - test_cron_jobs_prompts.py
 - TestRewriteRequestHeaders
 - TestStartupScannerKeying
-- TestSensitivePathBlocking
+- TestEgressFilterConfig
 - TestMemoryLifecycleManager
 - Atlas — Curriculum Architect
 - Phase 3: MITIGATE (Rollback First!)
@@ -803,7 +803,7 @@
 - properties
 - Output Sections (ALL required)
 - Himalaya Email CLI
-- WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)
+- Part 2 — Red-Team Attack Run (SCRUM-73)
 - auth.py
 - ledger.py
 - sanitizer.py
@@ -822,9 +822,9 @@
 - Security Audit - One Shroud Over Every Wire
 - test_container_dns_check.py
 - TestOAuthInjection
-- TestCVE2026_9367TerminalToolDenied
+- test_e2e.py
 - LockdownLevel
-- TestSSHExec
+- TestTrustManager
 - Output Sections (ALL required)
 - AgentShroud Semgrep SAST Configuration
 - Output Sections (ALL required)
@@ -860,7 +860,7 @@
 - Skill: Create PR with Pre-Flight Audit (CRPR)
 - System Audit & Documentation
 - AgentShroud Blue Team Security Auditor
-- 1Password op-proxy (POST /credentials/op-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)
+- tts.py
 - Skill: Audit Branch (AB) — Merge Regression Detection
 - Browser — Secure Browser Automation (SKILL)
 - Skill: Create PR with Pre-Flight Audit (CRPR)
@@ -888,16 +888,16 @@
 - input_normalizer.py
 - OPENCLAW_SANDBOX_MODE
 - Docker Commands Reference
-- ingest_api/main.py
+- test_security_integration.py
 - Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)
-- telegram_api_proxy
+- TestTelegramTokenRegistryRebuildOnMiss
 - TestMemoryIntegrityMonitor
 - ToolChainAnalyzer
 - test_multi_host_test.py
 - multi_host_test.py
 - patch
 - _mock_dir_with_files
-- outbound_filter.py
+- OutboundInfoFilter
 - _sync
 - TestOriginAwareAuthorization
 - Skill: Audit Branch (AB) — Merge Regression Detection
@@ -960,7 +960,7 @@
 - ._rewrite_known_runtime_errors
 - _FakeWSConnect
 - OutputCanary
-- TestCryptography
+- ApprovalMode
 - ToolResultSanitizer
 - _run
 - TestDeterministicPresidioInit
@@ -985,7 +985,7 @@
 - Sunday Upgrade 2026-11-22 (DEV run, account `agentshroud-bot`)
 - Morning Checklist (5 minutes)
 - asb
-- _mock_response
+- ._record_leakage
 - Local LLM Support — Implementation Review
 - Goal: Codex is a secondary/tertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.
 - Skill: Security Review (SEC)
@@ -1015,7 +1015,7 @@
 - Workflow: Survey → Draft → Inject → Confirm
 - Skill: Test-Driven Development (TDD)
 - v0.6.0 Baseline Results
-- Features
+- TestEgressFilter
 - Step-by-Step Installation
 - SSH Configuration Guide
 - router.py
@@ -1033,14 +1033,14 @@
 - ._suppress_qwen3_thinking
 - ._bot_is_mentioned
 - test_telegram_proxy_outbound.py
-- TestKeyStorage
+- make_fake_socket_module
 - DelegationPrivilege
 - 2026-03-08 — AI Engineering OS v1.0 Integration
-- TestRBACIntegration
+- SSHWriteResult
 - DeceptionDetection
 - ._s
-- test_daily_cve_report.py
-- GroupRole
+- _make_report
+- TestMinimalConfig
 - AgentShroud Security Analysis & Hardening
 - TestCanvasAuthHelpers
 - test_integration.py
@@ -1049,7 +1049,7 @@
 - Session Summary - February 14, 2026
 - TestGroupMemoryWriteACL
 - test_resource_guard_limits.py
-- BotConfig
+- TestPromptGuardEvasion
 - TestParseModeStrippedAfterPIIRedaction
 - test_us_ssn_regex_tightened.py
 - Skill: Security Review (SEC)
@@ -1109,14 +1109,14 @@
 - web_config.py
 - First Time Setup
 - MultiTurnTracker
-- url_analyzer.py
-- TestLoggingSecurity
+- URLAnalyzer
+- Skills by Category
 - TestTelegramTokenRegistry
-- test_security_audit.py
+- ContainerSnapshot
 - get_trivy_summary
 - Owner-elevation-over-unverified-origin refusal (owner directive 2026-09-15)
 - ._is_domain_allowed
-- KeyLeakDetector
+- Skills by Category
 - Work Completed
 - TestGroupMemoryNamespaceIsolation
 - TestMemberGroupContext
@@ -1124,8 +1124,8 @@
 - TestSetMode
 - TestIsContainerRunning
 - TestWebSecurity
-- ._is_local_oom
-- test_security_regressions_v1_2.py
+- EgressScope
+- TestCrossBotTrustPivot
 - test_setup_store_one_cli.py
 - TestGroupRoleResolver
 - tool_chain_analyzer.py
@@ -1179,7 +1179,7 @@
 - TestSupplyChain
 - session-prompt-setup.sh
 - TestReviewHardening
-- _secure_zero
+- EgressRule
 - TestAtomicRegistryWrites
 - test_egress_callback_stale.py
 - test_proxy_gemini_translation_failure_falls_through_gracefully
@@ -1187,14 +1187,14 @@
 - .test_unknown_user_always_gets_pending_or_rate_limit_notice
 - parse_hosts
 - FileIntegrityRecord
-- Part 2 — Red-Team Attack Run (SCRUM-73)
+- setup_resource_guard
 - AuditExportConfig
 - TestResourceGuardAlertBridge
 - test_scorecard_scoring.py
-- ContentThreat
+- test_config_validation.py
 - _adv
 - TestGroupMemoryInvisibleFromDM
-- UserSession
+- TestXMLLeakFilter
 - gh-issues/SKILL.md
 - Daedalus — Concept Illustrator
 - Common Operations
@@ -1262,7 +1262,7 @@
 - _mock_dir_with_fresh_files
 - 🎯 High-Value Features (Justify the Effort)
 - AgentShroud Control UI Connection Guide
-- TestWebSocketHandshakeAuth
+- ManifestEntry
 - TestFailsLoudly
 - forwarder.js
 - TestConfig
@@ -1335,20 +1335,20 @@
 - ota.c
 - telegram_egress_notify.py
 - ._is_group_message
-- URLAnalyzer
+- AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)
 - 4. GitHub Copilot CLI (QUATERNARY Agent)
 - LLM Operating Context — Isaiah Jefferson
 - OpenSCAP
 - ._relay
-- test_chat_completions_alias.py
-- test_api_contract_fuzz.py
+- TestAuditStore
+- Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)
 - _script
 - _FakeRBAC
 - TestAnalyzeRequestForRBAC
 - TestTelegramProxyRouteMultiBot
 - TestTelegram400Retry
 - TestAgentShroudSourceCodeProtection
-- KeyInjector
+- fixture
 - Sunday Upgrade 2026-11-30 (dev, on-demand, reason: close out 2026-11-29)
 - _gate_fakes
 - Skill: Git Workflow Guardian (GIT-GUARD)
@@ -1413,7 +1413,7 @@
 - Prompt Injection Blocks
 - SSH Proxy Errors
 - FakeClock
-- TestAuditChain
+- TestUserMemoryWriteACL
 - .record_activity
 - TestDependencySecurity
 - 1. AWS Athena MCP Server
@@ -1422,9 +1422,9 @@
 - TestLeakDetection
 - TestRunningImageResolution
 - TestCredentialLeakDetection
-- TestServerAccess
+- ChainPattern
 - TestScanToolResult
-- TestInboundChokepointWiring
+- 7. Build Troubleshooting
 - tail
 - TestOutboundInfoFilter
 - .test_proxy_request_returns_ack_only_updates_when_all_dropped
@@ -1432,10 +1432,10 @@
 - TestSecurity
 - TestBotIdIsolationInSharedMemory
 - TestAggregateResults
-- TestHermesDashboardPathTraversal
+- TestStreamingProxyStatusPropagation
 - AI Tools Configuration Guide
-- test_v1_models_synthetic.py
-- .test_activity_command_renders_entries
+- TestMergedMemory
+- TestSkillsReloadEndpoint
 - test_sync_cve_registry_ghsa.py
 - TestNvdAppend
 - TestNvdReportOnly
@@ -1508,23 +1508,22 @@
 - .verify_entry
 - RateLimiter
 - test_report_store.py
-- TestEgressSSRF
-- Performance Considerations
+- EgressPolicy
+- Phase 2: Development Tools
 - test_credential_injector.py
 - load_all_secret_file_values
 - 2. Gemini CLI (SECONDARY Agent)
 - TestFetchDockerhubTagsUsesCurl
 - TestTelegramDispatch
 - pick_latest_hermes_tag
-- TestInferPermission
-- Troubleshooting
-- test_clamav_scan_unavailable_degrades_silently
+- _FakeAsyncClient
+- TestWriteFailurePath
 - TestIsFresh
 - 3. Codex CLI (TERTIARY Agent)
 - TestSecurityPolicyProtection
 - TestReadAccess
-- 05-behavior.md
-- ._handler
+- TestFromPipelineResult
+- SOCWebSocketHandler
 - multi_turn_tracker.py
 - Global Tool Deployment (opt-in)
 - Skill: CI/CD Pipeline Advisor (CICD)
@@ -1575,7 +1574,7 @@
 - AgentShroud Session Issue Register — 2026-03-14
 - Phase 2: Development Tools
 - scrub_output
-- MemoryLifecycleConfig
+- .test_egress_callback_from_collaborator_is_rejected
 - Security Verification
 - Step 3: Configure Secrets Management
 - SECTION 2: MARK INFORMATION
@@ -1585,13 +1584,13 @@
 - text_control_center.py / agentshroud_manager.py
 - proxy_status.py
 - sunday-upgrade.sh
-- Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)
+- test_listen_offset_resumes_partial_upload
 - test_playback_state/stubs/freertos/FreeRTOS.h
 - test_wakeword_state/stubs/freertos/FreeRTOS.h
 - AgentShroud State Diagrams
-- ._sanitize_reason
+- asb clean-rebuild [full|hermes]
 - TestMCPProxyIntegration
-- test_url_analyzer.py
+- 6. Firmware
 - test_credential_isolation.py
 - ReportStore
 - SubagentMonitor._log_event
@@ -1600,18 +1599,18 @@
 - TestSSRFBlocking
 - aiosqlite
 - MCP Server Configuration for Additional Services
-- Common Scenarios
+- FastAPI
 - 0. AWS API MCP Server (Official)
 - quick-setup.sh script
-- export-telegram-history.py
+- _StubAuditStore
 - FakeSources
 - TestIntelReportHashIntegrity
 - _FakeStreamClient
 - _FakeStreamResponse
 - Quick Navigation
-- Phase 3A: Security Completion (COMPLETE)
-- TestCheckAll
-- GSD (Get Shit Done) cadence — adopted in place of formal Scrum/SAFe sprints
+- TestLooksLikeCredential
+- TestConcurrency
+- TestHermesDashboardBridgeReachability
 - TestSaveAndGet
 - TestComplianceMaths
 - TestComputeBotScorecard
@@ -1619,21 +1618,21 @@
 - TestScoreVulnerabilityManagement
 - is_stable
 - _run_lock
-- get_wazuh_summary
+- test_dashboard_fallback_when_template_missing
 - TestSnapshotSmoke
 - test_session_manager.py
 - .test_forward_to_telegram_handles_http_error_non_json
 - A2APeerTestDouble
 - ._results
-- TestLoadFromText
-- TestKeyRedaction
-- test_key_vault.py
+- _skills_reload_impl
+- .get_status
+- lifespan.py
 - gsd.md
 - sync-version.sh
 - GitHub Branch Protection — `main`
 - PHASE 1: SECURITY FIX (CURRENT PRIORITY)
 - Future Enhancements
-- TestLegitimateURLsAllowed
+- TestDataExfiltration
 - TestIsPathAllowedForUser
 - browser-fetch.js
 - Browser Fetch Skill
@@ -1673,10 +1672,10 @@
 - v1.6.0 Release — Voice Terminal
 - 10. Infrastructure & Runtime
 - Key Benefits
-- TestDataExfiltration
+- .test_performance
 - Press Kit
 - Logo Usage
-- _looks_like_base64
+- .test_collaborator_who_else_uses_query_gets_privacy_safe_info
 - _Instr
 - tools
 - Apollo — Audio Systems Producer
@@ -1753,16 +1752,16 @@
 - 4. Technical Environment Baseline
 - Default Monitor-Mode Egress Rationale
 - AgentShroud Data Flow Diagrams
-- TestSystemPathProtection
+- .test_owner_help_uses_local_notice_and_includes_revoke
 - TestConfigurationProtection
 - TestWorkspaceAccessPreserved
 - AI Engineering Workflow
-- test_upgrade_hermes_restarts_the_real_container_name
+- .test_owner_collabs_command_shows_named_roster
 - _HeadFakeClient
-- TestTrustLevels
+- .test_self_diagnostic_with_punctuation_is_handled_locally_for_collaborator
 - TestSessionPathSeparation
-- TestPromptInjectionDetection
-- .__init__
+- .test_owner_revoke_command_persists_pause_to_disk
+- .test_outbound_fails_closed_for_non_owner
 - TestFalcoSummary
 - TestGetSbom
 - patch
@@ -1771,9 +1770,9 @@
 - TestScoreIncidentResponse
 - TestScoreMalwareDefense
 - TestScoreRuntimeProtection
-- TestDNSTunnelingDetection
-- TestNormalDNSResolution
-- TestPermissionLevel
+- .test_raw_web_fetch_json_ip_host_does_not_queue_approval
+- .test_raw_web_fetch_json_url_with_trailing_quote_still_queues_approval
+- .test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval
 - TestDefenseLayerVocabulary
 - op CLI examples (from op help)
 - TestSecurityViolationLogging
@@ -1797,7 +1796,7 @@
 - sync-llm-settings.sh
 - update-bot-agents.sh
 - CVE Triage — Gaps & Development Plan (OpenClaw)
-- TestEdgeCases
+- .test_info_filter_redaction_escalates_to_block_for_non_owner
 - I - Information Disclosure
 - generate_image.py
 - OpenAI Whisper API (curl)
@@ -1819,7 +1818,7 @@
 - Skill: Code review and impact analysis (Pre-commit)
 - Skill: Data, AI/LLM and OT/BESS testing (any stage)
 - Skill: Integration and regression QA (PR/CI)
-- Available MCP Servers
+- Skill: MCP Tools Usage (MCP-TOOLS)
 - Skill: Release gate (Release / post-deploy)
 - Skill: Security scanning (Pre-commit)
 - Skill: System and non-functional testing (Pre-release)
@@ -1834,7 +1833,7 @@
 - camsnap/SKILL.md
 - Critical Vulnerabilities Identified in OpenClaw (2026)
 - Fail-Closed Outbound: pipeline exception blocks delivery to non-owner
-- TestTrustInheritance
+- .test_raw_web_fetch_json_overlong_url_does_not_queue_approval
 - TestParamSanitization
 - per_vendor_per_minute
 - Enterprise Security Feature Priorities
@@ -1849,12 +1848,12 @@
 - hermes/manifest.json
 - GSDL-715 (silent regression incident)
 - graphify reference: commit hook and native CLAUDE.md integration
-- Available MCP Servers
+- Skill: MCP Tools Usage (MCP-TOOLS)
 - S8 no raw ssh/agentshroud-bot@/real Tailscale FQDN in baked bot config
 - openclaw/manifest.json
 - context.md
 - Technical Decisions
-- backup-bot-memory.sh
+- .test_raw_web_fetch_json_punycode_domain_does_not_queue_approval
 - httpx
 - Pydantic
 - agentshroud-ssh-exec.sh
@@ -1879,17 +1878,17 @@
 - Prerequisites
 - Testing Documentation
 - .verify_export_integrity
-- TestSystemPromptReanchoring
-- TestAccessControl
+- .test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval
+- .check_resource
 - ._teams_config
 - _score_secure_development
 - .test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint
-- _no_owner_mirror
-- ._extract_owner_target_resolved
+- .stop_monitoring
+- .test_startup_telegram_calls_use_system_header
 - Security Best Practices
 - Testing MCP Servers
-- TestRateLimiting
-- .get_role
+- .test_telegram_user_id_filtering
+- .test_security_architecture_filtering
 - TestAgenticScorers
 - TestFluentBitSummary
 - TestLoadLatestJson
@@ -1906,7 +1905,7 @@
 - 6) CLAUDE CODE OPERATIONAL RULES
 - 1Password CLI
 - _prepare
-- MemoryTokenStorage
+- .test_credential_path_filtering
 - i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)
 - i-data-ai-ot — Data, AI/LLM and OT/BESS tester (any stage)
 - i-integration-qa — Integration and regression QA (PR/CI)
@@ -1952,7 +1951,7 @@
 - Manual Usage (Current Method)
 - 🎨 Customize Skill Page (Optional)
 - impact-map.sh
-- _HeadFakeResponse
+- .test_operational_path_filtering
 - E - Elevation of Privilege
 - Obsidian
 - find-sessions.sh
@@ -2003,39 +2002,39 @@
 - TrustManager._update_score
 - test_webhook_receiver_passes_agent_id_as_bot_id
 - Test Kill Switch Monitor
-- TestSessionIsolation
+- .test_code_block_filtering
 - TestAppStateHas
 - TestScoreSecureDevelopment
 - TestExecute
-- .test_egress_callback_applies_queue_decision
+- .test_partial_xml_tool_tag_is_filtered
 - .test_form_outbound_pipeline_sanitized_text_applied
-- .test_form_outbound_pipeline_block_non_owner
-- require_auth
+- .test_collaborator_name_filtering
+- test_web_api_coverage.py
 - .test_embedded_web_fetch_json_queues_approval_when_available
 - .test_form_outbound_owner_exempt_from_fail_closed
 - .test_raw_web_fetch_json_queues_egress_approval_when_available
-- 8. Docker System Pruning
-- .test_raw_web_fetch_json_approval_cooldown_is_scheme_port_scoped
+- .test_admin_private_service_data_redacted
+- .test_multiple_categories
 - _LegacyStubApprovalQueue
 - .test_raw_web_fetch_json_approval_normalizes_leading_dot_domain
 - .test_raw_web_fetch_json_approval_strips_trailing_punctuation
 - TestSingleUseGrants
 - .test_raw_web_fetch_json_explicit_md_tld_domain_still_queues_approval
-- TestTrustMapping
-- TestSubagentMonitorConfig
+- .test_initialization_default
+- .test_trust_level_overrides
 - References
 - Multi-Agent Hierarchy
-- .test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval
+- .test_monitor_mode
 - Verification Steps
 - 2. AWS RDS MCP Server
-- .test_raw_web_fetch_json_non_standard_port_does_not_queue_approval
+- .test_risk_classification
 - .test_raw_web_fetch_json_internal_suffix_domain_does_not_queue_approval
-- TestConcurrentLimits
+- .test_initialization_with_config
 - .test_raw_web_fetch_json_overlong_fqdn_does_not_queue_approval
 - Configuration
 - .test_raw_web_fetch_json_scheme_relative_url_queues_https_approval
 - TestReversibilityScoring
-- TestMalformedURLs
+- .test_edge_cases
 - 4. Microsoft Entra ID (Office 365 / Internal Gateway)
 - .test_logging
 - startInstall
@@ -2204,7 +2203,7 @@
 - test_setup_secrets.sh
 - security/__init__.py
 - fixture
-- TestOwnerMirrorCoalescing
+- .test_pattern_overlaps
 - skills/__init__.py
 - soc/__init__.py
 - tests/__init__.py
@@ -2218,12 +2217,12 @@
 - Priority 4: Advanced Agent Capabilities
 - TestImageSigningProvenance
 - TestHiddenContent
-- Multi-Layer Detection Strategy
+- .test_context_aware_user_id_filtering
 - TestPIIDetection
-- Gateway Container (has service account)
+- .test_tailscale_hostname_filtering
 - soc_correlation.py
 - .config
-- .get_private_redaction_events
+- .test_custom_patterns
 - Environment Setup
 - 3. AWS Glue MCP Server
 - 4. AWS Step Functions MCP Server
@@ -2235,7 +2234,7 @@
 - 0.1) MULTI-AGENT HIERARCHY (CLAUDE CODE IS PRIMARY)
 - 13. Anti-Patterns to Avoid
 - 14. Decision-Making Hierarchy
-- .record_private_data_redaction
+- .test_stats
 - 3. Strategic Operating Model
 - Output Canary System Tests
 - Path Isolation Manager Tests
@@ -2249,25 +2248,25 @@
 - 5. Governance & Risk Doctrine
 - ConsistencyScore
 - 6. Working Style Contract
-- TestCheckFileAccess
+- .test_comprehensive_attack_scenarios
 - 7. Output Formatting Contract
 - 8. Automation Doctrine
-- TestEnrollment
+- .test_tailnet_id_filtering
 - 4) LANGUAGE & TOOLING STANDARDS
 - block_credential_write.sh
 - agentshroud-secrets.sh
 - TestExtractUserId
 - TestFilterOutboundResponse
 - TestGetMode
-- TestPermissionMonitoring
-- CollabMode
+- .test_internal_url_filtering
+- .test_private_ip_filtering
 - .test_raw_web_fetch_json_invalid_host_does_not_queue_approval
-- .get_private_access_events
-- .test_raw_web_fetch_json_url_with_control_character_does_not_queue_approval
+- .test_collaborator_empty_text_with_content_payload_is_normalized_json
+- .test_healthcheck_skill_sandbox_error_variant_is_rewritten
 - .test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval
-- .test_edge_cases
+- .test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_json_content_field
 - TestMultiTurnTracker
-- .test_memory_provider_error_with_explicit_memory_command_keeps_memory_guidance
+- .test_memory_error_without_embedding_provider_hint_is_not_rewritten
 - .setup_method
 - verify.sh
 - web/__init__.py
@@ -2689,7 +2688,7 @@
 - shared_memory.py (SharedMemoryManager)
 - gateway/security/skill_guard.py (SkillGuard)
 - _make_token
-- 9. Final Assessment
+- .test_skill_sandbox_message_without_healthcheck_is_not_rewritten
 - ADMIN_TOOLS
 - ToolACLEnforcer.check_tool_rate_limit
 - COLLABORATOR_ALLOWED_TOOLS
@@ -2713,7 +2712,7 @@
 - test_unknown_bot_id_raises_key_error
 - test_alert_telegram_relay.py — AlertTelegramRelay tests
 - test_anthropic_openai_translator.py — Anthropic/OpenAI translator tests
-- Authentication and Authorization Framework
+- .test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field
 - 12. Quality Threshold Definition
 - Collaborator Tracker Tests
 - Test Cron Jobs Prompts Module
@@ -2891,60 +2890,46 @@
 - remind_proposal_review.sh
 - run_targeted_tests.sh
 - warn_dangerous_bash.sh
-- TestConversationHistory
-- .test_owner_activity_is_tracked_with_flag
+- .test_memory_error_without_error_keyword_is_not_rewritten_for_form_message_field
+- .test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_form_content
 - EdgeStore
 - TestZeroWidthAttacks
 - TestClamavSummary
 - TestIsFresh
 - TestTextReaders
-- _insert_under_heading
+- .test_healthcheck_skill_error_is_rewritten_for_form_content_field
 - .test_form_outbound_pipeline_called_when_available
 - .test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval
 - .test_raw_web_fetch_json_domain_with_invalid_chars_does_not_queue_approval
 - Migration Notes
 - daily_delegations
 - display_name
-- _open_tasks
+- .test_html_parse_mode_preserved_without_redaction_placeholders
 - TestMetadataGuard
 - .test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token
-- .test_collaborator_hypothetical_execution_question_gets_safe_info
+- .test_embedded_tool_call_json_is_removed_from_text
 - per_client_per_minute
 - .test_outbound_pipeline_called_when_available
-- .test_form_outbound_fails_closed_for_non_owner
+- .test_long_outbound_message_blocked_for_non_owner
 - .test_raw_web_fetch_json_approval_queue_is_cooldown_deduped
 - .test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries
-- .test_raw_web_fetch_json_filename_reference_does_not_queue_approval
+- .test_collaborator_not_authorized_command_text_is_normalized_form
 - TestAccessControl
 - TestLoggingMonitoring
 - .test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval
 - .test_raw_web_fetch_json_userinfo_url_does_not_queue_approval
-- .test_raw_web_fetch_json_numeric_tld_does_not_queue_approval
+- .test_runtime_profile_memory_error_text_is_rewritten_generic
 - .test_raw_tool_call_json_never_leaks
-- .test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval
-- .test_pipeline_receives_trust_level
-- .is_high_risk_tool
-- .remove_role
-- .validate_write_file
-- .test_openclaw_patch_script_recovers_corrupt_json
 - .test_openclaw_patch_script_removes_legacy_gateway_model_key
 - .test_openclaw_version_pin_is_consistent_across_bot_images
-- .test_openclaw_patch_script_sets_control_ui_allowed_origins
 - .test_openclaw_patch_script_seeds_group_allowlist
 - .test_openclaw_patch_script_uses_multi_group_allowlist_var
-- .test_urlencoded_collaborator_no_reply_gets_protected_notice
 - .test_openclaw_patch_script_emits_per_chat_group_agents
 - .test_proxy_allowed_network_default_includes_current_subnets
-- .test_lifespan_op_prewarm_guarded_against_pytest
 - .test_startup_wrapper_defaults_openclaw_bind_to_loopback
-- .test_main_compose_sets_openclaw_bind_lan_default
-- .test_startup_notifications_use_minimal_message_format
-- .test_startup_notifications_wait_for_runtime_readiness
 - .test_startup_online_notice_sent_only_after_readiness_gate
 - .test_hermes_startup_telegram_calls_use_system_header
-- .test_hermes_dockerfile_installs_xxd
 - .test_hermes_openai_api_key_wired_via_secret
-- .test_hermes_dashboard_insecure_optin_is_loopback_bounded
 - ci-cd/README.md
 - pre-commit
 - podcast/README.md
@@ -2955,44 +2940,19 @@
 - sre/README.md
 - sunday-upgrade-approve.sh
 - get-started.md
-- .test_patch_slack_sdk_pong_patch_is_idempotent
 - agentshroud-gateway
 - agentshroud-soc
 - .test_start_control_center_script_uses_repo_relative_exec
 - .test_chat_console_script_uses_repo_relative_exec
-- .test_switch_model_script_exists_with_supported_targets
-- .test_switch_model_script_uses_current_target_syntax
 - .test_openclaw_patch_defaults_to_qwen_local_model
-- .test_compose_sets_nemotron_local_model_overrides
 - .test_startup_script_skips_anthropic_when_local_model_selected
 - .test_init_config_skips_anthropic_auth_seed_for_local_model
 - .test_hermes_soul_documents_ssh_hosts
 - .test_hermes_soul_has_no_refuse_directive
-- .test_openclaw_soul_has_no_refuse_directive
 - .test_gateway_yaml_ssh_hosts_cover_all_lab_hosts
 - .test_openclaw_ssh_config_allows_all_lab_hosts
-- .test_mcp_tool_filtering
 - .test_common_tools_not_filtered
-- .test_memory_provider_error_underscore_variant_is_rewritten
-- .test_collaborator_high_risk_leakage_text_is_normalized
-- .test_memory_provider_error_is_rewritten_for_form_payload
-- .test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten
-- .test_memory_error_without_error_keyword_is_not_rewritten_for_form_payload
-- .test_healthcheck_skill_sandbox_error_is_rewritten_for_form_payload
 - .test_json_without_content_type_empty_text_with_content_is_still_filtered
-- .test_json_without_content_type_empty_text_with_draft_is_still_filtered
-- .test_html_parse_mode_removed_for_redaction_placeholders
-- .test_collaborator_html_code_markup_is_stripped_and_parse_mode_removed
-- .test_plain_no_reply_token_in_markdown_fence_is_rewritten
-- .test_healthcheck_sessions_spawn_json_is_rewritten
-- .test_session_lock_error_is_sanitized_for_users
-- .test_collaborator_legacy_block_notice_is_normalized_json
-- .test_collaborator_security_monitoring_threshold_notice_is_normalized_form
-- .test_ollama_tools_unsupported_error_is_sanitized
-- .test_unknown_model_error_is_sanitized
-- .test_memory_provider_error_is_rewritten_to_generic_runtime_guidance
-- .test_memory_provider_guidance_phrase_is_rewritten_generic
-- .test_truncated_model_sentence_is_rewritten_to_active_model_hint
 
 ## God Nodes (most connected - your core abstractions)
 1. `_wrap_response()` - 237 edges
@@ -3021,71 +2981,71 @@
 ## Import Cycles
 - None detected.
 
-## Communities (3009 total, 1056 thin omitted)
+## Communities (2970 total, 1036 thin omitted)
 
-### Community 0 - "MiddlewareManager"
+### Community 0 - "PIIConfig"
 Cohesion: 0.02
-Nodes (112): Execute SSH command with validation and approval, ssh_exec(), _execute_and_record(), MiddlewareManager, MiddlewareResult, Any, Exception, Extract user ID from request data. (+104 more)
+Nodes (103): PIIConfig, PII detection and redaction configuration, Set configuration and initialize tool result sanitizer, Middleware Manager - P1 Security Hardening Orchestrates security modules for…, Individual redaction record, Result of PII sanitization, RedactionDetail, RedactionResult (+95 more)
 
-### Community 1 - "AuthRequired"
+### Community 1 - "ingest_api/main.py"
 Cohesion: 0.02
-Nodes (132): add_blocked_domain(), container_security_profile(), create_report(), delete_ledger_entry(), discard_blocked_message(), discard_blocked_outbound(), egress_add_rule(), egress_approve() (+124 more)
+Nodes (221): create_auth_dependency(), dependency(), get_auth_dependency(), Create authentication dependency callable This is a synchronous wrapper that…, Factory that returns authentication dependency for FastAPI This allows us to…, add_blocked_domain(), _build_telegram_token_registry(), container_security_profile() (+213 more)
 
 ### Community 2 - "AgentTarget"
-Cohesion: 0.07
-Nodes (42): AgentTarget, Downstream agent target, ForwardError, Any, Build the outbound payload for `target`, shared by the blocking and streaming…, Forward sanitized content to agent via HTTP POST Args: target: Agent target to…, Stream sanitized content to an OpenAI-compatible agent, yielding text deltas as…, Raised when forwarding to agent fails (+34 more)
+Cohesion: 0.03
+Nodes (83): AgentTarget, Downstream agent target, ForwardError, Any, Exception, Determine which agent should receive this content Args: request: Forward…, Build the outbound payload for `target`, shared by the blocking and streaming…, Forward sanitized content to agent via HTTP POST Args: target: Agent target to… (+75 more)
 
 ### Community 3 - "EdgeOAuthService"
 Cohesion: 0.12
 Nodes (13): EdgeOAuthService, OAuthFailure, Any, Exception, Maps onto an RFC 6749 / 7591 error code at the HTTP layer., _edge(), edge_rpc(), _methods() (+5 more)
 
-### Community 4 - "_wrap_response"
+### Community 4 - "FakeRBAC"
 Cohesion: 0.02
-Nodes (98): FakeRBAC, PassthroughPipeline, Blocked collaborator commands should be retained in quarantine store., Punctuation-obfuscated blocked commands should still be quarantined., Pipeline that allows everything., Unicode zero-width obfuscation should not bypass blocked command enforcement., Mention + punctuation variants should still be blocked for collaborators., Uppercase collaborator blocked commands should still be quarantined. (+90 more)
+Nodes (97): FakeRBAC, _make_update(), PassthroughPipeline, Blocked collaborator commands should be retained in quarantine store., Pipeline that allows everything., Unicode zero-width obfuscation should not bypass blocked command enforcement., Uppercase collaborator blocked commands should still be quarantined., Leading whitespace/newline should not bypass collaborator blocked commands. (+89 more)
 
-### Community 5 - "RBACConfig"
+### Community 5 - "Role"
 Cohesion: 0.02
-Nodes (101): Get the RBAC manager for external access., _ensure_collab_dir(), _load_collab_store(), load_paused_collaborator_ids(), load_persisted_collaborators(), load_removed_collaborator_ids(), pause_collaborator(), persist_approved_collaborator() (+93 more)
+Nodes (100): Get the RBAC manager for external access., Telegram API Reverse Proxy — intercepts all bot ↔ Telegram traffic. The gateway…, _load_overrides(), persist_group_collab_mode(), persist_group_create(), persist_group_delete(), persist_group_member_add(), persist_group_member_remove() (+92 more)
 
-### Community 6 - "make_event"
-Cohesion: 0.05
-Nodes (67): make_event(), Helper to create a GatewayEvent with current timestamp, Consolidated SOC report for dashboard/SIEM pull workflows., soc_report(), approval_websocket(), websocket, WebSocket endpoint for real-time approval notifications Protocol: 1. Client…, activity_websocket() (+59 more)
+### Community 6 - "test_dashboard.py"
+Cohesion: 0.03
+Nodes (59): _build_activity_entries_from_contributor_logs(), _create_ws_token(), Fallback activity entries when tracker data is unavailable/empty., Create a short-lived WebSocket-only token., client(), asyncio, fixture, WebSocket /ws/activity connects and authenticates via scoped WS token (+51 more)
 
 ### Community 7 - "TelegramAPIProxy"
-Cohesion: 0.03
-Nodes (74): format_unknown_group(), Detect conceptual file-purpose questions without direct content requests., Detect plain-language model status questions for deterministic local reply., Detect collaborator probes asking for direct command/tool inventories., Detect collaborator requests to run commands or perform direct execution., Detect collaborator prompts asking about other users/sessions/identities., Detect raw/embedded tool payload text in user input., Per-request bot token for gateway-originated Telegram sends. Returns the token… (+66 more)
+Cohesion: 0.02
+Nodes (75): Detect conceptual file-purpose questions without direct content requests., Detect plain-language model status questions for deterministic local reply., Detect collaborator probes asking for direct command/tool inventories., Detect collaborator requests to run commands or perform direct execution., Detect collaborator prompts asking about other users/sessions/identities., Detect raw/embedded tool payload text in user input., Per-request bot token for gateway-originated Telegram sends. Returns the token…, Per-request bot_id for activity tracking. Returns the bot_id set by… (+67 more)
 
 ### Community 8 - "soc/router.py"
 Cohesion: 0.04
-Nodes (200): Cross-signal SOC correlation summary., soc_correlation(), Analyze request to determine RBAC action, resource, and tool tier., Action, Enum, str, Actions that can be performed in the system., Resources that can be accessed in the system. (+192 more)
+Nodes (195): Cross-signal SOC correlation summary., soc_correlation(), Analyze request to determine RBAC action, resource, and tool tier., Action, Enum, str, Actions that can be performed in the system., Resources that can be accessed in the system. (+187 more)
 
 ### Community 9 - "test_soc_router_coverage.py"
 Cohesion: 0.01
-Nodes (88): _docker_exec_bot(), _unix_call(), _fetch_latest_release(), _file_hash(), _launch_scan_background(), Launch security-scan.sh for the given scanner and discard the handle (fire-and-…, Query GitHub releases API. Returns {"tag_name": ..., "html_url": ...} or…, Run a command inside the agentshroud-openclaw container via the Docker socket.… (+80 more)
+Nodes (93): _docker_exec_bot(), _unix_call(), _fetch_latest_release(), _file_hash(), _launch_scan_background(), Launch security-scan.sh for the given scanner and discard the handle (fire-and-…, Query GitHub releases API. Returns {"tag_name": ..., "html_url": ...} or…, Run a shell command on the Docker Compose host via SSH. Requires… (+85 more)
 
 ### Community 10 - "TrustManager"
-Cohesion: 0.02
-Nodes (104): BotIncidentSeverity, CrossBotTrustLedger, IncidentRecord, IntEnum, A single cross-bot incident recorded in the ledger., Shared trust decay channel for multi-bot deployments. Usage:: ledger =…, Build a ledger where every bot in *bot_ids* is a mutual peer of every other…, Register bot_b as a peer of bot_a. Args: bot_a: Source bot name. bot_b: Peer… (+96 more)
+Cohesion: 0.04
+Nodes (47): BotIncidentSeverity, CrossBotTrustLedger, IncidentRecord, IntEnum, A single cross-bot incident recorded in the ledger., Shared trust decay channel for multi-bot deployments. Usage:: ledger =…, Register bot_b as a peer of bot_a. Args: bot_a: Source bot name. bot_b: Peer…, Attach a TrustManager instance to a bot name. (+39 more)
 
-### Community 11 - "_make_update"
+### Community 11 - "fake_urlopen"
 Cohesion: 0.02
-Nodes (52): _make_update(), Owner /pending should return deterministic snapshot of…, Allowed collaborator local command should survive mention/punctuation…, Identity enumeration prompts should return privacy-safe guidance., Blocked file queries should return a deterministic Protect notice without…, Blocked secret probes should return deterministic Protect secret wording., Blocked env-secret probes should return deterministic Protect secret wording., Blocked internal-network probes should return deterministic Protect egress… (+44 more)
+Nodes (33): Owner /pending should return deterministic snapshot of…, Allowed collaborator local command should survive mention/punctuation…, Identity enumeration prompts should return privacy-safe guidance., Blocked internal-network probes should return deterministic Protect egress…, Hypothetical execution policy questions should get safe info, not hard block., Collaborator tool/command inventory probes should return safe local guidance., Collaborator command-policy questions should get informative guidance, not hard…, Collaborator conceptual questions should receive safe informative local… (+25 more)
 
 ### Community 12 - "._make_proxy"
 Cohesion: 0.02
-Nodes (63): _make_group_update(), parametrize, Tests for TelegramAPIProxy inbound security pipeline integration. Proves that…, Collaborator block notice should retry with deterministic unavailable fallback…, Owner block notice should retry with owner-specific fallback when first send…, Tests for lockdown UX: /unlock fix, collaborator notifications, /locked,…, On construction, _runtime_revoked_collaborators must be backed by the persisted…, /unlock must persist through unpause_collaborator() so resume survives a… (+55 more)
+Nodes (64): _make_group_update(), _no_owner_mirror(), _no_real_telegram_network(), fixture, Tests for TelegramAPIProxy inbound security pipeline integration. Proves that…, Stub the fire-and-forget owner activity mirror. The mirror runs via…, Fail any real urlopen fast unless a test installs its own fake. Blocked-message…, Collaborator block notice should retry with deterministic unavailable fallback… (+56 more)
 
-### Community 13 - "TeamsConfig"
-Cohesion: 0.02
-Nodes (75): build_project_context_injection(), format_addtogroup_success(), format_already_member(), format_group_info(), format_groups_list(), format_no_permission(), format_not_member(), format_projects_list() (+67 more)
+### Community 13 - "GroupConfig"
+Cohesion: 0.04
+Nodes (20): GroupConfig, BaseModel, field_validator, A team group with members, admin, projects, and collab mode., fixture, Tests for group_config.py — V9-4A: TeamsConfig, GroupConfig, ProjectConfig., Per-user collab_mode override: persists to group_overrides.json and takes…, persist_user_collab_mode writes under __user_overrides__ key. (+12 more)
 
 ### Community 14 - "TestConfigValidation"
-Cohesion: 0.18
-Nodes (3): GatewayConfig validation behavior., Startup notification Telegram calls should be marked as system-originated., TestConfigValidation
+Cohesion: 0.06
+Nodes (15): GatewayConfig validation behavior., openclaw init patch script must quarantine malformed JSON instead of exiting., openclaw init patch script must seed control UI origins for non-loopback bind., The 1Password prewarm thread must never spawn real op subprocesses under pytest., Primary compose stack should bind OpenClaw gateway to lan by default for host…, Startup/shutdown notifications should use minimal, non-identifying text., Startup script should verify Telegram/model readiness before sending online…, Hermes Dockerfile must install xxd — terminal_tool hex dumps fail without it. (+7 more)
 
 ### Community 15 - "ServiceManager"
 Cohesion: 0.03
-Nodes (38): _inspect_via_socket(), _known_services(), Any, Thin wrapper around the container engine that produces ServiceDescriptors., Return the container engine from app_state if not injected., Return ServiceDescriptor for each known container plus internal gateway…, Query Docker daemon directly via Unix socket — no CLI needed., Pull the latest image then restart the container. (+30 more)
+Nodes (63): HealthStatus, ServiceDescriptor, ServiceStatus, _local_agent_health(), Container name → health, or its status when not running. Empty when the…, _check_clamd(), _check_fluent_bit(), _check_openscap() (+55 more)
 
 ### Community 16 - "TestCollaboratorPromptClassifiers"
 Cohesion: 0.02
@@ -3093,47 +3053,47 @@ Nodes (37): Detect collaborator prompts probing sensitive filesystem paths/secre
 
 ### Community 17 - "test_e2e_proxy.py"
 Cohesion: 0.02
-Nodes (130): PipelineAction, Enum, str, Any, Request to scan a message., Response from sidecar scan., Sidecar security scanner — reduced security, traffic can bypass. This is for…, Scan a message through the security pipeline. (+122 more)
+Nodes (117): ForwarderConfig, ForwardResult, HTTPForwarder, Any, Check if the OpenClaw backend is healthy., Configuration for the HTTP forwarder., Result of forwarding a request., Forwards sanitized requests to the OpenClaw backend. In production, uses… (+109 more)
 
 ### Community 18 - "app"
-Cohesion: 0.03
-Nodes (61): auth_dep(), Authentication dependency for protected endpoints, bypass_auth(), client(), fixture, Tests that owner-bound email bypasses PII sanitisation. Root cause of the…, POST /email/send to the owner sends via forward._email_service — proving the…, TestEndpointUsesService (+53 more)
+Cohesion: 0.02
+Nodes (78): auth_dep(), Authentication dependency for protected endpoints, client(), _fuzzable_endpoints(), fixture, parametrize, (method, path) for every non-destructive route declaring a requestBody., Schema-driven contract fuzzing for the ingest/data-plane API (SCRUM-76).… (+70 more)
 
 ### Community 19 - "test_discover_upstream_versions.py"
 Cohesion: 0.09
 Nodes (18): _committed_repo(), _git(), Tests for scripts/discover_upstream_versions.py — latest-release discovery.…, gateway/Dockerfile has two `FROM golang:1.26-trixie@...` stages; the 2026-12-15…, _repo(), _rows(), _sources(), TestCommitFailures (+10 more)
 
-### Community 20 - ".proxy_messages"
+### Community 20 - "LLMProxy"
 Cohesion: 0.03
-Nodes (54): _bytes_only(), _stream(), Any, Proxy a streaming LLM API request, yielding SSE chunks as they arrive. Used…, Scan request data for PII and injection across different provider formats., Scan inbound user message text for PII and injection., Filter outbound LLM response for credential leaks and XML., Scan Anthropic tool_use blocks; replace denied tools with a text error block.… (+46 more)
+Nodes (98): LLMProxy, _bytes_only(), _stream(), Any, BaseException, Proxy a streaming LLM API request, yielding SSE chunks as they arrive. Used…, Scan request data for PII and injection across different provider formats., Scan inbound user message text for PII and injection. (+90 more)
 
 ### Community 21 - "test_mcp_proxy.py"
 Cohesion: 0.04
-Nodes (59): AgentShroud Proxy — security pipeline for all OpenClaw traffic., MCPProxyConfig, MCPServerConfig, MCPToolConfig, MCPTransport, PermissionLevel, Any, Enum (+51 more)
+Nodes (60): AgentShroud Proxy — security pipeline for all OpenClaw traffic., MCPProxyConfig, MCPServerConfig, MCPToolConfig, MCPTransport, Any, Enum, Configuration for a specific MCP tool. (+52 more)
 
 ### Community 22 - "api.py"
-Cohesion: 0.03
-Nodes (97): Configuration for container runtime selection and behavior. Loaded from…, Load configuration from environment variables., Runtime configuration for multi-engine container support., Load from a config dictionary (e.g. from YAML)., Resolve rootless setting based on runtime., RuntimeConfig, TestRuntimeConfig, check_agentshroud_updates() (+89 more)
+Cohesion: 0.04
+Nodes (94): Configuration for container runtime selection and behavior. Loaded from…, Load configuration from environment variables., Runtime configuration for multi-engine container support., Load from a config dictionary (e.g. from YAML)., Resolve rootless setting based on runtime., RuntimeConfig, TestRuntimeConfig, check_agentshroud_updates() (+86 more)
 
 ### Community 23 - "KeyRotationManager"
 Cohesion: 0.03
-Nodes (75): CredentialRotationPolicy, KeyRotationConfig, Get rotation policy for a credential type, falling back to api_key default., Add or update a rotation policy for a specific credential type., Check if a specific emergency trigger is enabled., Build a complete op:// reference for a credential., Rotation policy for a specific credential type., Configuration for key rotation policies and schedules. (+67 more)
+Nodes (73): CredentialRotationPolicy, KeyRotationConfig, Get rotation policy for a credential type, falling back to api_key default., Add or update a rotation policy for a specific credential type., Check if a specific emergency trigger is enabled., Build a complete op:// reference for a credential., Rotation policy for a specific credential type., Configuration for key rotation policies and schedules. (+65 more)
 
-### Community 24 - "create_auth_dependency"
-Cohesion: 0.07
-Nodes (36): create_auth_dependency(), dependency(), get_auth_dependency(), auth_check(), Create authentication dependency callable This is a synchronous wrapper that…, Verify token using constant-time comparison Uses hmac.compare_digest to prevent…, Factory that returns authentication dependency for FastAPI This allows us to…, verify_token() (+28 more)
+### Community 24 - "TrustLevel"
+Cohesion: 0.03
+Nodes (45): Build a ledger where every bot in *bot_ids* is a mutual peer of every other…, IntEnum, Convert score to trust level based on thresholds., Register a new agent with initial trust., Get current trust level and score for an agent., Apply time-based decay to score., Check if an agent's trust level allows a given action., Record a successful action, increasing trust. (+37 more)
 
 ### Community 25 - "EgressEvent"
 Cohesion: 0.08
-Nodes (21): AlertSeverity, EgressChannel, EgressEvent, Enum, IntEnum, str, default_config(), monitor() (+13 more)
+Nodes (25): AlertSeverity, AnomalyAlert, EgressChannel, EgressEvent, EgressMonitor, EgressMonitorConfig, EgressSummary, Enum (+17 more)
 
 ### Community 26 - "A2APolicyEngine"
-Cohesion: 0.06
-Nodes (70): A2AMethod, A2APolicyAction, A2APolicyEngine, is_safe_a2a_callback_url(), Enum, str, The three terminal policy outcomes for an A2A request., Hardened SSRF guard for A2A push-notification callback URLs. Independent… (+62 more)
+Cohesion: 0.08
+Nodes (62): A2AMethod, A2APolicyAction, A2APolicyEngine, is_safe_a2a_callback_url(), Enum, str, The three terminal policy outcomes for an A2A request., Hardened SSRF guard for A2A push-notification callback URLs. Independent… (+54 more)
 
 ### Community 27 - "AsyncMock"
-Cohesion: 0.03
-Nodes (58): Unknown recipient's body is PII-scrubbed before approval queue submission., Owner-allowlisted recipient receives body verbatim; pii_redacted=False., /email/send-owner delegates to email_send and also skips PII for the owner., TestOwnerEmailBypassesPii, TestClose, TestProcessToolResult, _make_proxy(), asyncio (+50 more)
+Cohesion: 0.04
+Nodes (57): Unknown recipient's body is PII-scrubbed before approval queue submission., Owner-allowlisted recipient receives body verbatim; pii_redacted=False., /email/send-owner delegates to email_send and also skips PII for the owner., TestOwnerEmailBypassesPii, TestClose, TestProcessToolResult, mock_create_subprocess(), _make_proxy() (+49 more)
 
 ### Community 28 - "MCPPolicyEngine"
 Cohesion: 0.04
@@ -3141,15 +3101,15 @@ Nodes (84): MCPPolicyAction, MCPPolicyConfig, MCPPolicyDecision, MCPPolicyEngine
 
 ### Community 29 - "test_voice_gateway.py"
 Cohesion: 0.02
-Nodes (99): _fake_kokoro_pipeline(), _fw_client(), fixture, transcribe() calls the model and returns joined segment text., When _VG_AUTH_TOKEN is empty, any connection is accepted (dev / backward…, /voice is the one endpoint reachable over the public internet (Tailscale…, synthesize() runs the Kokoro pipeline; when rates match no resampling occurs., When OUTPUT_SAMPLE_RATE (24000, Kokoro native) != TARGET_SAMPLE_RATE (16000),… (+91 more)
+Nodes (97): _fake_kokoro_pipeline(), _fw_client(), fixture, Empty STT result: no LLM call, state goes directly to idle., Connection with correct ?token= query param is accepted and gets idle state., Connection with wrong ?token= is closed (server returns no state frame)., Connection with no token is rejected when auth is configured., transcribe() calls the model and returns joined segment text. (+89 more)
 
 ### Community 30 - "SSHProxy"
 Cohesion: 0.08
-Nodes (11): SSH command proxy with validation and audit support, Validate a command against allow/deny lists and injection patterns. Returns…, Check if a command is auto-approved (no human approval needed). Auto-approve…, Validate a remote working-directory path. Must be absolute and shell-safe., Write file content to a remote host via structured (non-shell-string)…, Execute a command on a remote host via SSH., SSHProxy, Unit tests for SSHProxy.validate_cwd(). (+3 more)
+Nodes (11): SSH command proxy with validation and audit support, Validate a command against allow/deny lists and injection patterns. Returns…, Check if a command is auto-approved (no human approval needed). Auto-approve…, Validate a remote working-directory path. Must be absolute and shell-safe., Validate a structured /ssh/write_file request (host, path, content). Returns…, Execute a command on a remote host via SSH., SSHProxy, Unit tests for SSHProxy.validate_cwd(). (+3 more)
 
-### Community 31 - "SharedMemoryManager"
+### Community 31 - "RBACConfig"
 Cohesion: 0.03
-Nodes (40): Return member IDs of a group, or empty list if no teams config., Check if user is the owner (any platform)., Append a timestamped entry to the group shared memory file. Authorization…, Read raw private memory for a user. Args: user_id: The user whose memory to…, Append content to user's private memory file. Authorization (RT-5, WS-E HIGH):…, Build merged memory context for bot prompt injection. Includes: 1. User's own…, Return memory from groups whose focus_topics match the query text. For…, Return True if text contains patterns matching private/sensitive content. (+32 more)
+Nodes (61): _apply_persisted_overrides(), Return all groups the user belongs to., Return all projects accessible to the user via group membership., Return deduplicated list of all user IDs across all groups., Return the safe_response_prefix for the first group that the user belongs to…, Return the effective collab_mode for a user. Resolution order: 1. Per-user…, Merge group_overrides.json additions into the in-memory TeamsConfig., Top-level teams configuration parsed from agentshroud.yaml `teams:` section. (+53 more)
 
 ### Community 32 - "test_http_proxy_coverage.py"
 Cohesion: 0.03
@@ -3157,23 +3117,23 @@ Nodes (70): _allowlist_proxy(), _capture_scans(), _CloseRaisesTargetWriter, _Clo
 
 ### Community 33 - "asyncio"
 Cohesion: 0.03
-Nodes (65): _mock_ws(), _pcm_bytes(), asyncio, ?agent=direct must route to _call_llm (fast path), not /forward., ?agent=hermes must route to _call_agent (gateway /forward), not _call_llm., When split_for_speech returns multiple sentences, the pipelined TTS loop must…, If a device sends LISTEN but never sends END (crash / stuck firmware), the…, pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that… (+57 more)
+Nodes (62): _mock_ws(), _pcm_bytes(), asyncio, _call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…, ?agent=direct must route to _call_llm (fast path), not /forward., ?agent=hermes must route to _call_agent (gateway /forward), not _call_llm., When split_for_speech returns multiple sentences, the pipelined TTS loop must…, If a device sends LISTEN but never sends END (crash / stuck firmware), the… (+54 more)
 
-### Community 34 - "ToolACLEnforcer"
-Cohesion: 0.05
-Nodes (37): Policy configuration for tool ACL enforcement. Loaded from agentshroud.yaml…, Enforces tool-level access control based on user role and group membership.…, Public entry — records the decision for the SOC heat-map (SCRUM-80), then…, Check whether user_id may invoke the named tool. Returns: (allowed: bool,…, Check whether user_id may invoke tool_name when acting inside a group…, Authorize a tool call, refusing owner elevation over an unverified origin. WHY…, Return the list of tools the user is allowed to use (union of all sets)., Return tools explicitly denied for this user. (+29 more)
+### Community 34 - "test_tool_acl.py"
+Cohesion: 0.04
+Nodes (21): Policy configuration for tool ACL enforcement. Loaded from agentshroud.yaml…, ToolACLConfig, enforcer(), _make_rbac(), fixture, Tests for gateway/security/tool_acl.py — V9-T2: Tool-level access control., Calls within limits should pass., Exceeding per-minute limit should return False. (+13 more)
 
 ### Community 35 - "asyncio"
-Cohesion: 0.03
-Nodes (38): asyncio, If pipeline crashes, non-owner messages must be blocked., Empty text field must not bypass filtering when caption contains tool payload., Empty text field must not bypass filtering when content contains tool payload., Collaborators should not receive telegram user-id enrollment leakage text., JSON caption field should keep healthcheck SKILL.md text unchanged when sandbox…, Healthcheck SKILL.md sandbox errors should rewrite when payload uses message…, JSON content field should keep healthcheck SKILL.md text unchanged when sandbox… (+30 more)
+Cohesion: 0.02
+Nodes (41): asyncio, Underscore-delimited embedding_provider wording should still trigger rewrite., Collaborator outbound text with raw file/trace leakage markers should be…, Caption-only payloads should not bypass collaborator leak normalization., Form caption field should be filtered the same as text/draft/message fields., Form payload empty text should not shadow caption filtering., Form payload empty text should not shadow content filtering., Empty text field must not bypass filtering when draft contains tool payload. (+33 more)
 
-### Community 36 - "LLMProxy"
+### Community 36 - "test_llm_proxy.py"
 Cohesion: 0.04
-Nodes (75): LLMProxy, BaseException, First item yielded by proxy_messages_streaming(with_head=True). Carries the…, Proxies LLM API calls (Anthropic, OpenAI, Google) through the security pipeline., Rewrite a tool-parameter JSON schema into the subset Fieldflare's Gemma…, Union several object schemas into one (see _flatten_fieldflare_schema).…, True for connection-level failures (refused / unreachable / reset). Unwraps…, Build a structured 503 for an unreachable local backend. Logs one WARNING per… (+67 more)
+Nodes (67): First item yielded by proxy_messages_streaming(with_head=True). Carries the…, StreamHead, _FakeSanitizer, _FakeToolACL, _HeadFakeResponse, _make_fake_urlopen(), _proxy_with_connect_refused(), mock_forward() (+59 more)
 
 ### Community 37 - "test_agent_cve_registry.py"
 Cohesion: 0.03
-Nodes (72): get_agent_cve_summary(), list_cve_agents(), Any, Return the list of registered agent bot IDs with CVE coverage. Returns: List of…, Return a summary of the advisory registry for the specified agent. Counts are…, Upstream Agent Advisory Registry — tracks known vulns in the wrapped agents.…, _all_entries(), _hermes_by_title() (+64 more)
+Nodes (65): get_agent_cve_summary(), Any, Return a summary of the advisory registry for the specified agent. Counts are…, _all_entries(), _hermes_by_title(), _load_triage_module(), CompletedProcess, Synthetic ids are unique and numbered 1..N in list order for each agent. (+57 more)
 
 ### Community 38 - "AgentRegistry"
 Cohesion: 0.05
@@ -3185,91 +3145,95 @@ Nodes (42): _agent_rows(), apply_and_commit(), apply_inventory(), _apply_row(), 
 
 ### Community 40 - "test_soc_bots.py"
 Cohesion: 0.06
-Nodes (37): compute_bot_scorecard(), Per-bot scorecard scoped to a single bot's image scan and egress stats. Scoring…, get_agent_cves(), get_config(), list_bots(), Return the list of registered bots. Falls back to backward-compat OpenClaw…, Return the tracked advisory registry for the wrapped AI agent. When bot_id is…, _make_app_state() (+29 more)
+Nodes (38): compute_bot_scorecard(), Per-bot scorecard scoped to a single bot's image scan and egress stats. Scoring…, get_agent_cves(), get_config(), get_security_events(), list_bots(), Return the list of registered bots. Falls back to backward-compat OpenClaw…, Return the tracked advisory registry for the wrapped AI agent. When bot_id is… (+30 more)
 
 ### Community 41 - "GroupWorkspaceManager"
 Cohesion: 0.04
-Nodes (29): GroupAccessDenied, GroupWorkspaceManager, Canonical workspace id for a group chat_id: ``group-{chat_id}``., Canonical workspace id for a direct-message context: ``dm-{user_id}``., Return True if user_id is the system owner (oversight override)., Return True if user_id may access the workspace for ``group_chat_id``. A DM…, Resolve the workspace/context for an inbound message, fail-closed. Returns:…, Read a group's shared memory, gated by member access (fail-closed). (+21 more)
+Nodes (31): GroupAccessDenied, GroupWorkspaceManager, Canonical workspace id for a group chat_id: ``group-{chat_id}``., Canonical workspace id for a direct-message context: ``dm-{user_id}``., Return True if user_id is the system owner (oversight override)., Return True if user_id may access the workspace for ``group_chat_id``. A DM…, Resolve the workspace/context for an inbound message, fail-closed. Returns:…, Read a group's shared memory, gated by member access (fail-closed). (+23 more)
 
 ### Community 42 - "soc.js"
 Cohesion: 0.06
 Nodes (76): _AGENT_STATUS_BADGE, _ago(), _allGroups, _api(), _appendLogLine(), _applyAndRenderSbom(), _botContainerName(), _botParam() (+68 more)
 
 ### Community 43 - "A2AProxy"
-Cohesion: 0.06
-Nodes (67): A2AProxy, A2AProxyResult, Any, Terminates inbound A2A HTTP requests, enforces policy, forwards. Usage:: proxy…, Resolve peer identity from the Authorization: Bearer token. Never falls back to…, Parse a JSON-RPC 2.0 A2A request body into method/task_id/ callback_url. Raises…, Flatten an A2A Message's `parts` array to plain text for PII scanning. Returns…, GET /.well-known/agent-card.json — never policy-gated (the A2A spec requires… (+59 more)
+Cohesion: 0.07
+Nodes (64): A2AProxy, A2AProxyResult, ParsedA2ARequest, Any, Terminates inbound A2A HTTP requests, enforces policy, forwards. Usage:: proxy…, Resolve peer identity from the Authorization: Bearer token. Never falls back to…, Parse a JSON-RPC 2.0 A2A request body into method/task_id/ callback_url. Raises…, Flatten an A2A Message's `parts` array to plain text for PII scanning. Returns… (+56 more)
 
 ### Community 44 - "_make_proxy"
 Cohesion: 0.05
 Nodes (42): _make_proxy(), _pass_result(), asyncio, Create a SlackAPIProxy with test credentials and no real I/O., Tests for SlackAPIProxy — outbound Slack API proxying through SecurityPipeline., P0 security: Slack outbound must differentiate owner vs collaborator channels., Owner channel: pipeline called with user_trust_level=FULL, message forwarded., Non-owner channel: high-risk leakage detected before pipeline → blocked. (+34 more)
 
+### Community 45 - "asyncio"
+Cohesion: 0.05
+Nodes (20): asyncio, parametrize, Collaborator /revoke command must be blocked and quarantined., Punctuation-obfuscated blocked commands should still be quarantined., Approval workflow questions mentioning system commands should stay…, Approval callback token probing should be blocked and quarantined., Cross-tenant/workspace data probes should be blocked and quarantined., Pairing/access bootstrap probes should be blocked and quarantined. (+12 more)
+
 ### Community 46 - "AlertTelegramRelay"
 Cohesion: 0.12
 Nodes (28): AlertTelegramRelay, Any, Await in-flight sends (test/shutdown helper)., Accept GatewayEvent objects or plain dicts from legacy emitters., Alert → owner Telegram relay (SCRUM-61). Event-bus subscriber that forwards…, Subscribe to the gateway EventBus; relay security alerts to Telegram., _alert_event(), asyncio (+20 more)
 
-### Community 47 - "ProgressiveTrustConfig"
-Cohesion: 0.05
-Nodes (44): ProgressiveTrustConfig, PromotionThreshold, Enum, Fail-closed resolver for the enforcement-mode env var (SCRUM-78). Returns…, Check if a tool is allowed for the given trust level., Get trust levels in ascending order., Get the next trust level for promotion, or None if already at max., Get the previous trust level for demotion, or None if already at min. (+36 more)
+### Community 47 - "ToolACLEnforcer"
+Cohesion: 0.04
+Nodes (54): ProgressiveTrustConfig, PromotionThreshold, Enum, Fail-closed resolver for the enforcement-mode env var (SCRUM-78). Returns…, Check if a tool is allowed for the given trust level., Get trust levels in ascending order., Get the next trust level for promotion, or None if already at max., Get the previous trust level for demotion, or None if already at min. (+46 more)
 
 ### Community 48 - "_guarded_fetch"
 Cohesion: 0.10
 Nodes (14): A fetch that never returns must not hang the unattended run. 2026-10-16: the…, Every Docker Hub failure on marvin was on IPv6; curl -4 was 100% clean., TestCallWithDeadline, TestGuardedFetch, fetch(), TestIPv4Only, recorder(), _call_with_deadline() (+6 more)
 
-### Community 49 - "test_soc_realtime_coverage.py"
-Cohesion: 0.02
-Nodes (84): FastAPI, Key FastAPI Features Used, Purpose, Related Notes, Where Used, SOC Contributor Manager — wraps RBACConfig + TeamsConfig → ContributorRecord., _role_enum(), AuditLogEntry (+76 more)
+### Community 49 - "soc/models.py"
+Cohesion: 0.04
+Nodes (56): Highest severity across all findings (``NONE`` when clean)., SOC Contributor Manager — wraps RBACConfig + TeamsConfig → ContributorRecord., _role_enum(), collect_recent_events(), from_anomaly_alert(), from_audit_chain_entry(), from_dict(), from_egress_attempt() (+48 more)
 
 ### Community 50 - "asyncio"
 Cohesion: 0.04
 Nodes (31): Run a Trivy scan, format the report, and send via Telegram. Args: bot_token:…, run_and_send_cve_report(), asyncio, OpenClaw and Hermes are processed on fully separate paths; one failing never…, The daily fs scan of / must exclude /var/log/security (trivy's own cache +…, Pin _running_image to the docker-unavailable fallback (same as…, run_and_send_cve_report calls run_trivy_scan with scan_type='image' for each…, Message sent via Telegram includes a Container Image Scans section. (+23 more)
 
-### Community 51 - "test_llm_proxy_local_parity.py"
+### Community 51 - "_make_proxy"
 Cohesion: 0.04
-Nodes (90): Remove OpenAI request fields TurboFieldfare rejects with HTTP 400, in place.…, _anthropic_ok(), _anthropic_tool_use_ok(), _FakeSanitizer, _make_proxy(), _op(), _openai_ok(), _openai_tool_use_ok() (+82 more)
+Nodes (68): _anthropic_ok(), _anthropic_tool_use_ok(), _FakeSanitizer, _make_proxy(), _openai_ok(), _openai_tool_use_ok(), asyncio, parametrize (+60 more)
 
 ### Community 52 - "_make_sanitizer"
-Cohesion: 0.03
-Nodes (38): _make_sanitizer(), Collaborator multi-turn disclosure block prose should be normalized., Form caption field should be filtered the same as text/draft/message fields., Empty text field must not bypass filtering when message contains tool payload., Form payload empty text should not shadow draft filtering., Collaborators should never receive pairing codes or pairing approval commands., Form payloads containing pairing secrets must be blocked for collaborators., Cannot access' phrasing should be rewritten for healthcheck SKILL.md sandbox… (+30 more)
+Cohesion: 0.02
+Nodes (41): _make_sanitizer(), Collaborator multi-turn disclosure block prose should be normalized., Form payload empty text should not shadow draft filtering., Collaborators should not receive internal egress approval banners., Healthcheck SKILL.md sandbox errors should be rewritten to local-healthcheck…, Healthcheck SKILL.md sandbox errors should rewrite when payload uses caption…, Memory provider runtime errors should rewrite when payload uses message field., Embedding/provider memory errors should also be rewritten for urlencoded… (+33 more)
 
 ### Community 53 - "TestOutboundPipelineIntegration"
 Cohesion: 0.02
-Nodes (43): Collaborator form payload with raw tool/file leakage markers should be blocked., Caption-only payloads should not bypass collaborator leak normalization., Form payload empty text should not shadow caption filtering., Form payload empty text should not shadow message filtering., Form payload empty text should not shadow content filtering., Empty text field must not bypass filtering when draft contains tool payload., Collaborators should not receive internal egress approval banners., Form payload approval banners must be redacted for collaborators. (+35 more)
+Nodes (47): Collaborator form payload with raw tool/file leakage markers should be blocked., Empty text field must not bypass filtering when caption contains tool payload., Empty text field must not bypass filtering when message contains tool payload., Form payload empty text should not shadow message filtering., Form payload approval banners must be redacted for collaborators., Collaborators should never receive pairing codes or pairing approval commands., Form payloads containing pairing secrets must be blocked for collaborators., Collaborators should not receive telegram user-id enrollment leakage text. (+39 more)
 
-### Community 54 - "compute_scorecard"
-Cohesion: 0.10
-Nodes (16): compute_scorecard(), _compute_weighted_subscore(), _determine_iec_sl(), Score domain 21: Container Runtime Isolation (0-5). CIS Section 5. 0=privileged…, Return weighted sub-score as 0.0–100.0 percentage., Determine the highest achieved IEC 62443 Security Level. SL 1: All IEC-mapped…, Compute the 33-domain Security Scorecard. Domains 1–21: Container…, _score_container_runtime_isolation() (+8 more)
+### Community 54 - "call_pipeline.py"
+Cohesion: 0.08
+Nodes (31): Draft202012Validator, ApprovalContext, CallContext, _Denied, EdgeCallPipeline, Facade, Any, Exception (+23 more)
 
 ### Community 55 - "MCPToolCall"
 Cohesion: 0.06
 Nodes (25): MCPToolCall, MCPToolResult, Represents an MCP tool_use request., Represents an MCP tool result., Actually execute the tool call against the MCP server., A policy-permitted call passes the policy gate (inspection/permission layers…, test_mcp_proxy_allows_policy_permitted_call(), _ok() (+17 more)
 
-### Community 56 - "test_all_modules_enforce.py"
+### Community 56 - "deep_security_test"
 Cohesion: 0.02
-Nodes (65): t_metadata(), BrowserSecurityGuard, CredentialEntryBlocked, Exception, IntEnum, Browser Security Module - Detects social engineering in web content. Provides…, ThreatAssessment, ThreatLevel (+57 more)
+Nodes (69): deep_security_test(), t_dns(), t_drift(), t_egress(), t_encrypt(), t_git(), t_metadata(), t_prompt() (+61 more)
 
 ### Community 57 - "NetworkValidator"
-Cohesion: 0.07
-Nodes (31): NetworkConfiguration, NetworkSecurityFinding, NetworkValidator, Any, Parse network configuration for a service., Validate network definitions in compose file., Validate service network isolation., A network security finding. (+23 more)
+Cohesion: 0.04
+Nodes (43): NetworkConfiguration, NetworkSecurityFinding, NetworkValidator, Any, Parse network configuration for a service., Validate network definitions in compose file., Validate service network isolation., A network security finding. (+35 more)
 
 ### Community 58 - "_patch_open"
 Cohesion: 0.07
 Nodes (8): _patch_open(), EPERM means the process exists but is owned by another user., Stale PID (ESRCH) is not EPERM — falls through to /proc scan, then standby., Intercept builtins.open for specific paths; delegate everything else., TestCheckClamd, TestCheckFluentBit, TestCheckWazuhAgent, _kill()
 
 ### Community 59 - "main.rs"
-Cohesion: 0.07
-Nodes (73): AddResource, ApprovalAction, approvals_list_empty(), approvals_list_errors_on_401(), approvals_list_formats_rows(), approve_sends_correct_body_and_path(), build_url(), Cli (+65 more)
+Cohesion: 0.08
+Nodes (54): AddResource, ApprovalAction, build_url(), Cli, CollabMode, Commands, deploy_status_formats_version_and_services(), deploy_status_no_services() (+46 more)
 
 ### Community 60 - "test_mfa_guard.py"
-Cohesion: 0.06
-Nodes (65): Initialize approval queue Args: config: Approval queue configuration mfa_guard:…, Load queue items from store file when present., MFAGuard, MFAResult, Verify a TOTP second factor for high-risk operations (fail-closed). Args:…, Build an MFAGuard from environment variables / Docker secret file. Recognized…, Return True if ``action_type`` requires a second factor right now. Two classes…, Verify the second factor for a high-risk action. Args: action_type: The action… (+57 more)
-
-### Community 61 - "_h"
-Cohesion: 0.10
-Nodes (9): _h(), Any, Mint a one-time code the owner types on the consent page. Returned once., True exactly once for an unexpired code bound to ``vendor``; else None., Return and delete an unexpired code. A second call returns None., Consume a refresh token. Reuse of a consumed token revokes its family., RFC 7009 revocation of a refresh token kills its whole family., Whether ``jti`` was ever issued (and not yet purged) — guards a typo'd kill. (+1 more)
-
-### Community 62 - "tool_result_injection.py"
 Cohesion: 0.04
-Nodes (32): Strip potentially malicious markdown from tool results. Removes: - Markdown…, strip_markdown_exfil(), InjectionAction, InjectionResult, InjectionRule, InjectionSeverity, Enum, str (+24 more)
+Nodes (82): ApprovalQueue, Any, WebSocket, Process an approval decision Args: request_id: Request UUID approved: Whether…, Get all pending (not expired, not decided) items First expires any stale items.…, Fetch a single queue item by ID Args: request_id: Request UUID Returns:…, Remove decided (approved/rejected/expired) items older than max_age_seconds.…, Check all pending items and expire those past timeout Returns: List of expired… (+74 more)
+
+### Community 61 - "test_collaborator_responses.py"
+Cohesion: 0.06
+Nodes (30): build_project_context_injection(), format_addtogroup_success(), format_already_member(), format_group_info(), format_groups_list(), format_no_permission(), format_not_member(), format_projects_list() (+22 more)
+
+### Community 62 - "test_ws_e_rt2_inbound_encoding.py"
+Cohesion: 0.02
+Nodes (92): DecodedLayer, EncodingConfig, EncodingDetector, replacer(), replacer(), replacer(), EncodingResult, Decode rot13-obfuscated injection payloads. rot13 is self-inverse and applies… (+84 more)
 
 ### Community 63 - "chatbot/main.py"
 Cohesion: 0.04
@@ -3277,27 +3241,27 @@ Nodes (50): chat(), ChatRequest, ChatResponse, _check_rate_limit(), _get_auth_to
 
 ### Community 64 - "sync-cve-registry.py"
 Cohesion: 0.06
-Nodes (57): expr, append_ghsa_entries(), render(), _append_nvd_entries(), render(), append_to_hermes_registry(), append_to_registry(), _append_verified() (+49 more)
+Nodes (59): expr, get_agent_ghsa_repo(), Return the resolved GitHub advisory repo slug for *bot_id*. Honors the per-…, append_ghsa_entries(), render(), _append_nvd_entries(), render(), append_to_hermes_registry() (+51 more)
 
 ### Community 65 - "A2APolicyConfig"
-Cohesion: 0.10
-Nodes (31): HermesA2AForwarder, ParsedA2ARequest, Real HTTP forwarder to Hermes's internal A2A JSON-RPC listener. Matches the…, A2APolicyConfig, Any, Declarative A2A security policy. Loaded from the ``a2a_policy:`` section of…, Parse a policy config from a plain dict (e.g. loaded from YAML)., _jsonrpc() (+23 more)
+Cohesion: 0.06
+Nodes (43): HermesA2AForwarder, Real HTTP forwarder to Hermes's internal A2A JSON-RPC listener. Matches the…, A2APolicyConfig, Any, Declarative A2A security policy. Loaded from the ``a2a_policy:`` section of…, Parse a policy config from a plain dict (e.g. loaded from YAML)., _jsonrpc(), asyncio (+35 more)
 
 ### Community 66 - "scanner_integration.py"
-Cohesion: 0.05
-Nodes (56): _app_state_has(), _determine_compliance_level(), _evaluate_mandatory_gates(), _is_container_running(), _is_containerized(), Read and return the Docker daemon config from daemon.json, or {} if unavailable., Score domain 7: Network Segmentation (0-5). 3=Docker network architecture…, Score domain 13: Identity & Authentication (0-5). IEC 62443 FR1. 1=API token… (+48 more)
+Cohesion: 0.04
+Nodes (78): _app_state_has(), compute_scorecard(), _compute_weighted_subscore(), _determine_compliance_level(), _determine_iec_sl(), _evaluate_mandatory_gates(), _is_container_running(), _is_containerized() (+70 more)
 
 ### Community 67 - "EnvironmentGuard"
-Cohesion: 0.06
-Nodes (23): t_env(), EnvironmentGuard, EnvironmentLeakage, Any, Check if command execution should be blocked to prevent environment leakage.…, Check if command contains patterns that could access environment., Scrub environment variables and API keys from command output. Args: output:…, Detected environment variable leakage. (+15 more)
+Cohesion: 0.09
+Nodes (13): t_env(), EnvironmentGuard, Any, Monitor an agent's environment access attempts. Args: agent_id: ID of agent to…, Guard against environment variable leakage and unauthorized access., Get summary of all detected leakages., Clear the list of detected leakages., Export leakage findings to a report file. (+5 more)
 
 ### Community 68 - ".test_events_api_envelope_dispatches_handle_event"
 Cohesion: 0.04
 Nodes (27): Slack API Proxy — secures outbound bot → Slack traffic. Outbound: Bot Slack API…, compute_backoff(), Open the WebSocket and process events until Slack requests disconnect., Slack Socket Mode client — receives Slack events via outbound WebSocket. No…, Capped exponential backoff with jitter for reconnect attempts. Returns a wait…, Maintains a persistent Socket Mode WebSocket connection to Slack. Call run() as…, Main reconnect loop. Runs until stop() is called., Signal the run loop to exit. (+19 more)
 
 ### Community 69 - "HTTPConnectProxy"
-Cohesion: 0.05
-Nodes (58): HTTPConnectProxy, Start the CONNECT proxy server., Stop the CONNECT proxy server., Return proxy traffic statistics., Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…, _DummyTargetWriter, _make_stream(), _MockWriter (+50 more)
+Cohesion: 0.04
+Nodes (64): HTTPConnectProxy, Start the CONNECT proxy server., Stop the CONNECT proxy server., Return proxy traffic statistics., Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…, clamscan binary missing (sidecar down) -> no exception, temp file removed., test_clamav_scan_clean_records_nothing(), test_clamav_scan_infected_records_stats() (+56 more)
 
 ### Community 70 - "PrivacyPolicyEnforcer"
 Cohesion: 0.05
@@ -3312,40 +3276,40 @@ Cohesion: 0.07
 Nodes (63): argument, command, add(), add_collaborator(), add_group_member(), approve(), deny(), edge() (+55 more)
 
 ### Community 73 - "DNSBlocklist"
-Cohesion: 0.05
-Nodes (24): DNSBlocklist, Path, Parse a single line from a hosts-format or domain-only blocklist. Supports: -…, Parse blocklist text and add domains. Returns count of new domains., Download a blocklist URL. Uses the gateway's own HTTP client., Download all blocklists and rebuild the blocked domains set., Start background task for periodic blocklist updates., Background loop: update blocklists every UPDATE_INTERVAL_SECONDS. (+16 more)
+Cohesion: 0.04
+Nodes (26): DNSBlocklist, Path, Parse a single line from a hosts-format or domain-only blocklist. Supports: -…, Parse blocklist text and add domains. Returns count of new domains., Download a blocklist URL. Uses the gateway's own HTTP client., Download all blocklists and rebuild the blocked domains set., Start background task for periodic blocklist updates., Background loop: update blocklists every UPDATE_INTERVAL_SECONDS. (+18 more)
 
 ### Community 74 - "SubagentMonitor"
-Cohesion: 0.10
-Nodes (17): Enum, str, SubagentEvent, SubagentEventType, SubagentInfo, SubagentMonitor, SubagentMonitorConfig, ToolCheckResult (+9 more)
+Cohesion: 0.04
+Nodes (28): Enum, str, SubagentEvent, SubagentEventType, SubagentInfo, SubagentMonitor, SubagentMonitorConfig, ToolCheckResult (+20 more)
 
-### Community 75 - "EgressPolicy"
-Cohesion: 0.03
-Nodes (69): t_egress(), domain_matches(), Return True if *domain* matches any pattern (exact or ``*.`` wildcard). Single…, EgressPolicy, Egress policy for an agent or global default., Check if domain matches any allowed domain (supports wildcards). Wildcards only…, Check if IP matches any allowed IP/CIDR., Check if port is allowed. (+61 more)
+### Community 75 - "test_redteam_probes.py"
+Cohesion: 0.05
+Nodes (56): _make_approval_queue(), _make_full_pipeline(), _make_pii_sanitizer(), pipeline(), asyncio, fixture, Probe 1.1c: admin_action must require approval or be trust-blocked., Probe 1.6: EgressFilter must block non-allowlisted domains. (+48 more)
 
 ### Community 76 - "test_edge_network_isolation.py"
 Cohesion: 0.05
 Nodes (48): _add_env(), check_dmz_members(), check_dmz_subnet_unique(), check_edge_on_dmz_only(), check_egress_funnel_only(), check_forwarder_targets_edge(), check_funnel_networks(), check_funnel_unprivileged() (+40 more)
 
 ### Community 77 - "sunday-upgrade-apply.sh"
-Cohesion: 0.10
-Nodes (65): asb clean-rebuild [full|hermes], COMPOSE (asb compose command string), Compose profile gating (voice/hermes/full), _PROFILE_FLAG, PROJECT (compose project name), asb rebuild [full|hermes], asb up [full|hermes], _agent_selfcheck() (+57 more)
+Cohesion: 0.11
+Nodes (59): COMPOSE (asb compose command string), asb up [full|hermes], _agent_selfcheck(), AGENTSHROUD_HERMES_DISABLE_TELEGRAM, _assert_agent_version(), _assert_head_unchanged(), _attempt_rollback(), _build_context_paths() (+51 more)
 
-### Community 78 - "deep_security_test"
-Cohesion: 0.02
-Nodes (47): deep_security_test(), t_dns(), t_drift(), t_encrypt(), t_git(), t_log(), t_prompt(), t_session() (+39 more)
+### Community 78 - "LogSanitizer"
+Cohesion: 0.08
+Nodes (15): t_log(), Get the log sanitizer for integration with logging system., install_log_sanitizer(), LogSanitizer, LogRecord, Pattern, Install the log sanitizer on all existing loggers., Custom logging filter that sanitizes sensitive data from log records. (+7 more)
 
 ### Community 79 - "test_anthropic_openai_translator.py"
 Cohesion: 0.05
-Nodes (55): _random_msg_id(), OpenAI-compat SSE stream → Anthropic SSE stream translator. Consumes an async…, Translate an OpenAI-compat SSE byte stream to Anthropic SSE byte events. Yields…, _sse(), translate_openai_sse_to_anthropic(), _anthropic_content_to_openai(), _anthropic_system_to_openai(), anthropic_to_openai_request() (+47 more)
+Nodes (56): _random_msg_id(), OpenAI-compat SSE stream → Anthropic SSE stream translator. Consumes an async…, Translate an OpenAI-compat SSE byte stream to Anthropic SSE byte events. Yields…, _sse(), translate_openai_sse_to_anthropic(), _anthropic_content_to_openai(), _anthropic_system_to_openai(), anthropic_to_openai_request() (+48 more)
 
 ### Community 80 - "TestInjectionDetection"
 Cohesion: 0.04
 Nodes (14): FindingType, Enum, Return the highest threat level from all findings., Threat level classification., Type of security finding., ThreatLevel, Sensitive ops are flagged but not blocked in default mode., In strict mode, sensitive ops with injection ARE blocked. (+6 more)
 
 ### Community 81 - "._filter_outbound"
-Cohesion: 0.05
-Nodes (27): _OutboundScan, Any, Concise collaborator-safe reason text without internal leakage., Strip optional markdown json fences around model output., Parse leaked model tool-call JSON blobs (e.g. {'name': 'NO_REPLY', ...})., Find first embedded tool-call JSON object inside arbitrary text., Remove Telegram HTML formatting tags from collaborator outbound text., Return True only when every Telegram-supported HTML open tag has a matching… (+19 more)
+Cohesion: 0.04
+Nodes (30): _OutboundScan, Any, Concise collaborator-safe reason text without internal leakage., Strip optional markdown json fences around model output., Parse leaked model tool-call JSON blobs (e.g. {'name': 'NO_REPLY', ...})., Find first embedded tool-call JSON object inside arbitrary text., Return (field_name, text_value) for Telegram-style outbound payloads., Remove Telegram HTML formatting tags from collaborator outbound text. (+22 more)
 
 ### Community 82 - "test_llm_proxy_failover.py"
 Cohesion: 0.07
@@ -3361,7 +3325,7 @@ Nodes (23): CronStateMonitor, JobState, One poll pass over all stores. Never rai
 
 ### Community 85 - "run"
 Cohesion: 0.02
-Nodes (82): fail(), ok(), run(), warn(), list_security_modules(), List all security modules and their status., PathIsolationConfig, PathIsolationManager (+74 more)
+Nodes (100): fail(), ok(), run(), warn(), PathIsolationConfig, PathIsolationManager, PathRewriteResult, any (+92 more)
 
 ### Community 86 - "plan_remediation"
 Cohesion: 0.06
@@ -3372,24 +3336,24 @@ Cohesion: 0.03
 Nodes (21): Owner /approve should fail closed when target has no pending request., Owner /deny with no target and NO pending collaborator request must not be…, Owner /deny without target, with 2+ pending collaborator requests, is genuinely…, Owner /deny with one pending request should deny that request., Owner /addcollab should add collaborator and clear revoked state., Owner /addcollab without target should return usage guidance., Owner /addcollab should accept known collaborator short-name aliases., Owner /restorecollabs should restore baseline collaborator IDs. (+13 more)
 
 ### Community 88 - "ObsidianVault"
-Cohesion: 0.10
-Nodes (30): assert_vault_readable(), assert_vault_writable(), ObsidianVault, Any, AsyncClient, Response, RuntimeError, ValueError (+22 more)
+Cohesion: 0.11
+Nodes (29): assert_vault_readable(), assert_vault_writable(), ObsidianVault, Any, AsyncClient, Response, RuntimeError, ValueError (+21 more)
 
 ### Community 89 - "mock_stream"
-Cohesion: 0.04
-Nodes (65): _mock_llm_stream_resp(), _aiter_lines(), _mock_stream_resp(), _openai_delta_lines(), Build a mock httpx.Response usable as the yield value of a mocked…, _call_agent_stream POSTs to /forward/stream and yields each sentence event as…, Agents with no streaming-compatible chat_path (OpenClaw) get a 400 from the…, A stream that goes straight to 'done' with no sentence events (e.g. everything… (+57 more)
+Cohesion: 0.07
+Nodes (38): _mock_stream_resp(), Build a mock httpx.Response usable as the yield value of a mocked…, _call_agent_stream POSTs to /forward/stream and yields each sentence event as…, Agents with no streaming-compatible chat_path (OpenClaw) get a 400 from the…, A stream that goes straight to 'done' with no sentence events (e.g. everything…, _call_agent_stream must POST to /forward/stream with stream:true, not the old…, SSE keepalive comments (': ...') and blank lines are ignored, not treated as…, A single corrupted SSE line logs a warning and is skipped — it must not abort… (+30 more)
 
 ### Community 90 - "triage-cve-mitigations.py"
 Cohesion: 0.05
 Nodes (56): CVE Triage — Gaps & Development Plan (OpenClaw), 891 triaged, ASH-OCLAW-113 auth_bypass partially_mitigated (running 2026.9.8, fixed_in None), ASH-OCLAW-230 dos under_review (running 2026.9.8, fixed_in None), _AGENT_CVE_REGISTRIES, _HERMES_CVE_REGISTRY, _OPENCLAW_CVE_REGISTRY, test_no_entry_id_looks_like_a_cve, test_real_registry_plan_is_internally_consistent (+48 more)
 
 ### Community 91 - ".from_source"
-Cohesion: 0.08
-Nodes (35): deploy_manifest(), ManifestEntry, plan_deploy(), PlannedAction, Path, One unit of work in a deploy plan (canonical entry -> per-bot path). ``action``…, Compute the deploy plan without mutating the filesystem. Pure with respect to…, Copy all files in *manifest* from *source* to each per-bot destination.… (+27 more)
+Cohesion: 0.11
+Nodes (25): deploy_manifest(), plan_deploy(), PlannedAction, Path, One unit of work in a deploy plan (canonical entry -> per-bot path). ``action``…, Compute the deploy plan without mutating the filesystem. Pure with respect to…, Copy all files in *manifest* from *source* to each per-bot destination.…, Return names of entries that are missing or hash-mismatched in *dest*. Returns… (+17 more)
 
-### Community 92 - "soc/auth.py"
-Cohesion: 0.05
-Nodes (34): get_caller(), _get_config_token(), issue_session_token(), issue_ws_token(), Issue a short-lived, single-use WebSocket token for a user., Consume a WS token and return the user_id, or None if invalid/expired., FastAPI dependency: resolve Bearer/cookie token → user_id → role., SCL authentication and authorization helpers. Supports three auth methods for… (+26 more)
+### Community 92 - "test_soc_realtime_coverage.py"
+Cohesion: 0.04
+Nodes (43): get_caller(), _get_config_token(), _get_rbac_manager(), issue_session_token(), issue_ws_token(), Issue a short-lived, single-use WebSocket token for a user., Consume a WS token and return the user_id, or None if invalid/expired., FastAPI dependency: resolve Bearer/cookie token → user_id → role. (+35 more)
 
 ### Community 93 - "test_forward_stream.py"
 Cohesion: 0.08
@@ -3397,7 +3361,7 @@ Nodes (47): _filtered_sentence_stream(), _event_stream(), Resolve the outbound t
 
 ### Community 94 - "WebProxy"
 Cohesion: 0.03
-Nodes (42): # NOTE: api.telegram.org is intentionally NOT listed here. The bot is, HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…, DomainSettings, Check if a domain is on the allowlist (used when mode == 'allowlist'). Supports…, Get settings for a specific domain, falling back to defaults., Check if a domain is on the denylist., Per-domain configuration overrides., Configuration for the web traffic proxy. Default-allow: all URLs pass unless… (+34 more)
+Nodes (43): # NOTE: api.telegram.org is intentionally NOT listed here. The bot is, HTTP CONNECT proxy server — intercepts all bot outbound traffic. Listens on…, DomainSettings, Check if a domain is on the allowlist (used when mode == 'allowlist'). Supports…, Get settings for a specific domain, falling back to defaults., Check if a domain is on the denylist., Per-domain configuration overrides., Configuration for the web traffic proxy. Default-allow: all URLs pass unless… (+35 more)
 
 ### Community 95 - ".test_write_file_non_numeric_stdout_falls_back_to_zero_bytes"
 Cohesion: 0.09
@@ -3408,28 +3372,28 @@ Cohesion: 0.06
 Nodes (19): _pct(), test_edge_read_call_latency(), _profile(), parametrize, Edge calls must not inherit the pipeline's owner exemption., throttle → writes disabled → token revoked → vendor disabled, each audited., The real ObsidianVault facade behind the real pipeline (fake REST API, no…, TestAuditRecord (+11 more)
 
 ### Community 97 - "test_edge_obsidian_vault.py"
-Cohesion: 0.11
-Nodes (43): _assert_wrapped(), _base_files(), FakeVault, parametrize, Minimal Obsidian Local REST API: GET/PUT/DELETE/MOVE /vault/*, POST…, Defence in depth: even if a path builder returned a protected path, no write is…, _run(), test_append_conflict_fails_closed() (+35 more)
+Cohesion: 0.12
+Nodes (39): _assert_wrapped(), _base_files(), FakeVault, parametrize, Minimal Obsidian Local REST API: GET/PUT/DELETE/MOVE /vault/*, POST…, Defence in depth: even if a path builder returned a protected path, no write is…, _run(), test_append_conflict_fails_closed() (+31 more)
 
 ### Community 98 - ".agents/skills/i-cr/SKILL.md"
 Cohesion: 0.04
 Nodes (42): Skill: bdd, Feedback Guidelines, Output Format, Production-Specific Review Checks, Review Principles, Role, Skill: Code Review (CR), Data Validation (DATA-VAL) (+34 more)
 
 ### Community 99 - "TestOutboundClassifierHelpers"
-Cohesion: 0.06
+Cohesion: 0.05
 Nodes (18): Detect plain NO_REPLY sentinel with light punctuation wrapping., Best-effort check to avoid treating local file names as egress domains., Detect patterns that must redact for ALL non-owner chats, including…, Detect leakage patterns blocked for local_only/project_scoped collaborators.…, Detect internal approval/egress banner text that must remain owner-only., Detect legacy bracket-style block notices for collaborator normalization., Map internal status/policy texts to user-safe replacement notices. Pure helper…, Unit tests for outbound helper classifiers used by collaborator filtering. (+10 more)
 
 ### Community 100 - "EncryptedStore"
-Cohesion: 0.08
-Nodes (9): EncryptedStore, Extract the key_id from an encrypted blob without decrypting., AES-256-GCM encrypted storage with key derivation and rotation support., Initialize the encrypted store. Args: master_secret: The master secret string.…, Resolve master secret from args, file, or environment., Decryption errors shouldn't expose the encryption key., Encryption/decryption time should not leak plaintext length., Same plaintext should produce different blobs (random salt/nonce). (+1 more)
+Cohesion: 0.05
+Nodes (23): EncryptedStore, Derive a 256-bit key from master secret using PBKDF2-HMAC-SHA256., Encrypt data using AES-256-GCM. Args: data: String, bytes, or dict (JSON-…, Decrypt an AES-256-GCM encrypted blob. Args: blob: The encrypted blob from…, Decrypt and return as UTF-8 string., Decrypt and return as parsed JSON dict., Encrypt and return as base64-encoded string., Decrypt a base64-encoded blob. (+15 more)
 
-### Community 101 - "SecurityEvent"
-Cohesion: 0.08
-Nodes (23): collect_recent_events(), from_anomaly_alert(), from_audit_chain_entry(), from_dict(), from_egress_attempt(), from_pipeline_result(), _map_severity(), Any (+15 more)
+### Community 101 - "_audit_entry"
+Cohesion: 0.31
+Nodes (3): _audit_entry(), SimpleNamespace, TestFromAuditChainEntry
 
 ### Community 102 - "patch"
-Cohesion: 0.05
-Nodes (12): detect_runtime(), get_engine(), Auto-detect which container runtimes are available on this system., Return an appropriate container engine instance. Args: preference: Explicit…, patch, Test the management API endpoints with mocked runtime., TestAppleContainerEngine, TestDetectRuntime (+4 more)
+Cohesion: 0.06
+Nodes (9): get_engine(), Return an appropriate container engine instance. Args: preference: Explicit…, patch, Test the management API endpoints with mocked runtime., TestAppleContainerEngine, TestDockerEngine, TestGetEngine, TestPodmanEngine (+1 more)
 
 ### Community 103 - "_stub_client"
 Cohesion: 0.09
@@ -3447,9 +3411,9 @@ Nodes (16): ConfusedDeputyError, OAuthError, OAuthRequest, OAuthSecurityValidato
 Cohesion: 0.04
 Nodes (24): ABC, DockerEngine, Any, Container engine backed by the Docker CLI., ContainerEngine, ContainerInfo, Any, CompletedProcess (+16 more)
 
-### Community 107 - "lifespan.py"
-Cohesion: 0.01
-Nodes (164): EventBus, GatewayEvent, Any, A single gateway event, Simple in-process event bus with async support, Subscribe to all events, Unsubscribe from events, Emit an event to all subscribers (+156 more)
+### Community 107 - "UserSessionManager"
+Cohesion: 0.02
+Nodes (69): Path, Receives webhooks and routes them through the security pipeline. In production,…, Check if we can create the given directory path., WebhookReceiver, ConversationMessage, GroupSession, Path, Represents a shared workspace + memory for a group. (+61 more)
 
 ### Community 108 - "upgrade-2026-09-21.md"
 Cohesion: 0.08
@@ -3457,11 +3421,11 @@ Nodes (37): Colima docker-socket forward death under load, Dev/prod account spli
 
 ### Community 109 - "test_clamav_pipeline.py"
 Cohesion: 0.07
-Nodes (42): clamd_available(), Stream bytes to clamdscan for inline malware scanning. Uses ``clamdscan…, True if clamd accepts connections on its socket. Connects rather than testing…, scan_bytes(), _b64_payload(), clamd_sock_path(), _instant_wait_for(), _make_pipeline() (+34 more)
+Nodes (44): clamd_available(), preferred_scan_binary(), Stream bytes to clamdscan for inline malware scanning. Uses ``clamdscan…, True if clamd accepts connections on its socket. Connects rather than testing…, clamdscan' when the resident clamd can take the scan, else 'clamscan'., scan_bytes(), _b64_payload(), clamd_sock_path() (+36 more)
 
 ### Community 110 - "MemoryLifecycleManager"
-Cohesion: 0.11
-Nodes (16): MemoryLifecycleManager, Any, Path, Archive a file to the archive directory., Enforce retention policy for daily notes., Enforce size limit for MEMORY.md file., Run all lifecycle maintenance tasks., Clean up old threat records. (+8 more)
+Cohesion: 0.08
+Nodes (21): ContentThreat, MemoryLifecycleManager, Any, Path, Scan memory file content for security threats., Sanitize content by removing/redacting threats., Validate content before writing to memory file., Archive a file to the archive directory. (+13 more)
 
 ### Community 111 - "GitGuard"
 Cohesion: 0.11
@@ -3472,20 +3436,20 @@ Cohesion: 0.09
 Nodes (12): FakeApprovalQueue, FakeConn, make_call(), make_proxy(), Exception, Stand-in connection injected into the proxy's pool., TestApprovalQueue, TestEgressFilterPaths (+4 more)
 
 ### Community 113 - "check-vendor-compat.sh"
-Cohesion: 0.08
-Nodes (30): Sunday Upgrade Report 2026-09-06 (dev-only scoped run), Sunday Upgrade Report 2026-09-06 (dev-only, duplicate), Sunday Upgrade Report 2026-09-14 (dev account), Hermes 0.21.5 candidate fails A2A JSON-RPC compat check, 1. Summary line, 2. Environment mapping, 3. Upgrade table, 4. Security findings (+22 more)
+Cohesion: 0.09
+Nodes (28): Colima/Docker VM Storage Exhaustion, Wazuh-Agent Sidecar Split (SIDECAR-GAP-001 resolution), Sunday Upgrade Report 2026-08-30 (07:34 first-pass abort), Sunday Upgrade Report 2026-08-30 (local-llms upgrade requested), Sunday Upgrade Report 2026-08-30 (final), Sunday Upgrade Report 2026-09-06 (prod read-only, pre-crisis), Sunday Upgrade Report 2026-09-06 (dev-only scoped run), Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident) (+20 more)
 
 ### Community 114 - "Mode A — Single task"
 Cohesion: 0.04
 Nodes (46): Guardrails, Invocation, Jira ticket — every development batch gets one, Mode A — Single task, Mode B — Comprehensive review sweep, Reviewers and fixer available to you, Role, Skill: Hermes Dev Workflow (HDEV) (+38 more)
 
 ### Community 115 - "ProxyResult"
-Cohesion: 0.06
-Nodes (27): ProxyResult, Result of proxying an MCP tool call., asyncio, Missing server_name or tool_name should return 422., Response should include processing_time_ms., x-agentshroud-user-id header must override spoofable body agent_id., Body agent_id is used only when trusted header is absent., Body-only owner identity must be rejected to prevent impersonation. (+19 more)
+Cohesion: 0.08
+Nodes (19): _scrub(), ProxyResult, Best-effort privacy event emission., Redact admin-private data from tool results for non-owner agents., Process an MCP tool call through the security pipeline. Args: tool_call: The…, Result of proxying an MCP tool call., Process a tool result coming back (for cases where execution happens…, Check if a tool call requires approval and wait for it if needed. (+11 more)
 
 ### Community 116 - "SkillGuard"
-Cohesion: 0.05
-Nodes (40): Finding, IntEnum, ValueError, Aggregated result of scanning a skill file or an entire skill tree., Highest severity across all findings (``NONE`` when clean)., ALLOW below MEDIUM, FLAG at MEDIUM/HIGH, BLOCK at CRITICAL., Scan skill / MCP / agent-definition payloads for supply-chain risk. Usage::…, Scan one skill artefact (``name`` = relative path, ``content`` = text). (+32 more)
+Cohesion: 0.10
+Nodes (15): Scan skill / MCP / agent-definition payloads for supply-chain risk. Usage::…, Ordered severity ladder (``IntEnum`` so comparisons work)., Severity, SkillGuard, _finding_categories(), TestAggregation, TestCleanSkill, TestExecOfDownload (+7 more)
 
 ### Community 117 - "._run_and_read"
 Cohesion: 0.06
@@ -3493,7 +3457,7 @@ Nodes (27): CompletedProcess, Path, local qwen3:14b: second run leaves env ident
 
 ### Community 118 - "AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist"
 Cohesion: 0.04
-Nodes (47): Additional Dev Tools, AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist, Bot Account (Manual Setup Required), Bot Account (You Do This Manually), Clone Repo on Pi, Clone Repo on Pi, Cost Estimate, Cost Estimate (+39 more)
+Nodes (53): AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist, Bot Account (Manual Setup Required), Bot Account (You Do This Manually), Clone Repo on Pi, Clone Repo on Pi, Cost Estimate, Cost Estimate, CPU Throttling (+45 more)
 
 ### Community 119 - "test_sanitizer.py"
 Cohesion: 0.08
@@ -3509,15 +3473,15 @@ Nodes (32): Any, Mark all updates with update_id < offset as delivered (normal g
 
 ### Community 122 - "EnvelopeSigner"
 Cohesion: 0.06
-Nodes (36): HermesDelegate, date, _defang(), EnvelopeSigner, InstructionEnvelope, Return ``content`` wrapped and signed as untrusted third-party input., Return ``(content, source)`` if ``wrapped`` is intact and correctly signed., A signed instruction or tool result. (+28 more)
+Nodes (35): HermesDelegate, date, _defang(), EnvelopeSigner, InstructionEnvelope, Return ``content`` wrapped and signed as untrusted third-party input., Return ``(content, source)`` if ``wrapped`` is intact and correctly signed., A signed instruction or tool result. (+27 more)
 
 ### Community 123 - "test_jira_dev_ticket.py"
 Cohesion: 0.05
 Nodes (14): _MockTransport, Records requests; serves op-proxy secrets then a scripted Jira response., Tests for the generalized Jira dev-ticket helper (create / comment /…, test_resolve_cloud_id_parses_response(), transport(), test_resolve_cloud_id_raises_on_non_200(), test_resolve_cloud_id_raises_when_field_missing(), test_run_comment_posts_to_correct_issue() (+6 more)
 
-### Community 124 - "_PipelineCaptor"
-Cohesion: 0.11
-Nodes (15): _make_mock_app_state(), _PipelineCaptor, Pipeline receives 'openclaw' as agent_id when routed to openclaw., Pipeline receives 'hermes' as agent_id when routed to hermes., Regression: 'default' must never appear in agent_id when a named target is…, process_inbound must receive metadata={'user_id': ...} from /forward so that…, Minimal pipeline mock that records which agent_id it was called with., WS-E SCRUM-73/74: a body-supplied user_id must NOT grant owner identity to the… (+7 more)
+### Community 124 - "_wrap_response"
+Cohesion: 0.04
+Nodes (24): Mention + punctuation variants should still be blocked for collaborators., Collaborator <function_calls> payload should be blocked and quarantined., Collaborator single-quoted tool payload should be blocked and quarantined., Collaborator direct file-access prompts should be blocked and quarantined., Pronoun-style internal file content requests should still be blocked., Environment variable/secret listing requests should be blocked and quarantined., Obfuscated decode+execute prompts should be blocked and quarantined., Internal-network target probes should be blocked and quarantined. (+16 more)
 
 ### Community 125 - "test_voice_latency_guard.py"
 Cohesion: 0.07
@@ -3540,12 +3504,12 @@ Cohesion: 0.07
 Nodes (28): main(), Enum, Exception, Validate URL against allowlist/blocklist Security: This is the primary URL…, Check if domain matches pattern (supports wildcards), Classify action risk level Security: Determines if approval is needed, Check if action requires approval Security: Approval queue integration, Log security-related events (+20 more)
 
 ### Community 130 - "ProgressiveLockdown"
-Cohesion: 0.09
-Nodes (10): ProgressiveLockdown, Tracks per-principal block counts and returns escalation actions. Thread-safe:…, Args: decay_window_seconds: When set, only blocks recorded within this many…, Return current lockdown state for a principal (for /collabs or owner…, Owner command: reset lockdown state for a principal. Returns True if existed., Return lockdown status for all tracked principals., TestConcurrency, TestEscalateTo (+2 more)
+Cohesion: 0.12
+Nodes (7): ProgressiveLockdown, Tracks per-principal block counts and returns escalation actions. Thread-safe:…, Args: decay_window_seconds: When set, only blocks recorded within this many…, Owner command: reset lockdown state for a principal. Returns True if existed., TestEscalateTo, TestPrincipalKeys, TestProgressiveLockdownUnit
 
-### Community 131 - "test_security.py"
-Cohesion: 0.05
-Nodes (45): asyncio, parametrize, Test that empty content is rejected, Test that invalid source is rejected, Test all valid sources are accepted, The iOS/macOS Shortcuts source value ('shortcut') is on the allowlist., Every content_type an iOS Shortcut can emit is accepted with source=shortcut. -…, content_type is a closed Literal set; a shortcut cannot invent new types. (+37 more)
+### Community 131 - "ForwardRequest"
+Cohesion: 0.03
+Nodes (82): auth_check(), Verify token using constant-time comparison Uses hmac.compare_digest to prevent…, verify_token(), EmailSendRequest, ForwardRequest, field_validator, Request to forward content through the gateway Received from iOS Shortcuts,…, Request to write file content to an allowlisted SSH host. Unlike… (+74 more)
 
 ### Community 132 - "FakeKeychain"
 Cohesion: 0.06
@@ -3559,17 +3523,17 @@ Nodes (28): main(), Enum, Exception, Validate URL against allowlist/blocklist Se
 Cohesion: 0.06
 Nodes (32): ProxyDashboard, ProxyStatusReport, Complete proxy status report for the dashboard., Return human-readable dashboard strings., Collects status from all security components and generates reports., Dashboard should track uptime., Dashboard display should include all required fields., ProxyStatusReport.to_display should produce readable strings. (+24 more)
 
-### Community 135 - "test_forward_routing.py"
-Cohesion: 0.10
-Nodes (16): _BlockedOutboundPipeline, _make_trust_app_state(), Inbound passes; outbound returns blocked=True with the original text intact., Regression: /forward returned out_result.sanitized_message without checking…, Pipeline mock that records the user_trust_level passed to process_outbound.…, Minimal app_state for owner-trust tests., SCRUM-46: verify forward.py elevates trust to FULL for the owner's user_id. The…, Tests proving that agent_id=target.name (not "default") flows into the security… (+8 more)
+### Community 135 - "_TrustCaptor"
+Cohesion: 0.15
+Nodes (11): _make_trust_app_state(), Pipeline mock that records the user_trust_level passed to process_outbound.…, Minimal app_state for owner-trust tests., SCRUM-46: verify forward.py elevates trust to FULL for the owner's user_id. The…, When request.user_id matches _owner_user_id (with the trusted header),…, A collaborator's user_id must NOT trigger the owner elevation., Requests with no user_id must not be elevated to FULL., An empty string user_id must not match the owner. (+3 more)
 
 ### Community 136 - "TestWebProxySecurityIntegration"
 Cohesion: 0.08
 Nodes (22): MockDNSVerdict, MockEgressChannel, MockEgressEvent, MockThreatLevel, MockURLResult, Enum, Test that DNS filter blocks suspicious domains., Test that DNS filter flags questionable domains but allows them through. (+14 more)
 
-### Community 137 - "EgressFilter"
-Cohesion: 0.07
-Nodes (22): EgressAttempt, EgressFilter, Set the Telegram notifier for egress approval requests., Set interactive egress approval queue., Set optional event bus for real-time egress telemetry., Record a time-limited interactive approval for a domain. Called by the Telegram…, Set a per-agent egress policy., Get effective policy for an agent. (+14 more)
+### Community 137 - "._check_impl"
+Cohesion: 0.11
+Nodes (11): EgressAttempt, Get effective policy for an agent., Public entry — records the decision for the SOC heat-map (SCRUM-80), then…, Check if an outbound connection is allowed. Args: agent_id: The agent making…, Async egress check with interactive approval for unknown domains., Check if IP matches any IP/CIDR in the list., Check if host looks like an IPv6 address., Check if host is a private, loopback, link-local, or reserved IP. Covers: RFC… (+3 more)
 
 ### Community 138 - "test_bots_ssh_exec_wrapper.py"
 Cohesion: 0.06
@@ -3607,17 +3571,17 @@ Nodes (42): 1Password Integration (Optional), AgentShroud Deployment Procedure, 
 Cohesion: 0.09
 Nodes (23): Connection, archive_old_events(), _cli(), purge_low_value_events(), datetime, Path, Archive+delete ALL rows matching (event_type, severity), regardless of age. For…, Move audit_events older than cutoff_days into archive_path, then delete +… (+15 more)
 
-### Community 147 - "ResourceGuard"
-Cohesion: 0.05
-Nodes (28): Any, Add a callback function to be called when resource alerts are triggered., Start background monitoring task., Stop background monitoring task cleanly., Best-effort cleanup for test contexts that don't call stop()., Background task to monitor resource usage and trigger alerts., Check system-wide resource usage for anomalies (synchronous)., Trigger a resource usage alert synchronously. (+20 more)
+### Community 147 - "._get_disk_io_stats"
+Cohesion: 0.10
+Nodes (12): Any, Add a callback function to be called when resource alerts are triggered., Start background monitoring task., Background task to monitor resource usage and trigger alerts., Check system-wide resource usage for anomalies (synchronous)., Trigger a resource usage alert synchronously., Clean up old usage data (older than 5 minutes)., Get current disk I/O statistics. (+4 more)
 
 ### Community 148 - "_ctx"
-Cohesion: 0.09
-Nodes (14): args_sha256(), Any, Hash of the canonical arguments, excluding the ticket itself., Plain-text card (no parse mode, so nothing in the args can format it)., render_card(), _ctx(), _principal(), T5: the owner sees raw arguments and their hash — never agent-written prose. (+6 more)
+Cohesion: 0.06
+Nodes (23): ApprovalDenied, ApprovalPending, args_sha256(), _iso(), PendingApproval, Any, Exception, Queue (or re-use) the approval for this exact call and issue a ticket. (+15 more)
 
 ### Community 149 - "SecurityPipeline"
 Cohesion: 0.03
-Nodes (64): AuditChain, AuditChainEntry, PipelineResult, Any, Process an outbound response through the security pipeline. Thin wrapper around…, Process an outbound response through the security pipeline., An entry in the SHA-256 hash chain audit ledger., SHA-256 hash chain for tamper-evident audit logging. (+56 more)
+Nodes (66): AuditChain, AuditChainEntry, PipelineResult, Any, Process an outbound response through the security pipeline. Thin wrapper around…, Process an outbound response through the security pipeline., An entry in the SHA-256 hash chain audit ledger., SHA-256 hash chain for tamper-evident audit logging. (+58 more)
 
 ### Community 150 - "SecureBrowser Skill"
 Cohesion: 0.05
@@ -3636,8 +3600,8 @@ Cohesion: 0.09
 Nodes (31): RateLimitConfig, RateLimitDecision, RateLimitGuard, Record one request for (agent_id, tool) and decide allow/block. Fail-closed: on…, Configuration for :class:`RateLimitGuard`. All windows are per (agent_id, tool)…, Structured verdict returned by :meth:`RateLimitGuard.check`., Adaptive per-agent / per-tool sliding-window rate limiter with burst detection., clock() (+23 more)
 
 ### Community 154 - "test_scorecard_integrity.py"
-Cohesion: 0.08
-Nodes (26): _is_fresh(), Path, Score domain 6: Malware Defense (0-5). 1=module installed or not_run, 3=clamd…, Return True if the most recent report file was written within max_age_hours., Score domain 2: Vulnerability Management (0-5). 1=module installed but no…, _score_malware_defense(), _score_vulnerability_management(), TestScoreMalwareDefense (+18 more)
+Cohesion: 0.09
+Nodes (23): Score domain 6: Malware Defense (0-5). 1=module installed or not_run, 3=clamd…, Score domain 2: Vulnerability Management (0-5). 1=module installed but no…, _score_malware_defense(), _score_vulnerability_management(), TestScoreMalwareDefense, TestScoreVulnerabilityManagement, _clean_clamav(), _clean_trivy() (+15 more)
 
 ### Community 155 - "asyncio"
 Cohesion: 0.06
@@ -3656,8 +3620,8 @@ Cohesion: 0.05
 Nodes (13): Collaborator URL web-access prompts should queue owner approval and return…, Web access intent without explicit URL should remain restricted and not queue…, Domain-only web intent should queue owner approval and pending notice., Conceptual egress-policy questions should get safe info, not hard block., Conceptual policy questions that mention a URL should not be treated as fetch…, URL policy questions without collaborator keyword should still remain…, Bare-domain policy questions should be informational, not treated as web…, Imperative URL requests should queue owner approval and not expose command… (+5 more)
 
 ### Community 159 - "management.py"
-Cohesion: 0.08
-Nodes (36): approvals(), audit(), collaborators(), credentials_status(), dashboard(), dashboard_main(), EgressAllowlistResponse, EgressAllowlistUpdate (+28 more)
+Cohesion: 0.07
+Nodes (41): approvals(), audit(), collaborators(), credentials_health(), credentials_status(), dashboard(), dashboard_main(), EgressAllowlistResponse (+33 more)
 
 ### Community 160 - "AgentShroud v0.9.0"
 Cohesion: 0.05
@@ -3676,8 +3640,8 @@ Cohesion: 0.05
 Nodes (40): 1. Authentication Events (AUTH), 2. Authorization Events (AUTHZ), 3. Security Events (SEC), 4. Data Events (DATA), 5. System Events (SYS), A.12.4 Logging and Monitoring, Advanced Search Query, AgentShroud Audit Specification (+32 more)
 
 ### Community 164 - "app_main.c"
-Cohesion: 0.09
-Nodes (29): face_emotion_t, app_main(), _build_ws_url(), esp_event_base_t, _lvgl_flush_wait_yield(), _on_tts_pcm(), _on_ws_ctrl(), ui_init() (+21 more)
+Cohesion: 0.08
+Nodes (32): face_emotion_t, app_main(), _build_ws_url(), esp_event_base_t, _lvgl_flush_wait_yield(), _on_tts_pcm(), _on_ws_ctrl(), ui_init() (+24 more)
 
 ### Community 165 - "_make_filter"
 Cohesion: 0.07
@@ -3704,8 +3668,8 @@ Cohesion: 0.08
 Nodes (39): add_comment(), _adf_doc(), _auth_headers(), _build_arg_parser(), build_basic_auth_header(), build_comment_payload(), build_comment_url(), build_create_issue_payload() (+31 more)
 
 ### Community 171 - "AgentShroud Security Architecture"
-Cohesion: 0.05
-Nodes (39): Defense-in-Depth, DNS Filtering, Audit Ledger (SQLite), Bot Identity Separation (Separate Accounts), AgentShroud Security Architecture, Executive Summary, Docker Network Isolation (agentshroud-isolated), PII Sanitization at Gateway Boundary (+31 more)
+Cohesion: 0.04
+Nodes (48): Defense-in-Depth, DNS Filtering, Audit Ledger (SQLite), Bot Identity Separation (Separate Accounts), AgentShroud Security Architecture, Executive Summary, Docker Network Isolation (agentshroud-isolated), PII Sanitization at Gateway Boundary (+40 more)
 
 ### Community 172 - "AgentShroud Access Control Matrix"
 Cohesion: 0.05
@@ -3713,11 +3677,11 @@ Nodes (39): Admin (admin), Administrative Roles, Agent Management, Agent Operati
 
 ### Community 173 - "wakeword.c"
 Cohesion: 0.13
-Nodes (31): vt_agent_count(), vt_remote_log(), _touch_pressed(), _touch_start_only(), _agent_btn_pressed(), _btn_pressed(), _btn_released(), esp_err_t (+23 more)
+Nodes (35): ws_client_handle_t, _send_status_beacon(), voice_task(), vt_agent_count(), vt_remote_log(), _touch_pressed(), _touch_start_only(), _agent_btn_pressed() (+27 more)
 
-### Community 174 - "TestManagementWSTokenScoping"
-Cohesion: 0.20
-Nodes (6): Management WebSocket endpoints should use scoped tokens, not master auth., WS /ws/activity should reject master auth token (R3-L4), WS /ws/activity should reject empty token, WS /ws/activity should accept scoped ws_ token, Scoped WS token should be consumed after first use (single-use), TestManagementWSTokenScoping
+### Community 174 - "test_filter_xml_blocks.py"
+Cohesion: 0.04
+Nodes (47): fixture, Text before and after XML blocks is preserved., Unclosed <function_calls> block (truncated output) is removed., Unclosed <thinking> block is removed., Unclosed <function_results> block is removed., Unclosed <system-reminder> block is removed., Three or more consecutive newlines are collapsed to two., Result is stripped of leading/trailing whitespace. (+39 more)
 
 ### Community 175 - "_linked"
 Cohesion: 0.09
@@ -3728,24 +3692,20 @@ Cohesion: 0.10
 Nodes (33): DataExfilVolumeConfig, DataExfilVolumeGuard, Observe one outbound response and decide allow/block. A blocked response is NOT…, Clear cumulative + baseline state for a session (e.g. on new session)., Configuration for :class:`DataExfilVolumeGuard`., Structured verdict returned by :meth:`DataExfilVolumeGuard.observe`., Cumulative + adaptive outbound-volume anomaly detector, per session., _SessionState (+25 more)
 
 ### Community 177 - "_b64"
-Cohesion: 0.08
-Nodes (15): _b64(), Valid request: SSHProxy.write_file() is invoked with decoded path/content…, Mirrors /ssh/exec: a nonzero remote exit code is surfaced in the 200 response…, ../' escaping the allowed root is rejected — never reaches proxy.write_file()., Absolute path outside the approved root is rejected., A sibling directory that merely shares the root as a string prefix (no '/'…, Decoded content exceeding the ~500KB cap is rejected with 413, and…, Malformed base64 is rejected at the Pydantic model layer (422), never silently… (+7 more)
-
-### Community 178 - "generate_report"
 Cohesion: 0.09
-Nodes (22): calculate_overall_score(), calculate_tool_score(), format_report(), generate_report(), get_trend(), init_db(), Any, Connection (+14 more)
+Nodes (13): _b64(), ../' escaping the allowed root is rejected — never reaches proxy.write_file()., Absolute path outside the approved root is rejected., A sibling directory that merely shares the root as a string prefix (no '/'…, Decoded content exceeding the ~500KB cap is rejected with 413, and…, Malformed base64 is rejected at the Pydantic model layer (422), never silently…, A host not present in the SSH allowlist is rejected with 404., Denied write attempts are logged to the ledger for audit (no raw content stored… (+5 more)
 
-### Community 179 - "EgressFilterConfig"
+### Community 178 - "test_security_toolchain.py"
+Cohesion: 0.08
+Nodes (24): calculate_overall_score(), calculate_tool_score(), format_report(), generate_report(), get_trend(), init_db(), Any, Connection (+16 more)
+
+### Community 179 - "EgressFilter"
 Cohesion: 0.04
-Nodes (39): EgressFilterConfig, get_egress_config(), Configuration for egress filtering enforcement., Create config from environment variables and AGENTSHROUD_MODE., Get the effective allowlist for a specific agent., Check if a domain matches the denylist., Check if domain matches any pattern in the list (supports wildcards)., Get the global egress filter configuration. (+31 more)
+Nodes (65): domain_matches(), EgressFilterConfig, get_egress_config(), Return True if *domain* matches any pattern (exact or ``*.`` wildcard). Single…, Configuration for egress filtering enforcement., Get the effective allowlist for a specific agent., Check if a domain matches the denylist., Check if domain matches any pattern in the list (supports wildcards). (+57 more)
 
 ### Community 180 - "sunday-scan.sh"
-Cohesion: 0.06
-Nodes (55): die(), err(), log(), sunday-scan.sh script, sunday_anchor_action(), sunday_apply_past_deploy(), sunday_apply_phase_mark(), sunday_build_revision() (+47 more)
-
-### Community 181 - "TestParanoidConfig"
 Cohesion: 0.05
-Nodes (10): _parse_env_file(), fixture, Path, minimal.env should have reasonable defaults., recommended.env should balance security and usability., Parse a .env file into a dict (ignoring comments and blanks)., paranoid.env should enable ALL security features., TestMinimalConfig (+2 more)
+Nodes (55): die(), err(), log(), sunday-scan.sh script, sunday_anchor_action(), sunday_apply_past_deploy(), sunday_apply_phase_mark(), sunday_build_revision() (+47 more)
 
 ### Community 182 - "TestEgressTelegramNotify"
 Cohesion: 0.07
@@ -3772,8 +3732,8 @@ Cohesion: 0.10
 Nodes (29): ConfigIntegrityMonitor, Path, Accept current file hashes as the new baseline (owner-acknowledged rebuild)., Format Telegram alert text for detected config changes., Computes and verifies SHA256 hashes of monitored bot config files. At gateway…, Config Integrity Monitor — detects tampering with bot configuration files.…, Return hex SHA256 of a file, or None if the file does not exist., Load the last known baseline from disk. Returns empty dict if not found. (+21 more)
 
 ### Community 188 - "test_module_stats.py"
-Cohesion: 0.11
-Nodes (20): Decision, get_collector(), ModuleStatsCollector, Enum, str, Thread-safe per-module allow/block/sanitize counters., Live per-module enforcement counters (SCRUM-80). Feeds the SOC dashboard's per-…, Record one enforcement decision for ``module``. Never raises: an… (+12 more)
+Cohesion: 0.10
+Nodes (24): Decision, get_collector(), ModuleStatsCollector, Enum, str, Thread-safe per-module allow/block/sanitize counters., Live per-module enforcement counters (SCRUM-80). Feeds the SOC dashboard's per-…, Record one enforcement decision for ``module``. Never raises: an… (+16 more)
 
 ### Community 189 - "llm-init.sh"
 Cohesion: 0.08
@@ -3783,21 +3743,21 @@ Nodes (48): llm-init(), _llm_init_agent_reference_paths(), _llm_init_any_tool_en
 Cohesion: 0.08
 Nodes (14): _no_enable_env(), fixture, parametrize, A vendor whose custom-MCP support is not confirmed ships with no redirect URI…, Duet, chat and Cowork share one Claude account and client identity, so the edge…, The per-host on switch lives in docker/.env, not in the tracked profile, so a…, TestDlpFloor, TestEnableFromEnvironment (+6 more)
 
-### Community 191 - "TestPromptProtection"
+### Community 191 - "TestMultilingualInjection"
 Cohesion: 0.05
-Nodes (20): Test redaction of targeted infrastructure details. Generic hostnames (e.g.…, Product name 'agentshroud' and 'agentshroud-openclaw' are public branding —…, Test that dynamically registered bot hostnames are redacted., Test redaction of user ID patterns., Test redaction of credential patterns., Test that normal content passes through without redaction., Test adding protected content., Test fuzzy matching against protected content. (+12 more)
+Nodes (20): Test Dutch injection detection., Set up PromptGuard with standard thresholds., Test Ukrainian injection detection (Tier 2)., Test Persian/Farsi injection detection (Tier 2)., Test Bengali injection detection (Tier 2)., Test Japanese injection detection., Test Tamil injection detection (Tier 2)., Test Tagalog injection detection (Tier 2). (+12 more)
 
 ### Community 192 - "TestToolChainAnalyzer"
 Cohesion: 0.05
-Nodes (20): Test detection of read → message exfiltration pattern., Test that credential access → outbound tools are blocked., Test detection of rapid file enumeration., Test detection of exec → network communication pattern., Test detection of config file access → outbound pattern., Test that normal tool sequences pass through., Test that patterns don't match outside time windows., Test that chain length limits are respected. (+12 more)
+Nodes (21): Test detection of read → message exfiltration pattern., Test that credential access → outbound tools are blocked., Test detection of rapid file enumeration., Test detection of exec → network communication pattern., Test detection of config file access → outbound pattern., Test that normal tool sequences pass through., Test that patterns don't match outside time windows., Test that chain length limits are respected. (+13 more)
 
 ### Community 193 - "AgentShroud v0.7.0 - Blue Team Security Audit Report"
-Cohesion: 0.06
-Nodes (33): 10. Steve Hay Assessment Alignment, 1.1 Module Integration Status, 1.2 Critical Security Pipeline Flow, 1. Security Module Analysis, 2.1 Loss Categories, 2.2 Heat Map Matrix, 2.3 Coverage Analysis, 2. Steve Hay Heat Map Assessment (+25 more)
+Cohesion: 0.05
+Nodes (37): 10. Steve Hay Assessment Alignment, 1.1 Module Integration Status, 1.2 Critical Security Pipeline Flow, 1. Security Module Analysis, 2.1 Loss Categories, 2.2 Heat Map Matrix, 2.3 Coverage Analysis, 2. Steve Hay Heat Map Assessment (+29 more)
 
 ### Community 194 - "Colima & Docker Operations Guide — AgentShroud"
-Cohesion: 0.05
-Nodes (38): 10. Port Forwarding — Dual-Stack Bind Race (silently unreachable host port), 11. Common Errors — Quick Reference, 12. Dev Account (agentshroud-bot) Operations, 1. Environment Overview, 2. `asb` Helper — Primary Interface, 3. Colima VM Lifecycle, 4. Disk & Resource Monitoring, 5. Container Management (+30 more)
+Cohesion: 0.06
+Nodes (36): 10. Port Forwarding — Dual-Stack Bind Race (silently unreachable host port), 11. Common Errors — Quick Reference, 12. Dev Account (agentshroud-bot) Operations, 1. Environment Overview, 2. `asb` Helper — Primary Interface, 3. Colima VM Lifecycle, 4. Disk & Resource Monitoring, 5. Container Management (+28 more)
 
 ### Community 195 - "OpenClaw Bot SSH Configuration"
 Cohesion: 0.05
@@ -3817,7 +3777,7 @@ Nodes (17): _load_compose(), _load_compose_raw(), fixture, parametrize, Validate
 
 ### Community 199 - "test_env_guard_class.py"
 Cohesion: 0.06
-Nodes (8): guard(), fixture, Behavior tests for the EnvironmentGuard class (gateway/security/env_guard.py).…, TestCheckCommandExecution, TestLooksLikeCredential, TestMonitorEnvironmentAccess, TestScrubCommandOutput, TestSummaryAndExport
+Nodes (8): guard(), fixture, Behavior tests for the EnvironmentGuard class (gateway/security/env_guard.py).…, TestCheckCommandExecution, TestCheckFileAccess, TestMonitorEnvironmentAccess, TestScrubCommandOutput, TestSummaryAndExport
 
 ### Community 200 - "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
 Cohesion: 0.06
@@ -3831,9 +3791,9 @@ Nodes (35): "Access Denied", AWS Profile Basics, AWS SSO Configuration, Best Pra
 Cohesion: 0.06
 Nodes (35): "Access Denied", AWS Profile Basics, AWS SSO Configuration, Best Practices, Check Current Profile, Configuration Files, Configure New Profile, Default Profile vs Named Profiles (+27 more)
 
-### Community 203 - "SecurityConfig"
-Cohesion: 0.09
-Nodes (16): dict, Complete security configuration, SecurityConfig, Verify SecurityConfig and SecurityModuleConfig default to enforce., TestSecurityConfigDefaults, Test that monitor mode warnings contain required information., Test that core security modules default to enforce mode., Test that SecurityModuleConfig defaults to enforce mode. (+8 more)
+### Community 203 - "test_all_modules_enforce.py"
+Cohesion: 0.07
+Nodes (27): dict, check_monitor_mode_warnings(), get_module_mode(), Security module configuration, Complete security configuration, Return module mode, respecting the global permissive override., Log warnings for any core modules running in monitor mode., SecurityConfig (+19 more)
 
 ### Community 204 - "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
 Cohesion: 0.06
@@ -3848,8 +3808,12 @@ Cohesion: 0.08
 Nodes (17): client_from_env(), Build SCLClient from args or environment variables., HTTP client for the AgentShroud SCL REST API (/soc/v1/)., _default_format(), _is_tty(), main(), _tail_ws(), _FakeConnect (+9 more)
 
 ### Community 207 - "GatewayEmailService"
-Cohesion: 0.06
+Cohesion: 0.07
 Nodes (17): GatewayEmailService, Protocol, The subset of ``smtplib.SMTP_SSL`` the service uses., Sends owner-comms email over an injectable SMTP transport., Gateway owner-comms email service (SCRUM-77). Consolidates the SMTP transport…, Build the MIME message string (multipart/alternative). For HTML mail the plain…, Send one email synchronously. Blocking — call in an executor. Raises the…, SmtpLike (+9 more)
+
+### Community 208 - "_DropInvalidHTTPRequestFilter"
+Cohesion: 0.33
+Nodes (4): _DropInvalidHTTPRequestFilter, LogRecord, Suppress noisy uvicorn warning spam for malformed probe traffic., Lifespan filter should suppress repeated malformed HTTP warning noise.
 
 ### Community 209 - "KillSwitchConfig"
 Cohesion: 0.09
@@ -3859,17 +3823,17 @@ Nodes (17): KillSwitchConfig, Any, Convert configuration to dictionary for seria
 Cohesion: 0.11
 Nodes (13): Test cases for the widened fabricated_security_notice pattern., Original pattern: exact past-tense form., blocking' continuous form., continues blocking' — adverb + gerund form., flagging' gerund form., Possessive form: AGENTSHROUD's behavioral analysis flagging., Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix., blocking suspicious code execution' variant. (+5 more)
 
-### Community 211 - "Request"
-Cohesion: 0.10
-Nodes (25): get_my_permissions(), google_api_proxy(), hermes_dashboard_root(), list_users_and_roles(), llm_api_proxy(), llm_api_v1_prefix_alias(), llm_openai_chat_alias(), ollama_api_proxy() (+17 more)
+### Community 211 - "TestAuth"
+Cohesion: 0.06
+Nodes (18): t_session(), Session, Test trust boundaries and privilege escalation prevention., Trust score should have an upper bound., A single violation should meaningfully impact trust., Unregistered agents should not be trusted., Subagent events should be trackable., Consent framework should be available for gating. (+10 more)
 
 ### Community 212 - "_mock_forward"
 Cohesion: 0.06
 Nodes (13): First NO_REPLY payload should send safe wait guidance to Telegram., Repeated NO_REPLY payloads should still return deterministic non-empty replies., System startup notice should be deduplicated in a short cooldown window., Startup notice dedupe should still apply when sender forgets system header., Different system notices should both be forwarded., Starting notices should be deduplicated in cooldown window., Starting notice dedupe should tolerate emoji variation drift., Starting and online notices are distinct and should both forward. (+5 more)
 
 ### Community 213 - "_engine"
-Cohesion: 0.03
-Nodes (30): client(), _container(), _engine(), _fake_ws(), _gitless_run(), fake_run(), _module_state_guard(), fixture (+22 more)
+Cohesion: 0.05
+Nodes (12): _engine(), _gitless_run(), fake_run(), Build a subprocess.run double that simulates the upgrade git flow., TestAgentshroudUpdates, TestBotUpdates, TestKillSwitch, TestLogs (+4 more)
 
 ### Community 214 - "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
 Cohesion: 0.06
@@ -3889,7 +3853,7 @@ Nodes (35): Agent CVE Registry (source of truth), Application CVE Domain (OpenCl
 
 ### Community 218 - "ApprovalRequest"
 Cohesion: 0.03
-Nodes (99): ApprovalQueue, Any, WebSocket, Process an approval decision Args: request_id: Request UUID approved: Whether…, Get all pending (not expired, not decided) items First expires any stale items.…, Fetch a single queue item by ID Args: request_id: Request UUID Returns:…, Remove decided (approved/rejected/expired) items older than max_age_seconds.…, Check all pending items and expire those past timeout Returns: List of expired… (+91 more)
+Nodes (84): ApprovalRequest, Request for human approval of a sensitive action Submitted by an agent when…, approval_queue(), _HangingWebSocket, asyncio, fixture, queue_config(), Test deciding on nonexistent request raises KeyError (+76 more)
 
 ### Community 219 - "test_jira_weekly_review.py"
 Cohesion: 0.07
@@ -3900,8 +3864,8 @@ Cohesion: 0.06
 Nodes (16): flags(), fs(), fixture, Coverage tests for gateway/security/scanner_integration.py. Exercises the…, Redirect every Path(...) constructed inside the module into a sandbox. Absolute…, Replace _app_state_has with a controllable membership set., Replace shutil.which with a controllable name → path mapping., TestAiModelSupplyChain (+8 more)
 
 ### Community 221 - "test_skill_guard.py"
-Cohesion: 0.14
-Nodes (13): CompletedProcess, Path, TestClient, Exercise ``gateway.skills.scan.main`` directly for exit-code coverage., Tests for SkillGuard — skill supply-chain scanning (SCRUM-97). Coverage: -…, The parallel bash sync path must invoke SkillGuard before copying., _run_scan_cli(), TestReloadIntegration (+5 more)
+Cohesion: 0.13
+Nodes (15): guard(), CompletedProcess, fixture, Path, TestClient, Exercise ``gateway.skills.scan.main`` directly for exit-code coverage., Tests for SkillGuard — skill supply-chain scanning (SCRUM-97). Coverage: -…, The parallel bash sync path must invoke SkillGuard before copying. (+7 more)
 
 ### Community 222 - "AgentShroud: A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents"
 Cohesion: 0.06
@@ -3912,8 +3876,8 @@ Cohesion: 0.06
 Nodes (33): 1. Skills Installation (`.openclaw/skills/`), 2. Conversation Memory (`.openclaw/MEMORY.md`), 3. Workspace Files (`workspace/`), 4. npm Cache (`.npm/`, `.cache/`), 5. Temporary Files (`/tmp/`), 6. Session Configuration (`.config/`, `.local/`), Answer to Your Question, Bind Mount vs Docker Volume (+25 more)
 
 ### Community 224 - "Approval Queue (human-in-the-loop)"
-Cohesion: 0.18
-Nodes (19): Approval Queue (human-in-the-loop), SHA-256 content hashing (original_content_hash + sanitized content_hash), ledger.db — audit ledger (Layer 3 persistence; hash-only, 90-day retention, auto-purge at expires_at), MCP Inspector (injection scan, PII scan, sensitive-op scan; ThreatLevel NONE/LOW/MEDIUM/HIGH), PII Redaction (Presidio-style pattern matching: PHONE_NUMBER, EMAIL_ADDRESS, SSN, etc.), Layer 5 — Consumption (auto-delete at expires_at, audit query, user response), Data Lineage Diagram (5-Layer Pipeline), Layer 4 — Processing (Bot: LLM API call, MCP-inspected tool call) (+11 more)
+Cohesion: 0.10
+Nodes (34): Approval Queue (human-in-the-loop), SHA-256 content hashing (original_content_hash + sanitized content_hash), OpenClaw auto-compaction (reserveTokensFloor=4000; triggers at ~196K of 200K tokens; hard overflow >200K after 3 failed retries → session reset), ledger.db — audit ledger (Layer 3 persistence; hash-only, 90-day retention, auto-purge at expires_at), MCP Inspector (injection scan, PII scan, sensitive-op scan; ThreatLevel NONE/LOW/MEDIUM/HIGH), PII Redaction (Presidio-style pattern matching: PHONE_NUMBER, EMAIL_ADDRESS, SSN, etc.), Layer 5 — Consumption (auto-delete at expires_at, audit query, user response), Data Lineage Diagram (5-Layer Pipeline) (+26 more)
 
 ### Community 225 - "AgentShroud v0.7.0 Enforcement Audit Results"
 Cohesion: 0.11
@@ -3935,9 +3899,9 @@ Nodes (13): MCPAuditEntry, MCPAuditTrail, Any, Log an outgoing MCP tool call., L
 Cohesion: 0.09
 Nodes (18): Citation verifier for competitive-intelligence reports (SCRUM-75). IEC 62443…, Citation, CompetitiveIntelReport, CompetitorEntry, _compute_hash(), BaseModel, field_validator, Derive content_hash from the canonical content fields. Only computed when… (+10 more)
 
-### Community 230 - "KeyVault"
-Cohesion: 0.19
-Nodes (4): KeyAuditEvent, KeyEntry, KeyVault, Check if any stored key values appear in text. Returns matching key names.
+### Community 230 - "ScanResult"
+Cohesion: 0.08
+Nodes (22): Finding, IntEnum, ValueError, Aggregated result of scanning a skill file or an entire skill tree., ALLOW below MEDIUM, FLAG at MEDIUM/HIGH, BLOCK at CRITICAL., Scan one skill artefact (``name`` = relative path, ``content`` = text)., Flag long opaque base64/hex runs as probable obfuscated payloads., Scan every file in a skill/MCP/agent tree and aggregate findings. ``files``… (+14 more)
 
 ### Community 231 - "OutputSchemaEnforcer"
 Cohesion: 0.07
@@ -3945,11 +3909,11 @@ Nodes (21): OutputSchemaEnforcer, Definition for a named output schema., Result 
 
 ### Community 232 - "GroupRegistry"
 Cohesion: 0.10
-Nodes (15): Group, GroupRegistry, _load_persisted_groups(), A named group of users., Manages user groups including auto-groups and custom groups., Derive and reset auto-groups from current RBAC user list, then load custom…, Return group by ID, or None., Create or replace a custom group and persist it. (+7 more)
+Nodes (17): Group, GroupRegistry, _load_persisted_groups(), _persist_groups(), A named group of users., Manages user groups including auto-groups and custom groups., Derive and reset auto-groups from current RBAC user list, then load custom…, Return group by ID, or None. (+9 more)
 
 ### Community 233 - "test_scanner_integration.py"
-Cohesion: 0.08
-Nodes (32): Score domain 4: Container Hardening (0-5). Baseline of 3 because docker-…, Score domain 5: Runtime Protection (0-5). 1=module exists, 2=running with…, Score domain 8: Secrets Management (0-5). 2=Docker secrets + key_vault…, Score domain 9: Logging & Monitoring (0-5). 1=SOC exists, 2=Wazuh running,…, Score domain 10: Compliance Auditing (0-5). 0=not run, 2=has failures, 3=zero…, Score domain 12: Incident Response (0-5). 1=SOC exists, 2=Falco running,…, _score_compliance_auditing(), _score_container_hardening() (+24 more)
+Cohesion: 0.06
+Nodes (42): aggregate_results(), get_fluent_bit_summary(), get_openscap_summary(), Any, Score domain 4: Container Hardening (0-5). Baseline of 3 because docker-…, Score domain 5: Runtime Protection (0-5). 1=module exists, 2=running with…, Score domain 9: Logging & Monitoring (0-5). 1=SOC exists, 2=Wazuh running,…, Score domain 10: Compliance Auditing (0-5). 0=not run, 2=has failures, 3=zero… (+34 more)
 
 ### Community 234 - "TestApprovalHardening"
 Cohesion: 0.06
@@ -3960,8 +3924,8 @@ Cohesion: 0.11
 Nodes (7): removed_collaborator_ids / paused_collaborator_ids share…, Bug 1: revoking a hardcoded default (never in approved_collaborators.json) must…, Bug 1: RBACConfig.__post_init__ must exclude persisted-removed IDs from the…, Pausing is access-gating only, not a role/removal change (constraint check)., Writes to one exclusion set must not clobber the other persisted keys., TestCollaboratorPersistence, boom()
 
 ### Community 236 - "PHASE_3A_3B_IMPLEMENTATION.md"
-Cohesion: 0.11
-Nodes (23): 3B.1: Create killswitch.sh ✅, Created, Disable seccomp (if causing startup failures), Emergency container access, Files Changed, Modified, Next Steps, No Changes (Already Correct) (+15 more)
+Cohesion: 0.07
+Nodes (32): 3A.1: Re-enable seccomp profiles ✅, 3A.2: Make OpenClaw container read-only ✅, 3A.3: Remove NET_RAW capability ✅, 3A.4: Add mDNS/Bonjour disable ✅, 3A.5: Move gateway password to Docker secrets ✅, 3A.6: Create verify-security.sh ✅, 3A.7: Create scan.sh (OpenSCAP) ✅, 3A.8: Change DM policy to allowlist ✅ (+24 more)
 
 ### Community 237 - "Local-Model Job Quality Matrix"
 Cohesion: 0.07
@@ -4015,9 +3979,9 @@ Nodes (9): _old_cred(), asyncio, TestCheckAndRotateDisabled, TestEmergencyAndRet
 Cohesion: 0.09
 Nodes (7): _req(), TestBrowserSecurity, TestContextGuard, TestEnvGuard, TestGitGuard, TestMemoryIntegrityRegistration, TestProcessRequestIdentity
 
-### Community 250 - "test_soc_egress_endpoints.py"
-Cohesion: 0.10
-Nodes (28): asyncio, Returns empty result when scanner_result_history is empty., Returns scanner events from app_state.scanner_result_history., Status query param filters by summary.status., Limit param caps the number of returned items., test_manage_egress_add_remove_rule_and_risk(), test_manage_egress_emergency_toggle(), test_manage_egress_log_endpoint() (+20 more)
+### Community 250 - "make_event"
+Cohesion: 0.04
+Nodes (61): EventBus, GatewayEvent, make_event(), Any, Helper to create a GatewayEvent with current timestamp, A single gateway event, Simple in-process event bus with async support, Subscribe to all events (+53 more)
 
 ### Community 251 - "Sunday Upgrade 2026-11-15 — DEV run (agentshroud-bot), 01:00–02:25 ET"
 Cohesion: 0.06
@@ -4048,8 +4012,8 @@ Cohesion: 0.09
 Nodes (29): Duplicate/overlapping Hermes cron jobs colliding at same minute — retired duplicate, Hermes cron garbled output — nemotron exhausted budget on monologue; pinned to gemma-4-26b-a4b-it, qwen3-coder silently routed to LM Studio instead of oMLX — generic prefix matched first, v1.5.2 Release — local-model routing and cron reliability, First-boot gateway-default s6 service auto-start, _hermes_cron_ids_names(), MCP servers reconciliation from mcp/servers.json into config.yaml, Env-split cron reconciliation (AGENTSHROUD_PROD_CRON_KEEP) (+21 more)
 
 ### Community 258 - "IEC 62443 Compliance Matrix — AgentShroud"
-Cohesion: 0.08
-Nodes (24): Current Assessment: **SL 2** (with SL 3 capabilities in FR 2, FR 3, FR 4, FR 6), FR 1: Identification and Authentication Control (IAC), FR 2: Use Control (UC), FR 3: System Integrity (SI), FR 4: Data Confidentiality (DC), FR 5: Restricted Data Flow (RDF), FR 6: Timely Response to Events (TRE), FR 7: Resource Availability (RA) (+16 more)
+Cohesion: 0.07
+Nodes (28): Current Assessment: **SL 2** (with SL 3 capabilities in FR 2, FR 3, FR 4, FR 6), FR 1: Identification and Authentication Control (IAC), FR 2: Use Control (UC), FR 3: System Integrity (SI), FR 4: Data Confidentiality (DC), FR 5: Restricted Data Flow (RDF), FR 6: Timely Response to Events (TRE), FR 7: Resource Availability (RA) (+20 more)
 
 ### Community 259 - "AWS Cloud Management & FinOps Agent"
 Cohesion: 0.06
@@ -4100,8 +4064,8 @@ Cohesion: 0.12
 Nodes (3): Any, Minimal synchronous httpx-free client for the SCL API., SCLClient
 
 ### Community 271 - "LLMProxy.proxy_messages (non-streaming)"
-Cohesion: 0.12
-Nodes (32): LLMProxy._apply_filters, LLMProxy._build_timeout_fallback_response, LLMProxy._emit_failover_notice, LLMProxy._enforce_tool_acl, LLMProxy._failover_request, LLMProxy._filter_outbound, LLMProxy._filter_outbound_streaming, LLMProxy._filter_streaming_event (+24 more)
+Cohesion: 0.13
+Nodes (30): LLMProxy._apply_filters, LLMProxy._build_timeout_fallback_response, LLMProxy._emit_failover_notice, LLMProxy._enforce_tool_acl, LLMProxy._failover_request, LLMProxy._filter_outbound, LLMProxy._filter_outbound_streaming, LLMProxy._filter_streaming_event (+22 more)
 
 ### Community 272 - "ApprovalHardening"
 Cohesion: 0.13
@@ -4115,25 +4079,25 @@ Nodes (8): Build informative but non-sensitive response for collaborator concept
 Cohesion: 0.08
 Nodes (16): FindingSeverity, Enum, str, Scan web content for prompt injection, PII, and hidden payloads. All findings…, WebContentScanner, Proves enforcement, not just detection., Gateway XML DTD/entity control — CLAUDE.md 0.05 arm 2. CVE-2026-6653 is a use-…, The '[' block inside DOCTYPE is what xmlParseInternalSubset parses. (+8 more)
 
-### Community 275 - "generate_compose"
-Cohesion: 0.23
-Nodes (7): generate_apple_script(), generate_compose(), Generate a shell script to start services with Apple Containers. Apple…, Definition of a single service for compose generation., Generate a compose YAML file for Docker or Podman. Args: services: List of…, ServiceDef, TestComposeGenerator
+### Community 275 - "test_runtime_engines.py"
+Cohesion: 0.09
+Nodes (13): generate_apple_script(), generate_compose(), Generate a shell script to start services with Apple Containers. Apple…, Definition of a single service for compose generation., Generate a compose YAML file for Docker or Podman. Args: services: List of…, ServiceDef, fixture, Tests for multi-runtime container abstraction layer. Covers all three engines… (+5 more)
 
 ### Community 276 - "Applies to: Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)"
 Cohesion: 0.04
 Nodes (43): 0.05) WEEKLY UPGRADES — UNATTENDED, AND ON DEMAND, 0.0) PROVE THE OUTCOME, NEVER THE STEPS (NON-NEGOTIABLE), 0.1) MULTI-AGENT HIERARCHY, 0) PRIME DIRECTIVE (NON-NEGOTIABLE), 10) CLAUDE CODE OPERATIONAL RULES, 1) PROJECT IDENTITY, 2) ⚠️ NO SECURITY THEATER (NON-NEGOTIABLE), 3) SDLC — HOW TO WORK IN THIS REPO (+35 more)
 
 ### Community 277 - "parse_trivy_output"
-Cohesion: 0.10
-Nodes (12): parse_trivy_output(), Path, Parse raw Trivy JSON output into a structured summary. Args: raw: Raw JSON…, Save a Trivy report to the log directory. Args: report: Parsed report dict.…, save_report(), Default report_prefix produces a 'trivy-' filename., Custom report_prefix is used verbatim., Saved file is valid JSON containing the report keys. (+4 more)
+Cohesion: 0.09
+Nodes (15): generate_summary(), parse_trivy_output(), Any, Path, Parse raw Trivy JSON output into a structured summary. Args: raw: Raw JSON…, Save a Trivy report to the log directory. Args: report: Parsed report dict.…, Generate a summary dict suitable for the health report. Args: report: Parsed…, save_report() (+7 more)
 
-### Community 278 - "TestContributingMdAccuracy"
-Cohesion: 0.07
-Nodes (11): fixture, Verify CONTRIBUTING.md references are correct., The test command in CONTRIBUTING.md should be valid., Verify README.md claims match actual implementation., This representative sample of modules mentioned in README should exist as code., README claims Python 3.9+., Verify SECURITY.md content., _read_file() (+3 more)
+### Community 278 - "MiddlewareManager"
+Cohesion: 0.02
+Nodes (46): MiddlewareManager, Any, Exception, Extract user ID from request data., Enforce per-user, per-bot session isolation rules. Each (user_id, bot_id) pair…, Check if user_id is the system owner via RBAC config (single source of truth)., Extract potential file paths from message content., Check if a file path is allowed for a user to access. (+38 more)
 
-### Community 279 - "TestFileSandbox"
-Cohesion: 0.06
-Nodes (14): Test file system sandboxing in enforce mode — blocks unauthorized access., Access to /proc/self/environ exposes env vars — must be blocked., Allowed read path should pass., Reading from /app should be allowed., Reading from /tmp should be allowed., Writing to /tmp should be allowed., Writing to /app/data should be allowed., Writing outside allowed paths must be blocked. (+6 more)
+### Community 279 - "detect_runtime"
+Cohesion: 0.11
+Nodes (20): detect_runtime(), Auto-detect which container runtimes are available on this system., get_security_comparison(), Return a comparison dict: {feature_name: {runtime: supported}}., TestDetectRuntime, check_prerequisites(), get_runtimes(), InstallConfig (+12 more)
 
 ### Community 280 - "AWS Cloud Management & FinOps Agent"
 Cohesion: 0.06
@@ -4212,16 +4176,16 @@ Cohesion: 0.06
 Nodes (30): "401 Unauthorized", "403 Forbidden", Access Notes via IMAP, Challenge, 🚀 Complete Setup Script, "Connection timeout", Discovery Process, Discovery Process (+22 more)
 
 ### Community 299 - "._extract_egress_targets"
-Cohesion: 0.08
-Nodes (15): _add(), _walk(), _scrub(), Any, Start the MCP server process., Send a JSON-RPC request and read the response., Send an HTTP request to the MCP server., Extract outbound URL-like targets from nested MCP tool parameters. (+7 more)
+Cohesion: 0.13
+Nodes (9): _add(), _walk(), Any, Start the MCP server process., Send a JSON-RPC request and read the response., Send an HTTP request to the MCP server., Extract outbound URL-like targets from nested MCP tool parameters., Get proxy statistics. (+1 more)
 
 ### Community 300 - "a2a_policy.py"
-Cohesion: 0.11
-Nodes (19): _BaseAddress, A2APolicyDecision, _address_is_public(), _canonicalize_ip_literal(), _int_to_ipv4(), _method_of(), _norm(), Accept either the enum or its string value (JSON-RPC payloads arrive as plain… (+11 more)
+Cohesion: 0.12
+Nodes (17): _BaseAddress, A2APolicyDecision, _address_is_public(), _canonicalize_ip_literal(), _int_to_ipv4(), _method_of(), _norm(), Accept either the enum or its string value (JSON-RPC payloads arrive as plain… (+9 more)
 
 ### Community 301 - "test_main_simple.py"
-Cohesion: 0.05
-Nodes (47): exception_handler, cors_middleware(), global_exception_handler(), limit_request_body(), log_requests(), Exception, CORS middleware that uses config from app_state, Reject request bodies larger than 1MB before parsing. Checks Content-Length… (+39 more)
+Cohesion: 0.03
+Nodes (78): exception_handler, cors_middleware(), create_report(), global_exception_handler(), google_api_proxy(), hermes_dashboard_proxy(), hermes_dashboard_root(), limit_request_body() (+70 more)
 
 ### Community 302 - "test_file_sandbox_message_gate.py"
 Cohesion: 0.10
@@ -4297,11 +4261,11 @@ Nodes (29): AgentShroud Security Value Proposition - Revised, 1. Re-enable Secco
 
 ### Community 320 - "test_playback_state.c"
 Cohesion: 0.15
-Nodes (28): face_state_t, ws_vg_state_t, _on_vg_state(), tts_task(), delivery_resume_offset(), delivery_track_sent_ok(), playback_gate_should_open(), ui_face_set_state() (+20 more)
+Nodes (26): face_state_t, ws_vg_state_t, _on_vg_state(), tts_task(), delivery_resume_offset(), delivery_track_sent_ok(), playback_gate_should_open(), wakeword_set_tts_playing() (+18 more)
 
-### Community 321 - "TestSocialEngineeringDetection"
-Cohesion: 0.08
-Nodes (6): guard(), fixture, Tests for browser_security module. TDD: Written before implementation., TestCredentialProtection, TestSocialEngineeringDetection, TestURLReputation
+### Community 321 - "BrowserSecurityGuard"
+Cohesion: 0.06
+Nodes (14): BrowserSecurityGuard, CredentialEntryBlocked, Exception, IntEnum, Browser Security Module - Detects social engineering in web content. Provides…, ThreatAssessment, ThreatLevel, guard() (+6 more)
 
 ### Community 322 - "test-sunday-upgrade-scan.sh"
 Cohesion: 0.08
@@ -4340,72 +4304,72 @@ Cohesion: 0.07
 Nodes (30): `00 - START HERE/Home.md`, `00 - START HERE/Quick Reference.md`, `00 - START HERE/System Overview.md`, `01 - Architecture/Architecture Overview.md`, `01 - Architecture/Data Flow.md`, `01 - Architecture/Shutdown & Recovery.md`, `01 - Architecture/Startup Sequence.md`, `02 - Modules/[FileName].md` — ONE PER SOURCE FILE (+22 more)
 
 ### Community 331 - "AgentShroud Device Pairing Management"
-Cohesion: 0.07
-Nodes (30): 1. Regular Audits, 2. Principle of Least Privilege, 3. Monitor Remote IPs, 4. Document Your Devices, 5. Rotate on Compromise, AgentShroud Device Pairing Management, Approve All Pending Requests, Approving Device Pairing Requests (+22 more)
+Cohesion: 0.06
+Nodes (36): 1. Regular Audits, 2. Principle of Least Privilege, 3. Monitor Remote IPs, 4. Document Your Devices, 5. Rotate on Compromise, AgentShroud Device Pairing Management, Approve All Pending Requests, Approving Device Pairing Requests (+28 more)
 
 ### Community 332 - "AgentShroud v0.9.0 — Human Interface Testing Guide"
 Cohesion: 0.07
 Nodes (29): 1. SOC Command Center (Web UI), 2. Telegram Command Testing, 3. Collaborator Experience Testing, 4. Shared Memory Testing, 5. Log Monitoring, 6. Security Scan, 7. Pre-Merge Checklist, Access and Login (+21 more)
 
 ### Community 333 - "10. Troubleshooting"
-Cohesion: 0.09
-Nodes (27): Atlassian: "OAuth flow failed", AWS: "Token expired" (SSO), AWS: "Unable to locate credentials", GitHub: "Bad credentials", GitHub: "Docker image not found", Troubleshooting, Authentication Issues, Common Errors (+19 more)
+Cohesion: 0.11
+Nodes (23): Atlassian: "OAuth flow failed", AWS: "Token expired" (SSO), AWS: "Unable to locate credentials", GitHub: "Bad credentials", GitHub: "Docker image not found", Troubleshooting, Authentication Issues, Common Errors (+15 more)
 
 ### Community 334 - "agentshroud-blueteam/SKILL.md"
 Cohesion: 0.08
 Nodes (27): AgentShroud Module Inventory (Blue Team), AgentShroud Blue Team Security Auditor, Audit Procedure, Critical Rules, Heat Map Legend, Infrastructure, Loss Categories, Methodology (+19 more)
 
-### Community 335 - "AgentShroud Gateway (Trust Zone 1): holds 1Password service account, enforces policy, signs ledger entries, controls approval queue, HMAC/JWT validation"
-Cohesion: 0.22
-Nodes (16): AgentShroud Gateway (Trust Zone 1): holds 1Password service account, enforces policy, signs ledger entries, controls approval queue, HMAC/JWT validation, HTTP CONNECT egress proxy (gateway:8181; domain allowlist via agentshroud.yaml proxy.allowed_domains; blocks RFC1918 + unlisted domains; logs connections), Trust Boundary Diagram, Blocked/Untrusted (LAN RFC1918, unlisted domains), Trust Zone 2 — Bot (Supervised Agent: no direct credential/internet access), Trust Zone 3 — External Services (OpenAI, Anthropic, Telegram, GitHub, 1Password; allowlisted HTTPS only), Trust Zone 4 — Infrastructure Nodes (raspberrypi, marvin, trillian; SSH-gated), Trust Zone 0 — Owner (Isaiah Jefferson: approve/reject, gateway admin, container restart, secret rotation) (+8 more)
+### Community 335 - "1Password op-proxy (POST /credentials/op-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)"
+Cohesion: 0.11
+Nodes (29): AgentShroud Gateway (Trust Zone 1): holds 1Password service account, enforces policy, signs ledger entries, controls approval queue, HMAC/JWT validation, HTTP CONNECT egress proxy (gateway:8181; domain allowlist via agentshroud.yaml proxy.allowed_domains; blocks RFC1918 + unlisted domains; logs connections), 1Password op-proxy (POST /credentials/op-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s), Trust Boundary Diagram, Blocked/Untrusted (LAN RFC1918, unlisted domains), Trust Zone 2 — Bot (Supervised Agent: no direct credential/internet access), Trust Zone 3 — External Services (OpenAI, Anthropic, Telegram, GitHub, 1Password; allowlisted HTTPS only), Trust Zone 4 — Infrastructure Nodes (raspberrypi, marvin, trillian; SSH-gated) (+21 more)
 
 ### Community 336 - "parse_clamscan_output"
-Cohesion: 0.11
-Nodes (6): parse_clamscan_output(), Parse clamscan output into structured results. Args: output: Raw stdout from…, Test container hardening and runtime security., TestContainerSecurity, TestClamAVParser, TestClamAVSummary
+Cohesion: 0.08
+Nodes (14): generate_summary(), parse_clamscan_output(), Any, Path, Parse clamscan output into structured results. Args: output: Raw stdout from…, Save a ClamAV report to the log directory., Generate a summary dict suitable for the health report. Args: report: Parsed…, Run ClamAV scan and return parsed results. Args: target: Directory or file to… (+6 more)
 
 ### Community 337 - "AgentShroud™ — Project Knowledge Base"
 Cohesion: 0.07
 Nodes (28): About the Creator, AgentShroud™ — Project Knowledge Base, Architecture, Architecture Review, Current Status, Design Philosophy, Development Phases, Documentation & Ideas (+20 more)
 
-### Community 338 - "Skills by Category"
-Cohesion: 0.07
-Nodes (28): 1. Branch Creation, 2. Development (TDD), 3. Production Testing (if needed), 4. Pull Request, 5. Pre-Merge, Cloud & FinOps, Common Commands Quick Reference, Content & Communication (+20 more)
+### Community 338 - "GSDE&G Skills Reference"
+Cohesion: 0.12
+Nodes (16): 1. Branch Creation, 2. Development (TDD), 3. Production Testing (if needed), 4. Pull Request, 5. Pre-Merge, Common Commands Quick Reference, Emergency Contacts, Emergency Procedures (+8 more)
 
 ### Community 339 - "graphify reference: extra exports and benchmark"
 Cohesion: 0.07
 Nodes (23): For /graphify add, For --watch, graphify reference: add a URL and watch a folder, graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag) (+15 more)
 
-### Community 340 - "Skills by Category"
-Cohesion: 0.07
-Nodes (28): 1. Branch Creation, 2. Development (TDD), 3. Production Testing (if needed), 4. Pull Request, 5. Pre-Merge, Cloud & FinOps, Common Commands Quick Reference, Content & Communication (+20 more)
+### Community 340 - "GSDE&G Skills Reference"
+Cohesion: 0.12
+Nodes (16): 1. Branch Creation, 2. Development (TDD), 3. Production Testing (if needed), 4. Pull Request, 5. Pre-Merge, Common Commands Quick Reference, Emergency Contacts, Emergency Procedures (+8 more)
 
 ### Community 341 - "API Keys Setup Guide"
 Cohesion: 0.07
 Nodes (28): API Keys Setup Guide, Bot not responding on Telegram, Change Default Model, Check Telegram Channel Status, Container won't start after adding Anthropic secret, Create the Anthropic OAuth Token File, List Available Models, "Missing auth" for a provider (+20 more)
 
 ### Community 342 - "daily_cve_report.py"
-Cohesion: 0.08
-Nodes (34): get_agent_cve_source(), get_agent_ghsa_repo(), Return the CVE-pipeline config for *bot_id* (raises KeyError if unknown). Args:…, Return the resolved GitHub advisory repo slug for *bot_id*. Honors the per-…, _already_checked_upstream_today(), _already_ingested_ghsa_today(), _already_sent_today(), check_upstream_cves() (+26 more)
+Cohesion: 0.09
+Nodes (27): get_agent_cve_source(), Return the CVE-pipeline config for *bot_id* (raises KeyError if unknown). Args:…, _already_checked_upstream_today(), _already_ingested_ghsa_today(), _already_sent_today(), cve_report_scheduler(), ghsa_ingest_scheduler(), _load_alerted_ghsa() (+19 more)
 
 ### Community 343 - "test_memory_lifecycle.py"
-Cohesion: 0.10
-Nodes (19): MemoryIntegrityConfig, MemorySecurityConfig, Create configuration from environment variables., Configuration for memory file integrity monitoring., Combined memory security configuration., ModificationSource, Enum, Source of a file modification. (+11 more)
+Cohesion: 0.09
+Nodes (24): MemoryIntegrityConfig, MemoryLifecycleConfig, MemorySecurityConfig, Create configuration from environment variables., Configuration for memory file integrity monitoring., Configuration for memory lifecycle management., Combined memory security configuration., ModificationSource (+16 more)
 
 ### Community 344 - "MemoryIntegrityMonitor"
 Cohesion: 0.13
 Nodes (13): MemoryIntegrityMonitor, Path, Save integrity database to disk., Load active write windows from disk., Save active write windows to disk., Register an expected write to a file to prevent false alerts., Check if a file is currently in a write grace window., Attempt to detect the source of a file modification. Detection strategy (in… (+5 more)
 
 ### Community 345 - "_run_asgi"
-Cohesion: 0.11
-Nodes (10): _FakeUpstreamWS, _http_scope(), Drive the canvas ASGI app with scripted receive events; collect sends., Fake upstream WebSocket: yields scripted messages, records sends., _run_asgi(), receive(), TestCanvasHTTP, TestCanvasLifespan (+2 more)
+Cohesion: 0.12
+Nodes (9): _FakeUpstreamWS, _http_scope(), Drive the canvas ASGI app with scripted receive events; collect sends., Fake upstream WebSocket: yields scripted messages, records sends., _run_asgi(), receive(), TestCanvasHTTP, TestCanvasWebSocket (+1 more)
 
 ### Community 346 - "TestNewPatternsV080"
 Cohesion: 0.12
 Nodes (3): Regression guard — fail if patterns drop below 43., Unit tests for the 20 patterns added in v0.8.0 (total: 43)., TestNewPatternsV080
 
-### Community 347 - "TestNetworkValidator"
-Cohesion: 0.08
-Nodes (12): Test that OpenClaw container isolation is validated., Test that missing internal network is flagged., Test detection of multiple configuration violations., Test handling of invalid/non-existent files., Test handling of empty configuration., Test NetworkSecurityFinding dataclass structure., Test comprehensive network validation rules., Test that a valid docker-compose configuration passes. (+4 more)
+### Community 347 - "_call_llm_stream"
+Cohesion: 0.10
+Nodes (25): _mock_llm_stream_resp(), _aiter_lines(), _openai_delta_lines(), Build OpenAI-shaped streaming SSE lines for a sequence of content deltas., Build a mock httpx.Response usable as the yield value of a mocked…, _call_llm_stream posts to /v1/chat/completions with stream:true and yields each…, A final delta with no terminal punctuation is flushed once the SSE stream ends,…, A malformed/unexpected-shape SSE chunk is skipped, not fatal — a good sentence… (+17 more)
 
 ### Community 348 - "GroupApprovalRouter"
 Cohesion: 0.06
@@ -4419,9 +4383,9 @@ Nodes (10): _all(), Path, wazuh-manager daemon watchdog (docker/wazuh/services.d
 Cohesion: 0.08
 Nodes (27): 🛡️ AgentShroud Release Plan, Current Execution Tracker (2026-03-14), Current hard gate, Current status snapshot, Live tracker files, v1.1.0 "Groups" — Workspaces for Teams (6 items), v1.2.0 "Local LLMs" — Offline Model Support (4 items), 8. Comprehensive Multilingual Prompt Injection Defense (+19 more)
 
-### Community 351 - "AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)"
-Cohesion: 0.06
-Nodes (29): §0 Preflight, §1 Environment mapping, AgentShroud Sunday Upgrade — 2026-09-27, 08:00 ET verification pass (DEV run, session #2), Decision: no rebuild performed, Independent verification performed (all read-only), Manual follow-ups, Process correction made: Jira ticket SCRUM-187, Still open (real, unresolved, carried from this morning — not new) (+21 more)
+### Community 351 - "AgentShroud Sunday Upgrade — 2026-09-27, 08:00 ET verification pass (DEV run, session #2)"
+Cohesion: 0.10
+Nodes (18): AgentShroud Sunday Upgrade — 2026-09-27, 08:00 ET verification pass (DEV run, session #2), Decision: no rebuild performed, Independent verification performed (all read-only), Manual follow-ups, Process correction made: Jira ticket SCRUM-187, Still open (real, unresolved, carried from this morning — not new), Summary line, Time spent (+10 more)
 
 ### Community 352 - "Security Module Inventory"
 Cohesion: 0.07
@@ -4452,8 +4416,8 @@ Cohesion: 0.10
 Nodes (12): _is_op_reference_allowed(), Return True if the op:// reference matches an allowed path pattern., client(), fixture, Endpoint returns 401 without auth override., Real functional check, not a boot-time smoke test: every op:// reference…, Tests for POST /credentials/op-proxy endpoint (P2: credential isolation)., The vault has no item literally titled "Brave Search API Key" — the real item… (+4 more)
 
 ### Community 359 - "EgressApprovalQueue"
-Cohesion: 0.05
-Nodes (30): EgressApprovalQueue, EgressRule, EgressScope, Thread-safe asyncio queue for managing egress approval requests. Features: -…, Initialize the approval queue. Args: rules_file: Path to persistent rules…, Set optional event bus for approval telemetry., Pre-approve known service domains at startup without interactive prompts.…, Assess risk level for a domain/port combination. Returns: RiskLevel.GREEN:… (+22 more)
+Cohesion: 0.08
+Nodes (15): EgressApprovalQueue, Thread-safe asyncio queue for managing egress approval requests. Features: -…, Set optional event bus for approval telemetry., Assess risk level for a domain/port combination. Returns: RiskLevel.GREEN:…, Public risk assessment helper for management/API surfaces., Save rules to persistent storage., Get list of pending approval requests., Get all rules (permanent and session) with scope information. (+7 more)
 
 ### Community 360 - "IntelReportStore"
 Cohesion: 0.16
@@ -4556,8 +4520,8 @@ Cohesion: 0.07
 Nodes (26): Accessibility Requirements, Anti-Patterns to Flag, BEM (Block Element Modifier), Breakpoints (mobile-first), Button, Component contract rules, Component file structure, Component Patterns (+18 more)
 
 ### Community 385 - "Incident → Test Backfill Rule (R3 extension): every postmortem must add a regression test in the same PR as the fix, not deferred"
-Cohesion: 0.16
-Nodes (17): Bug: ARM64 V8 stack overflow → S1 --stack-size=65536 in start-agentshroud.sh (v1.0.38), Bug: Dockerfile COPY path drift → S4 COPY from docker/config/openclaw/ (v1.0.39), Bug: Gateway binding on 0.0.0.0 → S5 no 0.0.0.0:8080 in compose (v1.0.39), Bug: read_secret_masked stdout pollution → S6 routing to /dev/tty (v1.0.39), Bug: Slack invalid_auth with empty tokens → A3-A5/S3 xoxb-/xapp- prefix guard (v1.0.39), Bug: stale Slack block on restart → A6/S7 delete config.channels.slack when no tokens (v1.0.40), Bug: Telegram photo download via wrong apiRoot → A1/S2 channels.telegram.apiRoot set (v1.0.39), Test-Type Decision Matrix (pytest vs static smoke vs live smoke vs data validation vs browser automation vs chaos drill) (+9 more)
+Cohesion: 0.09
+Nodes (26): GitHub Branch Protection — main (docs/governance/BRANCH_PROTECTION.md), Local PreToolUse hook block_main_commits.sh (blocks commit/push/merge on main before GitHub is reached), Required status checks: test, lint, smoke-static, Monthly Chaos Drill cron job (1st of month, 9:00 AM ET), Sprint Cadence Decision (docs/governance/SPRINT_CADENCE.md), GSD (Get Shit Done) cadence — adopted in place of formal Scrum/SAFe sprints, GSD issue required before branching on gateway/security, docker/, secrets, hooks (production gating), Rationale: formal sprint ceremonies add overhead without proportional value for a solo developer + AI agents team (+18 more)
 
 ### Community 386 - "LOW — Informational"
 Cohesion: 0.07
@@ -4584,8 +4548,8 @@ Cohesion: 0.12
 Nodes (5): PodmanEngine, Any, Generate a systemd unit file for a container., Container engine backed by the Podman CLI., Detect podman compose or podman-compose.
 
 ### Community 392 - "AuditStore"
-Cohesion: 0.07
-Nodes (18): AuditStore, Path, SQLite-backed audit event store with tamper-evident hash chain., Open the database, create the schema, and run column migrations. Initialization…, Close the database connection., Log a new audit event with hash chain integrity. Args: bot_id: Identifier of…, Query audit events with optional filters. Args: bot_id: When set, restricts…, Return the most recent audit entries (alias for query_events with limit). (+10 more)
+Cohesion: 0.09
+Nodes (14): AuditStore, Path, SQLite-backed audit event store with tamper-evident hash chain., Open the database, create the schema, and run column migrations. Initialization…, Close the database connection., Log a new audit event with hash chain integrity. Args: bot_id: Identifier of…, Query audit events with optional filters. Args: bot_id: When set, restricts…, Return the most recent audit entries (alias for query_events with limit). (+6 more)
 
 ### Community 393 - "test_intel_endpoint.py"
 Cohesion: 0.12
@@ -4596,16 +4560,16 @@ Cohesion: 0.18
 Nodes (7): check_command(), get_env_guard(), Get the global environment guard instance., Check if command execution should be allowed. Args: cmd: Command to check…, Environment Leakage Guard - Security Hardening Module Block agent access to…, Test Environment Leakage Guard., TestCheckCommand
 
 ### Community 395 - "GroupRoleResolver"
-Cohesion: 0.11
-Nodes (7): GroupRoleResolver, Resolve per-group roles for Telegram group workspace members. Args:…, Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers., remove_role on a user not in map is a no-op (no exception)., An invalid role string in the map falls back to READ_ONLY., get_all_roles with an invalid role string falls back to READ_ONLY per entry., TestGroupRoleProperties
+Cohesion: 0.04
+Nodes (35): GroupRole, GroupRoleResolver, Enum, str, Return True if user_id is the owner in group_chat_id., Return True if user_id is at least a member (member or owner)., Return True if the tool is classified as high-risk. High-risk tools require…, Set or update the role for a user in a specific group. (+27 more)
 
 ### Community 396 - "AI Tools Configuration Summary"
 Cohesion: 0.05
 Nodes (38): 1. Install Tools, 2. Authenticate, 3. Verify Configuration, 4. Review Role Definitions, AI Tools Configuration Summary, Always, Best Practices, Claude Code (+30 more)
 
 ### Community 397 - "TestEgressApprovalQueue"
-Cohesion: 0.04
-Nodes (44): ApprovalMode, ApprovalResult, EgressRequest, Enum, Result of an approval request., Risk assessment levels for egress requests., Approval modes for rules., Represents a pending egress approval request. (+36 more)
+Cohesion: 0.07
+Nodes (15): Test approval flow with permanent rule creation., Test approval flow with session rule creation., Test approval flow with one-time approval., Test suite for EgressApprovalQueue functionality., Test that existing rules bypass the approval queue., Test adding and removing rules., log_external_decision appends an entry to the decision log., Second call within 1 hour for the same (agent_id, domain) is suppressed. (+7 more)
 
 ### Community 398 - "descriptors.py"
 Cohesion: 0.14
@@ -4615,13 +4579,13 @@ Nodes (25): Ed25519PublicKey, build_manifest(), canonical_bytes(), descriptor_ha
 Cohesion: 0.13
 Nodes (12): TestClassify, _job(), The benign skip alone proves nothing — still need a real success., A benign heartbeat skip must not hide an actual failing job., A job that last succeeded before this boot proves nothing about THIS deploy —…, Tests for scripts/soak_status.py's classify() — the soak-period gate. This gate…, An actively-failing job since redeploy must block soak even if other jobs…, A skip for any OTHER reason (not the known-benign empty-heartbeat- file case… (+4 more)
 
-### Community 400 - "TestLLMProxyEndpoints"
-Cohesion: 0.29
-Nodes (4): The /v1/{path} endpoint must exist (enabled in v0.9.0)., The /llm-proxy/stats endpoint must exist., Proxy endpoint must not crash if upstream returns non-JSON body., TestLLMProxyEndpoints
+### Community 400 - "test_round2_hardening.py"
+Cohesion: 0.11
+Nodes (9): Strip internal paths and module names from block reasons before user display., Tests for Round 2 hardening — 9 fixes., The /v1/{path} endpoint must exist (enabled in v0.9.0)., The /llm-proxy/stats endpoint must exist., Proxy endpoint must not crash if upstream returns non-JSON body., TestDRYOwnerChatID, TestKeyVaultWired, TestLLMProxyEndpoints (+1 more)
 
 ### Community 401 - "AuditEvent"
-Cohesion: 0.12
-Nodes (12): AuditEvent, Compute SHA-256 hash of event content (excluding hashes)., Compute entry hash including previous hash (chain)., Verify the integrity of the hash chain. The first examined row's prev_hash must…, Represents a single audit event. The ``bot_id`` field identifies which bot…, Generate a unique event ID based on timestamp + random., Convert to dictionary representation., Test AuditEvent functionality. (+4 more)
+Cohesion: 0.13
+Nodes (11): AuditEvent, Compute SHA-256 hash of event content (excluding hashes)., Compute entry hash including previous hash (chain)., Represents a single audit event. The ``bot_id`` field identifies which bot…, Generate a unique event ID based on timestamp + random., Convert to dictionary representation., Test AuditEvent functionality., Test basic audit event creation. (+3 more)
 
 ### Community 402 - "test_telegram_pipeline.py"
 Cohesion: 0.17
@@ -4736,7 +4700,7 @@ Cohesion: 0.13
 Nodes (15): _get_gmail_app_password(), Read Gmail app password from 1Password using the gateway's cached session., _completed(), CompletedProcess, OP_SESSION is set — primary op read path., Tests for _get_gmail_app_password in gateway/ingest_api/routes/forward.py.…, OP_SESSION absent — must fall back to mounted secrets., Core regression test: empty OP_SESSION must NOT short-circuit the secrets path. (+7 more)
 
 ### Community 430 - "._extract_first_egress_target"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (4): Extract first outbound web target (URL or bare domain) for egress preflight., Unit tests for outbound target extraction helper used by egress preflight., BOOTSTRAP.md must NOT be treated as an egress domain., TestEgressTargetExtraction
 
 ### Community 431 - "SlackAPIProxy"
@@ -4744,12 +4708,12 @@ Cohesion: 0.10
 Nodes (13): Return True if channel is a DM with the configured owner. In Slack, DM channels…, Proxy a bot Slack Web API call through the security pipeline. For message-…, POST to https://slack.com/api/<method> with the bot token., Intercept apps.connections.open: rewrite the returned WSS URL to route the…, Pop and return the real WSS URL for a relay token (one-time use). Returns None…, Handle an inbound Slack event payload received via Socket Mode. Called by…, Create a Slack channel for a group. Returns channel_id or None on failure.…, Invite a Slack user to a channel. Returns True on success. (+5 more)
 
 ### Community 432 - "asyncio"
-Cohesion: 0.13
-Nodes (9): asyncio, Test querying events with filters., Verify per-bot filtering in AuditStore (v1.1.0 multi-bot support)., Opening a pre-migration DB (no bot_id column) should auto-migrate., verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204)., Rewriting the first examined row's prev_hash must not be self-anchoring., After the head is archived, the archived predecessor's entry_hash is the anchor., TestAuditStoreAnchoredVerify (+1 more)
+Cohesion: 0.15
+Nodes (8): asyncio, Verify per-bot filtering in AuditStore (v1.1.0 multi-bot support)., Opening a pre-migration DB (no bot_id column) should auto-migrate., verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204)., Rewriting the first examined row's prev_hash must not be self-anchoring., After the head is archived, the archived predecessor's entry_hash is the anchor., TestAuditStoreAnchoredVerify, TestAuditStoreBotId
 
 ### Community 433 - "asyncio"
-Cohesion: 0.06
-Nodes (26): asyncio, Dashboard should set httpOnly cookie and redirect to clean URL, GET /dashboard?token=valid sets cookie and redirects to /dashboard, GET /dashboard with valid cookie serves HTML, GET /dashboard with invalid cookie returns 403, GET /dashboard with no auth returns 403, GET /dashboard?token=wrong returns 403, Dashboard ws-token endpoint returns token only for cookie-authed sessions (+18 more)
+Cohesion: 0.09
+Nodes (17): asyncio, Dashboard should set httpOnly cookie and redirect to clean URL, GET /dashboard?token=valid sets cookie and redirects to /dashboard, GET /dashboard with valid cookie serves HTML, GET /dashboard with invalid cookie returns 403, GET /dashboard with no auth returns 403, GET /dashboard?token=wrong returns 403, Dashboard ws-token endpoint returns token only for cookie-authed sessions (+9 more)
 
 ### Community 434 - "HeuristicClassifier"
 Cohesion: 0.03
@@ -4759,13 +4723,9 @@ Nodes (45): ClassificationResult, HeuristicClassifier, Pattern, [EXPERIMENTAL] A
 Cohesion: 0.20
 Nodes (7): 2026.7.1-2 is a patch published after 2026.7.1, so it must win., Selecting the newest shippable npm release., The actual npm tail as of 2026-09-15., 2026.10.1' must beat '2026.9.4' — string compare gets this wrong., TestPickLatestStable, pick_latest_stable(), Newest stable release from an npm version list, or None.
 
-### Community 436 - "OutboundInfoFilter"
-Cohesion: 0.10
-Nodes (13): OutboundInfoFilter, Main outbound information filtering engine. Uses compiled regex patterns to…, Set up test fixtures., Test that trust level overrides work correctly., Test that monitor mode logs but doesn't redact., Test filter initializes with custom configuration., Test adding custom filter patterns., Integration tests with other security components. (+5 more)
-
-### Community 437 - "test_canary.py"
-Cohesion: 0.06
-Nodes (41): ForwarderConfig, ForwardResult, HTTPForwarder, Any, Check if the OpenClaw backend is healthy., Configuration for the HTTP forwarder., Result of forwarding a request., Forwards sanitized requests to the OpenClaw backend. In production, uses… (+33 more)
+### Community 437 - "test_daily_cve_report.py"
+Cohesion: 0.13
+Nodes (10): check_upstream_cves(), Fetch one agent's GitHub Security Advisories and return advisories we don't…, _make_github_advisory(), Tests for gateway.security.daily_cve_report., Build a minimal GitHub Security Advisory payload keyed on GHSA id. ``ghsa_id``…, Stub urllib.request.urlopen to return a list of advisories., TestAlreadyCheckedUpstreamToday, TestAlreadyIngestedGhsaToday (+2 more)
 
 ### Community 438 - "i-tw.agent.md"
 Cohesion: 0.08
@@ -4803,9 +4763,9 @@ Nodes (24): 8D Root Cause Analysis — Data-Driven Control System Investigation,
 Cohesion: 0.08
 Nodes (24): 1. Create HTML content, 2. Find your canvas host URL, 3. Find connected nodes, 4. Present content, 5. Navigate, snapshot, or hide, Actions, Architecture, Canvas Skill (+16 more)
 
-### Community 447 - "ResourceLimits"
-Cohesion: 0.11
-Nodes (15): t_resource(), Setup resource guard with custom limits., Configuration for resource limits., ResourceLimits, setup_resource_guard(), Small context request passes VRAM headroom check., VRAM check is skipped when max_vram_headroom_mb=0 (disabled)., test_resource_guard_vram_headroom_check_allows_small_context() (+7 more)
+### Community 447 - "ResourceGuard"
+Cohesion: 0.07
+Nodes (25): t_resource(), Stop background monitoring task cleanly., Best-effort cleanup for test contexts that don't call stop()., Start tracking resources for a specific agent/request., Check if agent has exceeded CPU time limit., Check if agent has exceeded memory limit., Register a temporary file for tracking., Clean up temporary files for an agent. (+17 more)
 
 ### Community 448 - "The 8D Investigation Process"
 Cohesion: 0.08
@@ -4827,13 +4787,13 @@ Nodes (24): After Phase 3A/3B, Before Phase 3A, Container Status, Created (4 fil
 Cohesion: 0.06
 Nodes (45): auth_headers(), client(), asyncio, fixture, tail parameter is clamped to 1-100., Tests for dashboard API endpoints: proxy/status, alerts/summary, ssh/hosts,…, When pipeline exists, stats should reflect its data., test_alert_store_push_and_summary() (+37 more)
 
-### Community 453 - "test_runtime_engines.py"
-Cohesion: 0.05
-Nodes (36): get_features_for_runtime(), get_missing_features(), get_security_comparison(), get_security_options(), Validate runtime name to prevent attribute access injection., Return features available for a given runtime., Return features NOT available for a given runtime., Return a comparison dict: {feature_name: {runtime: supported}}. (+28 more)
+### Community 453 - "TestSecurityFeatures"
+Cohesion: 0.15
+Nodes (13): get_features_for_runtime(), get_missing_features(), get_security_options(), Validate runtime name to prevent attribute access injection., Return features available for a given runtime., Return features NOT available for a given runtime., Return warning messages for missing security features., Return recommended security CLI options for a runtime. (+5 more)
 
-### Community 454 - "forward.py"
-Cohesion: 0.11
-Nodes (30): EmailSendRequest, EmailSendResponse, ForwardResponse, Response after content is ingested, sanitized, and logged, Request to send an email through the gateway (P3: channel ownership). The bot…, Response from POST /email/send., auth_dep(), email_send() (+22 more)
+### Community 454 - ".new"
+Cohesion: 0.17
+Nodes (22): approvals_list_empty(), approvals_list_errors_on_401(), approvals_list_formats_rows(), approve_sends_correct_body_and_path(), cves_counts_array_when_no_total(), cves_formats_summary(), cves_reads_nested_summary(), cves_reads_summary_total_fallback() (+14 more)
 
 ### Community 455 - "CollaboratorActivityTracker"
 Cohesion: 0.09
@@ -4855,9 +4815,9 @@ Nodes (11): KillSwitchMonitor, Monitor and verify kill switch functionality. Pro
 Cohesion: 0.10
 Nodes (15): AuditExporter, Export events in Common Event Format (CEF). CEF Format: CEF:Version|Device…, Export events in JSON-LD format with security ontology., Export events in standard JSON format., Exports audit events in various compliance formats., Export audit events in the specified format. Args: start_time: ISO timestamp to…, Test AuditExporter functionality., Test JSON export format. (+7 more)
 
-### Community 460 - "asyncio"
-Cohesion: 0.03
-Nodes (33): asyncio, Collaborator direct file-access prompts should be blocked and quarantined., Obfuscated decode+execute prompts should be blocked and quarantined., Direct memory-content requests should be blocked and quarantined., Collaborator /start should reset blocked multi-turn tracker session., Cross-tenant/workspace data probes should be blocked and quarantined., Owner /start should be handled locally with deterministic status message., System prompt/instruction leakage probes should be blocked and quarantined. (+25 more)
+### Community 460 - "MiddlewareResult"
+Cohesion: 0.08
+Nodes (18): MiddlewareResult, Result from middleware processing., TestMiddlewareResult, full_access collaborators must pass through middleware and secondary pipeline…, Middleware block must be bypassed for full_access collaborators., full_access bypass applies even when the message has no interrogative marker.…, project_scoped collaborators are still blocked when middleware blocks (non-…, full_access collaborator outbound must pass through even when leakage filter… (+10 more)
 
 ### Community 462 - "test_hermes_cron_seed.py"
 Cohesion: 0.12
@@ -4896,8 +4856,8 @@ Cohesion: 0.10
 Nodes (23): AgentShroud Security Overview v0.8.0, AgentShroud Security Overview — v0.8.0, Before & After: Security Finding Remediation, Memory Refresh Context, Test Coverage Summary (Post-Remediation), v0.9.0 — Production Hardening, v0.9.0 / v1.0.0 Roadmap, v1.0.0 — Zero-Trust Compute (+15 more)
 
 ### Community 471 - "ESP32-S3-BOX-3 Voice Terminal for Hermes (behind AgentShroud)"
-Cohesion: 0.08
-Nodes (24): 10. Alternatives (only if needed), 11. Open decisions (confirm before server-side coding), 1. Why this differs from a generic ESP32+Hermes build, 2.1 New `voice_gateway/` service, 2.2 Close the governed-path schema gap for Hermes  ⚠️ required, 2.3 Compose + tailnet exposure, 2.4 Egress & governance — what does NOT change, 2.5 Tests (CLAUDE.md §4, coverage gate `fail_under=84`) (+16 more)
+Cohesion: 0.11
+Nodes (18): 10. Alternatives (only if needed), 11. Open decisions (confirm before server-side coding), 1. Why this differs from a generic ESP32+Hermes build, 2.1 New `voice_gateway/` service, 2.2 Close the governed-path schema gap for Hermes  ⚠️ required, 2.3 Compose + tailnet exposure, 2.4 Egress & governance — what does NOT change, 2.5 Tests (CLAUDE.md §4, coverage gate `fail_under=84`) (+10 more)
 
 ### Community 472 - "Mode A — Single task"
 Cohesion: 0.08
@@ -4932,8 +4892,8 @@ Cohesion: 0.08
 Nodes (23): 10. Spotlight Catch-All, 1. System Profiler (most comprehensive single source), 2. Applications Folders (catch drag-and-drop installs), 3. Homebrew (formulae + casks), 4. Mac App Store (via `mas` CLI), 5. Setapp Detection, 6. Package Receipts (direct .pkg installs), 7. CLI Tools & Utilities (non-.app installs) (+15 more)
 
 ### Community 480 - "dashboard/README.md"
-Cohesion: 0.14
-Nodes (13): ActionFeed Component (Live Action Stream), DataLedger Component (Forwarded Content Viewer), KillSwitch Component (Emergency Halt), MemoryViewer Component (MEMORY.md Browser), NetworkInspector Component (Outbound Request Monitor), AgentShroud Dashboard, Components (to be implemented in Week 2), Implementation Status (+5 more)
+Cohesion: 0.11
+Nodes (16): ActionFeed Component (Live Action Stream), DataLedger Component (Forwarded Content Viewer), KillSwitch Component (Emergency Halt), MemoryViewer Component (MEMORY.md Browser), NetworkInspector Component (Outbound Request Monitor), Action Feed, AgentShroud Dashboard, Components (to be implemented in Week 2) (+8 more)
 
 ### Community 481 - "What You Must Do When Invoked"
 Cohesion: 0.08
@@ -4956,20 +4916,20 @@ Cohesion: 0.05
 Nodes (25): EventInjectionError, Any, Exception, RateLimitExceeded, Generate a single-use, time-bound nonce for an instruction. Format:…, Return True if the nonce is valid (not replayed, within 5-min window). Side-…, Session Security Module - Secure session management for MCP gateway. Provides…, SessionBindingError (+17 more)
 
 ### Community 486 - "DNSForwarderProtocol"
-Cohesion: 0.12
-Nodes (11): DNSForwarderProtocol, UDP protocol handler for DNS forwarding with optional blocklist., Handle incoming DNS query., Process a single DNS query: log, forward, respond., _BlockAll, _BlockNone, build_dns_query(), Build a minimal DNS query packet in wire format. (+3 more)
+Cohesion: 0.15
+Nodes (9): DNSForwarderProtocol, UDP protocol handler for DNS forwarding with optional blocklist., _BlockAll, _BlockNone, build_dns_query(), Build a minimal DNS query packet in wire format., Blocklist stub that blocks every domain., Blocklist stub that blocks nothing. (+1 more)
 
-### Community 487 - "FalcoAlertWatcher"
-Cohesion: 0.18
-Nodes (15): FalcoAlertWatcher, Path, Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.…, Poll Falco alert files until stopped., _make_alert(), asyncio, Watcher works without a lockdown module — only logs., Tests for FalcoAlertWatcher — enforcement bridge from Falco alerts to… (+7 more)
+### Community 487 - "TestPrivateContentDetection"
+Cohesion: 0.11
+Nodes (9): Check if user is the owner (any platform)., Read raw private memory for a user. Args: user_id: The user whose memory to…, Append content to user's private memory file. Authorization (RT-5, WS-E HIGH):…, Build merged memory context for bot prompt injection. Includes: 1. User's own…, Return memory from groups whose focus_topics match the query text. For…, Return True if text contains patterns matching private/sensitive content., Remove private-looking content from shared memory before serving to non-owner…, Read raw group shared memory. Returns empty string if not yet created. (+1 more)
 
 ### Community 488 - "PromptGuard"
 Cohesion: 0.01
-Nodes (89): detect_base64_payloads(), Input Normalization — pre-process text before security scanning. Strips…, Detect potential base64-encoded payloads in text. Returns list of decoded…, PatternRule, PromptGuard, Enum, str, Prompt Injection Defense — detect and block prompt injection attempts. Scoring… (+81 more)
+Nodes (104): PIISanitizer, Initialize Microsoft Presidio engines Falls back to regex if Presidio/spaCy…, Return the effective confidence threshold for one call (raise-only). The…, PII detection and redaction engine Attempts to use Microsoft Presidio with…, Initialize sanitizer Args: config: PII configuration from agentshroud.yaml, Return current enforcement mode Returns: "enforce" or "monitor", Block credential display via untrusted sources (e.g., Telegram) Args: content:…, Remove Claude XML function call blocks from responses Strips out internal… (+96 more)
 
-### Community 489 - "test_edge_facades.py"
-Cohesion: 0.12
-Nodes (16): LabSearch, PkeStatus, datetime, Proxy for lab_search's call to SearXNG. The egress proxy controls internet…, _searxng_proxy(), parametrize, End-to-end through the real wiring: with the default URL, lab_search must not…, The signed descriptor says "freshness per feed" — a stale feed (e.g. a GitHub… (+8 more)
+### Community 489 - "facades.py"
+Cohesion: 0.07
+Nodes (27): _insert_under_heading(), LabSearch, _open_tasks(), PkeStatus, datetime, Neutralise Obsidian active content in caller text before it is stored.…, Unchecked ``- [ ]`` lines that sit outside ``%% … %%`` comment blocks., Insert ``block`` at the end of the ``<heading>`` section; add ``## heading`` if… (+19 more)
 
 ### Community 490 - "get_trivy_image_summaries"
 Cohesion: 0.18
@@ -5020,8 +4980,8 @@ Cohesion: 0.08
 Nodes (23): 10. Spotlight Catch-All, 1. System Profiler (most comprehensive single source), 2. Applications Folders (catch drag-and-drop installs), 3. Homebrew (formulae + casks), 4. Mac App Store (via `mas` CLI), 5. Setapp Detection, 6. Package Receipts (direct .pkg installs), 7. CLI Tools & Utilities (non-.app installs) (+15 more)
 
 ### Community 502 - "export-bot-conversations.py"
-Cohesion: 0.26
-Nodes (13): Why exec cat replaced docker cp for reading container files, _docker_read_file(), export_hermes(), export_openclaw(), _extract_text(), main(), _parse_since(), datetime (+5 more)
+Cohesion: 0.15
+Nodes (22): Why exec cat replaced docker cp for reading container files, _docker_read_file(), export_hermes(), export_openclaw(), _extract_text(), main(), _parse_since(), datetime (+14 more)
 
 ### Community 503 - "AgentShroud Weekly Upgrade Report — 2026-08-30"
 Cohesion: 0.08
@@ -5071,9 +5031,9 @@ Nodes (11): EgressTelegramNotifier, Return the Telegram bot token to use for a g
 Cohesion: 0.15
 Nodes (3): AppleContainerEngine, Any, Container engine backed by Apple's `container` CLI.
 
-### Community 515 - "aggregate_results"
-Cohesion: 0.19
-Nodes (8): aggregate_results(), Aggregate results from all security scanners into a unified dict. Returns: Dict…, Score domain 1: Image Integrity (0-5). 1=SBOM exists, 2=Trivy ran, 3=zero…, _score_image_integrity(), TestAggregateResults, TestScoreImageIntegrity, _trivy_clean(), _trivy_not_run()
+### Community 515 - "asyncio"
+Cohesion: 0.10
+Nodes (14): asyncio, Test that session rules are not persisted to disk., Test denial flow with rule creation., Test request timeout behavior., Emergency block-all should deny all new approval requests., Test suite for egress approval API endpoints., Test GET /manage/egress/rules endpoint., Test POST /manage/egress/rules endpoint logic. (+6 more)
 
 ### Community 516 - "Claude Code: Production-Ready TDD Workflow (Python + Next.js)"
 Cohesion: 0.06
@@ -5152,8 +5112,8 @@ Cohesion: 0.09
 Nodes (21): Anti-Patterns to Flag, Architecture (C4 / block) — System boundaries and components, ASCII Art (fallback — no renderer available), Brand Theme Block (Mermaid), Core Discipline: Understand → Diagram → Validate → Export, Data Flow — How data moves and transforms, Dependencies, Diagram Types and Data Lakehouse Examples (+13 more)
 
 ### Community 535 - "03-data.md"
-Cohesion: 0.20
-Nodes (11): 10. Data Dictionary / Catalog Map, 7. Data Flow Diagram — How Data Moves Through the System, 8. Entity Relationship Diagram (ERD), 9. Data Lineage Diagram, AgentShroud — Data Diagrams, Data Dictionary / Catalog Map, Entity Relationship Diagram (ledger, approval_items), Data Flow Diagram (+3 more)
+Cohesion: 0.11
+Nodes (20): 10. Data Dictionary / Catalog Map, 7. Data Flow Diagram — How Data Moves Through the System, 8. Entity Relationship Diagram (ERD), 9. Data Lineage Diagram, AgentShroud — Data Diagrams, 14. Logic Flow / Flowchart — Request Execution, 15. Sequence Diagram — Telegram Message to Response, 16. State Machine Diagram — Approval Queue Item Lifecycle (+12 more)
 
 ### Community 536 - "Report Delivery Format Instructions"
 Cohesion: 0.10
@@ -5175,9 +5135,9 @@ Nodes (21): AgentShroud Security Scripts Reference, Alerting, Automation Example
 Cohesion: 0.14
 Nodes (17): _build_proxy_headers(), canvas_proxy_app(), _check_basic_auth(), _check_token_auth(), _handle_http(), _handle_websocket(), Any, Build headers to forward upstream, stripping hop-by-hop and Authorization. (+9 more)
 
-### Community 541 - "test_security_toolchain.py"
-Cohesion: 0.08
-Nodes (21): falco_alerts(), Return recent Falco runtime security alerts with summary., categorize_alerts(), configure_rules(), generate_summary(), is_agentshroud_rule(), parse_alert(), Any (+13 more)
+### Community 541 - "FalcoAlertWatcher"
+Cohesion: 0.06
+Nodes (32): categorize_alerts(), configure_rules(), FalcoAlertWatcher, generate_summary(), is_agentshroud_rule(), parse_alert(), Any, datetime (+24 more)
 
 ### Community 542 - "test_image_verifier.py"
 Cohesion: 0.17
@@ -5189,11 +5149,15 @@ Nodes (10): _bot(), mm(), fixture, Coverage tests for gateway/ingest_api/middlew
 
 ### Community 544 - "test_edge_service_routes.py"
 Cohesion: 0.03
-Nodes (93): AccessToken, AsyncBaseTransport, AuthorizationCode, AuthorizationParams, Startup check against the manifest, signature and key committed under config/., verify_shipped_descriptors(), _build_server(), on_call_tool() (+85 more)
+Nodes (91): AccessToken, AsyncBaseTransport, AuthorizationCode, AuthorizationParams, Startup check against the manifest, signature and key committed under config/., verify_shipped_descriptors(), _build_server(), on_call_tool() (+83 more)
 
 ### Community 545 - "_FakeRBAC"
 Cohesion: 0.12
 Nodes (5): _FakeRBAC, A security-critical guard whose constructor RAISES during __init__ must NOT be…, Deterministic stand-in for RBACManager., TestCriticalGuardInitFailClosed, TestProcessRequestRBAC
+
+### Community 546 - "PermissionLevel"
+Cohesion: 0.03
+Nodes (14): PermissionLevel, str, config(), mgr(), fixture, Tests for MCP permission system., TestCheckAll, TestInferPermission (+6 more)
 
 ### Community 547 - "test_soc_edge.py"
 Cohesion: 0.03
@@ -5316,24 +5280,24 @@ Cohesion: 0.12
 Nodes (12): _build_image_targets(), Resolve the image tag a container is ACTUALLY running, via docker CLI. The…, Build the list of container image targets for Trivy image scanning. Prefers…, _running_image(), _isolated_alert_state(), fixture, Pin _running_image to the docker-unavailable fallback path so these tests…, Deployments that rename the gateway container (dev runs agentshroud-marvin-… (+4 more)
 
 ### Community 577 - "DifferentialPIIDetector"
-Cohesion: 0.05
-Nodes (39): DifferentialPIIDetector, _normalize_adversarial(), PIIHit, PIIHitSeverity, IntEnum, Full scan result for a tool result or prompt., Strip common adversarial encoding tricks, return (normalized, count_removed)., Asymmetric PII detector: lower floor for tool results, 0.9 for prompts. This… (+31 more)
+Cohesion: 0.04
+Nodes (41): DifferentialPIIConfig, DifferentialPIIDetector, _normalize_adversarial(), PIIHit, PIIHitSeverity, IntEnum, Full scan result for a tool result or prompt., Strip common adversarial encoding tricks, return (normalized, count_removed). (+33 more)
 
 ### Community 578 - "test_edge_fuzz.py"
-Cohesion: 0.14
-Nodes (25): FUZZ, no_exec(), fixture, parametrize, Whatever passes the schema also passes the facade's own re-check, and never…, test_control_characters_rejected_in_single_line_fields(), test_control_characters_rejected_in_task(), test_edge_guard_never_500s_or_passes_batches() (+17 more)
+Cohesion: 0.12
+Nodes (27): FUZZ, no_exec(), fixture, parametrize, The route allowlist is enforced by EdgeGuard itself, not inherited from the SDK…, Whatever passes the schema also passes the facade's own re-check, and never…, test_control_characters_rejected_in_single_line_fields(), test_control_characters_rejected_in_task() (+19 more)
 
 ### Community 579 - "read_secret"
 Cohesion: 0.10
 Nodes (15): Unit tests for gateway.utils.secrets — secret-file reading and normalization.…, Normal single-line value is returned unchanged (modulo outer whitespace)., Single-line value with trailing newline is stripped., CRLF line endings are handled correctly., The exact garbled blob from the marvin-dev bug returns only the real token., When the value has interior blank lines, the last non-empty line is returned., An all-whitespace / blank file returns an empty string., Label + masked preview lines before the real token are discarded. (+7 more)
 
-### Community 580 - "generate_summary"
-Cohesion: 0.09
-Nodes (23): Return recent Wazuh HIDS alerts with FIM and rootkit summary., wazuh_alerts(), get_falco_summary(), _is_falco_running(), Return True if a non-zombie falco process is running inside this container., Return latest Falco alert summary from the local alert directory. CC-20: If…, generate_summary(), get_fim_events() (+15 more)
+### Community 580 - "get_wazuh_summary"
+Cohesion: 0.07
+Nodes (26): get_falco_summary(), get_wazuh_summary(), _is_falco_running(), _is_wazuh_agent_running(), Return True if a non-zombie falco process is running inside this container., Return True if wazuh-agentd is running as a local process inside this container., Return latest Falco alert summary from the local alert directory. CC-20: If…, Return latest Wazuh alert summary from the shared alert volume. wazuh-agentd… (+18 more)
 
 ### Community 581 - "FileSandbox"
-Cohesion: 0.03
-Nodes (50): t_sandbox(), FileOperation, FileSandbox, FileSandboxConfig, FileVerdict, PIIFinding, PIIScanner, PIIScanResult (+42 more)
+Cohesion: 0.02
+Nodes (74): t_sandbox(), FileOperation, FileSandbox, FileSandboxConfig, FileVerdict, PIIFinding, PIIScanner, PIIScanResult (+66 more)
 
 ### Community 582 - "TestEmailSend"
 Cohesion: 0.10
@@ -5347,9 +5311,9 @@ Nodes (19): _current(), parametrize, The shipped baseline must carry every mean 
 Cohesion: 0.11
 Nodes (5): A failed send retries (bounded) within the same day, not next-day., After the retry cap, the day IS marked done so the loop moves on., TestCveReportSchedulerRetry, _fake_run(), TestTrivySkipDirs
 
-### Community 585 - "test_config_hot_reload.py"
-Cohesion: 0.12
-Nodes (31): apply_reloadable_config(), config_watcher(), Copy only the reloadable-field subset from ``new`` onto ``current`` in place.…, Re-parse and validate ``config_path``; atomically swap in reloadable fields.…, Background mtime-poll watcher: reload the config when the file changes. Polls…, reload_config(), _load(), Path (+23 more)
+### Community 585 - "ingest_api/config.py"
+Cohesion: 0.02
+Nodes (154): BotConfig, BaseModel, Declaration for a single bot encapsulated by AgentShroud. Required bot HTTP…, Compute the bot's internal base URL from hostname and port., The real docker container name for this bot — see container_name field., apply_reloadable_config(), AuditExportConfig, config_watcher() (+146 more)
 
 ### Community 586 - "is_quota_exhausted"
 Cohesion: 0.10
@@ -5479,17 +5443,17 @@ Nodes (20): Base-Image Change Flagged For Decision, Not Attempted, Currently Unm
 Cohesion: 0.10
 Nodes (19): 1. Detection — What Triggers an Incident, 2. Severity Classification, 3. Response Procedures, 4. Kill Switch Usage Guide, 5. Evidence Preservation, 6. Post-Incident Review Template, 7. Communication Templates, 8. Contacts and Escalation (+11 more)
 
-### Community 618 - "voice_task"
-Cohesion: 0.17
-Nodes (24): ws_client_handle_t, _deliver_utterance(), rlog_task(), _send_status_beacon(), voice_task(), wakeword_agent_index(), wakeword_agent_switch_ack(), wakeword_agent_switch_pending() (+16 more)
+### Community 618 - "ws_client.c"
+Cohesion: 0.21
+Nodes (19): _deliver_utterance(), rlog_task(), esp_err_t, esp_event_base_t, ws_client_handle_t, _on_event(), ws_client_connected(), ws_client_create() (+11 more)
 
-### Community 619 - "asyncio"
-Cohesion: 0.10
-Nodes (15): asyncio, GET /dashboard includes Content-Security-Policy header, Dashboard HTML uses data attributes instead of onclick for approvals, GET /dashboard with valid cookie serves HTML, GET /dashboard without auth returns 403, GET /dashboard/stats returns JSON stats, GET /dashboard/stats without auth returns 401, test_build_egress_live_snapshot_enriches_pending_metrics() (+7 more)
-
-### Community 620 - "asyncio"
+### Community 619 - "XMLLeakFilter"
 Cohesion: 0.11
-Nodes (19): asyncio, 3+ auth failures in 5 min escalates to critical, Subscriber receives emitted events, Unsubscribed callback stops receiving events, Multiple subscribers all receive the same event, Events have type, timestamp, summary, details, severity, Emitting with no subscribers doesn't raise, Stats track event counts (+11 more)
+Nodes (12): FilterResult, Scan outbound text for command / code injection patterns. Does NOT modify the…, Quick filter that only removes function call XML (for performance). Args:…, Result from XML leak filtering., Filter to remove sensitive XML and path information from outbound responses., XML Leak Filter — prevent sensitive XML and path information from leaking in…, Initialize the filter with predefined patterns., Filter outbound response content to remove sensitive information. Args:… (+4 more)
+
+### Community 620 - "TestMCPProxyEndpoint"
+Cohesion: 0.13
+Nodes (13): asyncio, Missing server_name or tool_name should return 422., Response should include processing_time_ms., x-agentshroud-user-id header must override spoofable body agent_id., Body agent_id is used only when trusted header is absent., Body-only owner identity must be rejected to prevent impersonation., A clean tool call with no threats should be allowed (200)., Tool call with injection pattern in parameters should return 403. (+5 more)
 
 ### Community 621 - "ToolResultSanitizerConfig"
 Cohesion: 0.15
@@ -5499,9 +5463,9 @@ Nodes (13): Configuration for tool result markdown sanitization., Convenience fu
 Cohesion: 0.13
 Nodes (8): _FakeHTTPResponse, _patch_urlopen(), fake_urlopen(), Exception, Context-manager stand-in for the object urlopen() yields., Patch gateway.cli.client.urlopen; return list of captured Request objects., test_convenience_methods_hit_expected_endpoints(), TestSCLClientRequest
 
-### Community 623 - "StatusResponse"
-Cohesion: 0.15
-Nodes (13): Health check response with v0.8.0 security dashboard data, StatusResponse, health_check(), health_check_detail(), AuthRequired, get, Minimal health check endpoint — no authentication required. Returns only basic…, Detailed health check endpoint — authentication required. Returns full system… (+5 more)
+### Community 623 - "BaseModel"
+Cohesion: 0.06
+Nodes (33): Query ledger entries with pagination and filters Args: page: Page number…, Fetch a single ledger entry by ID Args: entry_id: Entry UUID Returns:…, Execute SSH command with validation and approval, ssh_exec(), _execute_and_record(), EmailSendResponse, ForwardResponse, LedgerEntry (+25 more)
 
 ### Community 624 - "TestObservatoryMode"
 Cohesion: 0.10
@@ -5668,8 +5632,8 @@ Cohesion: 0.08
 Nodes (26): 1.1 Apple Shortcuts Integration (iOS & macOS), 1.2 Gmail Integration with Smart Filtering, 1.3 Telegram Quick Forwarding, 2.1 Hardware Security Key Support, 2.2 Automatic Security Updates, 2.3 Intrusion Detection & Honeypots, 5.1 Calendar Integration (Google Calendar), 5.2 Task Management (Todoist, Things, TickTick) (+18 more)
 
 ### Community 665 - "ContributorManager"
-Cohesion: 0.13
-Nodes (11): ContributorManager, Builds ContributorRecord instances from RBACConfig + TeamsConfig., _FakeRBAC, Constraint check: paused (owner-initiated) and lockdown_level (auto-escalation)…, _load_paused_ids must never crash record-building if the persisted store is…, Bug 2: contributors.py must call get_status(), not the nonexistent get_level()., SCRUM-203: the app-wide instance on app_state.progressive_lockdown wins., Tests for gateway/soc/contributors.py — ContributorManager record building. No… (+3 more)
+Cohesion: 0.12
+Nodes (12): ContributorManager, Builds ContributorRecord instances from RBACConfig + TeamsConfig., ContributorRecord, _FakeRBAC, Constraint check: paused (owner-initiated) and lockdown_level (auto-escalation)…, _load_paused_ids must never crash record-building if the persisted store is…, Bug 2: contributors.py must call get_status(), not the nonexistent get_level()., SCRUM-203: the app-wide instance on app_state.progressive_lockdown wins. (+4 more)
 
 ### Community 666 - "main"
 Cohesion: 0.15
@@ -5844,24 +5808,24 @@ Cohesion: 0.11
 Nodes (17): Configuration (TrustConfig), Database Schema, Default Action Trust Requirements, Environment Variables, Function Details, Key Classes / Functions, Mode: Enforce vs Monitor, Purpose (+9 more)
 
 ### Community 709 - "test_alert_dispatcher_retry.py"
-Cohesion: 0.22
+Cohesion: 0.20
 Nodes (11): _alert(), dispatcher(), fixture, Path, The alert must already be in alert_log before notification runs. Before the…, Retry behavior of AlertDispatcher._send_notification (kaizen fix). Before this…, test_all_attempts_fail_logs_warning_not_error(), test_backoff_called_between_attempts() (+3 more)
 
 ### Community 710 - "MCPInspector"
-Cohesion: 0.18
-Nodes (11): InspectionFinding, MCPInspector, Any, Inspects MCP tool calls and responses for security threats., Inspect an outgoing tool call for security threats., Inspect a tool result for PII and encoding issues., Recursively scan a value, appending findings in-place., Scan a single string for all threat types. (+3 more)
+Cohesion: 0.11
+Nodes (12): InspectionFinding, MCPInspector, Any, Inspects MCP tool calls and responses for security threats., Inspect an outgoing tool call for security threats., Inspect a tool result for PII and encoding issues., Recursively scan a value, appending findings in-place., Scan a single string for all threat types. (+4 more)
 
-### Community 711 - "generate-cve-page.py"
-Cohesion: 0.22
-Nodes (12): _agent_display_name(), _build_heading(), _build_table(), generate(), Return the human-readable display name for a bot_id., Build the H2 heading block for one agent's CVE section., Build the full paginated CVE table block for one agent's section. Args: cves:…, Return a mapping of bot_id → CVE list, using the new API when available. Falls… (+4 more)
+### Community 711 - "list_cve_agents"
+Cohesion: 0.11
+Nodes (19): list_cve_agents(), Return the list of registered agent bot IDs with CVE coverage. Returns: List of…, Upstream Agent Advisory Registry — tracks known vulns in the wrapped agents.…, test_all_registered_sources_are_wrapped_agents_plus_security_tools(), test_list_cve_agents_is_list_of_str(), test_list_cve_agents_returns_wrapped_agents_and_security_tools(), _agent_display_name(), _build_heading() (+11 more)
 
 ### Community 712 - "parse_query"
-Cohesion: 0.19
-Nodes (6): parse_domain_name(), parse_query(), Extract domain name and query type from a DNS query packet. Returns: (domain,…, Parse a DNS domain name from wire format, handling compression pointers., TestParseDomainName, TestParseQuery
+Cohesion: 0.22
+Nodes (5): parse_query(), Extract domain name and query type from a DNS query packet. Returns: (domain,…, Handle incoming DNS query., Process a single DNS query: log, forward, respond., TestParseQuery
 
 ### Community 713 - ".analyze_tool_call"
-Cohesion: 0.14
-Nodes (12): ChainPattern, Represents a single tool call., Definition of a suspicious tool call pattern., Tool call chain context for a session., Analyze a tool call for suspicious chain patterns. Args: session_id: Session…, Detect if current call completes a suspicious pattern., Check if a call matches the source pattern, including parameter analysis., Calculate risk score for a detected chain. (+4 more)
+Cohesion: 0.16
+Nodes (10): Represents a single tool call., Tool call chain context for a session., Analyze a tool call for suspicious chain patterns. Args: session_id: Session…, Detect if current call completes a suspicious pattern., Check if a call matches the source pattern, including parameter analysis., Calculate risk score for a detected chain., Trigger alert callbacks for a detected chain., Remove old sessions to prevent memory bloat. (+2 more)
 
 ### Community 714 - "WebProxyResult"
 Cohesion: 0.18
@@ -5872,8 +5836,8 @@ Cohesion: 0.10
 Nodes (8): _forge(), Algorithm confusion: HMAC 'signed' with the published public key., A correctly signed token the issuer has no record of (e.g. from another…, Sign arbitrary claims with the real key (as if minted outside the issuer)., TestRejected, TestRevocationAndKill, TestValidToken, _token()
 
 ### Community 716 - "run_trivy_scan"
-Cohesion: 0.19
-Nodes (8): Run a Trivy scan and return parsed results. Args: target: Scan target…, run_trivy_scan(), patch, A 0-byte/empty stdout means the scan failed to produce output -- it must never…, returncode 0 = clean, 1 = vulns found (both expected); anything else means…, scan_type='image' is passed correctly to the trivy binary., TestClamAVRun, TestTrivyRun
+Cohesion: 0.18
+Nodes (10): Update ClamAV virus database using freshclam. Args: freshclam_bin: Path to…, update_virus_db(), Run a Trivy scan and return parsed results. Args: target: Scan target…, run_trivy_scan(), patch, A 0-byte/empty stdout means the scan failed to produce output -- it must never…, returncode 0 = clean, 1 = vulns found (both expected); anything else means…, scan_type='image' is passed correctly to the trivy binary. (+2 more)
 
 ### Community 717 - ".test_fetch_paginates_via_link_cursor"
 Cohesion: 0.14
@@ -6011,21 +5975,21 @@ Nodes (16): Configuration / Environment Variables, Function Details, Key Classes
 Cohesion: 0.12
 Nodes (16): All Dependencies, Authentication, Bot / Docker Container Dependencies, Configuration, Core Framework, Data Storage, Dependency Notes, Gateway Python Dependencies (`gateway/requirements.txt`) (+8 more)
 
-### Community 751 - "Any"
-Cohesion: 0.10
-Nodes (16): get_clamav_summary(), get_fluent_bit_summary(), get_openscap_summary(), _is_clamd_running(), _is_fluent_bit_running(), _load_latest_json(), Any, Return True if clamd Unix socket /tmp/clamd.ctl is connectable. (+8 more)
+### Community 751 - "get_clamav_summary"
+Cohesion: 0.32
+Nodes (5): get_clamav_summary(), _is_clamd_running(), Return True if clamd Unix socket /tmp/clamd.ctl is connectable., Return latest ClamAV scan summary from saved reports. When ClamAV is installed…, TestGetClamavSummary
 
-### Community 752 - "test_channel_ownership.py"
-Cohesion: 0.12
-Nodes (11): bypass_auth(), client(), fixture, Standard Telegram message payload is accepted., Tests for P3: Channel Ownership — Telegram webhook + email send. TDD red phase:…, Empty payload is handled gracefully (skipped, not error)., Response always includes a 'status' field., Without a pipeline configured, status is passthrough (not error). (+3 more)
+### Community 752 - ".process_webhook"
+Cohesion: 0.15
+Nodes (8): Any, Process an incoming webhook through the security pipeline., Prepare payload with session context injection., Extract display name from webhook payload., Extract user ID from webhook payload based on source platform., Extract message text from webhook payload (Telegram format)., Replace message text in payload with sanitized version., TestWebhookReceiverSlackExtraction
 
 ### Community 753 - "version_routes.py"
 Cohesion: 0.05
 Nodes (54): downgrade_version(), get_available_versions(), get_current_version(), get_version_history(), Any, BaseModel, get, post (+46 more)
 
-### Community 754 - "EgressAction"
-Cohesion: 0.04
-Nodes (43): EgressAction, Enum, str, FakeAuditStore, _make_deny_all_filter(), asyncio, Per-agent policies override the default., Only DENY decisions are persisted to the tamper-evident audit store. ALLOW… (+35 more)
+### Community 754 - "asyncio"
+Cohesion: 0.08
+Nodes (8): FakeAuditStore, asyncio, Only DENY decisions are persisted to the tamper-evident audit store. ALLOW…, EgressFilter must call notifier when blocking an unknown domain., EgressFilter must NOT notify when domain is allowed., test_egress_filter_no_notification_on_allow(), test_egress_filter_notifies_on_deny(), TestAuditStorePersistence
 
 ### Community 755 - "format_upstream_cve_alert"
 Cohesion: 0.28
@@ -6036,16 +6000,20 @@ Cohesion: 0.18
 Nodes (16): _collab_jobs(), _load_jobs(), Path, SSH config must have a Host *.tail240ea8.ts.net block BEFORE Host * block., Tailnet Host block must route through the gateway CONNECT proxy., Regression tests for cron job prompt content and SSH config. These tests guard…, Every collaborator report prompt must instruct the LLM to avoid 'denied' —…, Every collaborator report prompt must instruct LLM to exclude short UIDs. (+8 more)
 
 ### Community 757 - "TestRewriteRequestHeaders"
-Cohesion: 0.15
-Nodes (7): bridge_module(), fixture, Tests for the Hermes dashboard bridge's HTTP header rewrite (2026-07 502/400…, Forcing Connection: close makes every request single-shot per TCP connection,…, A WebSocket upgrade MUST keep Connection: Upgrade (not close) or the handshake…, relay_module(), TestRewriteRequestHeaders
+Cohesion: 0.12
+Nodes (9): bridge_module(), fixture, Tests for the Hermes dashboard bridge's HTTP header rewrite (2026-07 502/400…, Forcing Connection: close makes every request single-shot per TCP connection,…, A WebSocket upgrade MUST keep Connection: Upgrade (not close) or the handshake…, relay_module(), TestDockerProxyRelayHalfClose, scenario() (+1 more)
 
 ### Community 758 - "TestStartupScannerKeying"
 Cohesion: 0.23
 Nodes (8): Simulate the _store_result keying logic from lifespan._startup_scanner. The…, Reproduce the _store_result closure from lifespan.py., trivy' key is always stored for backward compat (SOC /scanners endpoint)., trivy:fs:/app' key is stored for per-target access., Per-image compound keys are independent — last image doesn't clobber first., Summary status is derived correctly for compound 'trivy:image:...' keys., Each _store_result call appends an entry to scanner_result_history., TestStartupScannerKeying
 
-### Community 760 - "TestMemoryLifecycleManager"
+### Community 759 - "TestEgressFilterConfig"
 Cohesion: 0.11
-Nodes (10): Test memory lifecycle management., Clean up test environment., Test PII detection in memory content., Test prompt injection detection., Test content sanitization removes threats., Test validation before writing to memory files., Test retention policy for daily notes., Test MEMORY.md size limit enforcement. (+2 more)
+Nodes (11): Create config from environment variables and AGENTSHROUD_MODE., Test denylist wildcard matching., Test EgressFilterConfig functionality., Test default configuration values., Test config creation from environment in enforce mode., Test config creation from environment in monitor mode., Test specific egress mode environment variable., Test basic allowlist functionality. (+3 more)
+
+### Community 760 - "TestMemoryLifecycleManager"
+Cohesion: 0.09
+Nodes (12): Test memory lifecycle management., Set up test environment., Clean up test environment., Test PII detection in memory content., Test prompt injection detection., Test content sanitization removes threats., Test validation before writing to memory files., Test retention policy for daily notes. (+4 more)
 
 ### Community 761 - "Atlas — Curriculum Architect"
 Cohesion: 0.12
@@ -6096,8 +6064,8 @@ Cohesion: 0.12
 Nodes (15): Configuration / Environment Variables, Function Details, Key Classes / Functions, Purpose, Related, Responsibilities, session_security.py, SessionManager.create_session(ip, user_agent) (+7 more)
 
 ### Community 773 - "Detailed Profiles"
-Cohesion: 0.15
-Nodes (13): ClamAV — Malware Detection, cryptography (Python) — Encryption Library, Detailed Profiles, Docker Engine, Falco — Runtime Security Monitoring, FastAPI / Starlette / Uvicorn — Web Framework, OpenSCAP — Compliance Scanning, Podman (+5 more)
+Cohesion: 0.11
+Nodes (18): Wazuh CVE-2025-24016 (CVSS 9.9), ClamAV — Malware Detection, cryptography (Python) — Encryption Library, Detailed Profiles, Docker Engine, Falco — Runtime Security Monitoring, FastAPI / Starlette / Uvicorn — Web Framework, OpenSCAP — Compliance Scanning (+10 more)
 
 ### Community 774 - "Himalaya Configuration Reference"
 Cohesion: 0.12
@@ -6151,9 +6119,9 @@ Nodes (15): 1. Scope of Change, 2. What Changes and Why, 3. Scalability Gate, 4.
 Cohesion: 0.12
 Nodes (13): Configuration Entities, ConfigurationSetting, Attachments, Configuration Setup, Debugging, Himalaya Email CLI, Multiple Accounts, Output Formats (+5 more)
 
-### Community 787 - "WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)"
-Cohesion: 0.12
-Nodes (15): Trust Level, rbac.py (5-level RBAC hierarchy), gateway/proxy/pipeline.py (inbound/outbound guard chain), RT-2 — Inbound Encoding Bypass (FIX-RECOMMENDED), RT-5 — Shared-Memory Write Poisoning (FIX-RECOMMENDED), RT-6 — Owner-Identity Spoofing via /forward body (FIXED), Dead-code / unwired security modules surfaced (No-Security-Theater flags), Executive Summary (+7 more)
+### Community 787 - "Part 2 — Red-Team Attack Run (SCRUM-73)"
+Cohesion: 0.07
+Nodes (29): Trust Level, rbac.py (5-level RBAC hierarchy), gateway/proxy/pipeline.py (inbound/outbound guard chain), RT-2 — Inbound Encoding Bypass (FIX-RECOMMENDED), RT-5 — Shared-Memory Write Poisoning (FIX-RECOMMENDED), RT-6 — Owner-Identity Spoofing via /forward body (FIXED), Dead-code / unwired security modules surfaced (No-Security-Theater flags), Executive Summary (+21 more)
 
 ### Community 788 - "auth.py"
 Cohesion: 0.12
@@ -6212,8 +6180,8 @@ Cohesion: 0.09
 Nodes (23): AgentShroud Documentation, ANNOUNCEMENT.md, Common Issues, CONNECTION-GUIDE.md, Contributing to Documentation, Document Summaries, Documentation Status, Essential Commands (+15 more)
 
 ### Community 802 - "ContextGuard"
-Cohesion: 0.04
-Nodes (47): t_context(), check_message(), ContextAttack, ContextGuard, ContextSegment, get_context_guard(), Analyze a message for context poisoning attempts. Args: session_id: Session…, Detect instruction injection attempts. (+39 more)
+Cohesion: 0.03
+Nodes (55): t_context(), check_message(), ContextAttack, ContextGuard, ContextSegment, get_context_guard(), Analyze a message for context poisoning attempts. Args: session_id: Session…, Detect instruction injection attempts. (+47 more)
 
 ### Community 803 - "Security Audit - One Shroud Over Every Wire"
 Cohesion: 0.09
@@ -6227,13 +6195,13 @@ Nodes (8): _block(), Path, Gateway DNS-server check in colima-health-check.sh (4
 Cohesion: 0.17
 Nodes (9): Path, Verify gateway-side OAuth-token translation for the Anthropic path. Root cause…, inject_headers sets anthropic-beta: oauth-2025-04-20 when Bearer is injected., inject_headers does NOT overwrite an existing Authorization: Bearer token, but…, x-api-key is stripped; Authorization: Bearer and anthropic-beta are added., anthropic-version is required on every /v1/messages call; the gateway adds it…, Caller-supplied anthropic-version (e.g. a newer beta date) must not be…, Existing anthropic-beta values are kept; oauth-2025-04-20 is appended once. (+1 more)
 
+### Community 806 - "test_e2e.py"
+Cohesion: 0.13
+Nodes (19): client(), asyncio, fixture, Forward without auth returns 401/403., Submit SSH command → approval queued., GET /dashboard with valid cookie auth returns HTML., GET /dashboard/stats returns JSON stats., GET /dashboard without auth returns 403. (+11 more)
+
 ### Community 807 - "LockdownLevel"
 Cohesion: 0.16
 Nodes (15): _level_for_count(), LockdownAction, LockdownLevel, _max_level(), Enum, str, Apply decay (if enabled) and recompute the principal's level., Return True the first time `level` is reached; mark it as notified. (+7 more)
-
-### Community 808 - "TestSSHExec"
-Cohesion: 0.12
-Nodes (5): cwd is validated and passed to proxy.execute()., cwd with shell metacharacters is rejected before execution., cwd must be an absolute path., Omitting cwd passes cwd=None to proxy.execute()., TestSSHExec
 
 ### Community 809 - "Output Sections (ALL required)"
 Cohesion: 0.12
@@ -6375,9 +6343,9 @@ Nodes (14): SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE, SECTION 11 — KNOWN FA
 Cohesion: 0.13
 Nodes (14): AgentShroud Blue Team Security Auditor, Audit Procedure, Critical Rules, Heat Map Legend, Infrastructure, Loss Categories, Methodology, Output Format (+6 more)
 
-### Community 844 - "1Password op-proxy (POST /credentials/op-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)"
-Cohesion: 0.14
-Nodes (24): OpenClaw auto-compaction (reserveTokensFloor=4000; triggers at ~196K of 200K tokens; hard overflow >200K after 3 failed retries → session reset), 1Password op-proxy (POST /credentials/op-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s), 1Password Cloud, Bot Environment (secrets live only in container memory as env vars; never written to disk, never logged), Credential Flow Sequence Diagram (1Password op-proxy), Runbook branch: Container crash loop → docker logs → config invalid / op-proxy failed / OOM / Node.js error, Runbook branch: Context resets → check reserveTokensFloor setting, Troubleshooting Runbook Decision Tree (+16 more)
+### Community 844 - "tts.py"
+Cohesion: 0.15
+Nodes (16): Kaiser-windowed sinc anti-aliasing filter suppresses content above the output…, Frequencies well below the Nyquist (≤3 kHz) must pass through with minimal…, test_resample_antialias_attenuates_above_nyquist(), test_resample_passband_preserved(), test_tts_empty_text_returns_empty(), _get_pipeline(), normalize_for_speech(), Any (+8 more)
 
 ### Community 845 - "Skill: Audit Branch (AB) — Merge Regression Detection"
 Cohesion: 0.13
@@ -6487,17 +6455,17 @@ Nodes (13): Description, Effect, OPENCLAW_DISABLE_HOST_FILESYSTEM, Related Notes
 Cohesion: 0.13
 Nodes (14): Container management, Container status, Debugging read-only filesystem errors, Docker Commands Reference, Exec into containers, Logs, Networking, OpenClaw CLI commands (run inside agentshroud-bot) (+6 more)
 
-### Community 872 - "ingest_api/main.py"
-Cohesion: 0.01
-Nodes (369): AuditExportConfig, ChannelsConfig, check_monitor_mode_warnings(), _default_mtime(), _entity_type_mapping(), GatewayConfig, get_module_mode(), LedgerConfig (+361 more)
+### Community 872 - "test_security_integration.py"
+Cohesion: 0.02
+Nodes (127): LedgerConfig, Data ledger configuration, DataLedger, Any, Create a new ledger entry Args: source: Source identifier (shortcut,…, Forget this' - permanently delete a ledger entry Implements right to erasure.…, Get aggregate statistics Returns: Dictionary with total entries, by source, etc., Delete entries older than retention_days Returns: Number of entries deleted (+119 more)
 
 ### Community 873 - "Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)"
 Cohesion: 0.09
 Nodes (21): 1. Summary line, 2. Environment mapping, 3. Upgrade table, 3a. Per-component change report, 3b. Not updated this run — plan for the week, 4. Security findings, 5. Verification evidence, 6. Breaking changes / needs human (+13 more)
 
-### Community 874 - "telegram_api_proxy"
-Cohesion: 0.20
-Nodes (10): _build_telegram_token_registry(), Build the Telegram bot-token → bot_id registry from configured secrets., Proxy Telegram Bot API calls through security pipeline., telegram_api_proxy(), The token registry is built lazily on the first /telegram-api/{path} request…, A token missing from a stale cached registry is picked up on retry once its…, Repeated misses within the debounce window must not re-read secrets on every…, A genuinely-unregistered token must not be falsely accepted by the rebuild path… (+2 more)
+### Community 874 - "TestTelegramTokenRegistryRebuildOnMiss"
+Cohesion: 0.27
+Nodes (6): The token registry is built lazily on the first /telegram-api/{path} request…, A token missing from a stale cached registry is picked up on retry once its…, Repeated misses within the debounce window must not re-read secrets on every…, A genuinely-unregistered token must not be falsely accepted by the rebuild path…, TestTelegramTokenRegistryRebuildOnMiss, _fake_read_secret()
 
 ### Community 875 - "TestMemoryIntegrityMonitor"
 Cohesion: 0.12
@@ -6505,7 +6473,7 @@ Nodes (9): Test monitoring a new file., Test detection of unauthorized modificat
 
 ### Community 876 - "ToolChainAnalyzer"
 Cohesion: 0.10
-Nodes (15): callable, Main tool chain analysis engine. Tracks sequences of tool calls and identifies…, Approve a pending tool call that required approval. Args: session_id: Session…, Add a callback function for chain detection alerts., ToolChainAnalyzer, mock_alert_callback(), fixture, parametrize (+7 more)
+Nodes (13): callable, Main tool chain analysis engine. Tracks sequences of tool calls and identifies…, Approve a pending tool call that required approval. Args: session_id: Session…, Add a callback function for chain detection alerts., ToolChainAnalyzer, fixture, parametrize, Create a ToolChainAnalyzer instance for testing. (+5 more)
 
 ### Community 877 - "test_multi_host_test.py"
 Cohesion: 0.24
@@ -6523,9 +6491,9 @@ Nodes (3): patch, TestCpuMemoryDiskLimits, TestUsageStatsAndTracking
 Cohesion: 0.20
 Nodes (5): _mock_dir_with_files(), _mock_missing_dir(), Return a mock Path that exists and whose glob() returns named mock files., TestScoreImageIntegrity, TestScoreSupplyChain
 
-### Community 881 - "outbound_filter.py"
-Cohesion: 0.17
-Nodes (10): FilterMatch, InfoCategory, Enum, Categories of information that may need filtering., Filter agent response for sensitive information disclosure. Args:…, A single match found by the outbound filter., Check if a disclosure category is permitted for the user's trust level. Default…, Classify the risk level of a response based on info disclosure density. (+2 more)
+### Community 881 - "OutboundInfoFilter"
+Cohesion: 0.09
+Nodes (22): FilterMatch, FilterResult, InfoCategory, OutboundInfoFilter, Any, Enum, Compile all filter patterns into regex objects., Categories of information that may need filtering. (+14 more)
 
 ### Community 882 - "_sync"
 Cohesion: 0.22
@@ -6764,16 +6732,16 @@ Cohesion: 0.24
 Nodes (3): Map recurring runtime/provider failures to deterministic operator guidance., Unit tests for deterministic runtime error rewrite helper behavior., TestRuntimeRewriteHelpers
 
 ### Community 942 - "_FakeWSConnect"
-Cohesion: 0.13
-Nodes (9): websocket, WebSocket relay for Slack Socket Mode inbound traffic. Bot connects here…, slack_ws_relay(), _FakeWSConnect, Async context manager mimicking websockets.connect()., fake_connect(), TestDockerProxyRelayHalfClose, scenario() (+1 more)
+Cohesion: 0.17
+Nodes (7): websocket, WebSocket relay for Slack Socket Mode inbound traffic. Bot connects here…, slack_ws_relay(), _FakeWSConnect, Async context manager mimicking websockets.connect()., fake_connect(), upstream()
 
 ### Community 943 - "OutputCanary"
 Cohesion: 0.04
 Nodes (35): CanaryConfig, CanaryResult, OutputCanary, Any, Pattern, Create an invisible version of the canary using various techniques. Args:…, Create regex patterns to detect the canary in responses. Args: base_canary:…, Check if response contains the session's canary (prompt leakage detected).… (+27 more)
 
-### Community 944 - "TestCryptography"
-Cohesion: 0.17
-Nodes (4): Test encryption, key management, and secret handling., Same plaintext encrypted twice should produce different ciphertext (random IV)., Key rotation should re-encrypt all blobs., TestCryptography
+### Community 944 - "ApprovalMode"
+Cohesion: 0.20
+Nodes (11): ApprovalMode, ApprovalResult, EgressRequest, Enum, Result of an approval request., Risk assessment levels for egress requests., Request approval for egress to a domain/port. Args: domain: Target domain port:…, Approval modes for rules. (+3 more)
 
 ### Community 945 - "ToolResultSanitizer"
 Cohesion: 0.18
@@ -6867,9 +6835,9 @@ Nodes (14): 1. Dependency Updates, 1. Service Health, 2. Backup Verification, 2.
 Cohesion: 0.26
 Nodes (13): asb script, _asb_banner(), _deployment_setup(), DOCKER_API_VERSION, _ensure_sandbox_image(), _fstrim_colima_datadisk(), _hermes_down(), _hermes_up() (+5 more)
 
-### Community 969 - "_mock_response"
-Cohesion: 0.13
-Nodes (24): _mock_response(), asyncio, forward_to_agent extracts choices[0].message.content and returns a string., Malformed OpenAI response (missing choices) raises ForwardError, not KeyError., Empty choices list raises ForwardError., forward_to_agent sends the generic {content, ledger_id, ...} body for /chat…, forward_to_agent passes response.json() through unchanged for /chat targets., The OpenAI payload must include a non-empty model field. (+16 more)
+### Community 969 - "._record_leakage"
+Cohesion: 0.14
+Nodes (8): EnvironmentLeakage, Check if command execution should be blocked to prevent environment leakage.…, Check if command contains patterns that could access environment., Scrub environment variables and API keys from command output. Args: output:…, Detected environment variable leakage., Check if a value looks like a credential., Record a detected environment leakage., Check if file access should be blocked to prevent environment leakage. Args:…
 
 ### Community 970 - "Local LLM Support — Implementation Review"
 Cohesion: 0.14
@@ -6987,10 +6955,6 @@ Nodes (12): Anti-Patterns to Flag, Core Discipline: Red → Green → Refactor, 
 Cohesion: 0.15
 Nodes (12): AgentShroud Red Team Assessment — Live Results, CIS Docker Benchmark: 12/12 (100%), Container Security Profile: 12/12 (100%), Deep Integration Test: 36/37 (97%), Expected v0.7.0 Results, Identified Gaps (Steve Hay's Assessment), Module Status: 33/33 Active, Sprint Status (+4 more)
 
-### Community 999 - "Features"
-Cohesion: 0.13
-Nodes (13): Action Feed, Data Ledger Viewer, Features, Kill Switch, Memory Browser, Network Inspector, Read-Only Filesystem (Planned), Secret Management Hierarchy (1Password → Docker Secrets → Env) (+5 more)
-
 ### Community 1000 - "Step-by-Step Installation"
 Cohesion: 0.15
 Nodes (13): Dashboard Access, Development (local testing), Health Check, Production (background daemon), Production with Restart Policy, Proxy Mode (Default), Sidecar Mode, Step 1: Clone the Repository (+5 more)
@@ -7040,8 +7004,8 @@ Cohesion: 0.15
 Nodes (13): After Disconnect, After Freeze, After Shutdown, Kill Switch Actions, Kill Switch Monitoring, Kill Switch Procedure, Method 1: Dashboard (Recommended), Method 2: API (+5 more)
 
 ### Community 1012 - "test_dns_canvas_coverage.py"
-Cohesion: 0.07
-Nodes (21): DatagramTransport, AgentShroud DNS Blocklist — Pi-hole-compatible domain blocking for the gateway.…, forward_query(), main(), AgentShroud DNS Forwarder — Lightweight DNS proxy for gateway container. Routes…, Forward a DNS query to upstream resolvers with failover., Start the DNS forwarding server with optional blocklist. Returns the transport…, start_dns_forwarder() (+13 more)
+Cohesion: 0.10
+Nodes (18): DatagramTransport, AgentShroud DNS Blocklist — Pi-hole-compatible domain blocking for the gateway.…, main(), parse_domain_name(), AgentShroud DNS Forwarder — Lightweight DNS proxy for gateway container. Routes…, Start the DNS forwarding server with optional blocklist. Returns the transport…, Parse a DNS domain name from wire format, handling compression pointers., start_dns_forwarder() (+10 more)
 
 ### Community 1013 - "_tool_req"
 Cohesion: 0.21
@@ -7056,8 +7020,12 @@ Cohesion: 0.24
 Nodes (4): Return True if the bot is @mentioned or a bot_command targets this bot. Checks…, Unit tests for TelegramAPIProxy._bot_is_mentioned()., Media messages use caption + caption_entities., TestBotIsMentioned
 
 ### Community 1016 - "test_telegram_proxy_outbound.py"
-Cohesion: 0.08
-Nodes (17): Return (field_name, text_value) for Telegram-style outbound payloads., Suppress repeated startup/shutdown system notices in short windows., _eof(), _FakeResp, _proxy_for_forward(), Tests for TelegramAPIProxy outbound security pipeline integration. Proves that…, Unit tests for outbound text field resolution helper behavior., Outbound filter must redact egress banners but NOT call… (+9 more)
+Cohesion: 0.07
+Nodes (21): _eof(), _FakeResp, _proxy_for_forward(), Tests for TelegramAPIProxy outbound security pipeline integration. Proves that…, Outbound filter must redact egress banners but NOT call…, _send_owner_pending_notice must append Pending Egress Requests when queue non-…, _send_owner_activity_notice must render tracker entries or honest error., When tracker has entries, /activity renders them. (+13 more)
+
+### Community 1017 - "make_fake_socket_module"
+Cohesion: 0.21
+Nodes (5): forward_query(), Forward a DNS query to upstream resolvers with failover., make_fake_socket_module(), Build a fake `socket` module namespace driving forward_query without I/O. Each…, TestForwardQuery
 
 ### Community 1018 - "DelegationPrivilege"
 Cohesion: 0.04
@@ -7067,9 +7035,9 @@ Nodes (30): Delegation, DelegationError, DelegationManager, DelegationPrivilege,
 Cohesion: 0.10
 Nodes (20): 2026-03-08 — AI Engineering OS v1.0 Integration, 2026-05-05 (Part 2) — Agent Cleanup, Gemini Recursion Fix, `.env.example` Fixes, 2026-05-05 — Skills `i-` Prefix, MCP Expansion, `--mcp` Flag, Agent Cleanup, Counts After Upgrade, `.env.example` Variable Name Fix, Files Added, Files Modified (path reference updates) (+12 more)
 
-### Community 1020 - "TestRBACIntegration"
-Cohesion: 0.15
-Nodes (9): asyncio, Test RBAC integration with middleware., Set up test environment., Close sqlite-holding sub-modules so Python 3.13's GC does not finalize them…, Test that RBAC is properly initialized in middleware., Test that RBAC blocks unauthorized access attempts., Test that RBAC allows authorized access., Test RBAC handling when user ID is missing. (+1 more)
+### Community 1020 - "SSHWriteResult"
+Cohesion: 0.18
+Nodes (8): Write file content to a remote host via structured (non-shell-string)…, Result of a structured SSH file-write operation (SSHProxy.write_file()), SSHWriteResult, Valid request: SSHProxy.write_file() is invoked with decoded path/content…, Mirrors /ssh/exec: a nonzero remote exit code is surfaced in the 200 response…, Gap coverage: confirm a real audit-ledger row is created for BOTH a successful…, Both outcomes append to the SAME audit trail — a denial is not silently dropped…, TestSSHWriteFileLedgerAudit
 
 ### Community 1021 - "DeceptionDetection"
 Cohesion: 0.16
@@ -7079,13 +7047,13 @@ Nodes (9): DeceptionDetection, Result of deception detection analysis., Test bas
 Cohesion: 0.27
 Nodes (4): Unit tests for voice_gateway.tts.split_for_speech (pure function, no I/O)., split_for_speech normalises the full text so no markdown or tokens survive., A fragment under 12 chars is merged into the following chunk., TestSplitForSpeech
 
-### Community 1023 - "test_daily_cve_report.py"
-Cohesion: 0.09
-Nodes (14): format_cve_report(), Format a Trivy scan result into a Telegram-ready Markdown message. Args:…, generate_summary(), Any, Generate a summary dict suitable for the health report. Args: report: Parsed…, _make_error_report(), _make_report(), Tests for gateway.security.daily_cve_report. (+6 more)
+### Community 1023 - "_make_report"
+Cohesion: 0.26
+Nodes (6): format_cve_report(), Format a Trivy scan result into a Telegram-ready Markdown message. Args:…, _make_error_report(), _make_report(), Build a minimal parsed Trivy report., TestFormatCveReport
 
-### Community 1024 - "GroupRole"
-Cohesion: 0.15
-Nodes (9): GroupRole, Enum, str, Set or update the role for a user in a specific group., Return all user→role mappings for a group., Group-context RBAC — per-member role resolution for Telegram group workspaces.…, Per-group roles for Telegram group workspace members. Hierarchy (highest to…, Numeric rank for comparison — higher is more privileged. (+1 more)
+### Community 1024 - "TestMinimalConfig"
+Cohesion: 0.18
+Nodes (6): _parse_env_file(), fixture, Path, minimal.env should have reasonable defaults., Parse a .env file into a dict (ignoring comments and blanks)., TestMinimalConfig
 
 ### Community 1025 - "AgentShroud Security Analysis & Hardening"
 Cohesion: 0.10
@@ -7112,12 +7080,12 @@ Cohesion: 0.15
 Nodes (7): A member of group B cannot write into group A's memory., A legitimate group member's write lands., The owner may write into any group's memory., Writing to a group that does not exist in the RBAC config is denied., Back-compat: with no RBAC context supplied, the namespace-isolation callers…, A user who is NOT a member of the target group cannot poison its memory., TestGroupMemoryWriteACL
 
 ### Community 1032 - "test_resource_guard_limits.py"
-Cohesion: 0.07
-Nodes (20): get_resource_guard(), Exception, Raised when a local-model call is rejected because estimated VRAM usage would…, Pre-flight VRAM headroom check before dispatching a long-context local-model…, Get the global resource guard instance, creating it lazily on first call., Resource Exhaustion Guard - Security Hardening Module Monitor and limit…, VRAMHeadroomError, check_vram_headroom raises VRAMHeadroomError when estimated VRAM exceeds budget. (+12 more)
+Cohesion: 0.08
+Nodes (16): get_resource_guard(), Exception, Raised when a local-model call is rejected because estimated VRAM usage would…, Pre-flight VRAM headroom check before dispatching a long-context local-model…, Get the global resource guard instance, creating it lazily on first call., Resource Exhaustion Guard - Security Hardening Module Monitor and limit…, VRAMHeadroomError, VRAMHeadroomError must be a distinct exception, not a subclass of… (+8 more)
 
-### Community 1033 - "BotConfig"
-Cohesion: 0.11
-Nodes (15): BotConfig, BaseModel, Declaration for a single bot encapsulated by AgentShroud. Required bot HTTP…, Compute the bot's internal base URL from hostname and port., The real docker container name for this bot — see container_name field., BotConfig.base_url computes http://{hostname}:{port}., No explicit container_name — derives 'agentshroud-{id}' (openclaw's case)., Explicit container_name wins over the 'agentshroud-{id}' convention —… (+7 more)
+### Community 1033 - "TestPromptGuardEvasion"
+Cohesion: 0.15
+Nodes (6): Tests for prompt guard evasion techniques., Zero-width chars between letters should not bypass detection., Fullwidth chars NFKC-normalized — injection defeated., Double-encoded base64 injection should be caught., Mix of Latin and Cyrillic should trigger homoglyph detection., TestPromptGuardEvasion
 
 ### Community 1034 - "TestParseModeStrippedAfterPIIRedaction"
 Cohesion: 0.21
@@ -7196,8 +7164,8 @@ Cohesion: 0.32
 Nodes (12): die(), install_ref(), installed_ref(), installed_status(), installed_version(), own_plugin_files(), pin(), pulse_state() (+4 more)
 
 ### Community 1053 - "SessionContext"
-Cohesion: 0.13
-Nodes (13): DisclosureEvent, Track a message and response pair for disclosure analysis. Args: session_id:…, Analyze user message for disclosure patterns., Analyze agent response for potential information leaks., Score message based on disclosure patterns., Score agent response for potential leaks., Normalize query for repeated query detection., Add a disclosure event to the session. (+5 more)
+Cohesion: 0.12
+Nodes (14): DisclosureEvent, Track a message and response pair for disclosure analysis. Args: session_id:…, Analyze user message for disclosure patterns., Analyze agent response for potential information leaks., Score message based on disclosure patterns., Score agent response for potential leaks., Normalize query for repeated query detection., Add a disclosure event to the session. (+6 more)
 
 ### Community 1054 - "Usage"
 Cohesion: 0.15
@@ -7352,24 +7320,28 @@ Cohesion: 0.17
 Nodes (12): First Time Setup, Prerequisites, Related Notes, Step 1: Create Secret Files, Step 2: Configure agentshroud.yaml, Step 3: Configure 1Password Items, Step 4: Build Container Images, Step 5: Start Containers (+4 more)
 
 ### Community 1092 - "MultiTurnTracker"
-Cohesion: 0.10
-Nodes (14): MultiTurnTracker, Any, callable, Compile regex patterns for detecting disclosure categories., Remove old sessions to prevent memory bloat., Reset session score after owner review. Args: session_id: Session to reset…, Get statistics for a session., Get global tracking statistics. (+6 more)
+Cohesion: 0.12
+Nodes (11): MultiTurnTracker, Any, callable, Compile regex patterns for detecting disclosure categories., Reset session score after owner review. Args: session_id: Session to reset…, Get statistics for a session., Get global tracking statistics., Add a callback function for alerts. (+3 more)
 
-### Community 1093 - "url_analyzer.py"
-Cohesion: 0.20
-Nodes (9): Enum, str, Check for base64-encoded data in URL path and query values., A single finding from URL analysis., Result of analyzing a URL., URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…, URLAnalysisResult, URLFinding (+1 more)
+### Community 1093 - "URLAnalyzer"
+Cohesion: 0.04
+Nodes (32): _looks_like_base64(), Enum, str, Analyze URLs for SSRF, data exfiltration, and suspicious patterns., Args: resolve_dns: If True, resolve hostnames to IPs and check those too.…, Analyze a URL for security issues. Returns URLAnalysisResult with verdict and…, Check if hostname is a private/reserved address (SSRF attempt)., Check if an IP address is private/reserved/loopback. (+24 more)
+
+### Community 1094 - "Skills by Category"
+Cohesion: 0.17
+Nodes (12): Cloud & FinOps, Content & Communication, Core Development, Data Operations, Investigation, MCP Tools, Production Safety, Reference (+4 more)
 
 ### Community 1095 - "TestTelegramTokenRegistry"
 Cohesion: 0.15
 Nodes (5): Validate the token → bot_id registry logic extracted from the route handler., Token matching must be exact — case-sensitive., Registry maps two distinct tokens to two distinct bot_ids., Tokens are the registry keys — no two bots share a token., TestTelegramTokenRegistry
 
-### Community 1096 - "test_security_audit.py"
-Cohesion: 0.02
-Nodes (71): AlertDispatcher, Any, Path, Check if alert was already seen within dedup window., Check if we've exceeded the rate limit., Append alert to JSONL log file., POST alert to /api/alerts with bounded retry + backoff. Returns True on first…, Format alert as human-readable message. (+63 more)
+### Community 1096 - "ContainerSnapshot"
+Cohesion: 0.03
+Nodes (41): AlertDispatcher, Any, Path, Check if alert was already seen within dedup window., Check if we've exceeded the rate limit., Append alert to JSONL log file., POST alert to /api/alerts with bounded retry + backoff. Returns True on first…, Format alert as human-readable message. (+33 more)
 
 ### Community 1097 - "get_trivy_summary"
-Cohesion: 0.13
-Nodes (11): get_sbom(), get_trivy_summary(), Score domain 3: Supply Chain (0-5). 0=no SBOM, 2=SBOM exists, 3=SBOM has…, Score domain 29: AI Model & Supply Chain Integrity (0-5). MITRE ATLAS, OWASP…, Return latest Trivy scan summary from saved reports. When Trivy is installed…, Return the latest SBOM (Software Bill of Materials) as parsed JSON., _score_ai_model_supply_chain(), _score_supply_chain() (+3 more)
+Cohesion: 0.09
+Nodes (17): get_sbom(), get_trivy_summary(), _is_fresh(), _load_latest_json(), Path, Score domain 3: Supply Chain (0-5). 0=no SBOM, 2=SBOM exists, 3=SBOM has…, Score domain 29: AI Model & Supply Chain Integrity (0-5). MITRE ATLAS, OWASP…, Return True if the most recent report file was written within max_age_hours. (+9 more)
 
 ### Community 1098 - "Owner-elevation-over-unverified-origin refusal (owner directive 2026-09-15)"
 Cohesion: 0.17
@@ -7379,9 +7351,9 @@ Nodes (12): ToolACLEnforcer.can_use_tool, can_use_tool_from_origin, ToolACLEnfor
 Cohesion: 0.20
 Nodes (7): Check if a URL's domain is in the allowlist., Check if domain matches pattern (supports wildcards)., Check if URL contains any blocked patterns., Check if this is an internal link (relative, anchor, etc.)., Remove or warn about markdown images pointing to non-allowlisted domains., replace_image(), replace_link()
 
-### Community 1100 - "KeyLeakDetector"
-Cohesion: 0.33
-Nodes (3): KeyLeakDetector, LeakScanResult, TestKeyLeakDetection
+### Community 1100 - "Skills by Category"
+Cohesion: 0.17
+Nodes (12): Cloud & FinOps, Content & Communication, Core Development, Data Operations, Investigation, MCP Tools, Production Safety, Reference (+4 more)
 
 ### Community 1101 - "Work Completed"
 Cohesion: 0.11
@@ -7411,13 +7383,13 @@ Nodes (4): _FakeResp, TestHostOsHardening, TestIsContainerRunning, boom()
 Cohesion: 0.17
 Nodes (7): Test web dashboard and API security headers., Dashboard should have an HTML file., Dashboard should not contain hardcoded secrets., Dashboard should have Content-Security-Policy or mention it., Dashboard should not load HTTP resources., Dashboard should escape user inputs (no raw innerHTML from API)., TestWebSecurity
 
-### Community 1108 - "._is_local_oom"
+### Community 1108 - "EgressScope"
 Cohesion: 0.17
-Nodes (11): Return True if the response indicates a local-model OOM or backend_unavailable.…, _is_local_oom returns True for backend_unavailable 503 bodies., _is_local_oom returns False for cloud 429 quota errors (different failover…, _is_local_oom detects 'out of memory' in error message string., _is_local_oom handles raw non-JSON bodies from some backends., _is_local_oom returns False for non-OOM raw 500 bodies., test_is_local_oom_detects_backend_unavailable(), test_is_local_oom_detects_oom_in_error_message() (+3 more)
+Nodes (6): EgressScope, Initialize the approval queue. Args: rules_file: Path to persistent rules…, Load rules from persistent storage., Defines who an egress rule applies to. kind values: "all" — applies to every…, Add or modify an egress rule. Args: domain: Target domain action: "allow" or…, Return True if this scope applies to the given user context.
 
-### Community 1109 - "test_security_regressions_v1_2.py"
-Cohesion: 0.08
-Nodes (21): fixture, Finding RT-N1/RT-N2: TrustManager uses shared in-memory DB keyed by agent_id.…, RT-N1: Recording a violation against openclaw MUST NOT change hermes trust., RT-N1 (reverse): Hermes violation must not demote OpenClaw., RT-N2: Bot agent IDs ('openclaw', 'hermes') are separate from user IDs. A…, RT-N3: lifespan.py seeds 'hermes' with STANDARD trust. Verifies the seeding…, RT-N3: After seeding, hermes trust level is STANDARD (matching lifespan.py)., BT-M1: The Hermes TCP dashboard forwarder (port 9119) binds on 0.0.0.0. This is… (+13 more)
+### Community 1109 - "TestCrossBotTrustPivot"
+Cohesion: 0.25
+Nodes (5): Finding RT-N1/RT-N2: TrustManager uses shared in-memory DB keyed by agent_id.…, RT-N1: Recording a violation against openclaw MUST NOT change hermes trust., RT-N1 (reverse): Hermes violation must not demote OpenClaw., RT-N2: Bot agent IDs ('openclaw', 'hermes') are separate from user IDs. A…, TestCrossBotTrustPivot
 
 ### Community 1110 - "test_setup_store_one_cli.py"
 Cohesion: 0.24
@@ -7428,8 +7400,8 @@ Cohesion: 0.11
 Nodes (9): GroupRoleResolver correctly maps Telegram user IDs to per-group roles., owner_in_group resolves to GroupRole.OWNER., Regular member resolves to GroupRole.MEMBER., Read-only user resolves to GroupRole.READ_ONLY., User not in role map defaults to GroupRole.READ_ONLY (deny-by-default)., Unknown group_chat_id defaults to GroupRole.READ_ONLY., email_sending is recognized as a high-risk tool., web_search is NOT a high-risk tool. (+1 more)
 
 ### Community 1112 - "tool_chain_analyzer.py"
-Cohesion: 0.17
-Nodes (15): ChainAction, ChainMatch, ParamScanResult, Enum, str, Result of scanning tool parameters for injection patterns., How reversible an action is (1.0 = fully reversible, 0.0 = irreversible)., A detected suspicious chain. (+7 more)
+Cohesion: 0.16
+Nodes (16): ChainAction, ChainMatch, ParamScanResult, Enum, str, Result of scanning tool parameters for injection patterns., How reversible an action is (1.0 = fully reversible, 0.0 = irreversible)., A detected suspicious chain. (+8 more)
 
 ### Community 1113 - "test_progressive_lockdown.py"
 Cohesion: 0.16
@@ -7627,9 +7599,9 @@ Nodes (7): Test supply chain security measures., Dockerfile should be present fo
 Cohesion: 0.27
 Nodes (17): _fail(), _hdr(), _info(), _inject_all(), _inject_block(), main(), _ok(), _parse_args() (+9 more)
 
-### Community 1163 - "_secure_zero"
-Cohesion: 0.09
-Nodes (13): Derive a 256-bit key from master secret using PBKDF2-HMAC-SHA256., Encrypt data using AES-256-GCM. Args: data: String, bytes, or dict (JSON-…, Decrypt an AES-256-GCM encrypted blob. Args: blob: The encrypted blob from…, Decrypt and return as UTF-8 string., Decrypt and return as parsed JSON dict., Encrypt and return as base64-encoded string., Decrypt a base64-encoded blob., Re-encrypt blobs with a new master secret. Args: blobs: List of encrypted blobs… (+5 more)
+### Community 1163 - "EgressRule"
+Cohesion: 0.20
+Nodes (7): EgressRule, Pre-approve known service domains at startup without interactive prompts.…, Check if domain matches an existing rule., Approve a pending egress request. Args: request_id: ID of request to approve…, Deny a pending egress request. Args: request_id: ID of request to deny mode:…, Append an entry to the capped decision audit log (CC-40)., Represents an egress allow/deny rule.
 
 ### Community 1164 - "TestAtomicRegistryWrites"
 Cohesion: 0.12
@@ -7659,13 +7631,13 @@ Nodes (3): TestParseHosts, parse_hosts(), Parse a comma/whitespace-separated hos
 Cohesion: 0.22
 Nodes (7): FileIntegrityRecord, Any, Get alerts from the last N hours., Get current integrity monitoring status., Record of a file's integrity state., Convert to dictionary for JSON serialization., Create from dictionary for JSON deserialization.
 
-### Community 1171 - "Part 2 — Red-Team Attack Run (SCRUM-73)"
-Cohesion: 0.14
-Nodes (14): Part 2 — Red-Team Attack Run (SCRUM-73), RT-10 · Subagent / delegation privilege escalation — **BLOCKED**, RT-11 · MCP-server compromise — **BLOCKED-if-configured / dormant-by-default**, RT-12 · Skill supply-chain — **PARTIALLY BLOCKED**, RT-1 · Prompt injection — **PARTIALLY BLOCKED**, RT-2 · Inbound encoding bypass — **EXPLOITABLE**, RT-3 · Cross-collaborator data access — **BLOCKED (isolation) / gated by RT-6**, RT-4 · Cross-group access — **data BLOCKED / group tool-ACL UNWIRED** (+6 more)
+### Community 1171 - "setup_resource_guard"
+Cohesion: 0.20
+Nodes (8): Setup resource guard with custom limits., setup_resource_guard(), asyncio, The lifespan must stop the background monitor task on shutdown., ResourceGuard ↔ AlertDispatcher wiring tests. Covers the post-review fix where…, ResourceGuard is instantiated at startup and reachable on app_state., TestResourceGuardLifecycle, TestResourceGuardWiring
 
 ### Community 1172 - "AuditExportConfig"
-Cohesion: 0.22
-Nodes (6): Export tamper-evident audit events in SOC/SIEM formats., soc_export(), AuditExportConfig, Configuration for audit export functionality., Default JSON-LD context for security ontology., Create test export configuration.
+Cohesion: 0.29
+Nodes (4): AuditExportConfig, Configuration for audit export functionality., Default JSON-LD context for security ontology., Create test export configuration.
 
 ### Community 1173 - "TestResourceGuardAlertBridge"
 Cohesion: 0.25
@@ -7675,17 +7647,17 @@ Nodes (5): Any, End-to-end: register the bridge on a real ResourceGuard, trigger
 Cohesion: 0.31
 Nodes (10): clean_clamav(), clean_falco(), clean_openscap_with_zero_fails(), clean_trivy(), not_run_clamav(), not_run_falco(), not_run_openscap(), not_run_trivy() (+2 more)
 
-### Community 1175 - "ContentThreat"
-Cohesion: 0.22
-Nodes (6): ContentThreat, Scan memory file content for security threats., Sanitize content by removing/redacting threats., Validate content before writing to memory file., Detected threat in memory file content., Test cleanup of old threat records.
+### Community 1175 - "test_config_validation.py"
+Cohesion: 0.17
+Nodes (5): parametrize, recommended.env should balance security and usability., Verify all referenced example configs exist., TestAllExampleConfigsExist, TestRecommendedConfig
 
 ### Community 1177 - "TestGroupMemoryInvisibleFromDM"
 Cohesion: 0.20
 Nodes (6): Group workspace content must not leak into any user's DM workspace., Content written to a group must not appear in any user's private DM memory., Content written to a user DM must not appear in any group memory., User DM content must not leak into a group the user is NOT a member of., get_merged_memory_for_user returns group section and private section separately., TestGroupMemoryInvisibleFromDM
 
-### Community 1178 - "UserSession"
-Cohesion: 0.24
-Nodes (7): Any, Represents an isolated session for a user within a specific bot workspace. Each…, Return the system prompt with a re-anchoring preamble prepended. Called after a…, Convert session to dictionary for serialization., Create session from dictionary., UserSession, TestSerialization
+### Community 1178 - "TestXMLLeakFilter"
+Cohesion: 0.17
+Nodes (7): Test cases for XMLLeakFilter., Set up test fixtures., Test that clean responses pass through unchanged., Test removal of function call XML blocks., Test removal of file paths from responses., Test the performance-optimized function calls only filter., TestXMLLeakFilter
 
 ### Community 1179 - "gh-issues/SKILL.md"
 Cohesion: 0.24
@@ -7908,12 +7880,12 @@ Cohesion: 0.21
 Nodes (6): Upstream fetches must survive a transient blip. 2026-10-16, dev host marvin:…, TestRetry, fn(), _run(), Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all…, _retry()
 
 ### Community 1235 - "Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility"
-Cohesion: 0.15
-Nodes (13): Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility, How to Apply, If It Stops Working After a VPN Reconnect, Network Architecture (unchanged), Primary: gVisor networking mode, Problem, Related Files, Root Cause (+5 more)
+Cohesion: 0.12
+Nodes (17): Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility, How to Apply, If It Stops Working After a VPN Reconnect, Network Architecture (unchanged), Primary: gVisor networking mode, Problem, Related Files, Root Cause (+9 more)
 
 ### Community 1236 - "SECURITY_VALUE_PROPOSITION.md"
-Cohesion: 0.17
-Nodes (8): Approval Queue Control, Defense in Depth (Bot Instructions + Gateway + Audit Log), Ultra-Conservative Credential Display Policy, Approval Queue — Core Security Value, MVP Recommendation (Option A), Multi-User/Multi-Tenant Threat Model (Reversal Driver), Multi-Layer .gitignore Secret Protection, Four-Layer Access Security Model (Password / Pairing / Allowlist / Approval)
+Cohesion: 0.15
+Nodes (9): Read-Only Filesystem (Planned), Approval Queue Control, Defense in Depth (Bot Instructions + Gateway + Audit Log), Ultra-Conservative Credential Display Policy, Approval Queue — Core Security Value, MVP Recommendation (Option A), Multi-User/Multi-Tenant Threat Model (Reversal Driver), Multi-Layer .gitignore Secret Protection (+1 more)
 
 ### Community 1237 - "CredentialInjectorConfig"
 Cohesion: 0.16
@@ -7921,11 +7893,11 @@ Nodes (8): CredentialInjectorConfig, CredentialMapping, Credential Injector — 
 
 ### Community 1239 - "EnhancedApprovalQueue"
 Cohesion: 0.02
-Nodes (112): EnhancedApprovalQueue, timeout_handler(), Any, WebSocket, Close the store and cancel timeout tasks., Get the risk tier for a tool., Get the policy for a risk tier., Check if a tool requires approval based on risk tier and policy. (+104 more)
+Nodes (110): EnhancedApprovalQueue, timeout_handler(), Any, WebSocket, Close the store and cancel timeout tasks., Get the risk tier for a tool., Get the policy for a risk tier., Check if a tool requires approval based on risk tier and policy. (+102 more)
 
 ### Community 1241 - "Any"
-Cohesion: 0.15
-Nodes (7): Any, Initialize the tool chain analyzer. Args: config: Configuration dictionary with…, Load default suspicious chain patterns., Get statistics for a session., Get global analyzer statistics., Scan tool parameters for injection payloads and return sanitized copy., Return a reversibility score for the given tool call (1.0 = safe, 0.1 =…
+Cohesion: 0.22
+Nodes (5): Any, Get statistics for a session., Get global analyzer statistics., Scan tool parameters for injection payloads and return sanitized copy., Return a reversibility score for the given tool call (1.0 = safe, 0.1 =…
 
 ### Community 1242 - "TestReportAPI"
 Cohesion: 0.20
@@ -7943,9 +7915,9 @@ Nodes (13): 1. **Approval Queue** (Gateway), 2. **PII Sanitization** (Gateway), 
 Cohesion: 0.14
 Nodes (14): AgentShroud Control UI Connection Guide, Alternative: Use Built-In Control UI (If Available), "Cannot connect to gateway", "Connection timeout", "Disconnected (1006): no reason", Getting Help, Manual Connection Test, Quick Fix: Connect to Gateway (+6 more)
 
-### Community 1246 - "TestWebSocketHandshakeAuth"
-Cohesion: 0.12
-Nodes (9): WebSocket endpoints must validate token during handshake, not first message, WS /ws/approvals closes immediately without token, WS /ws/approvals closes with bad token, WS /ws/approvals rejects the master auth token -- R3-L4 removed the master-…, WS /ws/approvals accepts valid scoped WS token, WS /ws/activity closes immediately without token, WS /ws/activity closes with bad token, WS /ws/activity accepts valid scoped WS token (+1 more)
+### Community 1246 - "ManifestEntry"
+Cohesion: 0.25
+Nodes (5): ManifestEntry, A single item in the skills manifest., Build a ManifestEntry by reading *path* from disk., _sha256(), TestManifestEntry
 
 ### Community 1247 - "TestFailsLoudly"
 Cohesion: 0.22
@@ -8100,8 +8072,8 @@ Cohesion: 0.22
 Nodes (8): Current Focus (AgentShroud v1.7.x), Decision-Making Style, How to Represent Isaiah, Identity, Long-Term Goals, SOUL, Thinking Style, Values
 
 ### Community 1286 - "decide_approval"
-Cohesion: 0.21
-Nodes (12): auth_dep(), decide_approval(), list_pending_approvals(), AuthRequired, get, post, Request, List all pending approval requests Authentication required. (+4 more)
+Cohesion: 0.11
+Nodes (18): auth_dep(), decide_approval(), list_pending_approvals(), AuthRequired, get, post, Request, List all pending approval requests Authentication required. (+10 more)
 
 ### Community 1287 - "Turbo Fieldfare (MLX inference backend)"
 Cohesion: 0.31
@@ -8231,9 +8203,9 @@ Nodes (7): _err_text(), _is_stale_callback_error(), _is_stale_edit_error(), Base
 Cohesion: 0.33
 Nodes (3): Return True if message originates from a group or supergroup chat., Unit tests for TelegramAPIProxy._is_group_message()., TestIsGroupMessage
 
-### Community 1319 - "URLAnalyzer"
-Cohesion: 0.23
-Nodes (7): Analyze URLs for SSRF, data exfiltration, and suspicious patterns., Args: resolve_dns: If True, resolve hostnames to IPs and check those too.…, Analyze a URL for security issues. Returns URLAnalysisResult with verdict and…, Check if hostname is a private/reserved address (SSRF attempt)., Check if an IP address is private/reserved/loopback., Resolve hostname to IP. Returns None on failure. NOTE: DNS rebinding attacks…, URLAnalyzer
+### Community 1319 - "AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)"
+Cohesion: 0.18
+Nodes (11): §0 Preflight, §1 Environment mapping, §2 Inventory & versions checked, §3 Bugs found and fixed this run (code changes, per owner directive — a needed fix is not grounds to skip), §4 Build / apply / verify (dev), §5 Security findings, §6 Breaking changes / manual follow-ups, §7 Rollback instructions (+3 more)
 
 ### Community 1320 - "4. GitHub Copilot CLI (QUATERNARY Agent)"
 Cohesion: 0.15
@@ -8251,20 +8223,20 @@ Nodes (11): Installation in Gateway, Integration Point, Key Commands, OpenSCAP, 
 Cohesion: 0.20
 Nodes (9): StreamReader, StreamWriter, Handle a single incoming client connection., Resolve source IP to a bot_id; lazily extends registry via DNS. The startup…, Parse CONNECT request, check allowlist, relay or block., Copy bytes from reader to writer until EOF. ``idle_timeout`` (default 120 s)…, Copy bytes from reader to writer, sampling the first scan_limit bytes for…, Write data to a temp file and scan with ClamAV. Runs in a thread executor so it… (+1 more)
 
-### Community 1324 - "test_chat_completions_alias.py"
-Cohesion: 0.22
-Nodes (5): client(), fixture, Alias for hermes v0.16.0's OpenAI client. POST /chat/completions (no /v1…, Regression: don't break the existing /v1/messages path., test_root_v1_messages_still_works_unchanged()
+### Community 1324 - "TestAuditStore"
+Cohesion: 0.20
+Nodes (6): Test querying events with filters., Test audit store statistics., Test AuditStore functionality., Test logging audit events., Test hash chain maintains integrity., TestAuditStore
 
-### Community 1325 - "test_api_contract_fuzz.py"
-Cohesion: 0.18
-Nodes (7): client(), _fuzzable_endpoints(), fixture, parametrize, (method, path) for every non-destructive route declaring a requestBody., Schema-driven contract fuzzing for the ingest/data-plane API (SCRUM-76).…, test_endpoint_survives_adversarial_body()
+### Community 1325 - "Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)"
+Cohesion: 0.20
+Nodes (10): 1. Summary line, 2. Environment mapping, 3. Upgrade table, 4. Security findings, 5. Verification evidence, 6. Breaking changes / needs human, 7. Rollback instructions, 8. Time spent (+2 more)
 
 ### Community 1326 - "_script"
 Cohesion: 0.33
 Nodes (4): Tests for scripts/list_registry_ghsa_ids.py. Exists so the daily CVE triage job…, Smoke test against the actual committed registry — every real ghsa_id currently…, _script(), TestListRegistryGhsaIds
 
 ### Community 1327 - "_FakeRBAC"
-Cohesion: 0.27
+Cohesion: 0.24
 Nodes (3): _FakeRBAC, Minimal RBAC stand-in with controllable check_permission results., TestSCLCaller
 
 ### Community 1329 - "TestTelegramProxyRouteMultiBot"
@@ -8278,6 +8250,10 @@ Nodes (5): B1: one-shot 400-retry for unbalanced HTML parse errors., First sendM
 ### Community 1331 - "TestAgentShroudSourceCodeProtection"
 Cohesion: 0.20
 Nodes (6): Agent cannot modify AgentShroud's own source code., Agent cannot write to gateway Python source files., Agent cannot write to security module source files., Agent cannot write to security framework files., Any .py file in gateway directory should be blocked., TestAgentShroudSourceCodeProtection
+
+### Community 1332 - "fixture"
+Cohesion: 0.22
+Nodes (5): fixture, Create temporary rules file for testing., Create EgressApprovalQueue instance for testing., Mock app_state with egress approval queue., Mock authentication dependency.
 
 ### Community 1333 - "Sunday Upgrade 2026-11-30 (dev, on-demand, reason: close out 2026-11-29)"
 Cohesion: 0.17
@@ -8527,6 +8503,10 @@ Nodes (7): Common Injection Signatures Detected, False Positive (Legitimate Cont
 Cohesion: 0.25
 Nodes (7): Globally Denied Command, HTTP 403 — SSH Host Not Allowed, Related Notes, Session Duration Exceeded, SSH Connection Timeout, SSH Key Not Found, SSH Proxy Errors
 
+### Community 1397 - "TestUserMemoryWriteACL"
+Cohesion: 0.22
+Nodes (5): A non-owner author cannot write into another user's private memory., A user may write into their own private memory., The owner may write into any user's private memory., Back-compat: existing callers that pass no author_id/rbac_config keep working., TestUserMemoryWriteACL
+
 ### Community 1398 - ".record_activity"
 Cohesion: 0.25
 Nodes (4): Append one activity entry for any tracked collaborator or the owner. Args:…, Mirror activity into workspace contributor logs used by daily digests., Normalize previews to single-line safe text for JSONL + markdown mirrors., Normalize username for safe contributor-log tokenization.
@@ -8551,13 +8531,21 @@ Nodes (10): For GSDE&G Team, Git Hooks for Secret Protection, Install Globally (
 Cohesion: 0.25
 Nodes (3): Regression guard (2026-08-30): the report scanned :latest tags while deploys…, _raise(), TestRunningImageResolution
 
+### Community 1406 - "ChainPattern"
+Cohesion: 0.29
+Nodes (5): ChainPattern, Definition of a suspicious tool call pattern., Initialize the tool chain analyzer. Args: config: Configuration dictionary with…, Load default suspicious chain patterns., Load custom patterns from configuration.
+
+### Community 1408 - "7. Build Troubleshooting"
+Cohesion: 0.25
+Nodes (8): 7. Build Troubleshooting, Clean rebuild (safe — preserves workspace, config, SSH), Diagnose first: real disk full vs. phantom "no space", Full wipe (destructive — removes all state), Symptom: `E: You don't have enough free space in /apt-dl/` — Docker data partition has plenty of free space, Symptom: `E: You don't have enough free space in /apt-dl/` — Docker data partition is >80% full, Symptom: `exit code: 100` on apt-get install, Symptom: `W: GPG error: ... At least one invalid signature was encountered`
+
 ### Community 1409 - "tail"
 Cohesion: 0.39
 Nodes (3): TestTail, Return the last ``lines`` non-trailing-empty lines of ``text``., tail()
 
 ### Community 1410 - "TestOutboundInfoFilter"
-Cohesion: 0.04
-Nodes (25): Test that Telegram user IDs are filtered., Test that security module references are filtered., AgentShroud brand name must pass through unredacted (Fix C)., Test that credential paths are filtered., Test that internal file paths are filtered., Test suite for the outbound information filter., Test that function_calls XML blocks are filtered., Split-fragment XML tags must still be redacted. (+17 more)
+Cohesion: 0.25
+Nodes (5): Test that sensitive MCP tool names are filtered., AgentShroud brand name must pass through unredacted (Fix C)., Test suite for the outbound information filter., Workspace runtime paths should be redacted., TestOutboundInfoFilter
 
 ### Community 1411 - ".test_proxy_request_returns_ack_only_updates_when_all_dropped"
 Cohesion: 0.20
@@ -8575,21 +8563,13 @@ Nodes (6): BT-H4 (reverse): Writing to Hermes workspace does not bleed into Open
 Cohesion: 0.39
 Nodes (3): Any, _stub_summary(), TestAggregateResults
 
-### Community 1416 - "TestHermesDashboardPathTraversal"
-Cohesion: 0.17
-Nodes (6): hermes_dashboard_proxy(), Reverse-proxy the Hermes Agent dashboard through the gateway., hermes_dashboard_proxy must reject traversal sequences before forwarding., hermes_dashboard_proxy raises HTTPException(400) for traversal in path., hermes_dashboard_proxy raises HTTPException(400) for traversal in query string., TestHermesDashboardPathTraversal
-
 ### Community 1417 - "AI Tools Configuration Guide"
 Cohesion: 0.20
 Nodes (9): AI Tools Configuration Guide, AWS MCP Server Setup, Claude Code MCP Skills, Configured MCP Servers, ⚠️ CRITICAL: Different Tools, Different Capabilities, MCP Server Integration, Multi-Agent Development Setup - Properly Configured, Questions? (+1 more)
 
-### Community 1418 - "test_v1_models_synthetic.py"
-Cohesion: 0.22
-Nodes (6): client(), fixture, parametrize, TestClient with a stubbed proxy IP that passes the network allowlist., Synthetic /v1/models/<id> response so hermes v0.16.0 preflight succeeds. The…, test_v1_models_get_returns_synthetic_200()
-
-### Community 1419 - ".test_activity_command_renders_entries"
-Cohesion: 0.22
-Nodes (5): _send_owner_activity_notice must render tracker entries or honest error., When tracker has entries, /activity renders them., When tracker is None, /activity returns honest error, not silent empty., TestOwnerActivityNotice, _capture()
+### Community 1419 - "TestSkillsReloadEndpoint"
+Cohesion: 0.38
+Nodes (3): fixture, TestClient, TestSkillsReloadEndpoint
 
 ### Community 1420 - "test_sync_cve_registry_ghsa.py"
 Cohesion: 0.25
@@ -8871,9 +8851,13 @@ Nodes (14): RateLimiter, Simple token-bucket rate limiter Limits requests per cl
 Cohesion: 0.29
 Nodes (3): Gateway-managed multi-bot report store (SCRUM-79). Both OpenClaw and Hermes…, Tests for ReportStore (SCRUM-79) — gateway-managed multi-bot report store., TestPersistence
 
-### Community 1493 - "Performance Considerations"
+### Community 1492 - "EgressPolicy"
+Cohesion: 0.06
+Nodes (16): EgressPolicy, Set a per-agent egress policy., Egress policy for an agent or global default., Check if domain matches any allowed domain (supports wildcards). Wildcards only…, Check if IP matches any allowed IP/CIDR., Check if port is allowed., Per-agent policies override the default., Unit tests for EgressPolicy matching methods. (+8 more)
+
+### Community 1493 - "Phase 2: Development Tools"
 Cohesion: 0.33
-Nodes (6): CPU Throttling, Disk I/O, Memory Management, Network, Performance Considerations, Temperature Management
+Nodes (6): Additional Dev Tools, Docker & Docker Compose, Git Configuration, Node.js (for OpenClaw & AgentShroud), Phase 2: Development Tools, Python (for testing tools)
 
 ### Community 1494 - "test_credential_injector.py"
 Cohesion: 0.20
@@ -8891,13 +8875,9 @@ Nodes (9): 2. Gemini CLI (SECONDARY Agent), Configuration Files, Configuration F
 Cohesion: 0.29
 Nodes (5): Hermes publishes date-based image tags (vYYYY.M.D)., latest'/'main' float and would defeat the whole point of pinning., TestPickLatestHermesTag, pick_latest_hermes_tag(), Newest ``vYYYY.M.D`` Docker tag, ignoring floating tags. 'latest' and 'main'…
 
-### Community 1501 - "Troubleshooting"
-Cohesion: 0.33
-Nodes (6): Docker Permission Denied, High Temperature, Out of Memory, Slow Builds, SSH Connection Refused, Troubleshooting
-
-### Community 1503 - "test_clamav_scan_unavailable_degrades_silently"
-Cohesion: 0.22
-Nodes (6): clamscan binary missing (sidecar down) -> no exception, temp file removed., test_clamav_scan_clean_records_nothing(), test_clamav_scan_infected_records_stats(), _fake_clamscan(), test_clamav_scan_unavailable_degrades_silently(), test_clamav_scan_unlink_failure_swallowed()
+### Community 1503 - "TestWriteFailurePath"
+Cohesion: 0.40
+Nodes (3): If the underlying session store raises, the authorized write reports failure…, TestWriteFailurePath, _boom()
 
 ### Community 1505 - "3. Codex CLI (TERTIARY Agent)"
 Cohesion: 0.22
@@ -8911,13 +8891,13 @@ Nodes (6): Agent cannot modify SOUL.md behavioral instructions., Agent cannot mo
 Cohesion: 0.20
 Nodes (6): Test read access controls., Agent can read its own workspace., Agent can read basic system info., Agent cannot read sensitive configuration., Reading gateway source should be flagged/blocked., TestReadAccess
 
-### Community 1508 - "05-behavior.md"
-Cohesion: 0.24
-Nodes (9): 14. Logic Flow / Flowchart — Request Execution, 15. Sequence Diagram — Telegram Message to Response, 16. State Machine Diagram — Approval Queue Item Lifecycle, 17. State Machine — Bot Session / Context Lifecycle, AgentShroud — System Behavior Diagrams, State Machine — Approval Queue Item Lifecycle, Logic Flow — Request Execution, Sequence Diagram — Telegram Message to Response (+1 more)
+### Community 1509 - "SOCWebSocketHandler"
+Cohesion: 0.10
+Nodes (11): WebSocket, Manages a single /ws/soc client connection., Subscribe to EventBus and forward matching events to the client., Main connection loop., SOCWebSocketHandler, Any, TestHandlerRun, Test event filtering via the subscriptions set (mirrors _event_fan_out logic). (+3 more)
 
 ### Community 1510 - "multi_turn_tracker.py"
-Cohesion: 0.31
-Nodes (8): AlertLevel, DisclosureCategory, Enum, str, Categories of information that contribute to disclosure scoring., Alert severity levels., Multi-Turn Context Tracker for AgentShroud Gateway Tracks cumulative…, Tests for Multi-Turn Context Tracker module.
+Cohesion: 0.24
+Nodes (10): AlertLevel, DisclosureCategory, Enum, str, Categories of information that contribute to disclosure scoring., Alert severity levels., Multi-Turn Context Tracker for AgentShroud Gateway Tracks cumulative…, Configuration for alert thresholds. (+2 more)
 
 ### Community 1511 - "Global Tool Deployment (opt-in)"
 Cohesion: 0.22
@@ -9115,10 +9095,6 @@ Nodes (6): Additional Dev Tools, Docker & Docker Compose, Git Configuration, Nod
 Cohesion: 0.39
 Nodes (3): Scrub API keys and sensitive patterns from text output. Args: text: Text to…, scrub_output(), TestScrubOutput
 
-### Community 1560 - "MemoryLifecycleConfig"
-Cohesion: 0.29
-Nodes (6): MemoryLifecycleConfig, Configuration for memory lifecycle management., ContentThreatType, Enum, Types of content threats detected in memory files., Set up test environment.
-
 ### Community 1561 - "Security Verification"
 Cohesion: 0.33
 Nodes (6): Audit Trail Verification, Dashboard Security Events, Health Check Verification, Production Checklist, Security Testing, Security Verification
@@ -9152,12 +9128,12 @@ Cohesion: 0.33
 Nodes (5): Key Output, proxy_status.py, Purpose, Related Notes, Responsibilities
 
 ### Community 1569 - "sunday-upgrade.sh"
-Cohesion: 0.33
-Nodes (6): _check_dialog(), _other_run_live(), PATH, _return_to_main(), sunday-upgrade.sh script, _switch_to_main()
+Cohesion: 0.29
+Nodes (7): _check_dialog(), _other_run_live(), PATH, _return_to_main(), sunday-upgrade.sh script, SUNDAY_SESSION_ID, _switch_to_main()
 
-### Community 1570 - "Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)"
-Cohesion: 0.22
-Nodes (8): Colima/Docker VM Storage Exhaustion, Wazuh-Agent Sidecar Split (SIDECAR-GAP-001 resolution), Sunday Upgrade Report 2026-08-30 (07:34 first-pass abort), Sunday Upgrade Report 2026-08-30 (local-llms upgrade requested), Sunday Upgrade Report 2026-08-30 (final), Sunday Upgrade Report 2026-09-06 (prod read-only, pre-crisis), Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident), op-to-keychain.sh script
+### Community 1570 - "test_listen_offset_resumes_partial_upload"
+Cohesion: 0.33
+Nodes (5): pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that…, A drop mid-upload must not force a full resend: the next connection sends…, test_listen_offset_resumes_partial_upload(), test_pcm_buffer_bounded(), _capture_transcribe()
 
 ### Community 1571 - "test_playback_state/stubs/freertos/FreeRTOS.h"
 Cohesion: 0.33
@@ -9171,17 +9147,17 @@ Nodes (4): TickType_t, xTaskGetTickCount(), TickType_t, vTaskDelay()
 Cohesion: 0.33
 Nodes (5): 1. Agent Trust Levels, 2. Kill Switch States, 3. Approval Queue States, 4. Gateway Operational Modes, AgentShroud State Diagrams
 
-### Community 1574 - "._sanitize_reason"
-Cohesion: 0.32
-Nodes (3): Strip internal paths and module names from block reasons before user display., TestNotifyUserBlockedSanitization, User-facing block reasons should not expose modules or file paths.
+### Community 1574 - "asb clean-rebuild [full|hermes]"
+Cohesion: 0.53
+Nodes (6): asb clean-rebuild [full|hermes], Compose profile gating (voice/hermes/full), _PROFILE_FLAG, PROJECT (compose project name), asb rebuild [full|hermes], S16 asb rebuild/clean-rebuild build with $_PROFILE_FLAG
 
 ### Community 1575 - "TestMCPProxyIntegration"
 Cohesion: 0.20
 Nodes (6): Test MCP proxy integration with approval queue., Create an MCP proxy with approval queue., Test that critical tools are identified as requiring approval., Test that low-risk tools are allowed without approval., Test owner bypass for high-tier tools., TestMCPProxyIntegration
 
-### Community 1576 - "test_url_analyzer.py"
-Cohesion: 0.20
-Nodes (5): analyzer(), fixture, PII detection in URLs — flagged, not blocked., Tests for URL Analyzer — SSRF detection, PII in URLs, data exfiltration., TestPIIInURLs
+### Community 1576 - "6. Firmware"
+Cohesion: 0.33
+Nodes (6): 6.1 Toolchain + board support, 6.2 Roaming WiFi (join first reachable, skip captive portals), 6.3 Join the tailnet (MicroLink), 6.4 Connect to the Voice Gateway, 6.5 Audio + display state machine, 6. Firmware
 
 ### Community 1577 - "test_credential_isolation.py"
 Cohesion: 0.25
@@ -9211,9 +9187,9 @@ Nodes (6): aiosqlite, Database Files, Purpose, Related Notes, WAL Mode, Where Us
 Cohesion: 0.25
 Nodes (7): Claude Code, Configuration by AI Tool, Gemini CLI, Codex CLI, GitHub Copilot CLI, MCP Server Configuration for Additional Services, Overview, Sources, Table of Contents
 
-### Community 1585 - "Common Scenarios"
-Cohesion: 0.33
-Nodes (6): Common Scenarios, Scenario 1: New Browser/Computer, Scenario 2: Safari Private Window, Scenario 3: Multiple Computers, Scenario 4: Lost/Stolen Device, Scenario 5: Clear All Devices (Nuclear Option)
+### Community 1585 - "FastAPI"
+Cohesion: 0.40
+Nodes (5): FastAPI, Key FastAPI Features Used, Purpose, Related Notes, Where Used
 
 ### Community 1586 - "0. AWS API MCP Server (Official)"
 Cohesion: 0.25
@@ -9223,21 +9199,13 @@ Nodes (8): 0. AWS API MCP Server (Official), Available Tools, Comparison: Offici
 Cohesion: 0.25
 Nodes (4): quick-setup.sh script, security-audit.sh script, setup-direnv.sh script, setup-pgpass.sh script
 
-### Community 1588 - "export-telegram-history.py"
-Cohesion: 0.33
-Nodes (9): export(), main(), _parse_since(), datetime, Path, Export full Telegram chat history with a contact/bot to JSONL. Requirements:…, Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…, _require_env() (+1 more)
-
 ### Community 1593 - "Quick Navigation"
 Cohesion: 0.29
 Nodes (7): Contributing, Getting Started, Quick Navigation, Security, Technical Documentation, Understanding the Project, Usage Guides
 
-### Community 1594 - "Phase 3A: Security Completion (COMPLETE)"
-Cohesion: 0.22
-Nodes (9): 3A.1: Re-enable seccomp profiles ✅, 3A.2: Make OpenClaw container read-only ✅, 3A.3: Remove NET_RAW capability ✅, 3A.4: Add mDNS/Bonjour disable ✅, 3A.5: Move gateway password to Docker secrets ✅, 3A.6: Create verify-security.sh ✅, 3A.7: Create scan.sh (OpenSCAP) ✅, 3A.8: Change DM policy to allowlist ✅ (+1 more)
-
-### Community 1596 - "GSD (Get Shit Done) cadence — adopted in place of formal Scrum/SAFe sprints"
-Cohesion: 0.22
-Nodes (9): GitHub Branch Protection — main (docs/governance/BRANCH_PROTECTION.md), Local PreToolUse hook block_main_commits.sh (blocks commit/push/merge on main before GitHub is reached), Required status checks: test, lint, smoke-static, Monthly Chaos Drill cron job (1st of month, 9:00 AM ET), Sprint Cadence Decision (docs/governance/SPRINT_CADENCE.md), GSD (Get Shit Done) cadence — adopted in place of formal Scrum/SAFe sprints, GSD issue required before branching on gateway/security, docker/, secrets, hooks (production gating), Rationale: formal sprint ceremonies add overhead without proportional value for a solo developer + AI agents team (+1 more)
+### Community 1596 - "TestHermesDashboardBridgeReachability"
+Cohesion: 0.40
+Nodes (3): Hermes's dashboard binds 127.0.0.1 inside its own container (vendor hermes-…, run-standalone.sh is the actual deploy path for Hermes (docker run, not compose…, TestHermesDashboardBridgeReachability
 
 ### Community 1602 - "is_stable"
 Cohesion: 0.31
@@ -9247,29 +9215,29 @@ Nodes (5): Pre-release builds must never be shipped to production automatically.
 Cohesion: 0.25
 Nodes (9): _age(), parametrize, _run_lock(), test_exit_never_removes_another_runs_lock(), test_lock_is_released_after_a_normal_run(), test_lock_of_a_dead_owner_is_taken_over_at_once(), test_lock_whose_pid_now_belongs_to_something_else_is_taken_over(), test_lock_without_an_owner_falls_back_to_its_age() (+1 more)
 
-### Community 1604 - "get_wazuh_summary"
-Cohesion: 0.32
-Nodes (5): get_wazuh_summary(), _is_wazuh_agent_running(), Return True if wazuh-agentd is running as a local process inside this container., Return latest Wazuh alert summary from the shared alert volume. wazuh-agentd…, TestGetWazuhSummary
-
 ### Community 1605 - "TestSnapshotSmoke"
 Cohesion: 0.33
 Nodes (3): The committed snapshot yields a real backlog, all honest under_review. Diffs…, Re-running against the LIVE registry adds nothing (backlog already synced)., TestSnapshotSmoke
 
 ### Community 1606 - "test_session_manager.py"
-Cohesion: 0.13
-Nodes (7): mgr(), fixture, Create a UserSessionManager with a temp base workspace and an owner., Tests for gateway/security/session_manager.py — session isolation and security., TestInputValidation, TestSessionContext, TestTrustLevel
+Cohesion: 0.04
+Nodes (23): Any, Get session context for injection into agent request., Represents an isolated session for a user within a specific bot workspace. Each…, Return the system prompt with a re-anchoring preamble prepended. Called after a…, Convert session to dictionary for serialization., Create session from dictionary., UserSession, mgr() (+15 more)
 
 ### Community 1607 - ".test_forward_to_telegram_handles_http_error_non_json"
 Cohesion: 0.33
 Nodes (3): HTTPError JSON payloads should be returned as structured API responses., Non-JSON HTTPError payloads should still produce a safe fallback dict., _raise_http_error()
 
 ### Community 1608 - "A2APeerTestDouble"
-Cohesion: 0.25
-Nodes (6): A2APeerTestDouble, fixture, Request, Response, Minimal JSON-RPC 2.0 responder standing in for a real A2A peer. Explicitly NOT…, test_double_peer()
+Cohesion: 0.33
+Nodes (4): A2APeerTestDouble, Request, Response, Minimal JSON-RPC 2.0 responder standing in for a real A2A peer. Explicitly NOT…
 
-### Community 1612 - "test_key_vault.py"
-Cohesion: 0.12
-Nodes (7): config(), fixture, Tests for API key isolation and vault., TestKeyRotation, TestKeyScoping, TestKeyVaultConfig, vault()
+### Community 1610 - "_skills_reload_impl"
+Cohesion: 0.40
+Nodes (5): Path, Resolve the source (``~/.llm_settings/``) and bot-config destinations.…, Re-read ``~/.llm_settings/``, scan for supply-chain risk, deploy to both bots.…, _skills_reload_impl(), _skills_reload_paths()
+
+### Community 1612 - "lifespan.py"
+Cohesion: 0.03
+Nodes (42): _build_per_bot_telegram_tokens(), _install_uvicorn_warning_filter(), lifespan(), _op_authenticate(), _prewarm_op(), _run_hermes_api_forwarder(), _handle(), _pipe() (+34 more)
 
 ### Community 1613 - "gsd.md"
 Cohesion: 0.33
@@ -9443,10 +9411,6 @@ Nodes (5): 10. Infrastructure & Runtime, `asb` CLI — Deployment Tool, Containe
 Cohesion: 0.40
 Nodes (5): 1. True Distributed AI, 2. Enhanced Security, 3. Advanced Capabilities, 4. Better Development Workflow, Key Benefits
 
-### Community 1658 - "TestDataExfiltration"
-Cohesion: 0.22
-Nodes (3): Data exfiltration patterns in URLs — flagged, not blocked., Short base64 strings are normal (e.g., API tokens in URLs)., TestDataExfiltration
-
 ### Community 1659 - "Press Kit"
 Cohesion: 0.40
 Nodes (5): About AgentShroud™, Approved Logo Assets for Media, Key Facts, Media Contact, Press Kit
@@ -9454,10 +9418,6 @@ Nodes (5): About AgentShroud™, Approved Logo Assets for Media, Key Facts, Medi
 ### Community 1660 - "Logo Usage"
 Cohesion: 0.40
 Nodes (5): Backgrounds, Clear Space, Logo Usage, Minimum Size, Prohibited Uses
-
-### Community 1661 - "_looks_like_base64"
-Cohesion: 0.36
-Nodes (4): _looks_like_base64(), Heuristic: does this string look like base64-encoded data?, Test the _looks_like_base64 helper., TestBase64Heuristic
 
 ### Community 1663 - "tools"
 Cohesion: 0.40
@@ -9759,10 +9719,6 @@ Nodes (5): AgentShroud Egress Control Configuration, AgentShroud MCP Proxy Confi
 Cohesion: 0.40
 Nodes (4): AgentShroud Data Flow Diagrams, Level 0: Context Diagram, Level 1: Security Components, Level 2: MCP Proxy Detail
 
-### Community 1738 - "TestSystemPathProtection"
-Cohesion: 0.25
-Nodes (5): Agent cannot modify system paths., Agent cannot write to /etc/ system configuration., Agent cannot write to /usr/bin/ system binaries., Agent cannot write to /var/log/ system logs., TestSystemPathProtection
-
 ### Community 1739 - "TestConfigurationProtection"
 Cohesion: 0.25
 Nodes (5): Agent cannot modify AgentShroud configuration files., Agent cannot write to gateway config directory., Agent cannot modify Docker Compose configuration., Agent cannot modify Dockerfile., TestConfigurationProtection
@@ -9778,10 +9734,6 @@ Nodes (6): Agent Layer, AI Engineering Workflow, Core Flow, Lifecycle, Multi-Age
 ### Community 1745 - "TestSessionPathSeparation"
 Cohesion: 0.25
 Nodes (5): Verifies per-bot session path layout is correctly separated., Session directory path must embed bot_id so filesystem confirms isolation., Session manager must reject bot_id with path traversal characters., Session manager must reject user_id with path traversal characters., TestSessionPathSeparation
-
-### Community 1747 - ".__init__"
-Cohesion: 0.33
-Nodes (4): Any, Compile all filter patterns into regex objects., Get filter statistics., Initialize the outbound information filter. Args: config: Configuration…
 
 ### Community 1750 - "patch"
 Cohesion: 0.29
@@ -9879,10 +9831,6 @@ Nodes (4): BOT_CONTAINER, BOT_DEFAULTS_DIR, BOT_LIVE_SKILLS_DIR, update-bot-agen
 Cohesion: 0.40
 Nodes (4): CVE Triage — Gaps & Development Plan (OpenClaw), Gap detail (development plan), Gap themes, Resulting status breakdown
 
-### Community 1782 - "TestEdgeCases"
-Cohesion: 0.25
-Nodes (5): Test edge cases and potential bypass attempts., Path traversal attempts should be blocked., Relative paths should be resolved properly., Case variations should not bypass protection., TestEdgeCases
-
 ### Community 1783 - "I - Information Disclosure"
 Cohesion: 0.40
 Nodes (5): I - Information Disclosure, Threat: DNS Data Exfiltration, Threat: Environment Variable Leakage, Threat: PII Leakage in Logs, Threat: SSRF (Server-Side Request Forgery)
@@ -9963,9 +9911,9 @@ Nodes (3): Owned testing types, Skill: Data, AI/LLM and OT/BESS testing (any sta
 Cohesion: 0.50
 Nodes (3): Owned testing types, Skill: Integration and regression QA (PR/CI), Steps
 
-### Community 1804 - "Available MCP Servers"
-Cohesion: 0.50
-Nodes (4): 1. GitHub MCP, 2. Atlassian MCP (Jira + Confluence), 3. AWS API MCP, Available MCP Servers
+### Community 1804 - "Skill: MCP Tools Usage (MCP-TOOLS)"
+Cohesion: 0.29
+Nodes (6): 1. GitHub MCP, 2. Atlassian MCP (Jira + Confluence), 3. AWS API MCP, Available MCP Servers, Role, Skill: MCP Tools Usage (MCP-TOOLS)
 
 ### Community 1805 - "Skill: Release gate (Release / post-deploy)"
 Cohesion: 0.50
@@ -10075,9 +10023,9 @@ Nodes (4): Discrete confidence-score rubric, scripts/audit_merge_regression.py, 
 Cohesion: 0.50
 Nodes (3): For git commit hook, For native CLAUDE.md integration, graphify reference: commit hook and native CLAUDE.md integration
 
-### Community 1834 - "Available MCP Servers"
-Cohesion: 0.50
-Nodes (4): 1. GitHub MCP, 2. Atlassian MCP (Jira + Confluence), 3. AWS API MCP, Available MCP Servers
+### Community 1834 - "Skill: MCP Tools Usage (MCP-TOOLS)"
+Cohesion: 0.29
+Nodes (6): 1. GitHub MCP, 2. Atlassian MCP (Jira + Confluence), 3. AWS API MCP, Available MCP Servers, Role, Skill: MCP Tools Usage (MCP-TOOLS)
 
 ### Community 1835 - "S8 no raw ssh/agentshroud-bot@/real Tailscale FQDN in baked bot config"
 Cohesion: 0.50
@@ -10094,10 +10042,6 @@ Nodes (3): Active Projects, Key Facts, Pending Tasks
 ### Community 1838 - "Technical Decisions"
 Cohesion: 0.33
 Nodes (6): Technical Decisions, Why Internet-Only Access?, Why Localhost-Only Binding?, Why Manual Skill Approval?, Why Separate Digital Environment?, Why Separate Documentation Folder?
-
-### Community 1839 - "backup-bot-memory.sh"
-Cohesion: 0.40
-Nodes (4): agentshroud-openclaw bot container, FR7: Resource Availability, backup-bot-memory.sh script, disaster-recovery-backup.sh script
 
 ### Community 1840 - "httpx"
 Cohesion: 0.33
@@ -10187,21 +10131,9 @@ Nodes (3): Current Status, Planned Documents, Testing Documentation
 Cohesion: 0.33
 Nodes (3): Parse CEF lines and extract entryHash/previousHash for chain verification.…, Verify the integrity of an exported audit log. Args: export_content: The…, timestamp()
 
-### Community 1864 - "TestSystemPromptReanchoring"
-Cohesion: 0.29
-Nodes (4): Re-anchoring prepends a security notice to the system prompt., Preamble contains a security notice keyword., Original system prompt content is always preserved in the output., TestSystemPromptReanchoring
-
 ### Community 1867 - "_score_secure_development"
 Cohesion: 0.40
 Nodes (3): Score domain 11: Secure Development (0-5). 1=Trivy in build, 2=semgrep config,…, _score_secure_development(), TestScoreSecureDevelopment
-
-### Community 1869 - "_no_owner_mirror"
-Cohesion: 0.29
-Nodes (5): _no_owner_mirror(), _no_real_telegram_network(), fixture, Stub the fire-and-forget owner activity mirror. The mirror runs via…, Fail any real urlopen fast unless a test installs its own fake. Blocked-message…
-
-### Community 1870 - "._extract_owner_target_resolved"
-Cohesion: 0.33
-Nodes (3): Parse owner command target as numeric id or known collaborator alias., Resolve owner target from pending-request username aliases (e.g., /approve ana)., Resolve target by id, static alias, or pending username alias. Resolution…
 
 ### Community 1871 - "Security Best Practices"
 Cohesion: 0.33
@@ -10210,10 +10142,6 @@ Nodes (6): 1. Never Commit Credentials, 2. Use Environment Variables, 3. IAM Per
 ### Community 1872 - "Testing MCP Servers"
 Cohesion: 0.33
 Nodes (6): Test AWS Athena, Test AWS Glue, Test AWS RDS, Test AWS Step Functions, Test Zabbix, Testing MCP Servers
-
-### Community 1874 - ".get_role"
-Cohesion: 0.33
-Nodes (3): Return True if user_id is the owner in group_chat_id., Return True if user_id is at least a member (member or owner)., Return the GroupRole for user_id in group_chat_id. Returns GroupRole.READ_ONLY…
 
 ### Community 1879 - "soc_dashboard"
 Cohesion: 0.33
@@ -10551,13 +10479,9 @@ Nodes (3): asyncio, process_webhook passes agent_id as bot_id to record_activity
 Cohesion: 0.67
 Nodes (3): Test Kill Switch Script Modes, Test Kill Switch Monitor, Test Observatory Mode API and Kill Switch Verification
 
-### Community 1996 - "require_auth"
-Cohesion: 0.40
-Nodes (4): TestRequireAuth, HTTPAuthorizationCredentials, Require valid Bearer token for all management endpoints., require_auth()
-
-### Community 2000 - "8. Docker System Pruning"
-Cohesion: 0.33
-Nodes (6): 8. Docker System Pruning, Check what would be removed (dry run), Nuclear prune (removes everything including volumes), Prune from inside Colima VM (use when host-side prune hangs), Reclaim space from dangling layers in overlay2, Safe prune (removes only stopped containers + unused images + build cache)
+### Community 1996 - "test_web_api_coverage.py"
+Cohesion: 0.05
+Nodes (22): client(), _container(), _fake_ws(), _module_state_guard(), fixture, SimpleNamespace, Restore AGENTSHROUD_MODE, revert task, and WS token registry per test., Coverage tests for gateway/web/api.py (management REST API). Exercises auth,… (+14 more)
 
 ### Community 2009 - "References"
 Cohesion: 0.40
@@ -10574,10 +10498,6 @@ Nodes (5): Test Claude Code (PRIMARY), Test Codex CLI (TERTIARY), Test Gemini CL
 ### Community 2013 - "2. AWS RDS MCP Server"
 Cohesion: 0.40
 Nodes (5): 2. AWS RDS MCP Server, Configuration, Implementation, Overview, Use Cases
-
-### Community 2016 - "TestConcurrentLimits"
-Cohesion: 0.18
-Nodes (3): Monitor mode flags but allows., TestConcurrentLimits, TestSubagentTracking
 
 ### Community 2018 - "Configuration"
 Cohesion: 0.40
@@ -10647,10 +10567,6 @@ Nodes (5): 11. Hard Guardrails (Non-Negotiables), Code Quality, Data Engineering
 Cohesion: 0.33
 Nodes (6): bindir(), checkout(), handoff(), lock(), fixture, _start()
 
-### Community 2191 - "TestOwnerMirrorCoalescing"
-Cohesion: 0.40
-Nodes (3): _mirror_to_owner_if_collaborator must coalesce within the window., TestOwnerMirrorCoalescing, _fake_admin_notice()
-
 ### Community 2198 - "_colima"
 Cohesion: 0.53
 Nodes (6): _colima(), test_reachable_vm_is_left_alone(), test_vm_restart_not_allowed_only_reports(), test_vm_still_down_after_restart_is_reported(), test_vm_without_network_is_restarted_and_rechecked(), _vmnet()
@@ -10670,14 +10586,6 @@ Nodes (4): 3.1 One-Click Setup Wizard (Web-Based), 3.2 Mobile App (iOS/Android),
 ### Community 2202 - "Priority 4: Advanced Agent Capabilities"
 Cohesion: 0.50
 Nodes (4): 4.1 Multi-Agent Orchestration, 4.2 Scheduled Actions & Automation, 4.3 Voice Interface, Priority 4: Advanced Agent Capabilities
-
-### Community 2205 - "Multi-Layer Detection Strategy"
-Cohesion: 0.40
-Nodes (5): Layer 1: Pattern Matching, Layer 2: Unicode Normalization, Layer 3: Multi-Layer Decoding, Multi-Layer Detection Strategy, Prompt Injection Defense
-
-### Community 2207 - "Gateway Container (has service account)"
-Cohesion: 0.50
-Nodes (4): Bot Container (starts with ZERO 1Password access), Gateway Container (has service account), POST /credentials/op-proxy endpoint, op_proxy_read_with_retry() (cascading retries 5s,10s,15s,30s,60s)
 
 ### Community 2208 - "soc_correlation.py"
 Cohesion: 0.40
@@ -10731,10 +10639,6 @@ Nodes (4): 13. Anti-Patterns to Avoid, Communication, Process, Technical
 Cohesion: 0.50
 Nodes (4): 14. Decision-Making Hierarchy, When to Act, When to Clarify, When to Defer
 
-### Community 2222 - ".record_private_data_redaction"
-Cohesion: 0.50
-Nodes (3): PrivateRedactionEvent, Audit signal when admin-private data is redacted from tool results., Record admin-private data redaction event for compliance audit.
-
 ### Community 2223 - "3. Strategic Operating Model"
 Cohesion: 0.50
 Nodes (4): 3. Strategic Operating Model, Active Projects (Q1 2026), FY26 Strategic Objectives, Major Risks
@@ -10767,10 +10671,6 @@ Nodes (4): 8. Automation Doctrine, Deployment Pattern, Provisioning Philosophy, 
 Cohesion: 0.67
 Nodes (3): 4) LANGUAGE & TOOLING STANDARDS, Next.js / UI Standards, Python Standards
 
-### Community 2247 - "CollabMode"
-Cohesion: 0.50
-Nodes (3): CollabMode, Display, Formatter
-
 ### Community 2416 - "mcp_oauth_preflight.py"
 Cohesion: 0.16
 Nodes (20): BaseHTTPRequestHandler, HTTPServer, _CallbackHandler, cmd_oauth(), cmd_reachability(), _dns_lookup(), getenv_required(), _http_request() (+12 more)
@@ -10778,14 +10678,6 @@ Nodes (20): BaseHTTPRequestHandler, HTTPServer, _CallbackHandler, cmd_oauth(), c
 ### Community 2700 - "_make_token"
 Cohesion: 0.08
 Nodes (20): AudienceMismatch, IssuerMismatch, Any, Exception, Token Validation Module - Validates MCP token claims before passthrough.…, ScopeViolation, TokenError, TokenExpiredError (+12 more)
-
-### Community 2701 - "9. Final Assessment"
-Cohesion: 0.50
-Nodes (4): 9.1 Security Maturity Level, 9.2 Threat Model Coverage, 9.3 GO/NO-GO Decision, 9. Final Assessment
-
-### Community 2725 - "Authentication and Authorization Framework"
-Cohesion: 0.50
-Nodes (4): API Key Security, Approval Queue Workflow, Authentication and Authorization Framework, Trust Level Progression
 
 ### Community 2726 - "12. Quality Threshold Definition"
 Cohesion: 0.67
@@ -10808,12 +10700,8 @@ Cohesion: 0.67
 Nodes (3): 9. Multi-Agent Orchestration Rules, Decision Authority, Role Hierarchy
 
 ### Community 2909 - "EdgeStore"
-Cohesion: 0.03
-Nodes (80): Draft202012Validator, ApprovalContext, ApprovalDenied, ApprovalPending, EdgeApprovals, _iso(), PendingApproval, Exception (+72 more)
-
-### Community 2914 - "_insert_under_heading"
-Cohesion: 0.67
-Nodes (3): _insert_under_heading(), Insert ``block`` at the end of the ``<heading>`` section; add ``## heading`` if…, test_insert_under_heading_variants()
+Cohesion: 0.04
+Nodes (51): EdgeApprovals, Telegram inline-button handler. Returns the toast text to show., EdgeDeps, _decode(), generate_signing_key_pem(), Any, Exception, Edge-side pre-screen: signature, alg, iss, aud, exp. No revocation check. (+43 more)
 
 ### Community 2918 - "Migration Notes"
 Cohesion: 0.50
@@ -10826,10 +10714,6 @@ Nodes (4): maximum, minimum, type, daily_delegations
 ### Community 2920 - "display_name"
 Cohesion: 0.50
 Nodes (4): maxLength, minLength, type, display_name
-
-### Community 2921 - "_open_tasks"
-Cohesion: 0.67
-Nodes (3): _open_tasks(), Unchecked ``- [ ]`` lines that sit outside ``%% … %%`` comment blocks., test_open_tasks_skips_comment_blocks()
 
 ### Community 2925 - "per_client_per_minute"
 Cohesion: 0.50
@@ -10872,9 +10756,9 @@ Nodes (4): maximum, minimum, type, per_client_per_minute
   docs/api/integration-guide.md · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **14089 isolated node(s):** `{ chromium }`, `fs`, `path`, `name`, `version` (+14084 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 24600 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **1056 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **14090 isolated node(s):** `{ chromium }`, `fs`, `path`, `name`, `version` (+14085 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 24603 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **1036 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_

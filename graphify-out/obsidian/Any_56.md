@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_canary.py"
+community: "AlertTelegramRelay"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/AlertTelegramRelay
 ---
 
 # Any
 
 ## Connections
-- [[dot-get_stats()_14]] - `references` [EXTRACTED]
+- [[dot-__call__()_11]] - `references` [EXTRACTED]
+- [[dot-__init__()_160]] - `references` [EXTRACTED]
+- [[dot-_clean_tool()]] - `references` [EXTRACTED]
+- [[dot-_coerce()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

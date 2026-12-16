@@ -1,12 +1,12 @@
 ---
 source_file: "docs/diagrams/05-behavior.md"
 type: "document"
-community: "05-behavior.md"
+community: "03-data.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/05-behaviormd
+  - community/03-datamd
 ---
 
 # 05-behavior.md
@@ -18,4 +18,4 @@ tags:
 - [[State Machine — Approval Queue Item Lifecycle]] - `conceptually_related_to` [EXTRACTED]
 - [[State Machine — Bot Session  Context Lifecycle]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/05-behaviormd
+#graphify/document #graphify/EXTRACTED #community/03-datamd

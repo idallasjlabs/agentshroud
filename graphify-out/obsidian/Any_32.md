@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/make_event
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_4]] - `references` [EXTRACTED]
+- [[dot-get_recent()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_8]] - `references` [EXTRACTED]
+- [[dot-to_dict()_10]] - `references` [EXTRACTED]
+- [[make_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/make_event

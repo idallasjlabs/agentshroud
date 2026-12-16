@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "test_security_audit.py"
+community: "ContainerSnapshot"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/ContainerSnapshot
 ---
 
 # AlertDispatcher
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_18]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_14]] - `method` [EXTRACTED]
 - [[dot-_format_alert_message()]] - `method` [EXTRACTED]
 - [[dot-_is_duplicate()]] - `method` [EXTRACTED]
 - [[dot-_is_rate_limited()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-cleanup_seen()]] - `method` [EXTRACTED]
 - [[dot-dispatch()]] - `method` [EXTRACTED]
 - [[dot-get_digest()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_2]] - `method` [EXTRACTED]
+- [[dot-get_stats()]] - `method` [EXTRACTED]
 - [[dot-test_alert_dedup()]] - `calls` [EXTRACTED]
 - [[dot-test_alert_dispatcher_concurrent_dispatch()]] - `calls` [INFERRED]
 - [[dot-test_alert_dispatcher_init()]] - `calls` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[TestAlertDispatcher]] - `uses` [INFERRED]
 - [[TestAuditTrail]] - `uses` [INFERRED]
 - [[TestConcurrency]] - `uses` [INFERRED]
-- [[alert_dispatcher.py]] - `contains` [EXTRACTED]
+- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
 - [[dispatcher()_1]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

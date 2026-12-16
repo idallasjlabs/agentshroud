@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: ".from_source"
+community: "ManifestEntry"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/from_source
+  - community/ManifestEntry
 ---
 
 # Build a ManifestEntry by reading *path* from disk.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-from_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/from_source
+#graphify/rationale #graphify/EXTRACTED #community/ManifestEntry

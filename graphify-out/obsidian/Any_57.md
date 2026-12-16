@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_canary.py"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/SessionManager
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_11]] - `references` [EXTRACTED]
+- [[dot-validate_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/SessionManager

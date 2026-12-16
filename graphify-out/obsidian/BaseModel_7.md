@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_runtime_engines.py"
+community: "detect_runtime"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_runtime_enginespy
+  - community/detect_runtime
 ---
 
 # BaseModel
@@ -14,4 +14,4 @@ tags:
 - [[InstallConfig]] - `inherits` [EXTRACTED]
 - [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_runtime_enginespy
+#graphify/code #graphify/EXTRACTED #community/detect_runtime

@@ -12,9 +12,9 @@ tags:
 # ApprovalStore
 
 ## Connections
-- [[dot-__init__()_38]] - `references` [EXTRACTED]
-- [[dot-__init__()_39]] - `method` [EXTRACTED]
-- [[dot-close()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_33]] - `references` [EXTRACTED]
+- [[dot-__init__()_34]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `method` [EXTRACTED]
 - [[dot-initialize()_1]] - `method` [EXTRACTED]
 - [[dot-load_all()]] - `method` [EXTRACTED]
 - [[dot-load_pending()]] - `method` [EXTRACTED]

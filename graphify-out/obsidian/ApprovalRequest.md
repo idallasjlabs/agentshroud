@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_build_group_reply_text()]] - `references` [EXTRACTED]
 - [[dot-_build_owner_dm_text()]] - `references` [EXTRACTED]
-- [[dot-request()_1]] - `calls` [EXTRACTED]
+- [[dot-request()]] - `calls` [EXTRACTED]
 - [[dot-route_approval()]] - `references` [EXTRACTED]
 - [[dot-submit()]] - `references` [EXTRACTED]
 - [[dot-submit()_1]] - `references` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[dot-test_router_works_without_send_fn()]] - `calls` [EXTRACTED]
 - [[dot-test_timeout_auto_deny()]] - `calls` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
-- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[EdgeApprovals]] - `uses` [INFERRED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[GroupApprovalRouter]] - `uses` [INFERRED]

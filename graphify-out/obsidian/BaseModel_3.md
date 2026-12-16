@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "ForwardRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/ForwardRequest
 ---
 
 # BaseModel
 
 ## Connections
-- [[GroupConfig]] - `inherits` [EXTRACTED]
-- [[ProjectConfig]] - `inherits` [EXTRACTED]
-- [[TeamsConfig]] - `inherits` [EXTRACTED]
+- [[OwnerEmailRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

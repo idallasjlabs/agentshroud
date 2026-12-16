@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/ServiceManager
 ---
 
 # Any
 
 ## Connections
-- [[dot-broadcast()]] - `references` [EXTRACTED]
-- [[dot-submit_tool_request()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_55]] - `references` [EXTRACTED]
+- [[dot-_describe_service()]] - `references` [EXTRACTED]
+- [[dot-_get_engine()]] - `references` [EXTRACTED]
+- [[_inspect_via_socket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

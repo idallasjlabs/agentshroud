@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "PIIConfig"
 location: "L161"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/PIIConfig
 ---
 
 # Blocked responses should contain helpful guidance.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_blocked_message_contains_guidance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/PIIConfig

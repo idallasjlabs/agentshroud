@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AlertTelegramRelay"
+community: "AppleContainerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertTelegramRelay
+  - community/AppleContainerEngine
 ---
 
 # Any
 
 ## Connections
-- [[dot-__call__()_11]] - `references` [EXTRACTED]
-- [[dot-__init__()_163]] - `references` [EXTRACTED]
-- [[dot-_clean_tool()]] - `references` [EXTRACTED]
-- [[dot-_coerce()]] - `references` [EXTRACTED]
-- [[dot-_handle()_1]] - `references` [EXTRACTED]
+- [[dot-inspect()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

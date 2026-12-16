@@ -12,6 +12,6 @@ tags:
 # Clean up test environment.
 
 ## Connections
-- [[dot-teardown_method()_6]] - `rationale_for` [EXTRACTED]
+- [[dot-teardown_method()_5]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestMemoryLifecycleManager

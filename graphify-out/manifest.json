@@ -9419,9 +9419,9 @@
     "semantic_hash": "49bf45f1074c066f217686fa0d74b9ac"
   },
   "scripts/lib/sunday-scan.sh": {
-    "mtime": 1797446519.3411572,
-    "seen": 1797446568.611862,
-    "ast_hash": "7146ab53f5721d95972c2c489352a168",
+    "mtime": 1797451310.7365139,
+    "seen": 1797451374.363216,
+    "ast_hash": "bd9fcccce0ef6b7603e751efa8affad2",
     "semantic_hash": ""
   },
   "scripts/list_registry_ghsa_ids.py": {
@@ -9521,9 +9521,9 @@
     "semantic_hash": "1692cc982b5bc0643dae538cf7aa75f7"
   },
   "scripts/smoke.d/test-sunday-upgrade-scan.sh": {
-    "mtime": 1797446519.3446555,
-    "seen": 1797446568.611874,
-    "ast_hash": "077cbc14a0d34e45d9f0675e029830b7",
+    "mtime": 1797451310.737031,
+    "seen": 1797451374.363664,
+    "ast_hash": "f342ca4892ead227314062999a363086",
     "semantic_hash": ""
   },
   "scripts/smoke.sh": {
@@ -9563,9 +9563,9 @@
     "semantic_hash": ""
   },
   "scripts/sunday-upgrade.sh": {
-    "mtime": 1797446519.3470042,
-    "seen": 1797446568.611878,
-    "ast_hash": "914bf12cc4094191d0c5230a1c612dac",
+    "mtime": 1797451310.7373664,
+    "seen": 1797451374.363817,
+    "ast_hash": "48b8d18112a92d88bc1d4f32305f7241",
     "semantic_hash": ""
   },
   "scripts/switch_model.sh": {

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc_correlation.py"
+community: "_make_token"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/_make_token
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_7]] - `references` [EXTRACTED]
+- [[dot-_decode_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/_make_token

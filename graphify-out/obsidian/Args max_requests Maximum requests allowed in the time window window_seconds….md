@@ -12,6 +12,6 @@ tags:
 # Args: max_requests: Maximum requests allowed in the time window window_seconds:…
 
 ## Connections
-- [[dot-__init__()_61]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_54]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/RateLimiter

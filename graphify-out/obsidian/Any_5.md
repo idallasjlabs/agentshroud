@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "DockerEngine"
+community: "MemoryLifecycleManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/MemoryLifecycleManager
 ---
 
 # Any
 
 ## Connections
-- [[dot-inspect()_1]] - `references` [EXTRACTED]
+- [[dot-get_lifecycle_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleManager

@@ -12,7 +12,7 @@ tags:
 # A2APeerTestDouble
 
 ## Connections
-- [[dot-__init__()_71]] - `method` [EXTRACTED]
+- [[dot-__init__()_68]] - `method` [EXTRACTED]
 - [[dot-_handle()]] - `method` [EXTRACTED]
 - [[Minimal JSON-RPC 2.0 responder standing in for a real A2A peer. Explicitly NOT…]] - `rationale_for` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]

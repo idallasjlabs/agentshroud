@@ -12,6 +12,6 @@ tags:
 # CLI entry point. Returns the aggregated exit code (0 = all passed).
 
 ## Connections
-- [[main()_36]] - `rationale_for` [EXTRACTED]
+- [[main()_35]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/main

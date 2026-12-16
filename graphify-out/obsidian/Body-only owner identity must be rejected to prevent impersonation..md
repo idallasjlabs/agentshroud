@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "rationale"
 community: "ProxyResult"
-location: "L205"
+location: "L253"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

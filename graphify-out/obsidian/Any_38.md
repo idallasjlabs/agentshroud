@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_token"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_token
+  - community/MCPPolicyEngine
 ---
 
 # Any
 
 ## Connections
-- [[dot-_decode_token()]] - `references` [EXTRACTED]
+- [[dot-enforce()]] - `references` [EXTRACTED]
+- [[dot-evaluate()]] - `references` [EXTRACTED]
+- [[dot-from_dict()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_token
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

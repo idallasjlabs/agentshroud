@@ -1,24 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "._filter_outbound"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/_filter_outbound
 ---
 
 # Any
 
 ## Connections
-- [[_deployment_state()]] - `references` [EXTRACTED]
-- [[_edge_snapshot()]] - `references` [EXTRACTED]
-- [[_hosted_edge_rows()]] - `references` [EXTRACTED]
-- [[_hosted_status()]] - `references` [EXTRACTED]
-- [[_log_audit()]] - `references` [EXTRACTED]
-- [[_profile_catalog()]] - `references` [EXTRACTED]
-- [[_run_killswitch()]] - `references` [EXTRACTED]
-- [[_unhooked_hosted_rows()]] - `references` [EXTRACTED]
-- [[auth_ws_token()]] - `references` [EXTRACTED]
+- [[dot-_apply_outbound_model_error_rewrites()]] - `references` [EXTRACTED]
+- [[dot-_apply_outbound_status_notices()]] - `references` [EXTRACTED]
+- [[dot-_build_ack_only_updates()]] - `references` [EXTRACTED]
+- [[dot-_check_collaborator_leakage()]] - `references` [EXTRACTED]
+- [[dot-_extract_embedded_tool_call_json()]] - `references` [EXTRACTED]
+- [[dot-_handle_outbound_tool_calls()]] - `references` [EXTRACTED]
+- [[dot-_parse_tool_call_json()]] - `references` [EXTRACTED]
+- [[dot-_redact_owner_ids()]] - `references` [EXTRACTED]
+- [[dot-_resolve_text_field()]] - `references` [EXTRACTED]
+- [[dot-_trigger_web_fetch_approval()]] - `references` [EXTRACTED]
+- [[dot-_trigger_web_search_log()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/_filter_outbound

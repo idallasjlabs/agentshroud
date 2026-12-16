@@ -1,29 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_h"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_h
+  - community/A2APolicyConfig
 ---
 
 # Any
 
 ## Connections
-- [[dot-add_client()]] - `references` [EXTRACTED]
-- [[dot-approval_for_ticket()]] - `references` [EXTRACTED]
-- [[dot-get_client()_2]] - `references` [EXTRACTED]
-- [[dot-list_clients()]] - `references` [EXTRACTED]
-- [[dot-list_kills()]] - `references` [EXTRACTED]
-- [[dot-peek_code()]] - `references` [EXTRACTED]
-- [[dot-peek_pending()]] - `references` [EXTRACTED]
-- [[dot-peek_refresh()]] - `references` [EXTRACTED]
-- [[dot-put_code()]] - `references` [EXTRACTED]
-- [[dot-put_pending()]] - `references` [EXTRACTED]
-- [[dot-put_refresh()]] - `references` [EXTRACTED]
-- [[dot-rotate_refresh()]] - `references` [EXTRACTED]
-- [[dot-take_code()]] - `references` [EXTRACTED]
-- [[dot-take_pending()]] - `references` [EXTRACTED]
+- [[dot-from_dict()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_h
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

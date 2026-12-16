@@ -12,16 +12,16 @@ tags:
 # AuditStore
 
 ## Connections
-- [[dot-__init__()_30]] - `references` [EXTRACTED]
+- [[dot-__init__()_25]] - `references` [EXTRACTED]
 - [[dot-__init__()_145]] - `method` [EXTRACTED]
 - [[dot-_get_latest_hash()]] - `method` [EXTRACTED]
 - [[dot-audit_store()]] - `calls` [EXTRACTED]
 - [[dot-audit_store()_1]] - `calls` [EXTRACTED]
 - [[dot-close()_18]] - `method` [EXTRACTED]
 - [[dot-get_recent_entries()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_12]] - `method` [EXTRACTED]
+- [[dot-get_stats()_11]] - `method` [EXTRACTED]
 - [[dot-initialize()_2]] - `method` [EXTRACTED]
-- [[dot-log_event()]] - `method` [EXTRACTED]
+- [[dot-log_event()_1]] - `method` [EXTRACTED]
 - [[dot-query_events()]] - `method` [EXTRACTED]
 - [[dot-store()_1]] - `calls` [EXTRACTED]
 - [[dot-store()_2]] - `calls` [EXTRACTED]

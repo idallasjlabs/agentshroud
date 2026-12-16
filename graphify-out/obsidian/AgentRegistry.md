@@ -12,14 +12,14 @@ tags:
 # AgentRegistry
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
 - [[dot-__init__()_143]] - `references` [EXTRACTED]
 - [[dot-__init__()_142]] - `method` [EXTRACTED]
 - [[dot-from_dict()_8]] - `method` [EXTRACTED]
 - [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-list_agents()]] - `method` [EXTRACTED]
 - [[dot-register()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_21]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_16]] - `calls` [EXTRACTED]
 - [[dot-test_capabilities_not_dropped_flagged()]] - `calls` [EXTRACTED]
 - [[dot-test_compose_contains_all_agents()]] - `calls` [EXTRACTED]
 - [[dot-test_compose_networks_are_internal()]] - `calls` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[dot-test_unregister_missing_returns_none()]] - `calls` [EXTRACTED]
 - [[dot-test_unregister_removes_agent()]] - `calls` [EXTRACTED]
 - [[dot-test_writable_root_flagged()]] - `calls` [EXTRACTED]
-- [[dot-to_dict()_9]] - `method` [EXTRACTED]
+- [[dot-to_dict()_11]] - `method` [EXTRACTED]
 - [[dot-unregister()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[Registry mapping agent IDs to container configurations.]] - `rationale_for` [EXTRACTED]

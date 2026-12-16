@@ -12,8 +12,8 @@ tags:
 # AuditChain
 
 ## Connections
-- [[dot-__init__()_60]] - `calls` [EXTRACTED]
-- [[dot-__init__()_59]] - `method` [EXTRACTED]
+- [[dot-__init__()_53]] - `calls` [EXTRACTED]
+- [[dot-__init__()_52]] - `method` [EXTRACTED]
 - [[dot-__len__()]] - `method` [EXTRACTED]
 - [[dot-append()]] - `method` [EXTRACTED]
 - [[dot-append_block()]] - `method` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[dot-total_appended()]] - `method` [EXTRACTED]
 - [[dot-verify_chain()]] - `method` [EXTRACTED]
 - [[SHA-256 hash chain for tamper-evident audit logging.]] - `rationale_for` [EXTRACTED]
-- [[TestAuditChain_1]] - `uses` [INFERRED]
+- [[TestAuditChain]] - `uses` [INFERRED]
 - [[TestAuditChainBounded]] - `uses` [INFERRED]
 - [[TestE2E08AuditChainIntegrity]] - `uses` [INFERRED]
 - [[audit_chain()]] - `uses` [INFERRED]
