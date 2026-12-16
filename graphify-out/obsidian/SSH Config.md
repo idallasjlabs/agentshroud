@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Applied By_1]] - `contains` [EXTRACTED]
 - [[Key Configuration]] - `contains` [EXTRACTED]
-- [[Purpose_31]] - `contains` [EXTRACTED]
-- [[Related Notes_45]] - `contains` [EXTRACTED]
+- [[Purpose_30]] - `contains` [EXTRACTED]
+- [[Related Notes_44]] - `contains` [EXTRACTED]
 - [[Relationship to agentshroud.yaml]] - `contains` [EXTRACTED]
 - [[ssh-config]] - `contains` [EXTRACTED]
 

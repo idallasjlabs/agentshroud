@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "rationale"
-community: "KeyRotationConfig"
+community: "KeyRotationManager"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/KeyRotationManager
 ---
 
 # Rotation policy for a specific credential type.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CredentialRotationPolicy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

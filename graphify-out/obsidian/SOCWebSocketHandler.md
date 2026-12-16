@@ -19,7 +19,7 @@ tags:
 - [[dot-_make_handler()]] - `references` [EXTRACTED]
 - [[dot-_matches()]] - `references` [EXTRACTED]
 - [[dot-_send_event()]] - `method` [EXTRACTED]
-- [[dot-run()_8]] - `method` [EXTRACTED]
+- [[dot-run()_10]] - `method` [EXTRACTED]
 - [[dot-test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
 - [[Manages a single wssoc client connection.]] - `rationale_for` [EXTRACTED]
 - [[TestEdgeEventOverWebSocket]] - `uses` [INFERRED]

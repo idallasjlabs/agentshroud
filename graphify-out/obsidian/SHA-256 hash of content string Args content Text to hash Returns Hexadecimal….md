@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "DataLedger"
+community: "ingest_api/main.py"
 location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/ingest_api/mainpy
 ---
 
 # SHA-256 hash of content string Args: content: Text to hash Returns: Hexadecimal…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_hash_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DataLedger
+#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

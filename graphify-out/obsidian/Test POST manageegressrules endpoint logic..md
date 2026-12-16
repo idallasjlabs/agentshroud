@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "asyncio"
+community: "TestEgressApprovalQueue"
 location: "L459"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestEgressApprovalQueue
 ---
 
 # Test POST /manage/egress/rules endpoint logic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_add_egress_rule_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressApprovalQueue

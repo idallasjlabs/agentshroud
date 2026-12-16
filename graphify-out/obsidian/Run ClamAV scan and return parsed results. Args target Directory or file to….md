@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "test_security_audit.py"
+community: "lifespan.py"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/lifespanpy
 ---
 
 # Run ClamAV scan and return parsed results. Args: target: Directory or file to…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_clamscan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

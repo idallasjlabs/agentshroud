@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "AlertDispatcher"
+community: "test_security_audit.py"
 location: "L760"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/test_security_auditpy
 ---
 
 # Test audit chain integrity and tamper detection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditTrail]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

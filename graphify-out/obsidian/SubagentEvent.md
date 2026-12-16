@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_log_event()]] - `calls` [EXTRACTED]
-- [[dot-get_audit_log()_8]] - `references` [EXTRACTED]
+- [[dot-get_audit_log()_7]] - `references` [EXTRACTED]
 - [[dot-get_flagged_events()]] - `references` [EXTRACTED]
 - [[TestResourceProtection]] - `uses` [INFERRED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]

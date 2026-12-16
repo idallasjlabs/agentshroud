@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A sync step failed; the run must exit non-zero, never report 0 new.]] - `rationale_for` [EXTRACTED]
 - [[RegistryLayoutError]] - `inherits` [EXTRACTED]
-- [[RuntimeError_1]] - `inherits` [EXTRACTED]
+- [[RuntimeError_2]] - `inherits` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 - [[sync_agent_ghsa()]] - `calls` [EXTRACTED]
 

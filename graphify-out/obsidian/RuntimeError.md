@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "descriptors.py"
+community: "KillSwitchError"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/KillSwitchError
 ---
 
 # RuntimeError
 
 ## Connections
-- [[DescriptorIntegrityError]] - `inherits` [EXTRACTED]
+- [[KillSwitchError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchError

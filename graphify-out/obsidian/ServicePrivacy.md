@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-from_dict()_11]] - `calls` [EXTRACTED]
-- [[Enum_34]] - `inherits` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[Privacy classification for a service.]] - `rationale_for` [EXTRACTED]
 - [[TestPrivacyPolicyParsing]] - `uses` [INFERRED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]
-- [[str_20]] - `inherits` [EXTRACTED]
+- [[str_18]] - `inherits` [EXTRACTED]
 - [[test_privacy_policy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

@@ -12,10 +12,10 @@ tags:
 # SessionManager
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_163]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_165]] - `method` [EXTRACTED]
 - [[dot-_fingerprint()]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired()_1]] - `method` [EXTRACTED]
+- [[dot-cleanup_expired()_2]] - `method` [EXTRACTED]
 - [[dot-create_session()]] - `method` [EXTRACTED]
 - [[dot-destroy_session()]] - `method` [EXTRACTED]
 - [[dot-generate_instruction_nonce()]] - `method` [EXTRACTED]

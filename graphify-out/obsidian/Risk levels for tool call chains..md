@@ -12,6 +12,6 @@ tags:
 # Risk levels for tool call chains.
 
 ## Connections
-- [[RiskLevel_1]] - `rationale_for` [EXTRACTED]
+- [[RiskLevel]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/tool_chain_analyzerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "test_observatory_mode.py"
+community: "TestObservatoryMode"
 location: "L355"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/TestObservatoryMode
 ---
 
 # Test SecurityPipeline.set_global_mode method.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_security_pipeline_set_global_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/rationale #graphify/EXTRACTED #community/TestObservatoryMode

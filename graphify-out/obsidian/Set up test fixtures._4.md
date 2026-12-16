@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
+source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: ".setup_method"
-location: "L52"
+community: "tool_result_injection.py"
+location: "L24"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/setup_method
+  - community/tool_result_injectionpy
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_15]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_29]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/setup_method
+#graphify/rationale #graphify/EXTRACTED #community/tool_result_injectionpy

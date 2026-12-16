@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPromptGuard"
+community: "FileSandbox"
 location: "L309"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/FileSandbox
 ---
 
 # Test context manipulation detection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestContextGuard_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

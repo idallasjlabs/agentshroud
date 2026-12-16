@@ -12,7 +12,7 @@ tags:
 # System Audit Vault
 
 ## Connections
-- [[Purpose_112]] - `contains` [EXTRACTED]
+- [[Purpose_111]] - `contains` [EXTRACTED]
 - [[Related Skills_76]] - `contains` [EXTRACTED]
 - [[Usage_82]] - `contains` [EXTRACTED]
 - [[openclawskillsi-savREADME]] - `contains` [EXTRACTED]
