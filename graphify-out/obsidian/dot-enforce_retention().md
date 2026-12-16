@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "DataLedger"
+community: "ingest_api/main.py"
 location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/ingest_api/mainpy
 ---
 
 # .enforce_retention()
 
 ## Connections
-- [[dot-initialize()_2]] - `calls` [EXTRACTED]
+- [[dot-initialize()_3]] - `calls` [EXTRACTED]
 - [[DataLedger]] - `method` [EXTRACTED]
 - [[Delete entries older than retention_days Returns Number of entries deleted]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataLedger
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

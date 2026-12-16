@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/runtime/apple_engine.py"
 type: "code"
-community: "EdgeCallPipeline"
-location: "L84"
+community: "AppleContainerEngine"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/AppleContainerEngine
 ---
 
 # .run()
 
 ## Connections
-- [[Any_73]] - `references` [EXTRACTED]
-- [[Facade_1]] - `method` [EXTRACTED]
+- [[AppleContainerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

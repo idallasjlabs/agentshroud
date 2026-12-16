@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "WebProxyResult"
-location: "L628"
+community: "run"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/run
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_79]] - `references` [EXTRACTED]
-- [[Get proxy statistics._1]] - `rationale_for` [EXTRACTED]
-- [[WebProxy]] - `method` [EXTRACTED]
+- [[Get statistics about path isolation manager.]] - `rationale_for` [EXTRACTED]
+- [[PathIsolationManager]] - `method` [EXTRACTED]
+- [[any_85]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyResult
+#graphify/code #graphify/EXTRACTED #community/run

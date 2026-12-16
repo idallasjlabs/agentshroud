@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestKillSwitchScript]] - `method` [EXTRACTED]
-- [[fixture_107]] - `references` [EXTRACTED]
+- [[fixture_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

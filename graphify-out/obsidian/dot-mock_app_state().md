@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "fixture"
+community: "TestEgressApprovalQueue"
 location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/TestEgressApprovalQueue
 ---
 
 # .mock_app_state()
@@ -15,6 +15,6 @@ tags:
 - [[EgressApprovalQueue]] - `calls` [EXTRACTED]
 - [[Mock app_state with egress approval queue.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `method` [EXTRACTED]
-- [[fixture_28]] - `references` [EXTRACTED]
+- [[fixture_82]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

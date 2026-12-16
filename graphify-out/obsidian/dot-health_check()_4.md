@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/runtime/apple_engine.py"
+source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "AppleContainerEngine"
-location: "L201"
+community: "test_canary.py"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/test_canarypy
 ---
 
 # .health_check()
 
 ## Connections
-- [[dot-_cmd()_2]] - `calls` [EXTRACTED]
-- [[AppleContainerEngine]] - `method` [EXTRACTED]
+- [[dot-forward()_2]] - `calls` [EXTRACTED]
+- [[Check if the OpenClaw backend is healthy.]] - `rationale_for` [EXTRACTED]
+- [[HTTPForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

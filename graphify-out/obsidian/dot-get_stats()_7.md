@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/data_exfil_volume_guard.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "DataExfilVolumeGuard"
-location: "L219"
+community: ".__init__"
+location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataExfilVolumeGuard
+  - community/__init__
 ---
 
 # .get_stats()
 
 ## Connections
-- [[DataExfilVolumeGuard]] - `method` [EXTRACTED]
+- [[Any_27]] - `references` [EXTRACTED]
+- [[Get filter statistics.]] - `rationale_for` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard
+#graphify/code #graphify/EXTRACTED #community/__init__

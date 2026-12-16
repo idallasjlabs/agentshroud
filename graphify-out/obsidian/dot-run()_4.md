@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/runtime/podman_engine.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "PodmanEngine"
-location: "L70"
+community: "EdgeStore"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PodmanEngine
+  - community/EdgeStore
 ---
 
 # .run()
 
 ## Connections
-- [[PodmanEngine]] - `method` [EXTRACTED]
+- [[FakeFacade]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PodmanEngine
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

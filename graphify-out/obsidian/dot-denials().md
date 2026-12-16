@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestKilledAuthIsAuditedAndRecoverable]] - `method` [EXTRACTED]
-- [[fixture_42]] - `references` [EXTRACTED]
+- [[fixture_41]] - `references` [EXTRACTED]
 - [[hook()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_linked

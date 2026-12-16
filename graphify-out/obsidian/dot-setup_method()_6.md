@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_output_canary.py"
+source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "code"
-community: "CanaryConfig"
-location: "L20"
+community: "lifespan.py"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/lifespanpy
 ---
 
 # .setup_method()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[OutputCanary]] - `calls` [EXTRACTED]
-- [[Set up test fixtures._2]] - `rationale_for` [EXTRACTED]
-- [[TestOutputCanary]] - `method` [EXTRACTED]
+- [[Set up test fixtures.]] - `rationale_for` [EXTRACTED]
+- [[TestXMLLeakFilter]] - `method` [EXTRACTED]
+- [[XMLLeakFilter]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryConfig
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

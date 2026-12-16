@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_local_parity.py"
+source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "_make_proxy"
-location: "L45"
+community: "ingest_api/main.py"
+location: "L593"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/ingest_api/mainpy
 ---
 
 # .filter_xml_blocks()
 
 ## Connections
-- [[_FakeSanitizer_1]] - `method` [EXTRACTED]
+- [[PIISanitizer]] - `method` [EXTRACTED]
+- [[Remove Claude XML function call blocks from responses Strips out internal…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

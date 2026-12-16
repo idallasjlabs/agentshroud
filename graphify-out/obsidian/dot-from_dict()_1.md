@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "EgressRule"
-location: "L89"
+community: "test_security_audit.py"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/test_security_auditpy
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-_load_rules()]] - `calls` [EXTRACTED]
-- [[EgressScope]] - `method` [EXTRACTED]
-- [[override_egress_rule()]] - `calls` [EXTRACTED]
+- [[dot-get_baseline()]] - `calls` [EXTRACTED]
+- [[ContainerSnapshot]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressRule
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

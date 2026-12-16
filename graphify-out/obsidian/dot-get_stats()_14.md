@@ -12,7 +12,7 @@ tags:
 # .get_stats()
 
 ## Connections
-- [[Any_57]] - `references` [EXTRACTED]
+- [[Any_56]] - `references` [EXTRACTED]
 - [[HTTPForwarder]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_canarypy

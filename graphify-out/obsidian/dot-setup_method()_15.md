@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
+source_file: "gateway/tests/test_module_stats.py"
 type: "code"
-community: ".setup_method"
-location: "L51"
+community: "test_module_stats.py"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setup_method
+  - community/test_module_statspy
 ---
 
 # .setup_method()
 
 ## Connections
-- [[Set up test fixtures._4]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultSanitizer_1]] - `method` [EXTRACTED]
-- [[ToolResultSanitizer_1]] - `calls` [EXTRACTED]
-- [[ToolResultSanitizerConfig]] - `calls` [EXTRACTED]
+- [[TestEgressWiringEndToEnd]] - `method` [EXTRACTED]
+- [[get_collector()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setup_method
+#graphify/code #graphify/EXTRACTED #community/test_module_statspy

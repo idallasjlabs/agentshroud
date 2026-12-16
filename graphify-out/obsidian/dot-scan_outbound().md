@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "test_key_vault.py"
+community: "KeyLeakDetector"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_vaultpy
+  - community/KeyLeakDetector
 ---
 
 # .scan_outbound()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[KeyLeakDetector]] - `method` [EXTRACTED]
 - [[LeakScanResult]] - `calls` [EXTRACTED]
-- [[run()]] - `indirect_call` [INFERRED]
+- [[run()_6]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_vaultpy
+#graphify/code #graphify/EXTRACTED #community/KeyLeakDetector

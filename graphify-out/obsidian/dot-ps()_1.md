@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "ContainerEngine"
+community: "DockerEngine"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerEngine
+  - community/DockerEngine
 ---
 
 # .ps()
@@ -15,4 +15,4 @@ tags:
 - [[ContainerInfo]] - `references` [EXTRACTED]
 - [[DockerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerEngine
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

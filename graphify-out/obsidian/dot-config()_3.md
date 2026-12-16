@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "TestApprovalHardening"
+community: ".config"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/config
 ---
 
 # .config()
@@ -15,6 +15,6 @@ tags:
 - [[ApprovalHardeningConfig]] - `calls` [EXTRACTED]
 - [[Create test configuration.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalHardening]] - `method` [EXTRACTED]
-- [[fixture_68]] - `references` [EXTRACTED]
+- [[fixture_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/config

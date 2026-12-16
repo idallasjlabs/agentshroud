@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "EgressEvent"
+community: "test_all_modules_enforce.py"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/test_all_modules_enforcepy
 ---
 
 # .daily_summary()
@@ -15,4 +15,4 @@ tags:
 - [[EgressMonitor]] - `method` [EXTRACTED]
 - [[EgressSummary]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

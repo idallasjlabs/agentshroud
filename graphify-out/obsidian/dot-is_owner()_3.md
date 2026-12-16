@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/group_rbac.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "GroupRoleResolver"
-location: "L113"
+community: "_wrap_response"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/_wrap_response
 ---
 
 # .is_owner()
 
 ## Connections
-- [[dot-get_role()]] - `calls` [EXTRACTED]
-- [[GroupRoleResolver]] - `method` [EXTRACTED]
-- [[Return True if user_id is the owner in group_chat_id.]] - `rationale_for` [EXTRACTED]
+- [[FakeRBAC_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

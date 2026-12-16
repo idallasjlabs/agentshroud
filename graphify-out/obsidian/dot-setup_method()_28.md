@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "ToolResultInjectionScanner"
-location: "L23"
+community: "RBACConfig"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/RBACConfig
 ---
 
 # .setup_method()
 
 ## Connections
-- [[Set up test fixtures._5]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultInjectionScanner]] - `method` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `calls` [EXTRACTED]
+- [[RBACManager]] - `calls` [EXTRACTED]
+- [[Set up test environment._2]] - `rationale_for` [EXTRACTED]
+- [[TestRBACManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "MCPProxy"
+community: "test_mcp_proxy.py"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPProxy
+  - community/test_mcp_proxypy
 ---
 
 # .from_dict()
@@ -15,7 +15,7 @@ tags:
 - [[dot-test_from_dict_basic()]] - `calls` [EXTRACTED]
 - [[dot-test_from_dict_defaults()]] - `calls` [EXTRACTED]
 - [[dot-test_from_dict_http_transport()]] - `calls` [EXTRACTED]
-- [[Any_29]] - `references` [EXTRACTED]
+- [[Any_32]] - `references` [EXTRACTED]
 - [[MCPProxyConfig]] - `method` [EXTRACTED]
 - [[MCPServerConfig]] - `calls` [EXTRACTED]
 - [[MCPToolConfig]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[PermissionLevel]] - `calls` [EXTRACTED]
 - [[lifespan()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPProxy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

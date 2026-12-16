@@ -12,7 +12,7 @@ tags:
 # .get_stats()
 
 ## Connections
-- [[Any_25]] - `references` [EXTRACTED]
+- [[Any_26]] - `references` [EXTRACTED]
 - [[SidecarScanner]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

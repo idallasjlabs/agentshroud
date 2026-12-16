@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/runtime/docker_engine.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "DockerEngine"
-location: "L56"
+community: "EdgeStore"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/EdgeStore
 ---
 
 # .run()
 
 ## Connections
-- [[DockerEngine]] - `method` [EXTRACTED]
+- [[Any_42]] - `references` [EXTRACTED]
+- [[Facade]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

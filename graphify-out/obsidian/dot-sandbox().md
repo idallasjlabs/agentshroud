@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestPromptGuard"
+community: "FileSandbox"
 location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/FileSandbox
 ---
 
 # .sandbox()
@@ -15,6 +15,6 @@ tags:
 - [[FileSandbox]] - `calls` [EXTRACTED]
 - [[FileSandboxConfig]] - `calls` [EXTRACTED]
 - [[TestFileSandbox]] - `method` [EXTRACTED]
-- [[fixture_101]] - `references` [EXTRACTED]
+- [[fixture_109]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

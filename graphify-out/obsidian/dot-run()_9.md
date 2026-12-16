@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/runtime/apple_engine.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "AppleContainerEngine"
-location: "L61"
+community: "test_edge_facades.py"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/test_edge_facadespy
 ---
 
 # .run()
 
 ## Connections
-- [[AppleContainerEngine]] - `method` [EXTRACTED]
+- [[dot-_age_hours()]] - `calls` [EXTRACTED]
+- [[dot-_parse()]] - `calls` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
+- [[PkeStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

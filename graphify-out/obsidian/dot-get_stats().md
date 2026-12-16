@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "lifespan.py"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/lifespanpy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_2]] - `references` [EXTRACTED]
+- [[Any_6]] - `references` [EXTRACTED]
 - [[EventBus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/ingest_api/sanitizer.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "PIISanitizer"
-location: "L593"
+community: "LLMProxy"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/LLMProxy
 ---
 
 # .filter_xml_blocks()
 
 ## Connections
-- [[PIISanitizer]] - `method` [EXTRACTED]
-- [[Remove Claude XML function call blocks from responses Strips out internal…]] - `rationale_for` [EXTRACTED]
+- [[_FakeSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

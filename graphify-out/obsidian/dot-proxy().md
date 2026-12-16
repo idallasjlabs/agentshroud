@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TelegramAPIProxy]] - `calls` [EXTRACTED]
 - [[TestInboundChokepointWiring]] - `method` [EXTRACTED]
-- [[fixture_96]] - `references` [EXTRACTED]
+- [[fixture_84]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestInboundChokepointWiring

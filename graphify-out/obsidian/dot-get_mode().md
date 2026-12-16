@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PIISanitizer"
+community: "ingest_api/main.py"
 location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/ingest_api/mainpy
 ---
 
 # .get_mode()
@@ -15,4 +15,4 @@ tags:
 - [[PIISanitizer]] - `method` [EXTRACTED]
 - [[Return current enforcement mode Returns enforce or monitor]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

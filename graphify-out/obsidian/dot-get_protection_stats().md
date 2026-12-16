@@ -12,7 +12,7 @@ tags:
 # .get_protection_stats()
 
 ## Connections
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_86]] - `references` [EXTRACTED]
 - [[Get statistics about the protection system.]] - `rationale_for` [EXTRACTED]
 - [[PromptProtection]] - `method` [EXTRACTED]
 

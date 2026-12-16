@@ -1,24 +1,24 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L263"
+community: "a2a_policy.py"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/a2a_policypy
 ---
 
 # .evaluate()
 
 ## Connections
-- [[dot-_decide()_1]] - `calls` [EXTRACTED]
+- [[dot-_decide()]] - `calls` [EXTRACTED]
 - [[dot-enforce()_1]] - `calls` [EXTRACTED]
-- [[Any_37]] - `references` [EXTRACTED]
-- [[Evaluate a single MCP tool call. Pure — no IO, no side effects beyond best-…]] - `rationale_for` [EXTRACTED]
-- [[MCPPolicyDecision]] - `references` [EXTRACTED]
-- [[MCPPolicyEngine]] - `method` [EXTRACTED]
+- [[A2APolicyDecision]] - `references` [EXTRACTED]
+- [[A2APolicyEngine]] - `method` [EXTRACTED]
+- [[Evaluate a single A2A request. Pure — no IO, no side effects beyond best-…]] - `rationale_for` [EXTRACTED]
+- [[_method_of()]] - `calls` [EXTRACTED]
 - [[_norm()_1]] - `calls` [EXTRACTED]
 - [[record_decision()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/a2a_policypy

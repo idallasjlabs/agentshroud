@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[SessionManager]] - `calls` [INFERRED]
 - [[TestInstructionNonce]] - `method` [EXTRACTED]
-- [[fixture_102]] - `references` [EXTRACTED]
+- [[fixture_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

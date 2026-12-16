@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: ".decrypt"
+community: "_secure_zero"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/decrypt
+  - community/_secure_zero
 ---
 
 # .decrypt_str()
@@ -16,4 +16,4 @@ tags:
 - [[Decrypt and return as UTF-8 string.]] - `rationale_for` [EXTRACTED]
 - [[EncryptedStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/decrypt
+#graphify/code #graphify/EXTRACTED #community/_secure_zero

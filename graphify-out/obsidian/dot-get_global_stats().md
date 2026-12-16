@@ -12,7 +12,7 @@ tags:
 # .get_global_stats()
 
 ## Connections
-- [[Any_8]] - `references` [EXTRACTED]
+- [[Any_9]] - `references` [EXTRACTED]
 - [[Get global tracking statistics.]] - `rationale_for` [EXTRACTED]
 - [[MultiTurnTracker]] - `method` [EXTRACTED]
 

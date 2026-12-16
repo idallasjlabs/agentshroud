@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestProductionCompose]] - `method` [EXTRACTED]
 - [[_load_compose()]] - `calls` [EXTRACTED]
-- [[fixture_54]] - `references` [EXTRACTED]
+- [[fixture_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestProductionCompose

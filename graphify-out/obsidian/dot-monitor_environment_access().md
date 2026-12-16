@@ -12,7 +12,7 @@ tags:
 # .monitor_environment_access()
 
 ## Connections
-- [[Any_78]] - `references` [EXTRACTED]
+- [[Any_74]] - `references` [EXTRACTED]
 - [[EnvironmentGuard]] - `method` [EXTRACTED]
 - [[Monitor an agent's environment access attempts. Args agent_id ID of agent to…]] - `rationale_for` [EXTRACTED]
 

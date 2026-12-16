@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: ".process_webhook"
+community: "lifespan.py"
 location: "L363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/process_webhook
+  - community/lifespanpy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_9]] - `references` [EXTRACTED]
+- [[Any_7]] - `references` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/process_webhook
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

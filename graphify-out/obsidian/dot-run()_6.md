@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/runtime/podman_engine.py"
 type: "code"
-community: "facades.py"
-location: "L135"
+community: "PodmanEngine"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/PodmanEngine
 ---
 
 # .run()
 
 ## Connections
-- [[dot-_age_hours()]] - `calls` [EXTRACTED]
-- [[dot-_parse()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
-- [[PkeStatus]] - `method` [EXTRACTED]
+- [[PodmanEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/PodmanEngine

@@ -12,7 +12,7 @@ tags:
 # .send_request()
 
 ## Connections
-- [[Any_42]] - `references` [EXTRACTED]
+- [[Any_45]] - `references` [EXTRACTED]
 - [[HttpSseConnection]] - `method` [EXTRACTED]
 - [[Send an HTTP request to the MCP server.]] - `rationale_for` [EXTRACTED]
 

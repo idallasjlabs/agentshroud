@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "KeyRotationManager"
+community: "Any"
 location: "L493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/Any
 ---
 
 # .emergency_rotate_credential()
@@ -17,4 +17,4 @@ tags:
 - [[KeyRotationManager]] - `method` [EXTRACTED]
 - [[Perform emergency rotation of a credential.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/Any

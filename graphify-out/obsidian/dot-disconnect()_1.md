@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ApprovalQueue]] - `method` [EXTRACTED]
 - [[Remove a WebSocket connection from connected set Args websocket WebSocket…]] - `rationale_for` [EXTRACTED]
-- [[WebSocket_4]] - `references` [EXTRACTED]
+- [[WebSocket_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/outbound_filter.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "TestOutboundInfoFilter"
-location: "L471"
+community: "SecurityPipeline"
+location: "L1689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/SecurityPipeline
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_20]] - `references` [EXTRACTED]
-- [[Get filter statistics.]] - `rationale_for` [EXTRACTED]
-- [[OutboundInfoFilter]] - `method` [EXTRACTED]
+- [[Any_23]] - `references` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

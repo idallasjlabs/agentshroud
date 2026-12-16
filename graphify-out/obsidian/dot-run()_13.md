@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L48"
+community: "ObsidianVault"
+location: "L747"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/ObsidianVault
 ---
 
 # .run()
 
 ## Connections
-- [[FakeFacade]] - `method` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
+- [[VaultTool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

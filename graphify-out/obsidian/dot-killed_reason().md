@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "EdgeStore"
+community: "_h"
 location: "L345"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_h
 ---
 
 # .killed_reason()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_one()]] - `calls` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_h
