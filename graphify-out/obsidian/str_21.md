@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/SubagentMonitor
 ---
 
 # str
 
 ## Connections
-- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
+- [[SubagentEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

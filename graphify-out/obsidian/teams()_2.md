@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "TeamsConfig"
+community: "SharedMemoryManager"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/SharedMemoryManager
 ---
 
 # teams()
 
 ## Connections
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_80]] - `references` [EXTRACTED]
+- [[fixture_83]] - `references` [EXTRACTED]
 - [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

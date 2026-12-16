@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Sync TestClient for WebSocket tests]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_38]] - `references` [EXTRACTED]
+- [[fixture_46]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

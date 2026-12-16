@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MultiTurnTracker"
+community: "TestWebProxySecurityIntegration"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/TestWebProxySecurityIntegration
 ---
 
 # str
 
 ## Connections
-- [[AlertLevel]] - `inherits` [EXTRACTED]
-- [[DisclosureCategory]] - `inherits` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

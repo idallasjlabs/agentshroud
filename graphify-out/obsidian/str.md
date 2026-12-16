@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PipelineAction"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/DelegationPrivilege
 ---
 
 # str
 
 ## Connections
-- [[PipelineAction]] - `inherits` [EXTRACTED]
+- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

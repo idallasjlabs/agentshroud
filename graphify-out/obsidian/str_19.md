@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_tool_chain_analyzer.py"
+community: "ToolResultInjectionScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_chain_analyzerpy
+  - community/ToolResultInjectionScanner
 ---
 
 # str
 
 ## Connections
-- [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel_6]] - `inherits` [EXTRACTED]
+- [[InjectionAction]] - `inherits` [EXTRACTED]
+- [[InjectionSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

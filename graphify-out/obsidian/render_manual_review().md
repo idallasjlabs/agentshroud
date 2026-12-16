@@ -12,9 +12,9 @@ tags:
 # render_manual_review()
 
 ## Connections
-- [[Any_44]] - `references` [EXTRACTED]
+- [[Any_41]] - `references` [EXTRACTED]
 - [[Render the manual-review markdown listing every unmatched entry.]] - `rationale_for` [EXTRACTED]
-- [[main()_22]] - `calls` [EXTRACTED]
+- [[main()_24]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

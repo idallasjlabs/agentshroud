@@ -12,10 +12,10 @@ tags:
 # review_version()
 
 ## Connections
-- [[Any_79]] - `references` [EXTRACTED]
+- [[Any_81]] - `references` [EXTRACTED]
 - [[Perform security review for a target version (no approval needed).]] - `rationale_for` [EXTRACTED]
 - [[VersionRequest]] - `references` [EXTRACTED]
-- [[post_7]] - `references` [EXTRACTED]
+- [[post_8]] - `references` [EXTRACTED]
 - [[security_review()]] - `calls` [EXTRACTED]
 - [[version_routes.py]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "code"
-community: "PIIConfig"
+community: "test_filter_xml_blocks.py"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/test_filter_xml_blockspy
 ---
 
 # sanitizer()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_1]] - `references` [EXTRACTED]
+- [[fixture_59]] - `references` [EXTRACTED]
 - [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy

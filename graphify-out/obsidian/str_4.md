@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressFilter"
+community: "tool_chain_analyzer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/tool_chain_analyzerpy
 ---
 
 # str
 
 ## Connections
-- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[ChainAction]] - `inherits` [EXTRACTED]
+- [[RiskLevel_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

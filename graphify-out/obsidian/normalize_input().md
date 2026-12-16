@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "code"
-community: "normalize_input"
+community: "TestCollaboratorPromptClassifiers"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/normalize_input
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # normalize_input()
@@ -88,10 +88,10 @@ tags:
 - [[call_pipeline.py]] - `imports` [EXTRACTED]
 - [[context_guard.py]] - `imports` [EXTRACTED]
 - [[input_normalizer.py]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[prompt_guard.py]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_adversarial_injection.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/normalize_input
+#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

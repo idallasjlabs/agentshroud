@@ -20,7 +20,7 @@ tags:
 - [[SessionError]] - `contains` [EXTRACTED]
 - [[SessionExpired]] - `contains` [EXTRACTED]
 - [[SessionManager]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[secrets.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_privilege_separation.py"
+source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "middleware.py"
+community: "test_file_sandbox.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/test_file_sandboxpy
 ---
 
 # strict_sandbox()
 
 ## Connections
 - [[FileSandbox]] - `uses` [INFERRED]
-- [[Sandbox with separation of privilege enforcement.]] - `rationale_for` [EXTRACTED]
-- [[fixture_132]] - `references` [EXTRACTED]
-- [[test_privilege_separation.py]] - `contains` [EXTRACTED]
+- [[fixture_127]] - `references` [EXTRACTED]
+- [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy

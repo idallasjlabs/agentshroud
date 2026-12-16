@@ -17,7 +17,7 @@ tags:
 - [[EncodingDetector]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
-- [[fixture_103]] - `references` [EXTRACTED]
+- [[fixture_106]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_e2e_watchtowerpy

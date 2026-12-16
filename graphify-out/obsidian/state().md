@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ProgressiveLockdown]] - `uses` [INFERRED]
-- [[fixture_105]] - `references` [EXTRACTED]
+- [[fixture_109]] - `references` [EXTRACTED]
 - [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

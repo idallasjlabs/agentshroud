@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "ApprovalRequest"
+community: "GroupApprovalRouter"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/GroupApprovalRouter
 ---
 
 # router_with_sent()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[GroupApprovalRouter]] - `uses` [INFERRED]
 - [[Return (router, sent_list) tuple for assertion convenience.]] - `rationale_for` [EXTRACTED]
-- [[fixture_63]] - `references` [EXTRACTED]
+- [[fixture_89]] - `references` [EXTRACTED]
 - [[test_group_approval_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

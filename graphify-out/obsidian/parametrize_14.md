@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "_write"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/_write
 ---
 
 # parametrize
 
 ## Connections
-- [[test_obsidian_url_is_pinned_to_local_hosts()]] - `references` [EXTRACTED]
-- [[test_rpc_error_mapping()]] - `references` [EXTRACTED]
-- [[test_vault_tools_hidden_unless_url_and_key()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_profile_refuses_to_load()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/_write

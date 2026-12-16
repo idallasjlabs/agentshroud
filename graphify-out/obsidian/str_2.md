@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GitGuard"
+community: "url_analyzer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/url_analyzerpy
 ---
 
 # str
 
 ## Connections
-- [[ThreatLevel]] - `inherits` [EXTRACTED]
+- [[URLVerdict]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/url_analyzerpy

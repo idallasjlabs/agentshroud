@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_edge_jwt.py"
+source_file: "gateway/tests/test_report_store.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L39"
+community: "TestReportAPI"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/TestReportAPI
 ---
 
 # store()
 
 ## Connections
-- [[EdgeStore]] - `uses` [INFERRED]
-- [[fixture_78]] - `references` [EXTRACTED]
-- [[test_edge_jwt.py]] - `contains` [EXTRACTED]
+- [[ReportStore]] - `uses` [INFERRED]
+- [[fixture_24]] - `references` [EXTRACTED]
+- [[test_report_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/TestReportAPI

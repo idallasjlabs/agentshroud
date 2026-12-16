@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "MCPProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/MCPProxy
 ---
 
 # str
 
 ## Connections
-- [[A2AMethod]] - `inherits` [EXTRACTED]
-- [[A2APolicyAction]] - `inherits` [EXTRACTED]
+- [[MCPTransport]] - `inherits` [EXTRACTED]
+- [[PermissionLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

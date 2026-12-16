@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_middleware_coverage.py"
+source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "test_middleware_coverage.py"
-location: "L80"
+community: "MiddlewareResult"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/MiddlewareResult
 ---
 
 # temp_workspace()
 
 ## Connections
-- [[fixture_112]] - `references` [EXTRACTED]
-- [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
+- [[fixture_82]] - `references` [EXTRACTED]
+- [[test_file_sandbox_message_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareResult

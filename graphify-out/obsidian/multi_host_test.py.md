@@ -12,7 +12,7 @@ tags:
 # multi_host_test.py
 
 ## Connections
-- [[Enum_40]] - `imports_from` [EXTRACTED]
+- [[Enum_41]] - `imports_from` [EXTRACTED]
 - [[HostResult]] - `contains` [EXTRACTED]
 - [[HostStatus]] - `contains` [EXTRACTED]
 - [[MultiHostResult]] - `contains` [EXTRACTED]

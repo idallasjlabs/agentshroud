@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentRegistry"
+community: "WebContentScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/WebContentScanner
 ---
 
 # str
 
 ## Connections
-- [[IsolationStatus]] - `inherits` [EXTRACTED]
+- [[FindingSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "api.py"
+community: "installer.py"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/installerpy
 ---
 
 # start_install()
@@ -15,6 +15,6 @@ tags:
 - [[InstallConfig]] - `references` [EXTRACTED]
 - [[Start the installation process. This endpoint kicks off the install and returns…]] - `rationale_for` [EXTRACTED]
 - [[installer.py_2]] - `contains` [EXTRACTED]
-- [[post_4]] - `references` [EXTRACTED]
+- [[post_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/installerpy

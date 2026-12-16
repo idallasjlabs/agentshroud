@@ -1,11 +1,11 @@
 ---
 source_file: "browser-extension/popup.html"
 type: "code"
-community: "popup.js"
+community: "background.js"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/popupjs
+  - community/backgroundjs
 ---
 
 # popup.html (toolbar popup UI)
@@ -14,4 +14,4 @@ tags:
 - [[icon48.png — solid blue (2b6cff) placeholder icon, no logotext]] - `conceptually_related_to` [INFERRED]
 - [[popup.js]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/popupjs
+#graphify/code #graphify/EXTRACTED #community/backgroundjs

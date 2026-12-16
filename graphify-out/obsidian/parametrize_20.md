@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_facades.py"
+community: "HeuristicClassifier"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_facadespy
+  - community/HeuristicClassifier
 ---
 
 # parametrize
 
 ## Connections
-- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
+- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
+- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
+- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

@@ -12,7 +12,7 @@ tags:
 # rbac_config.py
 
 ## Connections
-- [[Enum_31]] - `imports_from` [EXTRACTED]
+- [[Enum_32]] - `imports_from` [EXTRACTED]
 - [[Group]] - `contains` [EXTRACTED]
 - [[GroupRegistry]] - `contains` [EXTRACTED]
 - [[RBAC Configuration - Role-Based Access Control Configuration Defines user roles…]] - `rationale_for` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[load_persisted_collaborators()]] - `contains` [EXTRACTED]
 - [[load_removed_collaborator_ids()]] - `contains` [EXTRACTED]
 - [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[pause_collaborator()]] - `contains` [EXTRACTED]
 - [[persist_approved_collaborator()]] - `contains` [EXTRACTED]
 - [[pipeline.py]] - `imports_from` [EXTRACTED]

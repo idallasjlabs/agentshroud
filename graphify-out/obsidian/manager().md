@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Create a trust manager with temp DB.]] - `rationale_for` [EXTRACTED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_66]] - `references` [EXTRACTED]
+- [[fixture_64]] - `references` [EXTRACTED]
 - [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustConfig

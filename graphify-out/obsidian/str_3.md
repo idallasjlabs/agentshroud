@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ProgressiveLockdown"
+community: "GitGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/GitGuard
 ---
 
 # str
 
 ## Connections
-- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[ThreatLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/GitGuard

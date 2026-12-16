@@ -19,7 +19,7 @@ tags:
 - [[SubagentMonitor]] - `contains` [EXTRACTED]
 - [[SubagentMonitorConfig]] - `contains` [EXTRACTED]
 - [[ToolCheckResult]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports_from` [EXTRACTED]
 

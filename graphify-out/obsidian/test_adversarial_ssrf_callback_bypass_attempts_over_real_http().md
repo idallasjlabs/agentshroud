@@ -12,14 +12,14 @@ tags:
 # test_adversarial_ssrf_callback_bypass_attempts_over_real_http()
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[HermesA2AForwarder]] - `uses` [INFERRED]
 - [[_jsonrpc()_1]] - `calls` [EXTRACTED]
-- [[asyncio_74]] - `references` [EXTRACTED]
-- [[parametrize_30]] - `references` [EXTRACTED]
+- [[asyncio_76]] - `references` [EXTRACTED]
+- [[parametrize_31]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

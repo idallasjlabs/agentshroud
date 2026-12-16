@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
-- [[fixture_123]] - `references` [EXTRACTED]
+- [[fixture_125]] - `references` [EXTRACTED]
 - [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

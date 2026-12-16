@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L202"
+community: "EdgeStore"
+location: "L57"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - graphify/INFERRED
+  - community/EdgeStore
 ---
 
 # notify()
 
 ## Connections
-- [[_telegram_send()]] - `calls` [EXTRACTED]
-- [[build_edge_service()]] - `indirect_call` [INFERRED]
+- [[svc()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/INFERRED #community/EdgeStore

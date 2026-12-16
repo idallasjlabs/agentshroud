@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security.py"
+community: "fastapi.md"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_securitypy
+  - community/fastapimd
 ---
 
 # parametrize
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[test_shortcut_content_types_accepted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_securitypy
+#graphify/code #graphify/EXTRACTED #community/fastapimd

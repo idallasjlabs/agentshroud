@@ -1,20 +1,22 @@
 ---
-source_file: "gateway/tests/test_ssh_proxy.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "lifespan.py"
-location: "L47"
+community: "test_mcp_proxy.py"
+location: "L80"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/lifespanpy
+  - graphify/INFERRED
+  - community/test_mcp_proxypy
 ---
 
 # proxy()
 
 ## Connections
-- [[SSHConfig]] - `uses` [INFERRED]
-- [[SSHProxy]] - `uses` [INFERRED]
-- [[fixture_138]] - `references` [EXTRACTED]
-- [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[MCPInspector]] - `uses` [INFERRED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxy]] - `uses` [INFERRED]
+- [[fixture_129]] - `references` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/test_mcp_proxypy

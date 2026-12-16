@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: ".test_logging"
+community: "CanaryConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_logging
+  - community/CanaryConfig
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_logging()]] - `references` [EXTRACTED]
+- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_logging
+#graphify/code #graphify/EXTRACTED #community/CanaryConfig

@@ -12,8 +12,8 @@ tags:
 # read_alerts()
 
 ## Connections
-- [[Any_69]] - `references` [EXTRACTED]
-- [[Path_55]] - `references` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
+- [[Path_59]] - `references` [EXTRACTED]
 - [[Read Wazuh alerts from the alert directory. Args alert_dir Directory…]] - `rationale_for` [EXTRACTED]
 - [[datetime_9]] - `references` [EXTRACTED]
 - [[get_falco_summary()]] - `calls` [EXTRACTED]

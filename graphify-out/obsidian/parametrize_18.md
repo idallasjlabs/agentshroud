@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "normalize_input"
+community: "test_security_integration.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/normalize_input
+  - community/test_security_integrationpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
-- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
-- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
+- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/normalize_input
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

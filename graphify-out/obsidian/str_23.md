@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "multi_host_test.py"
+community: "LockdownLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/LockdownLevel
 ---
 
 # str
 
 ## Connections
-- [[HostStatus]] - `inherits` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

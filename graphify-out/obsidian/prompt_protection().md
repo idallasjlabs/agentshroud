@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: "TestPromptProtection"
+community: "run"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptProtection
+  - community/run
 ---
 
 # prompt_protection()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Create a PromptProtection instance for testing.]] - `rationale_for` [EXTRACTED]
 - [[PromptProtection]] - `uses` [INFERRED]
-- [[fixture_47]] - `references` [EXTRACTED]
+- [[fixture_6]] - `references` [EXTRACTED]
 - [[list_security_modules()]] - `indirect_call` [INFERRED]
 - [[test_prompt_protection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptProtection
+#graphify/code #graphify/EXTRACTED #community/run

@@ -12,8 +12,8 @@ tags:
 # openclaw/skills/i-browser/scripts/browse.py
 
 ## Connections
-- [[Enum_7]] - `imports_from` [EXTRACTED]
-- [[RiskLevel_3]] - `contains` [EXTRACTED]
+- [[Enum_9]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_4]] - `contains` [EXTRACTED]
 - [[SecureBrowser_2]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_2]] - `rationale_for` [EXTRACTED]
 - [[SecurityConfig_2]] - `contains` [EXTRACTED]
