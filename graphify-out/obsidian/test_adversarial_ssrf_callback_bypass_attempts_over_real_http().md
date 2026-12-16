@@ -18,8 +18,8 @@ tags:
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[HermesA2AForwarder]] - `uses` [INFERRED]
 - [[_jsonrpc()_1]] - `calls` [EXTRACTED]
-- [[asyncio_76]] - `references` [EXTRACTED]
-- [[parametrize_31]] - `references` [EXTRACTED]
+- [[asyncio_72]] - `references` [EXTRACTED]
+- [[parametrize_30]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

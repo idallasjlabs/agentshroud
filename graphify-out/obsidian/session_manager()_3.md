@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L69"
+community: "GroupWorkspaceManager"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/GroupWorkspaceManager
 ---
 
 # session_manager()
 
 ## Connections
 - [[UserSessionManager]] - `uses` [INFERRED]
-- [[fixture_85]] - `references` [EXTRACTED]
-- [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
+- [[fixture_84]] - `references` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

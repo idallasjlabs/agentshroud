@@ -12,7 +12,7 @@ tags:
 # test_forward_request_interactive_header_skips_retries()
 
 ## Connections
-- [[asyncio_85]] - `references` [EXTRACTED]
+- [[asyncio_81]] - `references` [EXTRACTED]
 - [[fake_urlopen()_81]] - `indirect_call` [INFERRED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]

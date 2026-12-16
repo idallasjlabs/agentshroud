@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PromptGuard"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/RBACConfig
 ---
 
 # str
 
 ## Connections
-- [[ThreatAction]] - `inherits` [EXTRACTED]
+- [[Role]] - `inherits` [EXTRACTED]
+- [[ToolTier]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "LLMProxy"
 location: "L428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/LLMProxy
 ---
 
 # test_credential_injector_injects_bearer_for_anthropic_x_api_key()
@@ -17,7 +17,7 @@ tags:
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[_TrackingInjector]] - `calls` [EXTRACTED]
 - [[_make_fake_urlopen()]] - `calls` [EXTRACTED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

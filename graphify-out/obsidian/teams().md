@@ -15,7 +15,7 @@ tags:
 - [[GroupConfig]] - `uses` [INFERRED]
 - [[ProjectConfig]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_25]] - `references` [EXTRACTED]
+- [[fixture_24]] - `references` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/TeamsConfig

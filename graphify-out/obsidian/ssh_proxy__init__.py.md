@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/__init__.py"
 type: "code"
-community: "SSHResult"
+community: "ingest_api/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHResult
+  - community/ingest_api/mainpy
 ---
 
 # ssh_proxy/__init__.py
@@ -16,4 +16,4 @@ tags:
 - [[SSHResult]] - `imports` [EXTRACTED]
 - [[proxy.py]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHResult
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

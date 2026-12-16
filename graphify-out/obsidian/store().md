@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalStore]] - `uses` [INFERRED]
 - [[Path_13]] - `references` [EXTRACTED]
-- [[fixture_20]] - `references` [EXTRACTED]
+- [[fixture_19]] - `references` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

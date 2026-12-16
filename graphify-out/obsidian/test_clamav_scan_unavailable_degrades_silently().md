@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "test_clamav_scan_unavailable_degrades_silently"
 location: "L767"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/test_clamav_scan_unavailable_degrades_silently
 ---
 
 # test_clamav_scan_unavailable_degrades_silently()
@@ -18,4 +18,4 @@ tags:
 - [[clamscan binary missing (sidecar down) - no exception, temp file removed.]] - `rationale_for` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_clamav_scan_unavailable_degrades_silently

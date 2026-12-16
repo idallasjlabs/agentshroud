@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "app"
+community: "make_event"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/make_event
 ---
 
 # sync_client()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Sync TestClient for WebSocket tests]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_46]] - `references` [EXTRACTED]
+- [[fixture_110]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/make_event

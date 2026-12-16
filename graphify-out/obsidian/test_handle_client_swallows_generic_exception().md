@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[HTTPConnectProxy]] - `calls` [EXTRACTED]
 - [[_MockWriter]] - `calls` [EXTRACTED]
-- [[_boom()_14]] - `indirect_call` [INFERRED]
+- [[_boom()_13]] - `indirect_call` [INFERRED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

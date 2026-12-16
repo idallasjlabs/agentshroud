@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_audit.py"
+community: "GroupRole"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/GroupRole
 ---
 
 # str
 
 ## Connections
-- [[PipelineAction]] - `inherits` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/GroupRole

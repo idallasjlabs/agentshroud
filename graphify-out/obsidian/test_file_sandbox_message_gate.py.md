@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "MiddlewareResult"
+community: "test_file_sandbox_message_gate.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/test_file_sandbox_message_gatepy
 ---
 
 # test_file_sandbox_message_gate.py
@@ -26,6 +26,6 @@ tags:
 - [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[session_manager()_1]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
-- [[temp_workspace()_1]] - `contains` [EXTRACTED]
+- [[temp_workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy

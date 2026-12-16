@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "AgentTarget"
+community: "test_forward_stream.py"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/test_forward_streampy
 ---
 
 # test_filtered_stream_blocked_final_sentence_yields_nothing()
@@ -18,4 +18,4 @@ tags:
 - [[asyncio_87]] - `references` [EXTRACTED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

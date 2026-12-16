@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "_call_llm_stream"
+community: "mock_stream"
 location: "L595"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_call_llm_stream
+  - community/mock_stream
 ---
 
 # test_call_llm_stream_flushes_trailing_fragment()
@@ -15,9 +15,9 @@ tags:
 - [[A final delta with no terminal punctuation is flushed once the SSE stream ends,…]] - `rationale_for` [EXTRACTED]
 - [[_call_llm_stream()]] - `calls` [EXTRACTED]
 - [[_openai_delta_lines()]] - `calls` [EXTRACTED]
-- [[asyncio_49]] - `references` [EXTRACTED]
-- [[mock_stream()]] - `contains` [EXTRACTED]
-- [[mock_stream()_18]] - `indirect_call` [INFERRED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[mock_stream()_20]] - `contains` [EXTRACTED]
+- [[mock_stream()_24]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_call_llm_stream
+#graphify/code #graphify/EXTRACTED #community/mock_stream

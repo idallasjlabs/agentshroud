@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Agents with no streaming-compatible chat_path (OpenClaw) get a 400 from the…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_49]] - `references` [EXTRACTED]
-- [[mock_stream()_14]] - `contains` [EXTRACTED]
-- [[mock_stream()_18]] - `indirect_call` [INFERRED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[mock_stream()_16]] - `contains` [EXTRACTED]
+- [[mock_stream()_24]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

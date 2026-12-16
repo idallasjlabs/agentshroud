@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_workspace_manager.py"
+source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "GroupWorkspaceManager"
-location: "L91"
+community: "RBACConfig"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/RBACConfig
 ---
 
 # shared_memory()
 
 ## Connections
 - [[SharedMemoryManager]] - `uses` [INFERRED]
-- [[fixture_96]] - `references` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
+- [[fixture_95]] - `references` [EXTRACTED]
+- [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

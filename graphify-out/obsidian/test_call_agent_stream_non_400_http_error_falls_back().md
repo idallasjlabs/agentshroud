@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[A non-400 HTTP error (e.g. 500) is a real failure, not the OpenClaw no-…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_49]] - `references` [EXTRACTED]
-- [[mock_stream()_13]] - `contains` [EXTRACTED]
-- [[mock_stream()_18]] - `indirect_call` [INFERRED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[mock_stream()_15]] - `contains` [EXTRACTED]
+- [[mock_stream()_24]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "RBACConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/RBACConfig
 ---
 
 # shared_memory.py
@@ -25,4 +25,4 @@ tags:
 - [[test_shared_memory.py]] - `imports_from` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

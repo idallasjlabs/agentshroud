@@ -12,8 +12,8 @@ tags:
 # telegram_webhook()
 
 ## Connections
-- [[AuthRequired_4]] - `references` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
+- [[Request_8]] - `references` [EXTRACTED]
 - [[Telegram inbound webhook (P3 channel ownership). All Telegram messages…]] - `rationale_for` [EXTRACTED]
 - [[WebhookReceiver]] - `uses` [INFERRED]
 - [[forward.py]] - `contains` [EXTRACTED]

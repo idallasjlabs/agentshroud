@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ApprovalRequest]] - `uses` [INFERRED]
-- [[asyncio_36]] - `references` [EXTRACTED]
+- [[asyncio_35]] - `references` [EXTRACTED]
 - [[cleanup_decided() should remove approvedrejected items older than threshold.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 

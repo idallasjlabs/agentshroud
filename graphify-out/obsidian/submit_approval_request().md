@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[ApprovalRequest]] - `uses` [INFERRED]
-- [[AuthRequired_2]] - `references` [EXTRACTED]
-- [[Request_2]] - `references` [EXTRACTED]
+- [[AuthRequired_1]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[Submit an action for human approval Called by agents when attempting sensitive…]] - `rationale_for` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]

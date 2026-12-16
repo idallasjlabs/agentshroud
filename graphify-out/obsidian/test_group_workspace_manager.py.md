@@ -30,12 +30,12 @@ tags:
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[group_workspace.py]] - `imports_from` [EXTRACTED]
 - [[manager()_3]] - `contains` [EXTRACTED]
-- [[rbac()_5]] - `contains` [EXTRACTED]
+- [[rbac()_4]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[session_manager()_4]] - `contains` [EXTRACTED]
+- [[session_manager()_3]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
-- [[shared_memory()_2]] - `contains` [EXTRACTED]
+- [[shared_memory()_1]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
-- [[teams()_4]] - `contains` [EXTRACTED]
+- [[teams()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "AgentRegistry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/AgentRegistry
 ---
 
 # str
 
 ## Connections
-- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
+- [[IsolationStatus]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

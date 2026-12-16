@@ -15,7 +15,7 @@ tags:
 - [[DEFAULT OFF forwardstream body carries NO metadata key — byte-for-byte…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
 - [[asyncio_18]] - `references` [EXTRACTED]
-- [[mock_stream()_6]] - `indirect_call` [INFERRED]
+- [[mock_stream()_1]] - `indirect_call` [INFERRED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

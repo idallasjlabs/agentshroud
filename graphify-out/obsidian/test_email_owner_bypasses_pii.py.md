@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[TestOwnerEmailBypassesPii]] - `contains` [EXTRACTED]
 - [[Tests that owner-bound email bypasses PII sanitisation. Root cause of the…]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()_1]] - `imports` [EXTRACTED]
 - [[auth_dep()_3]] - `imports` [EXTRACTED]
-- [[auth_dep()_4]] - `imports` [EXTRACTED]
-- [[bypass_auth()_1]] - `contains` [EXTRACTED]
-- [[client()_6]] - `contains` [EXTRACTED]
+- [[bypass_auth()]] - `contains` [EXTRACTED]
+- [[client()_4]] - `contains` [EXTRACTED]
 - [[forward.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 

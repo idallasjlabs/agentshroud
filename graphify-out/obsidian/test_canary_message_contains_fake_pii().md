@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Verify canary message contains the expected fake PII.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
+- [[asyncio_56]] - `references` [EXTRACTED]
 - [[test_canary.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_canarypy

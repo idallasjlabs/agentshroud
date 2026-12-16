@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_26]] - `references` [EXTRACTED]
+- [[fixture_25]] - `references` [EXTRACTED]
 - [[test_group_config.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TeamsConfig

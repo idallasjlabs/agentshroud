@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "soc/router.py"
 location: "L2334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/soc/routerpy
 ---
 
 # soc_correlation()
@@ -20,4 +20,4 @@ tags:
 - [[get_soc_correlation()]] - `indirect_call` [INFERRED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

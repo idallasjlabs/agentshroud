@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_file_sandbox.py"
+source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "test_file_sandbox.py"
+community: "FileSandbox"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandboxpy
+  - community/FileSandbox
 ---
 
 # strict_sandbox()
 
 ## Connections
 - [[FileSandbox]] - `uses` [INFERRED]
-- [[fixture_127]] - `references` [EXTRACTED]
-- [[test_file_sandbox.py]] - `contains` [EXTRACTED]
+- [[Sandbox with separation of privilege enforcement.]] - `rationale_for` [EXTRACTED]
+- [[fixture_108]] - `references` [EXTRACTED]
+- [[test_privilege_separation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

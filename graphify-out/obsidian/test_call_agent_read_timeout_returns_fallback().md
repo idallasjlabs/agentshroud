@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[_call_agent_stream must yield a spoken fallback string and log a WARNING when…]] - `rationale_for` [EXTRACTED]
-- [[mock_stream()_10]] - `contains` [EXTRACTED]
-- [[mock_stream()_18]] - `indirect_call` [INFERRED]
+- [[mock_stream()_12]] - `contains` [EXTRACTED]
+- [[mock_stream()_24]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

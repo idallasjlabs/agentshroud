@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[ChainAction]] - `inherits` [EXTRACTED]
-- [[RiskLevel_1]] - `inherits` [EXTRACTED]
+- [[RiskLevel]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

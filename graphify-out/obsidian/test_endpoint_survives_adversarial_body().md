@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_api_contract_fuzz.py"
 type: "code"
-community: "app"
+community: "test_api_contract_fuzz.py"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_api_contract_fuzzpy
 ---
 
 # test_endpoint_survives_adversarial_body()
 
 ## Connections
-- [[parametrize_12]] - `references` [EXTRACTED]
+- [[parametrize_9]] - `references` [EXTRACTED]
 - [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy
