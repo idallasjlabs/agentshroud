@@ -39,7 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_MCPProxy]]
+- 4 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 
 ## Top bridge nodes
 - [[TestToolPermission]] - degree 23, connects to 1 community

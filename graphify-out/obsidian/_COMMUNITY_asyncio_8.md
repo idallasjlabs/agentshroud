@@ -1,48 +1,33 @@
 ---
 type: community
-members: 35
+members: 20
 ---
 
 # asyncio
 
-**Members:** 35 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Test forwarding handles HTTP error responses]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding handles timeout exception]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding handles unexpected exceptions]] - rationale - gateway/tests/test_router.py
-- [[Test forwarding to offline agent raises ForwardError]] - rationale - gateway/tests/test_router.py
-- [[Test health check for offline agent]] - rationale - gateway/tests/test_router.py
-- [[Test health check for single target]] - rationale - gateway/tests/test_router.py
-- [[Test health check with healthy agent]] - rationale - gateway/tests/test_router.py
-- [[Test routing to default target]] - rationale - gateway/tests/test_router.py
-- [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
-- [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
-- [[_raise_connect()]] - code - gateway/tests/test_router.py
-- [[asyncio_35]] - code
-- [[forward_to_agent builds URL from target.chat_path.]] - rationale - gateway/tests/test_router.py
-- [[health_check builds URL from target.health_path.]] - rationale - gateway/tests/test_router.py
-- [[json()_2]] - code - gateway/tests/test_router.py
-- [[mock_get()]] - code - gateway/tests/test_router.py
-- [[mock_get()_1]] - code - gateway/tests/test_router.py
-- [[mock_post()]] - code - gateway/tests/test_router.py
-- [[mock_post()_1]] - code - gateway/tests/test_router.py
-- [[mock_post()_2]] - code - gateway/tests/test_router.py
-- [[mock_post()_3]] - code - gateway/tests/test_router.py
-- [[raise_for_status()]] - code - gateway/tests/test_router.py
-- [[raise_for_status()_1]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_http_error()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_offline()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_timeout()]] - code - gateway/tests/test_router.py
-- [[test_forward_to_agent_unexpected_error()]] - code - gateway/tests/test_router.py
-- [[test_forward_uses_chat_path()]] - code - gateway/tests/test_router.py
-- [[test_health_check_healthy_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_offline_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_single_target()]] - code - gateway/tests/test_router.py
-- [[test_health_check_uses_health_path()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
+- [[Dashboard HTML uses data attributes instead of onclick for approvals]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboard includes Content-Security-Policy header]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboard with valid cookie serves HTML_1]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboard without auth returns 403]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboardstats returns JSON stats]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboardstats without auth returns 401]] - rationale - gateway/tests/test_dashboard.py
+- [[_get_recent()]] - code - gateway/tests/test_dashboard.py
+- [[asyncio_70]] - code
+- [[get_emergency_status()]] - code - gateway/tests/test_dashboard.py
+- [[get_log()]] - code - gateway/tests/test_dashboard.py
+- [[get_pending_requests()_1]] - code - gateway/tests/test_dashboard.py
+- [[get_stats()]] - code - gateway/tests/test_dashboard.py
+- [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - code - gateway/tests/test_dashboard.py
+- [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_has_csp_header()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_requires_auth()_1]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_serves_html()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_stats_endpoint()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_stats_requires_auth()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_xss_prevention()]] - code - gateway/tests/test_dashboard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,13 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 10 edges to [[_COMMUNITY_AgentTarget]]
-- 3 edges to [[_COMMUNITY_TestConfigValidation]]
+- 10 edges to [[_COMMUNITY_make_event]]
 
 ## Top bridge nodes
-- [[test_forward_to_agent_http_error()]] - degree 8, connects to 2 communities
-- [[test_forward_uses_chat_path()]] - degree 8, connects to 2 communities
-- [[test_forward_to_agent_unexpected_error()]] - degree 7, connects to 2 communities
-- [[test_forward_to_agent_timeout()]] - degree 6, connects to 2 communities
-- [[test_health_check_uses_health_path()]] - degree 6, connects to 2 communities
+- [[asyncio_70]] - degree 9, connects to 1 community
+- [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - degree 8, connects to 1 community
+- [[test_dashboard_has_csp_header()]] - degree 3, connects to 1 community
+- [[test_dashboard_requires_auth()_1]] - degree 3, connects to 1 community
+- [[test_dashboard_serves_html()]] - degree 3, connects to 1 community

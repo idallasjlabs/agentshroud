@@ -38,8 +38,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY__make_sanitizer]]
-- 7 edges to [[_COMMUNITY_asyncio_11]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
+- 7 edges to [[_COMMUNITY_asyncio_7]]
+- 1 edge to [[_COMMUNITY_BlockingPipeline]]
 - 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY__make_multipart_body]]

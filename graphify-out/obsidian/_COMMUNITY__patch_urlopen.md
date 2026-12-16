@@ -10,7 +10,7 @@ members: 20
 ## Members
 - [[dot-__enter__()_3]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-__exit__()_3]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-__init__()_200]] - code - gateway/tests/test_cli_coverage.py
+- [[dot-__init__()_197]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-read()_3]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_empty_response_body_returns_empty_dict()]] - code - gateway/tests/test_cli_coverage.py
 - [[dot-test_get_builds_url_headers_and_parses_json()]] - code - gateway/tests/test_cli_coverage.py

@@ -22,10 +22,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY__wrap_response]]
-- 2 edges to [[_COMMUNITY_FakeRBAC]]
-- 2 edges to [[_COMMUNITY_asyncio]]
+- 5 edges to [[_COMMUNITY__wrap_response]]
+- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY__make_update]]
+- 1 edge to [[_COMMUNITY_asyncio_4]]
 
 ## Top bridge nodes
 - [[dot-test_collaborator_revoke_command_is_blocked()]] - degree 8, connects to 3 communities

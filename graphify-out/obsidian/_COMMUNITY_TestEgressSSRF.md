@@ -8,7 +8,7 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-setup_method()_9]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_8]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
@@ -28,11 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
 - 2 edges to [[_COMMUNITY_EgressFilter]]
-- 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_EgressAction]]
 
 ## Top bridge nodes
 - [[TestEgressSSRF]] - degree 14, connects to 4 communities
-- [[dot-setup_method()_9]] - degree 3, connects to 2 communities
+- [[dot-setup_method()_8]] - degree 3, connects to 2 communities

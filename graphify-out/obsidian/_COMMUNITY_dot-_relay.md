@@ -34,7 +34,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_HTTPConnectProxy]]
 - 5 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
-- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
 - [[dot-_relay()]] - degree 10, connects to 2 communities

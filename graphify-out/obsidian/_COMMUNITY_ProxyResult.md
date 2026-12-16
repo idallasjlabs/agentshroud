@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 48
 ---
 
 # ProxyResult
 
-**Members:** 50 nodes
+**Members:** 48 nodes
 
 ## Members
 - [[dot-test_body_agent_id_used_when_header_missing()]] - code - gateway/tests/test_mcp_proxy_endpoint.py
@@ -48,14 +48,12 @@ members: 50
 - [[Tool call with injection pattern in parameters should return 403.]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
 - [[Tool call with no parameters should be accepted.]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
 - [[Unauthenticated request is rejected.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
-- [[_capture()_3]] - code - gateway/tests/test_mcp_proxy_endpoint.py
-- [[_capture()_4]] - code - gateway/tests/test_mcp_proxy_endpoint.py
-- [[_capture()_5]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[_capture()_6]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[asyncio_9]] - code
+- [[_capture()]] - code - gateway/tests/test_mcp_proxy_endpoint.py
+- [[_capture()_1]] - code - gateway/tests/test_mcp_proxy_endpoint.py
+- [[_capture()_2]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[_capture()_3]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[asyncio_10]] - code
-- [[client()]] - code - gateway/tests/test_mcp_proxy_endpoint.py
-- [[fixture_15]] - code
+- [[asyncio_11]] - code
 - [[test_mcp_proxy_endpoint.py]] - code - gateway/tests/test_mcp_proxy_endpoint.py
 - [[x-agentshroud-user-id header must override spoofable body agent_id.]] - rationale - gateway/tests/test_mcp_proxy_endpoint.py
 
@@ -67,15 +65,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 3 edges to [[_COMMUNITY_MCPProxy]]
+- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 - 2 edges to [[_COMMUNITY_dot-_extract_egress_targets]]
 - 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[ProxyResult]] - degree 13, connects to 3 communities
 - [[test_mcp_proxy_endpoint.py]] - degree 8, connects to 3 communities
-- [[client()]] - degree 4, connects to 2 communities
 - [[TestMCPResultEndpoint]] - degree 12, connects to 1 community

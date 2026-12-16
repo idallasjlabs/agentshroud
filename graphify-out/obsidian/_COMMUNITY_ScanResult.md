@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[dot-__init__()_177]] - code - gateway/security/skill_guard.py
-- [[dot-_scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
-- [[dot-extend()]] - code - gateway/security/skill_guard.py
-- [[dot-scan_file()_1]] - code - gateway/security/skill_guard.py
-- [[dot-scan_skill_tree()]] - code - gateway/security/skill_guard.py
-- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
-- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
-- [[Finding]] - code - gateway/security/skill_guard.py
-- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
-- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
-- [[Scan every file in a skillMCPagent tree and aggregate findings. ``files``…]] - rationale - gateway/security/skill_guard.py
-- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
-- [[ScanResult_1]] - code - gateway/security/skill_guard.py
-- [[SkillGuard — skill supply-chain scanning (SCRUM-97). Agents in AgentShroud can…]] - rationale - gateway/security/skill_guard.py
-- [[SkillScanError]] - code - gateway/security/skill_guard.py
-- [[ValueError_2]] - code
-- [[_Rule]] - code - gateway/security/skill_guard.py
-- [[_c()]] - code - gateway/security/skill_guard.py
-- [[skill_guard.py]] - code - gateway/security/skill_guard.py
+- [[dot-_scan_encoded_payloads()]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-_scan_hidden_content()]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-_scan_pii()]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-_scan_prompt_injection()]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-_scan_xml_dtd()]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-_scan_zero_width()]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-flagged()_1]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-scan()_3]] - code - gateway/proxy/web_content_scanner.py
+- [[A single finding from content scanning.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[ContentFinding]] - code - gateway/proxy/web_content_scanner.py
+- [[Detect DTDentity constructs that drive XML parser memory-safety bugs. Flags…]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Detect zero-width character sequences (steganographic attacks).]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Result of scanning web content.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan HTML for hidden instructions in comments, invisible elements, meta tags.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan content for security issues. Args content The web content to scan.…]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan for base64-encoded or otherwise obfuscated payloads.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan for prompt injection patterns.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan response content for PII.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[ScanResult_2]] - code - gateway/proxy/web_content_scanner.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,16 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_SkillGuard]]
-- 5 edges to [[_COMMUNITY_scan.py]]
-- 3 edges to [[_COMMUNITY_TestAggregation]]
-- 3 edges to [[_COMMUNITY_test_skill_guard.py]]
-- 2 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 1 edge to [[_COMMUNITY_Severity]]
+- 9 edges to [[_COMMUNITY_WebContentScanner]]
 
 ## Top bridge nodes
-- [[ScanResult_1]] - degree 14, connects to 5 communities
-- [[skill_guard.py]] - degree 11, connects to 4 communities
-- [[dot-scan_file()_1]] - degree 8, connects to 2 communities
-- [[SkillScanError]] - degree 6, connects to 2 communities
-- [[dot-_scan_opaque_blobs()]] - degree 5, connects to 1 community
+- [[ScanResult_2]] - degree 10, connects to 1 community
+- [[dot-scan()_3]] - degree 9, connects to 1 community
+- [[ContentFinding]] - degree 8, connects to 1 community
+- [[dot-_scan_encoded_payloads()]] - degree 5, connects to 1 community
+- [[dot-_scan_hidden_content()]] - degree 5, connects to 1 community

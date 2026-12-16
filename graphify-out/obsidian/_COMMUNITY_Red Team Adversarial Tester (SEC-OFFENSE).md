@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_66]] - document - .agents/skills/sec-offense/README.md
+- [[Purpose_65]] - document - .agents/skills/sec-offense/README.md
 - [[Red Team Adversarial Tester (SEC-OFFENSE)]] - document - .agents/skills/sec-offense/README.md
 - [[Related Skills_30]] - document - .agents/skills/sec-offense/README.md
 - [[Usage_36]] - document - .agents/skills/sec-offense/README.md

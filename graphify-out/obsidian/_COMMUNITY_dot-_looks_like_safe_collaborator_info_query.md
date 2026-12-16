@@ -1,14 +1,13 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # ._looks_like_safe_collaborator_info_query
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-_looks_like_command_enumeration_query()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_file_query()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_safe_collaborator_info_query()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-test_collaboration_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
@@ -34,7 +33,6 @@ members: 29
 - [[Allow conceptual securityprocess questions that don't request executiondata…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Best-effort guardrail collaborator prompts requesting direct file access.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Classifier for conceptual collaborator questions.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Detect collaborator probes asking for direct commandtool inventories.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Probes containing 'how does' should be caught by…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[TestLooksLikeSafeCollaboratorInfoQuery]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
@@ -46,14 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 5 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 6 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 4 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 1 edge to [[_COMMUNITY_TestFullAccessMiddlewareBypass]]
+- 1 edge to [[_COMMUNITY_asyncio_4]]
 
 ## Top bridge nodes
 - [[dot-_looks_like_safe_collaborator_info_query()]] - degree 26, connects to 3 communities
 - [[TestLooksLikeSafeCollaboratorInfoQuery]] - degree 21, connects to 2 communities
 - [[dot-_looks_like_file_query()]] - degree 6, connects to 2 communities
-- [[dot-_looks_like_command_enumeration_query()]] - degree 5, connects to 2 communities
 - [[dot-test_how_does_routes_to_local_handler()]] - degree 3, connects to 1 community
+- [[dot-test_looks_like_file_query_detects_internal_file_content_prompt()]] - degree 2, connects to 1 community

@@ -45,11 +45,11 @@ members: 42
 - [[_fake_send()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[_fake_send()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[_fake_send()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_52]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_53]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_urlopen()_54]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_urlopen()_55]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_urlopen()_56]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_57]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_58]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,8 +60,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 40 edges to [[_COMMUNITY__wrap_response]]
-- 15 edges to [[_COMMUNITY_FakeRBAC]]
-- 10 edges to [[_COMMUNITY_asyncio]]
+- 15 edges to [[_COMMUNITY__make_update]]
+- 10 edges to [[_COMMUNITY_asyncio_4]]
 
 ## Top bridge nodes
 - [[dot-test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - degree 13, connects to 3 communities

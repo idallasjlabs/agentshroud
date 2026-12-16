@@ -10,13 +10,13 @@ members: 16
 ## Members
 - [[connection_3]] - code - config/inbound-edge/schema.json
 - [[enabled_6]] - code - config/inbound-edge/schema.json
-- [[enum_36]] - code - config/inbound-edge/schema.json
-- [[enum_37]] - code - config/inbound-edge/schema.json
+- [[enum_34]] - code - config/inbound-edge/schema.json
+- [[enum_35]] - code - config/inbound-edge/schema.json
 - [[max_response_bytes]] - code - config/inbound-edge/schema.json
 - [[maximum_7]] - code - config/inbound-edge/schema.json
 - [[minimum_6]] - code - config/inbound-edge/schema.json
 - [[monitor_ack]] - code - config/inbound-edge/schema.json
-- [[pattern_4]] - code - config/inbound-edge/schema.json
+- [[pattern_3]] - code - config/inbound-edge/schema.json
 - [[properties_2]] - code - config/inbound-edge/schema.json
 - [[support_1]] - code - config/inbound-edge/schema.json
 - [[type_21]] - code - config/inbound-edge/schema.json

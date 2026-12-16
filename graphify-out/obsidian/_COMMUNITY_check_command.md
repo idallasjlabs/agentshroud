@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 19
 ---
 
 # check_command
 
-**Members:** 27 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[dot-test_allows_env_in_name()]] - code - gateway/tests/test_env_guard.py
@@ -18,22 +18,14 @@ members: 27
 - [[dot-test_blocks_printenv()_1]] - code - gateway/tests/test_env_guard.py
 - [[dot-test_blocks_proc_environ()]] - code - gateway/tests/test_env_guard.py
 - [[dot-test_blocks_proc_star_environ()]] - code - gateway/tests/test_env_guard.py
-- [[dot-test_clean_text_unchanged()]] - code - gateway/tests/test_env_guard.py
-- [[dot-test_scrubs_aws_key()]] - code - gateway/tests/test_env_guard.py
-- [[dot-test_scrubs_github_token()]] - code - gateway/tests/test_env_guard.py
-- [[dot-test_scrubs_multiple_keys()]] - code - gateway/tests/test_env_guard.py
-- [[dot-test_scrubs_openai_key()]] - code - gateway/tests/test_env_guard.py
 - [[Check if command execution should be allowed. Args cmd Command to check…]] - rationale - gateway/security/env_guard.py
 - [[Environment Leakage Guard - Security Hardening Module Block agent access to…]] - rationale - gateway/security/env_guard.py
 - [[Get the global environment guard instance.]] - rationale - gateway/security/env_guard.py
-- [[Scrub API keys and sensitive patterns from text output. Args text Text to…]] - rationale - gateway/security/env_guard.py
 - [[Test Environment Leakage Guard.]] - rationale - gateway/tests/test_env_guard.py
 - [[TestCheckCommand]] - code - gateway/tests/test_env_guard.py
-- [[TestScrubOutput]] - code - gateway/tests/test_env_guard.py
 - [[check_command()]] - code - gateway/security/env_guard.py
 - [[env_guard.py]] - code - gateway/security/env_guard.py
 - [[get_env_guard()]] - code - gateway/security/env_guard.py
-- [[scrub_output()]] - code - gateway/security/env_guard.py
 - [[test_env_guard.py]] - code - gateway/tests/test_env_guard.py
 
 ## Live Query (requires Dataview plugin)
@@ -44,10 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_scrub_output]]
 - 3 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_test_env_guard_class.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
-- [[env_guard.py]] - degree 9, connects to 3 communities
+- [[env_guard.py]] - degree 9, connects to 4 communities
+- [[test_env_guard.py]] - degree 6, connects to 1 community
 - [[get_env_guard()]] - degree 4, connects to 1 community

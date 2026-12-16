@@ -20,8 +20,8 @@ members: 16
 - [[Responsibilities_31]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 - [[enforce_retention()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 - [[initialize()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[ledger.py_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 - [[ledger.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[ledger.py]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 - [[query(page, page_size, source, since, until, forwarded_to)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 - [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 
@@ -36,4 +36,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[ledger.py_1]] - degree 2, connects to 1 community
+- [[ledger.py]] - degree 2, connects to 1 community

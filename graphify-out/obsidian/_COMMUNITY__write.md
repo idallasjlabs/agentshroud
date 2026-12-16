@@ -45,7 +45,7 @@ members: 40
 - [[_no_enable_env()]] - code - gateway/tests/test_edge_profiles.py
 - [[_variant()]] - code - gateway/tests/test_edge_profiles.py
 - [[_write()]] - code - gateway/tests/test_edge_profiles.py
-- [[fixture_52]] - code
+- [[fixture_49]] - code
 - [[parametrize_14]] - code
 - [[test_edge_profiles.py]] - code - gateway/tests/test_edge_profiles.py
 
@@ -57,7 +57,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes

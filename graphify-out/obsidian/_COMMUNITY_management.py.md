@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 37
 ---
 
 # management.py
 
-**Members:** 39 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[AgentShroud Management Dashboard routes. All manage routes require…]] - rationale - gateway/web/management.py
@@ -14,7 +14,6 @@ members: 39
 - [[EgressAllowlistUpdate]] - code - gateway/web/management.py
 - [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
 - [[Get current egress allowlist configuration.]] - rationale - gateway/web/management.py
-- [[Get overall credential health score and status summary.]] - rationale - gateway/web/management.py
 - [[Get status of all managed credentials including age and rotation schedule.]] - rationale - gateway/web/management.py
 - [[Request model for updating egress allowlist.]] - rationale - gateway/web/management.py
 - [[Response model for egress allowlist.]] - rationale - gateway/web/management.py
@@ -32,12 +31,11 @@ members: 39
 - [[approvals()]] - code - gateway/web/management.py
 - [[audit()]] - code - gateway/web/management.py
 - [[collaborators()]] - code - gateway/web/management.py
-- [[credentials_health()]] - code - gateway/web/management.py
 - [[credentials_status()]] - code - gateway/web/management.py
 - [[dashboard()]] - code - gateway/web/management.py
 - [[dashboard_main()]] - code - gateway/web/management.py
 - [[falco_dashboard()]] - code - gateway/web/management.py
-- [[get_4]] - code
+- [[get_2]] - code
 - [[get_egress_allowlist()]] - code - gateway/web/management.py
 - [[killswitch()]] - code - gateway/web/management.py
 - [[management.py]] - code - gateway/web/management.py
@@ -56,18 +54,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_EgressFilterConfig]]
-- 4 edges to [[_COMMUNITY_KeyRotationConfig]]
-- 4 edges to [[_COMMUNITY_KeyRotationManager]]
+- 8 edges to [[_COMMUNITY_KeyRotationManager]]
+- 6 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_require_auth]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 1 edge to [[_COMMUNITY_EgressPolicy]]
 - 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes
-- [[management.py]] - degree 30, connects to 8 communities
-- [[credentials_health()]] - degree 5, connects to 2 communities
-- [[credentials_status()]] - degree 5, connects to 2 communities
-- [[rotate_credential()]] - degree 5, connects to 2 communities
+- [[management.py]] - degree 30, connects to 7 communities
+- [[get_2]] - degree 14, connects to 1 community
+- [[credentials_status()]] - degree 5, connects to 1 community
 - [[get_egress_allowlist()]] - degree 5, connects to 1 community
+- [[rotate_credential()]] - degree 5, connects to 1 community

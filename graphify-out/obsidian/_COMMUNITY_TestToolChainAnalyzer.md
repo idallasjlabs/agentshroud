@@ -45,7 +45,7 @@ members: 38
 - [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[TestToolChainAnalyzer]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,4 +60,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-test_edge_cases]]
 
 ## Top bridge nodes
-- [[TestToolChainAnalyzer]] - degree 27, connects to 3 communities
+- [[TestToolChainAnalyzer_1]] - degree 27, connects to 3 communities

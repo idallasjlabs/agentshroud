@@ -11,7 +11,7 @@ members: 7
 - [[Relays 127.0.0.1HERMES_DOCKER_RELAY_PORT - docker-socket-proxy2375. Hermes's…]] - rationale - docker/bots/hermes/docker_proxy_relay.py
 - [[StreamReader_2]] - code
 - [[StreamWriter_2]] - code
-- [[_handle()_1]] - code - docker/bots/hermes/docker_proxy_relay.py
+- [[_handle()_3]] - code - docker/bots/hermes/docker_proxy_relay.py
 - [[_pump()]] - code - docker/bots/hermes/docker_proxy_relay.py
 - [[docker_proxy_relay.py]] - code - docker/bots/hermes/docker_proxy_relay.py
 - [[main()_17]] - code - docker/bots/hermes/docker_proxy_relay.py

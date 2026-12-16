@@ -26,7 +26,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_FileSandboxConfig]]
+- 1 edge to [[_COMMUNITY_EnvironmentGuard]]
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 
 ## Top bridge nodes

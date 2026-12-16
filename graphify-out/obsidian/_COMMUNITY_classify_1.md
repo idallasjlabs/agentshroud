@@ -15,7 +15,7 @@ members: 9
 - [[_is_benign_skip]] - code - scripts/soak_status.py
 - [[_is_benign_skip()]] - code - scripts/soak_status.py
 - [[classify()]] - code - scripts/soak_status.py
-- [[main()_10]] - code - scripts/soak_status.py
+- [[main()_11]] - code - scripts/soak_status.py
 - [[soak_status.py]] - code - scripts/soak_status.py
 
 ## Live Query (requires Dataview plugin)
@@ -29,4 +29,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_upgrade-2026-09-21]]
 
 ## Top bridge nodes
-- [[main()_10]] - degree 3, connects to 1 community
+- [[main()_11]] - degree 3, connects to 1 community

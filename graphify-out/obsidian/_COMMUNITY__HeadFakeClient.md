@@ -8,9 +8,9 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-__aenter__()_2]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__aexit__()_2]] - code - gateway/tests/test_llm_proxy.py
-- [[dot-__init__()_72]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__aenter__()_3]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__aexit__()_3]] - code - gateway/tests/test_llm_proxy.py
+- [[dot-__init__()_77]] - code - gateway/tests/test_llm_proxy.py
 - [[dot-stream()_1]] - code - gateway/tests/test_llm_proxy.py
 - [[_HeadFakeClient]] - code - gateway/tests/test_llm_proxy.py
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_llm_proxy.py]]
+- 1 edge to [[_COMMUNITY_LLMProxy]]
 
 ## Top bridge nodes
 - [[_HeadFakeClient]] - degree 5, connects to 1 community

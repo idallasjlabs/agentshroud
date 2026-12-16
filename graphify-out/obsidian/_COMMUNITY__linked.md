@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 36
 ---
 
 # _linked
 
-**Members:** 35 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[dot-denials()]] - code - gateway/tests/test_edge_oauth.py
@@ -40,8 +40,9 @@ members: 35
 - [[_client_info()]] - code - gateway/tests/test_edge_oauth.py
 - [[_linked()]] - code - gateway/tests/test_edge_oauth.py
 - [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
+- [[_profile()]] - code - gateway/tests/test_edge_oauth.py
 - [[boom()_3]] - code - gateway/tests/test_edge_oauth.py
-- [[fixture_42]] - code
+- [[fixture_41]] - code
 - [[hook()]] - code - gateway/tests/test_edge_oauth.py
 
 ## Live Query (requires Dataview plugin)
@@ -52,7 +53,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_EdgeStore]]
+- 11 edges to [[_COMMUNITY_EdgeStore]]
 - 4 edges to [[_COMMUNITY_EdgeOAuthService]]
 
 ## Top bridge nodes

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 51
+members: 55
 ---
 
 # test_edge_obsidian_vault.py
 
-**Members:** 51 nodes
+**Members:** 55 nodes
 
 ## Members
 - [[dot-__call__()_16]] - code - gateway/tests/test_edge_obsidian_vault.py
@@ -47,16 +47,20 @@ members: 51
 - [[test_project_hub_sync_both()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_project_writes_need_existing_hub()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_read_builds_path_from_enum_and_title()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_read_guard_refuses_hidden_and_traversal()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_read_truncates_large_notes()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_reads_never_write_and_writes_send_bearer_only_to_base()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_search_drops_obsidian_hits_and_caps()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_search_respects_limit_and_odd_payloads()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_shared_write_guard_allows_expected_targets()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_shared_write_guard_refuses()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_slug_outside_enum_refused_by_schema()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_tasks_scopes()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_tasks_skip_bad_listing_names_and_truncate()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_title_traversal_refused_by_schema_and_facade()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_unknown_tool_and_client_settings()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_upstream_error_fails_closed()]] - code - gateway/tests/test_edge_obsidian_vault.py
+- [[test_valid_titles_accepted()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_write_guard_blocks_a_buggy_builder()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[weird()]] - code - gateway/tests/test_edge_obsidian_vault.py
 
@@ -68,14 +72,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_ObsidianVault]]
-- 6 edges to [[_COMMUNITY_facades.py]]
+- 14 edges to [[_COMMUNITY_ObsidianVault]]
 - 4 edges to [[_COMMUNITY_EnvelopeSigner]]
+- 2 edges to [[_COMMUNITY__open_tasks]]
+- 1 edge to [[_COMMUNITY__insert_under_heading]]
 - 1 edge to [[_COMMUNITY_descriptors.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[test_edge_obsidian_vault.py]] - degree 51, connects to 5 communities
+- [[test_edge_obsidian_vault.py]] - degree 51, connects to 6 communities
 - [[_assert_wrapped()]] - degree 6, connects to 2 communities
 - [[_vault()]] - degree 29, connects to 1 community
 - [[test_archive_limits()]] - degree 7, connects to 1 community

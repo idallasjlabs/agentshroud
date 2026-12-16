@@ -24,7 +24,7 @@ members: 31
 - [[dot-test_invalid_url_without_netloc_ignored()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_list_inherits_parent_key()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_non_matching_text_in_destination_field()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[Any_42]] - code
+- [[Any_45]] - code
 - [[Best-effort privacy event emission.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[Check if a tool call requires approval and wait for it if needed.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[Extract outbound URL-like targets from nested MCP tool parameters.]] - rationale - gateway/proxy/mcp_proxy.py
@@ -38,7 +38,7 @@ members: 31
 - [[TestExtractEgressTargets]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[_add()]] - code - gateway/proxy/mcp_proxy.py
 - [[_scrub()]] - code - gateway/proxy/mcp_proxy.py
-- [[_walk()_1]] - code - gateway/proxy/mcp_proxy.py
+- [[_walk()]] - code - gateway/proxy/mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,10 +48,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_MCPProxy]]
+- 12 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 - 4 edges to [[_COMMUNITY_MCPToolCall]]
 - 2 edges to [[_COMMUNITY_ProxyResult]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_make_event]]
 
 ## Top bridge nodes
 - [[dot-process_tool_call()]] - degree 9, connects to 3 communities

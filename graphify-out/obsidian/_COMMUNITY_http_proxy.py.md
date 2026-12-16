@@ -16,7 +16,7 @@ members: 24
 - [[Internal State (`_stats`)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Key Classes]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Module-level Constants]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Purpose_123]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Purpose_122]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Related_11]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Responsibilities_14]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Security Notes_5]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md

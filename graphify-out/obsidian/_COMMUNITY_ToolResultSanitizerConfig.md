@@ -10,7 +10,7 @@ members: 20
 ## Members
 - [[dot-test_convenience_function()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_custom_config()_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[dot-test_default_config()_6]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_default_config()_7]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_performance_with_large_content()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_realistic_web_scraping_result()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Configuration for tool result markdown sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
@@ -18,7 +18,7 @@ members: 20
 - [[Integration tests for the sanitizer.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test ToolResultSanitizerConfig.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test custom configuration.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test default configuration values._3]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test default configuration values._4]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test performance with large content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test sanitizing a realistic web scraping result.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test the convenience sanitize_tool_result function.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
@@ -39,7 +39,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_ToolResultSanitizer]]
 - 3 edges to [[_COMMUNITY_TestToolResultSanitizer]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_dot-setup_method]]
 

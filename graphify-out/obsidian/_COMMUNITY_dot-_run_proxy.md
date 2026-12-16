@@ -14,7 +14,7 @@ members: 11
 - [[TestHermesDashboardProxyHeaders]] - code - gateway/tests/test_main_endpoints.py
 - [[__aenter__()]] - code - gateway/tests/test_main_endpoints.py
 - [[__aexit__()]] - code - gateway/tests/test_main_endpoints.py
-- [[__init__()_1]] - code - gateway/tests/test_main_endpoints.py
+- [[__init__()_2]] - code - gateway/tests/test_main_endpoints.py
 - [[_body()]] - code - gateway/tests/test_main_endpoints.py
 - [[hermes_dashboard_proxy must relay upstream headers header-by-header. Found on…]] - rationale - gateway/tests/test_main_endpoints.py
 - [[multi_items()]] - code - gateway/tests/test_main_endpoints.py
@@ -28,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_app]]
 
 ## Top bridge nodes
 - [[TestHermesDashboardProxyHeaders]] - degree 5, connects to 1 community

@@ -23,10 +23,10 @@ members: 21
 - [[TestPinIsValidated]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestProvesTheOutcome]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestRepoPin]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestUpgrade_1]] - code - gateway/tests/test_update_conduit_push.py
+- [[TestUpgrade]] - code - gateway/tests/test_update_conduit_push.py
 - [[_run()_9]] - code - gateway/tests/test_update_conduit_push.py
 - [[_versions_file()]] - code - gateway/tests/test_update_conduit_push.py
-- [[parametrize_29]] - code
+- [[parametrize_28]] - code
 - [[scriptsupdate-conduit-push.sh — pinned installer for Hermes's conduit_push…]] - rationale - gateway/tests/test_update_conduit_push.py
 - [[test_update_conduit_push.py]] - code - gateway/tests/test_update_conduit_push.py
 

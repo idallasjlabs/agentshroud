@@ -11,7 +11,7 @@ members: 7
 - [[dot-_fake_aiohttp()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[__aenter__()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[__aexit__()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[__init__()_6]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[__init__()_4]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[close()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[json()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[post()]] - code - gateway/tests/test_mcp_proxy_coverage.py
@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_MCPProxy]]
+- 2 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 
 ## Top bridge nodes
 - [[dot-_fake_aiohttp()]] - degree 8, connects to 1 community

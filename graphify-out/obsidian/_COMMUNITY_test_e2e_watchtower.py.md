@@ -8,7 +8,7 @@ members: 63
 **Members:** 63 nodes
 
 ## Members
-- [[dot-check_response()_1]] - code - gateway/tests/test_e2e_watchtower.py
+- [[dot-check_response()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-sanitize()_3]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_agents_process_independently()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[dot-test_base64_content_decoded()]] - code - gateway/tests/test_e2e_watchtower.py
@@ -61,16 +61,16 @@ members: 63
 - [[TestE2E09SessionIsolation]] - code - gateway/tests/test_e2e_watchtower.py
 - [[_BrokenOutputCanary]] - code - gateway/tests/test_e2e_watchtower.py
 - [[_BrokenSanitizer]] - code - gateway/tests/test_e2e_watchtower.py
-- [[asyncio_66]] - code
-- [[fixture_106]] - code
+- [[asyncio_64]] - code
+- [[fixture_96]] - code
 - [[pii_config()_1]] - code - gateway/tests/test_e2e_watchtower.py
 - [[pipeline()_1]] - code - gateway/tests/test_e2e_watchtower.py
-- [[sanitizer()_4]] - code - gateway/tests/test_e2e_watchtower.py
+- [[sanitizer()_2]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_e2e_watchtower.py]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[trust_manager()_3]] - code - gateway/tests/test_e2e_watchtower.py
+- [[trust_manager()_5]] - code - gateway/tests/test_e2e_watchtower.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,22 +80,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_PIISanitizer]]
-- 5 edges to [[_COMMUNITY_test_security_audit.py]]
-- 3 edges to [[_COMMUNITY_MiddlewareManager]]
-- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 9 edges to [[_COMMUNITY_SecurityPipeline]]
+- 8 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
 - 3 edges to [[_COMMUNITY_PromptGuard]]
-- 3 edges to [[_COMMUNITY_AuditChain]]
 - 3 edges to [[_COMMUNITY_CanaryTripwire]]
 - 3 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_TrustConfig]]
-- 1 edge to [[_COMMUNITY_TrustLevel]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_ProgressiveTrustConfig]]
 
 ## Top bridge nodes
-- [[test_e2e_watchtower.py]] - degree 39, connects to 12 communities
+- [[test_e2e_watchtower.py]] - degree 39, connects to 8 communities
 - [[pipeline()_1]] - degree 7, connects to 5 communities
-- [[trust_manager()_3]] - degree 4, connects to 2 communities
 - [[TestE2E01PromptGuardBlocking]] - degree 6, connects to 1 community
 - [[TestE2E08AuditChainIntegrity]] - degree 6, connects to 1 community
+- [[TestE2E05CanaryTripwire]] - degree 5, connects to 1 community

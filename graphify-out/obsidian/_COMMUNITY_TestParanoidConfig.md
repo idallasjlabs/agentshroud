@@ -44,7 +44,7 @@ members: 40
 - [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
 - [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
-- [[fixture_49]] - code
+- [[fixture_45]] - code
 - [[minimal.env should have reasonable defaults.]] - rationale - gateway/tests/test_config_validation.py
 - [[paranoid.env should enable ALL security features.]] - rationale - gateway/tests/test_config_validation.py
 - [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
@@ -57,7 +57,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_TestConfigValidation]]
+- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[TestParanoidConfig]] - degree 21, connects to 1 community

@@ -45,10 +45,10 @@ members: 71
 - [[Process chat message with Isaiah's personality.]] - rationale - chatbot/main.py
 - [[Raise 429 if the client has exceeded the rate limit.]] - rationale - chatbot/main.py
 - [[Read the expected auth token from env or secrets.]] - rationale - chatbot/main.py
-- [[Request_8]] - code
+- [[Request_10]] - code
 - [[Require valid Bearer token for chat endpoints. When CHATBOT_AUTH_TOKEN is not…]] - rationale - chatbot/main.py
 - [[TestAsyncClient]] - code - chatbot/test_main.py
-- [[TestAuth_1]] - code - chatbot/test_main.py
+- [[TestAuth]] - code - chatbot/test_main.py
 - [[TestAuthTokenSource]] - code - chatbot/test_main.py
 - [[TestErrorSanitization]] - code - chatbot/test_main.py
 - [[TestHealthCheck]] - code - chatbot/test_main.py
@@ -66,12 +66,12 @@ members: 71
 - [[app()_1]] - code - chatbot/test_main.py
 - [[chat()]] - code - chatbot/main.py
 - [[chatbotmain.py]] - code - chatbot/main.py
-- [[client()_17]] - code - chatbot/test_main.py
+- [[client()_14]] - code - chatbot/test_main.py
 - [[fake_exists()]] - code - chatbot/test_main.py
 - [[fake_exists()_1]] - code - chatbot/test_main.py
 - [[fake_read_text()]] - code - chatbot/test_main.py
 - [[fake_read_text()_1]] - code - chatbot/test_main.py
-- [[fixture_118]] - code
+- [[fixture_112]] - code
 - [[get_8]] - code
 - [[health_check()_1]] - code - chatbot/main.py
 - [[lifespan()_1]] - code - chatbot/main.py
@@ -89,7 +89,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[chatbotmain.py]] - degree 12, connects to 1 community

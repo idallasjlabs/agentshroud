@@ -60,7 +60,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_TestDefenseLayerVocabulary]]
 - 1 edge to [[_COMMUNITY_WebContentScanner]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_asyncio_6]]
+- 1 edge to [[_COMMUNITY_asyncio_5]]
 
 ## Top bridge nodes
 - [[_t()]] - degree 46, connects to 4 communities

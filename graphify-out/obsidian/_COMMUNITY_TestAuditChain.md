@@ -24,9 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 1 edge to [[_COMMUNITY_WebProxyConfig]]
+- 3 edges to [[_COMMUNITY_WebProxy]]
 
 ## Top bridge nodes
-- [[TestAuditChain]] - degree 7, connects to 2 communities
+- [[TestAuditChain]] - degree 7, connects to 1 community
 - [[dot-test_no_audit_chain_no_crash()]] - degree 3, connects to 1 community

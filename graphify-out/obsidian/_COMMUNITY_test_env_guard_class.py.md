@@ -1,23 +1,19 @@
 ---
 type: community
-members: 37
+members: 32
 ---
 
 # test_env_guard_class.py
 
-**Members:** 37 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-test_allows_file_named_environ_elsewhere()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_allows_plain_command()]] - code - gateway/tests/test_env_guard_class.py
-- [[dot-test_allows_unrelated_file()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_base64_padding_is_credential()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_blocks_cat_proc_environ_pattern()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_blocks_env_command()]] - code - gateway/tests/test_env_guard_class.py
-- [[dot-test_blocks_exact_proc_self_environ()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_blocks_indirect_var_expansion()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_blocks_printenv()]] - code - gateway/tests/test_env_guard_class.py
-- [[dot-test_blocks_wildcard_proc_pid_environ()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_clean_output_unchanged_and_no_leakage()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_clear_resets_leakages()]] - code - gateway/tests/test_env_guard_class.py
 - [[dot-test_critical_leakage_yields_critical_risk()]] - code - gateway/tests/test_env_guard_class.py
@@ -37,12 +33,11 @@ members: 37
 - [[dot-test_unparseable_text_is_allowed()]] - code - gateway/tests/test_env_guard_class.py
 - [[Behavior tests for the EnvironmentGuard class (gatewaysecurityenv_guard.py).…]] - rationale - gateway/tests/test_env_guard_class.py
 - [[TestCheckCommandExecution]] - code - gateway/tests/test_env_guard_class.py
-- [[TestCheckFileAccess]] - code - gateway/tests/test_env_guard_class.py
 - [[TestLooksLikeCredential]] - code - gateway/tests/test_env_guard_class.py
 - [[TestMonitorEnvironmentAccess]] - code - gateway/tests/test_env_guard_class.py
 - [[TestScrubCommandOutput]] - code - gateway/tests/test_env_guard_class.py
 - [[TestSummaryAndExport]] - code - gateway/tests/test_env_guard_class.py
-- [[fixture_55]] - code
+- [[fixture_52]] - code
 - [[guard()_2]] - code - gateway/tests/test_env_guard_class.py
 - [[test_env_guard_class.py]] - code - gateway/tests/test_env_guard_class.py
 
@@ -55,8 +50,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 1 edge to [[_COMMUNITY_TestCheckFileAccess]]
 - 1 edge to [[_COMMUNITY_check_command]]
 
 ## Top bridge nodes
-- [[test_env_guard_class.py]] - degree 10, connects to 2 communities
+- [[test_env_guard_class.py]] - degree 10, connects to 3 communities
 - [[guard()_2]] - degree 3, connects to 1 community

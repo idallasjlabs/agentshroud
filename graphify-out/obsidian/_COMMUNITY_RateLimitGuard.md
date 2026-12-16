@@ -8,9 +8,9 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[dot-__call__()_4]] - code - gateway/tests/test_rate_limit_guard.py
-- [[dot-__init__()_62]] - code - gateway/security/rate_limit_guard.py
-- [[dot-__init__()_63]] - code - gateway/tests/test_rate_limit_guard.py
+- [[dot-__call__()_3]] - code - gateway/tests/test_rate_limit_guard.py
+- [[dot-__init__()_65]] - code - gateway/security/rate_limit_guard.py
+- [[dot-__init__()_66]] - code - gateway/tests/test_rate_limit_guard.py
 - [[dot-_burst_limit()]] - code - gateway/security/rate_limit_guard.py
 - [[dot-_sustained_limit()]] - code - gateway/security/rate_limit_guard.py
 - [[dot-advance()_1]] - code - gateway/tests/test_rate_limit_guard.py
@@ -29,10 +29,10 @@ members: 42
 - [[Tests for RateLimitGuard — SCRUM-68 WS-B.1 deep-hardening module. Adaptive per-…]] - rationale - gateway/tests/test_rate_limit_guard.py
 - [[__getitem__()]] - code - gateway/tests/test_rate_limit_guard.py
 - [[_make_pipeline()_2]] - code - gateway/tests/test_rate_limit_guard.py
-- [[asyncio_25]] - code
+- [[asyncio_24]] - code
 - [[clock()]] - code - gateway/tests/test_rate_limit_guard.py
 - [[config-off equivalence absent guard leaves inbound behaviour identical.]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[fixture_37]] - code
+- [[fixture_34]] - code
 - [[rate_limit_guard.py]] - code - gateway/security/rate_limit_guard.py
 - [[test_burst_clears_after_burst_window()]] - code - gateway/tests/test_rate_limit_guard.py
 - [[test_burst_detection_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
@@ -60,7 +60,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_PIISanitizer]]
+- 3 edges to [[_COMMUNITY_SecurityPipeline]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
 
 ## Top bridge nodes

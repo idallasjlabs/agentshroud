@@ -8,9 +8,10 @@ members: 77
 **Members:** 77 nodes
 
 ## Members
-- [[dot-__init__()_195]] - code - gateway/approval_queue/queue.py
-- [[dot-__init__()_196]] - code - gateway/security/mfa_guard.py
+- [[dot-__init__()_194]] - code - gateway/approval_queue/queue.py
+- [[dot-__init__()_195]] - code - gateway/security/mfa_guard.py
 - [[dot-_decode_secret()]] - code - gateway/security/mfa_guard.py
+- [[dot-_load_pending_store()]] - code - gateway/approval_queue/queue.py
 - [[dot-_prune_used()]] - code - gateway/security/mfa_guard.py
 - [[dot-_totp_for_counter()]] - code - gateway/security/mfa_guard.py
 - [[dot-from_env()_3]] - code - gateway/security/mfa_guard.py
@@ -21,8 +22,8 @@ members: 77
 - [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
 - [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
 - [[Initialize approval queue Args config Approval queue configuration mfa_guard…]] - rationale - gateway/approval_queue/queue.py
+- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
 - [[MFAGuard]] - code - gateway/security/mfa_guard.py
-- [[MFAGuard — second factor for high-risk owner operations. SCRUM-93 · IEC 62443…]] - rationale - gateway/security/mfa_guard.py
 - [[MFAResult]] - code - gateway/security/mfa_guard.py
 - [[Outcome of an MFA verification. Attributes allowed True if the action may…]] - rationale - gateway/security/mfa_guard.py
 - [[Return True if ``action_type`` requires a second factor right now. Two classes…]] - rationale - gateway/security/mfa_guard.py
@@ -37,11 +38,10 @@ members: 77
 - [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
 - [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[asyncio_74]] - code
-- [[fixture_115]] - code
-- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
+- [[asyncio_69]] - code
+- [[fixture_111]] - code
 - [[now()_11]] - code - gateway/tests/test_mfa_guard.py
-- [[parametrize_30]] - code
+- [[parametrize_29]] - code
 - [[spy()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
@@ -94,15 +94,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 26 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
 - 10 edges to [[_COMMUNITY_ApprovalRequest]]
-- 5 edges to [[_COMMUNITY_EdgeStore]]
-- 3 edges to [[_COMMUNITY_test_edge_pipeline.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 4 edges to [[_COMMUNITY_EdgeStore]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[MFAGuard]] - degree 50, connects to 4 communities
 - [[test_mfa_guard.py]] - degree 63, connects to 3 communities
-- [[mfa_guard.py]] - degree 10, connects to 3 communities
+- [[MFAGuard]] - degree 50, connects to 3 communities
 - [[_queue()]] - degree 10, connects to 2 communities
-- [[dot-__init__()_195]] - degree 6, connects to 2 communities
+- [[dot-__init__()_194]] - degree 6, connects to 2 communities
+- [[_submit_enhanced_high_risk()]] - degree 6, connects to 2 communities

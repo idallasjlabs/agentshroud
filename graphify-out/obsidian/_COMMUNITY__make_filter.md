@@ -11,7 +11,7 @@ members: 41
 - [[dot-test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_allowed_ip()_1]] - code - gateway/tests/test_egress_filter.py
+- [[dot-test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
@@ -58,13 +58,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_EgressFilterConfig]]
-- 6 edges to [[_COMMUNITY_EgressPolicy]]
+- 17 edges to [[_COMMUNITY_EgressAction]]
+- 5 edges to [[_COMMUNITY_EgressPolicy]]
 - 4 edges to [[_COMMUNITY_EgressFilter]]
-- 3 edges to [[_COMMUNITY_asyncio_7]]
+- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
 
 ## Top bridge nodes
-- [[_make_filter()]] - degree 32, connects to 4 communities
+- [[_make_filter()]] - degree 32, connects to 3 communities
 - [[TestEnforceMode]] - degree 12, connects to 3 communities
 - [[TestIPRules]] - degree 11, connects to 3 communities
 - [[TestEgressAttempt]] - degree 6, connects to 2 communities

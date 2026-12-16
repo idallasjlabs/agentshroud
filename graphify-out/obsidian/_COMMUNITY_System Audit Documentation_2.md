@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_111]] - document - docker/config/openclaw/skills/i-sad/README.md
+- [[Purpose_110]] - document - docker/config/openclaw/skills/i-sad/README.md
 - [[Related Skills_75]] - document - docker/config/openclaw/skills/i-sad/README.md
 - [[System Audit Documentation_2]] - document - docker/config/openclaw/skills/i-sad/README.md
 - [[Usage_81]] - document - docker/config/openclaw/skills/i-sad/README.md

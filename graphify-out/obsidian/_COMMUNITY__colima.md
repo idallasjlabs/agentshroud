@@ -24,7 +24,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_test_docker_overload_guards.py]]
-- 1 edge to [[_COMMUNITY_Path_1]]
+- 1 edge to [[_COMMUNITY_Path]]
 - 1 edge to [[_COMMUNITY__bash]]
 
 ## Top bridge nodes

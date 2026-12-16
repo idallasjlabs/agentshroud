@@ -45,8 +45,8 @@ members: 77
 - [[dot-test_returns_all_drifted_items()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_serialise_contains_version_and_timestamp()]] - code - gateway/tests/test_skills_manifest_sync.py
 - [[dot-test_serialise_roundtrip()]] - code - gateway/tests/test_skills_manifest_sync.py
-- [[dot-to_dict()_13]] - code - gateway/skills/manifest.py
 - [[dot-to_dict()_14]] - code - gateway/skills/manifest.py
+- [[dot-to_dict()_15]] - code - gateway/skills/manifest.py
 - [[dot-to_json()]] - code - gateway/skills/manifest.py
 - [[A single item in the skills manifest.]] - rationale - gateway/skills/manifest.py
 - [[An empty source directory must raise ValueError.]] - rationale - gateway/tests/test_skills_manifest_sync.py
@@ -95,11 +95,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_api.py]]
-- 3 edges to [[_COMMUNITY_scan.py]]
-- 1 edge to [[_COMMUNITY_SkillGuard]]
-- 1 edge to [[_COMMUNITY_SkillGuardBlocked]]
+- 4 edges to [[_COMMUNITY_SkillGuard]]
+- 1 edge to [[_COMMUNITY_KillSwitchError]]
 - 1 edge to [[_COMMUNITY_require_auth]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
 - [[test_skills_manifest_sync.py]] - degree 20, connects to 3 communities

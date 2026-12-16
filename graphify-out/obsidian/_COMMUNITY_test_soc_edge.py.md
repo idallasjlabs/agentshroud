@@ -74,13 +74,13 @@ members: 78
 - [[_profile()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_rows()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_timeout()_1]] - code - gateway/tests/test_soc_edge.py
-- [[client()_15]] - code - gateway/tests/test_soc_edge.py
-- [[edge()]] - code - gateway/tests/test_soc_edge.py
-- [[fixture_109]] - code
+- [[client()_11]] - code - gateway/tests/test_soc_edge.py
+- [[edge()_1]] - code - gateway/tests/test_soc_edge.py
+- [[fixture_99]] - code
 - [[holder()]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()]] - code - gateway/tests/test_soc_edge.py
 - [[list_services()_1]] - code - gateway/tests/test_soc_edge.py
-- [[parametrize_26]] - code
+- [[parametrize_25]] - code
 - [[state()]] - code - gateway/tests/test_soc_edge.py
 - [[test_command_center_has_agents_and_edge_tabs()]] - code - gateway/tests/test_soc_edge.py
 - [[test_command_center_shows_deployment_and_connection()]] - code - gateway/tests/test_soc_edge.py
@@ -97,16 +97,17 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_socrouter.py]]
 - 9 edges to [[_COMMUNITY_EdgeStore]]
-- 6 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 6 edges to [[_COMMUNITY_RBACConfig]]
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 7 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 4 edges to [[_COMMUNITY_RBACConfig]]
 - 3 edges to [[_COMMUNITY_LockdownLevel]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 1 edge to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 2 edges to [[_COMMUNITY_socauth.py]]
+- 1 edge to [[_COMMUNITY_make_event]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[test_soc_edge.py]] - degree 46, connects to 9 communities
+- [[test_soc_edge.py]] - degree 46, connects to 10 communities
 - [[TestAgentsRegistry]] - degree 22, connects to 2 communities
 - [[VendorStats]] - degree 6, connects to 2 communities
 - [[TestEdgeKill]] - degree 15, connects to 1 community

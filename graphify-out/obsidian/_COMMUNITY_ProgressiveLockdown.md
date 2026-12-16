@@ -8,7 +8,7 @@ members: 37
 **Members:** 37 nodes
 
 ## Members
-- [[dot-__init__()_43]] - code - gateway/security/progressive_lockdown.py
+- [[dot-__init__()_47]] - code - gateway/security/progressive_lockdown.py
 - [[dot-all_statuses()]] - code - gateway/security/progressive_lockdown.py
 - [[dot-get_status()]] - code - gateway/security/progressive_lockdown.py
 - [[dot-reset()]] - code - gateway/security/progressive_lockdown.py
@@ -38,7 +38,7 @@ members: 37
 - [[ProgressiveLockdown]] - code - gateway/security/progressive_lockdown.py
 - [[Return current lockdown state for a principal (for collabs or owner…]] - rationale - gateway/security/progressive_lockdown.py
 - [[Return lockdown status for all tracked principals.]] - rationale - gateway/security/progressive_lockdown.py
-- [[TestConcurrency]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestConcurrency_1]] - code - gateway/tests/test_progressive_lockdown.py
 - [[TestEscalateTo]] - code - gateway/tests/test_progressive_lockdown.py
 - [[TestPrincipalKeys]] - code - gateway/tests/test_progressive_lockdown.py
 - [[TestProgressiveLockdownUnit]] - code - gateway/tests/test_progressive_lockdown.py
@@ -58,12 +58,12 @@ SORT file.name ASC
 - 10 edges to [[_COMMUNITY_test_progressive_lockdown.py]]
 - 8 edges to [[_COMMUNITY_FakeClock]]
 - 8 edges to [[_COMMUNITY_ContributorManager]]
-- 2 edges to [[_COMMUNITY_telegram_proxy.py]]
+- 4 edges to [[_COMMUNITY_EdgeStore]]
 - 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
-- 2 edges to [[_COMMUNITY_test_edge_pipeline.py]]
 - 2 edges to [[_COMMUNITY_test_soc_edge.py]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 
 ## Top bridge nodes
@@ -71,4 +71,4 @@ SORT file.name ASC
 - [[TestProgressiveLockdownUnit]] - degree 14, connects to 2 communities
 - [[TestEscalateTo]] - degree 10, connects to 2 communities
 - [[TestPrincipalKeys]] - degree 4, connects to 2 communities
-- [[TestConcurrency]] - degree 4, connects to 1 community
+- [[TestConcurrency_1]] - degree 4, connects to 1 community

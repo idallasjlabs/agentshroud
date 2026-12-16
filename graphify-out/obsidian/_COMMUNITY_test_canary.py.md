@@ -8,14 +8,14 @@ members: 50
 **Members:** 50 nodes
 
 ## Members
-- [[dot-__init__()_157]] - code - gateway/proxy/forwarder.py
+- [[dot-__init__()_158]] - code - gateway/proxy/forwarder.py
 - [[dot-forward()_2]] - code - gateway/proxy/forwarder.py
 - [[dot-get_stats()_14]] - code - gateway/proxy/forwarder.py
-- [[dot-health_check()_3]] - code - gateway/proxy/forwarder.py
+- [[dot-health_check()_4]] - code - gateway/proxy/forwarder.py
 - [[dot-set_response_handler()]] - code - gateway/proxy/forwarder.py
-- [[dot-to_dict()_8]] - code - gateway/security/canary.py
+- [[dot-to_dict()_11]] - code - gateway/security/canary.py
+- [[Any_56]] - code
 - [[Any_57]] - code
-- [[Any_58]] - code
 - [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
 - [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
 - [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
@@ -24,7 +24,7 @@ members: 50
 - [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
 - [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
 - [[CanaryCheck]] - code - gateway/security/canary.py
-- [[CanaryResult_1]] - code - gateway/security/canary.py
+- [[CanaryResult]] - code - gateway/security/canary.py
 - [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
 - [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
 - [[Forward a request to the OpenClaw backend.]] - rationale - gateway/proxy/forwarder.py
@@ -40,10 +40,10 @@ members: 50
 - [[Tests for the canary verification system.]] - rationale - gateway/tests/test_canary.py
 - [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
 - [[Verify forwarder handles errors gracefully.]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[asyncio_59]] - code
+- [[asyncio_56]] - code
 - [[canary.py]] - code - gateway/security/canary.py
 - [[canary_pipeline()]] - code - gateway/tests/test_canary.py
-- [[fixture_98]] - code
+- [[fixture_86]] - code
 - [[forwarder.py_2]] - code - gateway/proxy/forwarder.py
 - [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
 - [[run_canary()]] - code - gateway/security/canary.py
@@ -67,18 +67,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 4 edges to [[_COMMUNITY_PIISanitizer]]
-- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 8 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 3 edges to [[_COMMUNITY_PromptGuard]]
 - 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_SecurityPipeline]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_test_security_audit.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_ProgressiveTrustConfig]]
 
 ## Top bridge nodes
-- [[test_canary.py]] - degree 27, connects to 7 communities
+- [[test_canary.py]] - degree 27, connects to 6 communities
 - [[canary_pipeline()]] - degree 7, connects to 4 communities
 - [[run_canary()]] - degree 15, connects to 2 communities
 - [[HTTPForwarder]] - degree 13, connects to 1 community

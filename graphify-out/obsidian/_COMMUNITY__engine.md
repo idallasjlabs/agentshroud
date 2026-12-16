@@ -1,11 +1,11 @@
 ---
 type: community
-members: 96
+members: 98
 ---
 
 # _engine
 
-**Members:** 96 nodes
+**Members:** 98 nodes
 
 ## Members
 - [[dot-test_check_bot_updates_npm_failure_and_exec_failure()]] - code - gateway/tests/test_web_api_coverage.py
@@ -33,6 +33,7 @@ members: 96
 - [[dot-test_invalid_mode_rejected()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_invalid_service_name_rejected()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_invalid_token_closes_4003()]] - code - gateway/tests/test_web_api_coverage.py
+- [[dot-test_killswitch_action_default_unconfirmed()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_master_token_rejected_4003()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_missing_token_closes_4001()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_missing_token_closes_4001()_1]] - code - gateway/tests/test_web_api_coverage.py
@@ -61,6 +62,7 @@ members: 96
 - [[dot-test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_update_history_git_failure_returns_empty()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_update_history_returns_commits()]] - code - gateway/tests/test_web_api_coverage.py
+- [[dot-test_update_request_defaults()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_upgrade_bot_failure_reports_error_step()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_upgrade_bot_success()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_upgrade_openclaw_alias()]] - code - gateway/tests/test_web_api_coverage.py
@@ -99,10 +101,10 @@ members: 96
 - [[_module_state_guard()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_resolve_bot_container must use BotConfig.resolved_container_name, not a…]] - rationale - gateway/tests/test_web_api_coverage.py
 - [[_resolve_bot_container()]] - code - gateway/web/api.py
-- [[client()_9]] - code - gateway/tests/test_web_api_coverage.py
+- [[client()_7]] - code - gateway/tests/test_web_api_coverage.py
 - [[fake_run()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[fake_run()_2]] - code - gateway/tests/test_web_api_coverage.py
-- [[fixture_60]] - code
+- [[fixture_55]] - code
 - [[test_web_api_coverage.py]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
@@ -118,8 +120,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_AsyncMock]]
 - 2 edges to [[_COMMUNITY_test_observatory_mode.py]]
 - 1 edge to [[_COMMUNITY_TestConfig]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
 - [[test_web_api_coverage.py]] - degree 32, connects to 5 communities

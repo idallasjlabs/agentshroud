@@ -33,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_patch]]
+- 4 edges to [[_COMMUNITY_test_runtime_engines.py]]
 
 ## Top bridge nodes
 - [[TestComposeGenerator]] - degree 10, connects to 1 community

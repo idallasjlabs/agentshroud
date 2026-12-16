@@ -8,7 +8,7 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-__init__()_44]] - code - gateway/proxy/url_analyzer.py
+- [[dot-__init__()_48]] - code - gateway/proxy/url_analyzer.py
 - [[dot-_is_private_ip()]] - code - gateway/proxy/url_analyzer.py
 - [[dot-_is_ssrf()]] - code - gateway/proxy/url_analyzer.py
 - [[dot-_resolve_host()]] - code - gateway/proxy/url_analyzer.py
@@ -30,9 +30,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_url_analyzer.py]]
-- 2 edges to [[_COMMUNITY_web_proxy.py]]
+- 2 edges to [[_COMMUNITY_WebProxy]]
 - 2 edges to [[_COMMUNITY_test_url_analyzer.py]]
-- 1 edge to [[_COMMUNITY_HTTPConnectProxy]]
+- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
 
 ## Top bridge nodes
 - [[URLAnalyzer]] - degree 13, connects to 4 communities

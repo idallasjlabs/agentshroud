@@ -1,11 +1,11 @@
 ---
 type: community
-members: 114
+members: 108
 ---
 
 # api.py
 
-**Members:** 114 nodes
+**Members:** 108 nodes
 
 ## Members
 - [[dot-effective_rootless()]] - code - gateway/runtime/config.py
@@ -17,8 +17,6 @@ members: 114
 - [[dot-test_from_dict()]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-test_from_env_defaults()]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-test_from_env_set()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_killswitch_action_default_unconfirmed()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_update_request_defaults()]] - code - gateway/tests/test_web_api_coverage.py
 - [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
 - [[Aggregate security report.]] - rationale - gateway/web/api.py
 - [[BaseModel_5]] - code
@@ -53,7 +51,6 @@ members: 114
 - [[Restart a specific service container.]] - rationale - gateway/web/api.py
 - [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
 - [[Return an IntelReportStore pointed at the configured data directory.]] - rationale - gateway/web/api.py
-- [[Return real container names for all configured bots (e.g. 'agentshroud-…]] - rationale - gateway/web/api.py
 - [[Return recent competitive-intelligence reports in reverse-chronological order.…]] - rationale - gateway/web/api.py
 - [[Return the current AGENTSHROUD_MODE.]] - rationale - gateway/web/api.py
 - [[Return the latest validated competitive-intelligence report. Auth-gated (owner…]] - rationale - gateway/web/api.py
@@ -75,8 +72,6 @@ members: 114
 - [[Verify and persist a draft competitive-intel report (SCRUM-75). Each draft…]] - rationale - gateway/web/api.py
 - [[WebSocket endpoint for real-time log streaming. Requires scoped WS token.]] - rationale - gateway/web/api.py
 - [[WebSocket for real-time update progress. Requires scoped WS token.]] - rationale - gateway/web/api.py
-- [[_bot_service_names()]] - code - gateway/web/api.py
-- [[_bot_service_names() must use each bot's real container name, not a hardcoded…]] - rationale - gateway/tests/test_config.py
 - [[_create_mgmt_ws_token()]] - code - gateway/web/api.py
 - [[_get_default_bot_dockerfile()]] - code - gateway/web/api.py
 - [[_get_engine()]] - code - gateway/web/api.py
@@ -92,7 +87,7 @@ members: 114
 - [[check_openclaw_updates()]] - code - gateway/web/api.py
 - [[execute_killswitch()]] - code - gateway/web/api.py
 - [[export_config()]] - code - gateway/web/api.py
-- [[get_5]] - code
+- [[get_3]] - code
 - [[get_competitive_intel()]] - code - gateway/web/api.py
 - [[get_competitive_intel_history()]] - code - gateway/web/api.py
 - [[get_config()]] - code - gateway/web/api.py
@@ -113,13 +108,12 @@ members: 114
 - [[start_service()]] - code - gateway/web/api.py
 - [[stop_service()]] - code - gateway/web/api.py
 - [[submit_competitive_intel()]] - code - gateway/web/api.py
-- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
 - [[update_config()]] - code - gateway/web/api.py
 - [[update_history()]] - code - gateway/web/api.py
 - [[upgrade_agentshroud()]] - code - gateway/web/api.py
 - [[upgrade_bot()]] - code - gateway/web/api.py
 - [[upgrade_openclaw()]] - code - gateway/web/api.py
-- [[websocket_5]] - code
+- [[websocket_3]] - code
 - [[ws_logs()]] - code - gateway/web/api.py
 - [[ws_updates()]] - code - gateway/web/api.py
 
@@ -131,32 +125,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 12 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 10 edges to [[_COMMUNITY__engine]]
-- 9 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 7 edges to [[_COMMUNITY_patch]]
-- 7 edges to [[_COMMUNITY_installer.py]]
+- 9 edges to [[_COMMUNITY_test_runtime_engines.py]]
 - 6 edges to [[_COMMUNITY_dot-from_source]]
 - 5 edges to [[_COMMUNITY_test_observatory_mode.py]]
+- 5 edges to [[_COMMUNITY_patch]]
 - 4 edges to [[_COMMUNITY_DraftEntry]]
-- 4 edges to [[_COMMUNITY_socrouter.py]]
-- 3 edges to [[_COMMUNITY_fastapi]]
+- 3 edges to [[_COMMUNITY_KillSwitchError]]
 - 2 edges to [[_COMMUNITY_IntelReportStore]]
+- 2 edges to [[_COMMUNITY_socrouter.py]]
 - 2 edges to [[_COMMUNITY_make_httpx_fetcher]]
+- 2 edges to [[_COMMUNITY_create_auth_dependency]]
 - 1 edge to [[_COMMUNITY_SkillGuard]]
-- 1 edge to [[_COMMUNITY_SkillGuardBlocked]]
 - 1 edge to [[_COMMUNITY_require_auth]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_ContainerEngine]]
-- 1 edge to [[_COMMUNITY_test_skill_guard.py]]
+- 1 edge to [[_COMMUNITY_DockerEngine]]
 - 1 edge to [[_COMMUNITY_management.py]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
 - 1 edge to [[_COMMUNITY_EdgeStore]]
 - 1 edge to [[_COMMUNITY_test_intel_endpoint.py]]
-- 1 edge to [[_COMMUNITY_dashboard_endpoints.py]]
+- 1 edge to [[_COMMUNITY_test_skill_guard.py]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
 
 ## Top bridge nodes
-- [[api.py_2]] - degree 82, connects to 22 communities
+- [[api.py_2]] - degree 82, connects to 20 communities
+- [[execute_killswitch()]] - degree 10, connects to 3 communities
 - [[get_status()]] - degree 10, connects to 2 communities
 - [[_intel_verifier()]] - degree 5, connects to 2 communities
 - [[RuntimeConfig]] - degree 20, connects to 1 community
-- [[_get_engine()]] - degree 17, connects to 1 community

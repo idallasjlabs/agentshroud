@@ -1,91 +1,120 @@
 ---
 type: community
-members: 78
+members: 107
 ---
 
 # asyncio
 
-**Members:** 78 nodes
+**Members:** 107 nodes
 
 ## Members
-- [[dot-_no_docker()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_agent_label_falls_back_when_source_missing()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_alert_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_all_agents_omitting_bot_tokens_preserves_default_behavior()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_all_agents_runs_each_independently_and_isolates_failure()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_all_agents_uses_per_agent_token_when_provided()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_check_scoped_to_agent_registry_and_repo()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_critical_image_finding_uses_red_icon()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_dedup_is_per_agent()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_hermes_zero_stays_silent_via_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_hermes_zero_still_reports_when_always_report_zero()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_image_scan_error_does_not_abort_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_image_scan_result_in_return_value()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_image_scan_summary_appended_to_message()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_image_scans_run_for_each_target()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_no_alert_when_registry_current()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_no_telegram_send_when_no_token()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_openclaw_zero_stays_silent()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_returns_error_on_github_api_failure()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_returns_summary_without_token()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_second_check_does_not_resend()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_sends_alert_when_new_cves_found()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_sends_telegram_on_success()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_trivy_error_still_sends_error_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_zero_report_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
-- [[2026-08-04 fix Hermes zero-CVE heartbeats confused the owner because they're…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[2026-08-04 each wrapped agent's alert must go out via ITS OWN bot token (so it…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A Telegram failure on the new-CVE alert path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A Telegram failure on the zero-report path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A critical finding in an image scan uses the red icon.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A failing image scan appends an error line but does not raise.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Backward compatibility no bot_tokens arg means every agent still gets the…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[If the per-agent source config is missing, the label falls back gracefully.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Message sent via Telegram includes a Container Image Scans section.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[OpenClaw and Hermes are processed on fully separate paths; one failing never…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Owner wants to SEE a Hermes report even with 0 new advisories.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Pin _running_image to the docker-unavailable fallback (same as…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Return value includes image_scans list.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Run a Trivy scan, format the report, and send via Telegram. Args bot_token…]] - rationale - gateway/security/daily_cve_report.py
-- [[TestPerAgentUpstreamChecks]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunAndSendCveReport]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunAndSendCveReportImageScans]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunUpstreamCveCheck]] - code - gateway/tests/test_daily_cve_report.py
-- [[The daily fs scan of  must exclude varlogsecurity (trivy's own cache +…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[_boom_send()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_boom_send()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_check()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_5]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_6]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_7]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_8]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_9]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_10]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_11]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_12]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_13]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_14]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_15]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_16]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_17]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_18]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_19]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_20]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_21]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_5]] - code - gateway/tests/test_daily_cve_report.py
-- [[asyncio_64]] - code
-- [[check_upstream_cves(agent_id=...) selects that agent's OWN repo + list.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[run_and_send_cve_report calls run_trivy_scan with scan_type='image' for each…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
+- [[agent=direct must route to _call_llm (fast path), not forward.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[agent=hermes must route to _call_agent (gateway forward), not _call_llm.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A 'set volume' updates the tracked level so a later query reports it — proves…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A 'use Claude' override must survive a reconnect a later connection with no…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A STOP arriving outside SPEAKING (e.g. the tap landed just as TTS ended) must…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare 'tell Hermes' must NOT reach any agent yet it only sets the sticky…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare 'use Claude' must NOT reach any agent the server updates the sticky…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare LISTEN after a stale partial upload must NOT prepend old audio.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A device 'STOP' text frame during the TTS send phase must abort the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A drop mid-upload must not force a full resend the next connection sends…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A resume cache older than the freshness window must not replay.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A wedged TTS synthesis (e.g. blocked voice-pack download — live incident…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Before any set, 'what is the volume' speaks the unknown-state reply and still…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build a MagicMock WebSocket for direct voice_endpoint() tests. Frames are…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Direct-path replies must start TTS synthesis on the first sentence while the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If a device sends LISTEN but never sends END (crash  stuck firmware), the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If the socket dies during the TTS downlink, the NEXT connection must receive…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[LISTEN offset with an expired cache must behave like a fresh LISTEN (the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Minimal S16LE silence.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Remote-diag {log...} frames arriving DURING the TTS send phase must be…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Set volume 80. What time is it' must apply the volume AND route the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Tell Hermes to check my email.' must switch the agent AND route the remaining…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Use Claude. What's on my calendar' must switch the model AND route the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[What's the volume' must NOT reach the agent after a prior set the server…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When split_for_speech returns multiple sentences, the pipelined TTS loop must…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_5]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_6]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_8]] - code - gateway/tests/test_voice_gateway.py
+- [[_agent_must_not_be_called()_9]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_5]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_6]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_8]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_9]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_10]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth()_11]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_synth2()]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_transcribe()]] - code - gateway/tests/test_voice_gateway.py
+- [[_capture_transcribe()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_hung_synthesize()]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_llm_must_not_be_called()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_5]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_6]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_agent()_8]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_llm_stream()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_ws()]] - code - gateway/tests/test_voice_gateway.py
+- [[_pcm_bytes()]] - code - gateway/tests/test_voice_gateway.py
+- [[_push_stop_on_first_pcm()]] - code - gateway/tests/test_voice_gateway.py
+- [[_receive()]] - code - gateway/tests/test_voice_gateway.py
+- [[_send_bytes_then_die()]] - code - gateway/tests/test_voice_gateway.py
+- [[asyncio_46]] - code
+- [[pcm_chunks must stop growing once _PCM_MAX_BYTES is reached. A device that…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[set volume X%' must NOT reach the agent the server sends a…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[test_bare_listen_starts_fresh()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_offset_resumes_partial_upload()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_offset_with_stale_cache_degrades_to_fresh()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_without_end_times_out()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_pcm_buffer_bounded()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_switch_overrides_persist_across_reconnect()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_resume_after_mid_stream_disconnect()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_resume_stale_cache_ignored()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_device_log_during_speaking_still_recorded()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_direct_agent_calls_call_llm()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_direct_agent_streams_tts_before_full_reply()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_hermes_agent_calls_call_agent()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_hung_tts_synthesis_still_returns_idle()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_set_then_query_reports_the_set_level()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_stale_stop_when_idle_is_ignored()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_stop_during_speaking_aborts_tts()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tell_agent_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tell_agent_command_with_chained_instruction()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tts_pipeline_sends_all_sentences()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_local_command_confirms_with_model_name()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_local_command_reflects_live_voice_model()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_model_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_model_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_query_intercepted_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_query_unknown_state_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[use local' must confirm with and display whatever _VOICE_MODEL currently is,…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[use qwen' sets agent='direct', model='qwen3-14b', and confirms with the actual…]] - rationale - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,24 +124,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY__make_report]]
-- 8 edges to [[_COMMUNITY__sleep]]
-- 6 edges to [[_COMMUNITY_test_daily_cve_report.py]]
-- 5 edges to [[_COMMUNITY_dot-test_gives_up_and_marks_sent_after_max_retries]]
-- 4 edges to [[_COMMUNITY_daily_cve_report.py]]
-- 3 edges to [[_COMMUNITY_TestUpstreamAlertDedup]]
-- 2 edges to [[_COMMUNITY_parse_trivy_output]]
-- 2 edges to [[_COMMUNITY_dot-test_short_text_passes_through_unchanged]]
-- 2 edges to [[_COMMUNITY__build_image_targets]]
-- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
-- 1 edge to [[_COMMUNITY__t]]
-- 1 edge to [[_COMMUNITY_run_trivy_scan]]
-- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
-- 1 edge to [[_COMMUNITY_socrouter.py]]
+- 30 edges to [[_COMMUNITY_test_voice_gateway.py]]
+- 16 edges to [[_COMMUNITY_mock_stream]]
+- 4 edges to [[_COMMUNITY_AsyncMock]]
+- 4 edges to [[_COMMUNITY_app]]
+- 1 edge to [[_COMMUNITY_test_voice_latency_guard.py]]
 
 ## Top bridge nodes
-- [[run_and_send_cve_report()]] - degree 18, connects to 9 communities
-- [[asyncio_64]] - degree 40, connects to 4 communities
-- [[dot-test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - degree 6, connects to 2 communities
-- [[TestPerAgentUpstreamChecks]] - degree 11, connects to 1 community
-- [[TestRunAndSendCveReportImageScans]] - degree 7, connects to 1 community
+- [[asyncio_46]] - degree 42, connects to 3 communities
+- [[_pcm_bytes()]] - degree 26, connects to 3 communities
+- [[_mock_ws()]] - degree 26, connects to 2 communities
+- [[test_ws_hermes_agent_calls_call_agent()]] - degree 9, connects to 2 communities
+- [[test_ws_stop_during_speaking_aborts_tts()]] - degree 9, connects to 2 communities

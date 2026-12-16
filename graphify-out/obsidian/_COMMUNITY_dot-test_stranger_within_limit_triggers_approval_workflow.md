@@ -36,11 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY__wrap_response]]
-- 5 edges to [[_COMMUNITY_FakeRBAC]]
-- 4 edges to [[_COMMUNITY_asyncio]]
+- 11 edges to [[_COMMUNITY__wrap_response]]
+- 4 edges to [[_COMMUNITY__make_update]]
+- 4 edges to [[_COMMUNITY_asyncio_4]]
 - 3 edges to [[_COMMUNITY_fake_owner_notice]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
+- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_RateLimiter]]
 

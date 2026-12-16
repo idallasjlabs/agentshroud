@@ -18,7 +18,7 @@ members: 11
 - [[datetime]] - code
 - [[export-email-reports.py]] - code - scripts/export-email-reports.py
 - [[export_bot()]] - code - scripts/export-email-reports.py
-- [[main()_5]] - code - scripts/export-email-reports.py
+- [[main()_6]] - code - scripts/export-email-reports.py
 
 ## Live Query (requires Dataview plugin)
 

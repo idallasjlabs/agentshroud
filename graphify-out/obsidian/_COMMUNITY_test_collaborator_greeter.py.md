@@ -1,21 +1,20 @@
 ---
 type: community
-members: 43
+members: 41
 ---
 
 # test_collaborator_greeter.py
 
-**Members:** 43 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[dot-__init__()_68]] - code - gateway/proxy/collaborator_greeter.py
+- [[dot-__init__()_72]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-_get_client()]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-_load_state()]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-_load_taglines()]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-_persist_state()]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-maybe_greet()]] - code - gateway/proxy/collaborator_greeter.py
 - [[AsyncClient]] - code
-- [[Collaborator daily greeting — fires on the first inbound Telegram message from…]] - rationale - gateway/proxy/collaborator_greeter.py
 - [[CollaboratorGreeter]] - code - gateway/proxy/collaborator_greeter.py
 - [[CollaboratorGreeter creates its own httpx client lazily.]] - rationale - gateway/tests/test_collaborator_greeter.py
 - [[Greet user if cooldown has expired. Returns True when greeting was sent.]] - rationale - gateway/proxy/collaborator_greeter.py
@@ -30,8 +29,7 @@ members: 43
 - [[_make_greeter()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[_ok_response()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[_persist_state failure must not raise.]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[asyncio_27]] - code
-- [[collaborator_greeter.py]] - code - gateway/proxy/collaborator_greeter.py
+- [[asyncio_26]] - code
 - [[test_bot_isolation()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[test_caption_length_clamped()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[test_collaborator_greeter.py]] - code - gateway/tests/test_collaborator_greeter.py
@@ -60,10 +58,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[collaborator_greeter.py]] - degree 5, connects to 2 communities
 - [[test_collaborator_greeter.py]] - degree 25, connects to 1 community
 - [[CollaboratorGreeter]] - degree 21, connects to 1 community

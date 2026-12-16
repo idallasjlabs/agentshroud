@@ -8,7 +8,7 @@ members: 45
 **Members:** 45 nodes
 
 ## Members
-- [[dot-__init__()_46]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[dot-__init__()_50]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_classify_risk()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_domain_matches()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_init_browser()_3]] - code - skills/custom/securebrowser/scripts/browse.py
@@ -19,7 +19,7 @@ members: 45
 - [[dot-_take_screenshot()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-_validate_url()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-click()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[dot-close()_8]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[dot-close()_9]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-extract()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-fill_field()_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[dot-get_audit_log()_3]] - code - skills/custom/securebrowser/scripts/browse.py
@@ -30,8 +30,8 @@ members: 45
 - [[Classify action risk level Security Determines if approval is needed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
 - [[Clean up browser resources_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
 - [[Click an element Security Risk classification for destructive actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Enum_10]] - code
-- [[Exception_8]] - code
+- [[Enum_9]] - code
+- [[Exception_9]] - code
 - [[Extract data from page Security No credential extraction allowed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
 - [[Fill a single form field Security Risk classification, approval for sensitive…_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
 - [[Initialize browser with security settings_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
@@ -42,7 +42,7 @@ members: 45
 - [[Raised when security policy is violated_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
 - [[Return complete audit log_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
 - [[Risk classification for browser actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[RiskLevel_5]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[RiskLevel_4]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[Secure browser automation with enterprise controls Security guarantees - Only…_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
 - [[SecureBrowser_3]] - code - skills/custom/securebrowser/scripts/browse.py
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_3]] - rationale - skills/custom/securebrowser/scripts/browse.py

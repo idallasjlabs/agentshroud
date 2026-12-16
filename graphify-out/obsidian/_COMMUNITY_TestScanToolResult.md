@@ -25,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY__req]]
+- 2 edges to [[_COMMUNITY_test_middleware_coverage.py]]
 
 ## Top bridge nodes
 - [[TestScanToolResult]] - degree 7, connects to 1 community

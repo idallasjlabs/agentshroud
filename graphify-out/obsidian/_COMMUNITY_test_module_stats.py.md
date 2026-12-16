@@ -1,41 +1,35 @@
 ---
 type: community
-members: 38
+members: 32
 ---
 
 # test_module_stats.py
 
-**Members:** 38 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-__init__()_78]] - code - gateway/security/module_stats.py
+- [[dot-__init__()_82]] - code - gateway/security/module_stats.py
 - [[dot-record()]] - code - gateway/security/module_stats.py
 - [[dot-reset()_1]] - code - gateway/security/module_stats.py
-- [[dot-setup_method()_12]] - code - gateway/tests/test_module_stats.py
-- [[dot-setup_method()_13]] - code - gateway/tests/test_module_stats.py
+- [[dot-setup_method()_15]] - code - gateway/tests/test_module_stats.py
+- [[dot-setup_method()_16]] - code - gateway/tests/test_module_stats.py
 - [[dot-snapshot()]] - code - gateway/security/module_stats.py
-- [[dot-test_allowed_egress_counts_as_allowed()]] - code - gateway/tests/test_module_stats.py
-- [[dot-test_denied_egress_counts_as_blocked()]] - code - gateway/tests/test_module_stats.py
 - [[dot-test_record_decision_helper()]] - code - gateway/tests/test_module_stats.py
 - [[dot-test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
 - [[dot-test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
 - [[Decision]] - code - gateway/security/module_stats.py
-- [[Enum_18]] - code
-- [[Ergonomic recorder for enforcement points — never raises. ``sanitized=True``…]] - rationale - gateway/security/module_stats.py
+- [[Enum_16]] - code
 - [[Live per-module enforcement counters (SCRUM-80). Feeds the SOC dashboard's per-…]] - rationale - gateway/security/module_stats.py
 - [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
 - [[Record one enforcement decision for ``module``. Never raises an…]] - rationale - gateway/security/module_stats.py
 - [[Return a per-module stats snapshot with totals and block rate.]] - rationale - gateway/security/module_stats.py
-- [[SCRUM-80 F1 regression — a DENIED egress attempt must count as blocked. The…]] - rationale - gateway/tests/test_module_stats.py
 - [[SCRUM-80 — the record helper + wrapped enforcement points feed real data.]] - rationale - gateway/tests/test_module_stats.py
-- [[TestEgressWiringEndToEnd]] - code - gateway/tests/test_module_stats.py
 - [[TestEnforcementWiring]] - code - gateway/tests/test_module_stats.py
 - [[Tests for ModuleStatsCollector (SCRUM-80) — live per-module enforcement counts.]] - rationale - gateway/tests/test_module_stats.py
 - [[Thread-safe per-module allowblocksanitize counters.]] - rationale - gateway/security/module_stats.py
 - [[get_collector()]] - code - gateway/security/module_stats.py
 - [[module_stats.py]] - code - gateway/security/module_stats.py
-- [[record_decision()]] - code - gateway/security/module_stats.py
-- [[str_8]] - code
+- [[str_7]] - code
 - [[test_block_rate_computed()]] - code - gateway/tests/test_module_stats.py
 - [[test_empty_module_zero_rate_not_division_error()]] - code - gateway/tests/test_module_stats.py
 - [[test_module_stats.py]] - code - gateway/tests/test_module_stats.py
@@ -55,18 +49,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ToolACLEnforcer]]
 - 5 edges to [[_COMMUNITY_EgressFilter]]
-- 3 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 4 edges to [[_COMMUNITY_a2a_policy.py]]
+- 3 edges to [[_COMMUNITY_ToolACLEnforcer]]
 - 2 edges to [[_COMMUNITY_socrouter.py]]
-- 2 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 2 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 1 edge to [[_COMMUNITY_A2AProxy]]
-- 1 edge to [[_COMMUNITY_A2APolicyConfig]]
+- 1 edge to [[_COMMUNITY_EgressAction]]
 
 ## Top bridge nodes
-- [[record_decision()]] - degree 16, connects to 7 communities
-- [[test_module_stats.py]] - degree 19, connects to 3 communities
-- [[TestEgressWiringEndToEnd]] - degree 7, connects to 2 communities
-- [[get_collector()]] - degree 11, connects to 1 community
+- [[test_module_stats.py]] - degree 19, connects to 4 communities
+- [[get_collector()]] - degree 11, connects to 2 communities
 - [[TestEnforcementWiring]] - degree 7, connects to 1 community
+- [[module_stats.py]] - degree 7, connects to 1 community
+- [[dot-test_record_decision_helper()]] - degree 3, connects to 1 community

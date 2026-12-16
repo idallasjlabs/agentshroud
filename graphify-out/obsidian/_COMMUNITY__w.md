@@ -72,7 +72,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_TestTextReaders]]
 - 1 edge to [[_COMMUNITY_TestFalcoSummary]]
 - 1 edge to [[_COMMUNITY_TestWazuhSummary]]
-- 1 edge to [[_COMMUNITY_TestAccessControl]]
+- 1 edge to [[_COMMUNITY_TestAccessControl_1]]
 - 1 edge to [[_COMMUNITY_TestAgenticScorers]]
 - 1 edge to [[_COMMUNITY_TestClamavSummary]]
 - 1 edge to [[_COMMUNITY_TestFluentBitSummary]]

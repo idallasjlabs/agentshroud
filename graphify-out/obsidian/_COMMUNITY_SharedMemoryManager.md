@@ -1,14 +1,14 @@
 ---
 type: community
-members: 99
+members: 87
 ---
 
 # SharedMemoryManager
 
-**Members:** 99 nodes
+**Members:** 87 nodes
 
 ## Members
-- [[dot-__init__()_125]] - code - gateway/security/shared_memory.py
+- [[dot-__init__()_128]] - code - gateway/security/shared_memory.py
 - [[dot-_is_authorized_group_writer()]] - code - gateway/security/shared_memory.py
 - [[dot-_strip_private_content()]] - code - gateway/security/shared_memory.py
 - [[dot-append_to_group_memory()]] - code - gateway/security/shared_memory.py
@@ -60,8 +60,6 @@ members: 99
 - [[Back-compat existing callers that pass no author_idrbac_config keep working.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[Build merged memory context for bot prompt injection. Includes 1. User's own…]] - rationale - gateway/security/shared_memory.py
 - [[Check if user is the owner (any platform).]] - rationale - gateway/security/rbac_config.py
-- [[Group Shared Memory Manager (v0.9.0 Tranche 1) Provides a high-level API for…]] - rationale - gateway/security/shared_memory.py
-- [[Group workspace manager — SCRUM-67 WS-A. Turns a Telegram GROUP into a shared…]] - rationale - gateway/security/group_workspace.py
 - [[High-level shared-memory API wrapping UserSessionManager storage.]] - rationale - gateway/security/shared_memory.py
 - [[If the underlying session store raises, the authorized write reports failure…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[No RBAC principal → cannot authorize → deny (fail-closed).]] - rationale - gateway/tests/test_shared_memory_write_acl.py
@@ -74,7 +72,6 @@ members: 99
 - [[Return memory from groups whose focus_topics match the query text. For…]] - rationale - gateway/security/shared_memory.py
 - [[SharedMemoryManager]] - code - gateway/security/shared_memory.py
 - [[TDD — WS-E finding RT-5 (HIGH) shared-memory write access control. Before this…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[TDD — Workstream A (v1.2.0) Group memory namespace isolation. Tests that -…]] - rationale - gateway/tests/test_group_isolation.py
 - [[TestAuthorizationHelper]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
 - [[TestMergedMemory]] - code - gateway/tests/test_shared_memory.py
@@ -85,28 +82,19 @@ members: 99
 - [[TestWriteFailurePath]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[Tests for gatewaysecurityshared_memory.py — V9-T1 Group shared memory +…]] - rationale - gateway/tests/test_shared_memory.py
 - [[The owner may write into any user's private memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[_boom()_11]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[_boom()_12]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[_boom()_13]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[fixture_83]] - code
-- [[fixture_84]] - code
-- [[fixture_85]] - code
-- [[group_workspace.py]] - code - gateway/security/group_workspace.py
-- [[rbac()]] - code - gateway/tests/test_group_isolation.py
-- [[rbac()_1]] - code - gateway/tests/test_shared_memory.py
-- [[rbac()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[session_manager()_2]] - code - gateway/tests/test_group_isolation.py
-- [[session_manager()_3]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[fixture_72]] - code
+- [[fixture_73]] - code
+- [[rbac()]] - code - gateway/tests/test_shared_memory.py
+- [[rbac()_1]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[session_manager()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
-- [[shared_memory()]] - code - gateway/tests/test_group_isolation.py
-- [[shared_memory()_1]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[shared_memory.py]] - code - gateway/security/shared_memory.py
+- [[shared_memory()]] - code - gateway/tests/test_shared_memory_write_acl.py
 - [[smm()_1]] - code - gateway/tests/test_shared_memory.py
-- [[teams()_2]] - code - gateway/tests/test_group_isolation.py
-- [[test_group_isolation.py]] - code - gateway/tests/test_group_isolation.py
 - [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
 - [[test_shared_memory_write_acl.py]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[tmp_workspace()_1]] - code - gateway/tests/test_group_isolation.py
-- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
+- [[tmp_workspace()_1]] - code - gateway/tests/test_shared_memory.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -116,21 +104,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_RBACConfig]]
-- 11 edges to [[_COMMUNITY_UserSessionManager]]
-- 8 edges to [[_COMMUNITY_GroupWorkspaceManager]]
+- 13 edges to [[_COMMUNITY_RBACConfig]]
 - 7 edges to [[_COMMUNITY_TeamsConfig]]
-- 4 edges to [[_COMMUNITY_AgentRegistry]]
-- 4 edges to [[_COMMUNITY_telegram_proxy.py]]
-- 3 edges to [[_COMMUNITY_test_security_regressions_v1_2.py]]
+- 6 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_GroupWorkspaceManager]]
 - 2 edges to [[_COMMUNITY_socrouter.py]]
+- 2 edges to [[_COMMUNITY_test_security_regressions_v1_2.py]]
 - 1 edge to [[_COMMUNITY_TestGroupMemoryWriteACL]]
-- 1 edge to [[_COMMUNITY_TestGroupMemoryNamespaceIsolation]]
-- 1 edge to [[_COMMUNITY_TestGroupMemoryInvisibleFromDM]]
 
 ## Top bridge nodes
-- [[test_group_isolation.py]] - degree 20, connects to 7 communities
-- [[test_shared_memory_write_acl.py]] - degree 16, connects to 5 communities
-- [[test_shared_memory.py]] - degree 18, connects to 4 communities
-- [[shared_memory.py]] - degree 12, connects to 4 communities
-- [[group_workspace.py]] - degree 11, connects to 4 communities
+- [[SharedMemoryManager]] - degree 27, connects to 5 communities
+- [[test_shared_memory_write_acl.py]] - degree 16, connects to 4 communities
+- [[test_shared_memory.py]] - degree 18, connects to 3 communities
+- [[dot-is_owner()_2]] - degree 7, connects to 2 communities
+- [[rbac()]] - degree 4, connects to 2 communities

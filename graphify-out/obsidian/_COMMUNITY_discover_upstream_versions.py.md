@@ -9,13 +9,13 @@ members: 43
 
 ## Members
 - [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
-- [[Any_52]] - code
+- [[Any_51]] - code
 - [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a bump…]] - rationale - scripts/discover_upstream_versions.py
 - [[Discover the latest upstream releases of the tools AgentShroud wraps. WHY THIS…]] - rationale - scripts/discover_upstream_versions.py
 - [[Merge each Dependabot PR whose CI is green into the run's branch, so its bump…]] - rationale - scripts/discover_upstream_versions.py
 - [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
-- [[Path_47]] - code
-- [[Pattern_1]] - code
+- [[Path_45]] - code
+- [[Pattern]] - code
 - [[Tag records for a Docker Hub repository, newest first (via curl). curl, not…]] - rationale - scripts/discover_upstream_versions.py
 - [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py
 - [[Tracked Dockerfiles and compose files — never doc copies of them.]] - rationale - scripts/discover_upstream_versions.py
@@ -46,7 +46,7 @@ members: 43
 - [[discover_upstream_versions.py]] - code - scripts/discover_upstream_versions.py
 - [[fetch_dockerhub_tags()]] - code - scripts/discover_upstream_versions.py
 - [[fetch_npm_versions()]] - code - scripts/discover_upstream_versions.py
-- [[main()_27]] - code - scripts/discover_upstream_versions.py
+- [[main()_28]] - code - scripts/discover_upstream_versions.py
 - [[merge_green_dependabot()]] - code - scripts/discover_upstream_versions.py
 - [[render_markdown()]] - code - scripts/discover_upstream_versions.py
 - [[run_inventory()]] - code - scripts/discover_upstream_versions.py
@@ -74,7 +74,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[discover_upstream_versions.py]] - degree 43, connects to 11 communities
-- [[Any_52]] - degree 19, connects to 3 communities
+- [[Any_51]] - degree 19, connects to 3 communities
 - [[run_inventory()]] - degree 10, connects to 2 communities
 - [[_wazuh_row()]] - degree 10, connects to 2 communities
 - [[_arg_rows()]] - degree 9, connects to 1 community

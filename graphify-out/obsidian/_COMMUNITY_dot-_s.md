@@ -30,8 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_tts.py]]
+- 2 edges to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
 - [[dot-_s()]] - degree 14, connects to 2 communities

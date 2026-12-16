@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # fixture
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-approval_queue()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-mock_app_state()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-mock_auth()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-temp_rules_file()]] - code - gateway/tests/test_egress_approval.py
-- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Create temporary rules file for testing.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Mock authentication dependency.]] - rationale - gateway/tests/test_egress_approval.py
-- [[fixture_28]] - code
+- [[_start()]] - code - gateway/tests/test_docker_overload_guards.py
+- [[bindir()]] - code - gateway/tests/test_docker_overload_guards.py
+- [[checkout()]] - code - gateway/tests/test_docker_overload_guards.py
+- [[fixture_57]] - code
+- [[handoff()]] - code - gateway/tests/test_docker_overload_guards.py
+- [[lock()]] - code - gateway/tests/test_docker_overload_guards.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +23,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ApprovalMode]]
-- 2 edges to [[_COMMUNITY_EgressApprovalQueue]]
-- 2 edges to [[_COMMUNITY_TestEgressApprovalQueue]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
+- 4 edges to [[_COMMUNITY_test_docker_overload_guards.py]]
+- 2 edges to [[_COMMUNITY__bash]]
+- 1 edge to [[_COMMUNITY__prepare]]
+- 1 edge to [[_COMMUNITY_Path]]
 
 ## Top bridge nodes
-- [[dot-mock_app_state()]] - degree 4, connects to 2 communities
-- [[dot-mock_auth()]] - degree 4, connects to 2 communities
-- [[dot-approval_queue()]] - degree 4, connects to 2 communities
-- [[dot-temp_rules_file()]] - degree 3, connects to 1 community
+- [[checkout()]] - degree 3, connects to 2 communities
+- [[_start()]] - degree 3, connects to 2 communities
+- [[fixture_57]] - degree 5, connects to 1 community
+- [[bindir()]] - degree 3, connects to 1 community
+- [[handoff()]] - degree 2, connects to 1 community
