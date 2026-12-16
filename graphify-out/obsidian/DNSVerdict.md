@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "web_proxy.py"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/web_proxypy
 ---
 
 # DNSVerdict
@@ -15,4 +15,4 @@ tags:
 - [[dot-check()_4]] - `calls` [EXTRACTED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

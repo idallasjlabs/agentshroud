@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "MCPPermissionManager"
+community: "MCPProxy"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/MCPProxy
 ---
 
 # FakeProcess
 
 ## Connections
-- [[dot-__init__()_89]] - `method` [EXTRACTED]
-- [[dot-kill()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_91]] - `method` [EXTRACTED]
+- [[dot-kill()]] - `method` [EXTRACTED]
 - [[dot-terminate()]] - `method` [EXTRACTED]
 - [[dot-test_start_send_and_stop()]] - `calls` [EXTRACTED]
 - [[dot-test_start_without_env_passes_none()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[Stand-in for asyncio.subprocess.Process — no real child process.]] - `rationale_for` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

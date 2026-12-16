@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "EgressFilter"
+community: "EgressFilterConfig"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressFilter
+  - community/EgressFilterConfig
 ---
 
 # EgressAction
 
 ## Connections
 - [[dot-_record()]] - `references` [EXTRACTED]
-- [[Enum_12]] - `inherits` [EXTRACTED]
+- [[Enum_17]] - `inherits` [EXTRACTED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
 - [[TestEgressAttempt]] - `uses` [INFERRED]
 - [[TestEgressFilter]] - `uses` [INFERRED]
@@ -32,8 +32,8 @@ tags:
 - [[egress_filter.py]] - `contains` [EXTRACTED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[http_proxy.py_2]] - `imports` [EXTRACTED]
-- [[run()_6]] - `uses` [INFERRED]
-- [[str_4]] - `inherits` [EXTRACTED]
+- [[run()]] - `uses` [INFERRED]
+- [[str_7]] - `inherits` [EXTRACTED]
 - [[test_connect_denied_by_egress_filter_returns_403()]] - `uses` [INFERRED]
 - [[test_connect_system_bypass_domain_skips_policy_checks()]] - `uses` [INFERRED]
 - [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `uses` [INFERRED]
@@ -49,4 +49,4 @@ tags:
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressFilter
+#graphify/code #graphify/INFERRED #community/EgressFilterConfig

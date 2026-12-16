@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "VRAMHeadroomError"
+community: "test_resource_guard_limits.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VRAMHeadroomError
+  - community/test_resource_guard_limitspy
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[VRAMHeadroomError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VRAMHeadroomError
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

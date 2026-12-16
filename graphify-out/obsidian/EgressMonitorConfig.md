@@ -12,16 +12,16 @@ tags:
 # EgressMonitorConfig
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_177]] - `calls` [EXTRACTED]
-- [[dot-__init__()_99]] - `references` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_102]] - `references` [EXTRACTED]
 - [[dot-test_egress_monitor_default_enforce()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestModuleConfigDefaults]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[default_config()]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_config()]] - `uses` [INFERRED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]

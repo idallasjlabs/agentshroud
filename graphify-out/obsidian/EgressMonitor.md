@@ -12,9 +12,9 @@ tags:
 # EgressMonitor
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_177]] - `calls` [EXTRACTED]
-- [[dot-__init__()_99]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_102]] - `method` [EXTRACTED]
 - [[dot-check_anomalies()]] - `method` [EXTRACTED]
 - [[dot-daily_summary()]] - `method` [EXTRACTED]
 - [[dot-get_events()]] - `method` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor()]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]

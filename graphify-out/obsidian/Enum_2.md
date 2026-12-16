@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "URLAnalyzer"
+community: "test_security_audit.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/test_security_auditpy
 ---
 
 # Enum
 
 ## Connections
-- [[URLVerdict]] - `inherits` [EXTRACTED]
-- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[PipelineAction]] - `inherits` [EXTRACTED]
+- [[pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

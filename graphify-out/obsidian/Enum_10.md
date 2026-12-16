@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "outbound_filter.py"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/outbound_filterpy
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[InfoCategory]] - `inherits` [EXTRACTED]
-- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_5]] - `inherits` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/outbound_filterpy
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

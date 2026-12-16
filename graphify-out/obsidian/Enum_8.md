@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ProgressiveLockdown"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[LockdownLevel]] - `inherits` [EXTRACTED]
-- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_3]] - `inherits` [EXTRACTED]
+- [[hermesskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

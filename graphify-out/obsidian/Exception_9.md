@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "TokenValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/TokenValidator
 ---
 
 # Exception
 
 ## Connections
-- [[ForwardError]] - `inherits` [EXTRACTED]
-- [[RouterError]] - `inherits` [EXTRACTED]
+- [[TokenError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

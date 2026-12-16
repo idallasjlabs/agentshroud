@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolResultInjectionScanner"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/RBACConfig
 ---
 
 # Enum
 
 ## Connections
-- [[InjectionAction]] - `inherits` [EXTRACTED]
-- [[InjectionSeverity]] - `inherits` [EXTRACTED]
-- [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
+- [[Role]] - `inherits` [EXTRACTED]
+- [[ToolTier]] - `inherits` [EXTRACTED]
+- [[rbac_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

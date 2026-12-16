@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/EdgeStore
 ---
 
 # Exception
 
 ## Connections
-- [[global_exception_handler()]] - `references` [EXTRACTED]
+- [[ApprovalDenied]] - `inherits` [EXTRACTED]
+- [[ApprovalPending]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

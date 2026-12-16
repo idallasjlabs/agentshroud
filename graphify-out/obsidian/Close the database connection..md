@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/audit_store.py"
+source_file: "gateway/approval_queue/store.py"
 type: "rationale"
-community: "AuditStore"
-location: "L167"
+community: "EnhancedApprovalQueue"
+location: "L58"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/EnhancedApprovalQueue
 ---
 
 # Close the database connection.
 
 ## Connections
-- [[dot-close()_16]] - `rationale_for` [EXTRACTED]
+- [[dot-close()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditStore
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

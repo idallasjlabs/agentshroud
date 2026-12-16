@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/GroupRoleResolver
 ---
 
 # Enum
 
 ## Connections
-- [[TrustLevel]] - `inherits` [EXTRACTED]
-- [[ViolationType]] - `inherits` [EXTRACTED]
-- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[group_rbac.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

@@ -12,7 +12,7 @@ tags:
 # EgressApprovalQueue
 
 ## Connections
-- [[dot-__init__()_220]] - `method` [EXTRACTED]
+- [[dot-__init__()_8]] - `method` [EXTRACTED]
 - [[dot-_append_decision()]] - `method` [EXTRACTED]
 - [[dot-_assess_risk()]] - `method` [EXTRACTED]
 - [[dot-_check_existing_rule()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-approval_queue()]] - `calls` [EXTRACTED]
 - [[dot-approve()]] - `method` [EXTRACTED]
 - [[dot-assess_risk()]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired()_1]] - `method` [EXTRACTED]
+- [[dot-cleanup_expired()_3]] - `method` [EXTRACTED]
 - [[dot-deny()]] - `method` [EXTRACTED]
 - [[dot-get_all_rules()]] - `method` [EXTRACTED]
 - [[dot-get_decision_log()]] - `method` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[dot-request_approval()]] - `method` [EXTRACTED]
 - [[dot-revoke_decision()]] - `method` [EXTRACTED]
 - [[dot-set_emergency_block_all()]] - `method` [EXTRACTED]
-- [[dot-set_event_bus()_1]] - `method` [EXTRACTED]
+- [[dot-set_event_bus()_2]] - `method` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
 - [[Thread-safe asyncio queue for managing egress approval requests. Features -…]] - `rationale_for` [EXTRACTED]

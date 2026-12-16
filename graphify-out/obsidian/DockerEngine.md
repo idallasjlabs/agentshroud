@@ -12,13 +12,13 @@ tags:
 # DockerEngine
 
 ## Connections
-- [[dot-__init__()_118]] - `method` [EXTRACTED]
+- [[dot-__init__()_124]] - `method` [EXTRACTED]
 - [[dot-_cmd()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-compose_down()_1]] - `method` [EXTRACTED]
 - [[dot-compose_up()_1]] - `method` [EXTRACTED]
 - [[dot-exec()_1]] - `method` [EXTRACTED]
-- [[dot-health_check()_2]] - `method` [EXTRACTED]
+- [[dot-health_check()_1]] - `method` [EXTRACTED]
 - [[dot-inspect()_1]] - `method` [EXTRACTED]
 - [[dot-logs()_1]] - `method` [EXTRACTED]
 - [[dot-network_create()_1]] - `method` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[dot-push()_1]] - `method` [EXTRACTED]
 - [[dot-rm()_1]] - `method` [EXTRACTED]
 - [[dot-run()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_18]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_16]] - `calls` [EXTRACTED]
 - [[dot-stop()_5]] - `method` [EXTRACTED]
 - [[dot-unpause()_1]] - `method` [EXTRACTED]
 - [[dot-volume_create()_1]] - `method` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[ContainerEngine]] - `inherits` [EXTRACTED]
 - [[ContainerInfo]] - `uses` [INFERRED]
 - [[TestDockerEngine]] - `uses` [INFERRED]
-- [[TestGetEngine_1]] - `uses` [INFERRED]
+- [[TestGetEngine]] - `uses` [INFERRED]
 - [[docker_engine.py]] - `contains` [EXTRACTED]
 - [[get_engine()]] - `uses` [INFERRED]
 - [[runtime__init__.py]] - `imports` [EXTRACTED]

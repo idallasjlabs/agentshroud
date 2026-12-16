@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "EdgeOAuthService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/EdgeOAuthService
 ---
 
 # Exception
 
 ## Connections
-- [[TokenRejected]] - `inherits` [EXTRACTED]
+- [[OAuthFailure]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

@@ -12,7 +12,7 @@ tags:
 # ConfigUpdate
 
 ## Connections
-- [[BaseModel_4]] - `inherits` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[api.py_2]] - `contains` [EXTRACTED]
 - [[import_config()]] - `references` [EXTRACTED]
 - [[update_config()]] - `references` [EXTRACTED]

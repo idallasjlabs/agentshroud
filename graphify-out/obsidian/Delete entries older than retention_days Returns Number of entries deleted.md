@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L378"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # Delete entries older than retention_days Returns: Number of entries deleted
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-enforce_retention()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/DataLedger

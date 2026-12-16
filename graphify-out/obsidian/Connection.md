@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "archive_old_events"
+community: "upgrade"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/archive_old_events
+  - community/upgrade
 ---
 
 # Connection
 
 ## Connections
-- [[dot-db()]] - `references` [EXTRACTED]
+- [[_get_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/upgrade

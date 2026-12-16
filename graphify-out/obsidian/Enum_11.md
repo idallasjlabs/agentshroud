@@ -11,8 +11,7 @@ tags:
 # Enum
 
 ## Connections
-- [[MockEgressChannel]] - `inherits` [EXTRACTED]
-- [[MockThreatLevel]] - `inherits` [EXTRACTED]
-- [[test_web_proxy_security.py]] - `imports_from` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

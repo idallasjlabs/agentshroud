@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "EncodingDetector"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EncodingDetector
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # EncodingDetector
 
 ## Connections
-- [[dot-__init__()_127]] - `method` [EXTRACTED]
+- [[dot-__init__()_136]] - `method` [EXTRACTED]
 - [[dot-analyze()_2]] - `method` [EXTRACTED]
 - [[dot-decode_base64_segments()]] - `method` [EXTRACTED]
 - [[dot-decode_hex()]] - `method` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[dot-test_config_disable_base64()]] - `calls` [EXTRACTED]
 - [[TestEncodingDetector]] - `uses` [INFERRED]
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
-- [[_make_pipeline()]] - `calls` [EXTRACTED]
+- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[edge()_2]] - `uses` [INFERRED]
 - [[encoding_detector.py]] - `contains` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[pipeline()_1]] - `uses` [INFERRED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EncodingDetector
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

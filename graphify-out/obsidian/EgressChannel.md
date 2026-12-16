@@ -22,7 +22,7 @@ tags:
 - [[TestSlowDripDetection]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
-- [[str_8]] - `inherits` [EXTRACTED]
+- [[str_10]] - `inherits` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 

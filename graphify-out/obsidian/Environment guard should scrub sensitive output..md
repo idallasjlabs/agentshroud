@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "deep_security_test"
+community: "TestInfoLeakage"
 location: "L420"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/TestInfoLeakage
 ---
 
 # Environment guard should scrub sensitive output.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_env_guard_scrubs_output()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/TestInfoLeakage

@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "PipelineAction"
+community: "ApprovalMode"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/ApprovalMode
 ---
 
 # Enum
 
 ## Connections
-- [[PipelineAction]] - `inherits` [EXTRACTED]
-- [[pipeline.py]] - `imports_from` [EXTRACTED]
+- [[ApprovalMode]] - `inherits` [EXTRACTED]
+- [[ApprovalResult]] - `inherits` [EXTRACTED]
+- [[RiskLevel]] - `inherits` [EXTRACTED]
+- [[egress_approval.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/ApprovalMode

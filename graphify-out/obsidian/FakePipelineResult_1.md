@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_progressive_lockdown.py"
-location: "L47"
+community: "test_telegram_proxy_inbound.py"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/test_telegram_proxy_inboundpy
 ---
 
 # FakePipelineResult
 
 ## Connections
-- [[dot-process_inbound()_8]] - `calls` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
+- [[dot-process_inbound()_5]] - `calls` [EXTRACTED]
+- [[dot-process_inbound()_6]] - `calls` [EXTRACTED]
+- [[dot-process_inbound()_7]] - `calls` [EXTRACTED]
+- [[process_inbound()]] - `calls` [EXTRACTED]
+- [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy

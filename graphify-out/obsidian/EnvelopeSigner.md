@@ -12,9 +12,9 @@ tags:
 # EnvelopeSigner
 
 ## Connections
-- [[dot-__init__()_29]] - `references` [EXTRACTED]
-- [[dot-__init__()_30]] - `references` [EXTRACTED]
-- [[dot-__init__()_31]] - `method` [EXTRACTED]
+- [[dot-__init__()_31]] - `references` [EXTRACTED]
+- [[dot-__init__()_32]] - `references` [EXTRACTED]
+- [[dot-__init__()_33]] - `method` [EXTRACTED]
 - [[dot-_compute_signature()]] - `method` [EXTRACTED]
 - [[dot-_wire()]] - `calls` [EXTRACTED]
 - [[dot-sign()]] - `method` [EXTRACTED]

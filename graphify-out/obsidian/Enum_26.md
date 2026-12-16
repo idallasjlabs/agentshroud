@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentRegistry"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/middlewarepy
 ---
 
 # Enum
 
 ## Connections
-- [[IsolationStatus]] - `inherits` [EXTRACTED]
-- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
+- [[ContentThreatType]] - `inherits` [EXTRACTED]
+- [[memory_lifecycle.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

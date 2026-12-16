@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "call_pipeline.py"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/test_edge_service_routespy
 ---
 
 # Exception
 
 ## Connections
-- [[ApprovalDenied]] - `inherits` [EXTRACTED]
-- [[ApprovalPending]] - `inherits` [EXTRACTED]
+- [[GatewayError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

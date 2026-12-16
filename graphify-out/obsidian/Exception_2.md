@@ -11,6 +11,6 @@ tags:
 # Exception
 
 ## Connections
-- [[dot-__init__()_21]] - `references` [EXTRACTED]
+- [[dot-__init__()_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/make_proxy

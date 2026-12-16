@@ -12,7 +12,7 @@ tags:
 # DNSBlocklist
 
 ## Connections
-- [[dot-__init__()_201]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `method` [EXTRACTED]
 - [[dot-_periodic_update_loop()]] - `method` [EXTRACTED]
 - [[dot-download_blocklist()]] - `method` [EXTRACTED]
 - [[dot-is_blocked()_2]] - `method` [EXTRACTED]

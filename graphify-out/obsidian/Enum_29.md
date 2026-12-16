@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "PromptGuard"
+community: "TrustLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/TrustLevel
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatAction]] - `inherits` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[TrustLevel]] - `inherits` [EXTRACTED]
+- [[ViolationType]] - `inherits` [EXTRACTED]
+- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

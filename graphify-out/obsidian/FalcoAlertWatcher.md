@@ -12,10 +12,10 @@ tags:
 # FalcoAlertWatcher
 
 ## Connections
-- [[dot-__init__()_170]] - `method` [EXTRACTED]
+- [[dot-__init__()_178]] - `method` [EXTRACTED]
 - [[dot-_handle_critical()]] - `method` [EXTRACTED]
 - [[dot-_process_new_alerts()]] - `method` [EXTRACTED]
-- [[dot-run()_9]] - `method` [EXTRACTED]
+- [[dot-run()_10]] - `method` [EXTRACTED]
 - [[dot-stop()_8]] - `method` [EXTRACTED]
 - [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `calls` [EXTRACTED]
 - [[Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.…]] - `rationale_for` [EXTRACTED]

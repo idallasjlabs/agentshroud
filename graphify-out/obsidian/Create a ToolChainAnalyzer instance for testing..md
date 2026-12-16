@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "test_tool_chain_analyzer.py"
+community: "ToolChainAnalyzer"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_tool_chain_analyzerpy
+  - community/ToolChainAnalyzer
 ---
 
 # Create a ToolChainAnalyzer instance for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tool_chain_analyzer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_tool_chain_analyzerpy
+#graphify/rationale #graphify/EXTRACTED #community/ToolChainAnalyzer

@@ -12,12 +12,12 @@ tags:
 # DriftDetector
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_161]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_170]] - `method` [EXTRACTED]
 - [[dot-_init_db()_2]] - `method` [EXTRACTED]
 - [[dot-acknowledge_alert()]] - `method` [EXTRACTED]
 - [[dot-check_drift()]] - `method` [EXTRACTED]
-- [[dot-close()_17]] - `method` [EXTRACTED]
+- [[dot-close()_20]] - `method` [EXTRACTED]
 - [[dot-get_alerts()]] - `method` [EXTRACTED]
 - [[dot-get_baseline()]] - `method` [EXTRACTED]
 - [[dot-set_baseline()]] - `method` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[drift_detector.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `calls` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]

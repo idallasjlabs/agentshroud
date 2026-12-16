@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # DataLedger
 
 ## Connections
-- [[dot-__init__()_219]] - `method` [EXTRACTED]
+- [[dot-__init__()_123]] - `method` [EXTRACTED]
 - [[dot-_hash_content()]] - `method` [EXTRACTED]
-- [[dot-close()_23]] - `method` [EXTRACTED]
+- [[dot-close()_13]] - `method` [EXTRACTED]
 - [[dot-delete_entry()]] - `method` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-enforce_retention()]] - `method` [EXTRACTED]
 - [[dot-get_entry()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_19]] - `method` [EXTRACTED]
-- [[dot-initialize()_3]] - `method` [EXTRACTED]
+- [[dot-get_stats()_11]] - `method` [EXTRACTED]
+- [[dot-initialize()_2]] - `method` [EXTRACTED]
 - [[dot-ledger()]] - `calls` [EXTRACTED]
 - [[dot-ledger()_1]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[conftest.py]] - `imports` [EXTRACTED]
 - [[ledger()_2]] - `uses` [INFERRED]
 - [[ledger()_1]] - `uses` [INFERRED]
-- [[ledger.py_2]] - `contains` [EXTRACTED]
+- [[ledger.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

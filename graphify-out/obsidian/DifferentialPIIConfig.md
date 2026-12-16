@@ -12,7 +12,7 @@ tags:
 # DifferentialPIIConfig
 
 ## Connections
-- [[dot-__init__()_180]] - `calls` [EXTRACTED]
+- [[dot-__init__()_188]] - `calls` [EXTRACTED]
 - [[dot-__post_init__()_9]] - `method` [EXTRACTED]
 - [[Configuration for DifferentialPIIDetector. Attributes…]] - `rationale_for` [EXTRACTED]
 - [[TestDeterministicPresidioInit]] - `uses` [INFERRED]

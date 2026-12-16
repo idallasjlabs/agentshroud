@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-telegram-history.py"
 type: "rationale"
-community: "export-bot-conversations.py"
+community: "export-telegram-history.py"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/export-telegram-historypy
 ---
 
 # Export full Telegram chat history with a contact/bot to JSONL. Requirements:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[export-telegram-history.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/rationale #graphify/EXTRACTED #community/export-telegram-historypy

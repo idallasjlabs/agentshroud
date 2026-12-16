@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "multi_host_test.py"
+community: "LockdownLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/LockdownLevel
 ---
 
 # Enum
 
 ## Connections
-- [[HostStatus]] - `inherits` [EXTRACTED]
-- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

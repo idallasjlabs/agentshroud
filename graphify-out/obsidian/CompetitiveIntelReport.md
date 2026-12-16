@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_compute_content_hash()]] - `method` [EXTRACTED]
 - [[dot-_make_report()]] - `references` [EXTRACTED]
-- [[dot-load_all()]] - `references` [EXTRACTED]
+- [[dot-load_all()_1]] - `references` [EXTRACTED]
 - [[dot-load_latest()]] - `references` [EXTRACTED]
 - [[dot-report_id_not_empty()]] - `method` [EXTRACTED]
 - [[dot-save()]] - `references` [EXTRACTED]

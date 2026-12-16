@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: ".export_events"
+community: "AuditExporter"
 location: "L143"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/export_events
+  - community/AuditExporter
 ---
 
 # Export events in Common Event Format (CEF). CEF Format: CEF:Version|Device…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_export_cef()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/export_events
+#graphify/rationale #graphify/EXTRACTED #community/AuditExporter

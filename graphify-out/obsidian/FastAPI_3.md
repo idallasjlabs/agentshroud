@@ -1,21 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
-type: "document"
-community: "ApprovalRequest"
-location: "L9"
+source_file: ""
+type: "code"
+community: "lifespan.py"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/lifespanpy
 ---
 
 # FastAPI
 
 ## Connections
-- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
-- [[Purpose_122]] - `contains` [EXTRACTED]
-- [[Related Notes_58]] - `contains` [EXTRACTED]
-- [[Where Used_5]] - `contains` [EXTRACTED]
-- [[fastapi_2]] - `contains` [EXTRACTED]
+- [[lifespan()]] - `references` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

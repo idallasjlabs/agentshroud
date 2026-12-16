@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_audit.py"
+community: "OAuthSecurityValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/OAuthSecurityValidator
 ---
 
 # Exception
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OAuthError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

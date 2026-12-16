@@ -12,14 +12,14 @@ tags:
 # EnhancedApprovalQueue
 
 ## Connections
-- [[dot-__init__()_87]] - `references` [EXTRACTED]
-- [[dot-__init__()_44]] - `references` [EXTRACTED]
-- [[dot-__init__()_185]] - `method` [EXTRACTED]
+- [[dot-__init__()_89]] - `references` [EXTRACTED]
+- [[dot-__init__()_113]] - `references` [EXTRACTED]
+- [[dot-__init__()_35]] - `method` [EXTRACTED]
 - [[dot-_notify_telegram()]] - `method` [EXTRACTED]
 - [[dot-_schedule_timeout()]] - `method` [EXTRACTED]
 - [[dot-_timeout_request()]] - `method` [EXTRACTED]
 - [[dot-broadcast()]] - `method` [EXTRACTED]
-- [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `method` [EXTRACTED]
 - [[dot-connect()]] - `method` [EXTRACTED]
 - [[dot-decide()]] - `method` [EXTRACTED]
 - [[dot-disconnect()]] - `method` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # CredentialInjector
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
 - [[dot-__init__()_234]] - `method` [EXTRACTED]
 - [[dot-_load_credentials()]] - `method` [EXTRACTED]
 - [[dot-_load_default_mappings()]] - `method` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[TestOAuthInjection]] - `uses` [INFERRED]
 - [[credential_injector.py]] - `contains` [EXTRACTED]
 - [[injector()]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_credential_injector.py]] - `imports` [EXTRACTED]
 - [[test_credential_isolation.py]] - `imports` [EXTRACTED]
 

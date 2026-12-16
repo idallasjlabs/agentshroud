@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: ".export_events"
+community: "AuditExporter"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/export_events
+  - community/AuditExporter
 ---
 
 # Export audit events in the specified format. Args: start_time: ISO timestamp to…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-export_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/export_events
+#graphify/rationale #graphify/EXTRACTED #community/AuditExporter

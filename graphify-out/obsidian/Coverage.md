@@ -12,8 +12,8 @@ tags:
 # Coverage
 
 ## Connections
-- [[Enum_41]] - `inherits` [EXTRACTED]
-- [[str_24]] - `inherits` [EXTRACTED]
+- [[Enum_42]] - `inherits` [EXTRACTED]
+- [[str_25]] - `inherits` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

@@ -12,7 +12,7 @@ tags:
 # EventBus
 
 ## Connections
-- [[dot-__init__()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-get_recent()]] - `method` [EXTRACTED]
 - [[dot-get_stats()]] - `method` [EXTRACTED]

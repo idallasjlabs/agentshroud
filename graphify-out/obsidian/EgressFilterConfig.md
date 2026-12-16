@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/egress_config.py"
 type: "code"
-community: "EgressFilter"
+community: "EgressFilterConfig"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/EgressFilterConfig
 ---
 
 # EgressFilterConfig
 
 ## Connections
-- [[dot-__init__()_49]] - `references` [EXTRACTED]
+- [[dot-__init__()_75]] - `references` [EXTRACTED]
 - [[dot-_matches_any_pattern()]] - `method` [EXTRACTED]
 - [[dot-from_environment()]] - `method` [EXTRACTED]
 - [[dot-get_effective_allowlist()]] - `method` [EXTRACTED]
 - [[dot-is_denylisted()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_6]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_5]] - `calls` [EXTRACTED]
 - [[dot-test_allow_is_not_persisted_to_audit_store()]] - `calls` [EXTRACTED]
 - [[dot-test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `calls` [EXTRACTED]
 - [[dot-test_config_roundtrip()]] - `calls` [EXTRACTED]
@@ -59,12 +59,12 @@ tags:
 - [[_make_filter()]] - `calls` [EXTRACTED]
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
 - [[egress_config.py]] - `contains` [EXTRACTED]
-- [[egress_filter()_1]] - `uses` [INFERRED]
 - [[egress_filter()]] - `uses` [INFERRED]
+- [[egress_filter()_1]] - `uses` [INFERRED]
 - [[egress_filter.py]] - `imports` [EXTRACTED]
 - [[get_egress_config()]] - `references` [EXTRACTED]
 - [[management.py]] - `imports` [EXTRACTED]
-- [[run()_6]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
 - [[set_egress_config()]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
 - [[test_egress_enforce.py]] - `imports` [EXTRACTED]
@@ -78,4 +78,4 @@ tags:
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 - [[update_egress_allowlist()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

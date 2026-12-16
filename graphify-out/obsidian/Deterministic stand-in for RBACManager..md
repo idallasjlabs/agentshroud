@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "rationale"
-community: "_FakeRBAC"
+community: "_req"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_FakeRBAC
+  - community/_req
 ---
 
 # Deterministic stand-in for RBACManager.
 
 ## Connections
-- [[_FakeRBAC_2]] - `rationale_for` [EXTRACTED]
+- [[_FakeRBAC]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_FakeRBAC
+#graphify/rationale #graphify/EXTRACTED #community/_req

@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_subagent_monitor.py"
+source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "SubagentMonitor"
-location: "L49"
+community: "web_proxy.py"
+location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/web_proxypy
 ---
 
 # Default mode is enforce after v0.8.0 enforcement hardening.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_default_mode_is_enforce()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/rationale #graphify/EXTRACTED #community/web_proxypy

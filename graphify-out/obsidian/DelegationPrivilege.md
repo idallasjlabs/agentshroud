@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "soc/router.py"
+community: "DelegationPrivilege"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/DelegationPrivilege
 ---
 
 # DelegationPrivilege
@@ -17,22 +17,22 @@ tags:
 - [[dot-delegate()]] - `references` [EXTRACTED]
 - [[dot-is_delegated()]] - `references` [EXTRACTED]
 - [[dot-revoke()]] - `references` [EXTRACTED]
-- [[Enum_15]] - `inherits` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
 - [[Subset of privileges that can be delegated by the owner.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
-- [[TestAccessControl_1]] - `uses` [INFERRED]
+- [[TestAccessControl]] - `uses` [INFERRED]
 - [[TestDelegateBasic]] - `uses` [INFERRED]
 - [[TestIsDelegated]] - `uses` [INFERRED]
 - [[TestListAndCleanup]] - `uses` [INFERRED]
 - [[TestRedelegation]] - `uses` [INFERRED]
 - [[TestRevoke]] - `uses` [INFERRED]
-- [[TestSerialization_1]] - `uses` [INFERRED]
+- [[TestSerialization]] - `uses` [INFERRED]
 - [[create_delegation()]] - `uses` [INFERRED]
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[revoke_delegation()]] - `uses` [INFERRED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_21]] - `inherits` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

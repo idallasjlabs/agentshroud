@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "GitGuard"
+community: "url_analyzer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/url_analyzerpy
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatLevel]] - `inherits` [EXTRACTED]
-- [[git_guard.py]] - `imports_from` [EXTRACTED]
+- [[URLVerdict]] - `inherits` [EXTRACTED]
+- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/url_analyzerpy
