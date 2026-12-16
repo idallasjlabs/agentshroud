@@ -1693,6 +1693,38 @@ env -i PATH="$B50:/usr/bin:/bin" T50_N="$TMPROOT/t50/n" "$BASH_BIN" -c "
 check "T50: the :8642 probe retries until the API answers" \
     "$(grep -q 'reachable=true' "$TMPROOT/t50/out" && echo true || echo false)" "out=$(cat "$TMPROOT/t50/out")"
 
+# ── T51-T55: a run leaves no Claude transcript behind (2026-12-16) ─────────
+# Every run left a "Sunday Maintenance Run" transcript in ~/.claude/projects, so
+# `claude-sessions -l` filled up (17 on dev, 20 on prod). The launcher now starts
+# the session with a known id, records it, and archives that transcript on exit,
+# in every outcome, the way `claude-sessions --archive` does (restorable).
+T51="$TMPROOT/t51"; mkdir -p "$T51"
+s51a="$(env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_new_session_id' _ "$LIB")"
+s51b="$(env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_new_session_id' _ "$LIB")"
+check "T51: session ids are lowercase UUIDs and unique" \
+    "$([[ "$s51a" =~ ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$ && "$s51a" != "$s51b" ]] && echo true || echo false)" "a=$s51a b=$s51b"
+
+CH="$T51/claude"; SLUG="-Users-x-Development-agentshroud"
+mkdir -p "$CH/projects/$SLUG/$s51a/subagents"
+echo '{}' > "$CH/projects/$SLUG/$s51a.jsonl"; echo '{}' > "$CH/projects/$SLUG/$s51b.jsonl"
+o52="$(env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_archive_session "$2" "$3"' _ "$LIB" "$CH" "$s51a")"
+check "T52: the run's transcript and its folder move to archive/<project>/" \
+    "$([[ "$o52" == archived* && -f "$CH/archive/$SLUG/$s51a.jsonl" && -d "$CH/archive/$SLUG/$s51a/subagents" && ! -e "$CH/projects/$SLUG/$s51a.jsonl" && ! -e "$CH/projects/$SLUG/$s51a" ]] && echo true || echo false)" "out=$o52"
+check "T52: other sessions are untouched" \
+    "$([[ -f "$CH/projects/$SLUG/$s51b.jsonl" ]] && echo true || echo false)"
+o53="$(env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_archive_session "$2" "$3"' _ "$LIB" "$CH" '../../etc/x')"
+check "T53: a malformed id is refused and nothing moves" \
+    "$([[ "$o53" == invalid* && -f "$CH/projects/$SLUG/$s51b.jsonl" ]] && echo true || echo false)" "out=$o53"
+o54="$(env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_archive_session "$2" "$3"' _ "$LIB" "$CH" "00000000-0000-4000-8000-000000000000")"
+check "T54: no transcript (run ended before launch) -> none" "$([[ "$o54" == none* ]] && echo true || echo false)" "out=$o54"
+
+H55="$T51/handoff"; mkdir -p "$H55"
+env -i PATH="/usr/bin:/bin" SUNDAY_SESSION_ID="$s51b" "$BASH_BIN" -c '. "$1"; sunday_write_launcher_status "$2" 2026-12-20 done 0 "" 1' _ "$LIB" "$H55"
+check "T55: the launcher record names the session id (restorable for review)" \
+    "$(grep -q "\"session_id\": \"$s51b\"" "$H55"/launcher-*-2026-12-20.json && echo true || echo false)" "$(cat "$H55"/launcher-*-2026-12-20.json 2>/dev/null)"
+check "T55: the launcher starts claude with that id and archives it on exit" \
+    "$(grep -q -- "--session-id '\$SESSION_ID'" "$LAUNCHER" && awk '/^_notify_on_exit\(\) \{/,/^}/' "$LAUNCHER" | grep -q 'sunday_archive_session' && echo true || echo false)"
+
 set -e
 
 # ── Summary ──────────────────────────────────────────────────────────────────

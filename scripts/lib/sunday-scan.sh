@@ -842,10 +842,50 @@ sunday_write_launcher_status() {
   f="${dir}/launcher-${who}-${today}.json"
   [ -d "$dir" ] && [ -w "$dir" ] || return 0
   [ "$final" = 1 ] && final=true || final=false
-  printf '{\n  "account": "%s",\n  "date": "%s",\n  "updated": "%s",\n  "stage": "%s",\n  "exit_code": %s,\n  "pid": %s,\n  "final": %s,\n  "note": "%s"\n}\n' \
-    "$who" "$today" "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$stage" "$rc" "$$" "$final" "$(printf '%s' "$note" | tr -d '"\\' | cut -c1-300)" \
+  printf '{\n  "account": "%s",\n  "date": "%s",\n  "updated": "%s",\n  "stage": "%s",\n  "exit_code": %s,\n  "pid": %s,\n  "final": %s,\n  "session_id": "%s",\n  "note": "%s"\n}\n' \
+    "$who" "$today" "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$stage" "$rc" "$$" "$final" "${SUNDAY_SESSION_ID:-}" "$(printf '%s' "$note" | tr -d '"\\' | cut -c1-300)" \
     > "$f" 2>/dev/null && chmod 664 "$f" 2>/dev/null
   return 0
+}
+
+# ── The run's Claude transcript (2026-12-16) ─────────────────────────────────
+# Each run left its transcript in ~/.claude/projects, so `claude-sessions -l`
+# filled with finished "Sunday Maintenance Run" rows (17 on dev, 20 on prod).
+# The launcher starts claude with a known id (--session-id), records it in the
+# launcher JSON, and archives that one transcript on exit, in every outcome.
+
+# sunday_new_session_id — a fresh lowercase UUID v4.
+sunday_new_session_id() {
+  local id
+  id="$(uuidgen 2>/dev/null | tr 'A-F' 'a-f')"
+  [ -n "$id" ] || id="$(python3 -c 'import uuid; print(uuid.uuid4())' 2>/dev/null)"
+  printf '%s\n' "$id"
+}
+
+# sunday_archive_session <claude-home> <session-id>
+#   Move projects/<project>/<id>.jsonl and its sibling <id>/ folder to
+#   archive/<project>/ — the layout `claude-sessions --archive` uses, so
+#   `claude-sessions --restore <id>` brings it back. Prints "archived <project>/<id>",
+#   "none" (no transcript, e.g. the run ended before launch), "invalid" (not a
+#   UUID) or "failed". Call it only once the session's process has exited.
+sunday_archive_session() {
+  local home="$1" sid="$2" f proj dest
+  if ! printf '%s' "$sid" | grep -Eqx '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}'; then
+    echo invalid; return 0
+  fi
+  for f in "$home"/projects/*/"$sid".jsonl; do
+    [ -f "$f" ] || continue
+    proj="$(basename "$(dirname "$f")")"
+    dest="$home/archive/$proj"
+    if mkdir -p "$dest" && mv "$f" "$dest/"; then
+      [ ! -d "${f%.jsonl}" ] || mv "${f%.jsonl}" "$dest/" || { echo failed; return 0; }
+      echo "archived $proj/$sid"
+    else
+      echo failed
+    fi
+    return 0
+  done
+  echo none
 }
 
 # sunday_launcher_state <launcher-json>
