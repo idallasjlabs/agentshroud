@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-from_source()]] - `calls` [EXTRACTED]
 - [[Path_79]] - `references` [EXTRACTED]
-- [[TestClient]] - `references` [EXTRACTED]
+- [[TestClient_1]] - `references` [EXTRACTED]
 - [[TestSkillsReloadEndpoint]] - `method` [EXTRACTED]
 - [[_write_tree()_1]] - `calls` [EXTRACTED]
 - [[deploy_manifest()]] - `calls` [EXTRACTED]

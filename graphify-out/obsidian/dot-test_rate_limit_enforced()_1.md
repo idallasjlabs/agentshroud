@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestProxyRateLimiting]] - `method` [EXTRACTED]
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

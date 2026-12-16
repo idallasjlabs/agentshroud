@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_sanitizer"
+community: "TestOutboundPipelineIntegration"
 location: "L1691"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_message()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

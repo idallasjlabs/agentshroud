@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "TestZeroWidthAttacks"
+community: "WebProxyConfig"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestZeroWidthAttacks
+  - community/WebProxyConfig
 ---
 
 # .test_single_zwc_not_flagged()
@@ -15,4 +15,4 @@ tags:
 - [[Single zero-width chars are normal (e.g., word joiners).]] - `rationale_for` [EXTRACTED]
 - [[TestZeroWidthAttacks]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestZeroWidthAttacks
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

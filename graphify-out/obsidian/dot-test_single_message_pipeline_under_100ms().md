@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIIConfig"
+community: "PIISanitizer"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/PIISanitizer
 ---
 
 # .test_single_message_pipeline_under_100ms()
@@ -18,6 +18,6 @@ tags:
 - [[Single message through full pipeline in under 100ms.]] - `rationale_for` [EXTRACTED]
 - [[TestFullPipelineLatency]] - `method` [EXTRACTED]
 - [[TrustManager]] - `calls` [EXTRACTED]
-- [[asyncio_1]] - `references` [EXTRACTED]
+- [[asyncio_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/PIISanitizer

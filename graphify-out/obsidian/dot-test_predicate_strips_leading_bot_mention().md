@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "._make_proxy"
+community: "asyncio"
 location: "L9326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/asyncio
 ---
 
 # .test_predicate_strips_leading_bot_mention()
@@ -16,4 +16,4 @@ tags:
 - [[@agentshroud_hermes_bot hello' normalises to 'hello' → matches.]] - `rationale_for` [EXTRACTED]
 - [[TestGroupPresenceProbe]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/asyncio

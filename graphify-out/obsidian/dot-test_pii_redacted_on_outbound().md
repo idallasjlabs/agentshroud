@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_pii_redacted_on_outbound"
+community: "asyncio"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_pii_redacted_on_outbound
+  - community/asyncio
 ---
 
 # .test_pii_redacted_on_outbound()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_pii_redacted_on_outbound
+#graphify/code #graphify/EXTRACTED #community/asyncio

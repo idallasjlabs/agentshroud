@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "TestPIIDetection"
+community: "WebProxyConfig"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/WebProxyConfig
 ---
 
 # .test_pii_in_response_flagged()
 
 ## Connections
-- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[TestPIIDetection_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

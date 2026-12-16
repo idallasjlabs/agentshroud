@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "asyncio"
+community: "TestEgressApprovalQueue"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestEgressApprovalQueue
 ---
 
 # .test_session_rules_not_persisted()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test that session rules are not persisted to disk.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `method` [EXTRACTED]
-- [[asyncio_52]] - `references` [EXTRACTED]
+- [[asyncio_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

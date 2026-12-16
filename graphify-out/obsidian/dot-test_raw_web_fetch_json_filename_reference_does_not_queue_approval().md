@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_raw_web_fetch_json_filename_reference_does_not_queue_approval"
+community: "TestOutboundPipelineIntegration"
 location: "L2870"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_raw_web_fetch_json_filename_reference_does_not_queue_approval
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_raw_web_fetch_json_filename_reference_does_not_queue_approval()
@@ -16,6 +16,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_11]] - `contains` [EXTRACTED]
+- [[check_async()_25]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_filename_reference_does_not_queue_approval
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

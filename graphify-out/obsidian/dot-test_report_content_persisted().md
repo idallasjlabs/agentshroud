@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "test_security_toolchain.py"
+community: "parse_trivy_output"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/parse_trivy_output
 ---
 
 # .test_report_content_persisted()
@@ -15,6 +15,6 @@ tags:
 - [[Saved file is valid JSON containing the report keys.]] - `rationale_for` [EXTRACTED]
 - [[TestTrivySaveReport]] - `method` [EXTRACTED]
 - [[parse_trivy_output()]] - `calls` [EXTRACTED]
-- [[save_report()]] - `calls` [EXTRACTED]
+- [[save_report()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

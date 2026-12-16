@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "code"
-community: "OutboundInfoFilter"
+community: "TestOutboundInfoFilter"
 location: "L619"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutboundInfoFilter
+  - community/TestOutboundInfoFilter
 ---
 
 # .test_real_world_agent_responses()
@@ -16,4 +16,4 @@ tags:
 - [[Test with realistic agent response patterns.]] - `rationale_for` [EXTRACTED]
 - [[TestIntegration]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

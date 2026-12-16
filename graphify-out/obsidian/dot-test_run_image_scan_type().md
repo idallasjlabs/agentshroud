@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestTrivyRun]] - `method` [EXTRACTED]
-- [[patch_5]] - `references` [EXTRACTED]
+- [[patch_6]] - `references` [EXTRACTED]
 - [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
 - [[scan_type='image' is passed correctly to the trivy binary.]] - `rationale_for` [EXTRACTED]
 

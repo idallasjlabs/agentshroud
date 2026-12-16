@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestOutboundPipelineIntegration"
+community: ".test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval"
 location: "L2967"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval
 ---
 
 # .test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()
@@ -16,6 +16,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_23]] - `contains` [EXTRACTED]
+- [[check_async()_17]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval

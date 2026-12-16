@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_pipeline_receives_trust_level"
+community: "_make_sanitizer"
 location: "L389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_pipeline_receives_trust_level
+  - community/_make_sanitizer
 ---
 
 # .test_pipeline_receives_trust_level()
@@ -16,6 +16,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
-- [[process_outbound()_7]] - `contains` [EXTRACTED]
+- [[process_outbound()_16]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_pipeline_receives_trust_level
+#graphify/code #graphify/EXTRACTED #community/_make_sanitizer

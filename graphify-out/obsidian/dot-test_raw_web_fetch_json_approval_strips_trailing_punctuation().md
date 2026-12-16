@@ -16,6 +16,6 @@ tags:
 - [[Trailing punctuation in leaked URL should be normalized before approval check.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_10]] - `contains` [EXTRACTED]
+- [[check_async()_7]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_approval_strips_trailing_punctuation

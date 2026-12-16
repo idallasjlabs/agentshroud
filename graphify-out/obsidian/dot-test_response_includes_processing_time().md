@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "TestMCPProxyEndpoint"
+community: "ProxyResult"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMCPProxyEndpoint
+  - community/ProxyResult
 ---
 
 # .test_response_includes_processing_time()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Response should include processing_time_ms.]] - `rationale_for` [EXTRACTED]
 - [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
-- [[asyncio_11]] - `references` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMCPProxyEndpoint
+#graphify/code #graphify/EXTRACTED #community/ProxyResult
