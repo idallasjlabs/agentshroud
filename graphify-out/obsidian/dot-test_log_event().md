@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "AuditStore"
+community: "TestAuditStore"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/TestAuditStore
 ---
 
 # .test_log_event()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test logging audit events.]] - `rationale_for` [EXTRACTED]
 - [[TestAuditStore]] - `method` [EXTRACTED]
-- [[asyncio_54]] - `references` [EXTRACTED]
+- [[asyncio_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/TestAuditStore

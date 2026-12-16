@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
 community: "ProxyResult"
-location: "L188"
+location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .test_invalid_header_identity_rejected()
 
 ## Connections
-- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
-- [[asyncio_10]] - `references` [EXTRACTED]
+- [[TestMCPResultEndpoint]] - `method` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

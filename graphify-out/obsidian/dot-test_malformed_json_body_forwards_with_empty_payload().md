@@ -16,6 +16,6 @@ tags:
 - [[TestBodyParsing]] - `method` [EXTRACTED]
 - [[Unparseable JSON body → warning logged, empty payload forwarded (no crash).]] - `rationale_for` [EXTRACTED]
 - [[_make_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_43]] - `references` [EXTRACTED]
+- [[asyncio_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AsyncMock

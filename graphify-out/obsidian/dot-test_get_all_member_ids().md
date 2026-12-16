@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "GroupConfig"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupConfig
 ---
 
 # .test_get_all_member_ids()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMembershipQueries]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/GroupConfig

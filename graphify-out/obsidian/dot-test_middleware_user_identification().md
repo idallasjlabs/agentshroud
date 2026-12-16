@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "lifespan.py"
+community: "UserSessionManager"
 location: "L391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/UserSessionManager
 ---
 
 # .test_middleware_user_identification()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test that middleware requires user identification.]] - `rationale_for` [EXTRACTED]
 - [[TestMiddlewareSessionEnforcement]] - `method` [EXTRACTED]
-- [[asyncio_6]] - `references` [EXTRACTED]
+- [[asyncio_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

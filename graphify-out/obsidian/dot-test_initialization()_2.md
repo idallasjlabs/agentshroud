@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_prompt_protection.py"
+source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: "TestPromptProtection"
-location: "L42"
+community: "TestToolChainAnalyzer"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptProtection
+  - community/TestToolChainAnalyzer
 ---
 
 # .test_initialization()
 
 ## Connections
-- [[Test proper initialization of PromptProtection.]] - `rationale_for` [EXTRACTED]
-- [[TestPromptProtection]] - `method` [EXTRACTED]
+- [[Test proper initialization of ToolChainAnalyzer.]] - `rationale_for` [EXTRACTED]
+- [[TestToolChainAnalyzer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptProtection
+#graphify/code #graphify/EXTRACTED #community/TestToolChainAnalyzer

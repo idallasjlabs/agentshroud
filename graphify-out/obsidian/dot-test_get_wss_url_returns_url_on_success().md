@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[TestSlackSocketClient]] - `method` [EXTRACTED]
 - [[__aenter__()_5]] - `contains` [EXTRACTED]
-- [[__aexit__()_5]] - `contains` [EXTRACTED]
+- [[__aexit__()_6]] - `contains` [EXTRACTED]
 - [[_get_wss_url returns the WSS URL from apps.connections.open.]] - `rationale_for` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_75]] - `references` [EXTRACTED]
+- [[asyncio_77]] - `references` [EXTRACTED]
 - [[post()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

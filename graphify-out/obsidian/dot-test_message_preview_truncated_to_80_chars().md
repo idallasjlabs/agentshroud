@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestHandleEvent]] - `method` [EXTRACTED]
-- [[asyncio_57]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 - [[handle_event truncates message_preview to 80 characters.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

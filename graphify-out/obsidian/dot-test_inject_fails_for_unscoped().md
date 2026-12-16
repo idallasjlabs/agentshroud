@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "KeyInjector"
+community: "lifespan.py"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyInjector
+  - community/lifespanpy
 ---
 
 # .test_inject_fails_for_unscoped()
@@ -15,4 +15,4 @@ tags:
 - [[KeyInjector]] - `calls` [EXTRACTED]
 - [[TestKeyInjection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyInjector
+#graphify/code #graphify/EXTRACTED #community/lifespanpy
