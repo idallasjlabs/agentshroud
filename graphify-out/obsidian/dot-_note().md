@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_project()]] - `calls` [EXTRACTED]
 - [[dot-_read()]] - `calls` [EXTRACTED]
-- [[Any_90]] - `references` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
 - [[ObsidianVault]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ObsidianVault

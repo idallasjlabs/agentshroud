@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "GatewayBackedProvider"
+community: "test_edge_service_routes.py"
 location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/test_edge_service_routespy
 ---
 
 # ._record()
@@ -16,4 +16,4 @@ tags:
 - [[dot-test_unexpected_errors_keep_their_traceback()]] - `calls` [EXTRACTED]
 - [[TestExpectedDenialLogging]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

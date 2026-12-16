@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "test_tool_chain_analyzer.py"
+community: ".analyze_tool_call"
 location: "L494"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_chain_analyzerpy
+  - community/analyze_tool_call
 ---
 
 # ._trigger_alert()
@@ -17,4 +17,4 @@ tags:
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 - [[Trigger alert callbacks for a detected chain.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_chain_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/analyze_tool_call

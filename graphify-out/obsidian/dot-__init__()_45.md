@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "EdgeStore"
-location: "L115"
+community: "FakeKeychain"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/FakeKeychain
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
-- [[Path_15]] - `references` [EXTRACTED]
+- [[FakeKeychain]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

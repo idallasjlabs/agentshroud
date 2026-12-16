@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "middleware.py"
+community: "._scan_for_canary"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/_scan_for_canary
 ---
 
 # ._scan_for_canary()
 
 ## Connections
-- [[dot-check_response()_1]] - `calls` [EXTRACTED]
-- [[Any_86]] - `references` [EXTRACTED]
-- [[CanaryResult_2]] - `calls` [EXTRACTED]
+- [[dot-check_response()]] - `calls` [EXTRACTED]
+- [[Any_24]] - `references` [EXTRACTED]
+- [[CanaryResult]] - `calls` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
 - [[Scan response text for a specific canary. Args session_id Session identifier…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/_scan_for_canary

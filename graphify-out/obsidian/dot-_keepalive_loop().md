@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_send_event()]] - `calls` [EXTRACTED]
-- [[dot-run()_7]] - `calls` [EXTRACTED]
+- [[dot-run()_8]] - `calls` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

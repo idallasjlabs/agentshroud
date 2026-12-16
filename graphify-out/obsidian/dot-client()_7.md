@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_runtime_engines.py"
+source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "TestInstallerAPI"
-location: "L664"
+community: ".from_source"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInstallerAPI
+  - community/from_source
 ---
 
 # .client()
 
 ## Connections
-- [[TestWebAPI]] - `method` [EXTRACTED]
-- [[fixture_130]] - `references` [EXTRACTED]
+- [[Path_79]] - `references` [EXTRACTED]
+- [[TestClient_1]] - `references` [EXTRACTED]
+- [[TestSkillsReloadEndpoint]] - `method` [EXTRACTED]
+- [[fixture_141]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInstallerAPI
+#graphify/code #graphify/EXTRACTED #community/from_source

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "TestSocialEngineeringDetection"
+community: "BrowserSecurityGuard"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSocialEngineeringDetection
+  - community/BrowserSecurityGuard
 ---
 
 # .analyze_screenshot()
@@ -15,4 +15,4 @@ tags:
 - [[BrowserSecurityGuard]] - `method` [EXTRACTED]
 - [[ThreatAssessment]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSocialEngineeringDetection
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

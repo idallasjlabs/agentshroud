@@ -12,7 +12,7 @@ tags:
 # ._can_create_directory()
 
 ## Connections
-- [[dot-__init__()_12]] - `calls` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[Check if we can create the given directory path.]] - `rationale_for` [EXTRACTED]
 - [[Path_1]] - `references` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]

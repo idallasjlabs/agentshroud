@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "SecurityPipeline"
+community: "AuditChain"
 location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityPipeline
+  - community/AuditChain
 ---
 
 # ._process_inbound_core()
 
 ## Connections
 - [[dot-blocked()]] - `indirect_call` [INFERRED]
-- [[dot-process_inbound()]] - `calls` [EXTRACTED]
-- [[Any_21]] - `references` [EXTRACTED]
+- [[dot-process_inbound()_8]] - `calls` [EXTRACTED]
+- [[Any_71]] - `references` [EXTRACTED]
 - [[PipelineResult]] - `calls` [EXTRACTED]
 - [[Process an inbound message through the full security pipeline.]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityPipeline
+#graphify/code #graphify/EXTRACTED #community/AuditChain

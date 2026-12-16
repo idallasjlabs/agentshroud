@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "._extract_owner_target_resolved"
+community: "TelegramAPIProxy"
 location: "L851"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_extract_owner_target_resolved
+  - community/TelegramAPIProxy
 ---
 
 # ._extract_owner_target_resolved()
@@ -18,4 +18,4 @@ tags:
 - [[Resolve target by id, static alias, or pending username alias. Resolution…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_extract_owner_target_resolved
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "TrustManager"
-location: "L117"
+community: "test_telegram_replay.py"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_telegram_replaypy
 ---
 
 # ._init_db()
 
 ## Connections
-- [[dot-__init__()_5]] - `calls` [EXTRACTED]
-- [[TrustManager]] - `method` [EXTRACTED]
+- [[dot-__init__()_30]] - `calls` [EXTRACTED]
+- [[UpdateReplayBuffer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

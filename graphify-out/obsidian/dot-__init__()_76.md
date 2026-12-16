@@ -1,17 +1,21 @@
 ---
-source_file: "gateway/security/module_stats.py"
+source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "test_module_stats.py"
-location: "L41"
+community: "telegram_proxy.py"
+location: "L419"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/telegram_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ModuleStatsCollector]] - `method` [EXTRACTED]
+- [[ProgressiveLockdown]] - `calls` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[TelegramAPIProxy]] - `method` [EXTRACTED]
+- [[load_paused_collaborator_ids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/telegram_proxypy

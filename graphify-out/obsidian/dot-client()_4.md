@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_runtime_engines.py"
+source_file: "gateway/tests/test_report_store.py"
 type: "code"
-community: "TestInstallerAPI"
-location: "L863"
+community: "TestReportAPI"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInstallerAPI
+  - community/TestReportAPI
 ---
 
 # .client()
 
 ## Connections
-- [[TestConfigRoundTrip]] - `method` [EXTRACTED]
-- [[fixture_130]] - `references` [EXTRACTED]
+- [[ReportStore]] - `calls` [EXTRACTED]
+- [[TestReportAPI]] - `method` [EXTRACTED]
+- [[fixture_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInstallerAPI
+#graphify/code #graphify/EXTRACTED #community/TestReportAPI

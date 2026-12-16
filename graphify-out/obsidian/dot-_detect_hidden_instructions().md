@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "middleware.py"
+community: "ContextGuard"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ContextGuard
 ---
 
 # ._detect_hidden_instructions()
@@ -17,4 +17,4 @@ tags:
 - [[ContextGuard]] - `method` [EXTRACTED]
 - [[Detect hidden instructions buried in large text blocks.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

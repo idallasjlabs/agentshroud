@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/prompt_protection.py"
+source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "TestPromptProtection"
-location: "L78"
+community: "MultiTurnTracker"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptProtection
+  - community/MultiTurnTracker
 ---
 
 # ._compile_detection_patterns()
 
 ## Connections
-- [[dot-__init__()_77]] - `calls` [EXTRACTED]
-- [[Compile regex patterns for detecting disclosure attempts.]] - `rationale_for` [EXTRACTED]
-- [[PromptProtection]] - `method` [EXTRACTED]
+- [[dot-__init__()_15]] - `calls` [EXTRACTED]
+- [[Compile regex patterns for detecting disclosure categories.]] - `rationale_for` [EXTRACTED]
+- [[MultiTurnTracker]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptProtection
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

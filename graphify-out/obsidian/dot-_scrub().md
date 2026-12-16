@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "call_pipeline.py"
+community: "EdgeCallPipeline"
 location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/EdgeCallPipeline
 ---
 
 # ._scrub()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-_scrub()]] - `calls` [EXTRACTED]
 - [[dot-call_tool()]] - `calls` [EXTRACTED]
-- [[Any_70]] - `references` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
 - [[EdgeCallPipeline]] - `method` [EXTRACTED]
 - [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline

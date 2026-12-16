@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/approvals.py"
+source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "EdgeStore"
-location: "L129"
+community: "URLAnalyzer"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/URLAnalyzer
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeApprovals]] - `method` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
-- [[Notifier]] - `references` [EXTRACTED]
+- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - `rationale_for` [EXTRACTED]
+- [[URLAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

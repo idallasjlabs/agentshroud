@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/ingest_api/router.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "TestConfigValidation"
-location: "L52"
+community: "test_forward_routing.py"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestConfigValidation
+  - community/test_forward_routingpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Initialize router Args config Router configuration]] - `rationale_for` [EXTRACTED]
-- [[MultiAgentRouter]] - `method` [EXTRACTED]
-- [[RouterConfig]] - `references` [EXTRACTED]
+- [[_TrustCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestConfigValidation
+#graphify/code #graphify/EXTRACTED #community/test_forward_routingpy

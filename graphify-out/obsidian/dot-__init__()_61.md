@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "ReportStore"
-location: "L66"
+community: "ServiceManager"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportStore
+  - community/ServiceManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[ReportStore]] - `method` [EXTRACTED]
+- [[_FakeUnixSocket]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportStore
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

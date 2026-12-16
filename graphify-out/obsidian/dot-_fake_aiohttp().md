@@ -16,8 +16,8 @@ tags:
 - [[TestHttpSseConnection]] - `method` [EXTRACTED]
 - [[__aenter__()_1]] - `contains` [EXTRACTED]
 - [[__aexit__()_1]] - `contains` [EXTRACTED]
-- [[__init__()_3]] - `contains` [EXTRACTED]
-- [[close()]] - `contains` [EXTRACTED]
+- [[__init__()_6]] - `contains` [EXTRACTED]
+- [[close()_1]] - `contains` [EXTRACTED]
 - [[json()]] - `contains` [EXTRACTED]
 - [[post()]] - `contains` [EXTRACTED]
 

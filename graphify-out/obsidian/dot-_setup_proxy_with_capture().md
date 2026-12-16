@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "TestCollabLockdownNotifications"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/TestCollabLockdownNotifications
 ---
 
 # ._setup_proxy_with_capture()
@@ -22,4 +22,4 @@ tags:
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[capture()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/TestCollabLockdownNotifications

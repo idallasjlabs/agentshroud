@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_note_create()]] - `calls` [EXTRACTED]
 - [[dot-_note_delete()]] - `calls` [EXTRACTED]
-- [[Any_90]] - `references` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
 - [[ObsidianVault]] - `method` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 - [[_vault_in()]] - `calls` [EXTRACTED]

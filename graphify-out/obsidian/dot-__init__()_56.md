@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/soc/services.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "ServiceManager"
-location: "L218"
+community: "TestOutboundInfoFilter"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/TestOutboundInfoFilter
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_22]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `method` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `calls` [EXTRACTED]
+- [[Any_20]] - `references` [EXTRACTED]
+- [[InfoCategory]] - `calls` [EXTRACTED]
+- [[Initialize the outbound information filter. Args config Configuration…]] - `rationale_for` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter

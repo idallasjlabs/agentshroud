@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "middleware.py"
+community: "ToolChainAnalyzer"
 location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ToolChainAnalyzer
 ---
 
 # .approve_pending_call()
@@ -15,4 +15,4 @@ tags:
 - [[Approve a pending tool call that required approval. Args session_id Session…]] - `rationale_for` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

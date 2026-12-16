@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-analyze_request()]] - `calls` [EXTRACTED]
-- [[Any_36]] - `references` [EXTRACTED]
+- [[Any_33]] - `references` [EXTRACTED]
 - [[ApprovalHardening]] - `method` [EXTRACTED]
 - [[Check for obfuscated or encoded parameters.]] - `rationale_for` [EXTRACTED]
 - [[DeceptionDetection]] - `references` [EXTRACTED]

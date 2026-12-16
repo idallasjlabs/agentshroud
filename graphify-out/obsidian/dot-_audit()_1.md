@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-check_request()]] - `calls` [EXTRACTED]
 - [[dot-scan_response()_2]] - `calls` [EXTRACTED]
-- [[Any_77]] - `references` [EXTRACTED]
+- [[Any_79]] - `references` [EXTRACTED]
 - [[Record an audit entry in the hash chain.]] - `rationale_for` [EXTRACTED]
 - [[WebProxy]] - `method` [EXTRACTED]
 

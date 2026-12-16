@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "code"
-community: ".export_events"
+community: "AuditExporter"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export_events
+  - community/AuditExporter
 ---
 
 # ._export_jsonld()
@@ -17,4 +17,4 @@ tags:
 - [[AuditExporter]] - `method` [EXTRACTED]
 - [[Export events in JSON-LD format with security ontology.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export_events
+#graphify/code #graphify/EXTRACTED #community/AuditExporter

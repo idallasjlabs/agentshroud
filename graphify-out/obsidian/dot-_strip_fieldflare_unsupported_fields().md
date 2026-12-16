@@ -20,6 +20,7 @@ tags:
 - [[test_fieldflare_shim_collapses_type_list_to_one_concrete_type_plus_null()]] - `calls` [EXTRACTED]
 - [[test_fieldflare_shim_degenerate_unions()]] - `calls` [EXTRACTED]
 - [[test_fieldflare_shim_drops_parallel_tool_calls_true_and_false()]] - `calls` [EXTRACTED]
+- [[test_fieldflare_shim_drops_reasoning_effort()]] - `calls` [EXTRACTED]
 - [[test_fieldflare_shim_inlines_allof_and_recurses_into_nested_nodes()]] - `calls` [EXTRACTED]
 - [[test_fieldflare_shim_is_noop_without_the_fields()]] - `calls` [EXTRACTED]
 - [[test_fieldflare_shim_keeps_first_branch_of_scalar_union()]] - `calls` [EXTRACTED]

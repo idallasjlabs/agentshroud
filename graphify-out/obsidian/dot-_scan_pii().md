@@ -12,7 +12,7 @@ tags:
 # ._scan_pii()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
 - [[ContentFinding]] - `calls` [EXTRACTED]
 - [[Scan response content for PII.]] - `rationale_for` [EXTRACTED]
 - [[ScanResult_2]] - `references` [EXTRACTED]

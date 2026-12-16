@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "VRAMHeadroomError"
+community: "test_resource_guard_limits.py"
 location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VRAMHeadroomError
+  - community/test_resource_guard_limitspy
 ---
 
 # .check_vram_headroom()
@@ -16,4 +16,4 @@ tags:
 - [[ResourceGuard]] - `method` [EXTRACTED]
 - [[VRAMHeadroomError]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VRAMHeadroomError
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

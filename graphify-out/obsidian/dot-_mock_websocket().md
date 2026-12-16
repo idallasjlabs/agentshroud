@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "test_main_endpoints.py"
+community: "hermes_dashboard_ws_proxy"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # ._mock_websocket()
@@ -20,4 +20,4 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestHermesDashboardWsProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

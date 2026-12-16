@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_soc_realtime_coverage.py"
+source_file: "gateway/security/rbac.py"
 type: "code"
 community: "RBACConfig"
-location: "L174"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,14 @@ tags:
 # .check_permission()
 
 ## Connections
-- [[_FakeRBAC_1]] - `method` [EXTRACTED]
+- [[dot-get_user_role()_2]] - `calls` [EXTRACTED]
+- [[dot-list_users_and_roles()]] - `calls` [EXTRACTED]
+- [[dot-set_user_role()_1]] - `calls` [EXTRACTED]
+- [[Action]] - `references` [EXTRACTED]
+- [[Any_63]] - `references` [EXTRACTED]
+- [[Check if a user has permission to perform an action on a resource.]] - `rationale_for` [EXTRACTED]
+- [[PermissionResult]] - `calls` [EXTRACTED]
+- [[RBACManager]] - `method` [EXTRACTED]
+- [[Resource]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PIIConfig"
+community: "PIISanitizer"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/PIISanitizer
 ---
 
 # ._resolve_threshold()
@@ -16,4 +16,4 @@ tags:
 - [[PIISanitizer]] - `method` [EXTRACTED]
 - [[Return the effective confidence threshold for one call (raise-only). The…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/PIISanitizer
