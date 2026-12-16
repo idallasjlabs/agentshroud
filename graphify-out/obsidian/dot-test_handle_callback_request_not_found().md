@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test callback for non-existent request.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressTelegramNotify]] - `method` [EXTRACTED]
-- [[asyncio_32]] - `references` [EXTRACTED]
+- [[asyncio_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

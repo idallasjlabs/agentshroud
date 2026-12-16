@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestSupplyChain"
+community: "test_security_audit.py"
 location: "L1097"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSupplyChain
+  - community/test_security_auditpy
 ---
 
 # .test_dockerfile_exists()
@@ -15,4 +15,4 @@ tags:
 - [[Dockerfile should be present for reproducible builds.]] - `rationale_for` [EXTRACTED]
 - [[TestSupplyChain]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSupplyChain
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

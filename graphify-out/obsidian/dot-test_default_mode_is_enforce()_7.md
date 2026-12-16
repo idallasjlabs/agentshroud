@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_subagent_monitor.py"
+source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "SubagentMonitor"
-location: "L48"
+community: "test_file_sandbox.py"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/test_file_sandboxpy
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[Default mode is enforce after v0.8.0 enforcement hardening._2]] - `rationale_for` [EXTRACTED]
-- [[TestSubagentMonitorConfig]] - `method` [EXTRACTED]
+- [[TestFileSandboxConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "middleware.py"
+community: "UserSessionManager"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/UserSessionManager
 ---
 
 # .test_extract_username_slack_fallback_to_user_id()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_extract_username()]] - `calls` [EXTRACTED]
 - [[TestWebhookReceiverSlackExtraction]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

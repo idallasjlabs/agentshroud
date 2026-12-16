@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_killswitch_monitor.py"
+source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L27"
+community: "TrustConfig"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/TrustConfig
 ---
 
 # .test_default_config()
 
 ## Connections
-- [[KillSwitchConfig]] - `calls` [EXTRACTED]
-- [[Test default configuration values._2]] - `rationale_for` [EXTRACTED]
-- [[TestKillSwitchConfig]] - `method` [EXTRACTED]
+- [[TestTrustLevels_1]] - `method` [EXTRACTED]
+- [[TrustConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/TrustConfig

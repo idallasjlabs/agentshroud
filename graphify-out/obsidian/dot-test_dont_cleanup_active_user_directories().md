@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test that active user directories are not cleaned up.]] - `rationale_for` [EXTRACTED]
 - [[TestPathIsolationManager]] - `method` [EXTRACTED]
-- [[patch_5]] - `references` [EXTRACTED]
+- [[patch_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPathIsolationManager

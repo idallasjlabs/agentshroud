@@ -12,7 +12,7 @@ tags:
 # .test_default_config()
 
 ## Connections
-- [[Test default configuration values._4]] - `rationale_for` [EXTRACTED]
+- [[Test default configuration values._3]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultSanitizerConfig]] - `method` [EXTRACTED]
 - [[ToolResultSanitizerConfig]] - `calls` [EXTRACTED]
 

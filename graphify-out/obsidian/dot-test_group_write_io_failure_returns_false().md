@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "middleware.py"
+community: "TeamsConfig"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TeamsConfig
 ---
 
 # .test_group_write_io_failure_returns_false()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[If the underlying session store raises, the authorized write reports failure…]] - `rationale_for` [EXTRACTED]
 - [[TestWriteFailurePath]] - `method` [EXTRACTED]
-- [[_boom()_1]] - `indirect_call` [INFERRED]
+- [[_boom()_12]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Retention enforcement removes expired entries.]] - `rationale_for` [EXTRACTED]
 - [[TestRetention]] - `method` [EXTRACTED]
-- [[asyncio_25]] - `references` [EXTRACTED]
+- [[asyncio_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

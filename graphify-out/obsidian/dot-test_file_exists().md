@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "TestParanoidConfig"
+community: "TestConfigValidation"
 location: "L802"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/TestConfigValidation
 ---
 
 # .test_file_exists()
 
 ## Connections
 - [[TestAllExampleConfigsExist]] - `method` [EXTRACTED]
-- [[parametrize_13]] - `references` [EXTRACTED]
+- [[parametrize_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

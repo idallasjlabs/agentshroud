@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "_PipelineCaptor"
+community: "app"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_PipelineCaptor
+  - community/app
 ---
 
 # .test_forward_passes_user_id_in_metadata_to_process_inbound()
@@ -15,7 +15,7 @@ tags:
 - [[TestAgentIdPropagatedFromTarget]] - `method` [EXTRACTED]
 - [[_PipelineCaptor]] - `calls` [EXTRACTED]
 - [[_make_mock_app_state()]] - `calls` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
 - [[process_inbound must receive metadata={'user_id' ...} from forward so that…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_PipelineCaptor
+#graphify/code #graphify/EXTRACTED #community/app

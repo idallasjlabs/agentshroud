@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # .test_enforce_mode_disabled()
@@ -16,6 +16,6 @@ tags:
 - [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
 - [[Test that approval is bypassed when enforce mode is disabled.]] - `rationale_for` [EXTRACTED]
 - [[TestToolRiskClassification]] - `method` [EXTRACTED]
-- [[asyncio_40]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

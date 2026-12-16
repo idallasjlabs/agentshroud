@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "test_delegation.py"
+community: "TestListAndCleanup"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_delegationpy
+  - community/TestListAndCleanup
 ---
 
 # .test_get_delegations_for_user()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestListAndCleanup]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_delegationpy
+#graphify/code #graphify/EXTRACTED #community/TestListAndCleanup

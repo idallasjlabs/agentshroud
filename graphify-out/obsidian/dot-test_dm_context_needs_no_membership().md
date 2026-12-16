@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "GroupWorkspaceManager"
+community: "TeamsConfig"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/TeamsConfig
 ---
 
 # .test_dm_context_needs_no_membership()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDmIsolation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

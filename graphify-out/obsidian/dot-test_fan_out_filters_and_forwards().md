@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "_FakeBus"
+community: "test_soc_realtime_coverage.py"
 location: "L672"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeBus
+  - community/test_soc_realtime_coveragepy
 ---
 
 # .test_fan_out_filters_and_forwards()
@@ -17,4 +17,4 @@ tags:
 - [[_FakeBus]] - `calls` [EXTRACTED]
 - [[_spin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeBus
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "patch"
+community: "TestApprovalHardening"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/TestApprovalHardening
 ---
 
 # .test_different_requests_not_in_cooldown()
@@ -16,4 +16,4 @@ tags:
 - [[TestApprovalHardening]] - `method` [EXTRACTED]
 - [[patch_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

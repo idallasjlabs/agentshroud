@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestCryptography"
+community: "KeyVaultConfig"
 location: "L734"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCryptography
+  - community/KeyVaultConfig
 ---
 
 # .test_encrypt_json()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCryptography]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCryptography
+#graphify/code #graphify/EXTRACTED #community/KeyVaultConfig

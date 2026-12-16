@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Test GET manageegressrules endpoint.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `method` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[asyncio_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

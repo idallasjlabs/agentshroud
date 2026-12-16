@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "lifespan.py"
+community: "PromptGuard"
 location: "L337"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/PromptGuard
 ---
 
 # .test_empty_inputs_everywhere()
@@ -18,4 +18,4 @@ tags:
 - [[PromptGuard]] - `calls` [INFERRED]
 - [[TestDoSPrevention]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/PromptGuard

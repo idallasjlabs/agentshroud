@@ -15,7 +15,7 @@ tags:
 - [[EventBus]] - `calls` [EXTRACTED]
 - [[SOCWebSocketHandler]] - `calls` [EXTRACTED]
 - [[TestEdgeEventOverWebSocket]] - `method` [EXTRACTED]
-- [[_send()]] - `indirect_call` [INFERRED]
+- [[_send()_1]] - `indirect_call` [INFERRED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

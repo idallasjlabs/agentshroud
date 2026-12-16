@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "FileSandbox"
+community: "DNSFilterConfig"
 location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/DNSFilterConfig
 ---
 
 # .test_dns_tunneling_detection()
@@ -16,4 +16,4 @@ tags:
 - [[High-entropy DNS queries indicate tunneling.]] - `rationale_for` [EXTRACTED]
 - [[TestExfiltrationDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
