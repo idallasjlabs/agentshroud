@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "TestKillSwitchScript"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/TestKillSwitchScript
 ---
 
 # fixture
 
 ## Connections
-- [[clean_auth_env()]] - `references` [EXTRACTED]
+- [[dot-script_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolACLEnforcer"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/BrowserSecurityGuard
 ---
 
 # fixture
 
 ## Connections
-- [[dot-enforcer()]] - `references` [EXTRACTED]
-- [[enforcer()_2]] - `references` [EXTRACTED]
-- [[rbac()_3]] - `references` [EXTRACTED]
+- [[guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

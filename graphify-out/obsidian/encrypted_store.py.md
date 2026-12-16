@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "test_security_audit.py"
+community: "EncryptedStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/EncryptedStore
 ---
 
 # encrypted_store.py
@@ -18,4 +18,4 @@ tags:
 - [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
 - [[test_security_integration.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "DifferentialPIIDetector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/DifferentialPIIDetector
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[default_config()_2]] - `references` [EXTRACTED]
+- [[detector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

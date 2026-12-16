@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[_base_config()]] - `calls` [EXTRACTED]
-- [[fixture_64]] - `references` [EXTRACTED]
+- [[fixture_63]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

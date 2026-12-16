@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "XMLLeakFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/XMLLeakFilter
 ---
 
 # fixture
 
 ## Connections
-- [[default_policy()]] - `references` [EXTRACTED]
-- [[enforcer()_3]] - `references` [EXTRACTED]
-- [[rbac()_6]] - `references` [EXTRACTED]
+- [[dot-xml_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/XMLLeakFilter

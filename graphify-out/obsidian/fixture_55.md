@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_engine"
+community: ".config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_engine
+  - community/config
 ---
 
 # fixture
 
 ## Connections
-- [[_module_state_guard()]] - `references` [EXTRACTED]
-- [[client()_7]] - `references` [EXTRACTED]
+- [[dot-config()_3]] - `references` [EXTRACTED]
+- [[dot-hardening()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_engine
+#graphify/code #graphify/EXTRACTED #community/config

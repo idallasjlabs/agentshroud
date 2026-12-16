@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "AuthRequired"
+community: "PIIConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/PIIConfig
 ---
 
 # fixture
 
 ## Connections
-- [[scanner()]] - `references` [EXTRACTED]
+- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
+- [[dot-default_config()]] - `references` [EXTRACTED]
+- [[dot-mock_config()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()]] - `references` [EXTRACTED]
+- [[dot-tool_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuthRequired
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

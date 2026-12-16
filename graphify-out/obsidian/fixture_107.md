@@ -11,9 +11,13 @@ tags:
 # fixture
 
 ## Connections
-- [[default_config()_3]] - `references` [EXTRACTED]
-- [[sandbox()]] - `references` [EXTRACTED]
-- [[strict_config()_2]] - `references` [EXTRACTED]
-- [[strict_sandbox()]] - `references` [EXTRACTED]
+- [[dot-guard()_6]] - `references` [EXTRACTED]
+- [[dot-guard()_4]] - `references` [EXTRACTED]
+- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
+- [[dot-sandbox()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
+- [[dot-store()_3]] - `references` [EXTRACTED]
+- [[dot-token_validator()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FileSandbox

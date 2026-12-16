@@ -12,7 +12,7 @@ tags:
 # .to_dict()
 
 ## Connections
-- [[Any_12]] - `references` [EXTRACTED]
+- [[Any_6]] - `references` [EXTRACTED]
 - [[Convert to dictionary for JSON serialization.]] - `rationale_for` [EXTRACTED]
 - [[FileIntegrityRecord]] - `method` [EXTRACTED]
 

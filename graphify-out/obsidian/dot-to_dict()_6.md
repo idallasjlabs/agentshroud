@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/killswitch_config.py"
+source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L100"
+community: "test_session_manager.py"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/test_session_managerpy
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_31]] - `references` [EXTRACTED]
-- [[Convert configuration to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
-- [[KillSwitchConfig]] - `method` [EXTRACTED]
+- [[Any_19]] - `references` [EXTRACTED]
+- [[Convert session to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
+- [[UserSession]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

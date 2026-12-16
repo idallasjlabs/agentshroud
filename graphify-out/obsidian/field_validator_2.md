@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "CompetitiveIntelReport"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/CompetitiveIntelReport
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-validate_default_url()]] - `references` [EXTRACTED]
-- [[dot-validate_targets()]] - `references` [EXTRACTED]
+- [[dot-report_id_not_empty()]] - `references` [EXTRACTED]
+- [[dot-source_not_empty()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport

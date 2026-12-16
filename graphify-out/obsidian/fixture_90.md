@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "KillSwitchMonitor"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchMonitor
+  - community/SessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[config()_3]] - `references` [EXTRACTED]
-- [[dispatcher()]] - `references` [EXTRACTED]
+- [[dot-manager()_1]] - `references` [EXTRACTED]
+- [[manager()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor
+#graphify/code #graphify/EXTRACTED #community/SessionManager

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "IntelReportStore"
+community: "_is_op_reference_allowed"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/_is_op_reference_allowed
 ---
 
 # fixture
 
 ## Connections
-- [[dot-store()]] - `references` [EXTRACTED]
-- [[dot-store_dir()]] - `references` [EXTRACTED]
+- [[client()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

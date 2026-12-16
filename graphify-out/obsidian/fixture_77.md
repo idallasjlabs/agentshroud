@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupApprovalRouter"
+community: "test_tool_acl.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/test_tool_aclpy
 ---
 
 # fixture
 
 ## Connections
-- [[mock_send_message()]] - `references` [EXTRACTED]
-- [[router()]] - `references` [EXTRACTED]
-- [[router_with_sent()]] - `references` [EXTRACTED]
+- [[dot-enforcer()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[rbac()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy

@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/A2APolicyEngine
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()]] - `references` [EXTRACTED]
-- [[monitor()]] - `references` [EXTRACTED]
-- [[monitor_config()]] - `references` [EXTRACTED]
+- [[engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Any"
+community: "test_scanner_integration.py"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/test_scanner_integrationpy
 ---
 
 # .test_warning_on_failures()
@@ -15,4 +15,4 @@ tags:
 - [[TestGetOpenscapSummary]] - `method` [EXTRACTED]
 - [[get_openscap_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

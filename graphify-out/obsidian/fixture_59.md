@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: ".config"
+community: "OutputSchemaEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/config
+  - community/OutputSchemaEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()_3]] - `references` [EXTRACTED]
-- [[dot-hardening()]] - `references` [EXTRACTED]
+- [[enforcer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/config
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

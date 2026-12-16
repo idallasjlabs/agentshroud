@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TestKillSwitchScript"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKillSwitchScript
+  - community/test_soc_edgepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-script_content()]] - `references` [EXTRACTED]
+- [[client()_12]] - `references` [EXTRACTED]
+- [[edge()_1]] - `references` [EXTRACTED]
+- [[holder()]] - `references` [EXTRACTED]
+- [[state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

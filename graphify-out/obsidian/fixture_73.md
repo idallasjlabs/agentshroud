@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "SharedMemoryManager"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_1]] - `references` [EXTRACTED]
 - [[session_manager()_2]] - `references` [EXTRACTED]
-- [[shared_memory()]] - `references` [EXTRACTED]
+- [[smm()]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
+- [[trust_manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

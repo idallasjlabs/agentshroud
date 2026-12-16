@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_wrap_response"
-location: "L4861"
+community: "FakeRBAC"
+location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/FakeRBAC
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_healthcheck_word_with_punctuation_is_handled_locally()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_start_uses_local_notice_and_does_not_forward()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

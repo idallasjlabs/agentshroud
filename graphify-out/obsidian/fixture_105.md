@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "DifferentialPIIDetector"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()_2]] - `references` [EXTRACTED]
-- [[detector()]] - `references` [EXTRACTED]
+- [[default_config()_3]] - `references` [EXTRACTED]
+- [[sandbox()]] - `references` [EXTRACTED]
+- [[strict_config()_2]] - `references` [EXTRACTED]
+- [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

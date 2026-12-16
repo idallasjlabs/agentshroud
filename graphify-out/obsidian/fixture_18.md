@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "EnvelopeSigner"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[signer()]] - `references` [EXTRACTED]
+- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
+- [[enhanced_queue()]] - `references` [EXTRACTED]
+- [[temp_store()]] - `references` [EXTRACTED]
+- [[tool_risk_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

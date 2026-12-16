@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "test_redteam_probes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/test_redteam_probespy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_4]] - `references` [EXTRACTED]
-- [[scorer()]] - `references` [EXTRACTED]
+- [[pipeline()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

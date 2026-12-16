@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "RateLimitGuard"
+community: "test_filter_xml_blocks.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/test_filter_xml_blockspy
 ---
 
 # fixture
 
 ## Connections
-- [[clock()]] - `references` [EXTRACTED]
+- [[sanitizer()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy

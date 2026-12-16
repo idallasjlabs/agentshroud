@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestResponseConsistency"
+community: "test_session_manager.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResponseConsistency
+  - community/test_session_managerpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-tracker()]] - `references` [EXTRACTED]
-- [[mock_alert_callback()]] - `references` [EXTRACTED]
-- [[multi_turn_tracker()]] - `references` [EXTRACTED]
+- [[mgr()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

@@ -1,17 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "descriptors.py"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/GroupRoleResolver
 ---
 
 # fixture
 
 ## Connections
-- [[secrets_dir()_1]] - `references` [EXTRACTED]
-- [[signed_descriptors()]] - `references` [EXTRACTED]
+- [[acl_config()]] - `references` [EXTRACTED]
+- [[enforcer()_2]] - `references` [EXTRACTED]
+- [[group_role_resolver()]] - `references` [EXTRACTED]
+- [[rbac()_4]] - `references` [EXTRACTED]
+- [[teams()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

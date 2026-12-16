@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_env_guard_class.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_env_guard_classpy
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_2]] - `references` [EXTRACTED]
+- [[approval_queue()]] - `references` [EXTRACTED]
+- [[queue_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

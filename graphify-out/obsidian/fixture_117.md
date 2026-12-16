@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressPolicy"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressPolicy
+  - community/A2APolicyConfig
 ---
 
 # fixture
 
 ## Connections
-- [[pipeline()_2]] - `references` [EXTRACTED]
+- [[test_double_peer()]] - `references` [EXTRACTED]
+- [[trust_manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressPolicy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

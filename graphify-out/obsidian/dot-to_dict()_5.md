@@ -12,7 +12,7 @@ tags:
 # .to_dict()
 
 ## Connections
-- [[Any_23]] - `references` [EXTRACTED]
+- [[Any_16]] - `references` [EXTRACTED]
 - [[PipelineResult]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

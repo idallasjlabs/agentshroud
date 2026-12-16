@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_key_vault.py"
+community: "app"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_vaultpy
+  - community/app
 ---
 
 # fixture
 
 ## Connections
-- [[config()]] - `references` [EXTRACTED]
-- [[vault()]] - `references` [EXTRACTED]
+- [[bypass_auth()_1]] - `references` [EXTRACTED]
+- [[client()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_vaultpy
+#graphify/code #graphify/EXTRACTED #community/app

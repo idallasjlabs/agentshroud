@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/session_manager.py"
+source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "UserSession"
-location: "L62"
+community: "ManifestEntry"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSession
+  - community/ManifestEntry
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_14]] - `references` [EXTRACTED]
-- [[Convert session to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
-- [[UserSession]] - `method` [EXTRACTED]
+- [[ManifestEntry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSession
+#graphify/code #graphify/EXTRACTED #community/ManifestEntry

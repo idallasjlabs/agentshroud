@@ -1,19 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_edge.py"
+community: "deep_security_test"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/deep_security_test
 ---
 
 # fixture
 
 ## Connections
-- [[client()_11]] - `references` [EXTRACTED]
-- [[edge()_1]] - `references` [EXTRACTED]
-- [[holder()]] - `references` [EXTRACTED]
-- [[state()]] - `references` [EXTRACTED]
+- [[dot-dns_filter()]] - `references` [EXTRACTED]
+- [[default_config()_1]] - `references` [EXTRACTED]
+- [[dns_filter()]] - `references` [EXTRACTED]
+- [[monitor_config()_1]] - `references` [EXTRACTED]
+- [[monitor_filter()]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

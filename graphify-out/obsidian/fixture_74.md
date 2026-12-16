@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TestSocialEngineeringDetection"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSocialEngineeringDetection
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_3]] - `references` [EXTRACTED]
+- [[rbac()_1]] - `references` [EXTRACTED]
+- [[session_mgr()]] - `references` [EXTRACTED]
+- [[smm()_1]] - `references` [EXTRACTED]
+- [[tmp_workspace()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSocialEngineeringDetection
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

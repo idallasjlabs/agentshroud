@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_channel_ownership.py"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_channel_ownershippy
+  - community/A2APolicyConfig
 ---
 
 # fixture
 
 ## Connections
-- [[bypass_auth()_1]] - `references` [EXTRACTED]
-- [[client()_15]] - `references` [EXTRACTED]
+- [[trust_manager()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_channel_ownershippy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

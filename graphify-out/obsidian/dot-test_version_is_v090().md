@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "compute_scorecard"
+community: "scanner_integration.py"
 location: "L1000"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compute_scorecard
+  - community/scanner_integrationpy
 ---
 
 # .test_version_is_v090()
@@ -16,4 +16,4 @@ tags:
 - [[TestComputeScorecard_1]] - `method` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/compute_scorecard
+#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

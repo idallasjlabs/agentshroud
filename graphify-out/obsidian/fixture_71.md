@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[manager()_2]] - `references` [EXTRACTED]
-- [[session_manager()_1]] - `references` [EXTRACTED]
+- [[session_manager()]] - `references` [EXTRACTED]
 - [[temp_workspace()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy

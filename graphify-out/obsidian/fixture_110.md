@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "make_event"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/ingest_api/configpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_13]] - `references` [EXTRACTED]
-- [[sync_client()]] - `references` [EXTRACTED]
+- [[router()_1]] - `references` [EXTRACTED]
+- [[router_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

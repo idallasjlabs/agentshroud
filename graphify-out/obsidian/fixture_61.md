@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationManager"
+community: "EgressEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/EgressEvent
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()]] - `references` [EXTRACTED]
-- [[dot-sample_credential()]] - `references` [EXTRACTED]
-- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
+- [[default_config()]] - `references` [EXTRACTED]
+- [[monitor()]] - `references` [EXTRACTED]
+- [[monitor_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

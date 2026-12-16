@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "wakeword.c"
+community: "app_main.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wakewordc
+  - community/app_mainc
 ---
 
 # esp_err_t
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[wakeword_init()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wakewordc
+#graphify/code #graphify/EXTRACTED #community/app_mainc

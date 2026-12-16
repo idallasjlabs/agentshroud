@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "LLMProxy"
-location: "L416"
+community: "FakeRBAC"
+location: "L3320"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/LLMProxy
+  - graphify/EXTRACTED
+  - community/FakeRBAC
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[_make_fake_urlopen()]] - `indirect_call` [INFERRED]
+- [[dot-test_collaborator_security_architecture_question_gets_safe_guidance()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/LLMProxy
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "test_security_toolchain.py"
+community: "ingest_api/main.py"
 location: "L1816"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/ingest_api/mainpy
 ---
 
 # falco_alerts()
@@ -19,4 +19,4 @@ tags:
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[read_alerts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

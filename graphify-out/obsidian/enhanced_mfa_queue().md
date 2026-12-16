@@ -17,7 +17,7 @@ tags:
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[MFAGuard]] - `uses` [INFERRED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
-- [[fixture_111]] - `references` [EXTRACTED]
+- [[fixture_112]] - `references` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/EnhancedApprovalQueue

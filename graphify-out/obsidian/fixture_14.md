@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_regressions_v1_2.py"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_regressions_v1_2py
+  - community/EnvelopeSigner
 ---
 
 # fixture
 
 ## Connections
-- [[session_manager()]] - `references` [EXTRACTED]
-- [[smm()]] - `references` [EXTRACTED]
-- [[tmp_workspace()]] - `references` [EXTRACTED]
-- [[trust_manager()_1]] - `references` [EXTRACTED]
+- [[signer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[auth_headers()]] - `references` [EXTRACTED]
-- [[client()_10]] - `references` [EXTRACTED]
+- [[client()_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

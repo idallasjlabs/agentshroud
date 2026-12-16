@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/run
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()_2]] - `references` [EXTRACTED]
-- [[client()_16]] - `references` [EXTRACTED]
-- [[test_config()_1]] - `references` [EXTRACTED]
+- [[dot-config()_4]] - `references` [EXTRACTED]
+- [[dot-manager()_2]] - `references` [EXTRACTED]
+- [[dot-temp_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/run

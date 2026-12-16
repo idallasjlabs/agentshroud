@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SkillGuard"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_1]] - `references` [EXTRACTED]
-- [[guard()_1]] - `references` [EXTRACTED]
+- [[store()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "archive_old_events"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/archive_old_events
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[now()]] - `references` [EXTRACTED]
+- [[config()]] - `references` [EXTRACTED]
+- [[vault()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

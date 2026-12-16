@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_chat_completions_alias.py"
+community: "test_credential_injector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_chat_completions_aliaspy
+  - community/test_credential_injectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_1]] - `references` [EXTRACTED]
+- [[injector()]] - `references` [EXTRACTED]
+- [[secrets_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_chat_completions_aliaspy
+#graphify/code #graphify/EXTRACTED #community/test_credential_injectorpy

@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "TestSkillsReloadEndpoint"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/TestSkillsReloadEndpoint
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
-- [[enhanced_queue()]] - `references` [EXTRACTED]
-- [[temp_store()]] - `references` [EXTRACTED]
-- [[tool_risk_config()]] - `references` [EXTRACTED]
+- [[dot-client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint

@@ -1,23 +1,23 @@
 ---
 source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "export-telegram-history.py"
+community: "export-bot-conversations.py"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-telegram-historypy
+  - community/export-bot-conversationspy
 ---
 
 # export()
 
 ## Connections
-- [[Path_26]] - `references` [EXTRACTED]
+- [[Path_50]] - `references` [EXTRACTED]
 - [[_require_env()]] - `calls` [EXTRACTED]
 - [[_serialize()]] - `calls` [EXTRACTED]
-- [[datetime_2]] - `references` [EXTRACTED]
+- [[datetime_7]] - `references` [EXTRACTED]
 - [[export-telegram-history.py]] - `contains` [EXTRACTED]
 - [[export_hermes()]] - `conceptually_related_to` [INFERRED]
-- [[main()_18]] - `calls` [EXTRACTED]
+- [[main()_29]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-telegram-historypy
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

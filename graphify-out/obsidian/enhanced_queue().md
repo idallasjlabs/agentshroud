@@ -15,7 +15,7 @@ tags:
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
 - [[Create an enhanced approval queue for testing.]] - `rationale_for` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[fixture_22]] - `references` [EXTRACTED]
+- [[fixture_18]] - `references` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

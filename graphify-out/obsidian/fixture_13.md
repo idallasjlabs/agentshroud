@@ -1,23 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_audit.py"
+community: "test_telegram_replay.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_telegram_replaypy
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()]] - `references` [EXTRACTED]
-- [[egress_filter()]] - `references` [EXTRACTED]
-- [[encrypted_store()]] - `references` [EXTRACTED]
-- [[full_pipeline_config()]] - `references` [EXTRACTED]
-- [[ledger()_1]] - `references` [EXTRACTED]
-- [[prompt_guard()]] - `references` [EXTRACTED]
-- [[sanitizer()]] - `references` [EXTRACTED]
-- [[trust_manager()]] - `references` [EXTRACTED]
+- [[buf()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

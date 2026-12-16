@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestEgressApprovalQueue"
+community: "test_intel_endpoint.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressApprovalQueue
+  - community/test_intel_endpointpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-approval_queue()]] - `references` [EXTRACTED]
-- [[dot-mock_app_state()]] - `references` [EXTRACTED]
-- [[dot-mock_auth()]] - `references` [EXTRACTED]
-- [[dot-temp_rules_file()]] - `references` [EXTRACTED]
+- [[client()_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

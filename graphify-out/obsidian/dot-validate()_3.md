@@ -12,7 +12,7 @@ tags:
 # .validate()
 
 ## Connections
-- [[Any_59]] - `references` [EXTRACTED]
+- [[Any_55]] - `references` [EXTRACTED]
 - [[CredentialValidator]] - `method` [EXTRACTED]
 - [[Validate a credential. Returns tuple (is_valid, message)]] - `rationale_for` [EXTRACTED]
 

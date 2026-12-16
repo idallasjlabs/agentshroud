@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_write"
+community: "test_env_guard_class.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_write
+  - community/test_env_guard_classpy
 ---
 
 # fixture
 
 ## Connections
-- [[_no_enable_env()]] - `references` [EXTRACTED]
+- [[guard()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_write
+#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy

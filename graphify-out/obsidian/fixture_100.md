@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "deep_security_test"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/deep_security_test
 ---
 
 # fixture
 
 ## Connections
-- [[client()_12]] - `references` [EXTRACTED]
-- [[reset_env_and_task()]] - `references` [EXTRACTED]
+- [[dot-guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

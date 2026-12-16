@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "PermissionLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/PermissionLevel
 ---
 
 # fixture
 
 ## Connections
-- [[pii_config()_1]] - `references` [EXTRACTED]
-- [[pipeline()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_2]] - `references` [EXTRACTED]
-- [[trust_manager()_5]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel
