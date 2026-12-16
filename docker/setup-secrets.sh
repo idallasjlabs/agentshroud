@@ -594,7 +594,33 @@ cmd_edge_ensure() {
         mv -f "$tmp" "$out"
         echo "  [generated] ${name} → ${out} (file only, value not shown; run edge-init to store it)"
     done
+    edge_ensure_optional_file obsidian_api_key || rc=1
     return "$rc"
+}
+
+# An optional gateway secret compose mounts from ./secrets/<name>.txt: the file
+# must exist or a plain `compose up` fails (#659 regression, same class as the
+# 2026-11-15 exit 50). A non-empty file is left alone; otherwise the backend's
+# value fills it when it has one, else it stays empty (the feature stays off).
+# Mode 600, value never printed, never written to a backend.
+edge_ensure_optional_file() {
+    local name="$1" out tmp value
+    out="${SECRETS_DIR}/${name}.txt"
+    if [[ -s "$out" ]]; then
+        echo "  [ok] ${name}"
+        return 0
+    fi
+    value="$(get_secret "$name" 2>/dev/null | tr -d '\r\n' || true)"
+    tmp="$(mktemp "${out}.XXXXXX")" || return 1
+    chmod 600 "$tmp"
+    if [[ -n "$value" ]]; then
+        printf '%s' "$value" > "$tmp"
+        mv -f "$tmp" "$out"
+        echo "  [restored] ${name} → ${out} (from ${BACKEND}, value not shown)"
+    else
+        mv -f "$tmp" "$out"
+        echo "  [empty] ${name} → ${out} (not stored; feature off until set)"
+    fi
 }
 
 # ── Bot filter helper ──────────────────────────────────────────────────────────
