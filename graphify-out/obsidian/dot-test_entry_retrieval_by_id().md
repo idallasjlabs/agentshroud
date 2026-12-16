@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Can retrieve specific entry by ID for verification.]] - `rationale_for` [EXTRACTED]
 - [[TestTamperDetection]] - `method` [EXTRACTED]
-- [[asyncio_25]] - `references` [EXTRACTED]
+- [[asyncio_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

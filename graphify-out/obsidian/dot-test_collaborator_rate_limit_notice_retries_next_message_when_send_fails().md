@@ -17,9 +17,9 @@ tags:
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 - [[fake_rate_notice()_1]] - `contains` [EXTRACTED]
 - [[fake_rate_notice()_2]] - `indirect_call` [INFERRED]
 

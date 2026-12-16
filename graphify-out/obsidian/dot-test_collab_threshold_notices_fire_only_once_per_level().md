@@ -15,7 +15,7 @@ tags:
 - [[dot-_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[TestProgressiveLockdownUX]] - `method` [EXTRACTED]
 - [[Threshold notices must not repeat on subsequent blocks at the same level.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 - [[fake_send()_19]] - `contains` [EXTRACTED]
 - [[fake_send()_14]] - `indirect_call` [INFERRED]
 

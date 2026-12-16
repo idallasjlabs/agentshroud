@@ -15,7 +15,7 @@ tags:
 - [[dot-_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[Collaborator must receive warning text when they reach 3 security blocks.]] - `rationale_for` [EXTRACTED]
 - [[TestProgressiveLockdownUX]] - `method` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 - [[fake_send()_16]] - `contains` [EXTRACTED]
 - [[fake_send()_14]] - `indirect_call` [INFERRED]
 

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test that critical tools are identified as requiring approval.]] - `rationale_for` [EXTRACTED]
 - [[TestMCPProxyIntegration]] - `method` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestMCPProxyIntegration

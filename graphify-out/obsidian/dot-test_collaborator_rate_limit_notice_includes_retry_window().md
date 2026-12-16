@@ -17,10 +17,10 @@ tags:
 - [[Rate-limited collaborators should receive a deterministic retry-window notice.]] - `rationale_for` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
-- [[fake_urlopen()_51]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_20]] - `indirect_call` [INFERRED]
+- [[asyncio_55]] - `references` [EXTRACTED]
+- [[fake_urlopen()_39]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_14]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "deep_security_test"
 location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/deep_security_test
 ---
 
 # .test_dns_filter_config()
@@ -15,4 +15,4 @@ tags:
 - [[DNSFilterConfig]] - `calls` [EXTRACTED]
 - [[TestNetworkSecurity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

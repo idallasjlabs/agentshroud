@@ -17,9 +17,9 @@ tags:
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[TestCollaboratorRateLimitRecovery]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 - [[fake_rl_notice()]] - `contains` [EXTRACTED]
 - [[fake_rl_notice()_1]] - `indirect_call` [INFERRED]
 

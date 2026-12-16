@@ -12,7 +12,7 @@ tags:
 # .test_empty_files_skipped()
 
 ## Connections
-- [[TestLoadLatestJson]] - `method` [EXTRACTED]
+- [[TestLoadLatestJson_1]] - `method` [EXTRACTED]
 - [[_w()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestLoadLatestJson

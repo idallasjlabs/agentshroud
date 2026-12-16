@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "tool_result_injection.py"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_result_injectionpy
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # .test_clean_content_passes_through()
@@ -16,4 +16,4 @@ tags:
 - [[TestToolResultInjectionScanner]] - `method` [EXTRACTED]
 - [[norm_ws()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

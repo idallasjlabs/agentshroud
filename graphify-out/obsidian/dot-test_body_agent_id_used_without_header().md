@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestMCPResultEndpoint]] - `method` [EXTRACTED]
-- [[_capture()_2]] - `contains` [EXTRACTED]
-- [[_capture()_3]] - `indirect_call` [INFERRED]
-- [[asyncio_11]] - `references` [EXTRACTED]
+- [[_capture()_3]] - `contains` [EXTRACTED]
+- [[_capture()_4]] - `indirect_call` [INFERRED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

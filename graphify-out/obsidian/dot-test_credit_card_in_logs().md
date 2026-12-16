@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestLoggingSecurity"
+community: "EnvironmentGuard"
 location: "L983"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLoggingSecurity
+  - community/EnvironmentGuard
 ---
 
 # .test_credit_card_in_logs()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_make_record()]] - `calls` [EXTRACTED]
 - [[TestLoggingSecurity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLoggingSecurity
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

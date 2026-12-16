@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_killswitch_monitor.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L27"
+community: "test_memory_lifecycle.py"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/test_memory_lifecyclepy
 ---
 
 # .test_default_config()
 
 ## Connections
-- [[KillSwitchConfig]] - `calls` [EXTRACTED]
+- [[MemoryIntegrityConfig]] - `calls` [EXTRACTED]
 - [[Test default configuration values._2]] - `rationale_for` [EXTRACTED]
-- [[TestKillSwitchConfig]] - `method` [EXTRACTED]
+- [[TestMemoryIntegrityConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

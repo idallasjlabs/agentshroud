@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "_secure_zero"
+community: "EncryptedStore"
 location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_secure_zero
+  - community/EncryptedStore
 ---
 
 # .test_encrypt_decrypt_still_works_after_zeroing()
@@ -16,4 +16,4 @@ tags:
 - [[Ensure zeroing doesn't break normal encryptdecrypt flow.]] - `rationale_for` [EXTRACTED]
 - [[TestSecureZero]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_secure_zero
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

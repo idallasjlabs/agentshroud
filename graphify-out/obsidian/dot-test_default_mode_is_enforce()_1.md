@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_subagent_monitor.py"
+source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "TestSubagentMonitorConfig"
-location: "L48"
+community: "TestGetMode"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSubagentMonitorConfig
+  - community/TestGetMode
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[Default mode is enforce after v0.8.0 enforcement hardening.]] - `rationale_for` [EXTRACTED]
-- [[TestSubagentMonitorConfig]] - `method` [EXTRACTED]
+- [[TestGetMode]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSubagentMonitorConfig
+#graphify/code #graphify/EXTRACTED #community/TestGetMode

@@ -16,6 +16,6 @@ tags:
 - [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
 - [[Test that approval is bypassed when enforce mode is disabled.]] - `rationale_for` [EXTRACTED]
 - [[TestToolRiskClassification]] - `method` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
