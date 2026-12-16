@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "test_voice_gateway.py"
-location: "L188"
+community: "MCPPolicyEngine"
+location: "L524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/MCPPolicyEngine
 ---
 
 # _boom()
 
 ## Connections
-- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `contains` [EXTRACTED]
+- [[_run()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

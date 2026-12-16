@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "AuthRequired"
+community: "ingest_api/main.py"
 location: "L3115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/ingest_api/mainpy
 ---
 
 # add()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_cis_benchmark()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuthRequired
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

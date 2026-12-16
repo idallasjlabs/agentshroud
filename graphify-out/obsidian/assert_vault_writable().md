@@ -19,7 +19,7 @@ tags:
 - [[dot-_note_path()]] - `calls` [EXTRACTED]
 - [[dot-_project_archive()]] - `calls` [EXTRACTED]
 - [[dot-_put()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[The one shared guard every vault write target passes, whatever built it.…]] - `rationale_for` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 - [[_vault_norm()]] - `calls` [EXTRACTED]

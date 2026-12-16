@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-__aenter__()_2]] - `method` [EXTRACTED]
 - [[dot-__aexit__()_2]] - `method` [EXTRACTED]
-- [[dot-__init__()_70]] - `method` [EXTRACTED]
+- [[dot-__init__()_67]] - `method` [EXTRACTED]
 - [[dot-aiter_bytes()]] - `method` [EXTRACTED]
 - [[dot-aread()]] - `method` [EXTRACTED]
 - [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - `calls` [EXTRACTED]

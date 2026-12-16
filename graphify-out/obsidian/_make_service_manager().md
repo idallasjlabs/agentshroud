@@ -27,6 +27,6 @@ tags:
 - [[test_service_update()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 - [[test_upgrade_hermes_paths()]] - `calls` [EXTRACTED]
-- [[update_service()_2]] - `contains` [EXTRACTED]
+- [[update_service()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

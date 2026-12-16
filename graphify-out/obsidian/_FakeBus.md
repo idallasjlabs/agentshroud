@@ -12,7 +12,7 @@ tags:
 # _FakeBus
 
 ## Connections
-- [[dot-__init__()_171]] - `method` [EXTRACTED]
+- [[dot-__init__()_228]] - `method` [EXTRACTED]
 - [[dot-subscribe()_1]] - `method` [EXTRACTED]
 - [[dot-test_fan_out_filters_and_forwards()]] - `calls` [EXTRACTED]
 - [[dot-test_fan_out_survives_coerce_exception()]] - `calls` [EXTRACTED]

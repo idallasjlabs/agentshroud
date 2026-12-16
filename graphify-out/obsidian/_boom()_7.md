@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_policy.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L376"
+community: "TestWriteFailurePath"
+location: "L245"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/MCPPolicyEngine
+  - graphify/EXTRACTED
+  - community/TestWriteFailurePath
 ---
 
 # _boom()
 
 ## Connections
-- [[_run()_4]] - `indirect_call` [INFERRED]
-- [[test_mcp_proxy_blocks_policy_denied_call()]] - `indirect_call` [INFERRED]
+- [[dot-test_user_write_io_failure_returns_false()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/TestWriteFailurePath

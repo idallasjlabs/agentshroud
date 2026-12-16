@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L245"
+community: "test_voice_gateway.py"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/test_voice_gatewaypy
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_user_write_io_failure_returns_false()]] - `contains` [EXTRACTED]
+- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

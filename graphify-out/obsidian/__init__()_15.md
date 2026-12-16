@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
 community: "_patch_open"
-location: "L204"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # __init__()
 
 ## Connections
-- [[dot-test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_socket()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_patch_open

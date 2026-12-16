@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-__call__()_12]] - `method` [EXTRACTED]
-- [[dot-__init__()_164]] - `method` [EXTRACTED]
+- [[dot-__init__()_161]] - `method` [EXTRACTED]
 - [[test_alert_telegram_relay.py]] - `contains` [EXTRACTED]
 - [[test_async_sanitizer_supported()]] - `calls` [EXTRACTED]
 - [[test_critical_alert_relayed_to_owner()]] - `calls` [EXTRACTED]

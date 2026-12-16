@@ -12,8 +12,8 @@ tags:
 # _StubForwarder
 
 ## Connections
-- [[dot-__init__()_154]] - `method` [EXTRACTED]
-- [[dot-forward()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_152]] - `method` [EXTRACTED]
+- [[dot-forward()_2]] - `method` [EXTRACTED]
 - [[Records what it was asked to forward; returns a canned response.]] - `rationale_for` [EXTRACTED]
 - [[forwarder()_1]] - `calls` [EXTRACTED]
 - [[proxy()_1]] - `references` [EXTRACTED]

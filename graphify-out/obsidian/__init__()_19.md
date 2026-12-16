@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: ".test_fetch_paginates_via_link_cursor"
-location: "L518"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_fetch_paginates_via_link_cursor
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_fetch_paginates_via_link_cursor()]] - `contains` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_fetch_paginates_via_link_cursor
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

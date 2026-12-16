@@ -12,8 +12,8 @@ tags:
 # _FakeRecognizerResult
 
 ## Connections
-- [[dot-__init__()_32]] - `method` [EXTRACTED]
-- [[dot-analyze()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_27]] - `method` [EXTRACTED]
+- [[dot-analyze()_1]] - `calls` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareManager"
+community: "PIIConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/PIIConfig
 ---
 
 # asyncio
@@ -22,4 +22,4 @@ tags:
 - [[dot-test_sanitize_string_with_pii()]] - `references` [EXTRACTED]
 - [[dot-test_tool_specific_configuration()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

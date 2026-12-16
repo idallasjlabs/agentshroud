@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Keep the alerted-advisory state file out of varlog in every test.]] - `rationale_for` [EXTRACTED]
-- [[fixture_104]] - `references` [EXTRACTED]
+- [[fixture_102]] - `references` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_build_image_targets

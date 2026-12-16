@@ -12,7 +12,7 @@ tags:
 # _FakeRBAC
 
 ## Connections
-- [[dot-__init__()_175]] - `method` [EXTRACTED]
+- [[dot-__init__()_42]] - `method` [EXTRACTED]
 - [[dot-check_permission()]] - `method` [EXTRACTED]
 - [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]
 - [[dot-test_is_group_admin_with_teams_config()]] - `calls` [EXTRACTED]

@@ -1,20 +1,18 @@
 ---
-source_file: "docker/bots/hermes/dashboard_bridge.py"
+source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "_handle"
-location: "L89"
+community: "lifespan.py"
+location: "L2235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/lifespanpy
 ---
 
 # _pipe()
 
 ## Connections
-- [[StreamReader]] - `references` [EXTRACTED]
-- [[StreamWriter]] - `references` [EXTRACTED]
-- [[_handle()_2]] - `calls` [EXTRACTED]
-- [[dashboard_bridge.py]] - `contains` [EXTRACTED]
+- [[_handle()_3]] - `calls` [EXTRACTED]
+- [[_run_hermes_dashboard_forwarder()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
-location: "L695"
+community: "asyncio"
+location: "L1481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/asyncio
 ---
 
 # __init__()
 
 ## Connections
-- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
+- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/asyncio

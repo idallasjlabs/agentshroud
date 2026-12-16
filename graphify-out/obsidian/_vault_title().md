@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_note_path()]] - `calls` [EXTRACTED]
 - [[dot-_read()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
 - [[test_title_traversal_refused_by_schema_and_facade()]] - `calls` [EXTRACTED]

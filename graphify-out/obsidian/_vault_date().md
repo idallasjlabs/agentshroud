@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_journal_append()]] - `calls` [EXTRACTED]
 - [[dot-_project_add_task()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
 - [[test_folder_pinning_helpers()]] - `calls` [EXTRACTED]

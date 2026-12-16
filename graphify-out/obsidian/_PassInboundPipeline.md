@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-__init__()_75]] - `method` [EXTRACTED]
-- [[dot-process_inbound()_5]] - `method` [EXTRACTED]
-- [[dot-process_outbound()_4]] - `method` [EXTRACTED]
+- [[dot-process_inbound()_3]] - `method` [EXTRACTED]
+- [[dot-process_outbound()_2]] - `method` [EXTRACTED]
 - [[Pipeline stub inbound passes through; outbound behavior injectable.]] - `rationale_for` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 - [[test_webhook_outbound_block_withheld()]] - `calls` [EXTRACTED]

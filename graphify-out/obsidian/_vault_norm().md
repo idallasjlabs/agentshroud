@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_walk()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[Return ``path`` if it is a clean vault-relative path, else raise.]] - `rationale_for` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 - [[_vault_in()]] - `calls` [EXTRACTED]

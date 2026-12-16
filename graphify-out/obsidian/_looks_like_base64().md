@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "_looks_like_base64"
+community: "URLAnalyzer"
 location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_looks_like_base64
+  - community/URLAnalyzer
 ---
 
 # _looks_like_base64()
@@ -21,4 +21,4 @@ tags:
 - [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_looks_like_base64
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

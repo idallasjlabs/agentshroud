@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "code"
-community: "SkillGuard"
+community: "ScanResult"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/ScanResult
 ---
 
 # _print_findings()
 
 ## Connections
-- [[ScanResult]] - `uses` [INFERRED]
-- [[main()_5]] - `calls` [EXTRACTED]
+- [[ScanResult_1]] - `uses` [INFERRED]
+- [[main()_21]] - `calls` [EXTRACTED]
 - [[scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/ScanResult

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L235"
+community: "test_voice_gateway.py"
+location: "L85"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SharedMemoryManager
+  - community/test_voice_gatewaypy
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_group_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
-- [[dot-test_user_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
+- [[test_lifespan_tolerates_warmup_failure()]] - `indirect_call` [INFERRED]
+- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/SharedMemoryManager
+#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy

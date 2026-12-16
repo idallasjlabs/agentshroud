@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "SecurityEvent"
+community: "soc/models.py"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityEvent
+  - community/soc/modelspy
 ---
 
 # _map_severity()
 
 ## Connections
-- [[Any_2]] - `references` [EXTRACTED]
+- [[Any_58]] - `references` [EXTRACTED]
 - [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - `rationale_for` [EXTRACTED]
 - [[Severity_1]] - `uses` [INFERRED]
 - [[collect_recent_events()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[from_audit_chain_entry()]] - `calls` [EXTRACTED]
 - [[from_dict()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityEvent
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

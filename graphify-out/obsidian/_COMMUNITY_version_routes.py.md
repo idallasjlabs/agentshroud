@@ -32,9 +32,9 @@ members: 81
 - [[dot-test_successful_upgrade()]] - code - gateway/tests/test_agentshroud_manager.py
 - [[dot-test_valid_version()]] - code - gateway/tests/test_agentshroud_manager.py
 - [[dot-test_with_env_var()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[Any_79]] - code
-- [[Any_80]] - code
-- [[BaseModel_11]] - code
+- [[Any_77]] - code
+- [[Any_78]] - code
+- [[BaseModel_12]] - code
 - [[Check the currently installed OpenClaw version.]] - rationale - gateway/tools/agentshroud_manager.py
 - [[Connection_2]] - code
 - [[Create a temporary database for testing.]] - rationale - gateway/tests/test_agentshroud_manager.py
@@ -71,7 +71,7 @@ members: 81
 - [[check_current_version()]] - code - gateway/tools/agentshroud_manager.py
 - [[downgrade()]] - code - gateway/tools/agentshroud_manager.py
 - [[downgrade_version()]] - code - gateway/ingest_api/version_routes.py
-- [[fixture_119]] - code
+- [[fixture_124]] - code
 - [[get_9]] - code
 - [[get_available_versions()]] - code - gateway/ingest_api/version_routes.py
 - [[get_current_version()]] - code - gateway/ingest_api/version_routes.py
@@ -98,9 +98,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_TestVersionRoutes]]
 
 ## Top bridge nodes
-- [[version_routes.py]] - degree 22, connects to 3 communities
+- [[version_routes.py]] - degree 22, connects to 2 communities

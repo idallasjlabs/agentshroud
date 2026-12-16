@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: ".test_activity_command_renders_entries"
-location: "L4840"
+community: "AlertTelegramRelay"
+location: "L135"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_activity_command_renders_entries
+  - graphify/INFERRED
+  - community/AlertTelegramRelay
 ---
 
 # _capture()
 
 ## Connections
-- [[dot-test_activity_command_reports_tracker_unhealthy()]] - `contains` [EXTRACTED]
+- [[test_api_alerts_endpoint_emits_bus_event()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_activity_command_renders_entries
+#graphify/code #graphify/INFERRED #community/AlertTelegramRelay

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Read up to the end of the request's header block (rnrn). Returns…]] - `rationale_for` [EXTRACTED]
 - [[StreamReader]] - `references` [EXTRACTED]
-- [[_handle()_2]] - `calls` [EXTRACTED]
+- [[_handle()]] - `calls` [EXTRACTED]
 - [[dashboard_bridge.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

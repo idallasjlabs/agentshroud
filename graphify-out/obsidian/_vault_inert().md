@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "ObsidianVault"
+community: "facades.py"
 location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ObsidianVault
+  - community/facadespy
 ---
 
 # _vault_inert()
@@ -19,4 +19,4 @@ tags:
 - [[facades.py]] - `contains` [EXTRACTED]
 - [[test_inert_neutralises_active_content()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ObsidianVault
+#graphify/code #graphify/EXTRACTED #community/facadespy

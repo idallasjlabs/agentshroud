@@ -12,7 +12,7 @@ tags:
 # _FakeApprovalQueue
 
 ## Connections
-- [[dot-__init__()_112]] - `method` [EXTRACTED]
+- [[dot-__init__()_114]] - `method` [EXTRACTED]
 - [[dot-submit_tool_request()_4]] - `method` [EXTRACTED]
 - [[dot-wait_for_decision()_4]] - `method` [EXTRACTED]
 - [[Minimal stand-in for EnhancedApprovalQueue. Records submissions and returns a…]] - `rationale_for` [EXTRACTED]

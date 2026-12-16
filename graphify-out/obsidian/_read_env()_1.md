@@ -12,7 +12,7 @@ tags:
 # _read_env()
 
 ## Connections
-- [[Path_45]] - `references` [EXTRACTED]
+- [[Path_44]] - `references` [EXTRACTED]
 - [[build_inventory()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 

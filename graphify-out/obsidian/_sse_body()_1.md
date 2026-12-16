@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[__aenter__()_7]] - `calls` [EXTRACTED]
-- [[mock_stream()_17]] - `calls` [EXTRACTED]
+- [[mock_stream()_22]] - `calls` [EXTRACTED]
 - [[mock_stream()_26]] - `calls` [EXTRACTED]
 - [[mock_stream()_27]] - `calls` [EXTRACTED]
 - [[mock_stream()_28]] - `calls` [EXTRACTED]
