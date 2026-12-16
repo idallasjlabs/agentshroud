@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
 community: "_token"
-location: "L467"
+location: "L489"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # .test_monitor_mode_logs_but_allows_injection()
 
 ## Connections
-- [[TestMonitorMode]] - `method` [EXTRACTED]
-- [[_profile()]] - `calls` [EXTRACTED]
-- [[_token()]] - `calls` [EXTRACTED]
+- [[TestMonitorMode_2]] - `method` [EXTRACTED]
+- [[_profile()_2]] - `calls` [EXTRACTED]
+- [[_token()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

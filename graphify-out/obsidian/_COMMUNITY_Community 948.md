@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 948
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Deployment Matrix  (Direct to Prod)_1]] - document - .agents/skills/i-cicd/SKILL.md
-- [[GitHub Actions Best Practices_1]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Quality Gates  (execution order)_1]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Review Flags  (block the merge)_1]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Role_46]] - document - .agents/skills/i-cicd/SKILL.md
-- [[SKILL_14]] - document - .agents/skills/i-cd/SKILL.md
-- [[SKILL_17]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Skill CICD Pipeline Advisor (CICD)_1]] - document - .agents/skills/i-cicd/SKILL.md
-- [[Skill cd_1]] - document - .agents/skills/i-cd/SKILL.md
+- [[.setup_method()_5]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_adblock_format()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_adblock_format_invalid_chars()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_blank_whitespace()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_comment_line()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_domain_only()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_empty_line()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_hosts_format_localhost()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_hosts_format_localhost_skip()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_hosts_format_zero()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_inline_comment_stripped()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_invalid_no_dot()]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestParseHostsLine]] - code - gateway/tests/test_dns_blocklist.py
+- [[parse_hosts_line() — hosts format, adblock format, comments, empty, localhost.]] - rationale - gateway/tests/test_dns_blocklist.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +29,10 @@ members: 9
 TABLE source_file, type FROM #community/Community_948
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 73]]
+
+## Top bridge nodes
+- [[TestParseHostsLine]] - degree 15, connects to 1 community
+- [[.setup_method()_5]] - degree 2, connects to 1 community

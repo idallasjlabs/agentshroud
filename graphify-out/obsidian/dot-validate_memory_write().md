@@ -15,7 +15,7 @@ tags:
 - [[dot-scan_content_for_threats()]] - `calls` [EXTRACTED]
 - [[ContentThreat]] - `references` [EXTRACTED]
 - [[MemoryLifecycleManager]] - `method` [EXTRACTED]
-- [[Path_43]] - `references` [EXTRACTED]
+- [[Path_53]] - `references` [EXTRACTED]
 - [[Validate content before writing to memory file.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ContentThreat

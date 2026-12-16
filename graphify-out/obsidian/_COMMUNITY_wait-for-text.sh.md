@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[usage()_6]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
+- [[usage()_7]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
 - [[wait-for-text.sh]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
 - [[wait-for-text.sh script]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
 

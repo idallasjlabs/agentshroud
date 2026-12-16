@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/dashboard_endpointspy
 ---
 
 # get
 
 ## Connections
-- [[dashboard_stats()]] - `references` [EXTRACTED]
-- [[dashboard_ws_token()]] - `references` [EXTRACTED]
-- [[get_collaborators()]] - `references` [EXTRACTED]
-- [[serve_dashboard()]] - `references` [EXTRACTED]
+- [[alerts_summary()]] - `references` [EXTRACTED]
+- [[logs_recent()]] - `references` [EXTRACTED]
+- [[proxy_status()_1]] - `references` [EXTRACTED]
+- [[ssh_hosts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/dashboard_endpointspy

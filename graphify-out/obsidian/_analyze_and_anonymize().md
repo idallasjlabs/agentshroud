@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PIIConfig"
+community: "ApprovalRequest"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ApprovalRequest
 ---
 
 # _analyze_and_anonymize()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_sanitize_presidio()]] - `indirect_call` [INFERRED]
 - [[RedactionDetail]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

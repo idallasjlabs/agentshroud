@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1797
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ToolChainAnalyzer.sanitize_tool_params (C34)]] - code - gateway/security/tool_chain_analyzer.py
+- [[.agentsagentsi-security-scanner]] - document - .agents/agents/i-security-scanner.md
+- [[Playbook_4]] - document - .agents/agents/i-security-scanner.md
+- [[Testing types owned (priority order)_4]] - document - .agents/agents/i-security-scanner.md
+- [[i-security-scanner — Security scanner (pre-commit)]] - document - .agents/agents/i-security-scanner.md
 
 ## Live Query (requires Dataview plugin)
 

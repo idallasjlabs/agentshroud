@@ -10,7 +10,7 @@ members: 37
 ## Members
 - [[dot-add_custom_policy()]] - code - gateway/security/key_rotation_config.py
 - [[dot-get_op_reference()]] - code - gateway/security/key_rotation_config.py
-- [[dot-get_policy()]] - code - gateway/security/key_rotation_config.py
+- [[dot-get_policy()_1]] - code - gateway/security/key_rotation_config.py
 - [[dot-is_emergency_trigger_enabled()]] - code - gateway/security/key_rotation_config.py
 - [[dot-test_add_custom_policy()]] - code - gateway/tests/test_key_rotation.py
 - [[dot-test_default_config_has_common_policies()]] - code - gateway/tests/test_key_rotation.py
@@ -25,7 +25,7 @@ members: 37
 - [[Configuration for key rotation policies and schedules.]] - rationale - gateway/security/key_rotation_config.py
 - [[CredentialRotationPolicy]] - code - gateway/security/key_rotation_config.py
 - [[CredentialValidator]] - code - gateway/security/key_rotation.py
-- [[Enum_9]] - code
+- [[Enum_20]] - code
 - [[Get rotation policy for a credential type, falling back to api_key default.]] - rationale - gateway/security/key_rotation_config.py
 - [[KeyRotationConfig]] - code - gateway/security/key_rotation_config.py
 - [[Rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
@@ -40,10 +40,10 @@ members: 37
 - [[Test op reference building.]] - rationale - gateway/tests/test_key_rotation.py
 - [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
 - [[TestKeyRotationConfig]] - code - gateway/tests/test_key_rotation.py
-- [[fixture_20]] - code
+- [[fixture_71]] - code
 - [[key_rotation.py]] - code - gateway/security/key_rotation.py
 - [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
-- [[manager()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[manager()_1]] - code - gateway/tests/test_key_rotation_internals.py
 - [[test_key_rotation_internals.py]] - code - gateway/tests/test_key_rotation_internals.py
 
 ## Live Query (requires Dataview plugin)
@@ -56,12 +56,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_CredentialInfo]]
 - 12 edges to [[_COMMUNITY_test_key_rotation.py]]
-- 9 edges to [[_COMMUNITY_asyncio_4]]
+- 9 edges to [[_COMMUNITY_asyncio_2]]
 - 8 edges to [[_COMMUNITY_KeyRotationManager]]
 - 4 edges to [[_COMMUNITY_management.py]]
 - 1 edge to [[_COMMUNITY_TestStatusHelpers]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
 - 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
 - [[key_rotation.py]] - degree 13, connects to 5 communities

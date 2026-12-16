@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: ".__init__"
+community: "lifespan.py"
 location: "L472"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/__init__
+  - community/lifespanpy
 ---
 
 # Get filter statistics.
 
 ## Connections
-- [[dot-get_stats()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/__init__
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

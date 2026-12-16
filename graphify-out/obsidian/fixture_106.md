@@ -1,21 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_soc_edgepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-allowlist_config()]] - `references` [EXTRACTED]
-- [[dot-allowlist_proxy()]] - `references` [EXTRACTED]
-- [[audit_chain()]] - `references` [EXTRACTED]
-- [[config()_2]] - `references` [EXTRACTED]
-- [[passthrough_proxy()_1]] - `references` [EXTRACTED]
-- [[proxy()_2]] - `references` [EXTRACTED]
+- [[client()_14]] - `references` [EXTRACTED]
+- [[edge()_1]] - `references` [EXTRACTED]
+- [[holder()]] - `references` [EXTRACTED]
+- [[state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2106
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_3]] - document - .agents/agents/i-release-gate.md
-- [[Testing types owned (priority order)_3]] - document - .agents/agents/i-release-gate.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)]] - document - .agents/agents/i-release-gate.md
-- [[i-release-gate]] - document - .agents/agents/i-release-gate.md
+- [[.cursoragentsi-gitops]] - document - .cursor/agents/i-gitops.md
+- [[Skill gitops_3]] - document - .cursor/agents/i-gitops.md
 
 ## Live Query (requires Dataview plugin)
 

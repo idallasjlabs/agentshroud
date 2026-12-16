@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[First Time Setup]] - `contains` [EXTRACTED]
-- [[Quick Reference]] - `references` [EXTRACTED]
+- [[Quick Reference_14]] - `references` [EXTRACTED]
 - [[Startup Sequence_1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

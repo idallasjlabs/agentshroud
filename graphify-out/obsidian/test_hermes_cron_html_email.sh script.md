@@ -12,7 +12,7 @@ tags:
 # test_hermes_cron_html_email.sh script
 
 ## Connections
-- [[check()_12]] - `calls` [EXTRACTED]
+- [[check()_10]] - `calls` [EXTRACTED]
 - [[test_hermes_cron_html_email.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_hermes_cron_html_emailsh

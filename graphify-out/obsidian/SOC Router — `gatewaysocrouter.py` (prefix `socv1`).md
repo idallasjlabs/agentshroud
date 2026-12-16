@@ -12,6 +12,6 @@ tags:
 # SOC Router — `gateway/soc/router.py` (prefix `/soc/v1`)
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mainpy

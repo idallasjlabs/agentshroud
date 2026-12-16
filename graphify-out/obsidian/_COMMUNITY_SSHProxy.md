@@ -1,15 +1,16 @@
 ---
 type: community
-members: 144
+members: 138
 ---
 
 # SSHProxy
 
-**Members:** 144 nodes
+**Members:** 138 nodes
 
 ## Members
 - [[dot-' escaping the allowed root is rejected — never reaches proxy.write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[dot-__init__()_85]] - code - gateway/ssh_proxy/proxy.py
+- [[dot-__init__()_90]] - code - gateway/ssh_proxy/proxy.py
+- [[dot-execute()]] - code - gateway/ssh_proxy/proxy.py
 - [[dot-is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
 - [[dot-test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[dot-test_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
@@ -36,7 +37,6 @@ members: 144
 - [[dot-test_relative_path_resolved_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_root_itself_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[dot-test_ssh_disabled_config()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_unknown_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[dot-test_validate_auto_approve_exact_only()]] - code - gateway/tests/test_ssh_proxy.py
 - [[dot-test_validate_command_allowed()]] - code - gateway/tests/test_ssh_proxy.py
@@ -91,6 +91,7 @@ members: 144
 - [[Decoded content exceeding the ~500KB cap is rejected with 413, and…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Denied write attempts are logged to the ledger for audit (no raw content stored…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Direct unit coverage of validate_write_file()'s own empty-path guard (the…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Gap coverage confirm a real audit-ledger row is created for BOTH a successful…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Gap coverage prove the 'content is DATA, not a shell string' design goal…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[If the remote script exits 0 but its stdout isn't a parseable integer,…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
@@ -100,12 +101,10 @@ members: 144
 - [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
 - [[SSHProxy]] - code - gateway/ssh_proxy/proxy.py
 - [[SSHWriteResult]] - code - gateway/ssh_proxy/proxy.py
-- [[Test SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_proxy.py
 - [[Test newline-based injection attempts (Finding 11)]] - rationale - gateway/tests/test_ssh_proxy.py
 - [[TestExecute]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestInjectionNewline]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestIsAutoApproved]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestSSHDisabled]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestSSHProxyValidateWriteFile]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestSSHProxyWriteFileTransport]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestSSHValidateCwd]] - code - gateway/tests/test_ssh_endpoints.py
@@ -113,7 +112,6 @@ members: 144
 - [[TestSSHWriteFileLedgerAudit]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestValidateCommand]] - code - gateway/tests/test_ssh_proxy.py
-- [[Tests for SSH Proxy module]] - rationale - gateway/tests/test_ssh_proxy.py
 - [[The remote command string must not vary with request content — proving it…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Unit tests for SSHProxy.validate_write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
@@ -124,8 +122,8 @@ members: 144
 - [[Validate a structured sshwrite_file request (host, path, content). Returns…]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Write file content to a remote host via structured (non-shell-string)…]] - rationale - gateway/ssh_proxy/proxy.py
 - [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[asyncio_34]] - code
-- [[asyncio_35]] - code
+- [[asyncio_37]] - code
+- [[asyncio_38]] - code
 - [[communicate()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[communicate()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[communicate()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
@@ -137,16 +135,12 @@ members: 144
 - [[fake_create_subprocess_exec()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[fake_create_subprocess_exec()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[fake_create_subprocess_exec()_5]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[fixture_62]] - code
 - [[kill()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[kill()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[kill()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[kill()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[kill()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[proxy()_1]] - code - gateway/tests/test_ssh_proxy.py
 - [[ssh binary missing  spawn failure surfaces as exit_code=-1 with the OSError…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[ssh_config()]] - code - gateway/tests/test_ssh_proxy.py
-- [[test_ssh_proxy.py]] - code - gateway/tests/test_ssh_proxy.py
 - [[wait()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[wait()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[wait()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
@@ -161,16 +155,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 4 edges to [[_COMMUNITY_SSHResult]]
-- 3 edges to [[_COMMUNITY_AsyncMock]]
+- 33 edges to [[_COMMUNITY_load_config]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 - 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[SSHProxy]] - degree 90, connects to 5 communities
-- [[test_ssh_proxy.py]] - degree 15, connects to 2 communities
+- [[SSHProxy]] - degree 90, connects to 4 communities
 - [[_b64()]] - degree 33, connects to 1 community
 - [[TestSSHProxyValidateWriteFile]] - degree 16, connects to 1 community
+- [[TestValidateCommand]] - degree 14, connects to 1 community
 - [[TestSSHWriteFileEndpoint]] - degree 14, connects to 1 community

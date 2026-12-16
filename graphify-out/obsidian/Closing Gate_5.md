@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-pca.md"
+source_file: "docker/config/hermes/skills/i-pca/SKILL.md"
 type: "document"
-community: "Community 1259"
-location: "L131"
+community: "Community 919"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1259
+  - community/Community_919
 ---
 
 # Closing Gate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pre-Change Analysis (PCA)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1259
+#graphify/document #graphify/EXTRACTED #community/Community_919

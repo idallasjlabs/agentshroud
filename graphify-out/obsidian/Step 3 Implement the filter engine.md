@@ -12,6 +12,6 @@ tags:
 # Step 3: Implement the filter engine
 
 ## Connections
-- [[Remediation_1]] - `contains` [EXTRACTED]
+- [[Remediation_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module

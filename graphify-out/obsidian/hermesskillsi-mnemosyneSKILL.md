@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-mnemosyne/SKILL.md
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_10]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

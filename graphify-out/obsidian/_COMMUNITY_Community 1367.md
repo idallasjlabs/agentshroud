@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1367
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[deploy-crush.sh — global Crush skill deployment]] - concept - .llm_settings/scripts/README.md
-- [[deploy-opencode.sh — global OpenCode agent deployment]] - concept - .llm_settings/scripts/README.md
+- [[.cursoragentshermes]] - document - .cursor/agents/hermes.md
+- [[Hermes — Reference Verifier_2]] - document - .cursor/agents/hermes.md
+- [[Input Requirements_35]] - document - .cursor/agents/hermes.md
+- [[Output Format_50]] - document - .cursor/agents/hermes.md
+- [[Persona_29]] - document - .cursor/agents/hermes.md
+- [[Quality Checklist_35]] - document - .cursor/agents/hermes.md
+- [[Role_100]] - document - .cursor/agents/hermes.md
+- [[System Prompt_29]] - document - .cursor/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

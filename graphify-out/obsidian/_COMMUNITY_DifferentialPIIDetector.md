@@ -8,7 +8,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_205]] - code - gateway/security/differential_pii_detector.py
+- [[dot-__init__()_191]] - code - gateway/security/differential_pii_detector.py
 - [[dot-_init_presidio()_1]] - code - gateway/security/differential_pii_detector.py
 - [[dot-test_clean_content_no_hits()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_email_redacted_in_output()]] - code - gateway/tests/test_differential_pii_detector.py
@@ -44,9 +44,9 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_differential_pii_detector.py]]
 - 4 edges to [[_COMMUNITY_TestAdversarialFormattingCaught]]
 - 3 edges to [[_COMMUNITY_A2AProxy]]
-- 1 edge to [[_COMMUNITY_TestDeterministicPresidioInit]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_TestDeterministicPresidioInit]]
 
 ## Top bridge nodes
 - [[DifferentialPIIDetector]] - degree 48, connects to 9 communities

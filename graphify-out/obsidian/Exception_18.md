@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ServerConfig"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/SessionManager
 ---
 
 # Exception
 
 ## Connections
-- [[ConfigValidationError]] - `inherits` [EXTRACTED]
+- [[SessionError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/SessionManager

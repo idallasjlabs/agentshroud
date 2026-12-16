@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_local_parity.py"
+source_file: "gateway/security/config_integrity.py"
 type: "code"
-community: "_FakeStreamClient"
-location: "L1437"
+community: "ConfigIntegrityMonitor"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeStreamClient
+  - community/ConfigIntegrityMonitor
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeStreamClient]] - `method` [EXTRACTED]
+- [[ConfigIntegrityMonitor]] - `method` [EXTRACTED]
+- [[Path_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeStreamClient
+#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

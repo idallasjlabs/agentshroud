@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L41"
+community: "TokenValidator"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/TokenValidator
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeFacade]] - `method` [EXTRACTED]
+- [[TokenValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

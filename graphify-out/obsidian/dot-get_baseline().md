@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "drift_detector.py"
+community: "ContainerSnapshot"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/ContainerSnapshot
 ---
 
 # .get_baseline()
 
 ## Connections
 - [[dot-check_drift()]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_5]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_11]] - `calls` [EXTRACTED]
 - [[ContainerSnapshot]] - `references` [EXTRACTED]
 - [[DriftDetector]] - `method` [EXTRACTED]
 - [[Retrieve baseline snapshot for a container.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

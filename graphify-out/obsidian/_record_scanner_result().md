@@ -19,6 +19,6 @@ tags:
 - [[run_all_scanners()]] - `calls` [EXTRACTED]
 - [[run_clamav_scan()]] - `calls` [EXTRACTED]
 - [[run_openscap_scan()]] - `calls` [EXTRACTED]
-- [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
+- [[run_trivy_scan()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

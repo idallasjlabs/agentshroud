@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/atlas.md"
+source_file: ".github/agents/i-tdd.agent.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
-location: "L9"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Role
 
 ## Connections
-- [[Atlas — Curriculum Architect_1]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

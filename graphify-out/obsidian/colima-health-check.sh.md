@@ -12,13 +12,18 @@ tags:
 # colima-health-check.sh
 
 ## Connections
-- [[PATH_11]] - `defines` [EXTRACTED]
+- [[PATH_2]] - `defines` [EXTRACTED]
+- [[_bounded()]] - `defines` [EXTRACTED]
 - [[_colima_vm_flags()]] - `defines` [EXTRACTED]
 - [[_dead_dns_servers()]] - `defines` [EXTRACTED]
+- [[_lock_owner()]] - `defines` [EXTRACTED]
+- [[_timed_out()]] - `defines` [EXTRACTED]
 - [[_upgrade_in_progress()]] - `defines` [EXTRACTED]
 - [[_wait_healthy()]] - `defines` [EXTRACTED]
+- [[colima()]] - `defines` [EXTRACTED]
 - [[colima-health-check.sh script]] - `contains` [EXTRACTED]
-- [[log()_3]] - `defines` [EXTRACTED]
+- [[docker()]] - `defines` [EXTRACTED]
+- [[log()]] - `defines` [EXTRACTED]
 - [[notify()_3]] - `defines` [EXTRACTED]
 - [[read_state()]] - `defines` [EXTRACTED]
 - [[resolve_docker_host()]] - `defines` [EXTRACTED]

@@ -1,30 +1,41 @@
 ---
 type: community
-members: 17
+members: 28
 ---
 
 # Community 363
 
-**Members:** 17 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[.test_clean_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_critical_on_critical_findings()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_not_run_when_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_prefix_filter()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_most_recent_file()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_none_for_empty_directory()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_none_for_missing_directory()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_none_on_invalid_json()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_returns_none_when_all_files_empty()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_skips_empty_files_returns_next_valid()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_warning_on_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[Load the most recent JSON report file from a directory.      Args         direc]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest OpenSCAP compliance summary from saved reports.]] - rationale - gateway/security/scanner_integration.py
-- [[TestGetOpenscapSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[TestLoadLatestJson]] - code - gateway/tests/test_scanner_integration.py
-- [[_load_latest_json()]] - code - gateway/security/scanner_integration.py
-- [[get_openscap_summary()]] - code - gateway/security/scanner_integration.py
+- [[.test_multipart_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_outbound_pipeline_called()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_overlength_caption_blocked_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_pipeline_block_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_sanitized_caption_applied_binary_intact()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_sanitizer_fallback_redacts_pii()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_text_field_scanned_when_no_caption()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_multipart_without_text_part_passes_through()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[A multipart 'text' field (sendMessage via multipart) is scanned too.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Build a multipartform-data body with text fields and an optional binary part.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[If the pipeline crashes on a multipart body, non-owner captions are blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Multipart bodies with no captiontext part are forwarded unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Multipart captions must get the full pipeline scan, not just the XML filter.…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Over-length multipart captions to non-owners are blocked like JSONform.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner multipart messages still pass through on pipeline crash (parity).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Pipeline-blocked captions to non-owners are replaced with a safe notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Redacted caption replaces the original; binary part stays byte-identical.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestMultipartOutboundPipeline]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Without a pipeline, the sanitizer fallback still redacts caption PII.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_make_multipart_body()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound must run on multipart caption text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_4]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_5]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_6]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_7]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_8]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +45,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 311]]
-- 1 edge to [[_COMMUNITY_Community 842]]
+- 9 edges to [[_COMMUNITY_Community 52]]
+- 9 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 625]]
 
 ## Top bridge nodes
-- [[_load_latest_json()]] - degree 15, connects to 4 communities
-- [[get_openscap_summary()]] - degree 11, connects to 2 communities
-- [[TestLoadLatestJson]] - degree 8, connects to 1 community
-- [[TestGetOpenscapSummary]] - degree 5, connects to 1 community
-- [[.test_not_run_when_no_report()_1]] - degree 3, connects to 1 community
+- [[.test_multipart_pipeline_block_non_owner()]] - degree 7, connects to 3 communities
+- [[TestMultipartOutboundPipeline]] - degree 12, connects to 2 communities
+- [[_make_multipart_body()]] - degree 12, connects to 2 communities
+- [[.test_multipart_fails_closed_for_non_owner()]] - degree 6, connects to 2 communities
+- [[.test_multipart_outbound_pipeline_called()]] - degree 6, connects to 2 communities

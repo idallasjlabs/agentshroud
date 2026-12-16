@@ -1,70 +1,68 @@
 ---
 type: community
-members: 57
+members: 55
 ---
 
 # Community 96
 
-**Members:** 57 nodes
+**Members:** 55 nodes
 
 ## Members
-- [[.__init__()_91]] - code - gateway/security/encrypted_store.py
-- [[._derive_key()]] - code - gateway/security/encrypted_store.py
-- [[._resolve_secret()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_b64()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_json()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_str()]] - code - gateway/security/encrypted_store.py
-- [[.encrypt()]] - code - gateway/security/encrypted_store.py
-- [[.encrypt_b64()]] - code - gateway/security/encrypted_store.py
-- [[.get_blob_key_id()]] - code - gateway/security/encrypted_store.py
-- [[.rotate()]] - code - gateway/security/encrypted_store.py
-- [[.setup_method()_26]] - code - gateway/tests/test_security_hardening.py
-- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypted_store_constant_time()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_encrypted_store_error_no_key_leak()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_secure_zero_bytearray()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_secure_zero_empty()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wrong_key_fails()_1]] - code - gateway/tests/test_security_hardening.py
-- [[A single match found by the outbound filter.]] - rationale - gateway/security/outbound_filter.py
-- [[AES-256-GCM encrypted storage with key derivation and rotation support.]] - rationale - gateway/security/encrypted_store.py
-- [[Best-effort zeroing of key material using ctypes.memset.      Works on bytearray]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt a base64-encoded blob.]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt an AES-256-GCM encrypted blob.          Args             blob The encr]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt and return as UTF-8 string.]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt and return as parsed JSON dict.]] - rationale - gateway/security/encrypted_store.py
-- [[Decryption errors shouldn't expose the encryption key.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Derive a 256-bit key from master secret using PBKDF2-HMAC-SHA256.]] - rationale - gateway/security/encrypted_store.py
-- [[Encrypt and return as base64-encoded string.]] - rationale - gateway/security/encrypted_store.py
-- [[Encrypt data using AES-256-GCM.          Args             data String, bytes,]] - rationale - gateway/security/encrypted_store.py
-- [[Encrypted Store Module Badge Icon]] - image - branding/icons/modules/encrypted-store-256x256.png
-- [[EncryptedStore]] - code - gateway/security/encrypted_store.py
-- [[Encryptiondecryption time should not leak plaintext length.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Extract the key_id from an encrypted blob without decrypting.]] - rationale - gateway/security/encrypted_store.py
-- [[FR4 Data Confidentiality]] - concept - docs/compliance/iec-62443-matrix.md
-- [[FilterMatch]] - code - gateway/security/outbound_filter.py
-- [[Initialize the encrypted store.          Args             master_secret The ma]] - rationale - gateway/security/encrypted_store.py
-- [[Re-encrypt blobs with a new master secret.          Args             blobs Lis]] - rationale - gateway/security/encrypted_store.py
-- [[Resolve master secret from args, file, or environment.]] - rationale - gateway/security/encrypted_store.py
-- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
-- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
-- [[_secure_zero()]] - code - gateway/security/encrypted_store.py
-- [[encrypted_store.py]] - code - gateway/security/encrypted_store.py
-- [[outbound_filter.py]] - code - gateway/security/outbound_filter.py
+- [[.test_api_key_scrubbed()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_approved_write_executes_once()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_auth_denial_is_audited_and_counted()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_bad_ticket_does_not_execute()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_benign_read_call_dispatches()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_canary_blocks_and_suspends()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_concurrency_cap()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_daily_call_budget()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_daily_delegation_budget()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_disabled_vendor_gets_nothing()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_disabled_vendor_listing_is_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_encoded_injection_blocked()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_escalation_ladder()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_extra_argument_rejected()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_garbage_token()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_injection_in_arguments_blocked()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_killed_vendor_listing_is_denied_and_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_lists_only_profile_tools()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_local_agent_tools_hidden_without_local_agent()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_monitor_mode_logs_but_allows_injection()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_oversized_response_denied()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_per_client_rate_limit()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_per_vendor_rate_limit_spans_clients()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_pii_blocks_in_block_mode()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_pii_redacted_in_redact_mode()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_principal_is_never_the_owner()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_rate_window_slides()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_recent_call_carries_vendor_and_timestamp()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_record_has_fr9_fields()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_successful_listing_writes_no_audit_row()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_tool_not_in_vendor_profile()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unknown_tool_denied_and_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unverifiable_token_listing_is_audited_without_identity()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_vendor_kill_denial_names_the_vendor()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_vendor_kill_switch()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_write_without_approval_never_executes()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_writes_disabled_at_escalated()]] - code - gateway/tests/test_edge_pipeline.py
+- [[Edge calls must not inherit the pipeline's owner exemption.]] - rationale - gateway/tests/test_edge_pipeline.py
+- [[TestAuditRecord]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestCommandCenterStats]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestMonitorMode]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT1ToolAbuse]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT2Exfiltration]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT3Writes]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT4AuthN]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT9Abuse]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestToolListing]] - code - gateway/tests/test_edge_pipeline.py
+- [[_pct()]] - code - gateway/tests/test_edge_benchmark.py
+- [[_profile()]] - code - gateway/tests/test_edge_pipeline.py
+- [[_text()]] - code - gateway/tests/test_edge_pipeline.py
+- [[_token()]] - code - gateway/tests/test_edge_pipeline.py
+- [[slow()]] - code - gateway/tests/test_edge_pipeline.py
+- [[test_edge_benchmark.py]] - code - gateway/tests/test_edge_benchmark.py
+- [[test_edge_read_call_latency()]] - code - gateway/tests/test_edge_benchmark.py
+- [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - rationale - gateway/tests/test_edge_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,34 +72,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 684]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 941]]
-- 1 edge to [[_COMMUNITY_Community 577]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 1105]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 626]]
-- 1 edge to [[_COMMUNITY_Community 393]]
-- 1 edge to [[_COMMUNITY_Community 466]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 459]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[EncryptedStore]] - degree 65, connects to 10 communities
-- [[TestEncryptedStore]] - degree 35, connects to 7 communities
-- [[outbound_filter.py]] - degree 8, connects to 6 communities
-- [[FR4 Data Confidentiality]] - degree 8, connects to 5 communities
-- [[encrypted_store.py]] - degree 6, connects to 2 communities
+- [[_profile()]] - degree 15, connects to 2 communities
+- [[TestT9Abuse]] - degree 9, connects to 2 communities
+- [[TestT2Exfiltration]] - degree 7, connects to 2 communities
+- [[_token()]] - degree 37, connects to 1 community
+- [[_text()]] - degree 16, connects to 1 community

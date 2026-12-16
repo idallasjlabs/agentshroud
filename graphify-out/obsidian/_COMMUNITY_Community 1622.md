@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1622
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS Step Functions]] - concept - docker/config/openclaw/skills/i-qa/SKILL.md
+- [[CodexBar CLI quick ref (usage + cost)]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Commands_1]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Cost JSON fields]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Install]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[Notes_3]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
+- [[codexbar-cli]] - document - skills/openclaw/model-usage/references/codexbar-cli.md
 
 ## Live Query (requires Dataview plugin)
 

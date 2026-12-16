@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "Community 32"
+community: "Community 3"
 location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_3
 ---
 
 # TestAuthorizeAndConsent
@@ -18,9 +18,7 @@ tags:
 - [[.test_foreign_resource_rejected()]] - `method` [EXTRACTED]
 - [[.test_full_flow_issues_working_tokens()]] - `method` [EXTRACTED]
 - [[.test_wrong_enrollment_code_and_attempt_limit()]] - `method` [EXTRACTED]
-- [[EdgeOAuthService]] - `uses` [INFERRED]
 - [[OAuthFailure]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
 - [[test_edge_oauth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_3

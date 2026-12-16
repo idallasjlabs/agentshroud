@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "MCPPermissionManager"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPPermissionManager
 ---
 
 # PrivateRedactionEvent
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-record_private_data_redaction()]] - `calls` [EXTRACTED]
 - [[Audit signal when admin-private data is redacted from tool results.]] - `rationale_for` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `contains` [EXTRACTED]
+- [[mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

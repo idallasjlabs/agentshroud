@@ -1,18 +1,18 @@
 ---
-source_file: "skills/openclaw/nano-banana-pro/scripts/generate_image.py"
+source_file: "docker/bots/hermes/docker_proxy_relay.py"
 type: "code"
-community: "generate_image.py"
-location: "L32"
+community: "_handle"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_imagepy
+  - community/_handle
 ---
 
 # main()
 
 ## Connections
-- [[generate_image.py]] - `contains` [EXTRACTED]
-- [[get_api_key()]] - `calls` [EXTRACTED]
+- [[_handle()_1]] - `indirect_call` [INFERRED]
+- [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_imagepy
+#graphify/code #graphify/EXTRACTED #community/_handle

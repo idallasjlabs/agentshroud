@@ -12,6 +12,6 @@ tags:
 # Open a one-time enrollment window for a vendor and return its code once. The…
 
 ## Connections
-- [[edge_enroll()]] - `rationale_for` [EXTRACTED]
+- [[edge_enroll()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/soc/routerpy

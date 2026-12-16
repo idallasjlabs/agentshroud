@@ -12,6 +12,6 @@ tags:
 # Step 2: Install Dependencies
 
 ## Connections
-- [[✅ Setup Checklist_1]] - `contains` [EXTRACTED]
+- [[✅ Setup Checklist]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide

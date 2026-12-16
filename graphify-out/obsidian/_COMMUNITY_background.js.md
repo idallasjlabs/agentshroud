@@ -15,7 +15,7 @@ members: 20
 - [[getActiveTab()]] - code - browser-extension/background.js
 - [[icon48.png — solid blue (2b6cff) placeholder icon, no logotext]] - image - browser-extension/icons/icon48.png
 - [[loadConfig()]] - code - browser-extension/background.js
-- [[notify()_1]] - code - browser-extension/background.js
+- [[notify()_2]] - code - browser-extension/background.js
 - [[options.js]] - code - browser-extension/options.js
 - [[popup.html (toolbar popup UI)]] - code - browser-extension/popup.html
 - [[popup.js]] - code - browser-extension/popup.js
@@ -23,7 +23,7 @@ members: 20
 - [[restore()]] - code - browser-extension/options.js
 - [[save()_1]] - code - browser-extension/options.js
 - [[savedEl]] - code - browser-extension/options.js
-- [[send()_3]] - code - browser-extension/popup.js
+- [[send()_5]] - code - browser-extension/popup.js
 - [[setStatus()]] - code - browser-extension/popup.js
 - [[statusEl]] - code - browser-extension/popup.js
 - [[tokenEl]] - code - browser-extension/options.js

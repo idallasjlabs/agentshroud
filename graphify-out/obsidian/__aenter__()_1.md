@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L137"
+community: "._run_proxy"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/_run_proxy
 ---
 
 # __aenter__()
 
 ## Connections
-- [[dot-test_get_wss_url_raises_on_api_error()]] - `contains` [EXTRACTED]
+- [[dot-_run_proxy()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

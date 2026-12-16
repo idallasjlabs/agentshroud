@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_hermes_model_resolver.py"
+community: "TestClassicOverride"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_model_resolverpy
+  - community/TestClassicOverride
 ---
 
 # parametrize
 
 ## Connections
-- [[test_provider_for_model()]] - `references` [EXTRACTED]
-- [[test_strip_provider_prefix()]] - `references` [EXTRACTED]
+- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
+- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
+- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy
+#graphify/code #graphify/EXTRACTED #community/TestClassicOverride

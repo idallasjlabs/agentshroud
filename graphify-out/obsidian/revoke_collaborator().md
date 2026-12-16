@@ -16,7 +16,7 @@ tags:
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[delete]] - `references` [EXTRACTED]
+- [[delete_1]] - `references` [EXTRACTED]
 - [[revoke_approved_collaborator()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 

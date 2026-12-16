@@ -15,10 +15,10 @@ members: 12
 - [[Adding to your project]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
 - [[Emotions]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
 - [[LVGL KAWAII FACE]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[License_1]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[Requirements]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
+- [[License_4]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
+- [[Requirements_1]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
 - [[Thread safety]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[Usage_12]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
+- [[Usage_4]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
 - [[lvgl_kawaii_faceREADME]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
 
 ## Live Query (requires Dataview plugin)

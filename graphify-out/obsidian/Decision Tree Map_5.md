@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-mm.md"
+source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 685"
-location: "L235"
+community: "Community 405"
+location: "L239"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_685
+  - community/Community_405
 ---
 
 # Decision Tree Map
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_685
+#graphify/document #graphify/EXTRACTED #community/Community_405

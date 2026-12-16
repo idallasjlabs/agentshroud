@@ -13,7 +13,7 @@
 # is passed explicitly (confirmed live: ws_connect raised
 # ClientConnectorDNSError / "Temporary failure in name resolution" with
 # trust_env=True and HTTPS_PROXY set, and only reached the gateway proxy once
-# proxy= was passed directly). tools/tts_tool_providers.py's _generate_edge_tts
+# proxy= was passed directly). speech/synthesis/providers.py's _generate_edge_tts
 # never threads a proxy through to Communicate(), so every "Test speaking" /
 # Edge TTS call failed outright on this network.
 #
@@ -41,7 +41,7 @@
 import os
 import sys
 
-p = "/opt/hermes/tools/tts_tool_providers.py"
+p = "/opt/hermes/speech/synthesis/providers.py"
 src = open(p, encoding="utf-8").read()
 
 anchor = (
@@ -52,7 +52,7 @@ anchor = (
 )
 if anchor not in src:
     sys.exit(
-        "PATCH ANCHOR NOT FOUND in tools/tts_tool_providers.py -- upstream "
+        "PATCH ANCHOR NOT FOUND in speech/synthesis/providers.py -- upstream "
         "_generate_edge_tts shape drifted; re-verify "
         "docker/bots/hermes/patch_edge_tts_proxy.py."
     )

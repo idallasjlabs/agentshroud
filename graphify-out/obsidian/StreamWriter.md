@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[_handle()]] - `references` [EXTRACTED]
-- [[_pump()]] - `references` [EXTRACTED]
+- [[_pipe()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

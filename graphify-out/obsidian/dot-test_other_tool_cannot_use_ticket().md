@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_ctx"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_ctx
 ---
 
 # .test_other_tool_cannot_use_ticket()
@@ -15,4 +15,4 @@ tags:
 - [[TestTicketBinding]] - `method` [EXTRACTED]
 - [[_ctx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_ctx

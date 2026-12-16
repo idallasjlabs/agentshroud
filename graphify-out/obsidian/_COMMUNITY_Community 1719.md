@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1719
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Self-Written Whisper Domain-Hint Prompt]] - concept - docker/config/openclaw/skills/graphify/references/transcribe.md
+- [[op-auth-common.sh]] - code - docker/scripts/op-auth-common.sh
+- [[op-auth-common.sh script]] - code - docker/scripts/op-auth-common.sh
+- [[op-wrapper.sh]] - code - docker/scripts/op-wrapper.sh
+- [[op-wrapper.sh script]] - code - docker/scripts/op-wrapper.sh
+- [[op_authenticate()]] - code - docker/scripts/op-auth-common.sh
 
 ## Live Query (requires Dataview plugin)
 

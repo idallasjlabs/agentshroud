@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "._run_proxy"
-location: "L474"
+community: ".test_get_wss_url_returns_url_on_success"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_proxy
+  - community/test_get_wss_url_returns_url_on_success
 ---
 
 # __aenter__()
 
 ## Connections
-- [[dot-_run_proxy()]] - `contains` [EXTRACTED]
+- [[dot-test_get_wss_url_returns_url_on_success()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_proxy
+#graphify/code #graphify/EXTRACTED #community/test_get_wss_url_returns_url_on_success

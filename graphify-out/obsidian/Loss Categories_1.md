@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/sec-defense/SKILL.md"
+source_file: "docs/planning/redteam/v0.7.0-remediation-plan.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
-location: "L14"
+community: "AgentShroud v0.7.0 — Red Team Remediation Plan"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/AgentShroud_v070__Red_Team_Remediation_Plan
 ---
 
 # Loss Categories
 
 ## Connections
-- [[Methodology_1]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.7.0 — Red Team Remediation Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070__Red_Team_Remediation_Plan

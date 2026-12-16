@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PodmanEngine"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PodmanEngine
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[dot-inspect()_2]] - `references` [EXTRACTED]
+- [[build_edge_service()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PodmanEngine
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

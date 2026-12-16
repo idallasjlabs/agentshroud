@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ReportStore]] - `calls` [EXTRACTED]
 - [[TestReviewHardening]] - `method` [EXTRACTED]
-- [[_san()_2]] - `contains` [EXTRACTED]
-- [[_san()]] - `indirect_call` [INFERRED]
+- [[_san()]] - `contains` [EXTRACTED]
+- [[_san()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestReviewHardening

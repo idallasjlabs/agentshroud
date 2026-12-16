@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Community 1351
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[API Call Structure]] - document - .agents/agents/apollo.md
-- [[Apollo — Audio Systems Producer]] - document - .agents/agents/apollo.md
-- [[Audio Quality Settings]] - document - .agents/agents/apollo.md
-- [[Error Handling]] - document - .agents/agents/apollo.md
-- [[Input Requirements]] - document - .agents/agents/apollo.md
-- [[Output]] - document - .agents/agents/apollo.md
-- [[Primary API Text-to-Dialogue]] - document - .agents/agents/apollo.md
-- [[Quality Checklist]] - document - .agents/agents/apollo.md
-- [[Quick Mode Create Podcast API]] - document - .agents/agents/apollo.md
-- [[Role_3]] - document - .agents/agents/apollo.md
-- [[Script Parsing]] - document - .agents/agents/apollo.md
-- [[Technical Specification]] - document - .agents/agents/apollo.md
-- [[Voice Configuration]] - document - .agents/agents/apollo.md
-- [[apollo]] - document - .agents/agents/apollo.md
+- [[R - Repudiation]] - document - docs/security/threat-model.md
+- [[S - Spoofing Identity]] - document - docs/security/threat-model.md
+- [[STRIDE Threat Analysis]] - document - docs/security/threat-model.md
+- [[T - Tampering with Data]] - document - docs/security/threat-model.md
+- [[Threat API Key Impersonation]] - document - docs/security/threat-model.md
+- [[Threat Agent Identity Spoofing]] - document - docs/security/threat-model.md
+- [[Threat Audit Log Tampering]] - document - docs/security/threat-model.md
+- [[Threat Configuration Drift]] - document - docs/security/threat-model.md
+- [[Threat Non-Repudiation Bypass]] - document - docs/security/threat-model.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +24,12 @@ members: 14
 TABLE source_file, type FROM #community/Community_1351
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1783]]
+- 1 edge to [[_COMMUNITY_Community 1938]]
+- 1 edge to [[_COMMUNITY_Community 1264]]
+- 1 edge to [[_COMMUNITY_Community 1222]]
+
+## Top bridge nodes
+- [[STRIDE Threat Analysis]] - degree 7, connects to 4 communities

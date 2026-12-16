@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[entries_1]] - `contains` [EXTRACTED]
 - [[generated_at_1]] - `contains` [EXTRACTED]
-- [[version_6]] - `contains` [EXTRACTED]
+- [[version_5]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/openclaw/manifestjson

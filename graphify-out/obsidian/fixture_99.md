@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "OutputSchemaEnforcer"
+community: "ProgressiveTrustConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/ProgressiveTrustConfig
 ---
 
 # fixture
 
 ## Connections
-- [[enforcer()_2]] - `references` [EXTRACTED]
+- [[trust_manager()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

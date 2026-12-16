@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Mock httpx.Response usable as the yield value of a mocked AsyncClient.stream()…]] - `rationale_for` [EXTRACTED]
-- [[_aiter_lines()_3]] - `indirect_call` [INFERRED]
-- [[mock_stream()_25]] - `calls` [EXTRACTED]
-- [[mock_stream()_26]] - `calls` [EXTRACTED]
-- [[mock_stream()_28]] - `calls` [EXTRACTED]
+- [[_aiter_lines()_2]] - `indirect_call` [INFERRED]
+- [[mock_stream()_18]] - `calls` [EXTRACTED]
+- [[mock_stream()_19]] - `calls` [EXTRACTED]
+- [[mock_stream()_21]] - `calls` [EXTRACTED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

@@ -12,6 +12,6 @@ tags:
 # KeyVault.check_value_match(text)
 
 ## Connections
-- [[Function Details_49]] - `contains` [EXTRACTED]
+- [[Function Details_14]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

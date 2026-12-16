@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1438
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SKILL_37]] - document - .agents/skills/i-observability/SKILL.md
-- [[Skill observability_1]] - document - .agents/skills/i-observability/SKILL.md
+- [[_assert_blocked()]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[_connect_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[_container_ips()]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[_http_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[_tcp_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[check()_2]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[test-edge-isolation.sh]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[test-edge-isolation.sh script]] - code - scripts/smoke.d/test-edge-isolation.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -15,6 +15,6 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Test basic status endpoint functionality.]] - `rationale_for` [EXTRACTED]
 - [[TestStatusEndpoint]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/app

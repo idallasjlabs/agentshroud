@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1347
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[devices.sh]] - code - docker/scripts/devices.sh
-- [[devices.sh script]] - code - docker/scripts/devices.sh
-- [[telegram.sh]] - code - docker/scripts/telegram.sh
-- [[telegram.sh script]] - code - docker/scripts/telegram.sh
+- [[1. Phone Number (Separate from Main)]] - document - docs/reference/PREREQUISITES.md
+- [[1Password (Optional — Teams  Shared Credentials)]] - document - docs/reference/PREREQUISITES.md
+- [[2. Gmail Account (Dedicated for Bot)]] - document - docs/reference/PREREQUISITES.md
+- [[3. Telegram Account (Bot Communication)]] - document - docs/reference/PREREQUISITES.md
+- [[4. Secrets Backend (Credential Management)]] - document - docs/reference/PREREQUISITES.md
+- [[5. OpenAI Account (LLM API)]] - document - docs/reference/PREREQUISITES.md
+- [[6. Anthropic Account (Claude API)]] - document - docs/reference/PREREQUISITES.md
+- [[macOS Keychain (Default)]] - document - docs/reference/PREREQUISITES.md
+- [[📱 Required Accounts & Services]] - document - docs/reference/PREREQUISITES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +24,9 @@ members: 4
 TABLE source_file, type FROM #community/Community_1347
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 442]]
+
+## Top bridge nodes
+- [[📱 Required Accounts & Services]] - degree 7, connects to 1 community

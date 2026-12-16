@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1749
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Unicode Bypass]] - concept - docs/project/glossary.md
+- [[.test_invalid_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_missing_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_no_files()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestGetSbom_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,12 @@ members: 1
 TABLE source_file, type FROM #community/Community_1749
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 220]]
+
+## Top bridge nodes
+- [[TestGetSbom_1]] - degree 5, connects to 1 community
+- [[.test_invalid_json()]] - degree 2, connects to 1 community
+- [[.test_valid()]] - degree 2, connects to 1 community

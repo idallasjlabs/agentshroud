@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/proxy/pipeline.py"
+source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "AuditChain"
-location: "L1689"
+community: "PathIsolationManager"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/PathIsolationManager
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_67]] - `references` [EXTRACTED]
-- [[SecurityPipeline]] - `method` [EXTRACTED]
+- [[Get statistics about path isolation manager.]] - `rationale_for` [EXTRACTED]
+- [[PathIsolationManager]] - `method` [EXTRACTED]
+- [[any_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

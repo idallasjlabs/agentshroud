@@ -2,23 +2,16 @@
 source_file: "docs/vault/02 - Modules/Runtime/apple_engine.py.md"
 type: "document"
 community: "apple_engine.py"
-location: "L10"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
   - community/apple_enginepy
 ---
 
-# apple_engine.py
+# apple_engine.py.md
 
 ## Connections
-- [[Apple Containers vs DockerPodman]] - `contains` [EXTRACTED]
-- [[Configuration  Environment Variables_3]] - `contains` [EXTRACTED]
-- [[Function Details_9]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_11]] - `contains` [EXTRACTED]
-- [[Purpose_12]] - `contains` [EXTRACTED]
-- [[Related_11]] - `contains` [EXTRACTED]
-- [[Responsibilities_11]] - `contains` [EXTRACTED]
-- [[apple_engine.py]] - `contains` [EXTRACTED]
+- [[apple_engine.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/apple_enginepy

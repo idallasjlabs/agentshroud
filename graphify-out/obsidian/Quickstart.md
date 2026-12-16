@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Quickstart"
+community: "README.md"
 location: "L285"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quickstart
+  - community/READMEmd
 ---
 
 # Quickstart
@@ -17,9 +17,8 @@ tags:
 - [[3. Start the stack]] - `contains` [EXTRACTED]
 - [[4. Verify]] - `contains` [EXTRACTED]
 - [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - `contains` [EXTRACTED]
-- [[AgentShroud™ README]] - `contains` [EXTRACTED]
-- [[Prerequisites_3]] - `contains` [EXTRACTED]
+- [[Prerequisites_2]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 - [[`asb` reference]] - `contains` [EXTRACTED]
-- [[asb Wrapper Script]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Quickstart
+#graphify/document #graphify/EXTRACTED #community/READMEmd

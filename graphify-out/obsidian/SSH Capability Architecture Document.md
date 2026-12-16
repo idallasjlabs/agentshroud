@@ -12,8 +12,8 @@ tags:
 
 ## Connections
 - [[Architecture_11]] - `contains` [EXTRACTED]
-- [[Components_1]] - `contains` [EXTRACTED]
-- [[Overview_27]] - `contains` [EXTRACTED]
+- [[Components_2]] - `contains` [EXTRACTED]
+- [[Overview_47]] - `contains` [EXTRACTED]
 - [[Request Flow]] - `contains` [EXTRACTED]
 - [[SSH Capability — Architecture Document]] - `contains` [EXTRACTED]
 - [[SSHProxy Controlled Remote Command Execution via Gateway API]] - `references` [EXTRACTED]

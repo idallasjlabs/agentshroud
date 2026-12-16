@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "ApprovalRequest"
 location: "L361"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/ApprovalRequest
 ---
 
 # Remove a WebSocket connection from connected set Args: websocket: WebSocket…
 
 ## Connections
-- [[dot-disconnect()]] - `rationale_for` [EXTRACTED]
+- [[dot-disconnect()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

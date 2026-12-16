@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-ti/SKILL.md"
+source_file: ".agents/agents/i-ti.md"
 type: "document"
 community: "Skill: Technical Illustrator (TI)"
-location: "L65"
+location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED

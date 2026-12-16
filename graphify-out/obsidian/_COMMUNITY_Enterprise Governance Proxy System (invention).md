@@ -24,8 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Owner vs Bot Telegram Identity Separation]]
 - 1 edge to [[_COMMUNITY_34 Security Modules Pipeline (P0-P3)]]
+- 1 edge to [[_COMMUNITY_Owner vs Bot Telegram Identity Separation]]
 
 ## Top bridge nodes
 - [[Enterprise Governance Proxy System (invention)]] - degree 8, connects to 2 communities

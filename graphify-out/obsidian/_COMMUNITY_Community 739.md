@@ -1,53 +1,30 @@
 ---
 type: community
-members: 40
+members: 17
 ---
 
 # Community 739
 
-**Members:** 40 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[4. Environment Variables]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[All Environment Variables_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[All Environment Variables (reference)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[All Environment Variables]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Bot Container (`agentshroud-bot`)_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Build Process]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Build Stages]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Config Defaults (Baked In)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Derived (set at runtime by `config.py`)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Directory Structure_1]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Dockerfile — Bot (OpenClaw)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Dockerfile — Gateway]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Dockerfile.bot]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Dockerfile.gateway vault note]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Dockerfile.gateway]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Environment Variable Index]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Environment Variables Set]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Gateway Container (`agentshroud-gateway`)_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Image Labels (OCI)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Image Labels (OCI)_1]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Loaded at Startup via 1Password op-proxy]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[OpenSCAP dependency note]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Optional  Runtime]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Pre-installed Tools]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Pre-installed Tools_1]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Related Notes_16]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Related Notes_17]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Related Notes_18]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Required]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Required Secrets (as Docker secret files)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Runtime Command]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Scripts Copied to `usrlocalbin`]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Security Hardening_2]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Security Notes_7]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Security Patches Applied at Build Time]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
-- [[Set in `docker-compose.yml`]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Stage 1 Builder (`python3.13-slim AS builder`)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Stage 2 Runtime (`python3.13-slim`)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Summary_45]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[TODO (from source)]] - document - docs/vault/03 - Configuration/Dockerfile.bot.md
+- [[Dated Competitive Report Artifact (competitive-report-YYYY-MM-DD.md)]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[Gateway op-proxy Credential Broker]] - concept - docker/config/hermes/cron/prompts/jira-weekly-review.txt
+- [[Keep Atlassian Account Non-Idle]] - rationale - docker/config/hermes/cron/prompts/jira-weekly-review.txt
+- [[Mandatory --html Flag Rule]] - rationale - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
+- [[Mandatory Daily Delivery (never SILENT)]] - rationale - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[No .py Writes to tmp (workspace-only renderer scripts)]] - rationale - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
+- [[No execute_code  python3 -c  pip install in Cron Mode]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Prompt Hermes Competitive Intelligence Email (AMPM)]] - document - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
+- [[Prompt Hermes Competitive Landscape Update (AMPM)]] - document - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[Prompt jira-weekly-review]] - document - docker/config/hermes/cron/prompts/jira-weekly-review.txt
+- [[SCRUM-81 Weekly Review Ticket]] - concept - docker/config/hermes/cron/prompts/jira-weekly-review.txt
+- [[Silence-Over-Hallucination Principle]] - rationale - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[Zero-Hallucination Primary-Source Rule (30-day recency)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[agentshroud-email-send.sh Gateway Email Sender]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
+- [[competitive-analysis.md 4-Section Research Spec]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[jira_weekly_review.py Pre-Committed Posting Script]] - concept - docker/config/hermes/cron/prompts/jira-weekly-review.txt
+- [[render_md_email.py Markdown-to-Inline-CSS Email Renderer]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,10 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 725]]
-- 1 edge to [[_COMMUNITY_Community 547]]
-- 1 edge to [[_COMMUNITY_Community 798]]
+- 4 edges to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[Dockerfile — Gateway]] - degree 12, connects to 2 communities
-- [[4. Environment Variables]] - degree 8, connects to 2 communities
+- [[Prompt Hermes Competitive Landscape Update (AMPM)]] - degree 4, connects to 1 community
+- [[Prompt jira-weekly-review]] - degree 4, connects to 1 community
+- [[Mandatory Daily Delivery (never SILENT)]] - degree 2, connects to 1 community
+- [[Zero-Hallucination Primary-Source Rule (30-day recency)]] - degree 2, connects to 1 community

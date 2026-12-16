@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-socrates/SKILL.md"
+source_file: ".opencode/agents/socrates.md"
 type: "document"
-community: "Community 529"
-location: "L22"
+community: "Community 725"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_529
+  - community/Community_725
 ---
 
 # HOST
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Speaker Definitions_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_529
+#graphify/document #graphify/EXTRACTED #community/Community_725

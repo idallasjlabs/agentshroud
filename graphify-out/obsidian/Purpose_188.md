@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/openclaw.md"
+source_file: "docker/config/hermes/skills/i-tw/README.md"
 type: "document"
-community: "Community 1569"
-location: "L15"
+community: "Community 83"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1569
+  - community/Community_83
 ---
 
 # Purpose
 
 ## Connections
-- [[OpenClaw]] - `contains` [EXTRACTED]
+- [[Technical Writer (TW)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1569
+#graphify/document #graphify/EXTRACTED #community/Community_83

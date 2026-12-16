@@ -12,6 +12,6 @@ tags:
 # Implementation Approach
 
 ## Connections
-- [[Decision_8]] - `contains` [EXTRACTED]
+- [[Decision_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-002_Default-Allow_Security_Philosophy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Minimal health check endpoint — no authentication required. Returns only basic…]] - `rationale_for` [EXTRACTED]
-- [[get_2]] - `references` [EXTRACTED]
+- [[get_1]] - `references` [EXTRACTED]
 - [[health.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fastapimd

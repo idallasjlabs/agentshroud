@@ -2,10 +2,10 @@
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
 community: "pick_latest_stable"
-location: "L125"
+location: "L127"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/pick_latest_stable
 ---
 
@@ -21,9 +21,12 @@ tags:
 - [[dot-test_real_openclaw_tail_picks_2026_9_4()]] - `calls` [INFERRED]
 - [[dot-test_unparseable_entries_are_skipped_not_crashed_on()]] - `calls` [INFERRED]
 - [[Newest stable release from an npm version list, or None.]] - `rationale_for` [EXTRACTED]
+- [[_arg_rows()]] - `calls` [EXTRACTED]
+- [[_report_rows()]] - `calls` [EXTRACTED]
 - [[_sortable()]] - `calls` [EXTRACTED]
+- [[_wazuh_row()]] - `calls` [EXTRACTED]
 - [[discover()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[is_stable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/pick_latest_stable
+#graphify/code #graphify/EXTRACTED #community/pick_latest_stable

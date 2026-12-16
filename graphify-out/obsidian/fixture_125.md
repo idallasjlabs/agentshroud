@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestKillSwitchScript"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKillSwitchScript
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[dot-script_content()]] - `references` [EXTRACTED]
+- [[mock_send_message()]] - `references` [EXTRACTED]
+- [[router()_3]] - `references` [EXTRACTED]
+- [[router_with_sent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "rationale"
-community: "generate_summary"
+community: "get_wazuh_summary"
 location: "L109"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/generate_summary
+  - community/get_wazuh_summary
 ---
 
 # Parse a single Wazuh alert. Args: raw: Raw Wazuh alert JSON. Returns: Parsed…
 
 ## Connections
-- [[parse_alert()_1]] - `rationale_for` [EXTRACTED]
+- [[parse_alert()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/generate_summary
+#graphify/rationale #graphify/EXTRACTED #community/get_wazuh_summary

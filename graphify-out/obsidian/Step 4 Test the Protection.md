@@ -12,7 +12,7 @@ tags:
 # Step 4: Test the Protection
 
 ## Connections
-- [[Implementation Status]] - `contains` [EXTRACTED]
+- [[Implementation Status_2]] - `contains` [EXTRACTED]
 - [[Implementation Steps]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

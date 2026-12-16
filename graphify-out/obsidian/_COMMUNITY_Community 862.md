@@ -1,36 +1,28 @@
 ---
 type: community
-members: 23
+members: 15
 ---
 
 # Community 862
 
-**Members:** 23 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. Environment mapping]] - document - reports/upgrade-2026-09-06-dev.md
-- [[7. Security findings]] - document - reports/upgrade-2026-09-17.md
-- [[7a. Image scan (Trivy, CRITICAL+HIGH, prod's currently-running tags)]] - document - reports/upgrade-2026-09-17.md
-- [[7b. `npm audit` — browser-extension]] - document - reports/upgrade-2026-09-17.md
-- [[7c. Python dependency audit — GAP, not silently skipped]] - document - reports/upgrade-2026-09-17.md
-- [[7d. WazuhSOC alerts — partial]] - document - reports/upgrade-2026-09-17.md
-- [[7e. Base images (Dockerfiles) — inventoried, not re-verified against registry]] - document - reports/upgrade-2026-09-17.md
-- [[AgentShroud Weekly Upgrade — 2026-09-06]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Application CVE registry (OpenClaw  Hermes agents, per `docssecuritycve-mitigation-matrix.md`)]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Environment Mapping]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Fresh Trivy scans (run today, CRITICAL+HIGH only, `--scanners vuln`)]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[GitHub-hosted findings]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Language dependencies]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Preflight  Baseline]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Rollback Instructions]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Security Findings]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[SecurityFinding_1]] - document - docs/data/data-dictionary.md
-- [[Summary_48]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Time spent]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Upgrade Table]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Wazuh  SOC]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[upgrade-2026-09-06-20260906-0808]] - document - reports/upgrade-2026-09-06-20260906-0808.md
+- [[Configuration  Environment Variables_8]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Function Details_16]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Key Classes  Functions_18]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Methods Filtered (Inbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Methods Filtered (Outbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Purpose_19]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Related_18]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Responsibilities_18]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[TelegramAPIProxy._filter_outbound(body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[TelegramAPIProxy._forward_to_telegram(url, body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[TelegramAPIProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[TelegramAPIProxy.proxy_request(bot_token, method, body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[telegram_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[telegram_proxy.py]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +30,3 @@ members: 23
 TABLE source_file, type FROM #community/Community_862
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1758]]
-- 2 edges to [[_COMMUNITY_Community 1780]]
-- 2 edges to [[_COMMUNITY_Community 347]]
-- 1 edge to [[_COMMUNITY_Community 491]]
-
-## Top bridge nodes
-- [[SecurityFinding_1]] - degree 15, connects to 4 communities
-- [[1. Environment mapping]] - degree 3, connects to 2 communities
-- [[7. Security findings]] - degree 6, connects to 1 community

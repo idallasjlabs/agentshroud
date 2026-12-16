@@ -12,7 +12,7 @@ tags:
 # preferred_scan_binary()
 
 ## Connections
-- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[clamd_available()]] - `calls` [EXTRACTED]
 - [[clamdscan' when the resident clamd can take the scan, else 'clamscan'.]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]

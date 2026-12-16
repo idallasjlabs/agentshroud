@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-sdlc/SKILL.md
 
 ## Connections
-- [[Skill sdlc_4]] - `contains` [EXTRACTED]
+- [[Skill sdlc_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-sdlc/SKILLmd

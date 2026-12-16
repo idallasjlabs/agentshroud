@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 609
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[05-credential-isolation]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Constraints_13]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Evidence_5]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Problem_8]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Remediation_6]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Remove secret mounts from agent container and implement transparent credential injection]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Severity_8]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 1 Audit current secret mounts]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 2 Move all secrets to gateway-only Docker Secrets]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 3 Remove credential environment variables from agent container]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 4 Implement transparent credential injection in the gateway]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 5 Route all outbound requests through the gateway egress proxy]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 6 Handle 1Password specifically]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 7 Add credential leak detection to egress filtering]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Step 8 Verify no credentials remain in agent container]] - document - docs/planning/redteam/05-credential-isolation.md
-- [[Verification_7]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[A. AWS Glue Jobs_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[B. AWS Step Functions_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[C. AWS Athena_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[F. IAM Policies_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[G. Tailscale  Network_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[General Rules_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[H. Service Control for Production Testing_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[H.1 Pause Glue Jobs Before Testing_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[H.2 Pause Step Functions Before Testing_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[H.3 Database Tables for Test Data_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[H.4 Cleanup Verification Checklist_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[Objective_7]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[Output Format_74]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[Role_163]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[Skill Quality Assurance (QA)_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[Testing Hierarchy_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[hermesskillsi-qaSKILL]] - document - docker/config/hermes/skills/i-qa/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +35,9 @@ members: 16
 TABLE source_file, type FROM #community/Community_609
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+
+## Top bridge nodes
+- [[Skill Quality Assurance (QA)_1]] - degree 7, connects to 1 community

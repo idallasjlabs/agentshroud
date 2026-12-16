@@ -1,24 +1,17 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "cli/main.py"
-location: "L241"
+community: "test_soc_router_coverage.py"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cli/mainpy
+  - community/test_soc_router_coveragepy
 ---
 
 # stop_service()
 
 ## Connections
-- [[SCLClient]] - `uses` [INFERRED]
-- [[Stop a service container.]] - `rationale_for` [EXTRACTED]
-- [[_output()]] - `calls` [EXTRACTED]
-- [[argument]] - `references` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[command_9]] - `references` [EXTRACTED]
-- [[option_1]] - `references` [EXTRACTED]
-- [[pass_context]] - `references` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cli/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

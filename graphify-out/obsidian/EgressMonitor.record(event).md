@@ -12,6 +12,6 @@ tags:
 # EgressMonitor.record(event)
 
 ## Connections
-- [[Function Details_21]] - `contains` [EXTRACTED]
+- [[Function Details_40]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/egress_monitorpy

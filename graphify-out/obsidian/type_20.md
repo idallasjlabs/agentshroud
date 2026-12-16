@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "opencode.json"
 type: "code"
-community: "Community 1927"
-location: "L51"
+community: "Community 143"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1927
+  - community/Community_143
 ---
 
 # type
 
 ## Connections
-- [[dlp]] - `contains` [EXTRACTED]
+- [[devonthink]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1927
+#graphify/code #graphify/EXTRACTED #community/Community_143

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: ".github/agents/i-browser.agent.md"
 type: "document"
-community: "Community 276"
-location: "L70"
+community: "Community 325"
+location: "L75"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_325
 ---
 
 # Extract Data
 
 ## Connections
-- [[Usage_63]] - `contains` [EXTRACTED]
+- [[Usage_112]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Community_325

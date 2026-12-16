@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sec-offense.md"
+source_file: ".github/agents/i-sec-offense.agent.md"
 type: "document"
-community: "Community 1101"
-location: "L106"
+community: "Community 720"
+location: "L110"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1101
+  - community/Community_720
 ---
 
 # Phase 3: Indirect Injection
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1101
+#graphify/document #graphify/EXTRACTED #community/Community_720

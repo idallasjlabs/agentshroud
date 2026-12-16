@@ -1,17 +1,20 @@
 ---
-source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
+source_file: ".llm_settings/docs/CONFIGURATION_SUMMARY.md"
 type: "document"
-community: "AgentShroud Security Scripts Reference"
-location: "L304"
+community: "AI Tools Configuration Summary"
+location: "L298"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Scripts_Reference
+  - community/AI_Tools_Configuration_Summary
 ---
 
 # Best Practices
 
 ## Connections
-- [[AgentShroud Security Scripts Reference]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Summary]] - `contains` [EXTRACTED]
+- [[Always]] - `contains` [EXTRACTED]
+- [[Never]] - `contains` [EXTRACTED]
+- [[Use the Right Tool for the Job]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Scripts_Reference
+#graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

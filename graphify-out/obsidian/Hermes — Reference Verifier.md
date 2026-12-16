@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-agentsagentshermes]] - `contains` [EXTRACTED]
-- [[Input Requirements_29]] - `contains` [EXTRACTED]
-- [[Output Format_44]] - `contains` [EXTRACTED]
-- [[Persona_23]] - `contains` [EXTRACTED]
-- [[Quality Checklist_29]] - `contains` [EXTRACTED]
-- [[Role_95]] - `contains` [EXTRACTED]
-- [[System Prompt_23]] - `contains` [EXTRACTED]
+- [[Input Requirements_24]] - `contains` [EXTRACTED]
+- [[Output Format_32]] - `contains` [EXTRACTED]
+- [[Persona_24]] - `contains` [EXTRACTED]
+- [[Quality Checklist_24]] - `contains` [EXTRACTED]
+- [[Role_69]] - `contains` [EXTRACTED]
+- [[System Prompt_24]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

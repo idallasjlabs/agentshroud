@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "EdgeStore"
-location: "L157"
+community: "GatewayBackedProvider"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/GatewayBackedProvider
 ---
 
 # .get_client()
 
 ## Connections
-- [[dot-_one()]] - `calls` [EXTRACTED]
-- [[Any_60]] - `references` [EXTRACTED]
-- [[EdgeStore]] - `method` [EXTRACTED]
+- [[GatewayBackedProvider]] - `method` [EXTRACTED]
+- [[OAuthClientInformationFull]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

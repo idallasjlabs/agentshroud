@@ -12,7 +12,7 @@ tags:
 # _adf_doc()
 
 ## Connections
-- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
+- [[build_comment_payload()]] - `calls` [EXTRACTED]
 - [[build_create_issue_payload()]] - `calls` [EXTRACTED]
 - [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
 

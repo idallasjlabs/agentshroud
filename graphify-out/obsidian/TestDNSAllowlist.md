@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "middleware.py"
+community: ".__init__"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/__init__
 ---
 
 # TestDNSAllowlist
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_no_allowlist_allows_all()]] - `method` [EXTRACTED]
 - [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/__init__

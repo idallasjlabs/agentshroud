@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: ".test_fetch_paginates_via_link_cursor"
-location: "L518"
+community: "TestDeterministicPresidioInit"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_fetch_paginates_via_link_cursor
+  - community/TestDeterministicPresidioInit
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_fetch_paginates_via_link_cursor()]] - `contains` [EXTRACTED]
+- [[dot-test_init_wires_explicit_nlp_engine_when_model_present()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_fetch_paginates_via_link_cursor
+#graphify/code #graphify/EXTRACTED #community/TestDeterministicPresidioInit

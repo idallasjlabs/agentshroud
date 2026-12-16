@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "Community 639"
+community: "Community 168"
 location: "L630"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_639
+  - community/Community_168
 ---
 
 # No Security Theater Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Governance Model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_639
+#graphify/document #graphify/EXTRACTED #community/Community_168

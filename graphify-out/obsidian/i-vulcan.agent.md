@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Community 1954"
+community: "Community 1337"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1954
+  - community/Community_1337
 ---
 
 # i-vulcan.agent.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1954
+#graphify/document #graphify/EXTRACTED #community/Community_1337

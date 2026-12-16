@@ -1,21 +1,22 @@
 ---
-source_file: "gateway/security/cron_state_monitor.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L155"
+community: "EgressFilter"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/EgressFilter
 ---
 
 # .check()
 
 ## Connections
-- [[dot-_dispatch_aggregate()]] - `calls` [EXTRACTED]
-- [[dot-_evaluate()]] - `calls` [EXTRACTED]
-- [[dot-parse_store()]] - `calls` [EXTRACTED]
-- [[CronStateMonitor]] - `method` [EXTRACTED]
-- [[One poll pass over all stores. Never raises.]] - `rationale_for` [EXTRACTED]
+- [[dot-_check_impl()]] - `calls` [EXTRACTED]
+- [[dot-check_async()]] - `calls` [EXTRACTED]
+- [[EgressAttempt]] - `references` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…_1]] - `rationale_for` [EXTRACTED]
+- [[record_decision()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

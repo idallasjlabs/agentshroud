@@ -18,8 +18,8 @@ tags:
 - [[dot-inspect_tool_result()]] - `calls` [EXTRACTED]
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[Result of inspecting a tool call or response.]] - `rationale_for` [EXTRACTED]
-- [[mcp_inspector.py_2]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports` [EXTRACTED]
+- [[mcp_inspector.py]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

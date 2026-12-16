@@ -1,0 +1,18 @@
+---
+type: community
+members: 1
+---
+
+# Community 2677
+
+**Members:** 1 nodes
+
+## Members
+- [[Cross-Bot Trust Ledger (Module 27)]] - code - gateway/security/cross_bot_trust_ledger.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_2677
+SORT file.name ASC
+```

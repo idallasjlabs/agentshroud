@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-vulcan.agent.md"
+source_file: ".omp/agents/oracle.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
-location: "L13"
+community: "Oracle — Feedback Analyst"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

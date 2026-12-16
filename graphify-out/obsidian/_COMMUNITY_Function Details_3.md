@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Function Details
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_4]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Function Details_10]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Key Differences from DockerEngine]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.__init__(cli)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine._detect_compose()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.compose_up(file, detach)  compose_down(file)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.generate_systemd(name)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.health_check()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.ps(all)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.run(image, name, , volumes, ...)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Purpose_13]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Related_12]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Responsibilities_12]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[podman_engine.py_1]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[podman_engine.py]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[Configuration  Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Function Details_20]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Key Classes  Functions_23]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Purpose_143]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Related_27]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Responsibilities_27]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.deregister(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_active(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_audit_log(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_flagged_events(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.kill_agent(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.kill_all(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.register_spawn(session_id, agent_id, parent_id, parent_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Threat Model_14]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[subagent_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[subagent_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 
 ## Live Query (requires Dataview plugin)
 

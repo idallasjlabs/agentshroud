@@ -1,19 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustManager"
+community: "TestFileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/TestFileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[hermes_tm()]] - `references` [EXTRACTED]
-- [[ledger()_2]] - `references` [EXTRACTED]
-- [[openclaw_tm()]] - `references` [EXTRACTED]
-- [[policy()]] - `references` [EXTRACTED]
+- [[dot-guard()_4]] - `references` [EXTRACTED]
+- [[dot-guard()_5]] - `references` [EXTRACTED]
+- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
+- [[dot-sandbox()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
+- [[dot-store()_3]] - `references` [EXTRACTED]
+- [[dot-token_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/TestFileSandbox

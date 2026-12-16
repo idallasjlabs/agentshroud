@@ -1,19 +1,17 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Configuration Files"
-location: "L52"
+community: "2. Gemini CLI (SECONDARY Agent)"
+location: "L140"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Configuration_Files
+  - community/2_Gemini_CLI_SECONDARY_Agent
 ---
 
 # Configuration Files
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
-- [[MCP Servers]] - `contains` [EXTRACTED]
-- [[User-Level Config]] - `contains` [EXTRACTED]
+- [[2. Gemini CLI (SECONDARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Configuration_Files
+#graphify/document #graphify/EXTRACTED #community/2_Gemini_CLI_SECONDARY_Agent

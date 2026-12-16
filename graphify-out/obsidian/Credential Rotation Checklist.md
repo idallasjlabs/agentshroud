@@ -1,17 +1,17 @@
 ---
 source_file: "docs/security/secrets-inventory.md"
-type: "concept"
-community: "GSDE&G Skills Reference Guide"
+type: "document"
+community: "Secrets Inventory — Pre-Release Security Audit"
+location: "L60"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/Secrets_Inventory__Pre-Release_Security_Audit
 ---
 
 # Credential Rotation Checklist
 
 ## Connections
-- [[Pre-Purge Secret Rotation Checklist]] - `shares_data_with` [INFERRED]
-- [[Real Credentials Present in Git History]] - `references` [EXTRACTED]
+- [[2. CRITICAL — Real Secrets in Git History]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/document #graphify/EXTRACTED #community/Secrets_Inventory__Pre-Release_Security_Audit

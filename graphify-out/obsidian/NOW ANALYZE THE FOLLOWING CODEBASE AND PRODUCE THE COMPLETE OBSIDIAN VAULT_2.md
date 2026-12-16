@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/sav.md"
+source_file: ".agents/skills/sav/SKILL.md"
 type: "document"
-community: "Community 343"
-location: "L422"
+community: "Community 310"
+location: "L420"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/Community_310
 ---
 
 # NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit Vault (Obsidian)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_343
+#graphify/document #graphify/EXTRACTED #community/Community_310

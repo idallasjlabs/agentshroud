@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ApprovalRequest]] - `uses` [INFERRED]
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired]] - `references` [EXTRACTED]
 - [[Execute SSH command with validation and approval]] - `rationale_for` [EXTRACTED]
 - [[SSHExecRequest]] - `uses` [INFERRED]
 - [[SSHExecResponse]] - `uses` [INFERRED]
@@ -21,6 +21,6 @@ tags:
 - [[_execute_and_record()]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
-- [[post_7]] - `references` [EXTRACTED]
+- [[post]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

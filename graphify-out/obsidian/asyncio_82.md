@@ -1,22 +1,30 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/ApprovalRequest
 ---
 
 # asyncio
 
 ## Connections
-- [[test_critical_alert_triggers_lockdown()]] - `references` [EXTRACTED]
-- [[test_deduplication_same_alert_twice()]] - `references` [EXTRACTED]
-- [[test_missing_alert_dir_noop()]] - `references` [EXTRACTED]
-- [[test_multiple_critical_alerts()]] - `references` [EXTRACTED]
-- [[test_no_progressive_lockdown_configured()]] - `references` [EXTRACTED]
-- [[test_stop_halts_run_loop()]] - `references` [EXTRACTED]
-- [[test_warning_alert_not_blocked()]] - `references` [EXTRACTED]
+- [[test_approval_decision_valid()]] - `references` [EXTRACTED]
+- [[test_approval_request_valid()]] - `references` [EXTRACTED]
+- [[test_forward_request_valid()]] - `references` [EXTRACTED]
+- [[test_forward_request_validation_empty_content()]] - `references` [EXTRACTED]
+- [[test_forward_request_validation_invalid_source()]] - `references` [EXTRACTED]
+- [[test_global_exception_handler()]] - `references` [EXTRACTED]
+- [[test_global_exception_handler_http_exception()]] - `references` [EXTRACTED]
+- [[test_lifespan_initialization()]] - `references` [EXTRACTED]
+- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - `references` [EXTRACTED]
+- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - `references` [EXTRACTED]
+- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - `references` [EXTRACTED]
+- [[test_log_requests_middleware()]] - `references` [EXTRACTED]
+- [[test_security_headers_middleware_catches_exception_group()]] - `references` [EXTRACTED]
+- [[test_security_headers_middleware_normal_response()]] - `references` [EXTRACTED]
+- [[test_security_headers_middleware_reraises_non_group()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

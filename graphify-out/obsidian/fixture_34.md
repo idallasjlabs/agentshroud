@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "TestNvdAppend"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/TestNvdAppend
 ---
 
 # fixture
 
 ## Connections
-- [[client()_9]] - `references` [EXTRACTED]
-- [[holder()]] - `references` [EXTRACTED]
-- [[ks_engine()]] - `references` [EXTRACTED]
-- [[state()]] - `references` [EXTRACTED]
+- [[dot-registry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/TestNvdAppend

@@ -15,7 +15,7 @@ tags:
 - [[dot-_redact_pii()]] - `calls` [EXTRACTED]
 - [[dot-inspect_tool_call()]] - `calls` [EXTRACTED]
 - [[dot-inspect_tool_result()]] - `calls` [EXTRACTED]
-- [[Any_22]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[MCPInspector]] - `method` [EXTRACTED]
 - [[Recursively redact HIGH-severity PII from a value.]] - `rationale_for` [EXTRACTED]
 

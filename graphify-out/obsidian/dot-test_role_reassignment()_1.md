@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_security_hardening.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
 community: "TestPromptGuard"
-location: "L174"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED

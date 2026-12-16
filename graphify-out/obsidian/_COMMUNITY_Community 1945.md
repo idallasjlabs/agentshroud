@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1945
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.connect()_1]] - code - gateway/approval_queue/queue.py
-- [[.disconnect()_1]] - code - gateway/approval_queue/queue.py
-- [[Accept a WebSocket connection and add to connected set          Args]] - rationale - gateway/approval_queue/queue.py
-- [[Remove a WebSocket connection from connected set          Args             webs]] - rationale - gateway/approval_queue/queue.py
-- [[WebSocket_1]] - code - gateway/approval_queue/queue.py
+- [[DELIVERABLE 4 — v1.0 Roadmap]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Phase 1 Foundation Hardening (v0.8.0, completed)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Phase 2 Detection Enhancement (v0.9.3–v0.9.5, Weeks 5-10)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Phase 3 Operational Maturity (v0.9.6–v1.0.0, Weeks 11-16)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 1352]]
 
 ## Top bridge nodes
-- [[.connect()_1]] - degree 3, connects to 1 community
-- [[.disconnect()_1]] - degree 3, connects to 1 community
+- [[DELIVERABLE 4 — v1.0 Roadmap]] - degree 4, connects to 1 community

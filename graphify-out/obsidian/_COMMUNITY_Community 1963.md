@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1963
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Constraints_5]] - document - .opencode/agents/i-pr.md
-- [[Content Requirements_5]] - document - .opencode/agents/i-pr.md
-- [[Header_5]] - document - .opencode/agents/i-pr.md
-- [[Objective_10]] - document - .opencode/agents/i-pr.md
-- [[Role_205]] - document - .opencode/agents/i-pr.md
-- [[Safety_5]] - document - .opencode/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator_5]] - document - .opencode/agents/i-pr.md
-- [[Technical Detail_5]] - document - .opencode/agents/i-pr.md
-- [[i-pr_3]] - document - .opencode/agents/i-pr.md
+- [[EU AI Act & NIST Alignment Matrix]] - document - docs/compliance/eu-ai-act-nist-matrix.md
+- [[Governance Proxy Positioning (deployer compliance enabler)]] - rationale - docs/compliance/eu-ai-act-nist-matrix.md
+- [[SOC 2 Type II Attestation Path (SCRUM-99)]] - document - docs/compliance/soc2-attestation-path.md
 
 ## Live Query (requires Dataview plugin)
 

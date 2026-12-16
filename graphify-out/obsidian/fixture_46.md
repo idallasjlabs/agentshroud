@@ -1,21 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: ".config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/config
 ---
 
 # fixture
 
 ## Connections
-- [[audit()]] - `references` [EXTRACTED]
-- [[config()_1]] - `references` [EXTRACTED]
-- [[inspector()]] - `references` [EXTRACTED]
-- [[passthrough_proxy()]] - `references` [EXTRACTED]
-- [[proxy()]] - `references` [EXTRACTED]
-- [[strict_inspector()]] - `references` [EXTRACTED]
+- [[dot-config()_1]] - `references` [EXTRACTED]
+- [[dot-hardening()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/config

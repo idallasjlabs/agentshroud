@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2061
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Apollo — Audio Systems Producer_1]] - document - .agents/skills/apollo/README.md
-- [[Purpose]] - document - .agents/skills/apollo/README.md
-- [[README]] - document - .agents/skills/apollo/README.md
-- [[Related Skills_3]] - document - .agents/skills/apollo/README.md
-- [[Usage_3]] - document - .agents/skills/apollo/README.md
+- [[.agentsagentsi-ci]] - document - .agents/agents/i-ci.md
+- [[Skill ci_1]] - document - .agents/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

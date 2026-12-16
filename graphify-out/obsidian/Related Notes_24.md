@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Full System Flowchart.md"
+source_file: "docs/vault/03 - Configuration/pytest.ini.md"
 type: "document"
-community: "Architecture Overview.md"
-location: "L129"
+community: "pytest.ini"
+location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/pytestini
 ---
 
 # Related Notes
 
 ## Connections
-- [[Full System Flowchart_1]] - `contains` [EXTRACTED]
+- [[pytest.ini_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/pytestini

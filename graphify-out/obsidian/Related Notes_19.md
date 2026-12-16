@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/08 - Runbooks/First Time Setup.md"
+source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "First Time Setup"
+community: "Architecture Overview"
 location: "L183"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/First_Time_Setup
+  - community/Architecture_Overview
 ---
 
 # Related Notes
 
 ## Connections
-- [[First Time Setup]] - `contains` [EXTRACTED]
+- [[Architecture Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/First_Time_Setup
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overview

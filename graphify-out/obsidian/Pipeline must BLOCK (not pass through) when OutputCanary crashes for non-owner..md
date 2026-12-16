@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "lifespan.py"
 location: "L411"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/lifespanpy
 ---
 
 # Pipeline must BLOCK (not pass through) when OutputCanary crashes for non-owner.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

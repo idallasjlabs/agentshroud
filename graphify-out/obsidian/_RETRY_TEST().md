@@ -2,7 +2,7 @@
 source_file: "tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh"
 type: "code"
 community: "test_colima_and_sdk_patch_fallback_resolution.sh"
-location: "L1784"
+location: "L1788"
 tags:
   - graphify/code
   - graphify/EXTRACTED

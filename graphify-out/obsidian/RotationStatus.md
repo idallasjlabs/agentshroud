@@ -12,7 +12,7 @@ tags:
 # RotationStatus
 
 ## Connections
-- [[Enum_9]] - `inherits` [EXTRACTED]
+- [[Enum_20]] - `inherits` [EXTRACTED]
 - [[Status of a credential rotation.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationManager]] - `uses` [INFERRED]
 - [[TestKeyRotationWorkflow]] - `uses` [INFERRED]

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_multi_turn_tracker.py"
+source_file: "gateway/tests/test_outbound_filter.py"
 type: "code"
-community: "MultiTurnTracker"
-location: "L430"
+community: ".test_edge_cases"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/test_edge_cases
 ---
 
 # .test_edge_cases()
 
 ## Connections
-- [[Test edge cases and error conditions._1]] - `rationale_for` [EXTRACTED]
-- [[TestMultiTurnTracker]] - `method` [EXTRACTED]
+- [[Test edge cases and boundary conditions.]] - `rationale_for` [EXTRACTED]
+- [[TestOutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/test_edge_cases

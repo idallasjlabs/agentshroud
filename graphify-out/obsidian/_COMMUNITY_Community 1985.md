@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1985
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud Recovery Plan v0.4.0 (Partial)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[AgentShroud Session Issue Register — 2026-03-14]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Issue Register]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Linked Artifacts]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Recommended Next Closure Sequence]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[Summary_34]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
-- [[XMLFunction-Call Leak Filter]] - concept - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[session-issue-register-2026-03-14]] - document - docs/planning/reviews/session-issue-register-2026-03-14.md
+- [[TrustManager._promotion_allowed]] - code - gateway/security/trust_manager.py
+- [[TrustManager._update_score]] - code - gateway/security/trust_manager.py
+- [[TrustManager.record_violation]] - code - gateway/security/trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +18,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1985
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 144]]
-
-## Top bridge nodes
-- [[AgentShroud Session Issue Register — 2026-03-14]] - degree 8, connects to 1 community
-- [[XMLFunction-Call Leak Filter]] - degree 4, connects to 1 community

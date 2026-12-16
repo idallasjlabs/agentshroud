@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
-location: "L78"
+community: "ApprovalRequest"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/ApprovalRequest
 ---
 
 # .__init__()
 
 ## Connections
-- [[_HeaderTimeoutReader]] - `method` [EXTRACTED]
+- [[Any_82]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `references` [EXTRACTED]
+- [[ToolResultPIIConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

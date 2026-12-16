@@ -1,90 +1,56 @@
 ---
 type: community
-members: 77
+members: 43
 ---
 
 # discover_upstream_versions.py
 
-**Members:** 77 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-test_empty_returns_none()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_first_attempt_keeps_default_resolver()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_forces_af_inet_inside_block_and_restores_after()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_gives_up_after_attempts_and_reraises_last_error()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_handles_four_component_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_hang_is_cut_by_deadline()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_hermes_failure_is_reported_as_unknown_after_exhaustion()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_hermes_recovers_from_one_transient_failure()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_hung_hub_fetch_is_cut_by_deadline_and_retried()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_openclaw_recovers_from_one_transient_failure()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_passes_zero_based_attempt_index()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_picks_newest_date_tag()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_propagates_fn_exception()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_raises_timeout_when_fn_hangs()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_real_hermes_tail_picks_latest_date()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_rejects_floating_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_restores_even_when_block_raises()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_retry_attempt_runs_with_ipv4_forced()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_retry_attempts_force_ipv4()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_returns_result_after_transient_failures()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_returns_value_when_fn_finishes_in_time()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[dot-test_single_attempt_never_sleeps()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[A fetch that never returns must not hang the unattended run. 2026-10-16 the…]] - rationale - gateway/tests/test_discover_upstream_versions.py
 - [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
-- [[Any_58]] - code
-- [[Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all…]] - rationale - scripts/discover_upstream_versions.py
+- [[Any_54]] - code
+- [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a bump…]] - rationale - scripts/discover_upstream_versions.py
 - [[Discover the latest upstream releases of the tools AgentShroud wraps. WHY THIS…]] - rationale - scripts/discover_upstream_versions.py
-- [[Every Docker Hub failure on marvin was on IPv6; curl -4 was 100% clean.]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[Force AF_INET for name resolution inside the block. Every Docker Hub failure…]] - rationale - scripts/discover_upstream_versions.py
-- [[Hermes publishes date-based image tags (vYYYY.M.D).]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[Newest ``vYYYY.M.D`` Docker tag, ignoring floating tags. 'latest' and 'main'…]] - rationale - scripts/discover_upstream_versions.py
-- [[One attempt of ``fetch`` hard-bounded, IPv4-only after the first failure.]] - rationale - scripts/discover_upstream_versions.py
-- [[Resolve the latest stable release of each wrapped tool. Each entry is…]] - rationale - scripts/discover_upstream_versions.py
-- [[Run ``fn`` in a daemon thread; raise ``TimeoutError`` if it outlives…]] - rationale - scripts/discover_upstream_versions.py
+- [[Merge each Dependabot PR whose CI is green into the run's branch, so its bump…]] - rationale - scripts/discover_upstream_versions.py
+- [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
+- [[Path_42]] - code
+- [[Pattern_1]] - code
 - [[Tag records for a Docker Hub repository, newest first (via curl). curl, not…]] - rationale - scripts/discover_upstream_versions.py
-- [[TestCallWithDeadline]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[TestDiscoverRetries]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[TestGuardedFetch]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[TestIPv4Only]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[TestPickLatestHermesTag]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[TestRetry]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[Tests for scriptsdiscover_upstream_versions.py — latest-release discovery.…]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[The 2026-10-16 CLOSE_WAIT hang attempt 1 never returns; the hard deadline must…]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[Upstream fetches must survive a transient blip. 2026-10-16, dev host marvin…]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[_T]] - code
-- [[_call_with_deadline()]] - code - scripts/discover_upstream_versions.py
+- [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py
+- [[Tracked Dockerfiles and compose files — never doc copies of them.]] - rationale - scripts/discover_upstream_versions.py
+- [[Version - comparable int tuple, or None if not numeric. A trailing ``-N``…]] - rationale - scripts/discover_upstream_versions.py
+- [[Write every BEHIND row's edits, without committing.]] - rationale - scripts/discover_upstream_versions.py
+- [[Write one BEHIND row's edits; mark it UPDATED. A row whose edit no longer…]] - rationale - scripts/discover_upstream_versions.py
+- [[_agent_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_apply_row()]] - code - scripts/discover_upstream_versions.py
+- [[_arg_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_conduit_row()]] - code - scripts/discover_upstream_versions.py
 - [[_digest_for_tag()]] - code - scripts/discover_upstream_versions.py
-- [[_getaddrinfo_v4()]] - code - scripts/discover_upstream_versions.py
-- [[_guarded_fetch()]] - code - scripts/discover_upstream_versions.py
-- [[_ipv4_only()]] - code - scripts/discover_upstream_versions.py
-- [[_retry()]] - code - scripts/discover_upstream_versions.py
-- [[_run()_11]] - code - scripts/discover_upstream_versions.py
-- [[always_fails()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[boom()_14]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[discover()]] - code - scripts/discover_upstream_versions.py
-- [[discover() applies the retry to both sources, independently.]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[_edit()]] - code - scripts/discover_upstream_versions.py
+- [[_image_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_numeric()]] - code - scripts/discover_upstream_versions.py
+- [[_pin_files()]] - code - scripts/discover_upstream_versions.py
+- [[_read_env()_1]] - code - scripts/discover_upstream_versions.py
+- [[_report_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_row()]] - code - scripts/discover_upstream_versions.py
+- [[_sortable()]] - code - scripts/discover_upstream_versions.py
+- [[_tag_pattern()]] - code - scripts/discover_upstream_versions.py
+- [[_vkey()]] - code - scripts/discover_upstream_versions.py
+- [[_wazuh_row()]] - code - scripts/discover_upstream_versions.py
+- [[_yaml_list()]] - code - scripts/discover_upstream_versions.py
+- [[_yaml_scalar()]] - code - scripts/discover_upstream_versions.py
+- [[apply_and_commit()]] - code - scripts/discover_upstream_versions.py
+- [[apply_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[build_inventory()]] - code - scripts/discover_upstream_versions.py
 - [[discover_upstream_versions.py]] - code - scripts/discover_upstream_versions.py
-- [[fetch()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[fetch()_1]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[fetch_dockerhub_tags()]] - code - scripts/discover_upstream_versions.py
 - [[fetch_npm_versions()]] - code - scripts/discover_upstream_versions.py
-- [[flaky()_1]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[fn()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[hub()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[hub()_1]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[hub()_2]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[hub()_3]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[latest''main' float and would defeat the whole point of pinning.]] - rationale - gateway/tests/test_discover_upstream_versions.py
-- [[main()_25]] - code - scripts/discover_upstream_versions.py
-- [[npm()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[pick_latest_hermes_tag()]] - code - scripts/discover_upstream_versions.py
-- [[recorder()]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[recorder()_1]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[recorder()_2]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[recorder()_3]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[recorder()_4]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[test_discover_upstream_versions.py]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[main()_27]] - code - scripts/discover_upstream_versions.py
+- [[merge_green_dependabot()]] - code - scripts/discover_upstream_versions.py
+- [[render_markdown()]] - code - scripts/discover_upstream_versions.py
+- [[run_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[v5.2.2'  'clamav-1.5.5' - '5.2.2'.]] - rationale - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,15 +60,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_pick_latest_stable]]
+- 5 edges to [[_COMMUNITY_pick_latest_stable]]
+- 5 edges to [[_COMMUNITY_discover]]
 - 5 edges to [[_COMMUNITY_upgrade-2026-09-21]]
-- 1 edge to [[_COMMUNITY_TestFetchDockerhubTagsUsesCurl]]
+- 4 edges to [[_COMMUNITY_dot-_run]]
+- 3 edges to [[_COMMUNITY__guarded_fetch]]
+- 2 edges to [[_COMMUNITY__retry]]
+- 2 edges to [[_COMMUNITY_is_stable]]
+- 1 edge to [[_COMMUNITY_pick_latest_hermes_tag]]
+- 1 edge to [[_COMMUNITY_test_discover_upstream_versions.py]]
+- 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]]
 - 1 edge to [[_COMMUNITY_plan_remediation]]
-- 1 edge to [[_COMMUNITY_upgrade-2026-10-12]]
 
 ## Top bridge nodes
-- [[discover_upstream_versions.py]] - degree 20, connects to 4 communities
-- [[test_discover_upstream_versions.py]] - degree 11, connects to 2 communities
-- [[discover()]] - degree 14, connects to 1 community
-- [[fetch_dockerhub_tags()]] - degree 4, connects to 1 community
-- [[fetch_npm_versions()]] - degree 3, connects to 1 community
+- [[discover_upstream_versions.py]] - degree 43, connects to 11 communities
+- [[Any_54]] - degree 19, connects to 3 communities
+- [[run_inventory()]] - degree 10, connects to 2 communities
+- [[_wazuh_row()]] - degree 10, connects to 2 communities
+- [[_arg_rows()]] - degree 9, connects to 1 community

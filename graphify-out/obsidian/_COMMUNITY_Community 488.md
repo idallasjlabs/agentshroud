@@ -1,43 +1,37 @@
 ---
 type: community
-members: 30
+members: 24
 ---
 
 # Community 488
 
-**Members:** 30 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__aenter__()]] - code - gateway/tests/test_cli_coverage.py
-- [[.__aexit__()]] - code - gateway/tests/test_cli_coverage.py
-- [[.__aiter__()]] - code - gateway/tests/test_cli_coverage.py
-- [[.__anext__()]] - code - gateway/tests/test_cli_coverage.py
-- [[.__call__()_4]] - code - gateway/tests/test_cli_coverage.py
-- [[.__init__()_156]] - code - gateway/tests/test_cli_coverage.py
-- [[.__init__()_157]] - code - gateway/tests/test_cli_coverage.py
-- [[.send()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_ws_events_stream()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_ws_logs_stream_uses_wss_and_log_filter()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_ws_missing_websockets_package()]] - code - gateway/tests/test_cli_coverage.py
-- [[Async-iterable WebSocket double.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
-- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
-- [[TestTailWS]] - code - gateway/tests/test_cli_coverage.py
-- [[_FakeConnect]] - code - gateway/tests/test_cli_coverage.py
-- [[_FakeWS]] - code - gateway/tests/test_cli_coverage.py
-- [[_install_fake_websockets()]] - code - gateway/tests/test_cli_coverage.py
-- [[_tail_ws()]] - code - gateway/cli/main.py
-- [[`asb edge ...` runs the SOC CLI inside the gateway container, passing only a]] - rationale - gateway/tests/test_cli_coverage.py
-- [[client.py]] - code - gateway/cli/client.py
-- [[client_from_env()]] - code - gateway/cli/client.py
-- [[test_asb_edge_delegates_to_cli_in_gateway_without_secret_in_argv()]] - code - gateway/tests/test_cli_coverage.py
-- [[test_cli_coverage.py]] - code - gateway/tests/test_cli_coverage.py
-- [[test_convenience_methods_hit_expected_endpoints()]] - code - gateway/tests/test_cli_coverage.py
-- [[test_main_entrypoint_runs_cli_group()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_detect_apple()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_detect_docker()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_detect_multiple()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_detect_none()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_detect_podman()]] - code - gateway/tests/test_runtime_engines.py
+- [[AgentShroud Web Installer — Step-by-step installation wizard.]] - rationale - gateway/web/installer.py
+- [[Auto-detect which container runtimes are available on this system.]] - rationale - gateway/runtime/__init__.py
+- [[BaseModel_4]] - code
+- [[Check system prerequisites for installation.]] - rationale - gateway/web/installer.py
+- [[Get available runtimes with recommendations.]] - rationale - gateway/web/installer.py
+- [[InstallConfig]] - code - gateway/web/installer.py
+- [[PrerequisiteCheck]] - code - gateway/web/installer.py
+- [[Request_3]] - code
+- [[Serve the installer wizard HTML.]] - rationale - gateway/web/installer.py
+- [[Start the installation process. This endpoint kicks off the install and returns…]] - rationale - gateway/web/installer.py
+- [[TestDetectRuntime]] - code - gateway/tests/test_runtime_engines.py
+- [[check_prerequisites()]] - code - gateway/web/installer.py
+- [[detect_runtime()]] - code - gateway/runtime/__init__.py
+- [[get_4]] - code
+- [[get_runtimes()]] - code - gateway/web/installer.py
+- [[installer.py]] - code - gateway/web/installer.py
+- [[installer_page()]] - code - gateway/web/installer.py
+- [[post_2]] - code
+- [[start_install()]] - code - gateway/web/installer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,16 +41,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 170]]
-- 8 edges to [[_COMMUNITY_Community 252]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 1023]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 2408]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 275]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 1319]]
 
 ## Top bridge nodes
-- [[test_cli_coverage.py]] - degree 28, connects to 5 communities
-- [[test_convenience_methods_hit_expected_endpoints()]] - degree 4, connects to 2 communities
-- [[client.py]] - degree 3, connects to 2 communities
-- [[client_from_env()]] - degree 9, connects to 1 community
-- [[_FakeWS]] - degree 8, connects to 1 community
+- [[detect_runtime()]] - degree 14, connects to 4 communities
+- [[installer.py]] - degree 13, connects to 3 communities
+- [[TestDetectRuntime]] - degree 6, connects to 1 community
+- [[get_runtimes()]] - degree 5, connects to 1 community
+- [[.test_detect_apple()]] - degree 3, connects to 1 community

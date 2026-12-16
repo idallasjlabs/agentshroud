@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 670
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[04-separation-of-privilege]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Constraints_12]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Evidence_4]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Make gateway source code, config, and security policies read-only to the agent]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Problem_7]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Remediation_5]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Root Cause_6]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Severity_7]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Step 1 Mount gateway source as read-only Docker volumes]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Step 2 Add AgentShroud paths to File IO Sandboxing deny list]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Step 3 Block SSH commands targeting the gateway host]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Step 4 Make SOUL.md and system prompts immutable]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Step 5 Add integrity checking for security-critical files]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Step 6 Enforce read-only at the Docker layer]] - document - docs/planning/redteam/04-separation-of-privilege.md
-- [[Verification_6]] - document - docs/planning/redteam/04-separation-of-privilege.md
+- [[.test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_stranger_rate_limit_cooldown_suppresses_repeated_notices()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_stranger_rate_limit_notice_includes_reset_time()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_stranger_within_limit_triggers_approval_workflow()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[First message from unknown user (within limit) queues approval flow.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Once stranger exhausts rate limit, they get a rate-limit notice; owner is NOT…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Repeated rate-limited messages within the cooldown window send at most one…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestStrangerRateLimit]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknownunapproved users have stricter rate limits than collaborators. After…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[__enter__()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[__exit__()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_send_stranger_rate_limit_notice must include a reset time in HHMM UTC format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_19]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_pending_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_rl_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_rl_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[read()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +34,19 @@ members: 15
 TABLE source_file, type FROM #community/Community_670
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+
+## Top bridge nodes
+- [[.test_stranger_within_limit_triggers_approval_workflow()]] - degree 11, connects to 3 communities
+- [[.test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice()]] - degree 10, connects to 3 communities
+- [[.test_stranger_rate_limit_notice_includes_reset_time()]] - degree 7, connects to 3 communities
+- [[.test_stranger_rate_limit_cooldown_suppresses_repeated_notices()]] - degree 9, connects to 2 communities
+- [[TestStrangerRateLimit]] - degree 7, connects to 2 communities

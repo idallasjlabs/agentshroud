@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mm.agent.md"
+source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Community 558"
-location: "L183"
+community: "Community 372"
+location: "L180"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_558
+  - community/Community_372
 ---
 
 # Use Case Patterns
@@ -19,4 +19,4 @@ tags:
 - [[Project Planning Map_3]] - `contains` [EXTRACTED]
 - [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_558
+#graphify/document #graphify/EXTRACTED #community/Community_372

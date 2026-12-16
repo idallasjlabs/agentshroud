@@ -1,18 +1,18 @@
 ---
-source_file: "docker/config/openclaw/cron/JOBS-REFERENCE.md"
+source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "OpenClaw Cron Jobs Reference & Recreation Guide"
-location: "L12"
+community: "Hermes Cron Jobs Reference & Recreation Guide"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Cron_Jobs_Reference__Recreation_Guide
+  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
 ---
 
 # How to recreate a job
 
 ## Connections
-- [[OpenClaw Cron Jobs Reference & Recreation Guide]] - `contains` [EXTRACTED]
-- [[OpenClaw Cron Jobs — Reference & Recreation Guide]] - `contains` [EXTRACTED]
+- [[Hermes Cron Jobs Reference & Recreation Guide]] - `contains` [EXTRACTED]
+- [[Hermes Cron Jobs — Reference & Recreation Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Cron_Jobs_Reference__Recreation_Guide
+#graphify/document #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide

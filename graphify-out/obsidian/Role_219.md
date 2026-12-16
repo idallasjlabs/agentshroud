@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/vulcan.md"
+source_file: ".opencode/agents/i-hdev.md"
 type: "document"
-community: "Community 1964"
+community: "Community 499"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1964
+  - community/Community_499
 ---
 
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1964
+#graphify/document #graphify/EXTRACTED #community/Community_499

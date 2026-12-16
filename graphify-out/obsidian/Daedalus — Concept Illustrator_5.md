@@ -1,23 +1,23 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 1920"
-location: "L7"
+community: "Community 1180"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1920
+  - community/Community_1180
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Input Requirements_43]] - `contains` [EXTRACTED]
-- [[Output Format_59]] - `contains` [EXTRACTED]
-- [[Persona_34]] - `contains` [EXTRACTED]
-- [[Quality Checklist_39]] - `contains` [EXTRACTED]
-- [[Role_151]] - `contains` [EXTRACTED]
-- [[System Prompt_34]] - `contains` [EXTRACTED]
-- [[daedalus_2]] - `contains` [EXTRACTED]
+- [[Input Requirements_19]] - `contains` [EXTRACTED]
+- [[Output Format_33]] - `contains` [EXTRACTED]
+- [[Persona_13]] - `contains` [EXTRACTED]
+- [[Quality Checklist_19]] - `contains` [EXTRACTED]
+- [[Role_60]] - `contains` [EXTRACTED]
+- [[System Prompt_13]] - `contains` [EXTRACTED]
+- [[i-daedalus.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1920
+#graphify/document #graphify/EXTRACTED #community/Community_1180

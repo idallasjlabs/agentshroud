@@ -1,21 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "api.py"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ConfigUpdate]] - `inherits` [EXTRACTED]
-- [[IntelDraftEntry]] - `inherits` [EXTRACTED]
-- [[IntelDraftRequest]] - `inherits` [EXTRACTED]
-- [[KillSwitchAction]] - `inherits` [EXTRACTED]
-- [[ModeRequest]] - `inherits` [EXTRACTED]
-- [[UpdateRequest]] - `inherits` [EXTRACTED]
+- [[AuditLogEntry]] - `inherits` [EXTRACTED]
+- [[ContributorRecord]] - `inherits` [EXTRACTED]
+- [[EgressRequest_1]] - `inherits` [EXTRACTED]
+- [[ResourceUsage_1]] - `inherits` [EXTRACTED]
+- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
+- [[SCLError]] - `inherits` [EXTRACTED]
+- [[SecurityEvent]] - `inherits` [EXTRACTED]
+- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
+- [[WSEvent]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

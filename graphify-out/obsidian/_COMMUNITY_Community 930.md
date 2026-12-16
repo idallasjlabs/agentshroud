@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 930
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Docker Desktop]] - document - docs/reference/PREREQUISITES.md
-- [[2. Python 3.11+]] - document - docs/reference/PREREQUISITES.md
-- [[3. Python Packages]] - document - docs/reference/PREREQUISITES.md
-- [[4. Node.js 22+ (for OpenClaw)]] - document - docs/reference/PREREQUISITES.md
-- [[5. Git]] - document - docs/reference/PREREQUISITES.md
-- [[6. Tailscale (Optional but Recommended)]] - document - docs/reference/PREREQUISITES.md
-- [[Hardware_1]] - document - docs/reference/PREREQUISITES.md
-- [[Operating System]] - document - docs/reference/PREREQUISITES.md
-- [[Required Software]] - document - docs/reference/PREREQUISITES.md
-- [[💻 System Requirements]] - document - docs/reference/PREREQUISITES.md
+- [[Environment Variables_8]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Fail-Closed Design]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Fail-Closed Patch]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Gateway Communication]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Gateway Endpoints Called]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[How It Works_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Key Behavior]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Message Types Intercepted]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Process Architecture]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Purpose_34]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Related Notes_8]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Usage_7]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[mcp-proxy-wrapper.js_2]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[mcp-proxy-wrapper.js_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 346]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[💻 System Requirements]] - degree 4, connects to 1 community
+- [[mcp-proxy-wrapper.js_1]] - degree 2, connects to 1 community

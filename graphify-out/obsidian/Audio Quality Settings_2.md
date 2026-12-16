@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/apollo.md"
 type: "document"
-community: "Community 1404"
+community: "Community 917"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1404
+  - community/Community_917
 ---
 
 # Audio Quality Settings
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technical Specification_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1404
+#graphify/document #graphify/EXTRACTED #community/Community_917

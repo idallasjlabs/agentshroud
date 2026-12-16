@@ -1,25 +1,25 @@
 ---
-source_file: "docker/config/openclaw/skills/i-hdev/SKILL.md"
+source_file: ".opencode/agents/i-hdev.md"
 type: "document"
-community: "Community 1030"
-location: "L6"
+community: "Community 499"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1030
+  - community/Community_499
 ---
 
 # Skill: Hermes Dev Workflow (HDEV)
 
 ## Connections
-- [[Guardrails_39]] - `contains` [EXTRACTED]
-- [[Invocation_23]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-hdev]] - `contains` [EXTRACTED]
+- [[Guardrails_38]] - `contains` [EXTRACTED]
+- [[Invocation_22]] - `contains` [EXTRACTED]
 - [[Jira ticket — every development batch gets one_14]] - `contains` [EXTRACTED]
 - [[Mode A — Single task_14]] - `contains` [EXTRACTED]
 - [[Mode B — Comprehensive review sweep_16]] - `contains` [EXTRACTED]
 - [[Reviewers and fixer available to you_14]] - `contains` [EXTRACTED]
-- [[Role_267]] - `contains` [EXTRACTED]
-- [[SKILL_160]] - `contains` [EXTRACTED]
+- [[Role_219]] - `contains` [EXTRACTED]
 - [[Tools you have for this workflow_14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1030
+#graphify/document #graphify/EXTRACTED #community/Community_499

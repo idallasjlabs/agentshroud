@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "RBACConfig"
-location: "L141"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[RBACManager]] - `references` [EXTRACTED]
-- [[Role]] - `references` [EXTRACTED]
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[dot-_load_config()]] - `calls` [EXTRACTED]
+- [[SecureBrowser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

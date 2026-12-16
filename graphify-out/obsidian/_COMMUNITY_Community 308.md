@@ -1,46 +1,43 @@
 ---
 type: community
-members: 33
+members: 30
 ---
 
 # Community 308
 
-**Members:** 33 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Access Denied_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Token expired (SSO)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Unable to locate credentials_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[AWS Profile Basics_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[AWS SSO Configuration_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Best Practices_3]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Configuration Files_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Configure New Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Default Profile vs Named Profiles_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Initial SSO Setup_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Login to SSO_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP Not Using Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP-Specific_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 1 Set Environment Variable (Session)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 2 Set Permanently (Shell Config)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 3 Configure in .mcp.json_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Multi-Account AWS Access_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Option 1 Interactive Configuration_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Option 2 Manual Configuration_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Organization_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Quick Reference_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Related Skills_20]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Role_53]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[SKILL_33]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Scenario Development → Production_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Security_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Switch AWS Profile for MCP_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Troubleshooting_6]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Use SSO Profile with MCP_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Using AssumeRole for Cross-Account Access_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[What is an AWS Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[When to Invoke_4]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Folder Structure_1]] - document - .agents/agents/sav.md
+- [[Linking_1]] - document - .agents/agents/sav.md
+- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_1]] - document - .agents/agents/sav.md
+- [[OBSIDIAN VAULT RULES (Follow These Exactly)_1]] - document - .agents/agents/sav.md
+- [[OUTPUT FORMAT_1]] - document - .agents/agents/sav.md
+- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_1]] - document - .agents/agents/sav.md
+- [[System Audit Vault (Obsidian)_1]] - document - .agents/agents/sav.md
+- [[Tags_1]] - document - .agents/agents/sav.md
+- [[YAML Frontmatter_1]] - document - .agents/agents/sav.md
+- [[`00 - START HEREHome.md`_1]] - document - .agents/agents/sav.md
+- [[`00 - START HEREQuick Reference.md`_1]] - document - .agents/agents/sav.md
+- [[`00 - START HERESystem Overview.md`_1]] - document - .agents/agents/sav.md
+- [[`01 - ArchitectureArchitecture Overview.md`_1]] - document - .agents/agents/sav.md
+- [[`01 - ArchitectureData Flow.md`_1]] - document - .agents/agents/sav.md
+- [[`01 - ArchitectureShutdown & Recovery.md`_1]] - document - .agents/agents/sav.md
+- [[`01 - ArchitectureStartup Sequence.md`_1]] - document - .agents/agents/sav.md
+- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_1]] - document - .agents/agents/sav.md
+- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_1]] - document - .agents/agents/sav.md
+- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_1]] - document - .agents/agents/sav.md
+- [[`05 - DependenciesAll Dependencies.md`_1]] - document - .agents/agents/sav.md
+- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_1]] - document - .agents/agents/sav.md
+- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_1]] - document - .agents/agents/sav.md
+- [[`07 - Errors & TroubleshootingError Index.md`_1]] - document - .agents/agents/sav.md
+- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_1]] - document - .agents/agents/sav.md
+- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_1]] - document - .agents/agents/sav.md
+- [[`08 - RunbooksCrash Recovery.md`_1]] - document - .agents/agents/sav.md
+- [[`08 - RunbooksFirst Time Setup.md`_1]] - document - .agents/agents/sav.md
+- [[`08 - RunbooksRestart Procedure.md`_1]] - document - .agents/agents/sav.md
+- [[`09 - DiagramsFull System Flowchart.md`_1]] - document - .agents/agents/sav.md
+- [[`09 - DiagramsStartup Flow Diagram.md`_1]] - document - .agents/agents/sav.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,9 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 897]]
-- 1 edge to [[_COMMUNITY_Community 818]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - degree 16, connects to 3 communities
+- [[System Audit Vault (Obsidian)_1]] - degree 5, connects to 1 community

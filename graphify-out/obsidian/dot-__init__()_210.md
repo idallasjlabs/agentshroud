@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "service.py"
-location: "L81"
+community: "MiddlewareManager"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/MiddlewareManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[PkeStatus]] - `method` [EXTRACTED]
-- [[datetime_9]] - `references` [EXTRACTED]
+- [[Initialize the filter with predefined patterns.]] - `rationale_for` [EXTRACTED]
+- [[XMLLeakFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

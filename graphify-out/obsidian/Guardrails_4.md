@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ab.agent.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
-community: "Skill: Audit Branch (AB) — Merge Regression Detection"
-location: "L232"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L390"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_2]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

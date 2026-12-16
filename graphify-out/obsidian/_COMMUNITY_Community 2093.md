@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2093
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Purpose_31]] - document - .agents/skills/sad/README.md
-- [[README_31]] - document - .agents/skills/sad/README.md
-- [[Related Skills_37]] - document - .agents/skills/sad/README.md
-- [[System Audit Documentation]] - document - .agents/skills/sad/README.md
-- [[Usage_37]] - document - .agents/skills/sad/README.md
+- [[AgentShroud Tagline]] - concept - BRAND.md
+- [[AgentShroud Taglines List]] - document - branding/taglines.json
 
 ## Live Query (requires Dataview plugin)
 

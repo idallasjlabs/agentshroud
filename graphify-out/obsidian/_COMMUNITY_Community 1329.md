@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1329
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Architecture_9]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Files_1]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Security Features]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Technical Details]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[.test_nonce_expired_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.test_nonce_first_use_passes()]] - code - gateway/tests/test_session_security.py
+- [[.test_nonce_generation_unique()]] - code - gateway/tests/test_session_security.py
+- [[.test_nonce_replay_blocked()]] - code - gateway/tests/test_session_security.py
+- [[A freshly generated nonce validates on first use.]] - rationale - gateway/tests/test_session_security.py
+- [[A nonce with a timestamp outside the 5-min window is rejected.]] - rationale - gateway/tests/test_session_security.py
+- [[Each call generates a distinct nonce.]] - rationale - gateway/tests/test_session_security.py
+- [[Replaying the same nonce is rejected.]] - rationale - gateway/tests/test_session_security.py
+- [[TestInstructionNonce]] - code - gateway/tests/test_session_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 837]]
+- 3 edges to [[_COMMUNITY_Community 517]]
 
 ## Top bridge nodes
-- [[Technical Details]] - degree 4, connects to 1 community
+- [[TestInstructionNonce]] - degree 7, connects to 1 community

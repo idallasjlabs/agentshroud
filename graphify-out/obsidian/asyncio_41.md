@@ -1,25 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "hermes_dashboard_ws_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_delete_entry()]] - `references` [EXTRACTED]
-- [[test_delete_nonexistent()]] - `references` [EXTRACTED]
-- [[test_get_entry()]] - `references` [EXTRACTED]
-- [[test_get_stats()_1]] - `references` [EXTRACTED]
-- [[test_initialize_is_idempotent()]] - `references` [EXTRACTED]
-- [[test_query_ledger()]] - `references` [EXTRACTED]
-- [[test_query_with_filter()]] - `references` [EXTRACTED]
-- [[test_query_with_forwarded_to_filter()]] - `references` [EXTRACTED]
-- [[test_query_with_time_filters()]] - `references` [EXTRACTED]
-- [[test_record_entry()]] - `references` [EXTRACTED]
+- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
+- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
+- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
+- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

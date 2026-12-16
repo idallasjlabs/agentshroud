@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "MCPToolCall"
-location: "L529"
+community: "mock_stream"
+location: "L1481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/mock_stream
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_egress_allows_non_url_tool_call()]] - `contains` [EXTRACTED]
+- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/mock_stream

@@ -12,6 +12,6 @@ tags:
 # Q: Can the AI see my personal information?
 
 ## Connections
-- [[FAQ]] - `contains` [EXTRACTED]
+- [[FAQ_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

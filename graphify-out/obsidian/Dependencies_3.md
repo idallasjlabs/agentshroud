@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-ux/SKILL.md"
+source_file: ".cursor/agents/i-ux.md"
 type: "document"
 community: "Skill: UX Expert (UX)"
-location: "L280"
+location: "L282"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Dependencies
 
 ## Connections
-- [[Skill UX Expert (UX)]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1976
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[_mode()]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[check()_5]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[ensure_keychain()]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[get_secret()]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[keychain_get()]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[run_sourced()]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[test-edge-keygen.sh]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[test-edge-keygen.sh script]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[Container Runtime Support (SCRUM-92)]] - document - docker/README.md
+- [[Detection contract]] - document - docker/README.md
+- [[Reproducible dev shell (Nix flake)]] - document - docker/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +18,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1976
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 654]]
+
+## Top bridge nodes
+- [[Container Runtime Support (SCRUM-92)]] - degree 3, connects to 1 community

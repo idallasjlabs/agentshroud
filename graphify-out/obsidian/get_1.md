@@ -11,6 +11,7 @@ tags:
 # get
 
 ## Connections
-- [[list_pending_approvals()_1]] - `references` [EXTRACTED]
+- [[health_check()]] - `references` [EXTRACTED]
+- [[health_check_detail()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fastapimd

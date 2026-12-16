@@ -12,6 +12,6 @@ tags:
 # After Config Change
 
 ## Connections
-- [[Restart Procedure_1]] - `contains` [EXTRACTED]
+- [[Restart Procedure]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Restart_Procedure

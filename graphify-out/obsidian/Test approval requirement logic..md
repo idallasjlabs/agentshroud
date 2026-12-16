@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "rationale"
-community: "test_mfa_guard.py"
+community: "EdgeStore"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # Test approval requirement logic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_requires_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/EdgeStore

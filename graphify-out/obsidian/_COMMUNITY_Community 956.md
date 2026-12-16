@@ -1,34 +1,27 @@
 ---
 type: community
-members: 21
+members: 14
 ---
 
 # Community 956
 
-**Members:** 21 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Change Documentation_5]] - document - .opencode/agents/i-ps.md
-- [[2. Testing Evidence_5]] - document - .opencode/agents/i-ps.md
-- [[3. Backups & Rollback_5]] - document - .opencode/agents/i-ps.md
-- [[4. Blast Radius_11]] - document - .opencode/agents/i-ps.md
-- [[5. Observability_5]] - document - .opencode/agents/i-ps.md
-- [[6. Security_5]] - document - .opencode/agents/i-ps.md
-- [[7. Communication_5]] - document - .opencode/agents/i-ps.md
-- [[8. Service Control Commands_5]] - document - .opencode/agents/i-ps.md
-- [[Emergency Stop (P1 Incidents Only)_5]] - document - .opencode/agents/i-ps.md
-- [[If Something Goes Wrong_5]] - document - .opencode/agents/i-ps.md
-- [[Immediate (0–15 min)_5]] - document - .opencode/agents/i-ps.md
-- [[Invoke Before_5]] - document - .opencode/agents/i-ps.md
-- [[Pause Before Testing (Copy-Paste Ready)_5]] - document - .opencode/agents/i-ps.md
-- [[Post-Deployment Verification_5]] - document - .opencode/agents/i-ps.md
-- [[Pre-Deployment Checklist_5]] - document - .opencode/agents/i-ps.md
-- [[Resume After Testing (MANDATORY)_5]] - document - .opencode/agents/i-ps.md
-- [[Role_207]] - document - .opencode/agents/i-ps.md
-- [[Short-Term (15 min – 24 hr)_5]] - document - .opencode/agents/i-ps.md
-- [[Sign-Off_5]] - document - .opencode/agents/i-ps.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - document - .opencode/agents/i-ps.md
-- [[i-ps_3]] - document - .opencode/agents/i-ps.md
+- [[.ompagentsapollo]] - document - .omp/agents/apollo.md
+- [[API Call Structure_4]] - document - .omp/agents/apollo.md
+- [[Apollo — Audio Systems Producer_4]] - document - .omp/agents/apollo.md
+- [[Audio Quality Settings_4]] - document - .omp/agents/apollo.md
+- [[Error Handling_5]] - document - .omp/agents/apollo.md
+- [[Input Requirements_8]] - document - .omp/agents/apollo.md
+- [[Output_4]] - document - .omp/agents/apollo.md
+- [[Primary API Text-to-Dialogue_4]] - document - .omp/agents/apollo.md
+- [[Quality Checklist_8]] - document - .omp/agents/apollo.md
+- [[Quick Mode Create Podcast API_4]] - document - .omp/agents/apollo.md
+- [[Role_32]] - document - .omp/agents/apollo.md
+- [[Script Parsing_4]] - document - .omp/agents/apollo.md
+- [[Technical Specification_4]] - document - .omp/agents/apollo.md
+- [[Voice Configuration_4]] - document - .omp/agents/apollo.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,6 +12,6 @@ tags:
 # Middleware Manager - P1 Security Hardening Orchestrates security modules for…
 
 ## Connections
-- [[middleware.py_2]] - `rationale_for` [EXTRACTED]
+- [[middleware.py]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/middlewarepy

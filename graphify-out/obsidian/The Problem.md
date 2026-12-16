@@ -1,17 +1,17 @@
 ---
-source_file: "docs/setup/IMESSAGE_FIX.md"
+source_file: "docs/archive/ANNOUNCEMENT.md"
 type: "document"
-community: "iMessage Integration Fix - Using imsg + imessage-exporter"
-location: "L22"
+community: "One Shroud Over Every Wire: A Story About Trust, Isolation, and AI Assistants"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iMessage_Integration_Fix_-_Using_imsg__imessage-exporter
+  - community/One_Shroud_Over_Every_Wire_A_Story_About_Trust_Isolation_and_AI_Assistants
 ---
 
 # The Problem
 
 ## Connections
-- [[iMessage Integration Fix - Using imsg + imessage-exporter]] - `contains` [EXTRACTED]
+- [[One Shroud Over Every Wire A Story About Trust, Isolation, and AI Assistants]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iMessage_Integration_Fix_-_Using_imsg__imessage-exporter
+#graphify/document #graphify/EXTRACTED #community/One_Shroud_Over_Every_Wire_A_Story_About_Trust_Isolation_and_AI_Assistants

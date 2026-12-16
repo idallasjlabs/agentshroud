@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_dns_filter.py"
+source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "middleware.py"
-location: "L24"
+community: "TrustManager"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TrustManager
 ---
 
 # strict_config()
 
 ## Connections
-- [[DNSFilterConfig]] - `uses` [INFERRED]
-- [[fixture_41]] - `references` [EXTRACTED]
-- [[test_dns_filter.py]] - `contains` [EXTRACTED]
+- [[Config with strict thresholds.]] - `rationale_for` [EXTRACTED]
+- [[TrustConfig]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[fixture_9]] - `references` [EXTRACTED]
+- [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

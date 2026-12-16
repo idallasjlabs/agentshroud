@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestContainerRuntimeIsolation"
+community: "_w"
 location: "L944"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestContainerRuntimeIsolation
+  - community/_w
 ---
 
 # .test_namespace_check_exception_assumes_isolated()
@@ -16,4 +16,4 @@ tags:
 - [[_w()]] - `calls` [EXTRACTED]
 - [[raising_path()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestContainerRuntimeIsolation
+#graphify/code #graphify/EXTRACTED #community/_w

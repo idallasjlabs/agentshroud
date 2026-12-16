@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docker/config/hermes/skills/i-sec/README.md"
 type: "document"
-community: "Community 1284"
-location: "L15"
+community: "Community 83"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1284
+  - community/Community_83
 ---
 
 # Purpose
 
 ## Connections
-- [[httpx_1]] - `contains` [EXTRACTED]
+- [[Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1284
+#graphify/document #graphify/EXTRACTED #community/Community_83

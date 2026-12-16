@@ -12,7 +12,7 @@ tags:
 # .exchange_identity_assertion()
 
 ## Connections
-- [[Any_15]] - `references` [EXTRACTED]
+- [[Any_70]] - `references` [EXTRACTED]
 - [[GatewayBackedProvider]] - `method` [EXTRACTED]
 - [[OAuthToken]] - `references` [EXTRACTED]
 - [[TokenError]] - `calls` [INFERRED]

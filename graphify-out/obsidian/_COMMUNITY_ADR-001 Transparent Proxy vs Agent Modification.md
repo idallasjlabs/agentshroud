@@ -12,16 +12,16 @@ members: 16
 - [[ADR-001 Transparent Proxy vs Agent Modification]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 - [[Agent Modification Cons]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 - [[Agent Modification Pros]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
-- [[Consequences_4]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
-- [[Context_7]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
-- [[Decision_7]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Consequences_8]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Context_12]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Decision_11]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 - [[Implementation Strategy_1]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 - [[Key Considerations]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
-- [[Mitigation Strategies]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
-- [[Negative Consequences_3]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
-- [[Positive Consequences_3]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Mitigation Strategies_1]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Negative Consequences_7]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Positive Consequences_7]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 - [[Risk Assessment]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
-- [[Status_7]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Status_10]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 - [[Transparent Proxy Cons]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 - [[Transparent Proxy Pros]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 
@@ -36,4 +36,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Credential Security Policy]]
 
 ## Top bridge nodes
-- [[Decision_7]] - degree 3, connects to 1 community
+- [[Decision_11]] - degree 3, connects to 1 community

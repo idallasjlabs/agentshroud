@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # Any
 
 ## Connections
-- [[_decode()]] - `references` [EXTRACTED]
-- [[verify_signature_only()]] - `references` [EXTRACTED]
+- [[dot-_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

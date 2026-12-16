@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/web_proxypy
 ---
 
 # str
 
 ## Connections
-- [[SubagentEventType]] - `inherits` [EXTRACTED]
+- [[ProxyAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

@@ -16,7 +16,7 @@ tags:
 - [[dot-_local_secondary_failover_request()]] - `calls` [EXTRACTED]
 - [[LLMProxy]] - `method` [EXTRACTED]
 - [[Resolve the local backend for failover dispatch via LOCAL_MODEL_ROUTES.…]] - `rationale_for` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
 - [[test_local_failover_base_other_gemma_models_still_route_to_lmstudio()]] - `calls` [EXTRACTED]
 - [[test_local_failover_base_other_qwen3_models_still_route_to_lmstudio()]] - `calls` [EXTRACTED]
 - [[test_local_failover_base_routes_fieldflare_gemma_before_generic_gemma()]] - `calls` [EXTRACTED]

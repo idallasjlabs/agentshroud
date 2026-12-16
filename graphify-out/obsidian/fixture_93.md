@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestProductionCompose"
+community: "test_privilege_separation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProductionCompose
+  - community/test_privilege_separationpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-compose()]] - `references` [EXTRACTED]
-- [[dot-compose()_1]] - `references` [EXTRACTED]
-- [[dot-compose()_2]] - `references` [EXTRACTED]
+- [[enforce_config()]] - `references` [EXTRACTED]
+- [[middleware_manager()]] - `references` [EXTRACTED]
+- [[strict_sandbox()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProductionCompose
+#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy

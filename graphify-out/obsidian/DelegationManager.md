@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "DelegationManager"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/DelegationManager
 ---
 
 # DelegationManager
 
 ## Connections
-- [[dot-__init__()_7]] - `method` [EXTRACTED]
+- [[dot-__init__()_58]] - `method` [EXTRACTED]
 - [[dot-_cleanup_expired()]] - `method` [EXTRACTED]
 - [[dot-_load()]] - `method` [EXTRACTED]
 - [[dot-_require_owner()]] - `method` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[mgr()]] - `uses` [INFERRED]
+- [[mgr()_1]] - `uses` [INFERRED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/DelegationManager

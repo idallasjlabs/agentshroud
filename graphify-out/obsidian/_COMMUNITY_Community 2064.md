@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2064
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller_1]] - document - .agents/skills/athena/README.md
-- [[Purpose_1]] - document - .agents/skills/athena/README.md
-- [[README_1]] - document - .agents/skills/athena/README.md
-- [[Related Skills_4]] - document - .agents/skills/athena/README.md
-- [[Usage_4]] - document - .agents/skills/athena/README.md
+- [[.agentsagentsi-incident-response]] - document - .agents/agents/i-incident-response.md
+- [[Skill incident-response_3]] - document - .agents/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 

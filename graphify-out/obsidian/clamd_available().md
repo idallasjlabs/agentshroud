@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[True if clamd accepts connections on its socket. Connects rather than testing…]] - `rationale_for` [EXTRACTED]
-- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[preferred_scan_binary()]] - `calls` [EXTRACTED]
 - [[test_clamd_available_false_for_stale_socket_left_by_killed_daemon()]] - `calls` [EXTRACTED]
 - [[test_clamd_available_false_when_socket_missing()]] - `calls` [EXTRACTED]

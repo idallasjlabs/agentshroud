@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-bdd.md
 
 ## Connections
-- [[Skill bdd_3]] - `contains` [EXTRACTED]
+- [[Skill bdd_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/cursor/agents/i-bddmd

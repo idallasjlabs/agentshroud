@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-ux/SKILL.md"
+source_file: ".omp/agents/i-ux.md"
 type: "document"
-community: "Community 267"
-location: "L163"
+community: "Community 304"
+location: "L165"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_304
 ---
 
 # Field Design Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Form UX_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_267
+#graphify/document #graphify/EXTRACTED #community/Community_304

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: ".omp/agents/i-gg.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
+community: "Skill: Git Workflow Guardian (GIT-GUARD)"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
+- [[Skill Git Workflow Guardian (GIT-GUARD)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD

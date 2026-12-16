@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_gateway_email_service.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "GatewayEmailService"
-location: "L167"
+community: ".test_hello_message_not_dispatched"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/test_hello_message_not_dispatched
 ---
 
 # send()
 
 ## Connections
-- [[dot-test_email_send_routes_through_injectable_service()]] - `contains` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/test_hello_message_not_dispatched

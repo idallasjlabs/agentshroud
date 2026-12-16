@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-production.agent.md"
+source_file: "docker/config/openclaw/skills/i-production/SKILL.md"
 type: "document"
-community: "Community 1168"
-location: "L11"
+community: "Community 742"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1168
+  - community/Community_742
 ---
 
 # Skill: Incident Response (INCIDENT)
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Incident Response Workflow_3]] - `contains` [EXTRACTED]
 - [[Post-Incident_3]] - `contains` [EXTRACTED]
-- [[Role_136]] - `contains` [EXTRACTED]
+- [[Role_150]] - `contains` [EXTRACTED]
 - [[Severity Matrix_3]] - `contains` [EXTRACTED]
-- [[i-production.agent]] - `contains` [EXTRACTED]
+- [[openclawskillsi-productionSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1168
+#graphify/document #graphify/EXTRACTED #community/Community_742

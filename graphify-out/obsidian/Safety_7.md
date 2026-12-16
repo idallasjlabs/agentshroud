@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-pr/SKILL.md"
+source_file: ".agents/skills/i-pr/SKILL.md"
 type: "document"
-community: "Community 966"
-location: "L34"
+community: "Community 1277"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_966
+  - community/Community_1277
 ---
 
 # Safety
 
 ## Connections
-- [[Content Requirements_7]] - `contains` [EXTRACTED]
+- [[Content Requirements_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_966
+#graphify/document #graphify/EXTRACTED #community/Community_1277

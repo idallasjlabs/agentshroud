@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-socrates/SKILL.md"
+source_file: ".agents/agents/atlas.md"
 type: "document"
-community: "Community 529"
-location: "L8"
+community: "Community 732"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_529
+  - community/Community_732
 ---
 
 # Role
 
 ## Connections
-- [[Socrates — Dialogue Architect_10]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_529
+#graphify/document #graphify/EXTRACTED #community/Community_732

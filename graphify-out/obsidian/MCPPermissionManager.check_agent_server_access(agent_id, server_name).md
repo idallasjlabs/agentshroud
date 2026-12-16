@@ -12,6 +12,6 @@ tags:
 # MCPPermissionManager.check_agent_server_access(agent_id, server_name)
 
 ## Connections
-- [[Function Details_8]] - `contains` [EXTRACTED]
+- [[Function Details_27]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

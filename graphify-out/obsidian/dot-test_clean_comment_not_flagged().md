@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "TestHiddenContent"
+community: "WebProxy"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHiddenContent
+  - community/WebProxy
 ---
 
 # .test_clean_comment_not_flagged()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestHiddenContent]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHiddenContent
+#graphify/code #graphify/EXTRACTED #community/WebProxy

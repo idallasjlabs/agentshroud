@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "mock_stream"
-location: "L1481"
+community: "EgressAction"
+location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/EgressAction
 ---
 
 # __init__()
 
 ## Connections
-- [[test_call_agent_uses_structured_timeout()]] - `contains` [EXTRACTED]
+- [[dot-test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/EgressAction

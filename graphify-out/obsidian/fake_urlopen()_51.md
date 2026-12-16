@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "PassthroughPipeline"
-location: "L5291"
+community: "_make_update"
+location: "L554"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/_make_update
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_healthcheck_local_notice_dedupe_handles_missing_update_id()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_whoami_uses_local_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/_make_update

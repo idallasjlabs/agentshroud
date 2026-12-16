@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "_run_asgi"
+community: "_FakeWSConnect"
 location: "L4763"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_asgi
+  - community/_FakeWSConnect
 ---
 
 # slack_ws_relay()
@@ -19,4 +19,4 @@ tags:
 - [[upstream()]] - `indirect_call` [INFERRED]
 - [[websocket_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_asgi
+#graphify/code #graphify/EXTRACTED #community/_FakeWSConnect

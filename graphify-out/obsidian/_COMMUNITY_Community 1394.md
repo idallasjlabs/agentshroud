@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1394
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SKILL_215]] - document - skills/openclaw/eightctl/SKILL.md
-- [[eightctl]] - document - skills/openclaw/eightctl/SKILL.md
-- [[eightctl CLI]] - concept - skills/openclaw/eightctl/SKILL.md
+- [[Common Injection Signatures Detected]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
+- [[False Positive (Legitimate Content Blocked)]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
+- [[HTTP 400 — Prompt Injection Detected]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
+- [[Prompt Injection Blocks_2]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
+- [[Prompt Injection Blocks_1]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
+- [[Prompt Injection in Monitor Mode]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
+- [[Related Notes_50]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
+- [[Tool Result Injections]] - document - docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +23,9 @@ members: 3
 TABLE source_file, type FROM #community/Community_1394
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Prompt Injection Blocks_1]] - degree 2, connects to 1 community

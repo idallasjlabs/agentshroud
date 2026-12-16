@@ -1,23 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: ".process_request"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/process_request
+  - community/lifespanpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_analyze_request_for_rbac()]] - `references` [EXTRACTED]
-- [[dot-_check_cross_session_access()]] - `references` [EXTRACTED]
-- [[dot-_check_rbac_permissions()]] - `references` [EXTRACTED]
-- [[dot-_enforce_session_isolation()]] - `references` [EXTRACTED]
-- [[dot-_extract_user_id()]] - `references` [EXTRACTED]
-- [[dot-_is_tool_call_request()]] - `references` [EXTRACTED]
-- [[dot-process_request()]] - `references` [EXTRACTED]
-- [[dot-process_tool_result()]] - `references` [EXTRACTED]
+- [[dot-__init__()_3]] - `references` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
+- [[dot-get_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/process_request
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

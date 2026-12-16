@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "DelegationManager"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/DelegationManager
 ---
 
 # .revoke_all_for_user()
@@ -17,4 +17,4 @@ tags:
 - [[DelegationManager]] - `method` [EXTRACTED]
 - [[Revoke all delegations for a specific user. Returns count removed.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/DelegationManager

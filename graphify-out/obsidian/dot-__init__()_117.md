@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/git_guard.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "GitGuard"
-location: "L52"
+community: "test_edge_service_routes.py"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args mode 'monitor' (log findings) or 'enforce' (quarantine suspicious files)]] - `rationale_for` [EXTRACTED]
-- [[GitGuard]] - `method` [EXTRACTED]
+- [[Raises]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

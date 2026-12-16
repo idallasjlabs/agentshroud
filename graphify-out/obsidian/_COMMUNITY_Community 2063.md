@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2063
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.__init__()_5]] - code - gateway/approval_queue/queue.py
-- [[._load_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[ApprovalQueueConfig_1]] - code - gateway/approval_queue/queue.py
-- [[Initialize approval queue          Args             config Approval queue conf]] - rationale - gateway/approval_queue/queue.py
-- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
-- [[MFAGuard_1]] - code - gateway/approval_queue/queue.py
+- [[.agentsagentsi-gitops]] - document - .agents/agents/i-gitops.md
+- [[Skill gitops_2]] - document - .agents/agents/i-gitops.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +17,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_2063
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 7]]
-
-## Top bridge nodes
-- [[.__init__()_5]] - degree 5, connects to 1 community
-- [[._load_pending_store()]] - degree 3, connects to 1 community

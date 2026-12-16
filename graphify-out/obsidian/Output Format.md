@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-atlas.agent.md"
+source_file: ".github/agents/i-sec.agent.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
-location: "L31"
+community: "Skill: Security Review (SEC)"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Skill_Security_Review_SEC
 ---
 
 # Output Format
 
 ## Connections
-- [[Atlas — Curriculum Architect]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_module_stats.py"
+community: "AgentRegistry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/AgentRegistry
 ---
 
 # Enum
 
 ## Connections
-- [[Decision]] - `inherits` [EXTRACTED]
-- [[module_stats.py]] - `imports_from` [EXTRACTED]
+- [[IsolationStatus]] - `inherits` [EXTRACTED]
+- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

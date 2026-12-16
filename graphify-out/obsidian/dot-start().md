@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/security/cron_state_monitor.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L291"
+community: "._extract_egress_targets"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/_extract_egress_targets
 ---
 
 # .start()
 
 ## Connections
-- [[dot-_run()]] - `calls` [EXTRACTED]
-- [[CronStateMonitor]] - `method` [EXTRACTED]
-- [[Start the poll loop as an asyncio task (idempotent).]] - `rationale_for` [EXTRACTED]
-- [[Task]] - `references` [EXTRACTED]
+- [[dot-send_request()_2]] - `calls` [EXTRACTED]
+- [[Start the MCP server process.]] - `rationale_for` [EXTRACTED]
+- [[StdioConnection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets

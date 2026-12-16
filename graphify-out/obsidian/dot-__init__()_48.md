@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "TokenValidator"
-location: "L52"
+community: "_FakeBus"
+location: "L605"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/_FakeBus
 ---
 
 # .__init__()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[_FakeBus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/_FakeBus

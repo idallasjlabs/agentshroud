@@ -12,7 +12,7 @@ tags:
 # .test_four_clean_but_stale()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
 - [[_mock_dir_with_files()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestScoreVulnerabilityManagement

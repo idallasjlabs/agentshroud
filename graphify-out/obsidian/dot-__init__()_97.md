@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/cross_bot_trust_ledger.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "TrustManager"
-location: "L148"
+community: "EdgeStore"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[CrossBotTrustLedger]] - `method` [EXTRACTED]
-- [[TrustDecayPolicy]] - `calls` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayBackedProvider]] - `method` [EXTRACTED]
+- [[GatewayClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

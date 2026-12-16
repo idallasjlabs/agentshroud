@@ -12,8 +12,8 @@ tags:
 # .check_async()
 
 ## Connections
-- [[dot-_record()_2]] - `calls` [EXTRACTED]
-- [[dot-check()_6]] - `calls` [EXTRACTED]
+- [[dot-_record()]] - `calls` [EXTRACTED]
+- [[dot-check()]] - `calls` [EXTRACTED]
 - [[Async egress check with interactive approval for unknown domains.]] - `rationale_for` [EXTRACTED]
 - [[EgressAttempt]] - `references` [EXTRACTED]
 - [[EgressFilter]] - `method` [EXTRACTED]

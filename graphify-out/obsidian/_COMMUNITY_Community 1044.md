@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1044
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[._patch_all()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_all_clean()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_all_not_run_is_not_configured()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_critical_dominates()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_high_means_warning()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Any_78]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAggregateResults_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[_stub_summary()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.ompagentssf]] - document - .omp/agents/sf.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_4]] - document - .omp/agents/sf.md
+- [[Command Map_4]] - document - .omp/agents/sf.md
+- [[Data investigation_4]] - document - .omp/agents/sf.md
+- [[Failed deploy triage_4]] - document - .omp/agents/sf.md
+- [[Identity_4]] - document - .omp/agents/sf.md
+- [[Operating Rules (non-negotiable)_4]] - document - .omp/agents/sf.md
+- [[Output Format_20]] - document - .omp/agents/sf.md
+- [[Risks_4]] - document - .omp/agents/sf.md
+- [[Safe deploy_4]] - document - .omp/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent_4]] - document - .omp/agents/sf.md
+- [[Verify the Environment_4]] - document - .omp/agents/sf.md
+- [[Workflows_4]] - document - .omp/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +28,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1044
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 516]]
-
-## Top bridge nodes
-- [[TestAggregateResults_1]] - degree 6, connects to 1 community
-- [[_stub_summary()]] - degree 3, connects to 1 community

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/test_e2e_proxypy
 ---
 
 # str
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
+- [[PipelineAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

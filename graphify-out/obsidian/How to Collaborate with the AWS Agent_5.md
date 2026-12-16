@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/eightd-root-cause-analysis.md"
+source_file: ".github/agents/i-eightd.agent.md"
 type: "document"
-community: "Community 802"
-location: "L430"
+community: "Community 464"
+location: "L434"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/Community_464
 ---
 
 # How to Collaborate with the AWS Agent
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Agent Interaction Protocol_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_802
+#graphify/document #graphify/EXTRACTED #community/Community_464

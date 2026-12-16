@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Non-HTTP bytes (e.g. TLS ClientHello) must be dropped without proxying.]] - `rationale_for` [EXTRACTED]
-- [[__init__()_21]] - `contains` [EXTRACTED]
+- [[__init__()_19]] - `contains` [EXTRACTED]
 - [[_fake_open_connection()]] - `contains` [EXTRACTED]
 - [[_fake_reader_factory()]] - `contains` [EXTRACTED]
-- [[asyncio_86]] - `references` [EXTRACTED]
+- [[asyncio_72]] - `references` [EXTRACTED]
 - [[close()_3]] - `contains` [EXTRACTED]
 - [[drain()]] - `contains` [EXTRACTED]
 - [[get_extra_info()]] - `contains` [EXTRACTED]

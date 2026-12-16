@@ -15,7 +15,7 @@ tags:
 - [[S15 asb _preserve_nonempty_secrets restores emptymissing values and keeps new non-empty ones]] - `semantically_similar_to` [INFERRED]
 - [[_assert_head_unchanged()]] - `references` [EXTRACTED]
 - [[_record_head()]] - `references` [EXTRACTED]
-- [[err()]] - `references` [EXTRACTED]
-- [[log()_1]] - `references` [EXTRACTED]
+- [[err()_2]] - `references` [EXTRACTED]
+- [[log()_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_cron_state_monitor.py"
+source_file: "gateway/tests/test_jira_dev_ticket.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L197"
+community: "test_jira_dev_ticket.py"
+location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/test_jira_dev_ticketpy
 ---
 
 # .__call__()
 
 ## Connections
-- [[_DedupDispatchFake]] - `method` [EXTRACTED]
+- [[_MockTransport]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/test_jira_dev_ticketpy

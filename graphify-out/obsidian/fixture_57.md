@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "context_guard.py"
+community: "TestProductionCompose"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/TestProductionCompose
 ---
 
 # fixture
 
 ## Connections
-- [[guard()]] - `references` [EXTRACTED]
-- [[scorer()]] - `references` [EXTRACTED]
+- [[dot-compose()]] - `references` [EXTRACTED]
+- [[dot-compose()_1]] - `references` [EXTRACTED]
+- [[dot-compose()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/TestProductionCompose

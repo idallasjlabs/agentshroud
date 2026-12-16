@@ -12,13 +12,13 @@ tags:
 # api.py
 
 ## Connections
-- [[Key Endpoints_1]] - `contains` [EXTRACTED]
-- [[Purpose_72]] - `contains` [EXTRACTED]
+- [[Key Endpoints]] - `contains` [EXTRACTED]
+- [[Purpose_17]] - `contains` [EXTRACTED]
 - [[Pydantic Models]] - `contains` [EXTRACTED]
-- [[Related Notes_35]] - `contains` [EXTRACTED]
-- [[Responsibilities_45]] - `contains` [EXTRACTED]
+- [[Related Notes_21]] - `contains` [EXTRACTED]
+- [[Responsibilities_12]] - `contains` [EXTRACTED]
 - [[Runtime Engine Integration]] - `contains` [EXTRACTED]
-- [[Security_8]] - `contains` [EXTRACTED]
+- [[Security_1]] - `contains` [EXTRACTED]
 - [[api.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/apipy

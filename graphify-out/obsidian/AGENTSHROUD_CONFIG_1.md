@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[AGENTSHROUD_CONFIG]] - `contains` [EXTRACTED]
 - [[Default Search Order (when NOT set)]] - `contains` [EXTRACTED]
-- [[Description_13]] - `contains` [EXTRACTED]
-- [[Related Notes_58]] - `contains` [EXTRACTED]
-- [[Usage_29]] - `contains` [EXTRACTED]
+- [[Description_8]] - `contains` [EXTRACTED]
+- [[Related Notes_47]] - `contains` [EXTRACTED]
+- [[Usage_6]] - `contains` [EXTRACTED]
 - [[When to Set]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AGENTSHROUD_CONFIG

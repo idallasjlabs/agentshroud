@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1356
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[4. Function Call Exposure (XML Leak)]] - document - docs/project/REPORTED_ISSUES.md
-- [[5. ContextGuard False Positives (Collaborator Block)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[5. `main.py` Async Bug in Email Module]] - document - docs/project/REPORTED_ISSUES.md
-- [[6. SSH Bypass in `is_auto_approved`]] - document - docs/project/REPORTED_ISSUES.md
-- [[6. iMessage Integration Permissions]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[7. CI Safety Issue Pytest Exit Codes Swallowed]] - document - docs/project/REPORTED_ISSUES.md
-- [[7. SMTP Port Blocks (Email Failures)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[8. ForwardResponse Type Mismatch]] - document - docs/project/REPORTED_ISSUES.md
-- [[🟠 HIGH Security & Core Logic Issues]] - document - docs/project/REPORTED_ISSUES.md
-- [[🟠 HIGH Security & Logic Issues]] - document - docs/project/TELEGRAM_ISSUES.md
+- [[.agentsagentshermes]] - document - .agents/agents/hermes.md
+- [[Hermes — Reference Verifier]] - document - .agents/agents/hermes.md
+- [[Input Requirements_29]] - document - .agents/agents/hermes.md
+- [[Output Format_44]] - document - .agents/agents/hermes.md
+- [[Persona_23]] - document - .agents/agents/hermes.md
+- [[Quality Checklist_29]] - document - .agents/agents/hermes.md
+- [[Role_94]] - document - .agents/agents/hermes.md
+- [[System Prompt_23]] - document - .agents/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_1356
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 501]]
-- 1 edge to [[_COMMUNITY_Community 718]]
-
-## Top bridge nodes
-- [[🟠 HIGH Security & Logic Issues]] - degree 10, connects to 2 communities
-- [[🟠 HIGH Security & Core Logic Issues]] - degree 6, connects to 1 community

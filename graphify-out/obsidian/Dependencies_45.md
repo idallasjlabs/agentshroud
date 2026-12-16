@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
-community: "Community 1035"
-location: "L246"
+community: "Community 634"
+location: "L300"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1035
+  - community/Community_634
 ---
 
 # Dependencies
 
 ## Connections
-- [[→ {site site1, test_mode True, output_prefix _testsite1}_7]] - `contains` [EXTRACTED]
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1035
+#graphify/document #graphify/EXTRACTED #community/Community_634

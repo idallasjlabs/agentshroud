@@ -1,33 +1,37 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # Community 501
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[1. Anthropic API Credits Exhausted]] - document - docs/project/REPORTED_ISSUES.md
-- [[10. Colima VM Internet Connectivity Loss]] - document - docs/project/REPORTED_ISSUES.md
-- [[11. Missing Test Coverage for Core Modules]] - document - docs/project/REPORTED_ISSUES.md
-- [[12. PII Redaction Issues]] - document - docs/project/REPORTED_ISSUES.md
-- [[13. Duplicate Imports & Verbose Pydantic Init]] - document - docs/project/REPORTED_ISSUES.md
-- [[14. Hardcoded Database Paths]] - document - docs/project/REPORTED_ISSUES.md
-- [[15. Debug Artifacts in Production Code]] - document - docs/project/REPORTED_ISSUES.md
-- [[16. Missing Newlines]] - document - docs/project/REPORTED_ISSUES.md
-- [[17. Hardcoded JWT Metadata]] - document - docs/project/REPORTED_ISSUES.md
-- [[2. iMessage Integration Permission Denied]] - document - docs/project/REPORTED_ISSUES.md
-- [[3. Unpinned Base Image in Dockerfile]] - document - docs/project/REPORTED_ISSUES.md
-- [[9. Streaming Responses Bypass Outbound Filtering]] - document - docs/project/REPORTED_ISSUES.md
-- [[AgentShroud Consolidated Issues Report]] - document - docs/project/REPORTED_ISSUES.md
-- [[AgentShroud™ Consolidated Issues Report]] - document - docs/project/REPORTED_ISSUES.md
-- [[REPORTED_ISSUES]] - document - docs/project/REPORTED_ISSUES.md
-- [[📁 Infrastructure Limitations]] - document - docs/project/REPORTED_ISSUES.md
-- [[📝 General TODOs & Wishlist]] - document - docs/project/REPORTED_ISSUES.md
-- [[🔴 CRITICAL Operational Blockers]] - document - docs/project/REPORTED_ISSUES.md
-- [[🔵 LOW Improvements & Formatting]] - document - docs/project/REPORTED_ISSUES.md
-- [[🟡 MEDIUM Technical Debt & Bugs]] - document - docs/project/REPORTED_ISSUES.md
+- [[.opencodeagentsmac-app-discovery]] - document - .opencode/agents/mac-app-discovery.md
+- [[1. System Profiler (most comprehensive single source)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[10. Spotlight Catch-All_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[2. Applications Folders (catch drag-and-drop installs)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[3. Homebrew (formulae + casks)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[4. Mac App Store (via `mas` CLI)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[5. Setapp Detection_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[6. Package Receipts (direct .pkg installs)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[7. CLI Tools & Utilities (non-.app installs)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[8. Launch Agents & Daemons (background services)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[9. Browser Extensions (optional but useful)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Discovery Strategy_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Error Handling_17]] - document - .opencode/agents/mac-app-discovery.md
+- [[Future Extensions (for collaborative sharing)_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Mac App Discovery Skill_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Performance Notes_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 1 — Raw Collection_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 2 — Deduplication & Normalization_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 3 — Categorization_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 4 — Enrichment_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[Phase 5 — Output Generation_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[When to Use This Skill_7]] - document - .opencode/agents/mac-app-discovery.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +39,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_501
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1356]]
-- 1 edge to [[_COMMUNITY_Community 817]]
-
-## Top bridge nodes
-- [[AgentShroud Consolidated Issues Report]] - degree 8, connects to 2 communities
-- [[AgentShroud™ Consolidated Issues Report]] - degree 7, connects to 1 community

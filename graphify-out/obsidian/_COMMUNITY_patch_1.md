@@ -22,7 +22,7 @@ members: 15
 - [[dot-test_start_request_tracking_survives_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestCpuMemoryDiskLimits]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestUsageStatsAndTracking]] - code - gateway/tests/test_resource_guard_limits.py
-- [[patch_2]] - code
+- [[patch_7]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -14,7 +14,7 @@ tags:
 - [[Athena — Knowledge Distiller (SKILL)]] - `shares_data_with` [INFERRED]
 - [[Atlas — Curriculum Architect (README)]] - `references` [INFERRED]
 - [[Bloom's Taxonomy]] - `references` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context_3]] - `references` [EXTRACTED]
+- [[OKE Channel — CPA Exam Context]] - `references` [EXTRACTED]
 - [[curriculum.md Output Template]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

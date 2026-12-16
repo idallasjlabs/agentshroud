@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "MCPServerConfig"
-location: "L263"
+community: ".test_hello_message_not_dispatched"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/test_hello_message_not_dispatched
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-_fake_aiohttp()]] - `contains` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/code #graphify/EXTRACTED #community/test_hello_message_not_dispatched

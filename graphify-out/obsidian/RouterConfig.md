@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "load_config"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/load_config
 ---
 
 # RouterConfig
 
 ## Connections
-- [[dot-__init__()_94]] - `references` [EXTRACTED]
+- [[dot-__init__()_77]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-test_invalid_router_url_rejected()]] - `calls` [EXTRACTED]
@@ -32,8 +32,8 @@ tags:
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[ingest_apirouter.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
+- [[router()]] - `uses` [INFERRED]
 - [[router()_1]] - `uses` [INFERRED]
-- [[router()_3]] - `uses` [INFERRED]
 - [[router_config()]] - `uses` [INFERRED]
 - [[test_config()]] - `uses` [INFERRED]
 - [[test_config()_1]] - `uses` [INFERRED]
@@ -53,4 +53,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/load_config

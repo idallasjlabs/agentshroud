@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_ctx"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_ctx
 ---
 
 # .test_expired_is_denied()
@@ -15,4 +15,4 @@ tags:
 - [[TestNoApprovalNoExecution]] - `method` [EXTRACTED]
 - [[_ctx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_ctx

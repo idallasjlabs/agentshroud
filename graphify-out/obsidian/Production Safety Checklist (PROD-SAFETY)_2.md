@@ -1,21 +1,20 @@
 ---
 source_file: "docker/config/openclaw/skills/i-ps/README.md"
 type: "document"
-community: "Community 1239"
+community: "Community 1705"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/Community_1705
 ---
 
 # Production Safety Checklist (PROD-SAFETY)
 
 ## Connections
-- [[Purpose_99]] - `contains` [EXTRACTED]
-- [[README_104]] - `contains` [EXTRACTED]
-- [[Related Skills_123]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[Usage_125]] - `contains` [EXTRACTED]
+- [[Purpose_145]] - `contains` [EXTRACTED]
+- [[Related Skills_75]] - `contains` [EXTRACTED]
+- [[Usage_85]] - `contains` [EXTRACTED]
+- [[openclawskillsi-psREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1239
+#graphify/document #graphify/EXTRACTED #community/Community_1705

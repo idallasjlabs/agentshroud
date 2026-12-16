@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "lifespan.py"
 location: "L383"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/lifespanpy
 ---
 
 # _BrokenOutputCanary
@@ -17,4 +17,4 @@ tags:
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

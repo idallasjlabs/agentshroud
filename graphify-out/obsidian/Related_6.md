@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
 type: "document"
-community: "auth.py"
-location: "L80"
+community: "ssh_config.py"
+location: "L73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/authpy
+  - community/ssh_configpy
 ---
 
 # Related
 
 ## Connections
-- [[auth.py_1]] - `contains` [EXTRACTED]
+- [[ssh_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/authpy
+#graphify/document #graphify/EXTRACTED #community/ssh_configpy

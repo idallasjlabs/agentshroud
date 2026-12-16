@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Health check endpoint for the AgentShroud Gateway]] - `rationale_for` [EXTRACTED]
 - [[StatusResponse]] - `imports` [EXTRACTED]
-- [[auth_dep()_2]] - `contains` [EXTRACTED]
+- [[auth_dep()]] - `contains` [EXTRACTED]
 - [[create_auth_dependency()]] - `imports` [EXTRACTED]
-- [[fastapi_1]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[get_engine()]] - `imports` [EXTRACTED]
 - [[health_check()]] - `contains` [EXTRACTED]
 - [[health_check_detail()]] - `contains` [EXTRACTED]

@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 2003
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[._sanitize_text()]] - code - gateway/security/log_sanitizer.py
-- [[.filter()_1]] - code - gateway/security/log_sanitizer.py
-- [[Filter log record, sanitizing sensitive content.]] - rationale - gateway/security/log_sanitizer.py
-- [[LogRecord_1]] - code - gateway/security/log_sanitizer.py
-- [[Sanitize sensitive data in text.]] - rationale - gateway/security/log_sanitizer.py
+- [[.test_raw_web_fetch_json_approval_normalizes_leading_dot_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Malformed host with leading dot should still queue approval for normalized…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_41]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[.filter()_1]] - degree 4, connects to 1 community
-- [[._sanitize_text()]] - degree 3, connects to 1 community
+- [[.test_raw_web_fetch_json_approval_normalizes_leading_dot_domain()]] - degree 5, connects to 3 communities

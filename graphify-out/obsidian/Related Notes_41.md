@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Container Errors.md"
+source_file: "docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md"
 type: "document"
-community: "Container Errors"
-location: "L119"
+community: "SSH Proxy Errors"
+location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Container_Errors
+  - community/SSH_Proxy_Errors
 ---
 
 # Related Notes
 
 ## Connections
-- [[Container Errors_2]] - `contains` [EXTRACTED]
+- [[SSH Proxy Errors_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Container_Errors
+#graphify/document #graphify/EXTRACTED #community/SSH_Proxy_Errors

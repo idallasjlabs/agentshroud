@@ -1,14 +1,21 @@
 ---
 type: community
-members: 1
+members: 8
 ---
 
 # Community 1430
 
-**Members:** 1 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Accepted-Risk Register for Sunday Upgrade CVE Gate]] - document - .trivyignore.yaml
+- [[.ompagentsmnemosyne]] - document - .omp/agents/mnemosyne.md
+- [[Input Requirements_45]] - document - .omp/agents/mnemosyne.md
+- [[Mnemosyne — Retention Engineer_5]] - document - .omp/agents/mnemosyne.md
+- [[Output Format_60]] - document - .omp/agents/mnemosyne.md
+- [[Persona_39]] - document - .omp/agents/mnemosyne.md
+- [[Quality Checklist_45]] - document - .omp/agents/mnemosyne.md
+- [[Role_111]] - document - .omp/agents/mnemosyne.md
+- [[System Prompt_39]] - document - .omp/agents/mnemosyne.md
 
 ## Live Query (requires Dataview plugin)
 

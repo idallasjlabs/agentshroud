@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: ".omp/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "[Unreleased] — feat/http-connect-proxy + feat/credential-isolation"
-location: "L971"
+community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
+location: "L300"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
 ---
 
 # Security
 
 ## Connections
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[Best Practices_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE

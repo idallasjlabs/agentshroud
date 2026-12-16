@@ -12,13 +12,13 @@ tags:
 # DifferentialPIIConfig
 
 ## Connections
-- [[dot-__init__()_205]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_191]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_9]] - `method` [EXTRACTED]
 - [[Configuration for DifferentialPIIDetector. Attributes…]] - `rationale_for` [EXTRACTED]
 - [[TestDeterministicPresidioInit]] - `uses` [INFERRED]
 - [[TestPerToolConfiguration]] - `uses` [INFERRED]
 - [[TestRedaction]] - `uses` [INFERRED]
-- [[default_config()]] - `uses` [INFERRED]
+- [[default_config()_4]] - `uses` [INFERRED]
 - [[detector()]] - `uses` [INFERRED]
 - [[differential_pii_detector.py]] - `contains` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `imports` [EXTRACTED]

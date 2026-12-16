@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-check_request()]] - `calls` [EXTRACTED]
-- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
-- [[Any_41]] - `references` [EXTRACTED]
+- [[dot-scan_response()_1]] - `calls` [EXTRACTED]
+- [[Any_15]] - `references` [EXTRACTED]
 - [[Record an audit entry in the hash chain.]] - `rationale_for` [EXTRACTED]
 - [[WebProxy]] - `method` [EXTRACTED]
 

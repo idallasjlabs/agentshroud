@@ -12,6 +12,6 @@ tags:
 # is_agentshroud_rule(rule_name)
 
 ## Connections
-- [[Function Details_22]] - `contains` [EXTRACTED]
+- [[Function Details_41]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/falco_monitorpy

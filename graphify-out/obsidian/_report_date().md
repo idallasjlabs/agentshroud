@@ -12,7 +12,7 @@ tags:
 # _report_date()
 
 ## Connections
-- [[datetime_1]] - `references` [EXTRACTED]
+- [[datetime]] - `references` [EXTRACTED]
 - [[export-email-reports.py]] - `contains` [EXTRACTED]
 - [[export_bot()]] - `calls` [EXTRACTED]
 

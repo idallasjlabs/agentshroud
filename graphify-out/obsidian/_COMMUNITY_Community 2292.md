@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill ci_5]] - document - .opencode/agents/i-ci.md
-- [[i-ci_3]] - document - .opencode/agents/i-ci.md
+- [[.ompagentsi-prod-safety]] - document - .omp/agents/i-prod-safety.md
+- [[Skill Production Safety (PROD-SAFETY)_4]] - document - .omp/agents/i-prod-safety.md
 
 ## Live Query (requires Dataview plugin)
 

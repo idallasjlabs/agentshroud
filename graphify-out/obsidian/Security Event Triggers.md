@@ -12,6 +12,6 @@ tags:
 # Security Event Triggers
 
 ## Connections
-- [[Incident Response_1]] - `contains` [EXTRACTED]
+- [[Incident Response]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

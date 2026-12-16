@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 887
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_comma_separated()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_custom_default()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_dedup_preserves_first_order()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_empty_string_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_mixed_separators_and_stripping()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_none_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_only_separators_falls_back_to_default()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_whitespace_separated()]] - code - gateway/tests/test_multi_host_test.py
-- [[Parse a commawhitespace-separated host list into a de-duplicated list.      Emp]] - rationale - gateway/tools/multi_host_test.py
-- [[TestParseHosts]] - code - gateway/tests/test_multi_host_test.py
-- [[parse_hosts()]] - code - gateway/tools/multi_host_test.py
+- [[AgentShroud Blue Team Security Auditor_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Audit Procedure_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Critical Rules_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Heat Map Legend_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Infrastructure_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Loss Categories_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Methodology_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Output Format_7]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 1 Code-Level Module Audit_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 2 Heat Map Reconstruction_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 3 Integration Gap Analysis_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 4 Configuration Audit_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Phase 5 Steve Hay's Specific Probes_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[Unsafe Control Actions (UCAs)_3]] - document - .github/agents/i-sec-defense.agent.md
+- [[i-sec-defense.agent]] - document - .github/agents/i-sec-defense.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_887
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 973]]
-- 2 edges to [[_COMMUNITY_Community 514]]
-- 1 edge to [[_COMMUNITY_Community 1072]]
-- 1 edge to [[_COMMUNITY_Community 942]]
-- 1 edge to [[_COMMUNITY_Community 785]]
-
-## Top bridge nodes
-- [[TestParseHosts]] - degree 12, connects to 3 communities
-- [[parse_hosts()]] - degree 12, connects to 3 communities

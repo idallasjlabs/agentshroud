@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 761
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_59]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Core Discipline Red → Green → Refactor_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Glue Job Logic  →  test transformations outside Spark_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Python  Boto3  AWS  →  `moto`_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Role_286]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Rules_62]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[SKILL_193]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Skill Test-Driven Development (TDD)_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Stack-Specific Testing Patterns_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Step Function Input Validation_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Test Structure_15]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
-- [[Zabbix API  →  `unittest.mock`_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Atlas — Curriculum Architect]] - document - .github/agents/i-atlas.agent.md
+- [[CPA Curriculum Frontmatter Addition]] - document - .github/agents/i-atlas.agent.md
+- [[Coverage Types]] - document - .github/agents/i-atlas.agent.md
+- [[Episode Closing]] - document - .github/agents/i-atlas.agent.md
+- [[Exam Weight Integration]] - document - .github/agents/i-atlas.agent.md
+- [[Gleim Unit Mapping]] - document - .github/agents/i-atlas.agent.md
+- [[Input Requirements]] - document - .github/agents/i-atlas.agent.md
+- [[Mandatory Acronym Expansion]] - document - .github/agents/i-atlas.agent.md
+- [[OKE Channel — CPA Exam Context]] - document - .github/agents/i-atlas.agent.md
+- [[Output Format]] - document - .github/agents/i-atlas.agent.md
+- [[Persona]] - document - .github/agents/i-atlas.agent.md
+- [[Quality Checklist]] - document - .github/agents/i-atlas.agent.md
+- [[Role_1]] - document - .github/agents/i-atlas.agent.md
+- [[System Prompt]] - document - .github/agents/i-atlas.agent.md
+- [[User Prompt Template]] - document - .github/agents/i-atlas.agent.md
+- [[User Prompt Template — OKE Channel]] - document - .github/agents/i-atlas.agent.md
+- [[i-atlas.agent]] - document - .github/agents/i-atlas.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +32,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_761
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Skill Test-Driven Development (TDD)_7]] - degree 8, connects to 1 community

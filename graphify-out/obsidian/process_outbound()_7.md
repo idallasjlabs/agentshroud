@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_multipart_body"
-location: "L5165"
+community: ".test_info_filter_redaction_escalates_to_block_for_non_owner"
+location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_multipart_body
+  - community/test_info_filter_redaction_escalates_to_block_for_non_owner
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_multipart_text_field_scanned_when_no_caption()]] - `contains` [EXTRACTED]
+- [[dot-test_info_filter_redaction_escalates_to_block_for_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_multipart_body
+#graphify/code #graphify/EXTRACTED #community/test_info_filter_redaction_escalates_to_block_for_non_owner

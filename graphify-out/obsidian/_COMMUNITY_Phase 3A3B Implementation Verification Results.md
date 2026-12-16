@@ -10,10 +10,10 @@ members: 25
 ## Members
 - [[After Phase 3A3B]] - document - docs/security/VERIFICATION_RESULTS.md
 - [[Before Phase 3A]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Container Status_1]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Container Status]] - document - docs/security/VERIFICATION_RESULTS.md
 - [[Created (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
 - [[Deployment Readiness]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Development Environment_1]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Development Environment]] - document - docs/security/VERIFICATION_RESULTS.md
 - [[Disconnect Mode]] - document - docs/security/VERIFICATION_RESULTS.md
 - [[Files ModifiedCreated]] - document - docs/security/VERIFICATION_RESULTS.md
 - [[Freeze Mode]] - document - docs/security/VERIFICATION_RESULTS.md

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/ingest_api/lifespan.py"
+source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "_t"
-location: "L1942"
+community: "TestStartupScannerKeying"
+location: "L322"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_t
+  - graphify/INFERRED
+  - community/TestStartupScannerKeying
 ---
 
 # _store_result()
 
 ## Connections
-- [[_startup_scanner()]] - `contains` [EXTRACTED]
+- [[dot-_make_store_result_fn()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_t
+#graphify/code #graphify/INFERRED #community/TestStartupScannerKeying

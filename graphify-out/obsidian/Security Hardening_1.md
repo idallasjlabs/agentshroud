@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/06 - Containers & Services/agentshroud-gateway.md"
+source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "agentshroud-gateway"
-location: "L68"
+community: "Step-by-Step Deployment"
+location: "L475"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agentshroud-gateway
+  - community/Step-by-Step_Deployment
 ---
 
 # Security Hardening
 
 ## Connections
-- [[agentshroud-gateway_1]] - `contains` [EXTRACTED]
+- [[Production Hardening]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agentshroud-gateway
+#graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment

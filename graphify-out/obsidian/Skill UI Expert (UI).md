@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-ui/SKILL.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
 community: "Skill: UI Expert (UI)"
-location: "L6"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,18 +12,17 @@ tags:
 # Skill: UI Expert (UI)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-uiSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-ui]] - `contains` [EXTRACTED]
 - [[Accessibility Requirements]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_15]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_16]] - `contains` [EXTRACTED]
 - [[CSS Architecture Recommendations]] - `contains` [EXTRACTED]
 - [[Component Patterns]] - `contains` [EXTRACTED]
 - [[Core Discipline Structure → Component → Layout → Validate]] - `contains` [EXTRACTED]
 - [[Dark  Light Theme Implementation]] - `contains` [EXTRACTED]
-- [[Dependencies_6]] - `contains` [EXTRACTED]
+- [[Dependencies_11]] - `contains` [EXTRACTED]
 - [[React  Next.js Component Architecture]] - `contains` [EXTRACTED]
 - [[Responsive Layout System]] - `contains` [EXTRACTED]
-- [[Role_133]] - `contains` [EXTRACTED]
+- [[Role_134]] - `contains` [EXTRACTED]
 - [[Rules_17]] - `contains` [EXTRACTED]
 - [[UI Validation Checklist]] - `contains` [EXTRACTED]
 

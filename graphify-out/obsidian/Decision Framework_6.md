@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 2326"
-location: "L109"
+community: "Community 284"
+location: "L110"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2326
+  - community/Community_284
 ---
 
 # Decision Framework
@@ -17,4 +17,4 @@ tags:
 - [[EBS Performance Analysis (Critical Pattern)_6]] - `contains` [EXTRACTED]
 - [[Rightsizing Logic_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2326
+#graphify/document #graphify/EXTRACTED #community/Community_284

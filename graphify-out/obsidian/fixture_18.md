@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "test_delegation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/test_delegationpy
 ---
 
 # fixture
 
 ## Connections
-- [[default_policy()]] - `references` [EXTRACTED]
-- [[enforcer()]] - `references` [EXTRACTED]
-- [[rbac()]] - `references` [EXTRACTED]
+- [[mgr()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/test_delegationpy

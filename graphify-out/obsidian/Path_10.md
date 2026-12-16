@@ -1,17 +1,18 @@
 ---
-source_file: ""
+source_file: ".pi/mcp.json"
 type: "code"
-community: "test_container_dns_check.py"
+community: "Community 524"
+location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_container_dns_checkpy
+  - community/Community_524
 ---
 
-# Path
+# PATH
 
 ## Connections
-- [[_block()]] - `references` [EXTRACTED]
-- [[_run()_4]] - `references` [EXTRACTED]
+- [[safari_5]] - `requires_env` [EXTRACTED]
+- [[xmind_5]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy
+#graphify/code #graphify/EXTRACTED #community/Community_524

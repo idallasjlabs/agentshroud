@@ -12,6 +12,6 @@ tags:
 # UC-001: User Sends Message to Agent (PII Sanitization Flow)
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

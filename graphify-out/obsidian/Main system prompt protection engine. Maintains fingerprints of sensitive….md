@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "ContextGuard"
+community: "MiddlewareManager"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/MiddlewareManager
 ---
 
 # Main system prompt protection engine. Maintains fingerprints of sensitive…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PromptProtection]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

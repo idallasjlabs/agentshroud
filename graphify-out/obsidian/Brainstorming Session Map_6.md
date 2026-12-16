@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-mm/SKILL.md"
+source_file: ".omp/agents/i-mm.md"
 type: "document"
-community: "Community 318"
-location: "L179"
+community: "Community 407"
+location: "L181"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_407
 ---
 
 # Brainstorming Session Map
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_318
+#graphify/document #graphify/EXTRACTED #community/Community_407

@@ -2,7 +2,7 @@
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
 community: "sunday-upgrade-apply.sh"
-location: "L840"
+location: "L952"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[UPGRADE_LOCK]] - `conceptually_related_to` [EXTRACTED]
-- [[err()]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply main sequence]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 - [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
-- [[warn()_2]] - `calls` [EXTRACTED]
+- [[warn()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L212"
+community: "ServiceManager"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/ServiceManager
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
+- [[dot-test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

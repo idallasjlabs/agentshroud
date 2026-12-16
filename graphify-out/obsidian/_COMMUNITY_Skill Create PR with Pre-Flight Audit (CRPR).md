@@ -9,9 +9,9 @@ members: 15
 
 ## Members
 - [[dot-agentsagentsi-crpr]] - document - .agents/agents/i-crpr.md
-- [[Guardrails_1]] - document - .agents/agents/i-crpr.md
-- [[Invocation]] - document - .agents/agents/i-crpr.md
-- [[Role_14]] - document - .agents/agents/i-crpr.md
+- [[Guardrails_27]] - document - .agents/agents/i-crpr.md
+- [[Invocation_17]] - document - .agents/agents/i-crpr.md
+- [[Role_249]] - document - .agents/agents/i-crpr.md
 - [[Skill Create PR with Pre-Flight Audit (CRPR)]] - document - .agents/agents/i-crpr.md
 - [[Step 0 — Pre-flight checks]] - document - .agents/agents/i-crpr.md
 - [[Step 1 — Check for an in-progress merge]] - document - .agents/agents/i-crpr.md

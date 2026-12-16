@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-odev.agent.md"
+source_file: ".agents/agents/i-odev.md"
 type: "document"
-community: "Community 832"
-location: "L127"
+community: "Community 473"
+location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_832
+  - community/Community_473
 ---
 
 # Mode A — Single task
@@ -28,4 +28,4 @@ tags:
 - [[Step 9 — Push and open the PR_7]] - `contains` [EXTRACTED]
 - [[Step 9b — Update the Jira ticket with the PR link_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_832
+#graphify/document #graphify/EXTRACTED #community/Community_473

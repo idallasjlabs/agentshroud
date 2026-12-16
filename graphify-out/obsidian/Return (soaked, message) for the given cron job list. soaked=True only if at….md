@@ -12,6 +12,6 @@ tags:
 # Return (soaked, message) for the given cron job list. soaked=True only if at…
 
 ## Connections
-- [[classify()_1]] - `rationale_for` [EXTRACTED]
+- [[classify()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/classify

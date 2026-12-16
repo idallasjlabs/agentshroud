@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/video-frames/SKILL.md"
+source_file: "docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md"
 type: "document"
-community: "Video Frames (ffmpeg)"
-location: "L43"
+community: "Post-fable-5 Task Delegation"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Video_Frames_ffmpeg
+  - community/Post-fable-5_Task_Delegation
 ---
 
 # Notes
 
 ## Connections
-- [[Video Frames (ffmpeg)]] - `contains` [EXTRACTED]
+- [[Post-fable-5 Task Delegation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Video_Frames_ffmpeg
+#graphify/document #graphify/EXTRACTED #community/Post-fable-5_Task_Delegation

@@ -1,22 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "test_http_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/test_http_proxypy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_enforce_denies_when_queue_downgrades_requires_wait_to_false()]] - `references` [EXTRACTED]
-- [[test_enforce_falls_back_to_legacy_queue_signature_without_force_tier()]] - `references` [EXTRACTED]
-- [[test_enforce_high_risk_method_approved_resolves_to_allow()]] - `references` [EXTRACTED]
-- [[test_enforce_high_risk_method_rejected_resolves_to_deny()]] - `references` [EXTRACTED]
-- [[test_enforce_high_risk_method_with_no_approval_queue_fails_closed()]] - `references` [EXTRACTED]
-- [[test_enforce_low_risk_method_bypasses_approval_queue_entirely()]] - `references` [EXTRACTED]
-- [[test_enforce_task_ownership_violation_never_reaches_approval_queue()]] - `references` [EXTRACTED]
+- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
+- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
+- [[test_http_proxy.py]] - `imports` [EXTRACTED]
+- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
+- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
+- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
+- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
+- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

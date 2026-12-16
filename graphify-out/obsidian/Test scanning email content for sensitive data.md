@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "PIIConfig"
+community: "ApprovalRequest"
 location: "L515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ApprovalRequest
 ---
 
 # Test scanning email content for sensitive data
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_email_content_scanning()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

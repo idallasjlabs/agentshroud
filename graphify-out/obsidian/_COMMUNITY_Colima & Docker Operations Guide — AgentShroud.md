@@ -33,7 +33,7 @@ members: 38
 - [[Health status]] - document - docs/runbooks/colima-docker-guide.md
 - [[Inspect a volume (find its mount path in the VM)]] - document - docs/runbooks/colima-docker-guide.md
 - [[List volumes]] - document - docs/runbooks/colima-docker-guide.md
-- [[Logs_3]] - document - docs/runbooks/colima-docker-guide.md
+- [[Logs_1]] - document - docs/runbooks/colima-docker-guide.md
 - [[Named volumes for this project]] - document - docs/runbooks/colima-docker-guide.md
 - [[Port Mappings]] - document - docs/runbooks/colima-docker-guide.md
 - [[Remove specific volumes]] - document - docs/runbooks/colima-docker-guide.md

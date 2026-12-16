@@ -16,7 +16,7 @@ members: 18
 - [[dot-test_memory_write_validation()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_pii_detection()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_prompt_injection_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[Clean up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Clean up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test MEMORY.md size limit enforcement.]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test PII detection in memory content.]] - rationale - gateway/tests/test_memory_lifecycle.py
 - [[Test complete lifecycle maintenance run.]] - rationale - gateway/tests/test_memory_lifecycle.py

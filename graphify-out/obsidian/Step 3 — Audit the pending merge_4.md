@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-crpr.md"
+source_file: ".opencode/agents/i-crpr.md"
 type: "document"
-community: "Community 1319"
+community: "Community 895"
 location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1319
+  - community/Community_895
 ---
 
 # Step 3 — Audit the pending merge
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1319
+#graphify/document #graphify/EXTRACTED #community/Community_895

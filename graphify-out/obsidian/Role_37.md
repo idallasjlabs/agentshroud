@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-tdd.md"
+source_file: ".github/agents/i-data.agent.md"
 type: "document"
-community: "Skill: Test-Driven Development (TDD)"
-location: "L12"
+community: "Skill: Data Validation (DATA-VAL)"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/Skill_Data_Validation_DATA-VAL
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

@@ -1,26 +1,27 @@
 ---
-source_file: "gateway/security/wazuh_client.py"
+source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "generate_summary"
-location: "L66"
+community: "FalcoAlertWatcher"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_summary
+  - community/FalcoAlertWatcher
 ---
 
 # read_alerts()
 
 ## Connections
-- [[Any_38]] - `references` [EXTRACTED]
-- [[Path_30]] - `references` [EXTRACTED]
-- [[Read Wazuh alerts from the alert directory. Args alert_dir Directory…]] - `rationale_for` [EXTRACTED]
-- [[datetime_3]] - `references` [EXTRACTED]
-- [[get_falco_summary()]] - `calls` [EXTRACTED]
-- [[get_wazuh_summary()]] - `calls` [EXTRACTED]
+- [[dot-test_read_alerts_missing_dir()]] - `calls` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
+- [[Path_57]] - `references` [EXTRACTED]
+- [[Read Falco alerts from the alert directory. Args alert_dir Directory…]] - `rationale_for` [EXTRACTED]
+- [[datetime_9]] - `references` [EXTRACTED]
+- [[falco_alerts()]] - `calls` [EXTRACTED]
+- [[falco_monitor.py]] - `contains` [EXTRACTED]
+- [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
 - [[parse_alert()_1]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
-- [[wazuh_alerts()]] - `calls` [EXTRACTED]
-- [[wazuh_client.py_2]] - `contains` [EXTRACTED]
+- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_summary
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

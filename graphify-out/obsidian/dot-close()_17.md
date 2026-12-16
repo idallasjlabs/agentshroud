@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L77"
+community: "AuditStore"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/AuditStore
 ---
 
 # .close()
 
 ## Connections
-- [[EdgeService]] - `method` [EXTRACTED]
+- [[AuditStore]] - `method` [EXTRACTED]
+- [[Close the database connection._1]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/AuditStore

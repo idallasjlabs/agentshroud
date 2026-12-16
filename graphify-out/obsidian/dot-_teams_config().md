@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "._teams_config"
-location: "L7780"
+location: "L7850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # ._teams_config()
 
 ## Connections
-- [[dot-is_group_admin()_2]] - `indirect_call` [INFERRED]
+- [[dot-is_group_admin()_1]] - `indirect_call` [INFERRED]
 - [[Return TeamsConfig from app_state if available.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 

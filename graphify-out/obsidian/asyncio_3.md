@@ -1,28 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "TestMiddlewareSessionEnforcement"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMiddlewareSessionEnforcement
+  - community/lifespanpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_complete_user_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_cross_session_blocking()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_file_path_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_normalizes_invisible_unicode()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_own_workspace_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_user_identification()]] - `references` [EXTRACTED]
-- [[dot-test_multi_turn_block_reason_hides_score()]] - `references` [EXTRACTED]
-- [[dot-test_owner_admin_access()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_conversation_logging()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_user_id_extraction()]] - `references` [EXTRACTED]
+- [[test_inbound_base64_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_benign_base64_not_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_benign_rot13_prose_not_decoded_or_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_encoding_detector_error_fails_closed()]] - `references` [EXTRACTED]
+- [[test_inbound_hex_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_nested_base64_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_owner_encoded_injection_allowed()]] - `references` [EXTRACTED]
+- [[test_inbound_plain_benign_message_not_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_rot13_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_unicode_homoglyph_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_inbound_url_encoded_injection_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

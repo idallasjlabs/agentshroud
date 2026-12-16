@@ -12,6 +12,6 @@ tags:
 # Clear Space
 
 ## Connections
-- [[Logo Usage_3]] - `contains` [EXTRACTED]
+- [[Logo Usage]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Logo_Usage

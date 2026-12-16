@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-aws.agent.md"
+source_file: ".cursor/agents/aws.md"
 type: "document"
-community: "Community 222"
-location: "L156"
+community: "Community 259"
+location: "L153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_259
 ---
 
 # FY26 Cost Reduction Context
@@ -19,4 +19,4 @@ tags:
 - [[Savings Levers (Ranked by Impact)_3]] - `contains` [EXTRACTED]
 - [[Target 40% Full-Year Reduction on Global Services Resources_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_222
+#graphify/document #graphify/EXTRACTED #community/Community_259

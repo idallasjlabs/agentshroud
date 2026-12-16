@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2111
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_16]] - document - .github/agents/i-code-reviewer.agent.md
-- [[Testing types owned (priority order)_16]] - document - .github/agents/i-code-reviewer.agent.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_2]] - document - .github/agents/i-code-reviewer.agent.md
-- [[i-code-reviewer.agent]] - document - .github/agents/i-code-reviewer.agent.md
+- [[.cursoragentsi-prod-safety]] - document - .cursor/agents/i-prod-safety.md
+- [[Skill Production Safety (PROD-SAFETY)_2]] - document - .cursor/agents/i-prod-safety.md
 
 ## Live Query (requires Dataview plugin)
 

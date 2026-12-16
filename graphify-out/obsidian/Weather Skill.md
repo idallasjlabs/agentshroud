@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Commands]] - `contains` [EXTRACTED]
-- [[Location_1]] - `contains` [EXTRACTED]
+- [[Location]] - `contains` [EXTRACTED]
 - [[Notes_1]] - `contains` [EXTRACTED]
 - [[Quick Responses]] - `contains` [EXTRACTED]
 - [[When NOT to Use]] - `contains` [EXTRACTED]

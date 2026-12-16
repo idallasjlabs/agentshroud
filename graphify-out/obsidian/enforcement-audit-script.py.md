@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/enforcement-audit-script.py"
 type: "code"
-community: "ContextGuard"
+community: "MiddlewareManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/MiddlewareManager
 ---
 
 # enforcement-audit-script.py
@@ -43,7 +43,7 @@ tags:
 - [[key_rotation.py]] - `imports_from` [EXTRACTED]
 - [[memory_lifecycle.py]] - `imports_from` [EXTRACTED]
 - [[ok()]] - `contains` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
+- [[run()_5]] - `contains` [EXTRACTED]
 - [[warn()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

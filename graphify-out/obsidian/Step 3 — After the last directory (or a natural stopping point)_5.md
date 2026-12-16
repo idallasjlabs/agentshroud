@@ -12,6 +12,6 @@ tags:
 # Step 3 — After the last directory (or a natural stopping point)
 
 ## Connections
-- [[Mode B — Comprehensive review sweep_5]] - `contains` [EXTRACTED]
+- [[Mode B — Comprehensive review sweep_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

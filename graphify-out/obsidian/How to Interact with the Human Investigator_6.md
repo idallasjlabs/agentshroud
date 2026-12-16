@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-eightd/SKILL.md"
+source_file: ".omp/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 255"
-location: "L564"
+community: "Community 466"
+location: "L460"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_466
 ---
 
 # How to Interact with the Human Investigator
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Agent Interaction Protocol_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_255
+#graphify/document #graphify/EXTRACTED #community/Community_466

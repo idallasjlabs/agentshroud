@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 2008
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_form_empty_text_with_content_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_form_empty_text_with_draft_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_form_empty_text_with_message_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow caption filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow content filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow draft filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload empty text should not shadow message filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Consecutive-dot domains should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_46]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[.test_collaborator_form_empty_text_with_message_payload_is_normalized()]] - degree 5, connects to 1 community
-- [[.test_collaborator_form_empty_text_with_content_payload_is_normalized()]] - degree 5, connects to 1 community
-- [[.test_collaborator_form_empty_text_with_draft_payload_is_normalized()]] - degree 5, connects to 1 community
-- [[.test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - degree 4, connects to 1 community
+- [[.test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval()]] - degree 5, connects to 3 communities

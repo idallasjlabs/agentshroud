@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-value-stream-mapping]] - document - .cursor/agents/i-value-stream-mapping.md
-- [[Skill value-stream-mapping_3]] - document - .cursor/agents/i-value-stream-mapping.md
+- [[Skill value-stream-mapping_2]] - document - .cursor/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 

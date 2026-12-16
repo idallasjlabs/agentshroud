@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_facades.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "service.py"
-location: "L162"
+community: "EdgeStore"
+location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/EdgeStore
 ---
 
 # handler()
 
 ## Connections
-- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `contains` [EXTRACTED]
+- [[test_consent_route_error_paths()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

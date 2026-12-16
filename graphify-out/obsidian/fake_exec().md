@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "MCPServerConfig"
+community: "MCPPermissionManager"
 location: "L177"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/MCPServerConfig
+  - community/MCPPermissionManager
 ---
 
 # fake_exec()
@@ -16,4 +16,4 @@ tags:
 - [[dot-test_start_without_env_passes_none()]] - `indirect_call` [INFERRED]
 - [[dot-test_stop_kills_on_wait_timeout()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/MCPServerConfig
+#graphify/code #graphify/INFERRED #community/MCPPermissionManager

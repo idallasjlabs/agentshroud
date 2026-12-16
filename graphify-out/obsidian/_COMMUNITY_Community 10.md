@@ -1,175 +1,176 @@
 ---
 type: community
-members: 162
+members: 163
 ---
 
 # Community 10
 
-**Members:** 162 nodes
+**Members:** 163 nodes
 
 ## Members
-- [[Add or override a specific egress domain rule (CC-10).      Supports optional sc]] - rationale - gateway/soc/router.py
-- [[Any_73]] - code - gateway/soc/router.py
-- [[Change the root log level at runtime without restart (CC-44).]] - rationale - gateway/soc/router.py
-- [[Clear shared memory for a group workspace (owner only).]] - rationale - gateway/soc/router.py
-- [[Create a new group at runtime (owner only).]] - rationale - gateway/soc/router.py
-- [[Create a time-bounded privilege delegation (owner only).]] - rationale - gateway/soc/router.py
-- [[Delete a group at runtime (owner only).]] - rationale - gateway/soc/router.py
-- [[Exchange gateway token for a session cookie.]] - rationale - gateway/soc/router.py
-- [[Execute a kill switch mode via the shared engine-backed implementation.      SCR]] - rationale - gateway/soc/router.py
-- [[Fallback minimal dashboard when template file is missing.]] - rationale - gateway/soc/router.py
-- [[Get tool allowdeny lists for a user or group entity.]] - rationale - gateway/soc/router.py
-- [[HTTPException]] - code - gateway/soc/router.py
-- [[How a vendor connects and whether its custom-MCP support is documented.]] - rationale - gateway/soc/router.py
-- [[In-place openclaw upgrade runs npm install -g inside the bot container.      No]] - rationale - gateway/soc/router.py
-- [[Inbound MCP Edge state for the Command Center; ``enabled false`` when off.]] - rationale - gateway/soc/router.py
-- [[Issue a short-lived WebSocket token for wssoc.]] - rationale - gateway/soc/router.py
-- [[JSONResponse_1]] - code - gateway/soc/router.py
-- [[Launch security-scan.sh for the given scanner and discard the handle (fire-and-f]] - rationale - gateway/soc/router.py
-- [[Lift a kill. Lifting a kill that does not exist is a 404, never a silent ok.]] - rationale - gateway/soc/router.py
-- [[List all active privilege delegations.]] - rationale - gateway/soc/router.py
-- [[List security modules with availability, mode, and descriptions (CC-42, CC-43).]] - rationale - gateway/soc/router.py
-- [[List service privacy policies (read-only view).]] - rationale - gateway/soc/router.py
-- [[Live per-module enforcement heat-map (SCRUM-80).      Real allowblocksanitize]] - rationale - gateway/soc/router.py
-- [[One registry of every agent AgentShroud proxies or watches (SCRUM-216).      ``d]] - rationale - gateway/soc/router.py
-- [[Open a one-time enrollment window for a vendor and return its code once.      Th]] - rationale - gateway/soc/router.py
-- [[Operator-ready risk summary with plain-English bullets and per-user risk map (V9]] - rationale - gateway/soc/router.py
-- [[Pause a contributor's bot access without removing their record.]] - rationale - gateway/soc/router.py
-- [[Per-vendor view of profiles, process counters, clients and kills.]] - rationale - gateway/soc/router.py
-- [[Proxy native Ollama API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Pull the latest Hermes Agent image and restart the container.      Unlike OpenCl]] - rationale - gateway/soc/router.py
-- [[Pull the latest image for a container and restart it.]] - rationale - gateway/soc/router.py
-- [[Query GitHub releases API. Returns {tag_name ..., html_url ...} or {error]] - rationale - gateway/soc/router.py
-- [[Read raw shared memory for a group workspace.]] - rationale - gateway/soc/router.py
-- [[Read the live per-module enforcement counters (SCRUM-80); tolerate absence.]] - rationale - gateway/soc/router.py
-- [[Recent scanner events from the in-process startupscheduled scan history.      C]] - rationale - gateway/soc/router.py
-- [[Remove an egress rule for a domain (CC-10).]] - rationale - gateway/soc/router.py
-- [[Rename a group (CC-34).]] - rationale - gateway/soc/router.py
-- [[Reset the config integrity baseline to the current file state.      Use after a]] - rationale - gateway/soc/router.py
-- [[Resume a paused contributor's bot access.]] - rationale - gateway/soc/router.py
-- [[Return all active egress rules preloaded permanent, user-created permanent, ses]] - rationale - gateway/soc/router.py
-- [[Return current LLM quota failover statistics.]] - rationale - gateway/soc/router.py
-- [[Return full collaborator activity log. limit=0 returns all entries.      Returns]] - rationale - gateway/soc/router.py
-- [[Return the latest Software Bill of Materials (SBOM) in SPDX JSON format.      Ge]] - rationale - gateway/soc/router.py
-- [[Return the latest Trivy vulnerability scan results.      Trivy scans are run at]] - rationale - gateway/soc/router.py
-- [[Revoke a privilege delegation. Omit privilege to revoke all for the user.]] - rationale - gateway/soc/router.py
-- [[Revoke a vendor, client or token. The store is read on every edge call, so     t]] - rationale - gateway/soc/router.py
-- [[Revoke an active rule from a past approval decision (CC-40).]] - rationale - gateway/soc/router.py
-- [[Route a SOC approvedeny to EnhancedApprovalQueue.decide() (SCRUM-200).      ok]] - rationale - gateway/soc/router.py
-- [[Run a Trivy CVE scan immediately and send the report via Telegram.      Requires]] - rationale - gateway/soc/router.py
-- [[Run a command inside the agentshroud-openclaw container via the Docker socket.]] - rationale - gateway/soc/router.py
-- [[Run a shell command on the Docker Compose host via SSH.      Requires AGENTSHROU]] - rationale - gateway/soc/router.py
-- [[SCLCaller_1]] - code - gateway/soc/router.py
-- [[Serve the unified SOC web dashboard.]] - rationale - gateway/soc/router.py
-- [[ServiceActionRequest]] - code - gateway/soc/router.py
-- [[Set per-user collab mode override (persists across restarts).]] - rationale - gateway/soc/router.py
-- [[Switch a security module between enforcemonitordisabled modes at runtime (CC-4]] - rationale - gateway/soc/router.py
-- [[The declared AGENTSHROUD_DEPLOYMENT and whether the running edge matches it.]] - rationale - gateway/soc/router.py
-- [[Update a user's display name (CC-35).]] - rationale - gateway/soc/router.py
-- [[_app_state()]] - code - gateway/soc/router.py
-- [[_confirmation_required()]] - code - gateway/soc/router.py
-- [[_decide_approval()]] - code - gateway/soc/router.py
-- [[_deployment_state()]] - code - gateway/soc/router.py
-- [[_docker_exec_bot()]] - code - gateway/soc/router.py
-- [[_edge_service()]] - code - gateway/soc/router.py
-- [[_edge_snapshot()]] - code - gateway/soc/router.py
-- [[_fetch_latest_release()]] - code - gateway/soc/router.py
-- [[_file_hash()]] - code - gateway/soc/router.py
-- [[_hosted_edge_rows()]] - code - gateway/soc/router.py
-- [[_hosted_status()]] - code - gateway/soc/router.py
-- [[_kill_present()]] - code - gateway/soc/router.py
-- [[_launch_scan_background()]] - code - gateway/soc/router.py
-- [[_log_audit()]] - code - gateway/soc/router.py
-- [[_minimal_dashboard_html()]] - code - gateway/soc/router.py
-- [[_module_stats_snapshot()]] - code - gateway/soc/router.py
-- [[_not_found()]] - code - gateway/soc/router.py
-- [[_profile_catalog()]] - code - gateway/soc/router.py
-- [[_require_edge()]] - code - gateway/soc/router.py
-- [[_require_edge_owner()]] - code - gateway/soc/router.py
-- [[_risk_level_label()]] - code - gateway/soc/router.py
-- [[_run_killswitch()]] - code - gateway/soc/router.py
-- [[_ssh_compose()]] - code - gateway/soc/router.py
-- [[_unhooked_hosted_rows()]] - code - gateway/soc/router.py
-- [[_worst_lockdown()]] - code - gateway/soc/router.py
-- [[acknowledge_config_integrity()]] - code - gateway/soc/router.py
-- [[add_collaborator()_1]] - code - gateway/soc/router.py
-- [[add_group_member()_1]] - code - gateway/soc/router.py
-- [[approve_egress()]] - code - gateway/soc/router.py
-- [[approve_request()]] - code - gateway/soc/router.py
-- [[auth_login()]] - code - gateway/soc/router.py
-- [[auth_ws_token()]] - code - gateway/soc/router.py
-- [[build_correlation_summary()]] - code - gateway/security/soc_correlation.py
-- [[clear_group_memory()]] - code - gateway/soc/router.py
-- [[create_delegation()]] - code - gateway/soc/router.py
-- [[create_group()]] - code - gateway/soc/router.py
-- [[delete_group()]] - code - gateway/soc/router.py
-- [[deny_egress()]] - code - gateway/soc/router.py
-- [[deny_request()]] - code - gateway/soc/router.py
-- [[edge_enroll()_1]] - code - gateway/soc/router.py
-- [[edge_kill()_1]] - code - gateway/soc/router.py
-- [[edge_unkill()_1]] - code - gateway/soc/router.py
-- [[emergency_block_egress()]] - code - gateway/soc/router.py
-- [[export_audit()]] - code - gateway/soc/router.py
-- [[get_collaborator_activity()]] - code - gateway/soc/router.py
-- [[get_edge_status()]] - code - gateway/soc/router.py
-- [[get_egress_rules()]] - code - gateway/soc/router.py
-- [[get_group()]] - code - gateway/soc/router.py
-- [[get_group_memory()]] - code - gateway/soc/router.py
-- [[get_health()_1]] - code - gateway/soc/router.py
-- [[get_llm_failover_stats()]] - code - gateway/soc/router.py
-- [[get_modules()]] - code - gateway/soc/router.py
-- [[get_modules_heatmap()]] - code - gateway/soc/router.py
-- [[get_privacy_policies()]] - code - gateway/soc/router.py
-- [[get_risk_score()]] - code - gateway/soc/router.py
-- [[get_risk_summary()]] - code - gateway/soc/router.py
-- [[get_sbom()_1]] - code - gateway/soc/router.py
-- [[get_scan_results()]] - code - gateway/soc/router.py
-- [[get_scanner_recent_events()]] - code - gateway/soc/router.py
-- [[get_security_alerts()]] - code - gateway/soc/router.py
-- [[get_service_logs()]] - code - gateway/soc/router.py
-- [[get_soc_correlation()]] - code - gateway/soc/router.py
-- [[get_tool_acl()]] - code - gateway/soc/router.py
-- [[get_trivy_results()]] - code - gateway/soc/router.py
-- [[get_updates()]] - code - gateway/soc/router.py
-- [[get_user()]] - code - gateway/soc/router.py
-- [[killswitch_disconnect()]] - code - gateway/soc/router.py
-- [[killswitch_freeze()]] - code - gateway/soc/router.py
-- [[killswitch_shutdown()]] - code - gateway/soc/router.py
-- [[list_agents()_1]] - code - gateway/soc/router.py
-- [[list_delegations()]] - code - gateway/soc/router.py
-- [[list_groups()]] - code - gateway/soc/router.py
-- [[list_pending_approvals()_1]] - code - gateway/soc/router.py
-- [[list_users()]] - code - gateway/soc/router.py
-- [[ollama_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[override_egress_rule()]] - code - gateway/soc/router.py
-- [[pause_collaborator_endpoint()]] - code - gateway/soc/router.py
-- [[rebuild_all_services()]] - code - gateway/soc/router.py
-- [[remove_egress_rule()]] - code - gateway/soc/router.py
-- [[remove_group_member()]] - code - gateway/soc/router.py
-- [[rename_group()]] - code - gateway/soc/router.py
-- [[restart_service()_1]] - code - gateway/soc/router.py
-- [[revoke_collaborator()]] - code - gateway/soc/router.py
-- [[revoke_delegation()]] - code - gateway/soc/router.py
-- [[revoke_egress_history()]] - code - gateway/soc/router.py
-- [[rollback_gateway()]] - code - gateway/soc/router.py
-- [[router.py_1]] - code - gateway/soc/router.py
-- [[run_scanner()]] - code - gateway/soc/router.py
-- [[set_group_mode()]] - code - gateway/soc/router.py
-- [[set_log_level()]] - code - gateway/soc/router.py
-- [[set_module_mode()]] - code - gateway/soc/router.py
-- [[set_user_collab_mode()]] - code - gateway/soc/router.py
-- [[set_user_role()_1]] - code - gateway/soc/router.py
-- [[soc_dashboard()]] - code - gateway/soc/router.py
-- [[start_service()]] - code - gateway/soc/router.py
-- [[stop_service()_1]] - code - gateway/soc/router.py
-- [[trigger_cve_report()]] - code - gateway/soc/router.py
-- [[unpause_collaborator_endpoint()]] - code - gateway/soc/router.py
-- [[update_display_name()]] - code - gateway/soc/router.py
-- [[update_service()]] - code - gateway/soc/router.py
-- [[upgrade_bot()]] - code - gateway/soc/router.py
-- [[upgrade_gateway()]] - code - gateway/soc/router.py
-- [[upgrade_hermes()]] - code - gateway/soc/router.py
-- [[verify_audit_chain()]] - code - gateway/soc/router.py
+- [[.__init__()_38]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.__init__()_218]] - code - gateway/security/trust_manager.py
+- [[.__post_init__()_4]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.__post_init__()_8]] - code - gateway/security/trust_manager.py
+- [[._init_db()_2]] - code - gateway/security/trust_manager.py
+- [[._missing_()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[._pipeline_with_trust()]] - code - gateway/tests/test_pipeline_unit.py
+- [[._propagate()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[._shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.close()_7]] - code - gateway/security/trust_manager.py
+- [[.get_history()]] - code - gateway/security/trust_manager.py
+- [[.get_incidents()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.incident_count()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.peers_of()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.record_incident()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.setup_method()_19]] - code - gateway/tests/test_security_hardening.py
+- [[.teardown_method()_6]] - code - gateway/tests/test_security_hardening.py
+- [[.test_10000_lookups_under_1s()]] - code - gateway/tests/test_performance.py
+- [[.test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_blocked_request_decays_trust_score()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_blocked_request_propagates_to_cross_bot_peer()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_bot_without_registered_trust_manager_is_skipped()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_clean_request_does_not_touch_trust_score()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_critical_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_custom_points()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_default_config()_7]] - code - gateway/tests/test_trust_manager.py
+- [[.test_default_policy_is_sane()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_empty_bot_list_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_empty_ledger_has_no_incidents()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_every_bot_shares_the_same_trust_manager()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_fraction_above_one_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_from_string()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_incidents_by_source()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_incidents_with_limit()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_high_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_history()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_incident_limit_retained()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incident_on_one_bot_propagates_to_all_mesh_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incident_record_fields()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incidents_are_recorded()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_invalid_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_low_severity_not_propagated()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_medium_severity_propagates_to_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_no_self_propagation()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_non_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_ordering()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_owner_exempted_block_does_not_decay_trust()]] - code - gateway/tests/test_pipeline_unit.py
+- [[.test_persistence_across_instances()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_propagated_to_is_empty_for_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_propagation_limited_to_max_depth()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_propagation_registers_unregistered_peer_agent()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_register_peer_is_bidirectional_by_default()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_single_bot_has_no_peers_and_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_three_bots_form_a_full_mesh()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_level_ordering()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_update_performance()]] - code - gateway/tests/test_performance.py
+- [[.test_two_bots_are_mutual_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_unregistered_bot_has_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_zero_decay_fraction_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_zero_max_depth_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.vouch_for_agent()]] - code - gateway/security/trust_manager.py
+- [[1000 trust updates (mix of successfailure).]] - rationale - gateway/tests/test_performance.py
+- [[10000 trust lookups in under 1 second.]] - rationale - gateway/tests/test_performance.py
+- [[A single cross-bot incident recorded in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[An incident on openclaw should not re-apply to openclaw via the ledger.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[BotIncidentSeverity]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[Build a ledger where every bot in bot_ids is a mutual peer of every other…]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Configuration for how incidents decay peer trust scores. Attributes…]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Cross-Bot Trust Ledger — Module 27 (v1.2.0) IEC 62443 FR6 (Audit Log …]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[CrossBotTrustLedger]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[Default propagation policy.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Depth-2 propagation A → B → C but NOT C → D when max_depth=2.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[End-to-end a real incident on bot A decays trust on bots B and C in a 3-bot…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Get trust history for an agent.]] - rationale - gateway/security/trust_manager.py
+- [[IncidentRecord]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[IntEnum_1]] - code
+- [[Log an incident and propagate trust decay to registered peers. Args…]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Manage progressive trust for agents.]] - rationale - gateway/security/trust_manager.py
+- [[Ordered severity levels for cross-bot incidents. Values map to IEC 62443 SLIR…]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Owner messages that would trip a guard are logged but never blocked —…]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[Owner vouches for an agent, unlocking VERIFIEDFULL promotion.]] - rationale - gateway/security/trust_manager.py
+- [[Peer agent not registered in TrustManager should be auto-registered.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Propagation to a peer with no registered TrustManager must not raise.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Recursive BFS propagation up to max_propagation_depth hops.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Register bot_b as a peer of bot_a. Args bot_a Source bot name. bot_b Peer…]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Return incidents, optionally filtered by source bot. Args source_bot If…]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Return the number of incidents currently in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Return the registered peers for bot_name (empty list if none).]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[SecurityPipeline._maybe_record_trust_violation — centralized hook that fires…]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[Shared trust decay channel for multi-bot deployments. Usage ledger =…]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust level hierarchy and thresholds.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust survives restart.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TestBotIncidentSeverity]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestBuildFullMesh]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestConfig_1]] - code - gateway/tests/test_trust_manager.py
+- [[TestCrossBotTrustLedgerConstruction]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestGetIncidentsLimit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
+- [[TestIncidentAudit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestIncidentPropagation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestPersistence_1]] - code - gateway/tests/test_trust_manager.py
+- [[TestTrustDecayPolicyValidation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestTrustLevels_1]] - code - gateway/tests/test_trust_manager.py
+- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
+- [[TestTrustManagerHardened]] - code - gateway/tests/test_security_hardening.py
+- [[TestTrustManagerPerformance]] - code - gateway/tests/test_performance.py
+- [[TestTrustViolationRecording]] - code - gateway/tests/test_pipeline_unit.py
+- [[Tests for Module 27 — Cross-Bot Trust Ledger. IEC 62443 FR6 (Audit Log …]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Tests for Progressive Trust System.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Tests for trust manager hardening.]] - rationale - gateway/tests/test_security_hardening.py
+- [[The exact scenario the user asked for add a 4th bot and it just works.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Trust check 10000 lookups in  1s.]] - rationale - gateway/tests/test_performance.py
+- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TrustConfig]] - code - gateway/security/trust_manager.py
+- [[TrustDecayPolicy]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[TrustManager]] - code - gateway/security/trust_manager.py
+- [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
+- [[build_full_mesh N-agent-scalable topology construction. Adding a 3rd4thNth…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[cross_bot_trust_ledger.py]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[fixture_33]] - code
+- [[fixture_137]] - code
+- [[hermes_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[ledger()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[manager()_4]] - code - gateway/tests/test_trust_manager.py
+- [[openclaw_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[policy()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[strict_config()_3]] - code - gateway/tests/test_trust_manager.py
+- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
+- [[test_cross_bot_trust_ledger.py]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
+- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
+- [[trust_manager.py]] - code - gateway/security/trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -179,52 +180,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 104 edges to [[_COMMUNITY_Community 890]]
-- 35 edges to [[_COMMUNITY_Community 978]]
-- 34 edges to [[_COMMUNITY_Community 51]]
-- 16 edges to [[_COMMUNITY_Community 6]]
-- 14 edges to [[_COMMUNITY_Community 18]]
-- 12 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 223]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 2154]]
-- 4 edges to [[_COMMUNITY_Community 254]]
-- 4 edges to [[_COMMUNITY_Community 143]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 842]]
-- 3 edges to [[_COMMUNITY_Community 614]]
-- 2 edges to [[_COMMUNITY_Community 2048]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 1658]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 300]]
-- 2 edges to [[_COMMUNITY_Community 194]]
-- 2 edges to [[_COMMUNITY_Community 1305]]
-- 2 edges to [[_COMMUNITY_Community 2071]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 707]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 265]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 2072]]
-- 1 edge to [[_COMMUNITY_Community 166]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 19 edges to [[_COMMUNITY_Community 7]]
+- 13 edges to [[_COMMUNITY_Community 180]]
+- 13 edges to [[_COMMUNITY_Community 58]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 518]]
+- 8 edges to [[_COMMUNITY_Community 149]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 950]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 430]]
+- 3 edges to [[_COMMUNITY_Community 485]]
+- 3 edges to [[_COMMUNITY_Community 276]]
+- 3 edges to [[_COMMUNITY_Community 347]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 588]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 1760]]
+- 1 edge to [[_COMMUNITY_Community 1610]]
+- 1 edge to [[_COMMUNITY_Community 1178]]
 
 ## Top bridge nodes
-- [[router.py_1]] - degree 189, connects to 25 communities
-- [[HTTPException]] - degree 106, connects to 19 communities
-- [[build_correlation_summary()]] - degree 13, connects to 5 communities
-- [[JSONResponse_1]] - degree 37, connects to 4 communities
-- [[set_user_role()_1]] - degree 8, connects to 3 communities
+- [[TrustManager]] - degree 114, connects to 19 communities
+- [[trust_manager.py]] - degree 24, connects to 11 communities
+- [[TrustConfig]] - degree 38, connects to 4 communities
+- [[test_trust_manager.py]] - degree 16, connects to 4 communities
+- [[CrossBotTrustLedger]] - degree 40, connects to 3 communities

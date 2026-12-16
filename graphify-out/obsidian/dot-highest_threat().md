@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[InspectionResult]] - `method` [EXTRACTED]
 - [[Return the highest threat level from all findings.]] - `rationale_for` [EXTRACTED]
-- [[ThreatLevel]] - `references` [EXTRACTED]
+- [[ThreatLevel_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

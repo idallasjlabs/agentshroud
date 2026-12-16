@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1979
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_7]] - document - .agents/agents/oracle.md
-- [[Oracle — Feedback Analyst]] - document - .agents/agents/oracle.md
-- [[Output Format_9]] - document - .agents/agents/oracle.md
-- [[Persona_5]] - document - .agents/agents/oracle.md
-- [[Quality Checklist_6]] - document - .agents/agents/oracle.md
-- [[Role_36]] - document - .agents/agents/oracle.md
-- [[System Prompt_5]] - document - .agents/agents/oracle.md
-- [[oracle]] - document - .agents/agents/oracle.md
+- [[log()_10]] - code - docker/scripts/security-report-retention.sh
+- [[security-report-retention.sh]] - code - docker/scripts/security-report-retention.sh
+- [[security-report-retention.sh script]] - code - docker/scripts/security-report-retention.sh
 
 ## Live Query (requires Dataview plugin)
 

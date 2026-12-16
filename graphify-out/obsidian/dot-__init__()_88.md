@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/shared_memory.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L57"
+community: "MCPPermissionManager"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/MCPPermissionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[SharedMemoryManager]] - `method` [EXTRACTED]
+- [[MCPServerConfig]] - `references` [EXTRACTED]
+- [[StdioConnection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

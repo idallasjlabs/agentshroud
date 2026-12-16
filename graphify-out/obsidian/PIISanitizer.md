@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PIISanitizer"
+community: "lifespan.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/lifespanpy
 ---
 
 # PIISanitizer
 
 ## Connections
-- [[dot-__init__()_17]] - `method` [EXTRACTED]
+- [[dot-__init__()]] - `method` [EXTRACTED]
 - [[dot-_apply_enforcement()]] - `method` [EXTRACTED]
 - [[dot-_get_sanitizer_for_tool()]] - `references` [EXTRACTED]
 - [[dot-_init_presidio()]] - `method` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-sanitize()_1]] - `method` [EXTRACTED]
+- [[dot-sanitize()_3]] - `method` [EXTRACTED]
 - [[dot-sanitizer()]] - `calls` [EXTRACTED]
 - [[dot-sanitizer()_1]] - `calls` [EXTRACTED]
 - [[dot-test_many_pii_entities()]] - `calls` [INFERRED]
@@ -49,7 +49,7 @@ tags:
 - [[TestHTTPSecurity]] - `uses` [INFERRED]
 - [[TestModuleEnforcement]] - `uses` [INFERRED]
 - [[TestPIIBlockModeInPipeline]] - `uses` [INFERRED]
-- [[TestPIIDetection_2]] - `uses` [INFERRED]
+- [[TestPIIDetection_1]] - `uses` [INFERRED]
 - [[TestPIISanitizerPerformance]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
@@ -57,27 +57,27 @@ tags:
 - [[TestTimingAttacks]] - `uses` [INFERRED]
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[_make_pii_sanitizer()]] - `calls` [EXTRACTED]
-- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
+- [[_make_pipeline()]] - `calls` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[_presidio_sanitizer()]] - `calls` [EXTRACTED]
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `uses` [INFERRED]
-- [[client()_14]] - `uses` [INFERRED]
-- [[client()_15]] - `uses` [INFERRED]
+- [[client()_18]] - `uses` [INFERRED]
+- [[client()_19]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
 - [[edge()]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[sanitizer()_3]] - `uses` [INFERRED]
-- [[sanitizer()]] - `uses` [INFERRED]
+- [[run()_5]] - `calls` [EXTRACTED]
 - [[sanitizer()_5]] - `uses` [INFERRED]
+- [[sanitizer()]] - `uses` [INFERRED]
+- [[sanitizer()_4]] - `uses` [INFERRED]
 - [[sanitizer()_1]] - `uses` [INFERRED]
 - [[sanitizer()_2]] - `uses` [INFERRED]
-- [[sanitizer()_4]] - `uses` [INFERRED]
-- [[sanitizer.py_2]] - `contains` [EXTRACTED]
+- [[sanitizer()_3]] - `uses` [INFERRED]
+- [[sanitizer.py]] - `contains` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
@@ -104,4 +104,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

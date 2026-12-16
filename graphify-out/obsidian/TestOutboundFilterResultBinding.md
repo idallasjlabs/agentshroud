@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "asyncio"
+community: "lifespan.py"
 location: "L786"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/lifespanpy
 ---
 
 # TestOutboundFilterResultBinding
@@ -18,7 +18,7 @@ tags:
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[Regression filter_result was possibly-unbound in process_outbound when no…]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
-- [[asyncio_36]] - `references` [EXTRACTED]
+- [[asyncio_22]] - `references` [EXTRACTED]
 - [[test_pipeline_unit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

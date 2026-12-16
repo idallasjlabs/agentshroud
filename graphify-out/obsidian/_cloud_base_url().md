@@ -12,7 +12,7 @@ tags:
 # _cloud_base_url()
 
 ## Connections
-- [[build_comment_url()_1]] - `calls` [EXTRACTED]
+- [[build_comment_url()]] - `calls` [EXTRACTED]
 - [[build_issue_url()]] - `calls` [EXTRACTED]
 - [[build_transitions_url()]] - `calls` [EXTRACTED]
 - [[jira_dev_ticket.py]] - `contains` [EXTRACTED]

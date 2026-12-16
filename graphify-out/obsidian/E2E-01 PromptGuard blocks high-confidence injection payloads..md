@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "asyncio"
 location: "L83"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/asyncio
 ---
 
 # E2E-01: PromptGuard blocks high-confidence injection payloads.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestE2E01PromptGuardBlocking]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

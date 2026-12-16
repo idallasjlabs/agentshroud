@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "ApprovalRequest"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ApprovalRequest
 ---
 
 # ApprovalQueueItem
@@ -17,9 +17,9 @@ tags:
 - [[dot-decide()_1]] - `references` [EXTRACTED]
 - [[dot-get_item()_1]] - `references` [EXTRACTED]
 - [[dot-get_item()_2]] - `references` [EXTRACTED]
+- [[dot-get_pending()]] - `references` [EXTRACTED]
 - [[dot-get_pending()_1]] - `references` [EXTRACTED]
-- [[dot-get_pending()_2]] - `references` [EXTRACTED]
-- [[dot-load_all()]] - `references` [EXTRACTED]
+- [[dot-load_all()_1]] - `references` [EXTRACTED]
 - [[dot-load_pending()]] - `references` [EXTRACTED]
 - [[dot-save()_2]] - `references` [EXTRACTED]
 - [[dot-submit()]] - `references` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[A pending approval request in the queue]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestApprovalStorePersistence]] - `uses` [INFERRED]
 - [[_make_item()]] - `calls` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

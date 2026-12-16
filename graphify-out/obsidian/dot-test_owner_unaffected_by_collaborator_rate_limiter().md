@@ -12,14 +12,14 @@ tags:
 # .test_owner_unaffected_by_collaborator_rate_limiter()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Owner messages are never rate-limited by the collaborator limiter.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestCollaboratorRateLimitRecovery]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 - [[fake_send()_24]] - `contains` [EXTRACTED]
-- [[fake_send()_11]] - `indirect_call` [INFERRED]
+- [[fake_send()_14]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/sec-offense.md"
+source_file: ".cursor/agents/sec-offense.md"
 type: "document"
-community: "Community 1101"
-location: "L324"
+community: "Community 689"
+location: "L325"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1101
+  - community/Community_689
 ---
 
 # Coverage Requirements
 
 ## Connections
-- [[Writing Exploit Tests_5]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1101
+#graphify/document #graphify/EXTRACTED #community/Community_689

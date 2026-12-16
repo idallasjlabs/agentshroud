@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
 type: "document"
-community: "main.py"
-location: "L464"
+community: "input_normalizer.py"
+location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mainpy
+  - community/input_normalizerpy
 ---
 
 # Related
 
 ## Connections
-- [[main.py_1]] - `contains` [EXTRACTED]
+- [[input_normalizer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mainpy
+#graphify/document #graphify/EXTRACTED #community/input_normalizerpy

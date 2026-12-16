@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1041
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Assigning Work_2]] - document - .cursor/agents/i-pm.md
-- [[CHANGELOG.md Updates_2]] - document - .cursor/agents/i-pm.md
-- [[Continuity Files_2]] - document - .cursor/agents/i-pm.md
-- [[Definition of Done (from CLAUDE.md)_2]] - document - .cursor/agents/i-pm.md
-- [[Escalation_2]] - document - .cursor/agents/i-pm.md
-- [[Known Risks_2]] - document - .cursor/agents/i-pm.md
-- [[Project Roadmap_2]] - document - .cursor/agents/i-pm.md
-- [[Quick Status (for chatTelegram)_2]] - document - .cursor/agents/i-pm.md
-- [[README.md Updates_2]] - document - .cursor/agents/i-pm.md
-- [[Risk Management_2]] - document - .cursor/agents/i-pm.md
-- [[Role_96]] - document - .cursor/agents/i-pm.md
-- [[Skill Project Management (PM)_2]] - document - .cursor/agents/i-pm.md
-- [[Status Reporting_2]] - document - .cursor/agents/i-pm.md
-- [[Task Coordination_2]] - document - .cursor/agents/i-pm.md
-- [[Tracking Format_2]] - document - .cursor/agents/i-pm.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_2]] - document - .cursor/agents/i-pm.md
-- [[`session-notesCONTINUE.md` (always current)_2]] - document - .cursor/agents/i-pm.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_2]] - document - .cursor/agents/i-pm.md
-- [[i-pm_1]] - document - .cursor/agents/i-pm.md
+- [[.ompagentsi-sec]] - document - .omp/agents/i-sec.md
+- [[Anti-Patterns to Flag_7]] - document - .omp/agents/i-sec.md
+- [[Core Principle_4]] - document - .omp/agents/i-sec.md
+- [[Layer 1 Application Security_4]] - document - .omp/agents/i-sec.md
+- [[Layer 2 Container Security_4]] - document - .omp/agents/i-sec.md
+- [[Layer 3 Network Security_4]] - document - .omp/agents/i-sec.md
+- [[Layer 4 Data Flow Security_4]] - document - .omp/agents/i-sec.md
+- [[Output Format_19]] - document - .omp/agents/i-sec.md
+- [[Review Layers_4]] - document - .omp/agents/i-sec.md
+- [[Role_45]] - document - .omp/agents/i-sec.md
+- [[SecureClaw-Specific Threat Model_4]] - document - .omp/agents/i-sec.md
+- [[Skill Security Review (SEC)_4]] - document - .omp/agents/i-sec.md
+- [[Verification Commands_4]] - document - .omp/agents/i-sec.md
 
 ## Live Query (requires Dataview plugin)
 

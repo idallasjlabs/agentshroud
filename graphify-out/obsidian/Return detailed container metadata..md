@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "DockerEngine"
+community: "ContainerEngine"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/ContainerEngine
 ---
 
 # Return detailed container metadata.
 
 ## Connections
-- [[dot-inspect()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-inspect()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/ContainerEngine

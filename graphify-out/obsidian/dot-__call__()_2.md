@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "AsyncMock"
-location: "L8636"
+community: "._handle"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/_handle
 ---
 
 # .__call__()
 
 ## Connections
-- [[AsyncMock]] - `method` [EXTRACTED]
+- [[dot-_handle()]] - `calls` [EXTRACTED]
+- [[AlertTelegramRelay]] - `method` [EXTRACTED]
+- [[Any_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/EXTRACTED #community/_handle

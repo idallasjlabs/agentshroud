@@ -1,30 +1,44 @@
 ---
 type: community
-members: 17
+members: 31
 ---
 
 # Community 292
 
-**Members:** 17 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[1. Branch Creation]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[2. Development (TDD)]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[3. Production Testing (if needed)]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[4. Pull Request]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[5. Pre-Merge]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Common Commands Quick Reference]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Emergency Contacts]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Emergency Procedures]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[GSDE&G Skills Reference]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[GitHub Workflow Integration]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[P1 Incident Response]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Production Testing Guidelines]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Quick Reference When to Use Each Skill]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Related Documentation]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[SKILLS_GUIDE]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Skill Directory Structure]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Skill Invocation Examples]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[.__init__()_94]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[.confident()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[Any_39]] - code
+- [[Compute the per-entry rewrite plan and manual-review buckets. Returns (plan,…]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Counter]] - code
+- [[Fetch every published GitHub Security Advisory for repo (cursor-paginated).…]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Import the current OpenClaw + Hermes registry lists (in file order).]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Lowercase alphanumericunderscore tokens, minus stopwords and short noise.]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Match a single registry entry to at most one advisory, honestly. Returns a…]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[MatchResult]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[Migrate the agent CVE registry off fabricated CVE ids and onto honest refs.…]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Namespace]] - code
+- [[Outcome of matching one registry entry to the advisory feed.]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Path_26]] - code
+- [[Render the manual-review markdown listing every unmatched entry.]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Return per-agent advisory lists from snapshot or live GitHub.]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[Rewrite every ``id old`` line and set ghsa_idcve_id right after it.…]] - rationale - scripts/migrate-cve-registry-ghsa.py
+- [[_advisory_text_tokens()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[_py_literal()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[_tokens()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[build_id_plan()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[compute_stats()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[fetch_advisories()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[gather_advisories()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[load_registry()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[load_snapshot()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[main()_16]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[match_entry()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[migrate-cve-registry-ghsa.py]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[render_manual_review()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[rewrite_registry_text()_1]] - code - scripts/migrate-cve-registry-ghsa.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,10 +46,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_292
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1269]]
-- 1 edge to [[_COMMUNITY_Community 270]]
-
-## Top bridge nodes
-- [[GSDE&G Skills Reference]] - degree 11, connects to 2 communities

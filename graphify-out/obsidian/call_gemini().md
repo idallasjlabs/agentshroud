@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Call Gemini API and return the review text and exit code. Returns tuple…]] - `rationale_for` [EXTRACTED]
 - [[gemini-review.py]] - `contains` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
+- [[main()_14]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/gemini-reviewpy

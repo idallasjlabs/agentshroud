@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "test_alert_dispatcher_retry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # fixture
 
 ## Connections
-- [[app()_1]] - `references` [EXTRACTED]
-- [[client()_21]] - `references` [EXTRACTED]
+- [[dispatcher()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

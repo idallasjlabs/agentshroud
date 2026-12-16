@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Community 892"
-location: "L72"
+community: "Community 530"
+location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_892
+  - community/Community_530
 ---
 
 # Architecture (C4 / block) — System boundaries and components
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Diagram Types and Data Lakehouse Examples_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_892
+#graphify/document #graphify/EXTRACTED #community/Community_530

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec.agent.md"
+source_file: "docker/config/hermes/skills/i-cr/SKILL.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L13"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_3]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

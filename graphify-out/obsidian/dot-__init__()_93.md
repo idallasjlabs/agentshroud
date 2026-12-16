@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/ingest_api/ledger.py"
+source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L73"
+community: "EdgeStore"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[DataLedger]] - `method` [EXTRACTED]
-- [[LedgerConfig]] - `references` [EXTRACTED]
-- [[Store configuration Actual database connection created in initialize(). Args…]] - `rationale_for` [EXTRACTED]
+- [[EdgeApprovals]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
+- [[Notifier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

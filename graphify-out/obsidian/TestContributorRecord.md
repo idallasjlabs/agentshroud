@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "soc/models.py"
+community: "test_soc_realtime_coverage.py"
 location: "L104"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/soc/modelspy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # TestContributorRecord
 
 ## Connections
-- [[dot-test_construction()_1]] - `method` [EXTRACTED]
+- [[dot-test_construction()]] - `method` [EXTRACTED]
 - [[ContributorRecord]] - `uses` [INFERRED]
 - [[Platform]] - `uses` [INFERRED]
 - [[UserRole]] - `uses` [INFERRED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/soc/modelspy
+#graphify/code #graphify/INFERRED #community/test_soc_realtime_coveragepy

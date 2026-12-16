@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-tdd.md"
+source_file: ".agents/skills/sec-offense/SKILL.md"
 type: "document"
-community: "Skill: Test-Driven Development (TDD)"
-location: "L31"
+community: "AgentShroud Red Team Adversarial Tester"
+location: "L280"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # Test Structure
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_4]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

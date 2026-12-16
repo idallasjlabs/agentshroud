@@ -1,37 +1,40 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Community 382
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Get API key from argument first, then environment.]] - rationale - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[Model-Specific Parameters]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Nano Banana Pro (Gemini 3 Pro Image)]] - document - skills/openclaw/nano-banana-pro/SKILL.md
-- [[OpenAI Image Gen]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Other Notable Differences]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Output_18]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Path_57]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[Quality]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Return (default_size, default_quality) for the given model.]] - rationale - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[Run]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[SKILL_226]] - document - skills/openclaw/nano-banana-pro/SKILL.md
-- [[SKILL_230]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[Size]] - document - skills/openclaw/openai-image-gen/SKILL.md
-- [[default_out_dir()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[gen.py]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[generate_image.py]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[get_api_key()]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[get_model_defaults()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[main()_33]] - code - skills/openclaw/nano-banana-pro/scripts/generate_image.py
-- [[main()_34]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[pick_prompts()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[request_images()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[slugify()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
-- [[write_gallery()]] - code - skills/openclaw/openai-image-gen/scripts/gen.py
+- [[Anti-Patterns to Flag_35]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Brainstorming Session Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Core Discipline Frame → Structure → Generate → Validate_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Curriculum Design (with `i-atlas`)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Decision Tree Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Dependencies_26]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Example FODL Pipeline Overview_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Export and Sharing Conventions_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Hierarchy Design — Outline First_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Invocation Pattern_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Knowledge Map (PKE  OKE integration)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[MCP Tool markmap-mcp-server_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[MCP Tool xmind-generator-mcp_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markdown-to-Mindmap Conversion_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markmap Generation via MCP_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markmap Invocation Pattern_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markmap Source Format_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Outline Template_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Project Planning Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Role_183]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Rules_37]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Skill Mindmap Architect (MM)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Use Case Patterns_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Validation Checklist_9]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[When to Use Mindmaps vs Other Formats_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[XMind Generation via MCP_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[openclawskillsi-mmSKILL]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,10 +42,3 @@ members: 24
 TABLE source_file, type FROM #community/Community_382
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 68]]
-
-## Top bridge nodes
-- [[main()_34]] - degree 9, connects to 1 community
-- [[request_images()]] - degree 3, connects to 1 community

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_alert()]] - `calls` [EXTRACTED]
-- [[flaky()]] - `indirect_call` [INFERRED]
+- [[flaky()_1]] - `indirect_call` [INFERRED]
 - [[test_alert_dispatcher_retry.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

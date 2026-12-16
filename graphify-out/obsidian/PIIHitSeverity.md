@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-from_confidence()]] - `method` [EXTRACTED]
-- [[IntEnum]] - `inherits` [EXTRACTED]
+- [[IntEnum_5]] - `inherits` [EXTRACTED]
 - [[Relative risk of a detected PII entity.]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultPIIReport]] - `uses` [INFERRED]
 - [[differential_pii_detector.py]] - `contains` [EXTRACTED]

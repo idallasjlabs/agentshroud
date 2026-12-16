@@ -1,17 +1,17 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "AgentShroud™ README"
+community: "README.md"
 location: "L510"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_README
+  - community/READMEmd
 ---
 
 # Media
 
 ## Connections
-- [[AgentShroud™ README]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_README
+#graphify/document #graphify/EXTRACTED #community/READMEmd

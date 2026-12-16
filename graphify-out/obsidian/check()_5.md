@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/smoke.d/test-skills-sync.sh"
+source_file: "tests/startup_smoke/test_hermes_edge_delegate_profile.sh"
 type: "code"
-community: "test-skills-sync.sh"
-location: "L38"
+community: "test_hermes_edge_delegate_profile.sh"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-skills-syncsh
+  - community/test_hermes_edge_delegate_profilesh
 ---
 
 # check()
 
 ## Connections
-- [[test-skills-sync.sh]] - `defines` [EXTRACTED]
-- [[test-skills-sync.sh script]] - `calls` [EXTRACTED]
+- [[test_hermes_edge_delegate_profile.sh]] - `defines` [EXTRACTED]
+- [[test_hermes_edge_delegate_profile.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-skills-syncsh
+#graphify/code #graphify/EXTRACTED #community/test_hermes_edge_delegate_profilesh

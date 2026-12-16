@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "test_privilege_separation.py"
+community: "TestEdgeCases"
 location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/TestEdgeCases
 ---
 
 # .test_path_traversal_blocked()
@@ -15,4 +15,4 @@ tags:
 - [[Path traversal attempts should be blocked.]] - `rationale_for` [EXTRACTED]
 - [[TestEdgeCases]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/code #graphify/EXTRACTED #community/TestEdgeCases

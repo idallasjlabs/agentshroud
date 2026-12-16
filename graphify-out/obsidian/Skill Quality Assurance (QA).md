@@ -1,23 +1,22 @@
 ---
-source_file: ".agents/skills/i-qa/SKILL.md"
+source_file: ".agents/agents/i-qa.md"
 type: "document"
-community: "SecurityPipeline (4)"
-location: "L8"
+community: "Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecurityPipeline_4
+  - community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT
 ---
 
 # Skill: Quality Assurance (QA)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-qaSKILL]] - `contains` [EXTRACTED]
-- [[Objective_6]] - `contains` [EXTRACTED]
-- [[Output Format_74]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-qa]] - `contains` [EXTRACTED]
+- [[Objective_8]] - `contains` [EXTRACTED]
+- [[Output Format_73]] - `contains` [EXTRACTED]
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT]] - `contains` [EXTRACTED]
-- [[Role_163]] - `contains` [EXTRACTED]
+- [[Role_187]] - `contains` [EXTRACTED]
 - [[Testing Hierarchy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecurityPipeline_4
+#graphify/document #graphify/EXTRACTED #community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT

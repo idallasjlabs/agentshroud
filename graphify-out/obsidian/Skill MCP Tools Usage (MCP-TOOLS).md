@@ -1,22 +1,20 @@
 ---
-source_file: ".agents/skills/i-mcpm/SKILL.md"
+source_file: ".agents/agents/i-mcpm.md"
 type: "document"
-community: "Skill: MCP Tools Usage (MCP-TOOLS)"
-location: "L6"
+community: "Available MCP Servers"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Tools_Usage_MCP-TOOLS
+  - community/Available_MCP_Servers
 ---
 
 # Skill: MCP Tools Usage (MCP-TOOLS)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-mcpmSKILL]] - `contains` [EXTRACTED]
-- [[10. Troubleshooting]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-mcpm]] - `contains` [EXTRACTED]
 - [[Available MCP Servers]] - `contains` [EXTRACTED]
-- [[MCP Troubleshooting_5]] - `contains` [EXTRACTED]
-- [[Role_17]] - `contains` [EXTRACTED]
+- [[MCP Troubleshooting]] - `contains` [EXTRACTED]
+- [[Role_30]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Tools_Usage_MCP-TOOLS
+#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers

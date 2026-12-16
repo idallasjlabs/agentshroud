@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "asyncio"
+community: "TestKeyLeakDetection"
 location: "L651"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestKeyLeakDetection
 ---
 
 # TestPromptGuardToolResultTrustGate
@@ -23,4 +23,4 @@ tags:
 - [[ThreatAction]] - `uses` [INFERRED]
 - [[test_pipeline_unit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestKeyLeakDetection

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 837
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AgentShroud Method ✅]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Audit Log Format]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Browser-Fetch Skill for 1Password Share Links]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Future Telegram Integration (When Auto-Discovered)]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Installation Status]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Integration with AgentShroud Workflow]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Overview_14]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Performance]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Quick Reference_10]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Tested Scenarios]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Traditional (Insecure) Method ❌]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Workflow Secure Credential Sharing]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[browser-extensionpackage.json]] - code - browser-extension/package.json
+- [[collectCoverageFrom]] - code - browser-extension/package.json
+- [[description_6]] - code - browser-extension/package.json
+- [[devDependencies]] - code - browser-extension/package.json
+- [[jest]] - code - browser-extension/package.json
+- [[jest_1]] - code - browser-extension/package.json
+- [[jest_2]] - concept - browser-extension/package.json
+- [[license_4]] - code - browser-extension/package.json
+- [[name_6]] - code - browser-extension/package.json
+- [[private]] - code - browser-extension/package.json
+- [[scripts_4]] - code - browser-extension/package.json
+- [[test_4]] - code - browser-extension/package.json
+- [[testcoverage]] - code - browser-extension/package.json
+- [[testEnvironment]] - code - browser-extension/package.json
+- [[version_8]] - code - browser-extension/package.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +30,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_837
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1099]]
-- 1 edge to [[_COMMUNITY_Community 1181]]
-- 1 edge to [[_COMMUNITY_Community 1330]]
-- 1 edge to [[_COMMUNITY_Community 1329]]
-- 1 edge to [[_COMMUNITY_Community 1266]]
-
-## Top bridge nodes
-- [[Browser-Fetch Skill for 1Password Share Links]] - degree 14, connects to 5 communities

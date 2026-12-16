@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-pca.md"
+source_file: ".agents/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 1257"
-location: "L9"
+community: "Community 640"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1257
+  - community/Community_640
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_4]] - `contains` [EXTRACTED]
+- [[Skill Project Management (PM)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1257
+#graphify/document #graphify/EXTRACTED #community/Community_640

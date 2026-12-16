@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/cli/client.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L54"
+community: "SCLClient"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/SCLClient
 ---
 
 # .__init__()
 
 ## Connections
-- [[Clock]] - `method` [EXTRACTED]
+- [[SCLClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/SCLClient

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 41"
-location: "L294"
+community: "Community 24"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_24
 ---
 
 # _provider()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EdgeSettings]] - `calls` [EXTRACTED]
 - [[GatewayBackedProvider]] - `calls` [EXTRACTED]
-- [[GatewayClient_1]] - `calls` [EXTRACTED]
+- [[GatewayClient]] - `calls` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 - [[test_gateway_client_non_json_is_error()]] - `calls` [EXTRACTED]
 - [[test_issuer_mismatch_refuses_keys()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[test_register_and_authorize_errors_map_to_oauth_codes()]] - `calls` [EXTRACTED]
 - [[test_token_errors_and_foreign_resource()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "rationale"
-community: "test_audit_export.py"
+community: "AuditExportConfig"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_audit_exportpy
+  - community/AuditExportConfig
 ---
 
 # Configuration for audit export functionality.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AuditExportConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_audit_exportpy
+#graphify/rationale #graphify/EXTRACTED #community/AuditExportConfig

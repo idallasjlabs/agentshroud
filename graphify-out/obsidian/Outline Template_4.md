@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-mm.md"
+source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 662"
-location: "L75"
+community: "Community 382"
+location: "L73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/Community_382
 ---
 
 # Outline Template
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Hierarchy Design — Outline First_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_662
+#graphify/document #graphify/EXTRACTED #community/Community_382

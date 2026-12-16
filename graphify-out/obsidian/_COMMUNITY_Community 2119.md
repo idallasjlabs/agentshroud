@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2119
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_falco_no_proc_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_falco_running_detected()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_falco_zombie_only_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_wazuh_agent_absent()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_wazuh_agent_detected()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestProcScans]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[AGENTSHROUD_ENV auto-detected from invoking account]] - rationale - docker/bots/hermes/run-standalone.sh
+- [[Hermes resource caps by environment]] - rationale - docker/bots/hermes/run-standalone.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +17,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_2119
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 516]]
-
-## Top bridge nodes
-- [[TestProcScans]] - degree 6, connects to 1 community
-- [[.test_falco_running_detected()]] - degree 2, connects to 1 community
-- [[.test_falco_zombie_only_returns_false()]] - degree 2, connects to 1 community
-- [[.test_wazuh_agent_detected()]] - degree 2, connects to 1 community
-- [[.test_wazuh_agent_absent()]] - degree 2, connects to 1 community

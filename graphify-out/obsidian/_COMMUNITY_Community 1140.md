@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1140
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AGENTS.md — Codex CLI Guidance]] - document - AGENTS.md
-- [[Codex Configuration (.codexconfig.toml)]] - document - AGENTS.md
-- [[Codex Safe Refactor Role]] - concept - AGENTS.md
-- [[Codex Test Augmenter Role]] - concept - AGENTS.md
-- [[Codex Validation Runner Role]] - concept - AGENTS.md
-- [[Data Lakehouse Platform (GSDL)]] - concept - AGENTS.md
+- [[docs]] - code - config/inbound-edge/schema.json
+- [[items]] - code - config/inbound-edge/schema.json
+- [[items_1]] - code - config/inbound-edge/schema.json
+- [[items_2]] - code - config/inbound-edge/schema.json
+- [[maxItems_1]] - code - config/inbound-edge/schema.json
+- [[maxItems_2]] - code - config/inbound-edge/schema.json
+- [[maxLength_2]] - code - config/inbound-edge/schema.json
+- [[source_cidrs]] - code - config/inbound-edge/schema.json
+- [[type_13]] - code - config/inbound-edge/schema.json
+- [[type_14]] - code - config/inbound-edge/schema.json
+- [[type_15]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1141]]
+- 2 edges to [[_COMMUNITY_Community 784]]
+- 1 edge to [[_COMMUNITY_Community 915]]
 
 ## Top bridge nodes
-- [[AGENTS.md — Codex CLI Guidance]] - degree 6, connects to 1 community
+- [[docs]] - degree 4, connects to 1 community
+- [[source_cidrs]] - degree 4, connects to 1 community
+- [[items_1]] - degree 3, connects to 1 community

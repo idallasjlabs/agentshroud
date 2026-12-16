@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/oracle.md"
+source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
 type: "document"
-community: "Community 2000"
-location: "L21"
+community: "Community 445"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2000
+  - community/Community_445
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2000
+#graphify/document #graphify/EXTRACTED #community/Community_445

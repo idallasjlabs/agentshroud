@@ -14,7 +14,7 @@ members: 7
 - [[install_dev_crontab()]] - code - scripts/launchd/install.sh
 - [[launchdinstall.sh]] - code - scripts/launchd/install.sh
 - [[plist_label()]] - code - scripts/launchd/install.sh
-- [[say()]] - code - scripts/launchd/install.sh
+- [[say()_1]] - code - scripts/launchd/install.sh
 
 ## Live Query (requires Dataview plugin)
 

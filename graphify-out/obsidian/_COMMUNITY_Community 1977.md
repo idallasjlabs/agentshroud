@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1977
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Hermes — Reference Verifier]] - document - .agents/agents/hermes.md
-- [[Input Requirements_5]] - document - .agents/agents/hermes.md
-- [[Output Format_3]] - document - .agents/agents/hermes.md
-- [[Persona_3]] - document - .agents/agents/hermes.md
-- [[Quality Checklist_4]] - document - .agents/agents/hermes.md
-- [[Role_7]] - document - .agents/agents/hermes.md
-- [[System Prompt_3]] - document - .agents/agents/hermes.md
-- [[hermes]] - document - .agents/agents/hermes.md
+- [[bot-access-audit.sh]] - code - docker/scripts/bot-access-audit.sh
+- [[bot-access-audit.sh script]] - code - docker/scripts/bot-access-audit.sh
+- [[run_op()]] - code - docker/scripts/bot-access-audit.sh
 
 ## Live Query (requires Dataview plugin)
 

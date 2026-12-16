@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "MCPPermissionManager"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/MCPPermissionManager
 ---
 
 # .get_private_access_summary()
@@ -16,4 +16,4 @@ tags:
 - [[Aggregate recent private-tool violations for SOC reporting.]] - `rationale_for` [EXTRACTED]
 - [[MCPPermissionManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

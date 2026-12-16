@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-session-prompt.md"
+source_file: ".github/agents/i-session-prompt.agent.md"
 type: "document"
-community: "Community 1536"
-location: "L15"
+community: "Community 1037"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1536
+  - community/Community_1037
 ---
 
 # Trigger
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_4]] - `contains` [EXTRACTED]
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1536
+#graphify/document #graphify/EXTRACTED #community/Community_1037

@@ -1,17 +1,18 @@
 ---
-source_file: "docker/config/hermes/skills/i-sad/SKILL.md"
+source_file: ".omp/agents/sad.md"
 type: "document"
-community: "Community 645"
-location: "L6"
+community: "Community 892"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_645
+  - community/Community_892
 ---
 
 # System Audit & Documentation
 
 ## Connections
+- [[.ompagentssad]] - `contains` [EXTRACTED]
 - [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_6]] - `contains` [EXTRACTED]
 - [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_6]] - `contains` [EXTRACTED]
 - [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_6]] - `contains` [EXTRACTED]
@@ -25,7 +26,5 @@ tags:
 - [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_6]] - `contains` [EXTRACTED]
 - [[SECTION 8 — DATA FLOW_6]] - `contains` [EXTRACTED]
 - [[SECTION 9 — ERROR CATALOG_6]] - `contains` [EXTRACTED]
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_120]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_645
+#graphify/document #graphify/EXTRACTED #community/Community_892

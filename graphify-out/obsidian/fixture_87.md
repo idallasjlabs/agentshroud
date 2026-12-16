@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "BrowserSecurityGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/BrowserSecurityGuard
 ---
 
 # fixture
 
 ## Connections
-- [[env()]] - `references` [EXTRACTED]
+- [[guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

@@ -1,89 +1,92 @@
 ---
 type: community
-members: 76
+members: 79
 ---
 
 # Community 49
 
-**Members:** 76 nodes
+**Members:** 79 nodes
 
 ## Members
-- [[.__init__()_222]] - code - gateway/web/api.py
-- [[.__init__()_223]] - code - gateway/web/api.py
-- [[A kill switch action did not fully take effect.      ``status_code`` is 503 when]] - rationale - gateway/web/api.py
-- [[Aggregate security report.]] - rationale - gateway/web/api.py
-- [[Check for AgentShroud updates from GitHub.]] - rationale - gateway/web/api.py
-- [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - rationale - gateway/web/api.py
-- [[Check for updates for the named bot container.]] - rationale - gateway/web/api.py
-- [[Compute valid service names from config + sidecars at call-time. Uses     each b]] - rationale - gateway/web/api.py
-- [[ConfigUpdate]] - code - gateway/web/api.py
-- [[Create a short-lived WebSocket-only token for management endpoints.]] - rationale - gateway/web/api.py
-- [[Emergency kill switch freeze, shutdown, or disconnect.]] - rationale - gateway/web/api.py
-- [[Export current configuration.]] - rationale - gateway/web/api.py
-- [[Get current configuration.]] - rationale - gateway/web/api.py
-- [[Get the active container engine.]] - rationale - gateway/web/api.py
-- [[Import configuration from uploaded data.]] - rationale - gateway/web/api.py
-- [[KillSwitchError]] - code - gateway/web/api.py
-- [[Path_47]] - code - gateway/web/api.py
-- [[Perform a kill switch action against the container engine.      Shared by ``POST]] - rationale - gateway/web/api.py
-- [[Raised when SkillGuard blocks a dangerous skill tree before deploy.]] - rationale - gateway/web/api.py
-- [[Rebuild containers with latest images.]] - rationale - gateway/web/api.py
-- [[Resolve the Dockerfile for the default bot from gateway config.]] - rationale - gateway/web/api.py
-- [[Resolve the source (``~.llm_settings``) and bot-config destinations.      Extr]] - rationale - gateway/web/api.py
-- [[Restart a specific service container.]] - rationale - gateway/web/api.py
-- [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
-- [[Return an IntelReportStore pointed at the configured data directory.]] - rationale - gateway/web/api.py
-- [[Return recent competitive-intelligence reports in reverse-chronological order.]] - rationale - gateway/web/api.py
-- [[Return the current AGENTSHROUD_MODE.]] - rationale - gateway/web/api.py
-- [[Return the latest validated competitive-intelligence report.      Auth-gated (ow]] - rationale - gateway/web/api.py
-- [[Return update history from audit log.]] - rationale - gateway/web/api.py
-- [[Revert to previous git commit and rebuild.]] - rationale - gateway/web/api.py
-- [[Rollback OpenClaw (backward-compat alias for updatesbotopenclawrollback).]] - rationale - gateway/web/api.py
-- [[Rollback a named bot container to the previous image tag.]] - rationale - gateway/web/api.py
-- [[Serve the main dashboard page.]] - rationale - gateway/web/management.py
-- [[SkillGuardBlocked]] - code - gateway/web/api.py
-- [[Start a specific service container.]] - rationale - gateway/web/api.py
-- [[Stop a specific service container.]] - rationale - gateway/web/api.py
-- [[Update configuration (writes YAML and optionally restarts).]] - rationale - gateway/web/api.py
-- [[Validate a management WebSocket token (single-use, time-limited).]] - rationale - gateway/web/api.py
-- [[Validate service name against allowlist to prevent injection.]] - rationale - gateway/web/api.py
-- [[WebSocket_7]] - code - gateway/web/api.py
-- [[WebSocket endpoint for real-time log streaming. Requires scoped WS token.]] - rationale - gateway/web/api.py
-- [[WebSocket for real-time update progress. Requires scoped WS token.]] - rationale - gateway/web/api.py
-- [[_create_mgmt_ws_token()]] - code - gateway/web/api.py
-- [[_get_default_bot_dockerfile()]] - code - gateway/web/api.py
-- [[_get_engine()]] - code - gateway/web/api.py
-- [[_intel_store()]] - code - gateway/web/api.py
-- [[_skills_reload_paths()]] - code - gateway/web/api.py
-- [[_valid_services()]] - code - gateway/web/api.py
-- [[_validate_mgmt_ws_token()]] - code - gateway/web/api.py
-- [[_validate_service_name()]] - code - gateway/web/api.py
-- [[api.py]] - code - gateway/web/api.py
-- [[check_agentshroud_updates()]] - code - gateway/web/api.py
-- [[check_bot_updates()]] - code - gateway/web/api.py
-- [[check_openclaw_updates()]] - code - gateway/web/api.py
-- [[dashboard_main()]] - code - gateway/web/management.py
-- [[execute_killswitch()]] - code - gateway/web/api.py
-- [[export_config()]] - code - gateway/web/api.py
-- [[get_competitive_intel()]] - code - gateway/web/api.py
-- [[get_competitive_intel_history()]] - code - gateway/web/api.py
-- [[get_config()_1]] - code - gateway/web/api.py
-- [[get_logs()_1]] - code - gateway/web/api.py
-- [[get_mode()]] - code - gateway/web/api.py
-- [[import_config()]] - code - gateway/web/api.py
-- [[killswitch()]] - code - gateway/web/api.py
-- [[rebuild()]] - code - gateway/web/api.py
-- [[restart_service()_2]] - code - gateway/web/api.py
-- [[rollback_agentshroud()]] - code - gateway/web/api.py
-- [[rollback_bot()]] - code - gateway/web/api.py
-- [[rollback_openclaw()]] - code - gateway/web/api.py
-- [[security_report()]] - code - gateway/web/api.py
-- [[start_service()_1]] - code - gateway/web/api.py
-- [[stop_service()_2]] - code - gateway/web/api.py
-- [[update_config()]] - code - gateway/web/api.py
-- [[update_history()]] - code - gateway/web/api.py
-- [[ws_logs()]] - code - gateway/web/api.py
-- [[ws_updates()]] - code - gateway/web/api.py
+- [[._describe_service()]] - code - gateway/soc/services.py
+- [[.get_service()]] - code - gateway/soc/services.py
+- [[.list_services()]] - code - gateway/soc/services.py
+- [[.test_approved_status()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
+- [[.test_construction()_1]] - code - gateway/tests/test_soc_models.py
+- [[.test_construction()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_engine_health_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_status_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_error_model()]] - code - gateway/tests/test_soc_models.py
+- [[.test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
+- [[AuditLogEntry]] - code - gateway/soc/models.py
+- [[BaseModel_12]] - code
+- [[ContributorRecord]] - code - gateway/soc/models.py
+- [[EgressRequest_1]] - code - gateway/soc/models.py
+- [[EgressStatus]] - code - gateway/soc/models.py
+- [[Enum_33]] - code
+- [[HealthStatus]] - code - gateway/soc/models.py
+- [[Platform]] - code - gateway/soc/models.py
+- [[Query Docker daemon directly via Unix socket — no CLI needed.]] - rationale - gateway/soc/services.py
+- [[ResourceUsage_1]] - code - gateway/soc/models.py
+- [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return ServiceDescriptor for each known container plus internal gateway…]] - rationale - gateway/soc/services.py
+- [[Return the gateway's own container plus each configured bot's real container…]] - rationale - gateway/soc/services.py
+- [[RiskLevel_5]] - code - gateway/soc/models.py
+- [[SCLConfirmationRequired]] - code - gateway/soc/models.py
+- [[SCLError]] - code - gateway/soc/models.py
+- [[SCLInterface]] - code - gateway/soc/models.py
+- [[SOC Contributor Manager — wraps RBACConfig + TeamsConfig → ContributorRecord.]] - rationale - gateway/soc/contributors.py
+- [[SOC Service Manager — wraps container runtime engine to produce…]] - rationale - gateway/soc/services.py
+- [[SOC unified data models. SecurityEvent, EgressRequest, ServiceDescriptor,…]] - rationale - gateway/soc/models.py
+- [[STANDBY = binary installed but cannot run in this environment; should be…]] - rationale - gateway/tests/test_soc_services.py
+- [[ServiceDescriptor]] - code - gateway/soc/models.py
+- [[ServiceStatus]] - code - gateway/soc/models.py
+- [[TestConfirmationModel]] - code - gateway/tests/test_soc_egress.py
+- [[TestContributorRecord]] - code - gateway/tests/test_soc_models.py
+- [[TestEgressRequest]] - code - gateway/tests/test_soc_models.py
+- [[TestEgressRequestModel]] - code - gateway/tests/test_soc_egress.py
+- [[TestSCLError]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
+- [[TestStatusMappings]] - code - gateway/tests/test_soc_services_coverage.py
+- [[Tests for SOC egress endpoints — model-level and confirmation model validation.]] - rationale - gateway/tests/test_soc_egress.py
+- [[Tests for gatewaysocmodels.py — SCL data models.]] - rationale - gateway/tests/test_soc_models.py
+- [[Tests for gatewaysocservices.py — ServiceManager unit tests.]] - rationale - gateway/tests/test_soc_services.py
+- [[UserRole]] - code - gateway/soc/models.py
+- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
+- [[_check_clamd()]] - code - gateway/soc/services.py
+- [[_check_fluent_bit()]] - code - gateway/soc/services.py
+- [[_check_openscap()]] - code - gateway/soc/services.py
+- [[_check_wazuh_agent()]] - code - gateway/soc/services.py
+- [[_engine_health_to_health()]] - code - gateway/soc/services.py
+- [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
+- [[_inspect_via_socket()]] - code - gateway/soc/services.py
+- [[_known_services()]] - code - gateway/soc/services.py
+- [[_new_uuid()]] - code - gateway/soc/models.py
+- [[_now_iso()]] - code - gateway/soc/models.py
+- [[_role_enum()]] - code - gateway/soc/contributors.py
+- [[connect()_1]] - code - gateway/soc/services.py
+- [[contributors.py]] - code - gateway/soc/contributors.py
+- [[parametrize_33]] - code
+- [[services.py]] - code - gateway/soc/services.py
+- [[socmodels.py]] - code - gateway/soc/models.py
+- [[str_21]] - code
+- [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
+- [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
+- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,36 +96,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 125]]
-- 12 edges to [[_COMMUNITY_Community 10]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 918]]
-- 5 edges to [[_COMMUNITY_Community 181]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 2072]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 166]]
-- 2 edges to [[_COMMUNITY_Community 707]]
-- 2 edges to [[_COMMUNITY_Community 743]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
-- 1 edge to [[_COMMUNITY_Community 890]]
-- 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 943]]
-- 1 edge to [[_COMMUNITY_Community 924]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 575]]
+- 23 edges to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 101]]
+- 8 edges to [[_COMMUNITY_Community 301]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[api.py]] - degree 76, connects to 21 communities
-- [[KillSwitchError]] - degree 9, connects to 4 communities
-- [[SkillGuardBlocked]] - degree 8, connects to 4 communities
-- [[_get_engine()]] - degree 16, connects to 3 communities
-- [[Path_47]] - degree 8, connects to 3 communities
+- [[socmodels.py]] - degree 36, connects to 7 communities
+- [[Enum_33]] - degree 11, connects to 3 communities
+- [[str_21]] - degree 10, connects to 3 communities
+- [[test_soc_models.py]] - degree 24, connects to 2 communities
+- [[ServiceDescriptor]] - degree 21, connects to 2 communities

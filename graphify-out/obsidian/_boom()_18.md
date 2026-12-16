@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "TestKnownServices"
-location: "L513"
+community: "test_soc_router_coverage.py"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKnownServices
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_falls_back_to_openclaw_only_on_config_load_failure()]] - `contains` [EXTRACTED]
+- [[test_correlation_unavailable_on_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKnownServices
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

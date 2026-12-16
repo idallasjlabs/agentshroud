@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_web_proxy.py]]
 
 ## Top bridge nodes
 - [[TestNormalDNSResolution]] - degree 6, connects to 1 community

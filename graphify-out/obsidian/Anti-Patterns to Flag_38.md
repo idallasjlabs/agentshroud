@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ui.md"
+source_file: ".github/agents/i-ui.agent.md"
 type: "document"
-community: "Community 664"
-location: "L44"
+community: "Community 406"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/Community_406
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill UI Expert (UI)_4]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_664
+#graphify/document #graphify/EXTRACTED #community/Community_406

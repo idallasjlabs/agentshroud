@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "DriftDetector"
+community: "ContainerSnapshot"
 location: "L273"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DriftDetector
+  - community/ContainerSnapshot
 ---
 
 # Retrieve stored drift alerts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_alerts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DriftDetector
+#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot

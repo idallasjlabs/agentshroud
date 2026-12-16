@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Common Tasks]] - `contains` [EXTRACTED]
 - [[Direct Docker Commands]] - `contains` [EXTRACTED]
-- [[File Locations_1]] - `contains` [EXTRACTED]
+- [[File Locations]] - `contains` [EXTRACTED]
 - [[Quick Reference_13]] - `contains` [EXTRACTED]
-- [[Security Notes_4]] - `contains` [EXTRACTED]
-- [[Troubleshooting_39]] - `contains` [EXTRACTED]
+- [[Security Notes_2]] - `contains` [EXTRACTED]
+- [[Troubleshooting_30]] - `contains` [EXTRACTED]
 - [[check-status.sh_1]] - `contains` [EXTRACTED]
 - [[devices.sh_1]] - `contains` [EXTRACTED]
 - [[dockerscripts README]] - `contains` [EXTRACTED]

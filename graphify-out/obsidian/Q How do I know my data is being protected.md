@@ -12,6 +12,6 @@ tags:
 # Q: How do I know my data is being protected?
 
 ## Connections
-- [[FAQ]] - `contains` [EXTRACTED]
+- [[FAQ_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

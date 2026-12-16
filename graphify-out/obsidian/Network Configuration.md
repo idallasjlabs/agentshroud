@@ -12,6 +12,6 @@ tags:
 # Network Configuration
 
 ## Connections
-- [[Decision_3]] - `contains` [EXTRACTED]
+- [[Decision_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation

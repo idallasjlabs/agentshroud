@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1624
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AgentShroud Logo — GlowLight Variant]] - image - branding/agentshroud-logo-light-bg.png
+- [[Acceptance_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Intent]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Phases]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Source of truth_2]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Tests to add_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Workstream E — Blue + red team security scan, both bots]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +21,11 @@ members: 1
 TABLE source_file, type FROM #community/Community_1624
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1353]]
+- 1 edge to [[_COMMUNITY_Community 826]]
+
+## Top bridge nodes
+- [[Workstream E — Blue + red team security scan, both bots]] - degree 6, connects to 1 community
+- [[Phases]] - degree 2, connects to 1 community

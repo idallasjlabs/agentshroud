@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
 type: "document"
-community: "Community 1659"
-location: "L132"
+community: "Community 424"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1659
+  - community/Community_424
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[description of what this does_4]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1659
+#graphify/document #graphify/EXTRACTED #community/Community_424

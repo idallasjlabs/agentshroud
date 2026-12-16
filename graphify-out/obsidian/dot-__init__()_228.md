@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "A2AProxy"
-location: "L32"
+community: "ws_soc_endpoint"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/ws_soc_endpoint
 ---
 
 # .__init__()
 
 ## Connections
-- [[_StubForwarder_2]] - `method` [EXTRACTED]
+- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
+- [[WebSocket_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/ws_soc_endpoint

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TokenValidator"
+community: "TestSourceTagging"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/TestSourceTagging
 ---
 
 # fixture
 
 ## Connections
-- [[validator()]] - `references` [EXTRACTED]
+- [[dot-guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/TestSourceTagging

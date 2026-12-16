@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolResultSanitizer"
+community: "TestOutputCanary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/TestOutputCanary
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_logging()]] - `references` [EXTRACTED]
+- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/TestOutputCanary

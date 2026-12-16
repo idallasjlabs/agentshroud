@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "ResourceGuard"
-location: "L88"
+community: "test_progressive_lockdown.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/test_progressive_lockdownpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
-- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
-- [[ResourceGuard]] - `method` [EXTRACTED]
-- [[ResourceLimits]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

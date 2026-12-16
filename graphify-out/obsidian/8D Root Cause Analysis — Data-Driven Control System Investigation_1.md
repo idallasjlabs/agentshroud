@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Agent Interaction Protocol_1]] - `contains` [EXTRACTED]
 - [[Architecture Context_1]] - `contains` [EXTRACTED]
-- [[Critical Rules_7]] - `contains` [EXTRACTED]
-- [[Input Requirements_51]] - `contains` [EXTRACTED]
+- [[Critical Rules_1]] - `contains` [EXTRACTED]
+- [[Input Requirements_49]] - `contains` [EXTRACTED]
 - [[Learning System (Continuous Improvement)_2]] - `contains` [EXTRACTED]
-- [[Overview_9]] - `contains` [EXTRACTED]
+- [[Overview_24]] - `contains` [EXTRACTED]
 - [[The 8D Investigation Process_1]] - `contains` [EXTRACTED]
 - [[XML Configuration File Parsing_2]] - `contains` [EXTRACTED]
 - [[openclawskillsi-eightdSKILL]] - `contains` [EXTRACTED]

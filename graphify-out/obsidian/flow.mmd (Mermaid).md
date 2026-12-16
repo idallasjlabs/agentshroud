@@ -12,6 +12,6 @@ tags:
 # flow.mmd (Mermaid)
 
 ## Connections
-- [[Output Format_30]] - `contains` [EXTRACTED]
+- [[Output Format_15]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

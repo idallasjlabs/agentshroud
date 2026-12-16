@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-session-prompt.agent.md"
+source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 1484"
-location: "L143"
+community: "Community 297"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1484
+  - community/Community_297
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_3]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1484
+#graphify/document #graphify/EXTRACTED #community/Community_297

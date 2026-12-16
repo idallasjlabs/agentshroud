@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 500
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Assigning Work_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[CHANGELOG.md Updates_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Continuity Files_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Definition of Done (from CLAUDE.md)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Escalation_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Known Risks_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Project Roadmap_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Quick Status (for chatTelegram)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[README.md Updates_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Risk Management_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Role_278]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[SKILL_178]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Skill Project Management (PM)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Status Reporting_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Task Coordination_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[Tracking Format_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[`session-notesCONTINUE.md` (always current)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[.opencodeagentsi-odev]] - document - .opencode/agents/i-odev.md
+- [[Guardrails_39]] - document - .opencode/agents/i-odev.md
+- [[Invocation_23]] - document - .opencode/agents/i-odev.md
+- [[Jira ticket — every development batch gets one_15]] - document - .opencode/agents/i-odev.md
+- [[Mode A — Single task_15]] - document - .opencode/agents/i-odev.md
+- [[Mode B — Comprehensive review sweep_17]] - document - .opencode/agents/i-odev.md
+- [[Reviewers and fixer available to you_15]] - document - .opencode/agents/i-odev.md
+- [[Role_220]] - document - .opencode/agents/i-odev.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_7]] - document - .opencode/agents/i-odev.md
+- [[Step 1 — Sync and confirm clean state_15]] - document - .opencode/agents/i-odev.md
+- [[Step 10 — Notify the owner_15]] - document - .opencode/agents/i-odev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_15]] - document - .opencode/agents/i-odev.md
+- [[Step 12 — Clean up_15]] - document - .opencode/agents/i-odev.md
+- [[Step 2 — Create a branch + worktree_15]] - document - .opencode/agents/i-odev.md
+- [[Step 2b — Create the Jira ticket_15]] - document - .opencode/agents/i-odev.md
+- [[Step 3 — Write and edit code_15]] - document - .opencode/agents/i-odev.md
+- [[Step 4 — Test and lint_15]] - document - .opencode/agents/i-odev.md
+- [[Step 5 — Multi-LLM review_15]] - document - .opencode/agents/i-odev.md
+- [[Step 6 — Build and validate containers_15]] - document - .opencode/agents/i-odev.md
+- [[Step 7 — Update documentation and website_15]] - document - .opencode/agents/i-odev.md
+- [[Step 8 — Update the knowledge graph_15]] - document - .opencode/agents/i-odev.md
+- [[Step 9 — Push and open the PR_15]] - document - .opencode/agents/i-odev.md
+- [[Step 9b — Update the Jira ticket with the PR link_15]] - document - .opencode/agents/i-odev.md
+- [[Tools you have for this workflow_15]] - document - .opencode/agents/i-odev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +39,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_500
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Skill Project Management (PM)_7]] - degree 8, connects to 1 community

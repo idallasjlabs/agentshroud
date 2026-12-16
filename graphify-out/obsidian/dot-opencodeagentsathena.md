@@ -12,7 +12,7 @@ tags:
 # .opencode/agents/athena.md
 
 ## Connections
-- [[description of what this does_5]] - `contains` [EXTRACTED]
-- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
+- [[description of what this does_7]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

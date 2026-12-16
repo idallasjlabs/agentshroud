@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AgentShroud Deployment Procedure]] - `contains` [EXTRACTED]
 - [[Performance Tuning]] - `contains` [EXTRACTED]
-- [[Security Hardening_3]] - `contains` [EXTRACTED]
+- [[Security Hardening_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment

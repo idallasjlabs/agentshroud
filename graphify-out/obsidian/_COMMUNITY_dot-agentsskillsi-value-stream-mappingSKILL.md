@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsskillsi-value-stream-mappingSKILL]] - document - .agents/skills/i-value-stream-mapping/SKILL.md
-- [[Skill value-stream-mapping]] - document - .agents/skills/i-value-stream-mapping/SKILL.md
+- [[Skill value-stream-mapping_1]] - document - .agents/skills/i-value-stream-mapping/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

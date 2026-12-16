@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L1994"
+community: "MCPPolicyEngine"
+location: "L376"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - graphify/INFERRED
+  - community/MCPPolicyEngine
 ---
 
 # _boom()
 
 ## Connections
-- [[test_sbom_paths()]] - `contains` [EXTRACTED]
+- [[_run()_4]] - `indirect_call` [INFERRED]
+- [[test_mcp_proxy_blocks_policy_denied_call()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/INFERRED #community/MCPPolicyEngine

@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 708
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.__init__()_35]] - code - gateway/proxy/dns_blocklist.py
-- [[._periodic_update_loop()]] - code - gateway/proxy/dns_blocklist.py
-- [[.download_blocklist()]] - code - gateway/proxy/dns_blocklist.py
-- [[.load_from_text()]] - code - gateway/proxy/dns_blocklist.py
-- [[.parse_hosts_line()]] - code - gateway/proxy/dns_blocklist.py
-- [[.start_periodic_updates()]] - code - gateway/proxy/dns_blocklist.py
-- [[.update()]] - code - gateway/proxy/dns_blocklist.py
-- [[Background loop update blocklists every UPDATE_INTERVAL_SECONDS.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Download a blocklist URL. Uses the gateway's own HTTP client.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Download all blocklists and rebuild the blocked domains set.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Parse a single line from a hosts-format or domain-only blocklist.          Suppo]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Parse blocklist text and add domains. Returns count of new domains.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Path_5]] - code - gateway/proxy/dns_blocklist.py
-- [[Start background task for periodic blocklist updates.]] - rationale - gateway/proxy/dns_blocklist.py
+- [[Configuration (TrustConfig)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Database Schema_2]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Default Action Trust Requirements]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Environment Variables_17]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Function Details_51]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Key Classes  Functions_54]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Mode Enforce vs Monitor_11]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Purpose_195]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Related_58]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Responsibilities_58]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Threat Model_27]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager._apply_decay(score, last_action_time)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager._update_score(agent_id, delta, event_type, details)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager.get_history(agent_id, limit)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager.get_trust(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[TrustManager.is_action_allowed(agent_id, action)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[trust_manager.py_2]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[trust_manager.py_1]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[.update()]] - degree 6, connects to 1 community
-- [[.parse_hosts_line()]] - degree 4, connects to 1 community
-- [[._periodic_update_loop()]] - degree 4, connects to 1 community
-- [[.__init__()_35]] - degree 3, connects to 1 community
-- [[.load_from_text()]] - degree 3, connects to 1 community
+- [[trust_manager.py_1]] - degree 2, connects to 1 community

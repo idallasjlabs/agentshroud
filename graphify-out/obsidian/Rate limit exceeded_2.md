@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
 community: "Browser — Secure Browser Automation"
 location: "L289"
@@ -12,6 +12,6 @@ tags:
 # "Rate limit exceeded"
 
 ## Connections
-- [[Troubleshooting_15]] - `contains` [EXTRACTED]
+- [[Troubleshooting_32]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EdgeStore"
 location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # .decide()
@@ -18,4 +18,4 @@ tags:
 - [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
 - [[Process an approval decision. IEC 62443 FR1 approving a high-risk action…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

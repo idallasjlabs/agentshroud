@@ -1,31 +1,36 @@
 ---
 type: community
-members: 18
+members: 23
 ---
 
 # Community 517
 
-**Members:** 18 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[ADR-002 Default-Allow with Comprehensive Logging]] - concept - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[ADR-009-enforce-by-default]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[ADR-009 Enforce-by-Default Security Philosophy]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Compliance Alignment (9 standards)]] - concept - docs/architecture/agentic-os.md
-- [[Configuration_11]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Consequences_8]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Context_9]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Decision_10]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Migration from ADR-002]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Negative Consequences_7]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Policy Table]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Positive Consequences_7]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Related]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Security Modules (30+, gateway diagram)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
-- [[SecurityPipeline (75 modules, 7 layers)]] - concept - docs/architecture/agentic-os.md
-- [[Status_8]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[prompt_guard (prompt injection)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
-- [[trust_manager (trust levels)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
+- [[.__init__()_195]] - code - gateway/security/session_security.py
+- [[._fingerprint()]] - code - gateway/security/session_security.py
+- [[.cleanup_expired()_3]] - code - gateway/security/session_security.py
+- [[.create_session()]] - code - gateway/security/session_security.py
+- [[.destroy_session()]] - code - gateway/security/session_security.py
+- [[.generate_instruction_nonce()]] - code - gateway/security/session_security.py
+- [[.manager()_1]] - code - gateway/tests/test_session_security.py
+- [[.register_event_source()]] - code - gateway/security/session_security.py
+- [[.test_cleanup_expired()]] - code - gateway/tests/test_session_security.py
+- [[.test_destroy_session()]] - code - gateway/tests/test_session_security.py
+- [[.test_different_ips_not_rate_limited()]] - code - gateway/tests/test_session_security.py
+- [[.test_rate_limit_exceeded()]] - code - gateway/tests/test_session_security.py
+- [[.test_rate_limit_resets_after_window()]] - code - gateway/tests/test_session_security.py
+- [[.validate_nonce()]] - code - gateway/security/session_security.py
+- [[Generate a single-use, time-bound nonce for an instruction. Format…]] - rationale - gateway/security/session_security.py
+- [[Return True if the nonce is valid (not replayed, within 5-min window). Side-…]] - rationale - gateway/security/session_security.py
+- [[SessionManager]] - code - gateway/security/session_security.py
+- [[TestRateLimiting_3]] - code - gateway/tests/test_session_security.py
+- [[TestSessionCleanup]] - code - gateway/tests/test_session_security.py
+- [[Tests for session_security module. TDD Written before implementation.]] - rationale - gateway/tests/test_session_security.py
+- [[fixture_127]] - code
+- [[manager()_3]] - code - gateway/tests/test_session_security.py
+- [[test_session_security.py]] - code - gateway/tests/test_session_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,9 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 637]]
-- 1 edge to [[_COMMUNITY_Community 392]]
+- 12 edges to [[_COMMUNITY_Community 579]]
+- 3 edges to [[_COMMUNITY_Community 1329]]
+- 2 edges to [[_COMMUNITY_Community 485]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 1888]]
+- 1 edge to [[_COMMUNITY_Community 1992]]
 
 ## Top bridge nodes
-- [[SecurityPipeline (75 modules, 7 layers)]] - degree 4, connects to 1 community
-- [[trust_manager (trust levels)]] - degree 2, connects to 1 community
+- [[SessionManager]] - degree 26, connects to 6 communities
+- [[test_session_security.py]] - degree 9, connects to 4 communities
+- [[.create_session()]] - degree 5, connects to 2 communities
+- [[TestRateLimiting_3]] - degree 6, connects to 1 community
+- [[TestSessionCleanup]] - degree 5, connects to 1 community

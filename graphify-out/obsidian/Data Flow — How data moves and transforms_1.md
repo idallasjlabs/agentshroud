@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-ti/SKILL.md"
+source_file: ".agents/skills/i-ti/SKILL.md"
 type: "document"
 community: "Skill: Technical Illustrator (TI)"
-location: "L95"
+location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED

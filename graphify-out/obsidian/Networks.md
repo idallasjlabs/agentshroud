@@ -1,18 +1,18 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/networks.md"
 type: "document"
-community: "Community 1569"
+community: "Community 1487"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1569
+  - community/Community_1487
 ---
 
 # networks.md
 
 ## Connections
+- [[Architecture Overview]] - `references` [EXTRACTED]
 - [[Docker Networks]] - `contains` [EXTRACTED]
-- [[agentshroud-bot]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1569
+#graphify/document #graphify/EXTRACTED #community/Community_1487

@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-cicd/SKILL.md
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_SKILL

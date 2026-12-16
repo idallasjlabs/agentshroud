@@ -1,18 +1,24 @@
 ---
-source_file: "gateway/tools/multi_host_test.py"
+source_file: "gateway/tests/test_setup_store_one_cli.py"
 type: "code"
-community: "multi_host_test.py"
-location: "L239"
+community: "test_setup_store_one_cli.py"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/test_setup_store_one_clipy
 ---
 
 # _run()
 
 ## Connections
-- [[build_ssh_argv()]] - `calls` [EXTRACTED]
-- [[ssh_runner()]] - `indirect_call` [INFERRED]
+- [[CompletedProcess_1]] - `references` [EXTRACTED]
+- [[Path_7]] - `references` [EXTRACTED]
+- [[test_empty_value_refuses_and_stores_nothing()]] - `calls` [EXTRACTED]
+- [[test_missing_name_is_a_usage_error()]] - `calls` [EXTRACTED]
+- [[test_never_prints_the_value()]] - `calls` [EXTRACTED]
+- [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]
+- [[test_stores_only_the_named_secret()]] - `calls` [EXTRACTED]
+- [[test_unknown_name_refuses_and_stores_nothing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy

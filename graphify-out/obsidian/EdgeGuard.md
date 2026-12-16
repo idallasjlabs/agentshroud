@@ -1,28 +1,27 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 41"
-location: "L392"
+community: "Community 321"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_321
 ---
 
 # EdgeGuard
 
 ## Connections
-- [[.__call__()]] - `method` [EXTRACTED]
-- [[.__init__()_16]] - `method` [EXTRACTED]
+- [[.__call__()_8]] - `method` [EXTRACTED]
+- [[.__init__()_134]] - `method` [EXTRACTED]
 - [[._send_plain()]] - `method` [EXTRACTED]
 - [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - `rationale_for` [EXTRACTED]
-- [[Raises]] - `uses` [INFERRED]
-- [[TokenRejected]] - `uses` [INFERRED]
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
+- [[test_consent_route_error_paths()]] - `uses` [INFERRED]
 - [[test_edge_fuzz.py]] - `imports` [EXTRACTED]
 - [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - `calls` [EXTRACTED]
-- [[test_edge_guard_never_500s_or_passes_batches()]] - `calls` [EXTRACTED]
+- [[test_edge_guard_never_500s_or_passes_batches()]] - `uses` [INFERRED]
 - [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_321

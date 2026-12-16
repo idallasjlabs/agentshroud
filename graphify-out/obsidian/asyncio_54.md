@@ -1,38 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_egress_endpoints.py"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_egress_endpointspy
+  - community/A2AProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_manage_egress_add_remove_rule_and_risk()]] - `references` [EXTRACTED]
-- [[test_manage_egress_emergency_toggle()]] - `references` [EXTRACTED]
-- [[test_manage_egress_log_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_egress_pending_endpoint_includes_summary()]] - `references` [EXTRACTED]
-- [[test_manage_egress_rules_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_privacy_policy_and_audit_endpoints()]] - `references` [EXTRACTED]
-- [[test_manage_scan_all_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_scanners_history_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_scanners_summary_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_correlation_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_events_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_export_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_export_invalid_format()]] - `references` [EXTRACTED]
-- [[test_manage_soc_report_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_report_falls_back_to_contributor_logs()]] - `references` [EXTRACTED]
-- [[test_outbound_quarantine_endpoints()]] - `references` [EXTRACTED]
-- [[test_quarantine_list_endpoint()]] - `references` [EXTRACTED]
-- [[test_quarantine_release_and_discard_flow()]] - `references` [EXTRACTED]
-- [[test_quarantine_summary_endpoint()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_empty()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_limit()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_returns_history()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_status_filter()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_never_policy_gated()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_still_audited()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_malformed_body_is_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_task_ownership_violation_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_unknown_token_is_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

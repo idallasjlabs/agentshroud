@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
+community: "_make_client"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/_make_client
 ---
 
 # TestSlackSocketClient
@@ -20,4 +20,4 @@ tags:
 - [[Unit tests for SlackSocketClient.]] - `rationale_for` [EXTRACTED]
 - [[test_slack_socket_client.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/_make_client

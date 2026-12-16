@@ -12,7 +12,7 @@ tags:
 # PrivacyPolicyEnforcer
 
 ## Connections
-- [[dot-__init__()_13]] - `method` [EXTRACTED]
+- [[dot-__init__()_207]] - `method` [EXTRACTED]
 - [[dot-_get_role_value()]] - `method` [EXTRACTED]
 - [[dot-_user_in_allowed_groups()]] - `method` [EXTRACTED]
 - [[dot-contains_private_data()]] - `method` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[TestAuditAndAlert]] - `uses` [INFERRED]
 - [[TestResponseFiltering]] - `uses` [INFERRED]
 - [[TestServiceAccessControl]] - `uses` [INFERRED]
-- [[enforcer()]] - `uses` [INFERRED]
+- [[enforcer()_3]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]

@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-incident-response/SKILL.md
 
 ## Connections
-- [[Skill incident-response_2]] - `contains` [EXTRACTED]
+- [[Skill incident-response_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-incident-response/SKILLmd

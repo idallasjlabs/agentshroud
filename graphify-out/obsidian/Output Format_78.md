@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-sec.md"
+source_file: "docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md"
 type: "document"
-community: "Community 1539"
-location: "L83"
+community: "Community 652"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1539
+  - community/Community_652
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1539
+#graphify/document #graphify/EXTRACTED #community/Community_652

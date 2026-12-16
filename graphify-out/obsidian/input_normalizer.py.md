@@ -1,18 +1,27 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/input_normalizer.py.md"
-type: "document"
-community: "input_normalizer.py"
+source_file: "gateway/security/input_normalizer.py"
+type: "code"
+community: "TelegramAPIProxy"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/input_normalizerpy
+  - community/TelegramAPIProxy
 ---
 
-# input_normalizer.py.md
+# input_normalizer.py
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[input_normalizer.py_1]] - `contains` [EXTRACTED]
+- [[Input Normalization — pre-process text before security scanning. Strips…]] - `rationale_for` [EXTRACTED]
+- [[call_pipeline.py]] - `imports_from` [EXTRACTED]
+- [[context_guard.py]] - `imports_from` [EXTRACTED]
+- [[detect_base64_payloads()]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[normalize_input()]] - `contains` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[strip_markdown_exfil()]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
+- [[test_adversarial_injection.py]] - `imports_from` [EXTRACTED]
+- [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/input_normalizerpy
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

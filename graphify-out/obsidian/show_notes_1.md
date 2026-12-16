@@ -12,6 +12,6 @@ tags:
 # show_notes.md
 
 ## Connections
-- [[Output Format_24]] - `contains` [EXTRACTED]
+- [[Output Format_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

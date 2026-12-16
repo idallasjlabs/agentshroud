@@ -14,7 +14,7 @@ members: 10
 - [[4. Node.js 22+ (for OpenClaw)]] - document - docs/reference/PREREQUISITES.md
 - [[5. Git]] - document - docs/reference/PREREQUISITES.md
 - [[6. Tailscale (Optional but Recommended)]] - document - docs/reference/PREREQUISITES.md
-- [[Hardware_1]] - document - docs/reference/PREREQUISITES.md
+- [[Hardware]] - document - docs/reference/PREREQUISITES.md
 - [[Operating System]] - document - docs/reference/PREREQUISITES.md
 - [[Required Software]] - document - docs/reference/PREREQUISITES.md
 - [[💻 System Requirements]] - document - docs/reference/PREREQUISITES.md

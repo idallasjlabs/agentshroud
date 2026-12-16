@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "test_dns_canvas_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/test_dns_canvas_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
-- [[enhanced_queue()]] - `references` [EXTRACTED]
-- [[temp_store()]] - `references` [EXTRACTED]
-- [[tool_risk_config()]] - `references` [EXTRACTED]
+- [[fake_httpx_client()]] - `references` [EXTRACTED]
+- [[gateway_password()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

@@ -11,7 +11,7 @@ tags:
 # Red Team Assessment Plan (Steve Hay Plan, Red Team copy)
 
 ## Connections
-- [[STPA-Sec Methodology]] - `references` [EXTRACTED]
+- [[STPA-Sec Methodology_1]] - `references` [EXTRACTED]
 - [[agentshroud-blueteamSKILL]] - `references` [INFERRED]
 
 #graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

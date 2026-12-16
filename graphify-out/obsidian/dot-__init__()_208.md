@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "service.py"
-location: "L159"
+community: "test_context_integrity.py"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/test_context_integritypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `references` [EXTRACTED]
-- [[HermesDelegate]] - `method` [EXTRACTED]
+- [[Any_76]] - `references` [EXTRACTED]
+- [[ContextIntegrityScorer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/test_context_integritypy

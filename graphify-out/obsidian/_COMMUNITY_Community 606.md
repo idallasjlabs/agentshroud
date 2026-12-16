@@ -1,30 +1,33 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Community 606
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[0.1 Code Inventory ✅]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[0.2 Current State ✅]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[2.1 Top Up Anthropic API Credits]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[2.2 Grant iMessage Automation Permission]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[2.3 Verify Both Working]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[4.1 Remove Obsolete CodeDocs]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[4.2 Update README]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[4.3 Create CHANGELOG]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[4.4 Tag v0.4.0]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[4.5 Deploy to Production]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[AgentShroud Recovery Plan v0.4.0]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[EXECUTIVE SUMMARY]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[NEXT STEPS]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[PHASE 0 STABILIZATION ✅ COMPLETE]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[PHASE 2 USER ACTIONS REQUIRED]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[PHASE 4 CLEANUP & v0.4.0 RELEASE]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[RECOVERY_PLAN]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[AgentShroud Operations Cheat Sheet]] - document - CHEATSHEET.md
+- [[CHEATSHEET]] - document - CHEATSHEET.md
+- [[Colima VM]] - document - CHEATSHEET.md
+- [[Container Basics]] - document - CHEATSHEET.md
+- [[Hermes Agent Management]] - document - CHEATSHEET.md
+- [[Hermes Control Interface (HCI)]] - concept - CHEATSHEET.md
+- [[Host IPs (extra_hosts)]] - document - CHEATSHEET.md
+- [[Key Paths]] - document - CHEATSHEET.md
+- [[Kill Switch (Emergency)]] - document - CHEATSHEET.md
+- [[Network Diagnostics]] - document - CHEATSHEET.md
+- [[OpenClaw (Bot) Management]] - document - CHEATSHEET.md
+- [[SOC API]] - concept - CHEATSHEET.md
+- [[SOC API — Common Queries]] - document - CHEATSHEET.md
+- [[Secrets_3]] - document - CHEATSHEET.md
+- [[Security Scanners]] - document - CHEATSHEET.md
+- [[Telegram Bot Commands (Owner)]] - document - CHEATSHEET.md
+- [[Tests_5]] - document - CHEATSHEET.md
+- [[Upgrades & Rollbacks]] - document - CHEATSHEET.md
+- [[Web Management UI]] - document - CHEATSHEET.md
+- [[asb Wrapper Script]] - concept - CHEATSHEET.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,8 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2044]]
-- 1 edge to [[_COMMUNITY_Community 2091]]
+- 1 edge to [[_COMMUNITY_Community 913]]
 
 ## Top bridge nodes
-- [[AgentShroud Recovery Plan v0.4.0]] - degree 8, connects to 2 communities
+- [[AgentShroud Operations Cheat Sheet]] - degree 20, connects to 1 community

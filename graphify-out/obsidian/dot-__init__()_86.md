@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
-location: "L67"
+community: "MCPPermissionManager"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/MCPPermissionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig]] - `calls` [EXTRACTED]
-- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - `rationale_for` [EXTRACTED]
-- [[OutputCanary]] - `method` [EXTRACTED]
+- [[HttpSseConnection]] - `method` [EXTRACTED]
+- [[MCPServerConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

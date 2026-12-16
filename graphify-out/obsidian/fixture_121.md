@@ -1,23 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "TestFileSandbox"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/SubagentMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_5]] - `references` [EXTRACTED]
-- [[dot-guard()_6]] - `references` [EXTRACTED]
-- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
-- [[dot-sandbox()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
-- [[dot-store()_3]] - `references` [EXTRACTED]
-- [[dot-token_validator()]] - `references` [EXTRACTED]
+- [[default_config()_3]] - `references` [EXTRACTED]
+- [[monitor()_1]] - `references` [EXTRACTED]
+- [[monitor_config()_2]] - `references` [EXTRACTED]
+- [[strict_config()_3]] - `references` [EXTRACTED]
+- [[strict_monitor()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

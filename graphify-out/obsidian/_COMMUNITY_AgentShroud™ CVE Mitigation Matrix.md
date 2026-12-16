@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 35
 ---
 
 # AgentShroud™ CVE Mitigation Matrix
 
-**Members:** 37 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[2026-09-12 re-verification (Sunday upgrade cycle)]] - document - docs/security/cve-mitigation-matrix.md
@@ -22,10 +22,9 @@ members: 37
 - [[Container-Image CVE Domain (our own images)]] - concept - docs/security/cve-mitigation-matrix.md
 - [[Currently Unmitigable Residual (verified no fix exists anywhere yet)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Daily GHSA  NVD Registry Sync]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Executive Summary_5]] - document - docs/security/cve-mitigation-matrix.md
+- [[Executive Summary_7]] - document - docs/security/cve-mitigation-matrix.md
 - [[Fresh-DB vs Cached-DB Trivy Verification]] - rationale - docs/security/cve-mitigation-matrix.md
 - [[Gateway image (fresh-DB residual 5C  132H — all `fix NONE` or in-place-unfixable)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Gitleaks Allowlist Strategy]] - concept - docs/security/secrets-inventory.md
 - [[HIGH (CVSS 7.0–8.9)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Hermes Agent (7 tracked)]] - document - docs/security/cve-mitigation-matrix.md
 - [[MEDIUM (CVSS 4.0–6.9)]] - document - docs/security/cve-mitigation-matrix.md
@@ -33,13 +32,12 @@ members: 37
 - [[OpenClaw (816 tracked)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Previously Partial — Now Fully Mitigated]] - document - docs/security/cve-mitigation-matrix.md
 - [[Representative Examples]] - document - docs/security/cve-mitigation-matrix.md
-- [[Test-Fixture Gitleaks False Positives]] - rationale - docs/security/secrets-inventory.md
 - [[Three-status taxonomy (SCRUM-101, 2026-07-14)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Tier 1 Hand-Curated OpenClaw CVEs]] - concept - docs/security/cve-mitigation-matrix.md
 - [[Tier 1 — Hand-Curated CVEs (AgentShroud-Specific Mitigations)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Tier 3 — NVD-Sourced Bulk CVEs (276 entries)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Under Review Is Honest, Not Mitigated]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Verification_3]] - document - docs/security/cve-mitigation-matrix.md
+- [[Verification_10]] - document - docs/security/cve-mitigation-matrix.md
 - [[hermes image (93 residual, all Debian, all `fix NONE`)]] - document - docs/security/cve-mitigation-matrix.md
 - [[openclaw image (2 residual)]] - document - docs/security/cve-mitigation-matrix.md
 - [[slsa-verifier From-Source Dependency Override]] - concept - docs/security/cve-mitigation-matrix.md

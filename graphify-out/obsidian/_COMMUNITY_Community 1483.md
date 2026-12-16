@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1483
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Obsidian workspace.json (open-tab layout)]] - document - docs/vault/.obsidian/workspace.json
-- [[Startup Flow Diagram (vault note)]] - document - docs/vault/09 - Diagrams/Startup Flow Diagram.md
+- [[ClamAV]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[First Boot]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Gateway Usage]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Installation_1]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Purpose_86]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Related Notes_59]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[clamav]] - document - docs/vault/05 - Dependencies/clamav.md
 
 ## Live Query (requires Dataview plugin)
 

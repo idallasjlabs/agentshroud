@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Accessibility_1]] - `contains` [EXTRACTED]
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Primary Color Application]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Color_Usage

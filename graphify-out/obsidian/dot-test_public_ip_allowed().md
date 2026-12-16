@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_url_analyzer.py"
+source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "test_url_analyzer.py"
-location: "L145"
+community: "TestSSRFBlocking"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/TestSSRFBlocking
 ---
 
 # .test_public_ip_allowed()
 
 ## Connections
-- [[TestLegitimateURLsAllowed]] - `method` [EXTRACTED]
+- [[TestSSRFBlocking]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/TestSSRFBlocking

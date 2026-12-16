@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Community 1659
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[description of what this does_4]] - document - .omp/agents/athena.md
-- [[Athena — Knowledge Distiller_5]] - document - .omp/agents/athena.md
-- [[Input Requirements_41]] - document - .omp/agents/athena.md
-- [[Output Format_57]] - document - .omp/agents/athena.md
-- [[Persona_32]] - document - .omp/agents/athena.md
-- [[Quality Checklist_37]] - document - .omp/agents/athena.md
-- [[Role_149]] - document - .omp/agents/athena.md
-- [[System Prompt_32]] - document - .omp/agents/athena.md
-- [[User Prompt Template_16]] - document - .omp/agents/athena.md
-- [[athena_2]] - document - .omp/agents/athena.md
-- [[cheatsheet_4]] - document - .omp/agents/athena.md
-- [[show_notes_4]] - document - .omp/agents/athena.md
+- [[About AgentShroud™]] - document - branding/guidelines/brand-guidelines.md
+- [[Approved Logo Assets for Media]] - document - branding/guidelines/brand-guidelines.md
+- [[Key Facts]] - document - branding/guidelines/brand-guidelines.md
+- [[Media Contact]] - document - branding/guidelines/brand-guidelines.md
+- [[Press Kit]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +20,9 @@ members: 12
 TABLE source_file, type FROM #community/Community_1659
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1284]]
+
+## Top bridge nodes
+- [[Press Kit]] - degree 5, connects to 1 community

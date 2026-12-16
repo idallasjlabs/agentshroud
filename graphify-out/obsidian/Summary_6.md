@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "Summary"
-location: "L1010"
+community: "Architecture Overview"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summary
+  - community/Architecture_Overview
 ---
 
 # Summary
 
 ## Connections
-- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
+- [[Architecture Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summary
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overview

@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-pm/SKILL.md"
+source_file: ".agents/skills/i-pm/SKILL.md"
 type: "document"
 community: "Skill: Project Management (PM)"
-location: "L135"
+location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED

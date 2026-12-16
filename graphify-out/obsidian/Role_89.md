@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-gg.md"
+source_file: ".opencode/agents/hermes.md"
 type: "document"
-community: "Skill: Git Workflow Guardian (GIT-GUARD)"
+community: "Hermes — Reference Verifier"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Git_Workflow_Guardian_GIT-GUARD
+  - community/Hermes__Reference_Verifier
 ---
 
 # Role
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_3]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Git_Workflow_Guardian_GIT-GUARD
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

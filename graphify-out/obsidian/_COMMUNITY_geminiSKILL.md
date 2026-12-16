@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Gemini CLI]] - document - skills/openclaw/gemini/SKILL.md
+- [[Gemini CLI_1]] - document - skills/openclaw/gemini/SKILL.md
 - [[geminiSKILL]] - document - skills/openclaw/gemini/SKILL.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT_2026-10-16_conduit-outage.md"
 type: "document"
-community: "Community 849"
+community: "Community 465"
 location: "L159"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_849
+  - community/Community_465
 ---
 
 # Why a blanket revert to Oct 10 was not done (for the record)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident ConduitHermes instability, 2026-10-16 (overnight)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_849
+#graphify/document #graphify/EXTRACTED #community/Community_465

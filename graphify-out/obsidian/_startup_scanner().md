@@ -12,7 +12,7 @@ tags:
 # _startup_scanner()
 
 ## Connections
-- [[_store_result()_1]] - `contains` [EXTRACTED]
+- [[_store_result()]] - `contains` [EXTRACTED]
 - [[_t()]] - `indirect_call` [INFERRED]
 - [[lifespan()]] - `contains` [EXTRACTED]
 

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill cd_5]] - document - .opencode/agents/i-cd.md
-- [[i-cd_3]] - document - .opencode/agents/i-cd.md
+- [[.ompagentsi-kanban]] - document - .omp/agents/i-kanban.md
+- [[Skill kanban_5]] - document - .omp/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

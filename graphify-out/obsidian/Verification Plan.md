@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - `contains` [EXTRACTED]
-- [[Output Sections (ALL required)_7]] - `contains` [EXTRACTED]
+- [[Output Sections (ALL required)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_v080__25-Domain_Prompt_Injection_Defense_Assessment__Roadmap

@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Community 1498
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_19]] - document - .cursor/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor_2]] - document - .cursor/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark_2]] - document - .cursor/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_2]] - document - .cursor/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`_2]] - document - .cursor/agents/i-tdd.md
-- [[Role_103]] - document - .cursor/agents/i-tdd.md
-- [[Rules_19]] - document - .cursor/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)_2]] - document - .cursor/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns_2]] - document - .cursor/agents/i-tdd.md
-- [[Step Function Input Validation_2]] - document - .cursor/agents/i-tdd.md
-- [[Test Structure_4]] - document - .cursor/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`_2]] - document - .cursor/agents/i-tdd.md
-- [[i-tdd_1]] - document - .cursor/agents/i-tdd.md
+- [[._proxy()]] - code - gateway/tests/test_edge_approvals.py
+- [[._run()_2]] - code - gateway/tests/test_edge_approvals.py
+- [[._update()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_non_owner_tap_is_flagged_not_owner()]] - code - gateway/tests/test_edge_approvals.py
+- [[.test_owner_tap_reaches_edge_and_is_not_forwarded()]] - code - gateway/tests/test_edge_approvals.py
+- [[TestTelegramDispatch]] - code - gateway/tests/test_edge_approvals.py
+- [[The proxy routes edge_appr buttons to the edge with the owner check.]] - rationale - gateway/tests/test_edge_approvals.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +22,13 @@ members: 13
 TABLE source_file, type FROM #community/Community_1498
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+
+## Top bridge nodes
+- [[TestTelegramDispatch]] - degree 8, connects to 2 communities
+- [[._proxy()]] - degree 4, connects to 2 communities
+- [[._run()_2]] - degree 6, connects to 1 community

@@ -1,22 +1,20 @@
 ---
-source_file: ".opencode/agents/apollo.md"
+source_file: ".agents/skills/apollo/README.md"
 type: "document"
-community: "Community 1406"
-location: "L7"
+community: "Community 1627"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1406
+  - community/Community_1627
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Input Requirements_50]] - `contains` [EXTRACTED]
-- [[Output_10]] - `contains` [EXTRACTED]
-- [[Quality Checklist_45]] - `contains` [EXTRACTED]
-- [[Role_184]] - `contains` [EXTRACTED]
-- [[Technical Specification_5]] - `contains` [EXTRACTED]
-- [[apollo_3]] - `contains` [EXTRACTED]
+- [[Purpose_94]] - `contains` [EXTRACTED]
+- [[Related Skills_24]] - `contains` [EXTRACTED]
+- [[Usage_33]] - `contains` [EXTRACTED]
+- [[apolloREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1406
+#graphify/document #graphify/EXTRACTED #community/Community_1627

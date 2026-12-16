@@ -12,7 +12,7 @@ members: 18
 - [[AgentShroud v0.7.0 — Red Team Remediation Plan]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
 - [[Critical Finding]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
 - [[Implementation Notes_1]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Loss Categories_9]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Loss Categories_1]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
 - [[Red Team Engagement Plan (Pending)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
 - [[Source_1]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
 - [[Sprint 1 Enforce-by-Default (R-02, R-03)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md

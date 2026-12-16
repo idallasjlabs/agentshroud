@@ -1,34 +1,38 @@
 ---
 source_file: ""
 type: "code"
-community: "TestPIIDetection"
+community: "test_soc_egress_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/test_soc_egress_endpointspy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_credit_card_amex()]] - `references` [EXTRACTED]
-- [[dot-test_credit_card_no_dashes()]] - `references` [EXTRACTED]
-- [[dot-test_credit_card_visa()]] - `references` [EXTRACTED]
-- [[dot-test_email_standard()]] - `references` [EXTRACTED]
-- [[dot-test_email_with_plus()]] - `references` [EXTRACTED]
-- [[dot-test_empty_and_none_input()]] - `references` [EXTRACTED]
-- [[dot-test_multiple_pii_single_message()]] - `references` [EXTRACTED]
-- [[dot-test_no_false_positive_on_dates()]] - `references` [EXTRACTED]
-- [[dot-test_no_false_positive_on_zip()]] - `references` [EXTRACTED]
-- [[dot-test_phone_international()]] - `references` [EXTRACTED]
-- [[dot-test_phone_us_standard()]] - `references` [EXTRACTED]
-- [[dot-test_pii_boundary_handling()]] - `references` [EXTRACTED]
-- [[dot-test_pii_in_code_block()]] - `references` [EXTRACTED]
-- [[dot-test_pii_in_json()]] - `references` [EXTRACTED]
-- [[dot-test_pii_with_obfuscation_attempt()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_no_dashes()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_space_separated()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_standard_format()]] - `references` [EXTRACTED]
-- [[dot-test_unicode_pii()]] - `references` [EXTRACTED]
+- [[test_manage_egress_add_remove_rule_and_risk()]] - `references` [EXTRACTED]
+- [[test_manage_egress_emergency_toggle()]] - `references` [EXTRACTED]
+- [[test_manage_egress_log_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_egress_pending_endpoint_includes_summary()]] - `references` [EXTRACTED]
+- [[test_manage_egress_rules_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_privacy_policy_and_audit_endpoints()]] - `references` [EXTRACTED]
+- [[test_manage_scan_all_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_scanners_history_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_scanners_summary_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_correlation_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_events_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_export_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_export_invalid_format()]] - `references` [EXTRACTED]
+- [[test_manage_soc_report_endpoint()]] - `references` [EXTRACTED]
+- [[test_manage_soc_report_falls_back_to_contributor_logs()]] - `references` [EXTRACTED]
+- [[test_outbound_quarantine_endpoints()]] - `references` [EXTRACTED]
+- [[test_quarantine_list_endpoint()]] - `references` [EXTRACTED]
+- [[test_quarantine_release_and_discard_flow()]] - `references` [EXTRACTED]
+- [[test_quarantine_summary_endpoint()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_empty()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_limit()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_returns_history()]] - `references` [EXTRACTED]
+- [[test_soc_scanners_recent_status_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

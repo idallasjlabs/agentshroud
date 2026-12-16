@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[ADR-003-two-network-container-isolation]] - `contains` [EXTRACTED]
-- [[Consequences_1]] - `contains` [EXTRACTED]
-- [[Context_2]] - `contains` [EXTRACTED]
-- [[Decision_3]] - `contains` [EXTRACTED]
-- [[Status_1]] - `contains` [EXTRACTED]
+- [[Consequences_5]] - `contains` [EXTRACTED]
+- [[Context_6]] - `contains` [EXTRACTED]
+- [[Decision_6]] - `contains` [EXTRACTED]
+- [[Status_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation

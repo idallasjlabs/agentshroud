@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1704
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[i-gitops SKILL (stub)]] - document - docker/config/hermes/skills/i-gitops/SKILL.md
+- [[Incident Response (INCIDENT)_2]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[Purpose_144]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[Related Skills_74]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[Usage_84]] - document - docker/config/openclaw/skills/i-production/README.md
+- [[openclawskillsi-productionREADME]] - document - docker/config/openclaw/skills/i-production/README.md
 
 ## Live Query (requires Dataview plugin)
 

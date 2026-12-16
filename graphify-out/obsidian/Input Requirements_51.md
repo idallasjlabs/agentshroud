@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
 type: "document"
-community: "Community 1671"
-location: "L22"
+community: "Community 265"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1671
+  - community/Community_265
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Athena — Knowledge Distiller_6]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1671
+#graphify/document #graphify/EXTRACTED #community/Community_265

@@ -12,6 +12,6 @@ tags:
 # Management API Router — `gateway/web/api.py` (prefix `/api`)
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mainpy

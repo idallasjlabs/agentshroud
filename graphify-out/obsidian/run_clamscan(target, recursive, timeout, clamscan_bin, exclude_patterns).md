@@ -12,6 +12,6 @@ tags:
 # run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)
 
 ## Connections
-- [[Function Details]] - `contains` [EXTRACTED]
+- [[Function Details_17]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/clamav_scannerpy

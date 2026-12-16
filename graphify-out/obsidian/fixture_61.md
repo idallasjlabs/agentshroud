@@ -11,6 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[client()_12]] - `references` [EXTRACTED]
+- [[client()_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lifespan

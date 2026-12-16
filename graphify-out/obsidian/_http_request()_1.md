@@ -1,18 +1,21 @@
 ---
-source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
+source_file: ".llm_settings/scripts/mcp_oauth_preflight.py"
 type: "code"
-community: "jira_dev_ticket.py"
-location: "L196"
+community: "mcp_oauth_preflight.py"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/jira_dev_ticketpy
+  - community/mcp_oauth_preflightpy
 ---
 
 # _http_request()
 
 ## Connections
-- [[Issue one HTTP request and return (status_code, response_text). HTTPError is…]] - `rationale_for` [EXTRACTED]
-- [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
+- [[_read_body()]] - `calls` [EXTRACTED]
+- [[cmd_reachability()]] - `calls` [EXTRACTED]
+- [[mcp_oauth_preflight.py]] - `contains` [EXTRACTED]
+- [[oauth_atlassian()]] - `calls` [EXTRACTED]
+- [[oauth_github()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/mcp_oauth_preflightpy

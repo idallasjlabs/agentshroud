@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GitGuard"
+community: "AgentRegistry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/AgentRegistry
 ---
 
 # str
 
 ## Connections
-- [[ThreatLevel_2]] - `inherits` [EXTRACTED]
+- [[IsolationStatus]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

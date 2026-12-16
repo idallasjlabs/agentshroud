@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "TestExpiredUsageCleanup"
+community: "ResourceGuard"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestExpiredUsageCleanup
+  - community/ResourceGuard
 ---
 
 # TestExpiredUsageCleanup
@@ -16,4 +16,4 @@ tags:
 - [[dot-test_cleanup_removes_stale_agents()]] - `method` [EXTRACTED]
 - [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestExpiredUsageCleanup
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

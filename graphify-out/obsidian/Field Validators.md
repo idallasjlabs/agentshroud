@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "AgentTarget"
+community: "BotConfig"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/BotConfig
 ---
 
 # Field Validators
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Pydantic_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentTarget
+#graphify/document #graphify/EXTRACTED #community/BotConfig

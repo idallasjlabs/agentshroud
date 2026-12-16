@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "rationale"
-community: "ToolResultInjectionScanner"
+community: "TelegramAPIProxy"
 location: "L246"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/TelegramAPIProxy
 ---
 
 # Scan tool result content for injection attempts. Args: tool_name: Name of the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-scan_tool_result()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

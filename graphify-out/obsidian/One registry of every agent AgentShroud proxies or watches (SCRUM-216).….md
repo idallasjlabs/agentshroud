@@ -12,6 +12,6 @@ tags:
 # One registry of every agent AgentShroud proxies or watches (SCRUM-216).…
 
 ## Connections
-- [[list_agents()]] - `rationale_for` [EXTRACTED]
+- [[list_agents()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/soc/routerpy

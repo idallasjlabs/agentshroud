@@ -30,19 +30,19 @@ members: 39
 - [[Trigger manual rotation for a specific credential (owner only).]] - rationale - gateway/web/management.py
 - [[Wazuh HIDS alerts and FIM events viewer.]] - rationale - gateway/web/management.py
 - [[approvals()]] - code - gateway/web/management.py
-- [[audit()_1]] - code - gateway/web/management.py
+- [[audit()]] - code - gateway/web/management.py
 - [[collaborators()]] - code - gateway/web/management.py
 - [[credentials_health()]] - code - gateway/web/management.py
 - [[credentials_status()]] - code - gateway/web/management.py
 - [[dashboard()]] - code - gateway/web/management.py
 - [[dashboard_main()]] - code - gateway/web/management.py
 - [[falco_dashboard()]] - code - gateway/web/management.py
-- [[get_4]] - code
+- [[get_2]] - code
 - [[get_egress_allowlist()]] - code - gateway/web/management.py
 - [[killswitch()]] - code - gateway/web/management.py
 - [[management.py]] - code - gateway/web/management.py
 - [[modules()]] - code - gateway/web/management.py
-- [[post_3]] - code
+- [[post_1]] - code
 - [[rotate_credential()]] - code - gateway/web/management.py
 - [[security_overview()]] - code - gateway/web/management.py
 - [[ssh()]] - code - gateway/web/management.py
@@ -56,13 +56,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 7 edges to [[_COMMUNITY_EgressFilter]]
 - 4 edges to [[_COMMUNITY_KeyRotationConfig]]
 - 4 edges to [[_COMMUNITY_KeyRotationManager]]
-- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_require_auth]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_BotConfig]]
+- 1 edge to [[_COMMUNITY_fastapi]]
 - 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes

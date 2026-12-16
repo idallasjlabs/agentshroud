@@ -12,7 +12,7 @@ tags:
 # Plan: Proxying HexStrike AI MCP Agents via AgentShroud
 
 ## Connections
-- [[Context_12]] - `contains` [EXTRACTED]
+- [[Context_4]] - `contains` [EXTRACTED]
 - [[Deliverable & branch]] - `contains` [EXTRACTED]
 - [[HEXSTRIKE_PROXY_PLAN]] - `contains` [EXTRACTED]
 - [[Known integration gaps to document (not fix in this planning branch)]] - `contains` [EXTRACTED]

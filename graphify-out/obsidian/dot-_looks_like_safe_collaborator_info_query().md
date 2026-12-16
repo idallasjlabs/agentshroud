@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "._looks_like_safe_collaborator_info_query"
-location: "L1499"
+location: "L1538"
 tags:
   - graphify/code
   - graphify/EXTRACTED

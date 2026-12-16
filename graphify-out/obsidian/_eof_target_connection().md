@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
+community: "HTTPConnectProxy"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/HTTPConnectProxy
 ---
 
 # _eof_target_connection()
@@ -20,4 +20,4 @@ tags:
 - [[test_keepalive_skipped_when_socket_is_none()]] - `calls` [EXTRACTED]
 - [[test_keepalive_socket_lookup_failure_is_swallowed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

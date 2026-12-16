@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[appendLog()_1]] - `contains` [EXTRACTED]
 - [[browserFetch()_1]] - `indirect_call` [INFERRED]
-- [[fs_3]] - `contains` [EXTRACTED]
-- [[path_26]] - `contains` [EXTRACTED]
+- [[fs_2]] - `contains` [EXTRACTED]
+- [[path_21]] - `contains` [EXTRACTED]
 - [[{ chromium }_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/browsejs

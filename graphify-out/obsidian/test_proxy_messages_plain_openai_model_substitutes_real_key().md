@@ -17,8 +17,8 @@ tags:
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[_fake_forward()_1]] - `contains` [EXTRACTED]
 - [[_fake_forward()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_62]] - `references` [EXTRACTED]
-- [[fake_open()_2]] - `indirect_call` [INFERRED]
+- [[asyncio_49]] - `references` [EXTRACTED]
+- [[fake_open()_1]] - `indirect_call` [INFERRED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

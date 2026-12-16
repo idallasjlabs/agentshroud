@@ -1,38 +1,24 @@
 ---
 type: community
-members: 25
+members: 11
 ---
 
 # ._run_proxy
 
-**Members:** 25 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[dot-__init__()_186]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-_run_proxy()]] - code - gateway/tests/test_main_endpoints.py
-- [[dot-read()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_decoded_body_drops_upstream_encoding_and_recomputes_length()]] - code - gateway/tests/test_main_endpoints.py
 - [[dot-test_multiple_set_cookie_headers_are_not_folded()]] - code - gateway/tests/test_main_endpoints.py
-- [[dot-test_short_text_passes_through_unchanged()]] - code - gateway/tests/test_daily_cve_report.py
-- [[dot-test_truncates_over_length_text()]] - code - gateway/tests/test_daily_cve_report.py
 - [[TestHermesDashboardProxyHeaders]] - code - gateway/tests/test_main_endpoints.py
-- [[TestSendTelegramTruncation]] - code - gateway/tests/test_daily_cve_report.py
-- [[_FakeResp]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[__aenter__()_7]] - code - gateway/tests/test_main_endpoints.py
-- [[__aexit__()_7]] - code - gateway/tests/test_main_endpoints.py
-- [[__enter__()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[__enter__()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[__exit__()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[__exit__()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[__init__()_19]] - code - gateway/tests/test_main_endpoints.py
+- [[__aenter__()_1]] - code - gateway/tests/test_main_endpoints.py
+- [[__aexit__()_1]] - code - gateway/tests/test_main_endpoints.py
+- [[__init__()_1]] - code - gateway/tests/test_main_endpoints.py
 - [[_body()]] - code - gateway/tests/test_main_endpoints.py
-- [[_fake_urlopen()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_urlopen()_2]] - code - gateway/tests/test_daily_cve_report.py
 - [[hermes_dashboard_proxy must relay upstream headers header-by-header. Found on…]] - rationale - gateway/tests/test_main_endpoints.py
 - [[multi_items()]] - code - gateway/tests/test_main_endpoints.py
-- [[read()_6]] - code - gateway/tests/test_daily_cve_report.py
-- [[read()_7]] - code - gateway/tests/test_daily_cve_report.py
-- [[request()_1]] - code - gateway/tests/test_main_endpoints.py
+- [[request()]] - code - gateway/tests/test_main_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_asyncio_1]]
-- 1 edge to [[_COMMUNITY_test_daily_cve_report.py]]
-- 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_TestIsContainerRunning]]
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
+- 1 edge to [[_COMMUNITY_fastapi]]
 
 ## Top bridge nodes
-- [[_FakeResp]] - degree 7, connects to 2 communities
-- [[dot-test_short_text_passes_through_unchanged()]] - degree 7, connects to 1 community
-- [[dot-test_truncates_over_length_text()]] - degree 6, connects to 1 community
 - [[TestHermesDashboardProxyHeaders]] - degree 5, connects to 1 community
-- [[TestSendTelegramTruncation]] - degree 3, connects to 1 community

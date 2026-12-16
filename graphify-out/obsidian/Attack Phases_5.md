@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sec-offense.md"
+source_file: ".github/agents/i-sec-offense.agent.md"
 type: "document"
-community: "Community 1101"
-location: "L22"
+community: "Community 720"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1101
+  - community/Community_720
 ---
 
 # Attack Phases
@@ -20,4 +20,4 @@ tags:
 - [[Phase 5 Exploitation Chains_5]] - `contains` [EXTRACTED]
 - [[Phase 6 Detection Validation_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1101
+#graphify/document #graphify/EXTRACTED #community/Community_720

@@ -1,43 +1,37 @@
 ---
 type: community
-members: 30
+members: 24
 ---
 
 # Community 472
 
-**Members:** 30 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[1. Re-enable Seccomp Profiles]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[2. Enable Read-Only Filesystem]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[3. Remove NET_RAW Capability]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[4. Disable mDNSBonjour Broadcasting]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[5. Set DM Policy to Allowlist]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[AgentShroud Security Value Proposition - REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[AgentShroud Security Value Proposition - Revised]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Bottom Line (Corrected)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Create scan.sh Script]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Critical Context (What I Missed)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Immediate Action Plan (Phase 3A - Completion)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Immediate Next Steps (This Session)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[NOTHING is over-engineered. Everything has a purpose.]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[OpenSCAP & IEC 62443 Compliance - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 1 Fix Broken Security (CRITICAL)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 2 Add OpenSCAP Scanning (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 3 Create IEC 62443 Compliance Matrix (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 4 Create Security Verification Script (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Read-Only Filesystem - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Revised Assessment Nothing is Over-Engineered]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Revised Threat Model]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[SECURITY_VALUE_PROPOSITION_REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 1 Multi-User Bot Access]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 2 External Hosting (AWSGCP)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 3 Prompt Injection → System Compromise]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 4 Supply Chain Attack (Malicious Skill)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Seccomp Profiles - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[This is NOT a Personal Tool]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Ultra-Conservative Credential Policy - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[What's Actually Over-Engineered (Revised Answer)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[.agentsagentsi-hdev]] - document - .agents/agents/i-hdev.md
+- [[Guardrails_30]] - document - .agents/agents/i-hdev.md
+- [[Invocation_14]] - document - .agents/agents/i-hdev.md
+- [[Jira ticket — every development batch gets one_6]] - document - .agents/agents/i-hdev.md
+- [[Mode A — Single task_6]] - document - .agents/agents/i-hdev.md
+- [[Mode B — Comprehensive review sweep_8]] - document - .agents/agents/i-hdev.md
+- [[Reviewers and fixer available to you_6]] - document - .agents/agents/i-hdev.md
+- [[Role_209]] - document - .agents/agents/i-hdev.md
+- [[Skill Hermes Dev Workflow (HDEV)_3]] - document - .agents/agents/i-hdev.md
+- [[Step 1 — Sync and confirm clean state_6]] - document - .agents/agents/i-hdev.md
+- [[Step 10 — Notify the owner_6]] - document - .agents/agents/i-hdev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_6]] - document - .agents/agents/i-hdev.md
+- [[Step 12 — Clean up_6]] - document - .agents/agents/i-hdev.md
+- [[Step 2 — Create a branch + worktree_6]] - document - .agents/agents/i-hdev.md
+- [[Step 2b — Create the Jira ticket_6]] - document - .agents/agents/i-hdev.md
+- [[Step 3 — Write and edit code_6]] - document - .agents/agents/i-hdev.md
+- [[Step 4 — Test and lint_6]] - document - .agents/agents/i-hdev.md
+- [[Step 5 — Multi-LLM review_6]] - document - .agents/agents/i-hdev.md
+- [[Step 6 — Build and validate containers_6]] - document - .agents/agents/i-hdev.md
+- [[Step 7 — Update documentation and website_6]] - document - .agents/agents/i-hdev.md
+- [[Step 8 — Update the knowledge graph_6]] - document - .agents/agents/i-hdev.md
+- [[Step 9 — Push and open the PR_6]] - document - .agents/agents/i-hdev.md
+- [[Step 9b — Update the Jira ticket with the PR link_6]] - document - .agents/agents/i-hdev.md
+- [[Tools you have for this workflow_6]] - document - .agents/agents/i-hdev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,9 +39,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_472
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1315]]
-
-## Top bridge nodes
-- [[AgentShroud Security Value Proposition - Revised]] - degree 8, connects to 1 community

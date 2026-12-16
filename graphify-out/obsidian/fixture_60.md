@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_session_manager.py"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/AgentTarget
 ---
 
 # fixture
 
 ## Connections
-- [[mgr()_1]] - `references` [EXTRACTED]
+- [[router()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -1,25 +1,28 @@
 ---
-source_file: "scripts/generate_branding_assets.py"
+source_file: "firmware/voice-terminal/test/test_playback_state/test_playback_state.c"
 type: "code"
-community: "generate_branding_assets.py"
-location: "L536"
+community: "test_playback_state.c"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_branding_assetspy
+  - community/test_playback_statec
 ---
 
 # main()
 
 ## Connections
-- [[generate_branding_assets.py]] - `contains` [EXTRACTED]
-- [[generate_email()]] - `calls` [EXTRACTED]
-- [[generate_favicons()]] - `calls` [EXTRACTED]
-- [[generate_feature_icons()]] - `calls` [EXTRACTED]
-- [[generate_icon_sizes()]] - `calls` [EXTRACTED]
-- [[generate_presentation()]] - `calls` [EXTRACTED]
-- [[generate_social()]] - `calls` [EXTRACTED]
-- [[generate_svg_logos()]] - `calls` [EXTRACTED]
-- [[generate_variants()]] - `calls` [EXTRACTED]
+- [[test_drain_clears_playing_and_returns_idle()]] - `calls` [EXTRACTED]
+- [[test_drain_keeps_face_off_idle_when_retriggered()]] - `calls` [EXTRACTED]
+- [[test_gate_open_sets_speaking_and_tts_playing()]] - `calls` [EXTRACTED]
+- [[test_gate_opens_on_20s_age()]] - `calls` [EXTRACTED]
+- [[test_gate_opens_on_768kb_cap()]] - `calls` [EXTRACTED]
+- [[test_gate_opens_on_reply_complete()]] - `calls` [EXTRACTED]
+- [[test_gate_stays_closed_before_any_cap()]] - `calls` [EXTRACTED]
+- [[test_gate_stays_closed_leaves_state_idle()]] - `calls` [EXTRACTED]
+- [[test_playback_state.c]] - `contains` [EXTRACTED]
+- [[test_resume_offset_first_attempt_is_zero()]] - `calls` [EXTRACTED]
+- [[test_resume_offset_rewinds_8kb()]] - `calls` [EXTRACTED]
+- [[test_track_sent_ok_is_monotonic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy
+#graphify/code #graphify/EXTRACTED #community/test_playback_statec

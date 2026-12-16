@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "tool_result_injection.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/tool_result_injectionpy
 ---
 
 # str
 
 ## Connections
-- [[ProxyAction]] - `inherits` [EXTRACTED]
+- [[InjectionAction]] - `inherits` [EXTRACTED]
+- [[InjectionSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy

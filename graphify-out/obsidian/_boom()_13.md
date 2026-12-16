@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L297"
+community: "test_voice_gateway.py"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/test_voice_gatewaypy
 ---
 
 # _boom()
 
 ## Connections
-- [[test_security_alerts_dispatcher_raises()]] - `contains` [EXTRACTED]
+- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

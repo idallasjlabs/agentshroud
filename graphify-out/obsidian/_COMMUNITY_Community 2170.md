@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2170
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_39]] - document - .opencode/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_39]] - document - .opencode/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_4]] - document - .opencode/agents/i-unit-tdd.md
-- [[i-unit-tdd_3]] - document - .opencode/agents/i-unit-tdd.md
+- [[telegram.sh]] - code - docker/scripts/telegram.sh
+- [[telegram.sh script]] - code - docker/scripts/telegram.sh
 
 ## Live Query (requires Dataview plugin)
 

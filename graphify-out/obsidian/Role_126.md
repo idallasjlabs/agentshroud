@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
+source_file: ".opencode/agents/i-cicd.md"
 type: "document"
-community: "Community 172"
-location: "L13"
+community: "Community 1522"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_1522
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_172
+#graphify/document #graphify/EXTRACTED #community/Community_1522

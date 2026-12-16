@@ -1,41 +1,80 @@
 ---
 type: community
-members: 28
+members: 67
 ---
 
 # Community 69
 
-**Members:** 28 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[.test_classification_is_deterministic()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_gap_report_renders_and_lists_gaps()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_gaps_are_honest_not_mitigated_or_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_gaps_include_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_multiline_parenthesised_value_consumed()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_not_source_fixed_newer()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_parse_non_numeric()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_parse_none_and_empty()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_parse_numeric()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_priority_rce_before_generic_injection()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_representative_titles()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_running_version_matches_pinned_openclaw_version()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_source_fixed_equal()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_source_fixed_older()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_summary_counts_sum_to_total()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_triage_agent_does_not_read_hermes()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_triage_agent_full_covers_every_entry_regardless_of_status()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_triage_agent_full_is_a_pure_report_view_not_a_mutation()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_triage_agent_openclaw_all_under_review_processed()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_unmatched_is_unknown()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_unparseable_is_not_source_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_unterminated_field_returns_end()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[Regression guard for the 2026-07-29 staleness incident.          RUNNING_VERSION]] - rationale - gateway/tests/test_triage_cve_mitigations.py
-- [[TestClassify_2]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[TestConsumeFieldEdge]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[TestDriverIsolation]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[TestVersion]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[_t()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.__init__()_217]] - code - gateway/tests/test_http_proxy.py
+- [[.close()_20]] - code - gateway/tests/test_http_proxy.py
+- [[.close()_21]] - code - gateway/tests/test_http_proxy.py
+- [[.drain()_2]] - code - gateway/tests/test_http_proxy.py
+- [[.drain()_3]] - code - gateway/tests/test_http_proxy.py
+- [[.get_extra_info()_1]] - code - gateway/tests/test_http_proxy.py
+- [[.write()_2]] - code - gateway/tests/test_http_proxy.py
+- [[.write()_3]] - code - gateway/tests/test_http_proxy.py
+- [[CONNECT to a private IP is blocked by SSRF protection.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Create a StreamReader loaded with data and a mock StreamWriter.]] - rationale - gateway/tests/test_http_proxy.py
+- [[HTTPConnectProxy ships with a populated default allowlist.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Minimal asyncio.StreamWriter mock that captures written bytes.]] - rationale - gateway/tests/test_http_proxy.py
+- [[None peer falls back to generic label without error.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Second call for same IP uses cache; rDNS is only called once, fDNS never.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Startup registry hit returns correct bot_id immediately.]] - rationale - gateway/tests/test_http_proxy.py
+- [[System bypass domains should be logged to the SOC decision history.]] - rationale - gateway/tests/test_http_proxy.py
+- [[System bypass domains should not error when egress_filter is None.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Tests for HTTPConnectProxy — CONNECT tunnel server on port 8181.]] - rationale - gateway/tests/test_http_proxy.py
+- [[Unknown IP resolved via reverse-DNS to a known bot hostname → correct bot_id…]] - rationale - gateway/tests/test_http_proxy.py
+- [[Unknown IP whose rDNS doesn't match any bot, and fDNS fails → generic label,…]] - rationale - gateway/tests/test_http_proxy.py
+- [[Unknown IP with no bot_hostnames registered → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
+- [[_DummyTargetWriter_1]] - code - gateway/tests/test_http_proxy.py
+- [[_MockWriter_1]] - code - gateway/tests/test_http_proxy.py
+- [[_fdns()]] - code - gateway/tests/test_http_proxy.py
+- [[_make_stream()_1]] - code - gateway/tests/test_http_proxy.py
+- [[_open_conn()_3]] - code - gateway/tests/test_http_proxy.py
+- [[_open_conn()_4]] - code - gateway/tests/test_http_proxy.py
+- [[_open_conn()_5]] - code - gateway/tests/test_http_proxy.py
+- [[_open_conn()_6]] - code - gateway/tests/test_http_proxy.py
+- [[_rdns()]] - code - gateway/tests/test_http_proxy.py
+- [[api.telegram.org must NOT be a system bypass domain. Direct CONNECT tunnels to…]] - rationale - gateway/tests/test_http_proxy.py
+- [[asyncio_81]] - code
+- [[check_async()_63]] - code - gateway/tests/test_http_proxy.py
+- [[check_async()_64]] - code - gateway/tests/test_http_proxy.py
+- [[check_async()_65]] - code - gateway/tests/test_http_proxy.py
+- [[log_external_decision()_1]] - code - gateway/tests/test_http_proxy.py
+- [[rDNS fails; forward DNS resolves bot hostname to source IP → correct bot_id…]] - rationale - gateway/tests/test_http_proxy.py
+- [[rDNS fails; forward DNS resolves to a DIFFERENT IP → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
+- [[rDNS failure + fDNS failure → generic label, cached, no exception.]] - rationale - gateway/tests/test_http_proxy.py
+- [[rDNS returns non-matching hostname; forward DNS matches → correct bot_id cached.]] - rationale - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_cached_after_first_lookup()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_forward_dns_no_ip_match()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_known_ip()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_lazy_rdns_error()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_lazy_rdns_hit()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_lazy_rdns_miss()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_none_peer()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_rdns_miss_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
+- [[test_agent_id_for_peer_unknown_no_hostnames()]] - code - gateway/tests/test_http_proxy.py
+- [[test_blocked_domain_is_tracked_in_recent()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_blocked_domain_returns_403()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_denied_by_egress_filter_returns_403()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_system_bypass_domain_skips_policy_checks()]] - code - gateway/tests/test_http_proxy.py
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - code - gateway/tests/test_http_proxy.py
+- [[test_default_allowed_domains_non_empty()]] - code - gateway/tests/test_http_proxy.py
+- [[test_http_proxy.py]] - code - gateway/tests/test_http_proxy.py
+- [[test_initial_stats_are_zero()]] - code - gateway/tests/test_http_proxy.py
+- [[test_malformed_request_line_returns_400()]] - code - gateway/tests/test_http_proxy.py
+- [[test_non_connect_method_returns_405()]] - code - gateway/tests/test_http_proxy.py
+- [[test_proxy_created_with_default_web_proxy()]] - code - gateway/tests/test_http_proxy.py
+- [[test_proxy_created_with_egress_filter()]] - code - gateway/tests/test_http_proxy.py
+- [[test_ssrf_attempt_returns_403()]] - code - gateway/tests/test_http_proxy.py
+- [[test_stats_structure()]] - code - gateway/tests/test_http_proxy.py
+- [[test_system_bypass_domain_logs_external_decision()]] - code - gateway/tests/test_http_proxy.py
+- [[test_system_bypass_without_egress_filter()]] - code - gateway/tests/test_http_proxy.py
+- [[test_telegram_is_force_blocked_not_bypass()]] - code - gateway/tests/test_http_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,15 +84,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 792]]
-- 5 edges to [[_COMMUNITY_Community 1808]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 2038]]
-- 1 edge to [[_COMMUNITY_Community 2037]]
+- 25 edges to [[_COMMUNITY_Community 32]]
+- 16 edges to [[_COMMUNITY_Community 94]]
+- 5 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[_t()]] - degree 44, connects to 4 communities
-- [[TestVersion]] - degree 10, connects to 2 communities
-- [[TestDriverIsolation]] - degree 10, connects to 2 communities
-- [[TestClassify_2]] - degree 6, connects to 2 communities
-- [[TestConsumeFieldEdge]] - degree 4, connects to 2 communities
+- [[test_http_proxy.py]] - degree 41, connects to 4 communities
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - degree 11, connects to 3 communities
+- [[test_connect_system_bypass_domain_skips_policy_checks()]] - degree 10, connects to 3 communities
+- [[test_connect_denied_by_egress_filter_returns_403()]] - degree 9, connects to 3 communities
+- [[test_blocked_domain_is_tracked_in_recent()]] - degree 7, connects to 2 communities

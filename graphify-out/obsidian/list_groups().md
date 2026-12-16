@@ -15,8 +15,8 @@ tags:
 - [[Action]] - `uses` [INFERRED]
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

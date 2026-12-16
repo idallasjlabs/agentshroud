@@ -12,6 +12,6 @@ tags:
 # Telegram bot not responding
 
 ## Connections
-- [[Troubleshooting_39]] - `contains` [EXTRACTED]
+- [[Troubleshooting_30]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts

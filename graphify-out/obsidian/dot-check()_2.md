@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/ingest_api/auth.py"
+source_file: "gateway/security/rate_limit_guard.py"
 type: "code"
-community: "RateLimiter"
-location: "L47"
+community: "RateLimitGuard"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/RateLimitGuard
 ---
 
 # .check()
 
 ## Connections
-- [[Check if client is within rate limit Args client_id Usually client IP address…]] - `rationale_for` [EXTRACTED]
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[dot-_burst_limit()]] - `calls` [EXTRACTED]
+- [[dot-_sustained_limit()]] - `calls` [EXTRACTED]
+- [[RateLimitDecision]] - `calls` [EXTRACTED]
+- [[RateLimitGuard]] - `method` [EXTRACTED]
+- [[Record one request for (agent_id, tool) and decide allowblock. Fail-closed on…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

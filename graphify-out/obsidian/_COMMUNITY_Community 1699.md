@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1699
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[SecureBrowser.close()]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[MCP Doctor (MCPM-DOCTOR)_2]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
+- [[Purpose_139]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
+- [[Related Skills_69]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
+- [[Usage_79]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
+- [[openclawskillsi-mcpm-doctorREADME]] - document - docker/config/openclaw/skills/i-mcpm-doctor/README.md
 
 ## Live Query (requires Dataview plugin)
 

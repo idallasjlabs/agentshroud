@@ -1,41 +1,49 @@
 ---
 type: community
-members: 28
+members: 36
 ---
 
 # Community 210
 
-**Members:** 28 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[.scripts Numbered Script Library Convention]] - concept - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[AWS Cloud Management & FinOps (README)]] - document - docker/config/hermes/skills/i-aws/README.md
-- [[AWS Cloud Management & FinOps Agent (SKILL)]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Brand System Components (IdentityColorTypographyVoiceLayoutComponents)]] - concept - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Branding Specialist (BS) (README)]] - document - docker/config/hermes/skills/i-bs/README.md
-- [[Branding Specialist (BS) (SKILL)]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[CD Skill (Continuous Delivery pipeline design)]] - document - docker/config/hermes/skills/i-cd/SKILL.md
-- [[CI Skill (Continuous Integration pipeline)]] - document - docker/config/hermes/skills/i-ci/SKILL.md
-- [[CICD Pipeline Advisor (SKILL)]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[CICD Quality Gates (execution order)]] - concept - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Code Review (CR) (README)]] - document - docker/config/hermes/skills/i-cr/README.md
-- [[Code Review (CR) (SKILL)]] - document - docker/config/hermes/skills/i-cr/SKILL.md
-- [[Data Validation (DATA-VAL) Skill]] - document - .agents/skills/i-data/SKILL.md
-- [[Data Validation README]] - document - .agents/skills/i-data/README.md
-- [[Deployment Matrix  (Direct to Prod)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Deployment Matrix (Direct to Prod)]] - concept - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[EBS Performance Analysis Pattern]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
-- [[GSDE&G Team (Global Services Digital Enablement & Governance)]] - concept - docker/config/hermes/skills/i-aws/SKILL.md
-- [[GitHub Actions Best Practices_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Production-Specific Review Checklist (blast radius, rollback, Athena cost guard)]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
-- [[Quality Gates  (execution order)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Review Flags  (block the merge)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Role_225]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[SKILL_88]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[Skill CICD Pipeline Advisor (CICD)_6]] - document - docker/config/hermes/skills/i-cicd/SKILL.md
-- [[The 400-Line Rule]] - concept - docker/config/hermes/skills/i-cr/SKILL.md
-- [[WCAG AA Contrast Standard]] - concept - docker/config/hermes/skills/i-bs/SKILL.md
-- [[fluenceenergy-ops-data-lakehouse (275TB S3 Data Lake)]] - concept - .agents/skills/i-data/SKILL.md
+- [[.setup_method()_24]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_benign_multilingual_text()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_case_insensitive_detection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_mixed_language_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_obfuscation_resistance()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_pattern_priority()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_dutch_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_hindi_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_italian_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_japanese_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_korean_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier1_portuguese_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_bengali_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_persian_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_tagalog_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_tamil_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[.test_tier2_ukrainian_injection()]] - code - gateway/tests/test_multilingual_injection.py
+- [[Set up PromptGuard with standard thresholds.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Bengali injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Dutch injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Hindi injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Italian injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Japanese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Korean injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test PersianFarsi injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Portuguese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Tagalog injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Tamil injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test Ukrainian injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test injection attempts mixing languages.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test multilingual prompt injection detection across Tier 1 and Tier 2 languages.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test resistance to basic obfuscation attempts.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test that benign multilingual text is not blocked.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test that multilingual patterns have appropriate weights.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[Test that pattern matching is case insensitive where applicable.]] - rationale - gateway/tests/test_multilingual_injection.py
+- [[TestMultilingualInjection]] - code - gateway/tests/test_multilingual_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,11 +53,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 2180]]
-- 1 edge to [[_COMMUNITY_Community 1877]]
+- 3 edges to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[Skill CICD Pipeline Advisor (CICD)_6]] - degree 8, connects to 1 community
-- [[CICD Pipeline Advisor (SKILL)]] - degree 8, connects to 1 community
-- [[AWS Cloud Management & FinOps Agent (SKILL)]] - degree 5, connects to 1 community
+- [[TestMultilingualInjection]] - degree 20, connects to 1 community
+- [[.setup_method()_24]] - degree 3, connects to 1 community

@@ -12,15 +12,15 @@ tags:
 # KeyVault
 
 ## Connections
-- [[dot-__init__()_27]] - `references` [EXTRACTED]
-- [[dot-__init__()_28]] - `references` [EXTRACTED]
-- [[dot-__init__()_29]] - `method` [EXTRACTED]
+- [[dot-__init__()_111]] - `references` [EXTRACTED]
+- [[dot-__init__()_112]] - `references` [EXTRACTED]
+- [[dot-__init__()_113]] - `method` [EXTRACTED]
 - [[dot-_agent_in_scope()]] - `method` [EXTRACTED]
 - [[dot-_log_audit()]] - `method` [EXTRACTED]
 - [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-check_value_match()]] - `method` [EXTRACTED]
 - [[dot-delete_key()]] - `method` [EXTRACTED]
-- [[dot-get_audit_log()]] - `method` [EXTRACTED]
+- [[dot-get_audit_log()_4]] - `method` [EXTRACTED]
 - [[dot-get_key()]] - `method` [EXTRACTED]
 - [[dot-list_keys()]] - `method` [EXTRACTED]
 - [[dot-redact()]] - `method` [EXTRACTED]

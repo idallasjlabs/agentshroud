@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-bs/SKILL.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
 community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
-location: "L152"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED

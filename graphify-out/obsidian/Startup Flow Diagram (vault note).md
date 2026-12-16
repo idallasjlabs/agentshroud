@@ -11,7 +11,7 @@ tags:
 # Startup Flow Diagram (vault note)
 
 ## Connections
-- [[Shutdown & Recovery_1]] - `references` [EXTRACTED]
+- [[Shutdown & Recovery]] - `references` [EXTRACTED]
 - [[Startup Sequence_1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

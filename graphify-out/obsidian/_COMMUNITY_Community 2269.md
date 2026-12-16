@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill agile_4]] - document - .omp/agents/i-agile.md
-- [[i-agile_2]] - document - .omp/agents/i-agile.md
+- [[Skill kaizen_4]] - document - .github/agents/i-kaizen.agent.md
+- [[i-kaizen.agent]] - document - .github/agents/i-kaizen.agent.md
 
 ## Live Query (requires Dataview plugin)
 

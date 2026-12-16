@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "upgrade"
+community: "version_routes.py"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/upgrade
+  - community/version_routespy
 ---
 
 # upgrade()
@@ -21,7 +21,7 @@ tags:
 - [[dot-test_successful_downgrade()]] - `calls` [EXTRACTED]
 - [[dot-test_successful_rollback()]] - `calls` [EXTRACTED]
 - [[dot-test_successful_upgrade()]] - `calls` [EXTRACTED]
-- [[Any_82]] - `references` [EXTRACTED]
+- [[Any_84]] - `references` [EXTRACTED]
 - [[Upgrade OpenClaw to a target version. Requires a prior security review and…]] - `rationale_for` [EXTRACTED]
 - [[_get_db()]] - `calls` [EXTRACTED]
 - [[agentshroud_manager.py]] - `contains` [EXTRACTED]
@@ -29,6 +29,6 @@ tags:
 - [[security_review()]] - `calls` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `imports` [EXTRACTED]
 - [[upgrade_version()]] - `calls` [EXTRACTED]
-- [[version_routes.py_2]] - `imports` [EXTRACTED]
+- [[version_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/upgrade
+#graphify/code #graphify/EXTRACTED #community/version_routespy

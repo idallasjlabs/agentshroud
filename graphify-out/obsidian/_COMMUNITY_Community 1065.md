@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1065
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - document - docs/security/threat-model.md
-- [[E — Elevation of Privilege Cross-Process Isolation Break]] - document - docs/security/threat-model.md
-- [[I — Information Disclosure  Elevation of Privilege Unsandboxed Live-Session Injection]] - document - docs/security/threat-model.md
-- [[I — Information Disclosure SSRF via Push-Notification Callback URLs]] - document - docs/security/threat-model.md
-- [[Not Yet Mitigated (Explicitly Deferred)]] - document - docs/security/threat-model.md
-- [[R — Repudiation Rejected Auth Attempts Not Audited]] - document - docs/security/threat-model.md
-- [[S — Spoofing Peer Identity Collapse Behind a Reverse Proxy]] - document - docs/security/threat-model.md
-- [[T — Tampering Cross-Tenant Task Ownership via `contextId` Collision]] - document - docs/security/threat-model.md
+- [[.cursoragentsathena]] - document - .cursor/agents/athena.md
+- [[description of what this does_2]] - document - .cursor/agents/athena.md
+- [[Athena — Knowledge Distiller_2]] - document - .cursor/agents/athena.md
+- [[Input Requirements_12]] - document - .cursor/agents/athena.md
+- [[Output Format_26]] - document - .cursor/agents/athena.md
+- [[Persona_6]] - document - .cursor/agents/athena.md
+- [[Quality Checklist_12]] - document - .cursor/agents/athena.md
+- [[Role_53]] - document - .cursor/agents/athena.md
+- [[System Prompt_6]] - document - .cursor/agents/athena.md
+- [[User Prompt Template_5]] - document - .cursor/agents/athena.md
+- [[cheatsheet_2]] - document - .cursor/agents/athena.md
+- [[show_notes_2]] - document - .cursor/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +27,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1065
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 935]]
-
-## Top bridge nodes
-- [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - degree 8, connects to 1 community

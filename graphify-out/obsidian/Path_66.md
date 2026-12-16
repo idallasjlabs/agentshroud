@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "get_trivy_summary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/get_trivy_summary
 ---
 
 # Path
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[_is_fresh()]] - `references` [EXTRACTED]
+- [[_load_latest_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/get_trivy_summary

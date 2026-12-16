@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_wrap_response"
-location: "L6600"
+community: ".test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval"
+location: "L3108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_non_owner_malformed_hyphen_domain_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval

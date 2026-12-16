@@ -1,18 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareManager"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-contributing()]] - `references` [EXTRACTED]
-- [[dot-readme()]] - `references` [EXTRACTED]
-- [[dot-security_md()]] - `references` [EXTRACTED]
+- [[acl_config()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[group_role_resolver()]] - `references` [EXTRACTED]
+- [[rbac()_3]] - `references` [EXTRACTED]
+- [[teams()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

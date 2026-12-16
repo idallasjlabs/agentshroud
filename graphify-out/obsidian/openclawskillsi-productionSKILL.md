@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-production/SKILL.md
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_3]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

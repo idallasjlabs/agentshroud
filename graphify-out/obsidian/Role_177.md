@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tw.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
-community: "Community 751"
-location: "L9"
+community: "Community 365"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_751
+  - community/Community_365
 ---
 
 # Role
 
 ## Connections
-- [[Skill Technical Writer (TW)_4]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_751
+#graphify/document #graphify/EXTRACTED #community/Community_365

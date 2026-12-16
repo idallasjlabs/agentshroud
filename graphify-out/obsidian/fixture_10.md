@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_block_credentials.py"
+community: "test_security_audit.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/test_security_auditpy
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()]] - `references` [EXTRACTED]
+- [[validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

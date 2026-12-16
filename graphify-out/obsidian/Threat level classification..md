@@ -12,6 +12,6 @@ tags:
 # Threat level classification.
 
 ## Connections
-- [[ThreatLevel]] - `rationale_for` [EXTRACTED]
+- [[ThreatLevel_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy

@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 913
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[ANTI-HALLUCINATION CHECKLIST_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[CRITICAL RULES — READ BEFORE DOING ANYTHING_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[Competitive Intelligence Report — Standard Prompt]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[OUTPUT REQUIREMENTS_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[REPORT STRUCTURE_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[SECTION 1 MARKET ANALYSIS_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[SECTION 2 COMPETITIVE ANALYSIS — AGENT SECURITY TOOLS_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[SECTION 3 AUTONOMOUS AGENT ECOSYSTEM UPDATE_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[SECTION 4 NEXT STEPS TO STAY AHEAD_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[competitive-analysis_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[7-Layer Security Architecture]] - concept - SECURITY.md
+- [[AgentShroud™ Security Policy]] - document - SECURITY.md
+- [[CI Security Scanning Toolchain]] - concept - SECURITY.md
+- [[Compliance Alignment]] - document - SECURITY.md
+- [[Daily CVE Sync + Page Update Workflow]] - document - .github/workflows/update-cve-page.yml
+- [[Emergency Response]] - document - SECURITY.md
+- [[Kill Switch Operations]] - concept - CHEATSHEET.md
+- [[Monitor Mode Warning]] - document - SECURITY.md
+- [[Pinned Vendor Versions Single Source of Truth (dockerversions.env)]] - rationale - .github/workflows/update-cve-page.yml
+- [[Reporting a Vulnerability]] - document - SECURITY.md
+- [[Response Timeline]] - document - SECURITY.md
+- [[Security Scanning]] - document - SECURITY.md
+- [[Supported Versions]] - document - SECURITY.md
+- [[Upstream Agent CVE Tracking]] - document - SECURITY.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +29,13 @@ members: 10
 TABLE source_file, type FROM #community/Community_913
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 910]]
+- 1 edge to [[_COMMUNITY_Community 1283]]
+- 1 edge to [[_COMMUNITY_Community 1440]]
+- 1 edge to [[_COMMUNITY_Community 606]]
+
+## Top bridge nodes
+- [[AgentShroud™ Security Policy]] - degree 13, connects to 3 communities
+- [[Kill Switch Operations]] - degree 2, connects to 1 community

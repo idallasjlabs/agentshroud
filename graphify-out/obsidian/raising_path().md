@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestContainerRuntimeIsolation"
+community: "_w"
 location: "L947"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestContainerRuntimeIsolation
+  - community/_w
 ---
 
 # raising_path()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_namespace_check_exception_assumes_isolated()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TestContainerRuntimeIsolation
+#graphify/code #graphify/INFERRED #community/_w

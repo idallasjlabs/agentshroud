@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[app_main.c]] - `contains` [EXTRACTED]
-- [[esp_event_base_t_1]] - `references` [EXTRACTED]
+- [[esp_event_base_t]] - `references` [EXTRACTED]
 - [[ui_update()]] - `calls` [EXTRACTED]
 - [[vt_remote_log()]] - `calls` [EXTRACTED]
 

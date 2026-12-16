@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 987
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[3. Remaining Work — Prioritized by Security Value]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
-- [[3. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[4. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Deprioritized (complexity without proportional value)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Tier 1 Critical (directly increases real security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Tier 2 Important (hardens existing security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[Tier 3 Nice to Have (adds value but not critical)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[📊 P2 — Operational Excellence (Medium Value)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
-- [[🔧 P1 — Enhanced Security Capabilities (High Value)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
-- [[🔬 P3 — Advanced Features (Lower Priority)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
-- [[🚨 P0 — Critical Security Gaps (Immediate)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[.cursoragentsi-sec]] - document - .cursor/agents/i-sec.md
+- [[Anti-Patterns to Flag_2]] - document - .cursor/agents/i-sec.md
+- [[Core Principle_1]] - document - .cursor/agents/i-sec.md
+- [[Layer 1 Application Security_1]] - document - .cursor/agents/i-sec.md
+- [[Layer 2 Container Security_1]] - document - .cursor/agents/i-sec.md
+- [[Layer 3 Network Security_1]] - document - .cursor/agents/i-sec.md
+- [[Layer 4 Data Flow Security_1]] - document - .cursor/agents/i-sec.md
+- [[Output Format_14]] - document - .cursor/agents/i-sec.md
+- [[Review Layers_1]] - document - .cursor/agents/i-sec.md
+- [[Role_37]] - document - .cursor/agents/i-sec.md
+- [[SecureClaw-Specific Threat Model_1]] - document - .cursor/agents/i-sec.md
+- [[Skill Security Review (SEC)_1]] - document - .cursor/agents/i-sec.md
+- [[Verification Commands_1]] - document - .cursor/agents/i-sec.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +28,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_987
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 1183]]
-- 1 edge to [[_COMMUNITY_Community 1115]]
-
-## Top bridge nodes
-- [[3. Remaining Work — Prioritized by Value]] - degree 9, connects to 1 community
-- [[3. Remaining Work — Prioritized by Security Value]] - degree 5, connects to 1 community
-- [[4. Remaining Work — Prioritized by Value]] - degree 5, connects to 1 community

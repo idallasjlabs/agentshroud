@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[02-human-in-the-loop]] - `contains` [EXTRACTED]
-- [[Constraints_7]] - `contains` [EXTRACTED]
-- [[Evidence_1]] - `contains` [EXTRACTED]
-- [[Problem_4]] - `contains` [EXTRACTED]
-- [[Remediation_2]] - `contains` [EXTRACTED]
-- [[Root Cause_3]] - `contains` [EXTRACTED]
-- [[Severity_3]] - `contains` [EXTRACTED]
-- [[Verification_13]] - `contains` [EXTRACTED]
+- [[Constraints_10]] - `contains` [EXTRACTED]
+- [[Evidence_2]] - `contains` [EXTRACTED]
+- [[Problem_5]] - `contains` [EXTRACTED]
+- [[Remediation_3]] - `contains` [EXTRACTED]
+- [[Root Cause_4]] - `contains` [EXTRACTED]
+- [[Severity_4]] - `contains` [EXTRACTED]
+- [[Verification_15]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

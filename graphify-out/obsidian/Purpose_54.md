@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
+source_file: ".agents/skills/i-bs/README.md"
 type: "document"
-community: "web_proxy.py"
-location: "L12"
+community: "Branding Specialist (BS)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/Branding_Specialist_BS
 ---
 
 # Purpose
 
 ## Connections
-- [[web_proxy.py_1]] - `contains` [EXTRACTED]
+- [[Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_proxypy
+#graphify/document #graphify/EXTRACTED #community/Branding_Specialist_BS

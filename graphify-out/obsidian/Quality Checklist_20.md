@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/atlas.md"
+source_file: ".omp/agents/daedalus.md"
 type: "document"
-community: "Community 1179"
-location: "L203"
+community: "Community 1182"
+location: "L79"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1179
+  - community/Community_1182
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Atlas — Curriculum Architect_3]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1179
+#graphify/document #graphify/EXTRACTED #community/Community_1182

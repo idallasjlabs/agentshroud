@@ -1,24 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "test_clamav_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/test_clamav_pipelinepy
 ---
 
 # Any
 
 ## Connections
-- [[_Override]] - `references` [EXTRACTED]
-- [[_compose()]] - `references` [EXTRACTED]
-- [[_environment()]] - `references` [EXTRACTED]
-- [[_load()]] - `references` [EXTRACTED]
-- [[_merge()]] - `references` [EXTRACTED]
-- [[_networks()]] - `references` [EXTRACTED]
-- [[_published()]] - `references` [EXTRACTED]
-- [[_strip()]] - `references` [EXTRACTED]
-- [[_subnets()]] - `references` [EXTRACTED]
+- [[generate_summary()]] - `references` [EXTRACTED]
+- [[parse_clamscan_output()]] - `references` [EXTRACTED]
+- [[run_clamscan()]] - `references` [EXTRACTED]
+- [[save_report()]] - `references` [EXTRACTED]
+- [[scan_bytes()]] - `references` [EXTRACTED]
+- [[update_virus_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

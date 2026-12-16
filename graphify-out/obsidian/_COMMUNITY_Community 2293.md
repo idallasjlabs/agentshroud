@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill devsecops_5]] - document - .opencode/agents/i-devsecops.md
-- [[i-devsecops_3]] - document - .opencode/agents/i-devsecops.md
+- [[.ompagentsi-scrum]] - document - .omp/agents/i-scrum.md
+- [[Skill scrum_6]] - document - .omp/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

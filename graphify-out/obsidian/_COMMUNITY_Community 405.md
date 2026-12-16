@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 405
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_4]] - code - .pi/mcp.json
-- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_4]] - code - .pi/mcp.json
-- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_4]] - code - .pi/mcp.json
-- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_4]] - code - .pi/mcp.json
-- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_4]] - code - .pi/mcp.json
-- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_4]] - code - .pi/mcp.json
-- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_4]] - code - .pi/mcp.json
-- [[opthomebrewbinnpx_4]] - code - .pi/mcp.json
-- [[PATH_4]] - code - .pi/mcp.json
-- [[atlassian-agentshroud_4]] - code - .pi/mcp.json
-- [[atlassian-idallasj_4]] - code - .pi/mcp.json
-- [[autoOpenFile_4]] - code - .pi/mcp.json
-- [[devonthink_4]] - code - .pi/mcp.json
-- [[github_4]] - code - .pi/mcp.json
-- [[github-agentshroud_4]] - code - .pi/mcp.json
-- [[github-idallasj_4]] - code - .pi/mcp.json
-- [[home-assistant_4]] - code - .pi/mcp.json
-- [[mcp.json_3]] - code - .pi/mcp.json
-- [[outputPath_4]] - code - .pi/mcp.json
-- [[safari_4]] - code - .pi/mcp.json
-- [[safari-mcp_4]] - code - .pi/mcp.json
-- [[xmind_4]] - code - .pi/mcp.json
-- [[xmind-generator-mcp_4]] - code - .pi/mcp.json
+- [[Anti-Patterns to Flag_37]] - document - .github/agents/i-mm.agent.md
+- [[Brainstorming Session Map_5]] - document - .github/agents/i-mm.agent.md
+- [[Core Discipline Frame → Structure → Generate → Validate_5]] - document - .github/agents/i-mm.agent.md
+- [[Curriculum Design (with `i-atlas`)_5]] - document - .github/agents/i-mm.agent.md
+- [[Decision Tree Map_5]] - document - .github/agents/i-mm.agent.md
+- [[Dependencies_28]] - document - .github/agents/i-mm.agent.md
+- [[Example FODL Pipeline Overview_5]] - document - .github/agents/i-mm.agent.md
+- [[Export and Sharing Conventions_5]] - document - .github/agents/i-mm.agent.md
+- [[Hierarchy Design — Outline First_5]] - document - .github/agents/i-mm.agent.md
+- [[Invocation Pattern_5]] - document - .github/agents/i-mm.agent.md
+- [[Knowledge Map (PKE  OKE integration)_5]] - document - .github/agents/i-mm.agent.md
+- [[MCP Tool markmap-mcp-server_5]] - document - .github/agents/i-mm.agent.md
+- [[MCP Tool xmind-generator-mcp_5]] - document - .github/agents/i-mm.agent.md
+- [[Markdown-to-Mindmap Conversion_5]] - document - .github/agents/i-mm.agent.md
+- [[Markmap Generation via MCP_5]] - document - .github/agents/i-mm.agent.md
+- [[Markmap Invocation Pattern_5]] - document - .github/agents/i-mm.agent.md
+- [[Markmap Source Format_5]] - document - .github/agents/i-mm.agent.md
+- [[Outline Template_5]] - document - .github/agents/i-mm.agent.md
+- [[Project Planning Map_5]] - document - .github/agents/i-mm.agent.md
+- [[Role_189]] - document - .github/agents/i-mm.agent.md
+- [[Rules_39]] - document - .github/agents/i-mm.agent.md
+- [[Skill Mindmap Architect (MM)_5]] - document - .github/agents/i-mm.agent.md
+- [[Use Case Patterns_5]] - document - .github/agents/i-mm.agent.md
+- [[Validation Checklist_10]] - document - .github/agents/i-mm.agent.md
+- [[When to Use Mindmaps vs Other Formats_5]] - document - .github/agents/i-mm.agent.md
+- [[XMind Generation via MCP_5]] - document - .github/agents/i-mm.agent.md
+- [[i-mm.agent]] - document - .github/agents/i-mm.agent.md
 
 ## Live Query (requires Dataview plugin)
 

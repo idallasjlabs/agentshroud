@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-architecture-review]] - document - .agents/agents/i-architecture-review.md
-- [[Skill architecture-review_1]] - document - .agents/agents/i-architecture-review.md
+- [[Skill architecture-review]] - document - .agents/agents/i-architecture-review.md
 
 ## Live Query (requires Dataview plugin)
 

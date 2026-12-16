@@ -12,6 +12,6 @@ tags:
 # Active Projects
 
 ## Connections
-- [[context_3]] - `contains` [EXTRACTED]
+- [[context_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/contextmd

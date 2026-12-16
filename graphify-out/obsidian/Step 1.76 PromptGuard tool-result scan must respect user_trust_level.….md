@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "asyncio"
+community: "TestKeyLeakDetection"
 location: "L652"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestKeyLeakDetection
 ---
 
 # Step 1.76 PromptGuard tool-result scan must respect user_trust_level.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPromptGuardToolResultTrustGate]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/TestKeyLeakDetection

@@ -12,10 +12,10 @@ tags:
 
 ## Connections
 - [[Incident Response (SKILL)]] - `semantically_similar_to` [INFERRED]
-- [[Purpose_69]] - `contains` [EXTRACTED]
+- [[Purpose_128]] - `contains` [EXTRACTED]
 - [[Quality Assurance (SKILL)]] - `semantically_similar_to` [INFERRED]
-- [[Related Skills_20]] - `contains` [EXTRACTED]
-- [[Usage_23]] - `contains` [EXTRACTED]
+- [[Related Skills_104]] - `contains` [EXTRACTED]
+- [[Usage_121]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL

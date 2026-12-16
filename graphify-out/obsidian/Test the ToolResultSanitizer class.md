@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "PIIConfig"
+community: "ApprovalRequest"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ApprovalRequest
 ---
 
 # Test the ToolResultSanitizer class
 
 ## Connections
-- [[TestToolResultSanitizer]] - `rationale_for` [EXTRACTED]
+- [[TestToolResultSanitizer_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

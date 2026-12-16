@@ -1,25 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIConfig"
+community: "test_slack_socket_client.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/test_slack_socket_clientpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_email_content_scanning()]] - `references` [EXTRACTED]
-- [[dot-test_empty_content_handling()]] - `references` [EXTRACTED]
-- [[dot-test_icloud_contact_scanning()]] - `references` [EXTRACTED]
-- [[dot-test_process_tool_result_no_sanitizer()]] - `references` [EXTRACTED]
-- [[dot-test_process_tool_result_sanitizer_error()]] - `references` [EXTRACTED]
-- [[dot-test_process_tool_result_success()]] - `references` [EXTRACTED]
-- [[dot-test_sanitize_dict_with_pii()]] - `references` [EXTRACTED]
-- [[dot-test_sanitize_disabled()]] - `references` [EXTRACTED]
-- [[dot-test_sanitize_string_with_pii()]] - `references` [EXTRACTED]
-- [[dot-test_tool_specific_configuration()]] - `references` [EXTRACTED]
+- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `references` [EXTRACTED]
+- [[dot-test_get_wss_url_raises_on_api_error()]] - `references` [EXTRACTED]
+- [[dot-test_get_wss_url_returns_url_on_success()]] - `references` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `references` [EXTRACTED]
+- [[dot-test_run_resets_backoff_after_successful_connect()]] - `references` [EXTRACTED]
+- [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/test_slack_socket_clientpy

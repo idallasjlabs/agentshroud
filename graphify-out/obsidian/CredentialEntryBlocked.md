@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-can_enter_credentials()]] - `calls` [EXTRACTED]
-- [[Exception_8]] - `inherits` [EXTRACTED]
+- [[Exception_16]] - `inherits` [EXTRACTED]
 - [[TestCredentialProtection]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 

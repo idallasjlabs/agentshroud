@@ -17,6 +17,6 @@ tags:
 - [[TestSocialEngineeringDetection]] - `contains` [EXTRACTED]
 - [[TestURLReputation]] - `contains` [EXTRACTED]
 - [[Tests for browser_security module. TDD Written before implementation.]] - `rationale_for` [EXTRACTED]
-- [[guard()_1]] - `contains` [EXTRACTED]
+- [[guard()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

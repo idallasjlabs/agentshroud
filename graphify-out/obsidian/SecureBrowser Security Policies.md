@@ -17,10 +17,10 @@ tags:
 - [[Compliance_1]] - `contains` [EXTRACTED]
 - [[Core Security Principles_9]] - `contains` [EXTRACTED]
 - [[Future Enhancements_1]] - `contains` [EXTRACTED]
-- [[Incident Response_1]] - `contains` [EXTRACTED]
+- [[Incident Response]] - `contains` [EXTRACTED]
 - [[Risk Classification Matrix]] - `contains` [EXTRACTED]
 - [[Security Testing_1]] - `contains` [EXTRACTED]
-- [[Threat Model_17]] - `contains` [EXTRACTED]
+- [[Threat Model_2]] - `contains` [EXTRACTED]
 - [[security-policies]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_patch_http_connection"
-location: "L68"
+community: ".test_owner_activity_is_tracked_with_flag"
+location: "L5638"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_http_connection
+  - community/test_owner_activity_is_tracked_with_flag
 ---
 
 # __init__()
 
 ## Connections
-- [[_patch_http_connection()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_activity_is_tracked_with_flag()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_http_connection
+#graphify/code #graphify/EXTRACTED #community/test_owner_activity_is_tracked_with_flag

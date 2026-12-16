@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1735
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Roadmap (v0.9.5 → v0.9.8 → v1.0.0 → Post-v1.0.0)]] - concept - docs/agentshroud-knowledge.md
+- [[FastAPI_3]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Key FastAPI Features Used]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Purpose_93]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Related Notes_66]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Where Used_4]] - document - docs/vault/05 - Dependencies/fastapi.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1735
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[FastAPI_3]] - degree 5, connects to 1 community

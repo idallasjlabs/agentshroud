@@ -12,8 +12,8 @@ tags:
 # Data Integrity After Crash
 
 ## Connections
-- [[Approval Queue]] - `contains` [EXTRACTED]
-- [[Ledger Database]] - `contains` [EXTRACTED]
-- [[Shutdown & Recovery]] - `contains` [EXTRACTED]
+- [[Approval Queue_1]] - `contains` [EXTRACTED]
+- [[Ledger Database_1]] - `contains` [EXTRACTED]
+- [[Shutdown & Recovery_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery

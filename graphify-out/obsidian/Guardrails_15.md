@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-odev.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 844"
-location: "L365"
+community: "Community 280"
+location: "L393"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_844
+  - community/Community_280
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_2]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_844
+#graphify/document #graphify/EXTRACTED #community/Community_280

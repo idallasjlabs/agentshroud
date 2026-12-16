@@ -12,14 +12,14 @@ tags:
 # .test_owner_approve_ambiguous_multiple_pending_shows_usage()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Owner approve without target, with 2+ pending collaborator requests, is…]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_3]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_4]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_5]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_6]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/fake_owner_notice

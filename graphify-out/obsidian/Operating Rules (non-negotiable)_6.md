@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 2032"
-location: "L26"
+community: "Community 284"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2032
+  - community/Community_284
 ---
 
 # Operating Rules (Non-Negotiable)
@@ -20,4 +20,4 @@ tags:
 - [[Rule 5 Safe Tagging_6]] - `contains` [EXTRACTED]
 - [[Rule 6 Never Delete Automatically_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2032
+#graphify/document #graphify/EXTRACTED #community/Community_284

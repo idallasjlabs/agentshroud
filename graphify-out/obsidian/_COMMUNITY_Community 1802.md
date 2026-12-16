@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1802
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[test_agent_cve_registry.py (integrity guard suite)]] - code - gateway/tests/test_agent_cve_registry.py
+- [[Owned testing types_1]] - document - .agents/skills/i-data-ai-ot/SKILL.md
+- [[Skill Data, AILLM and OTBESS testing (any stage)]] - document - .agents/skills/i-data-ai-ot/SKILL.md
+- [[Steps_1]] - document - .agents/skills/i-data-ai-ot/SKILL.md
+- [[i-data-ai-otSKILL]] - document - .agents/skills/i-data-ai-ot/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

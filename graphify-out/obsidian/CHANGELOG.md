@@ -12,7 +12,7 @@ tags:
 # CHANGELOG.md
 
 ## Connections
-- [[AgentShroud™ README]] - `references` [EXTRACTED]
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Changelog__AgentShroud

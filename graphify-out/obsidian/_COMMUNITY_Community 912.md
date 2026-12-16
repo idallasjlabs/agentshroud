@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 912
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. GitHub MCP_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[2. Atlassian MCP (Jira + Confluence)_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[3. AWS API MCP_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[Authentication Issues_8]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[Available MCP Servers_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[Common Errors_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[MCP Troubleshooting_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[Role_272]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[SKILL_171]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Added_5]] - document - CHANGELOG.md
+- [[Added_9]] - document - CHANGELOG.md
+- [[Changed_6]] - document - CHANGELOG.md
+- [[Fixed]] - document - CHANGELOG.md
+- [[Security_1]] - document - CHANGELOG.md
+- [[Security_2]] - document - CHANGELOG.md
+- [[Security_3]] - document - CHANGELOG.md
+- [[Security_5]] - document - CHANGELOG.md
+- [[Summary_6]] - document - CHANGELOG.md
+- [[Summary_12]] - document - CHANGELOG.md
+- [[Summary_16]] - document - CHANGELOG.md
+- [[0.1.0 - 2026-02-16]] - document - CHANGELOG.md
+- [[0.7.0 - 2026-02-25]] - document - CHANGELOG.md
+- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 532]]
+- 3 edges to [[_COMMUNITY_Community 986]]
+- 3 edges to [[_COMMUNITY_Community 838]]
+- 2 edges to [[_COMMUNITY_Community 839]]
+- 2 edges to [[_COMMUNITY_Community 1137]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
+- 1 edge to [[_COMMUNITY_Community 1543]]
+- 1 edge to [[_COMMUNITY_Community 1457]]
 
 ## Top bridge nodes
-- [[Skill MCP Tools Usage (MCP-TOOLS)_7]] - degree 5, connects to 1 community
+- [[Security_2]] - degree 9, connects to 6 communities
+- [[0.7.0 - 2026-02-25]] - degree 9, connects to 4 communities
+- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - degree 9, connects to 4 communities
+- [[0.1.0 - 2026-02-16]] - degree 7, connects to 3 communities

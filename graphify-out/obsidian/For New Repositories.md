@@ -1,0 +1,17 @@
+---
+source_file: ".llm_settings/docs/SECURITY_GUIDE.md"
+type: "document"
+community: "Security Guide - Fluence GSDE&G Team"
+location: "L18"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Security_Guide_-_Fluence_GSDEG_Team
+---
+
+# For New Repositories
+
+## Connections
+- [[Quick Start_9]] - `contains` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Security_Guide_-_Fluence_GSDEG_Team

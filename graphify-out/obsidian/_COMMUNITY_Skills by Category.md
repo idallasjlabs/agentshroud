@@ -28,14 +28,14 @@ members: 29
 - [[Production Safety]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[Production Testing Guidelines]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[Quick Reference When to Use Each Skill]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Reference_1]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Reference]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[Related Documentation]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[SecureClaw (Project-Specific)]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[Skill Directory Structure]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[Skill Invocation Examples]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[Skills by Category]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[System Utilities]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Workflow_1]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[Workflow_10]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 - [[hermesskillsi-referenceSKILLS_GUIDE]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 558"
+community: "Community 405"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_558
+  - community/Community_405
 ---
 
 # i-mm.agent.md
 
 ## Connections
-- [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_558
+#graphify/document #graphify/EXTRACTED #community/Community_405

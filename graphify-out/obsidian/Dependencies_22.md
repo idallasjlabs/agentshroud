@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ui.agent.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
-community: "Community 599"
-location: "L396"
+community: "Community 365"
+location: "L339"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_599
+  - community/Community_365
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UI Expert (UI)_3]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_599
+#graphify/document #graphify/EXTRACTED #community/Community_365

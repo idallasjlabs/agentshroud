@@ -12,6 +12,6 @@ tags:
 # MCP Proxy Configuration
 
 ## Connections
-- [[MCP Server Integration_1]] - `contains` [EXTRACTED]
+- [[MCP Server Integration_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Integration_Guide

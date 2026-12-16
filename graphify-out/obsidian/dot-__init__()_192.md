@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/network_validator.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "NetworkValidator"
-location: "L52"
+community: "test_edge_fuzz.py"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/test_edge_fuzzpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[NetworkValidator]] - `method` [EXTRACTED]
+- [[LabSearch]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy

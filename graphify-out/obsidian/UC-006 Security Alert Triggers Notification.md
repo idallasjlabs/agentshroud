@@ -12,6 +12,6 @@ tags:
 # UC-006: Security Alert Triggers Notification
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

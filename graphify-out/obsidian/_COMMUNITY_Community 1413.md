@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Community 1413
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_2]] - document - .agents/agents/i-sec.md
-- [[Core Principle]] - document - .agents/agents/i-sec.md
-- [[Layer 1 Application Security]] - document - .agents/agents/i-sec.md
-- [[Layer 2 Container Security]] - document - .agents/agents/i-sec.md
-- [[Layer 3 Network Security]] - document - .agents/agents/i-sec.md
-- [[Layer 4 Data Flow Security]] - document - .agents/agents/i-sec.md
-- [[Output Format_7]] - document - .agents/agents/i-sec.md
-- [[Review Layers]] - document - .agents/agents/i-sec.md
-- [[Role_28]] - document - .agents/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model]] - document - .agents/agents/i-sec.md
-- [[Skill Security Review (SEC)]] - document - .agents/agents/i-sec.md
-- [[Verification Commands]] - document - .agents/agents/i-sec.md
-- [[i-sec]] - document - .agents/agents/i-sec.md
+- [[.test_bot_and_title_length_capped()]] - code - gateway/tests/test_report_store.py
+- [[.test_content_size_cap()]] - code - gateway/tests/test_report_store.py
+- [[.test_corrupt_metadata_skipped_in_list()]] - code - gateway/tests/test_report_store.py
+- [[.test_get_rejects_path_traversal()]] - code - gateway/tests/test_report_store.py
+- [[.test_pii_redacted_on_save()]] - code - gateway/tests/test_report_store.py
+- [[.test_report_id_is_path_safe()]] - code - gateway/tests/test_report_store.py
+- [[TestSecurity]] - code - gateway/tests/test_report_store.py
+- [[_redact()]] - code - gateway/tests/test_report_store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +23,12 @@ members: 13
 TABLE source_file, type FROM #community/Community_1413
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 1162]]
+- 1 edge to [[_COMMUNITY_Community 1491]]
+
+## Top bridge nodes
+- [[TestSecurity]] - degree 8, connects to 2 communities
+- [[.test_pii_redacted_on_save()]] - degree 3, connects to 1 community
+- [[.test_content_size_cap()]] - degree 2, connects to 1 community

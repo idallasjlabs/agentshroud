@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_run"
+community: "test_hermes_model_resolver.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/test_hermes_model_resolverpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
-- [[dot-test_pulse_off_passes()]] - `references` [EXTRACTED]
+- [[test_provider_for_model()]] - `references` [EXTRACTED]
+- [[test_strip_provider_prefix()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy

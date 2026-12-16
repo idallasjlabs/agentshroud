@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: ".cursor/agents/icloud.md"
 type: "document"
 community: "iCloud Services"
 location: "L8"
@@ -12,14 +12,14 @@ tags:
 # iCloud Services
 
 ## Connections
-- [[dot-agentsagentsicloud]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsicloud]] - `contains` [EXTRACTED]
 - [[Calendar Operations_2]] - `contains` [EXTRACTED]
-- [[Configuration_15]] - `contains` [EXTRACTED]
+- [[Configuration_13]] - `contains` [EXTRACTED]
 - [[Contact Operations_2]] - `contains` [EXTRACTED]
 - [[Mail Operations_2]] - `contains` [EXTRACTED]
 - [[Notes Operations_2]] - `contains` [EXTRACTED]
-- [[Security_24]] - `contains` [EXTRACTED]
-- [[Setup_5]] - `contains` [EXTRACTED]
-- [[Troubleshooting_48]] - `contains` [EXTRACTED]
+- [[Security_15]] - `contains` [EXTRACTED]
+- [[Setup_4]] - `contains` [EXTRACTED]
+- [[Troubleshooting_44]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services

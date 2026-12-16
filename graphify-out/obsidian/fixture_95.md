@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_pipeline.py"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/A2APolicyConfig
 ---
 
 # fixture
 
 ## Connections
-- [[edge()]] - `references` [EXTRACTED]
+- [[test_double_peer()]] - `references` [EXTRACTED]
+- [[trust_manager()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

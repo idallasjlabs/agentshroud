@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "service.py"
+community: "test_edge_network_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/test_edge_network_isolationpy
 ---
 
 # fixture
 
 ## Connections
-- [[signer()]] - `references` [EXTRACTED]
+- [[_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy

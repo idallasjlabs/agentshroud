@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "ContextGuard"
+community: "prompt_protection.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/prompt_protectionpy
 ---
 
 # RedactionResult
@@ -16,4 +16,4 @@ tags:
 - [[Result of scanning and redacting content.]] - `rationale_for` [EXTRACTED]
 - [[prompt_protection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/prompt_protectionpy

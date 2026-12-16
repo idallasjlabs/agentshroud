@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/approvals.py"
+source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "EdgeStore"
-location: "L129"
+community: "ControlCenter"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/ControlCenter
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeApprovals]] - `method` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
-- [[Notifier]] - `references` [EXTRACTED]
+- [[ControlCenter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

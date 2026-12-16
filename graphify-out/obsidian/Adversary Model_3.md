@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: ".agents/skills/sec-offense/SKILL.md"
 type: "document"
-community: "Community 1075"
-location: "L15"
+community: "Community 686"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1075
+  - community/Community_686
 ---
 
 # Adversary Model
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Red Team Adversarial Tester_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1075
+#graphify/document #graphify/EXTRACTED #community/Community_686

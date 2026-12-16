@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-crREADME]] - `contains` [EXTRACTED]
-- [[Purpose_103]] - `contains` [EXTRACTED]
-- [[Related Skills_33]] - `contains` [EXTRACTED]
-- [[Usage_44]] - `contains` [EXTRACTED]
+- [[Purpose_56]] - `contains` [EXTRACTED]
+- [[Related Skills_18]] - `contains` [EXTRACTED]
+- [[Usage_24]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Code_Review_CR

@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-pm/SKILL.md"
+source_file: ".agents/agents/i-pm.md"
 type: "document"
 community: "Skill: Project Management (PM)"
-location: "L13"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED

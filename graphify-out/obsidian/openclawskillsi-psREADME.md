@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-ps/README.md
 
 ## Connections
-- [[Production Safety Checklist (PROD-SAFETY)_2]] - `contains` [EXTRACTED]
+- [[Production Safety Checklist (PROD-SAFETY)_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Production_Safety_Checklist_PROD-SAFETY

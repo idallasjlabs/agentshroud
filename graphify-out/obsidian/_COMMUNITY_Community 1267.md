@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1267
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Authentication required]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Permission denied]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Skill validation failed]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[clawhub command not found]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🆘 Troubleshooting_1]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[CONFIG_3]] - code - skills/custom/icloud/scripts/calendar.js
+- [[args_3]] - code - skills/custom/icloud/scripts/calendar.js
+- [[createEvent()_3]] - code - skills/custom/icloud/scripts/calendar.js
+- [[customicloudscriptscalendar.js]] - code - skills/custom/icloud/scripts/calendar.js
+- [[getCredentials()_3]] - code - skills/custom/icloud/scripts/calendar.js
+- [[https_5]] - code - skills/custom/icloud/scripts/calendar.js
+- [[listEvents()_3]] - code - skills/custom/icloud/scripts/calendar.js
+- [[makeRequest()_3]] - code - skills/custom/icloud/scripts/calendar.js
+- [[parseCalendarData()_3]] - code - skills/custom/icloud/scripts/calendar.js
+- [[{ execSync }_3]] - code - skills/custom/icloud/scripts/calendar.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1267
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 722]]
-
-## Top bridge nodes
-- [[🆘 Troubleshooting_1]] - degree 5, connects to 1 community

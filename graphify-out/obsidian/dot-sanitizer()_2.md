@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_result_pii.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "PIIConfig"
-location: "L88"
+community: "TestFileSandbox"
+location: "L955"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/TestFileSandbox
 ---
 
 # .sanitizer()
 
 ## Connections
-- [[TestToolResultSanitizer]] - `method` [EXTRACTED]
-- [[Tool result sanitizer instance for tests]] - `rationale_for` [EXTRACTED]
-- [[ToolResultSanitizer]] - `calls` [EXTRACTED]
-- [[fixture_82]] - `references` [EXTRACTED]
+- [[LogSanitizer]] - `calls` [EXTRACTED]
+- [[TestLoggingSecurity]] - `method` [EXTRACTED]
+- [[fixture_80]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/TestFileSandbox

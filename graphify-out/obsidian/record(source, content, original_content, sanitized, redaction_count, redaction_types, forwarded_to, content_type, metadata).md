@@ -12,6 +12,6 @@ tags:
 # record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)
 
 ## Connections
-- [[Function Details_5]] - `contains` [EXTRACTED]
+- [[Function Details_24]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ledgerpy

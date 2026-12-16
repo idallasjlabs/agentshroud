@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "PIIConfig"
+community: "ApprovalRequest"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ApprovalRequest
 ---
 
 # Detect PII in content and apply the enforcement action Args: content: Text to…
 
 ## Connections
-- [[dot-sanitize()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-sanitize()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest

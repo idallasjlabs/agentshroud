@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: ".github/agents/i-qa.agent.md"
 type: "document"
-community: "Community 993"
-location: "L39"
+community: "Community 626"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_993
+  - community/Community_626
 ---
 
 # Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT
@@ -23,4 +23,4 @@ tags:
 - [[H. Service Control for Production Testing_5]] - `contains` [EXTRACTED]
 - [[Skill Quality Assurance (QA)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_993
+#graphify/document #graphify/EXTRACTED #community/Community_626

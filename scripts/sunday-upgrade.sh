@@ -18,6 +18,23 @@
 # 2026-08-30). After the tmux session ends, the watcher stages the report
 # into the hermes-config volume for the "Sunday Upgrade Report" no-agent
 # cron (Sun 08:30 ET) to deliver via Telegram.
+#
+# Exit codes (also recorded as exit_code in launcher-<account>-<date>.json):
+#   0    done: the session reported ALL GREEN, PARTIAL or ROLLED BACK
+#        (sentinel written), or there was nothing to do (stage noop)
+#   1    the session died during boot
+#   2    unknown argument
+#   3    fetching main from origin failed after 5 attempts
+#   4    checkout not on main with uncommitted changes, or main diverged
+#   5    deferred: host memory pressure critical
+#   6    timed out (170 min budget or the 07:20 cutoff)
+#   7    stack degraded: restart and rollback both failed, human required
+#   8    the session ended ABORTED, without a status, or with an unknown one
+#   9    the session reported BLOCKED (<gate>); nothing applied
+#   10   a Claude Code dialog was waiting for input at boot; session killed
+#   126  colima start failed;  127  a required binary is missing
+# Only 0 writes the day's sentinel; every other exit leaves the next fire to
+# retry.
 
 set -euo pipefail
 
@@ -109,7 +126,14 @@ fi
 PROMPT_FILE="$REPO/prompts/sunday-upgrade.md"
 TODAY="$(date +%F)"
 LOG="$REPO/reports/upgrade-run-${TODAY}.log"
-REPORT_MD="$REPO/reports/upgrade-${TODAY}.md"
+# The launcher keeps its own log, appended, whoever started it. launchd's
+# StandardOutPath only exists under launchd: on 2026-12-01 prod's run was
+# started in tmux, the tmux server restarted at 05:33, and every launcher line
+# of that run was lost. tee keeps the caller's stdout working as before.
+LAUNCHER_LOG="${SUNDAY_LAUNCHER_LOG:-$REPO/reports/sunday/${TODAY}/launcher-$(whoami).log}"
+mkdir -p "$(dirname "$LAUNCHER_LOG")" 2>/dev/null || true
+exec > >(tee -a "$LAUNCHER_LOG") 2>&1
+echo "[sunday-upgrade] $(date '+%F %H:%M:%S') launcher pid $$ started (log: $LAUNCHER_LOG)"
 # Prompt's own budget is 90 min. The hard stop must end the watcher (20s boot
 # + this + report staging) BEFORE the next 3-hourly retry fires: at 180 the
 # 08:00 run was killed at 11:00:40, so the 11:00 fire saw it still alive and
@@ -209,6 +233,8 @@ cd "$REPO"
 mkdir -p reports
 # sunday_deadline_epoch / sunday_stop_apply / sunday_restore_stack.
 . "$REPO/scripts/lib/sunday-scan.sh"
+# upgrade-<date>-dev.md / -prod.md: one shared name let prod overwrite dev's report.
+REPORT_MD="$(sunday_report_path "$REPO" "$TODAY" "$(whoami)")"
 
 # Owner notice that does not depend on Hermes: every exit from here on — the
 # preflight FATALs, a timeout, a DEGRADED stack — sends one line straight to
@@ -223,16 +249,27 @@ HANDOFF_DIR="${SUNDAY_HANDOFF_DIR:-/Users/Shared/agentshroud-sunday}"
 LAUNCHER_STAGE=start
 LAUNCHER_NOTE=""
 _notify_on_exit() {
-  local rc=$? note
-  sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" "${LAUNCHER_STAGE:-unknown}" "$rc" "${LAUNCHER_NOTE:-}"
+  local rc=$? note msg open
+  sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" "${LAUNCHER_STAGE:-unknown}" "$rc" "${LAUNCHER_NOTE:-}" 1
   [ "${NOTIFY_ON_EXIT:-0}" = 1 ] || return 0
+  msg="$(sunday_run_summary "$rc" "${STACK_STATE:-}" "${REPORT_STAGED:-0}" "${CUT_OFF:-0}" "${FINISH_STATUS:-}")"
+  # CRITICALs deployed only because the replaced image already had them (the
+  # post-build gate blocks just new ones, owner decision 2026-12-15).
+  open="$(sunday_open_criticals_line "$REPO/reports/sunday/${TODAY}/scan.json")"
+  [ -z "$open" ] || msg="${msg}"$'\n'"${open}"
   note="$(sunday_notify_direct \
     "${SUNDAY_NOTIFY_TOKEN_FILE:-$REPO/docker/secrets/telegram_bot_token_production.txt}" \
     "${SUNDAY_NOTIFY_CHAT_ID:-8096968754}" \
-    "$(sunday_run_summary "$rc" "${STACK_STATE:-}" "${REPORT_STAGED:-0}" "${CUT_OFF:-0}" "${FINISH_STATUS:-}")")" || true
+    "$msg")" || true
   echo "[sunday-upgrade] direct owner notice: ${note}"
 }
 trap _notify_on_exit EXIT
+# A launcher that died without reaching its trap left a non-final record;
+# say so before this run overwrites it (2026-12-01: "start" all day).
+_prev_launcher="${HANDOFF_DIR}/launcher-$(whoami)-${TODAY}.json"
+if [ -f "$_prev_launcher" ] && [ "$(sunday_launcher_state "$_prev_launcher")" = stale ]; then
+  echo "[sunday-upgrade] WARN: an earlier launcher today died without finishing (stale record: $(tr -d '\n' < "$_prev_launcher"))" >&2
+fi
 sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" start 0 "launched: ${RUN_REASON}"
 
 # ── Catch-up days (2026-11-01) ───────────────────────────────────────────────
@@ -280,10 +317,12 @@ esac
 # fetch below picks up dev's merge. Armed only by SUNDAY_WAIT_FOR_DEV_UNTIL
 # (prod's plist; dev never sets it) and never on --force. On timeout the
 # session still launches: its own gate reports BLOCKED and writes the report.
+# It waits only while dev's run for today is live (2026-12-12: a catch-up day
+# with no dev run lost 40 minutes here, then the promotion to the cutoff).
 if [ -n "${SUNDAY_WAIT_FOR_DEV_UNTIL:-}" ] && [ "$FORCE" -eq 0 ]; then
-  _dev_signal="${SUNDAY_HANDOFF_DIR:-/Users/Shared/agentshroud-sunday}/dev-merge-commit-${TODAY}.txt"
-  echo "[sunday-upgrade] $(date '+%H:%M:%S') waiting for dev's merge signal ${_dev_signal} until ${SUNDAY_WAIT_FOR_DEV_UNTIL}"
-  _dev_wait="$(sunday_wait_for_file "$_dev_signal" "$(sunday_deadline_epoch "$SUNDAY_WAIT_FOR_DEV_UNTIL")")"
+  _dev_signal="${HANDOFF_DIR}/dev-merge-commit-${TODAY}.txt"
+  echo "[sunday-upgrade] $(date '+%H:%M:%S') waiting for dev's merge signal ${_dev_signal} until ${SUNDAY_WAIT_FOR_DEV_UNTIL} (only while dev's run today is live)"
+  _dev_wait="$(sunday_wait_for_dev_signal "$HANDOFF_DIR" "$TODAY" "$(sunday_deadline_epoch "$SUNDAY_WAIT_FOR_DEV_UNTIL")")"
   echo "[sunday-upgrade] $(date '+%H:%M:%S') dev merge signal: ${_dev_wait}"
 fi
 
@@ -506,14 +545,35 @@ fi
 # posture this change exists to avoid shipping to other people.
 EXTRA="--permission-mode ${SUNDAY_UPGRADE_PERMISSION_MODE:-dontAsk}"
 # The handoff dir (dev-result JSON, apply lock) sits outside the repo. With the
-# user-level blockReadsOutsideWorkingDirectories, the committed
+# user-level blockReadsOutsideWorkingDirectories (prod), the committed
 # additionalDirectories entry did not make it readable — a dontAsk probe on
 # 2026-10-28 was denied `ls` on it until `--add-dir` was passed; the 2026-10-25
 # run died on exactly that read. --add-dir is variadic like --allowedTools; the
 # `--` before the mission terminates it.
+# Since Claude Code 2.1.326, --add-dir opens a folder-trust dialog unless the
+# account has trusted the dir by starting Claude Code in it once (dev did on
+# 2026-11-30, after all five 2026-11-29 fires sat on the dialog for 170
+# minutes). It stays: a 2026-11-30 probe without it ran only on dev, not under
+# prod's settings. If any dialog comes back, the boot check below
+# (_check_dialog) ends the run in seconds with exit 10, not 170 minutes.
 EXTRA="$EXTRA --add-dir ${SUNDAY_HANDOFF_DIR:-/Users/Shared/agentshroud-sunday}"
 if [ "${SUNDAY_UPGRADE_AUTON:-0}" = "1" ]; then
   EXTRA="$EXTRA --allowedTools Bash,Read,Edit,Write,Glob,Grep"
+fi
+
+# A VM that lost its outbound network fails every build (2026-12-13 attempt 1).
+# Dev restarts its own VM; prod only reports it — that restart is the owner's.
+LAUNCHER_STAGE=vm-network
+_vm_restart=0
+[ "$(whoami)" = "agentshroud-bot" ] && _vm_restart=1
+echo "[sunday-upgrade] $(date '+%H:%M:%S') VM outbound network: $(sunday_ensure_vm_network "$_vm_restart")"
+
+# Dev: every mechanical bump is committed on chore/upgrade-<today> BEFORE the
+# session starts, so none of it depends on the session's time budget
+# (owner escalation 2026-12-15). The table is reports/sunday/<today>/inventory.md.
+if [ "$(whoami)" = "agentshroud-bot" ]; then
+  LAUNCHER_STAGE=prepare
+  echo "[sunday-upgrade] $(date '+%H:%M:%S') upgrade branch: $(sunday_prepare_dev_branch "$REPO" "$TODAY") (inventory: reports/sunday/${TODAY}/inventory.md)"
 fi
 
 LAUNCHER_STAGE=session
@@ -561,10 +621,29 @@ rm -f "$FINISHED_FILE"
 # start time): a forced run after 08:00 is not bound by the 08:00 window, and
 # the session cannot know that unless it is told (sunday_run_context).
 MISSION_FILE="$REPO/reports/sunday/${TODAY}/mission-${SESSION}.md"
-{ cat "$PROMPT_FILE"; sunday_run_context "$FORCE" "$RUN_REASON" "$(date +%H:%M)"; } > "$MISSION_FILE"
+{ cat "$PROMPT_FILE"; sunday_run_context "$FORCE" "$RUN_REASON" "$(date +%H:%M)"
+  printf -- '- Report file for this run: %s\n' "${REPORT_MD#"$REPO"/}"; } > "$MISSION_FILE"
 tmux new-session -d -s "$SESSION" -c "$REPO" \
   "claude --remote-control --name '$SESSION' $EXTRA -- \"\$(cat '$MISSION_FILE')\""
 tmux pipe-pane -t "$SESSION" -o "cat >> '$LOG'"
+
+# _check_dialog <when> — end the run now if the session's screen shows a
+# Claude Code modal (sunday_blocking_dialog). Nobody answers it unattended:
+# on 2026-11-29 the --add-dir trust dialog held all five dev fires for 170
+# minutes each. Exit 10 writes no sentinel, so the next fire retries; the
+# owner notice quotes the dialog so the cause is known without opening a log.
+_check_dialog() {
+  local when="$1" pane note
+  pane="$(tmux capture-pane -p -t "$SESSION" 2>/dev/null || true)"
+  note="$(printf '%s\n' "$pane" | sunday_blocking_dialog)" || return 0
+  echo "[sunday-upgrade] $(date '+%H:%M:%S') BLOCKED BY A DIALOG (${when}): '${note}' is waiting for input — killing the session." >&2
+  printf '%s\n' "$pane" | grep -v '^[[:space:]]*$' | sed 's/^/[sunday-upgrade]   | /' >&2
+  tmux kill-session -t "$SESSION" 2>/dev/null || true
+  LAUNCHER_STAGE=blocked-dialog
+  LAUNCHER_NOTE="dialog ${when}: ${note}"
+  FINISH_STATUS="'${note}'"
+  exit 10
+}
 
 # give it time to boot and register with claude.ai
 sleep 20
@@ -572,6 +651,7 @@ if ! tmux has-session -t "$SESSION" 2>/dev/null; then
   echo "[sunday-upgrade] ERROR: session died during boot — see $LOG" >&2
   exit 1
 fi
+_check_dialog "at boot"
 echo "[sunday-upgrade] mission submitted at launch — watch/steer from the phone (session: $SESSION)"
 
 # Wait for the session to finish, then stage the report for Hermes delivery.
@@ -586,6 +666,13 @@ DEADLINE_EPOCH="$(sunday_deadline_epoch "${SUNDAY_UPGRADE_DEADLINE:-07:20}")"
 CUT_OFF=0
 [ -n "$DEADLINE_EPOCH" ] && echo "[sunday-upgrade] wall-clock cutoff armed for ${SUNDAY_UPGRADE_DEADLINE:-07:20}"
 FINISH_STATUS=""
+# Grace for an apply that has already deployed when the budget or the cutoff is
+# reached (sunday_cutoff_action): stopping it then leaves the new stack live but
+# unverified and unpromoted, as on 2026-12-01. 25 min after 07:20 is 07:45,
+# still inside the 08:00 directive; an apply still building is stopped at once.
+APPLY_LOCK_DIR="${HANDOFF_DIR}/apply-running.lock.d"
+APPLY_GRACE_SEC=$(( ${SUNDAY_APPLY_GRACE_MIN:-25} * 60 ))
+GRACE_UNTIL=""
 while tmux has-session -t "$SESSION" 2>/dev/null; do
   sleep 60
   if [ -f "$FINISHED_FILE" ]; then
@@ -594,8 +681,15 @@ while tmux has-session -t "$SESSION" 2>/dev/null; do
     tmux kill-session -t "$SESSION" 2>/dev/null || true
     break
   fi
+  # Once more a minute in: a dialog can appear after the first screen draws.
+  [ "$elapsed" -eq 0 ] && _check_dialog "80 s after launch"
   elapsed=$((elapsed + 1))
   if [ "$elapsed" -ge "$WATCH_TIMEOUT_MIN" ]; then
+    [ -n "$GRACE_UNTIL" ] || GRACE_UNTIL=$(( $(date +%s) + APPLY_GRACE_SEC ))
+    if [ "$(sunday_cutoff_action "$APPLY_LOCK_DIR" "$(date +%s)" "$GRACE_UNTIL")" = wait ]; then
+      echo "[sunday-upgrade] $(date '+%H:%M:%S') ${WATCH_TIMEOUT_MIN}m budget reached, but the apply has deployed and is verifying — letting it finish (grace until $(date -r "$GRACE_UNTIL" '+%H:%M' 2>/dev/null || date -d "@$GRACE_UNTIL" '+%H:%M'))."
+      continue
+    fi
     # Actually STOP it. This previously logged a warning, broke out of the
     # wait loop and left the agent running: on 2026-09-20 an 11:00 run was
     # "timed out" at 14:00 and kept working until 21:09 — ten hours against a
@@ -607,6 +701,11 @@ while tmux has-session -t "$SESSION" 2>/dev/null; do
     break
   fi
   if [ -n "$DEADLINE_EPOCH" ] && [ "$(date +%s)" -ge "$DEADLINE_EPOCH" ]; then
+    [ -n "$GRACE_UNTIL" ] || GRACE_UNTIL=$(( $(date +%s) + APPLY_GRACE_SEC ))
+    if [ "$(sunday_cutoff_action "$APPLY_LOCK_DIR" "$(date +%s)" "$GRACE_UNTIL")" = wait ]; then
+      echo "[sunday-upgrade] $(date '+%H:%M:%S') cutoff ${SUNDAY_UPGRADE_DEADLINE:-07:20} reached, but the apply has deployed and is verifying — letting it finish (grace until $(date -r "$GRACE_UNTIL" '+%H:%M' 2>/dev/null || date -d "@$GRACE_UNTIL" '+%H:%M'))."
+      continue
+    fi
     echo "[sunday-upgrade] WARN: wall-clock cutoff ${SUNDAY_UPGRADE_DEADLINE:-07:20} reached — terminating the session now." >&2
     tmux kill-session -t "$SESSION" 2>/dev/null || true
     CUT_OFF=1
@@ -614,6 +713,14 @@ while tmux has-session -t "$SESSION" 2>/dev/null; do
     break
   fi
 done
+
+# Dev's merge signal for prod, published by this script rather than by the
+# agent, and only once the merge SHA the session recorded is on origin/main
+# (a signal is proof of state, not of a step); prod waits for it until 06:40.
+if [ "$(whoami)" = "agentshroud-bot" ]; then
+  timeout 60 git fetch -q origin main 2>/dev/null || true
+  echo "[sunday-upgrade] dev merge signal: $(sunday_publish_dev_merge_signal "$REPO" "$HANDOFF_DIR" "$TODAY" || true)"
+fi
 
 # Leave the stack working, however the session ended (finished, timed out or
 # cut off): stop any apply still running, then check every service with a real
@@ -659,16 +766,20 @@ if [ "${TIMED_OUT:-0}" = "1" ]; then
   echo "[sunday-upgrade] $(date '+%H:%M:%S') run TIMED OUT after ${WATCH_TIMEOUT_MIN}m — no sentinel written, the next scheduled fire will retry." >&2
   exit 6
 fi
-LAUNCHER_STAGE="done"
-# The session finished and said how. ABORTED (or no status word at all) is
-# the one outcome a later fire can still fix — a transient fetch, a flaky
-# build — so it stays retryable. ALL GREEN, PARTIAL, ROLLED BACK and BLOCKED
-# are reported results: re-running them the same day changes nothing.
-case "$FINISH_STATUS" in
-  ABORTED*|'')
-    LAUNCHER_NOTE="session ended with '${FINISH_STATUS:-no status}'"
-    echo "[sunday-upgrade] $(date '+%H:%M:%S') session ended with '${FINISH_STATUS:-no status}' — no sentinel written, the next scheduled fire will retry." >&2
-    exit 8 ;;
-esac
+# The session finished and said how (sunday_finish_outcome). ALL GREEN,
+# PARTIAL and ROLLED BACK are reported results: re-running them the same day
+# changes nothing, so they write the sentinel. BLOCKED is not final (exit 9):
+# on 2026-11-29 prod's "BLOCKED (dev handoff gate)" was recorded as done/exit 0
+# with the sentinel, a false success, although the gate opens as soon as dev's
+# handoff lands. ABORTED, no status, or an unknown word: exit 8. Neither writes
+# the sentinel, so a later fire retries.
+read -r LAUNCHER_STAGE _finish_rc _finish_sentinel <<EOF_OUTCOME
+$(sunday_finish_outcome "$FINISH_STATUS")
+EOF_OUTCOME
+if [ "$_finish_sentinel" != 1 ]; then
+  LAUNCHER_NOTE="session ended with '${FINISH_STATUS:-no status}'"
+  echo "[sunday-upgrade] $(date '+%H:%M:%S') session ended with '${FINISH_STATUS:-no status}' (${LAUNCHER_STAGE}) — no sentinel written, the next scheduled fire will retry." >&2
+  exit "$_finish_rc"
+fi
 touch "$DONE_MARKER"
 echo "[sunday-upgrade] $(date '+%H:%M:%S') run complete (sentinel: $DONE_MARKER)"

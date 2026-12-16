@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-pr.md
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

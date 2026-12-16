@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1881
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[append_trend_log.py]] - code - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[.test_five_openscap_all_passing()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_with_openscap_running_but_failures()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_baseline_no_openscap()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreContainerHardening]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1881
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1174]]
+
+## Top bridge nodes
+- [[TestScoreContainerHardening]] - degree 4, connects to 1 community

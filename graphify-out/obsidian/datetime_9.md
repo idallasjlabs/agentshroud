@@ -1,19 +1,17 @@
 ---
-source_file: "scripts/export-telegram-history.py"
+source_file: ""
 type: "code"
-community: "Community 777"
-location: "L50"
+community: "Community 23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_777
+  - community/Community_23
 ---
 
 # datetime
 
 ## Connections
-- [[_parse_since()_2]] - `references` [EXTRACTED]
-- [[export()]] - `references` [EXTRACTED]
-- [[export-telegram-history.py]] - `imports_from` [EXTRACTED]
+- [[.register_credential()]] - `references` [EXTRACTED]
+- [[key_rotation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_777
+#graphify/code #graphify/EXTRACTED #community/Community_23

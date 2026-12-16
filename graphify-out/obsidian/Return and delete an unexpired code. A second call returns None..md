@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "rationale"
-community: "Community 50"
+community: "Community 3"
 location: "L255"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_3
 ---
 
 # Return and delete an unexpired code. A second call returns None.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.take_code()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_50
+#graphify/rationale #graphify/EXTRACTED #community/Community_3

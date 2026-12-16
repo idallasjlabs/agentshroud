@@ -12,11 +12,11 @@ tags:
 # FindingSeverity
 
 ## Connections
-- [[Enum_34]] - `inherits` [EXTRACTED]
+- [[Enum_24]] - `inherits` [EXTRACTED]
 - [[TestDangerousXMLDetection]] - `uses` [INFERRED]
 - [[TestDangerousXMLIsBlockedNotFlagged]] - `uses` [INFERRED]
-- [[str_17]] - `inherits` [EXTRACTED]
+- [[str_12]] - `inherits` [EXTRACTED]
 - [[test_xml_dtd_control.py]] - `imports` [EXTRACTED]
-- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
+- [[web_content_scanner.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebContentScanner

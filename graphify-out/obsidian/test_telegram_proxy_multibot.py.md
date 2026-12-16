@@ -21,6 +21,6 @@ tags:
 - [[TestTelegramTokenRegistryRebuildOnMiss]] - `contains` [EXTRACTED]
 - [[Tests for multi-bot Telegram token registry in the gateway route handler. Phase…]] - `rationale_for` [EXTRACTED]
 - [[telegram_api_proxy()]] - `imports` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BotConfig

@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1213
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_53]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[README_58]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_71]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Usage_75]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[1. GitHub MCP_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[2. Atlassian MCP (Jira + Confluence)_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[3. AWS API MCP_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Authentication Issues_8]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Available MCP Servers_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Common Errors_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[MCP Troubleshooting_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Role_267]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[openclawskillsi-mcpmSKILL]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_1213
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 151]]
+
+## Top bridge nodes
+- [[Skill MCP Tools Usage (MCP-TOOLS)_7]] - degree 5, connects to 1 community

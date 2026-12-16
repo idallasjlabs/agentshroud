@@ -1,22 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: ".config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/config
 ---
 
 # fixture
 
 ## Connections
-- [[dot-dns_filter()]] - `references` [EXTRACTED]
-- [[default_config()_1]] - `references` [EXTRACTED]
-- [[dns_filter()]] - `references` [EXTRACTED]
-- [[monitor_config()]] - `references` [EXTRACTED]
-- [[monitor_filter()]] - `references` [EXTRACTED]
-- [[strict_config()]] - `references` [EXTRACTED]
-- [[strict_filter()]] - `references` [EXTRACTED]
+- [[dot-config()]] - `references` [EXTRACTED]
+- [[dot-manager()_1]] - `references` [EXTRACTED]
+- [[dot-temp_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/config

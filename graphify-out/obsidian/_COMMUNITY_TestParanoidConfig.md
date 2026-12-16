@@ -1,16 +1,17 @@
 ---
 type: community
-members: 45
+members: 51
 ---
 
 # TestParanoidConfig
 
-**Members:** 45 nodes
+**Members:** 51 nodes
 
 ## Members
 - [[dot-config()_2]] - code - gateway/tests/test_config_validation.py
 - [[dot-config()_3]] - code - gateway/tests/test_config_validation.py
 - [[dot-config()_4]] - code - gateway/tests/test_config_validation.py
+- [[dot-filter()]] - code - gateway/ingest_api/lifespan.py
 - [[dot-test_approval_queue_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_approval_queue_enabled()_1]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_container_hardening()]] - code - gateway/tests/test_config_validation.py
@@ -28,6 +29,7 @@ members: 45
 - [[dot-test_has_seccomp_profile()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_kill_switch_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_kill_switch_enabled()_1]] - code - gateway/tests/test_config_validation.py
+- [[dot-test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_long_retention()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_pii_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_pii_enabled()_1]] - code - gateway/tests/test_config_validation.py
@@ -39,17 +41,21 @@ members: 45
 - [[dot-test_tailscale_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_telemetry_disabled()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_trust_manager_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[Lifespan filter should suppress repeated malformed HTTP warning noise.]] - rationale - gateway/tests/test_config_validation.py
+- [[LogRecord]] - code
 - [[Parse a .env file into a dict (ignoring comments and blanks).]] - rationale - gateway/tests/test_config_validation.py
-- [[Path_41]] - code
+- [[Path_28]] - code
+- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
 - [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
 - [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
 - [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
+- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
 - [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
-- [[fixture_100]] - code
+- [[fixture_50]] - code
 - [[minimal.env should have reasonable defaults.]] - rationale - gateway/tests/test_config_validation.py
-- [[parametrize_17]] - code
+- [[parametrize_13]] - code
 - [[paranoid.env should enable ALL security features.]] - rationale - gateway/tests/test_config_validation.py
 - [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
 - [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
@@ -62,10 +68,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_TestConfigValidation]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_TestConfigValidation]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_load_config]]
 
 ## Top bridge nodes
-- [[test_config_validation.py]] - degree 9, connects to 4 communities
+- [[test_config_validation.py]] - degree 9, connects to 2 communities
+- [[_DropInvalidHTTPRequestFilter]] - degree 6, connects to 2 communities
+- [[dot-test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - degree 3, connects to 1 community

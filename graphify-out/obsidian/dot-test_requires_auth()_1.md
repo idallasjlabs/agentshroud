@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[POST mcpproxy without auth should return 401.]] - `rationale_for` [EXTRACTED]
-- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
-- [[asyncio_30]] - `references` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

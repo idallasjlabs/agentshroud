@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[dot-test_filters_activity_by_bot_id_in_source()]] - `calls` [EXTRACTED]
 - [[Action]] - `uses` [INFERRED]
-- [[JSONResponse]] - `references` [EXTRACTED]
+- [[JSONResponse_1]] - `references` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
 - [[Return full collaborator activity log. limit=0 returns all entries. Returns…]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 

@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-oracle/SKILL.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
 community: "Oracle — Feedback Analyst"
-location: "L6"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,12 +12,12 @@ tags:
 # Oracle — Feedback Analyst
 
 ## Connections
-- [[Input Requirements_3]] - `contains` [EXTRACTED]
-- [[Output Format_3]] - `contains` [EXTRACTED]
-- [[Persona_3]] - `contains` [EXTRACTED]
-- [[Quality Checklist_3]] - `contains` [EXTRACTED]
-- [[Role_6]] - `contains` [EXTRACTED]
-- [[System Prompt_3]] - `contains` [EXTRACTED]
-- [[hermesskillsi-oracleSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsoracle]] - `contains` [EXTRACTED]
+- [[Input Requirements_26]] - `contains` [EXTRACTED]
+- [[Output Format_34]] - `contains` [EXTRACTED]
+- [[Persona_26]] - `contains` [EXTRACTED]
+- [[Quality Checklist_26]] - `contains` [EXTRACTED]
+- [[Role_71]] - `contains` [EXTRACTED]
+- [[System Prompt_26]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

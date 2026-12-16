@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/approval_hardening.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "TestApprovalHardening"
-location: "L114"
+community: "EdgeStore"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[ApprovalHardening]] - `method` [EXTRACTED]
-- [[ApprovalHardeningConfig]] - `references` [EXTRACTED]
+- [[Clock_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -12,10 +12,10 @@ tags:
 # Mac App Discovery Skill
 
 ## Connections
-- [[Discovery Strategy_1]] - `contains` [EXTRACTED]
+- [[Discovery Strategy_7]] - `contains` [EXTRACTED]
 - [[Discovery Strategy]] - `contains` [EXTRACTED]
-- [[Error Handling_7]] - `contains` [EXTRACTED]
-- [[Error Handling_8]] - `contains` [EXTRACTED]
+- [[Error Handling]] - `contains` [EXTRACTED]
+- [[Error Handling_1]] - `contains` [EXTRACTED]
 - [[Future Extensions (for collaborative sharing)]] - `contains` [EXTRACTED]
 - [[Future Extensions (for collaborative sharing)_1]] - `contains` [EXTRACTED]
 - [[Performance Notes]] - `contains` [EXTRACTED]

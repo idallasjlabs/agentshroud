@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-kaizen]] - document - .cursor/agents/i-kaizen.md
-- [[Skill kaizen_3]] - document - .cursor/agents/i-kaizen.md
+- [[Skill kaizen_2]] - document - .cursor/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

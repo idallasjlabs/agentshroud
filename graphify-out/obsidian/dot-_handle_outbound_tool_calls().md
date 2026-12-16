@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "TelegramAPIProxy"
-location: "L3754"
+location: "L3793"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[dot-_collaborator_safe_notice()]] - `calls` [EXTRACTED]
 - [[dot-_extract_embedded_tool_call_json()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
 - [[dot-_parse_tool_call_json()]] - `calls` [EXTRACTED]
 - [[dot-_quarantine_outbound_block()]] - `calls` [EXTRACTED]
 - [[dot-_resolve_collaborator_mode()]] - `calls` [EXTRACTED]
 - [[dot-_trigger_web_fetch_approval()]] - `calls` [EXTRACTED]
 - [[dot-_trigger_web_search_log()]] - `calls` [EXTRACTED]
-- [[Any_54]] - `references` [EXTRACTED]
+- [[Any_20]] - `references` [EXTRACTED]
 - [[Intercept leaked raw tool-call JSON in outbound text. Shared by the JSON and…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 

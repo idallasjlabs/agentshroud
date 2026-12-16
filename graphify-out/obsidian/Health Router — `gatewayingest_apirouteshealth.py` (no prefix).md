@@ -12,6 +12,6 @@ tags:
 # Health Router — `gateway/ingest_api/routes/health.py` (no prefix)
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mainpy

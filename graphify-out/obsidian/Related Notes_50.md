@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/spacy.md"
+source_file: "docs/vault/05 - Dependencies/playwright.md"
 type: "document"
-community: "spaCy"
-location: "L45"
+community: "Playwright"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/Playwright
 ---
 
 # Related Notes
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[Playwright_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/Playwright

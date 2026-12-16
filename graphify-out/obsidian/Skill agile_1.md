@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-agile.md"
+source_file: ".agents/skills/i-agile/SKILL.md"
 type: "document"
-community: ".agents/agents/i-agile.md"
-location: "L8"
+community: ".agents/skills/i-agile/SKILL.md"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-agilemd
+  - community/agents/skills/i-agile/SKILLmd
 ---
 
 # Skill: agile
 
 ## Connections
-- [[dot-agentsagentsi-agile]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-agileSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-agilemd
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-agile/SKILLmd

@@ -12,10 +12,10 @@ tags:
 # PatternRule
 
 ## Connections
-- [[dot-__init__()_134]] - `references` [EXTRACTED]
+- [[dot-__init__()_194]] - `references` [EXTRACTED]
 - [[dot-test_custom_pattern()]] - `calls` [EXTRACTED]
-- [[TestPromptGuard]] - `uses` [INFERRED]
-- [[prompt_guard.py_2]] - `contains` [EXTRACTED]
+- [[TestPromptGuard_1]] - `uses` [INFERRED]
+- [[prompt_guard.py]] - `contains` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPromptGuard

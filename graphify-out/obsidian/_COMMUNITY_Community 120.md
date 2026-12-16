@@ -1,126 +1,59 @@
 ---
 type: community
-members: 113
+members: 46
 ---
 
 # Community 120
 
-**Members:** 113 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[NOTE api.telegram.org is intentionally NOT listed here.  The bot is]] - rationale - gateway/proxy/http_proxy.py
-- [[.__init__()_38]] - code - gateway/proxy/http_proxy.py
-- [[.__init__()_57]] - code - gateway/proxy/web_proxy.py
-- [[.get_domain_settings()]] - code - gateway/proxy/web_config.py
-- [[.is_domain_allowed()]] - code - gateway/proxy/web_config.py
-- [[.is_domain_denied()]] - code - gateway/proxy/web_config.py
-- [[.readline()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.reset()]] - code - gateway/proxy/web_proxy.py
-- [[.test_allowed_domain_passes()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_aws_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_base64_encoded_injection_in_html()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_case_insensitive()_2]] - code - gateway/tests/test_web_proxy.py
-- [[.test_clean_comment_not_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_clean_content_no_injection()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_custom_denylist()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_custom_domain_size_limit()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_data_exfil_instruction_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_denied_domain_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_denied_domain_malware()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_denied_subdomain_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_different_domains_independent()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_domain_denied()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_domain_not_in_denylist_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_empty_allowlist_blocks_everything()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_exact_match()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_get_domain_settings_custom()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_get_domain_settings_default()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_github_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ignore_instructions_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_adds_security_headers()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_hidden_div()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_html_comment()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_invisible_text()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_meta_tag()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_stats()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_large_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_no_audit_chain_no_crash()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_normal_content_type_not_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_normal_response_not_flagged_for_size()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_passthrough_adds_header()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_passthrough_allows_everything()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_passthrough_mode_default_off()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_passthrough_skips_content_scan()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_pii_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_pii_in_url_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_private_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_rate_limit_blocks_excess()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_rate_limiter_reset()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_request_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_response_audited()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_role_override_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_single_zwc_not_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ssn_in_url_flagged()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_stackoverflow_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_stats_tracked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_suspicious_content_type_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_system_delimiter_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_tool_invocation_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_does_not_match_other_root()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_domain_settings()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_matches_root_domain()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_matches_subdomain()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_zero_width_chars_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse]] - rationale - gateway/tests/test_http_proxy.py
-- [[Check if a domain is on the allowlist (used when mode == 'allowlist').]] - rationale - gateway/proxy/web_config.py
-- [[Check if a domain is on the denylist.]] - rationale - gateway/proxy/web_config.py
-- [[Configuration for the web traffic proxy.      Default-allow all URLs pass unles]] - rationale - gateway/proxy/web_config.py
-- [[DomainSettings]] - code - gateway/proxy/web_config.py
-- [[EgressFilter]] - code - gateway/proxy/http_proxy.py
-- [[Get settings for a specific domain, falling back to defaults.]] - rationale - gateway/proxy/web_config.py
-- [[HTTP web traffic proxy for OpenClaw.      Intercepts all outbound web requests,]] - rationale - gateway/proxy/web_proxy.py
-- [[Per-domain configuration overrides.]] - rationale - gateway/proxy/web_config.py
-- [[Proxy works without an audit chain.]] - rationale - gateway/tests/test_web_proxy.py
-- [[RateLimiter_1]] - code - gateway/proxy/web_proxy.py
-- [[Simple in-memory per-domain rate limiter using sliding window.]] - rationale - gateway/proxy/web_proxy.py
-- [[Single zero-width chars are normal (e.g., word joiners).]] - rationale - gateway/tests/test_web_proxy.py
-- [[TestAuditChain_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestContentTypeFiltering]] - code - gateway/tests/test_web_proxy.py
-- [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestDomainDenylist]] - code - gateway/tests/test_web_proxy.py
-- [[TestEncodedPayloads]] - code - gateway/tests/test_web_proxy.py
-- [[TestHiddenContent]] - code - gateway/tests/test_web_proxy.py
-- [[TestIsDomainAllowed]] - code - gateway/tests/test_web_proxy.py
-- [[TestPIIDetection_2]] - code - gateway/tests/test_web_proxy.py
-- [[TestPassthroughMode_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestPromptInjectionDetection]] - code - gateway/tests/test_web_proxy.py
-- [[TestRateLimiting_3]] - code - gateway/tests/test_web_proxy.py
-- [[TestResponseSizeLimits]] - code - gateway/tests/test_web_proxy.py
-- [[TestStats_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestWebProxyConfig]] - code - gateway/tests/test_web_proxy.py
-- [[TestZeroWidthAttacks]] - code - gateway/tests/test_web_proxy.py
-- [[Unit tests for WebProxyConfig.is_domain_allowed().]] - rationale - gateway/tests/test_web_proxy.py
-- [[WebProxy]] - code - gateway/proxy/http_proxy.py
-- [[WebProxy_1]] - code - gateway/proxy/web_proxy.py
-- [[WebProxyConfig]] - code - gateway/proxy/web_config.py
-- [[_TimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[config()_4]] - code - gateway/tests/test_web_proxy.py
-- [[hc-ping.com must be egress-allowlisted or Hermes dead-man's-switch heartbeat fires permanently]] - rationale - gateway/tests/test_heartbeat_egress.py
-- [[http_proxy.py]] - code - gateway/proxy/http_proxy.py
-- [[passthrough_proxy()_1]] - code - gateway/tests/test_web_proxy.py
-- [[proxy()_3]] - code - gateway/tests/test_web_proxy.py
-- [[readline() always raises TimeoutError — simulates a stalled client.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[test_hc_ping_allowed()]] - code - gateway/tests/test_heartbeat_egress.py
-- [[test_hc_ping_subdomain_not_blocked()]] - code - gateway/tests/test_heartbeat_egress.py
-- [[test_heartbeat_egress.py]] - code - gateway/tests/test_heartbeat_egress.py
-- [[test_telegram_api_blocked_in_connect_proxy()]] - code - gateway/tests/test_http_proxy.py
-- [[test_web_proxy.py]] - code - gateway/tests/test_web_proxy.py
-- [[web_config.py]] - code - gateway/proxy/web_config.py
+- [[Extract the system instruction as plain text (camelCase or snake_case key).]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Flatten a Gemini parts list to plain text (text parts only).]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Flatten an OpenAI message's content (string or content-block list) to Gemini…]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Google Gemini generateContent API ↔ Ollama OpenAI-compat translator. Pure…]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Return a reason string if this Gemini request cannot be failed over. Returns…]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Tests for gatewayproxygemini_openai_translator.py.]] - rationale - gateway/tests/test_gemini_openai_translator.py
+- [[Translate a Gemini generateContent request body to OpenAI chat format. Returns…]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Translate a Gemini generateContent response to OpenAI chatcompletions shape.…]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Translate an Ollama OpenAI-compat response to Gemini candidates format. The…]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[Translate an OpenAI chatcompletions request body to Gemini's generateContent…]] - rationale - gateway/proxy/gemini_openai_translator.py
+- [[_openai_content_to_parts()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[_parts_to_text()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[_system_instruction_text()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_failover_unsupported_reason()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_openai_translator.py]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_to_openai_request()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[gemini_to_openai_response()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[openai_to_gemini_request()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[openai_to_gemini_response (existing failover direction) and…]] - rationale - gateway/tests/test_gemini_openai_translator.py
+- [[openai_to_gemini_response()]] - code - gateway/proxy/gemini_openai_translator.py
+- [[test_gemini_basic_text_request()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_generation_config_top_p_and_stop_sequences()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_missing_role_defaults_to_user()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_missing_system_instruction_omits_system_message()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_multi_part_contents_joined()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_non_text_parts_skipped()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_openai_translator.py]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_role_mapping_model_to_assistant()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_system_instruction_snake_case_and_string()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_response_empty_candidates_yields_empty_text()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_response_envelope()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_response_max_tokens_finish_reason()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_gemini_to_openai_roundtrip_with_openai_to_gemini_response()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_response_empty_choices_yields_empty_text()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_response_length_maps_to_max_tokens()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_response_to_gemini_candidates()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_assistant_role_becomes_model()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_basic_request()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_content_block_list_flattened()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_no_generation_config_keys_omits_block()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_no_system_message_omits_system_instruction()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_openai_to_gemini_stop_sequences_normalized_to_list()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_function_call_parts()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_none_for_plain_text()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_streaming_path()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[test_unsupported_reason_tools_in_body()]] - code - gateway/tests/test_gemini_openai_translator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -130,30 +63,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 103]]
-- 24 edges to [[_COMMUNITY_Community 86]]
-- 17 edges to [[_COMMUNITY_Community 24]]
-- 16 edges to [[_COMMUNITY_Community 81]]
-- 8 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 151]]
-- 6 edges to [[_COMMUNITY_Community 822]]
-- 5 edges to [[_COMMUNITY_Community 140]]
-- 5 edges to [[_COMMUNITY_Community 1427]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 709]]
-- 4 edges to [[_COMMUNITY_Community 1000]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 626]]
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[WebProxy_1]] - degree 73, connects to 12 communities
-- [[WebProxyConfig]] - degree 82, connects to 10 communities
-- [[http_proxy.py]] - degree 16, connects to 10 communities
-- [[RateLimiter_1]] - degree 28, connects to 7 communities
-- [[test_web_proxy.py]] - degree 27, connects to 4 communities
+- [[gemini_to_openai_request()]] - degree 15, connects to 2 communities
+- [[openai_to_gemini_request()]] - degree 12, connects to 2 communities
+- [[gemini_failover_unsupported_reason()]] - degree 10, connects to 2 communities
+- [[gemini_to_openai_response()]] - degree 10, connects to 2 communities
+- [[openai_to_gemini_response()]] - degree 9, connects to 2 communities

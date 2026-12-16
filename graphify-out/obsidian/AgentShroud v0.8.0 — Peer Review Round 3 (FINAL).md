@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-05-r3.md"
 type: "document"
-community: "Community 781"
+community: "Community 901"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_781
+  - community/Community_901
 ---
 
 # AgentShroud v0.8.0 — Peer Review Round 3 (FINAL)
@@ -16,7 +16,7 @@ tags:
 - [[Prior Findings — Verification]] - `contains` [EXTRACTED]
 - [[R3 Findings (NEW — this round)]] - `contains` [EXTRACTED]
 - [[Release Recommendation]] - `contains` [EXTRACTED]
-- [[Summary_33]] - `contains` [EXTRACTED]
+- [[Summary_44]] - `contains` [EXTRACTED]
 - [[phase-review-2026-03-05-r3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_781
+#graphify/document #graphify/EXTRACTED #community/Community_901

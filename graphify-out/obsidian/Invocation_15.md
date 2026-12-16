@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-odev.md"
+source_file: ".agents/agents/i-odev.md"
 type: "document"
-community: "Community 872"
-location: "L26"
+community: "Community 473"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_872
+  - community/Community_473
 ---
 
 # Invocation
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_4]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_872
+#graphify/document #graphify/EXTRACTED #community/Community_473

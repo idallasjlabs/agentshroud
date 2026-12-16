@@ -1,21 +1,20 @@
 ---
-source_file: ".agents/skills/i-mcpm-doctor/README.md"
+source_file: "docker/config/hermes/skills/i-mcpm-doctor/README.md"
 type: "document"
-community: ".agents/skills/i-cr/SKILL.md"
+community: "MCP Doctor (MCPM-DOCTOR)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-cr/SKILLmd
+  - community/MCP_Doctor_MCPM-DOCTOR
 ---
 
 # MCP Doctor (MCPM-DOCTOR)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-mcpm-doctorREADME]] - `contains` [EXTRACTED]
-- [[Purpose_29]] - `contains` [EXTRACTED]
-- [[Related Skills_3]] - `contains` [EXTRACTED]
-- [[Usage_3]] - `contains` [EXTRACTED]
+- [[Purpose_80]] - `contains` [EXTRACTED]
+- [[Related Skills_42]] - `contains` [EXTRACTED]
+- [[Usage_48]] - `contains` [EXTRACTED]
+- [[hermesskillsi-mcpm-doctorREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/MCP_Doctor_MCPM-DOCTOR

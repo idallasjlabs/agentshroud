@@ -12,7 +12,7 @@ tags:
 # ToolACLEnforcer
 
 ## Connections
-- [[dot-__init__()_185]] - `method` [EXTRACTED]
+- [[dot-__init__()_181]] - `method` [EXTRACTED]
 - [[dot-_can_use_tool_impl()]] - `method` [EXTRACTED]
 - [[dot-_get_group_tool_allowlist()]] - `method` [EXTRACTED]
 - [[dot-_get_role()]] - `method` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[TestToolACLComposition]] - `uses` [INFERRED]
 - [[TestToolRateLimiting]] - `uses` [INFERRED]
 - [[enforcer()_1]] - `uses` [INFERRED]
-- [[enforcer()_3]] - `uses` [INFERRED]
+- [[enforcer()_2]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_group_rbac.py]] - `imports` [EXTRACTED]

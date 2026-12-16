@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "TestPromptGuard"
-location: "L584"
+community: "migrate-cve-registry-ghsa.py"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args block_threshold Score at or above which input is blocked.…]] - `rationale_for` [EXTRACTED]
-- [[PatternRule]] - `references` [EXTRACTED]
-- [[PromptGuard]] - `method` [EXTRACTED]
+- [[MatchResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

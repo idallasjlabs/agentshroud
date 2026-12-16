@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[release-check.sh]] - code - scripts/testing/release-check.sh
-- [[release-check.sh script]] - code - scripts/testing/release-check.sh
+- [[.opencodeagentsi-devsecops]] - document - .opencode/agents/i-devsecops.md
+- [[Skill devsecops_6]] - document - .opencode/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 

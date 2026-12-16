@@ -20,7 +20,7 @@ tags:
 - [[dot-test_presidio_result_becomes_pii_hit()]] - `method` [EXTRACTED]
 - [[DifferentialPIIDetector]] - `uses` [INFERRED]
 - [[Exercise the Presidio detection path with an injected fake analyzer. The real…]] - `rationale_for` [EXTRACTED]
-- [[_FakeRecognizerResult_1]] - `contains` [EXTRACTED]
+- [[_FakeRecognizerResult]] - `contains` [EXTRACTED]
 - [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract

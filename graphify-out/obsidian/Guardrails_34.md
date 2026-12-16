@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
+source_file: ".github/agents/i-hdev.agent.md"
 type: "document"
-community: "Community 315"
-location: "L478"
+community: "Community 493"
+location: "L368"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_493
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Hermes Dev Workflow (HDEV)_6]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_315
+#graphify/document #graphify/EXTRACTED #community/Community_493

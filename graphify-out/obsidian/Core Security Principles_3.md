@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
 community: "Browser — Secure Browser Automation"
 location: "L13"

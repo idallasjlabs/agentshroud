@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-mc.md"
+source_file: "docker/config/hermes/skills/i-mc/SKILL.md"
 type: "document"
 community: "GSDE&G Development Master Checklist"
-location: "L25"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED

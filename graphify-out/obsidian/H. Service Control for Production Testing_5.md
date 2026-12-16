@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: ".github/agents/i-qa.agent.md"
 type: "document"
-community: "Community 993"
-location: "L250"
+community: "Community 626"
+location: "L254"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_993
+  - community/Community_626
 ---
 
 # H. Service Control for Production Testing
@@ -18,4 +18,4 @@ tags:
 - [[H.4 Cleanup Verification Checklist_5]] - `contains` [EXTRACTED]
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_993
+#graphify/document #graphify/EXTRACTED #community/Community_626

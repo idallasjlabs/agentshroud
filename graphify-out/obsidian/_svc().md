@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 108"
-location: "L353"
+community: "Community 76"
+location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_76
 ---
 
 # _svc()
@@ -17,4 +17,4 @@ tags:
 - [[test_gateway_mounts_edge_config_read_only()]] - `calls` [EXTRACTED]
 - [[test_gateway_receives_pke_feed_list()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_76

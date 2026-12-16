@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "TestReplayBufferOffsetParsing"
 location: "L4483"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_telegram_proxy_outboundpy
+  - community/TestReplayBufferOffsetParsing
 ---
 
 # _fake()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_fake_get_updates_urlopen()]] - `indirect_call` [INFERRED]
 - [[dot-_fake_urlopen_factory()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/INFERRED #community/TestReplayBufferOffsetParsing

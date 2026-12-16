@@ -11,7 +11,7 @@ tags:
 # MCP Auth Reset Skill
 
 ## Connections
-- [[MCP AWS Profile Configuration Skill]] - `references` [EXTRACTED]
+- [[MCP AWS Profile Configuration Skill_1]] - `references` [EXTRACTED]
 - [[MCP Tools Usage Skill]] - `references` [EXTRACTED]
 - [[i-mcpm-auth-reset README]] - `references` [EXTRACTED]
 - [[mcpm-doctor Skill (referenced, sibling dir)]] - `references` [EXTRACTED]

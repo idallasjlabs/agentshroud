@@ -12,6 +12,6 @@ tags:
 # ✅ Security Features Enabled
 
 ## Connections
-- [[Security Considerations_1]] - `contains` [EXTRACTED]
+- [[Security Considerations]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_SSH_Configuration

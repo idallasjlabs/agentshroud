@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/middleware.py.md"
 type: "document"
-community: "auth.py"
-location: "L69"
+community: "middleware.py"
+location: "L116"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/authpy
+  - community/middlewarepy
 ---
 
 # Imports From / Exports To
 
 ## Connections
-- [[auth.py_1]] - `contains` [EXTRACTED]
+- [[middleware.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/authpy
+#graphify/document #graphify/EXTRACTED #community/middlewarepy

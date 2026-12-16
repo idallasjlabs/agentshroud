@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 997
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[_container_age_seconds()]] - code - docker/scripts/start-agentshroud.sh
-- [[_dns_warmup_probe()]] - code - docker/scripts/start-agentshroud.sh
-- [[_enforce_sandbox_cap()]] - code - docker/scripts/start-agentshroud.sh
-- [[_model_runtime_ready()]] - code - docker/scripts/start-agentshroud.sh
-- [[_poll_openclaw_ready()]] - code - docker/scripts/start-agentshroud.sh
-- [[_read_hc_secret()]] - code - docker/scripts/start-agentshroud.sh
-- [[_read_secret_file()]] - code - docker/scripts/start-agentshroud.sh
-- [[_reap_exited_sandboxes()]] - code - docker/scripts/start-agentshroud.sh
-- [[_reap_idle_sandboxes()]] - code - docker/scripts/start-agentshroud.sh
-- [[_reconcile_security_critical_cron()]] - code - docker/scripts/start-agentshroud.sh
-- [[_rename_to_meaningful()]] - code - docker/scripts/start-agentshroud.sh
-- [[_slack_send()]] - code - docker/scripts/start-agentshroud.sh
-- [[_telegram_bot_token()_1]] - code - docker/scripts/start-agentshroud.sh
-- [[_telegram_get_me_ready()_1]] - code - docker/scripts/start-agentshroud.sh
-- [[_telegram_send()_1]] - code - docker/scripts/start-agentshroud.sh
-- [[_telegram_send_photo()_1]] - code - docker/scripts/start-agentshroud.sh
-- [[op_proxy_read_with_retry()]] - code - docker/scripts/start-agentshroud.sh
-- [[start-agentshroud.sh]] - code - docker/scripts/start-agentshroud.sh
-- [[start-agentshroud.sh script]] - code - docker/scripts/start-agentshroud.sh
+- [[Anti-Patterns to Flag_53]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Core Discipline Red → Green → Refactor_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Glue Job Logic  →  test transformations outside Spark_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Python  Boto3  AWS  →  `moto`_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Role_228]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Rules_55]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Skill Test-Driven Development (TDD)_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Stack-Specific Testing Patterns_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Step Function Input Validation_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Test Structure_9]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Zabbix API  →  `unittest.mock`_7]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[openclawskillsi-tddSKILL]] - document - docker/config/openclaw/skills/i-tdd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +28,9 @@ members: 19
 TABLE source_file, type FROM #community/Community_997
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 151]]
+
+## Top bridge nodes
+- [[Skill Test-Driven Development (TDD)_7]] - degree 8, connects to 1 community

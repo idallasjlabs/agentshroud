@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1251
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[COMMUNICATION-TEMPLATES]] - document - docs/project/legal/COMMUNICATION-TEMPLATES.md
-- [[Option 1 — Clean & Professional Trademark Notice]] - concept - docs/project/legal/COMMUNICATION-TEMPLATES.md
-- [[Option 2 — Compact Trademark Notice]] - concept - docs/project/legal/COMMUNICATION-TEMPLATES.md
-- [[Option 3 — Full Collaborator Trademark Notice]] - concept - docs/project/legal/COMMUNICATION-TEMPLATES.md
-- [[Option 4 — Documentation Footer Trademark Notice]] - concept - docs/project/legal/COMMUNICATION-TEMPLATES.md
+- [[1. Schema Validation_2]] - document - .github/agents/i-data.agent.md
+- [[2. Partition Coverage_2]] - document - .github/agents/i-data.agent.md
+- [[3. Data Quality Checks_2]] - document - .github/agents/i-data.agent.md
+- [[4. Cross-Site Comparison_2]] - document - .github/agents/i-data.agent.md
+- [[Critical Cost Control_2]] - document - .github/agents/i-data.agent.md
+- [[Role_70]] - document - .github/agents/i-data.agent.md
+- [[Skill Data Validation (DATA-VAL)_2]] - document - .github/agents/i-data.agent.md
+- [[Test Data Validation Pattern_2]] - document - .github/agents/i-data.agent.md
+- [[Validation Layers_2]] - document - .github/agents/i-data.agent.md
+- [[i-data.agent]] - document - .github/agents/i-data.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1251
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 977]]
-- 1 edge to [[_COMMUNITY_Community 1175]]
-
-## Top bridge nodes
-- [[COMMUNICATION-TEMPLATES]] - degree 6, connects to 2 communities

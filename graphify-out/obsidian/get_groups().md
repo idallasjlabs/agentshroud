@@ -15,7 +15,7 @@ tags:
 - [[SCLClient]] - `uses` [INFERRED]
 - [[_output()]] - `calls` [EXTRACTED]
 - [[climain.py]] - `contains` [EXTRACTED]
-- [[command_9]] - `references` [EXTRACTED]
+- [[command_6]] - `references` [EXTRACTED]
 - [[pass_context]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/cli/mainpy

@@ -1,27 +1,30 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Community 741
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[After Disconnect]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[After Freeze]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[After Shutdown]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Actions]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Monitoring]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Procedure_1]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 1 Dashboard (Recommended)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 2 API]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 3 Script]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 4 Docker Direct (Last Resort)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Post-Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Related Notes_68]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[When to Use]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Atlas — Curriculum Architect_6]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[CPA Curriculum Frontmatter Addition_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Coverage Types_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Episode Closing_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Exam Weight Integration_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Gleim Unit Mapping_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Input Requirements_54]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Mandatory Acronym Expansion_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[OKE Channel — CPA Exam Context_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Output Format_80]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Persona_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Quality Checklist_52]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Role_175]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[System Prompt_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[User Prompt Template_18]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[User Prompt Template — OKE Channel_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[openclawskillsi-atlasSKILL]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Kill Switch Procedure]] - degree 2, connects to 1 community
+- [[Atlas — Curriculum Architect_6]] - degree 11, connects to 1 community

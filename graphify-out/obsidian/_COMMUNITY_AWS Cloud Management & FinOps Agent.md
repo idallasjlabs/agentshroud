@@ -8,38 +8,38 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps Agent]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Cost Optimization Priority]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Cross-Account & Future Proofing]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Decision Framework]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Deliverables_1]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[EBS Performance Analysis (Critical Pattern)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Expertise]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[FY26 Cost Reduction Context]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Guardrails_10]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Identity_8]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[In-Scope Departments (Cost Reduction)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Infrastructure You Must Know]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Operating Rules (Non-Negotiable)_7]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Reports (`.reports`)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Required Tags (All Resources)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Resource Inventory CSV Schema]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Rightsizing Logic]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Rule 1 All Regions, Every Time]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Rule 2 Default Read-Only]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Rule 3 Script Everything]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Rule 4 Evidence-First Recommendations]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Rule 5 Safe Tagging]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Rule 6 Never Delete Automatically]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Savings Levers (Ranked by Impact)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Script Templates]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Scripts (`.scripts`)]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Tag Audit Process]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Tagging Standard]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Target 40% Full-Year Reduction on Global Services Resources]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Workflow]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[openclawskillsi-awsSKILL]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[dot-agentsagentsaws]] - document - .agents/agents/aws.md
+- [[AWS Cloud Management & FinOps Agent]] - document - .agents/agents/aws.md
+- [[Cost Optimization Priority]] - document - .agents/agents/aws.md
+- [[Cross-Account & Future Proofing]] - document - .agents/agents/aws.md
+- [[Decision Framework]] - document - .agents/agents/aws.md
+- [[Deliverables_1]] - document - .agents/agents/aws.md
+- [[EBS Performance Analysis (Critical Pattern)]] - document - .agents/agents/aws.md
+- [[Expertise]] - document - .agents/agents/aws.md
+- [[FY26 Cost Reduction Context]] - document - .agents/agents/aws.md
+- [[Guardrails_4]] - document - .agents/agents/aws.md
+- [[Identity_5]] - document - .agents/agents/aws.md
+- [[In-Scope Departments (Cost Reduction)]] - document - .agents/agents/aws.md
+- [[Infrastructure You Must Know]] - document - .agents/agents/aws.md
+- [[Operating Rules (Non-Negotiable)_4]] - document - .agents/agents/aws.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)]] - document - .agents/agents/aws.md
+- [[Reports (`.reports`)]] - document - .agents/agents/aws.md
+- [[Required Tags (All Resources)]] - document - .agents/agents/aws.md
+- [[Resource Inventory CSV Schema]] - document - .agents/agents/aws.md
+- [[Rightsizing Logic]] - document - .agents/agents/aws.md
+- [[Rule 1 All Regions, Every Time]] - document - .agents/agents/aws.md
+- [[Rule 2 Default Read-Only]] - document - .agents/agents/aws.md
+- [[Rule 3 Script Everything]] - document - .agents/agents/aws.md
+- [[Rule 4 Evidence-First Recommendations]] - document - .agents/agents/aws.md
+- [[Rule 5 Safe Tagging]] - document - .agents/agents/aws.md
+- [[Rule 6 Never Delete Automatically]] - document - .agents/agents/aws.md
+- [[Savings Levers (Ranked by Impact)]] - document - .agents/agents/aws.md
+- [[Script Templates]] - document - .agents/agents/aws.md
+- [[Scripts (`.scripts`)]] - document - .agents/agents/aws.md
+- [[Tag Audit Process]] - document - .agents/agents/aws.md
+- [[Tagging Standard]] - document - .agents/agents/aws.md
+- [[Target 40% Full-Year Reduction on Global Services Resources]] - document - .agents/agents/aws.md
+- [[Workflow_2]] - document - .agents/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,9 +47,3 @@ members: 32
 TABLE source_file, type FROM #community/AWS_Cloud_Management__FinOps_Agent
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[AWS Cloud Management & FinOps Agent]] - degree 13, connects to 1 community

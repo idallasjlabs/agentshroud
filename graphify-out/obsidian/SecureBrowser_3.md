@@ -12,7 +12,7 @@ tags:
 # SecureBrowser
 
 ## Connections
-- [[dot-__init__()_80]] - `method` [EXTRACTED]
+- [[dot-__init__()_40]] - `method` [EXTRACTED]
 - [[dot-_classify_risk()_3]] - `method` [EXTRACTED]
 - [[dot-_domain_matches()_3]] - `method` [EXTRACTED]
 - [[dot-_init_browser()_3]] - `method` [EXTRACTED]
@@ -26,10 +26,10 @@ tags:
 - [[dot-close()_5]] - `method` [EXTRACTED]
 - [[dot-extract()_3]] - `method` [EXTRACTED]
 - [[dot-fill_field()_3]] - `method` [EXTRACTED]
-- [[dot-get_audit_log()_8]] - `method` [EXTRACTED]
+- [[dot-get_audit_log()_3]] - `method` [EXTRACTED]
 - [[dot-navigate()_3]] - `method` [EXTRACTED]
 - [[Secure browser automation with enterprise controls Security guarantees - Only…_3]] - `rationale_for` [EXTRACTED]
-- [[main()_13]] - `calls` [EXTRACTED]
+- [[main()_12]] - `calls` [EXTRACTED]
 - [[securebrowserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

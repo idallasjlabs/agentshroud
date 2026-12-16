@@ -12,6 +12,6 @@ tags:
 # MCPInspector._redact_pii(value)
 
 ## Connections
-- [[Function Details_15]] - `contains` [EXTRACTED]
+- [[Function Details_34]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mcp_inspectorpy

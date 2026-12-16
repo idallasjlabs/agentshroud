@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[_python()]] - code - scripts/sync-llm-settings.sh
-- [[_sha256()_3]] - code - scripts/sync-llm-settings.sh
+- [[_sha256()_1]] - code - scripts/sync-llm-settings.sh
 - [[_write_manifest()]] - code - scripts/sync-llm-settings.sh
 - [[sync-llm-settings.sh]] - code - scripts/sync-llm-settings.sh
 - [[sync-llm-settings.sh script]] - code - scripts/sync-llm-settings.sh

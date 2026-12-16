@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/group_rbac.py"
+source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "GroupRoleResolver"
-location: "L87"
+community: "KeyVault"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/KeyVault
 ---
 
 # .__init__()
 
 ## Connections
-- [[GroupRoleResolver]] - `method` [EXTRACTED]
+- [[KeyLeakDetector]] - `method` [EXTRACTED]
+- [[KeyVault]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/KeyVault

@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-icloud.agent.md"
+source_file: ".opencode/agents/icloud.md"
 type: "document"
 community: "iCloud Services"
-location: "L130"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Configuration
 
 ## Connections
-- [[iCloud Services_6]] - `contains` [EXTRACTED]
+- [[iCloud Services_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services

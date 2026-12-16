@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1331
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Add Long Description]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Add Screenshots]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Add Security Badge]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🎨 Customize Skill Page (Optional)]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[.test_admin_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_allowed_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_terminal_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_terminal_tool_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_terminal_tool_not_in_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_viewer_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[TestCVE2026_9367TerminalToolDenied]] - code - gateway/tests/test_tool_acl.py
+- [[terminal_tool must be in PRIVATE_TOOLS and blocked for non-owner principals.]] - rationale - gateway/tests/test_tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 722]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[🎨 Customize Skill Page (Optional)]] - degree 4, connects to 1 community
+- [[TestCVE2026_9367TerminalToolDenied]] - degree 9, connects to 1 community

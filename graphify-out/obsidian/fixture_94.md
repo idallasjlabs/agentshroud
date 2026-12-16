@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_env_guard_class.py"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_env_guard_classpy
+  - community/A2AProxy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_3]] - `references` [EXTRACTED]
+- [[forwarder()_1]] - `references` [EXTRACTED]
+- [[proxy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

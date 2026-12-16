@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1962
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Branch Naming_5]] - document - .opencode/agents/i-gg.md
-- [[Commit Messages  (Conventional Commits)_5]] - document - .opencode/agents/i-gg.md
-- [[Emergency Hotfix_10]] - document - .opencode/agents/i-gg.md
-- [[Mandatory Workflow  (10 steps)_5]] - document - .opencode/agents/i-gg.md
-- [[Protected Branch_5]] - document - .opencode/agents/i-gg.md
-- [[REFUSE These_5]] - document - .opencode/agents/i-gg.md
-- [[Role_195]] - document - .opencode/agents/i-gg.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - document - .opencode/agents/i-gg.md
-- [[i-gg_3]] - document - .opencode/agents/i-gg.md
+- [[Claude Code Statusline Documentation]] - document - .claude/statusline.sh
+- [[statusline.sh]] - code - .claude/statusline.sh
+- [[statusline.sh script]] - code - .claude/statusline.sh
 
 ## Live Query (requires Dataview plugin)
 

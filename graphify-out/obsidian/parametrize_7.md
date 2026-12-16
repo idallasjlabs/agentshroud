@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_stub_client"
+community: "FakeKeychain"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_stub_client
+  - community/FakeKeychain
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_kill_each_scope()]] - `references` [EXTRACTED]
-- [[dot-test_simple_get_subcommands()]] - `references` [EXTRACTED]
-- [[test_convenience_methods_hit_expected_endpoints()]] - `references` [EXTRACTED]
+- [[dot-test_unsafe_service_names_are_refused()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_stub_client
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

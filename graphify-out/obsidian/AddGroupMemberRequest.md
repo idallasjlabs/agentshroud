@@ -12,8 +12,8 @@ tags:
 # AddGroupMemberRequest
 
 ## Connections
-- [[BaseModel]] - `inherits` [EXTRACTED]
-- [[add_group_member()]] - `references` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[add_group_member()_1]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

@@ -1,19 +1,23 @@
 ---
-source_file: "gateway/security/tool_result_sanitizer.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "PIIConfig"
-location: "L28"
+community: "EdgeStore"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_40]] - `references` [EXTRACTED]
-- [[PIIConfig]] - `references` [EXTRACTED]
-- [[ToolResultPIIConfig]] - `method` [EXTRACTED]
+- [[dot-__init__()_102]] - `calls` [EXTRACTED]
+- [[Any_33]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[Notify]] - `references` [EXTRACTED]
+- [[TokenService]] - `references` [EXTRACTED]
+- [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

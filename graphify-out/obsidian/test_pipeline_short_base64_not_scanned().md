@@ -15,8 +15,8 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[Short base64 (64 groups of 4) skips ClamAV scan.]] - `rationale_for` [EXTRACTED]
-- [[_make_pipeline()]] - `calls` [EXTRACTED]
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[_make_pipeline()_1]] - `calls` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

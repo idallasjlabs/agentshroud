@@ -12,7 +12,7 @@ tags:
 # ._restore_code_blocks()
 
 ## Connections
-- [[dot-sanitize()_2]] - `calls` [EXTRACTED]
+- [[dot-sanitize()_4]] - `calls` [EXTRACTED]
 - [[Restore code blocks after sanitization.]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizer_1]] - `method` [EXTRACTED]
 

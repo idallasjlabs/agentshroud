@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[SecureBrowser Security Policies]] - `contains` [EXTRACTED]
-- [[Standards Alignment_1]] - `contains` [EXTRACTED]
+- [[Standards Alignment_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

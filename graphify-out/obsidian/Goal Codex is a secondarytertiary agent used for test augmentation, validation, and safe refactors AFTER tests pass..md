@@ -1,12 +1,12 @@
 ---
 source_file: "AGENTS.md"
 type: "document"
-community: "Community 283"
+community: "Community 971"
 location: "L4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_971
 ---
 
 # Goal: Codex is a secondary/tertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.
@@ -23,7 +23,7 @@ tags:
 - [[7) CODEX CLI OPERATIONAL RULES]] - `contains` [EXTRACTED]
 - [[8) CODEX CLI CONFIGURATION]] - `contains` [EXTRACTED]
 - [[9) CONFIGURATION FILES]] - `contains` [EXTRACTED]
-- [[AGENTS]] - `contains` [EXTRACTED]
+- [[AGENTS.md — Codex CLI Guidance]] - `contains` [EXTRACTED]
 - [[Testing Agent Workflow_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_283
+#graphify/document #graphify/EXTRACTED #community/Community_971

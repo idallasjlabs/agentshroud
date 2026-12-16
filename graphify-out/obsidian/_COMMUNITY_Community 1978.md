@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1978
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_6]] - document - .agents/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer]] - document - .agents/agents/mnemosyne.md
-- [[Output Format_8]] - document - .agents/agents/mnemosyne.md
-- [[Persona_4]] - document - .agents/agents/mnemosyne.md
-- [[Quality Checklist_5]] - document - .agents/agents/mnemosyne.md
-- [[Role_35]] - document - .agents/agents/mnemosyne.md
-- [[System Prompt_4]] - document - .agents/agents/mnemosyne.md
-- [[mnemosyne]] - document - .agents/agents/mnemosyne.md
+- [[log()_9]] - code - docker/scripts/security-report.sh
+- [[security-report.sh]] - code - docker/scripts/security-report.sh
+- [[security-report.sh script]] - code - docker/scripts/security-report.sh
 
 ## Live Query (requires Dataview plugin)
 

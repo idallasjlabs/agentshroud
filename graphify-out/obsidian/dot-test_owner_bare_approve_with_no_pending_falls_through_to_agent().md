@@ -12,14 +12,14 @@ tags:
 # .test_owner_bare_approve_with_no_pending_falls_through_to_agent()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Owner approve with no target and NO pending collaborator request must not be…]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_8]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_4]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_owner_notice()_10]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_6]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/fake_owner_notice

@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md"
 type: "document"
-community: "Summary"
-location: "L1034"
+community: "GATEWAY_OP_PROXY_URL"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summary
+  - community/GATEWAY_OP_PROXY_URL
 ---
 
 # Security
 
 ## Connections
-- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
+- [[GATEWAY_OP_PROXY_URL_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summary
+#graphify/document #graphify/EXTRACTED #community/GATEWAY_OP_PROXY_URL

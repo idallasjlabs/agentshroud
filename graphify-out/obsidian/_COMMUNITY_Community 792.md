@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 792
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[.test_confidence_is_bounded()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_low_confidence_partial_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_mitigation_narrative_nonempty_when_applied()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_not_source_fixed_partial_class_is_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_source_fixed_full_class_is_fully_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_source_fixed_partial_class_upgrades_to_fully()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_uncovered_class_not_source_fixed_is_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_uncovered_class_source_fixed_uses_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_unknown_class_not_source_fixed_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[A version guaranteed newer than the real pinned RUNNING_VERSION, for     tests t]] - rationale - gateway/tests/test_triage_cve_mitigations.py
-- [[TestTriageEntry]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[_entry()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[_not_yet_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[test_triage_cve_mitigations.py]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[Configuration  Environment Variables_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Function Details_8]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Key Classes  Functions_10]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[MCPPermissionManager.check_agent_server_access(agent_id, server_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[MCPPermissionManager.check_all(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[MCPPermissionManager.check_rate_limit(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[MCPPermissionManager.check_tool_permission(agent_id, server_name, tool_name)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[MCPPermissionManager.get_trust_level(agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[MCPPermissionManager.infer_permission_level(tool_name, server_config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[MCPPermissionManager.set_trust_level(agent_id, level)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Purpose_11]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Related_10]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Responsibilities_10]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Trust Level Reference]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[mcp_permissions.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[mcp_permissions.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +31,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_792
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 2038]]
-- 3 edges to [[_COMMUNITY_Community 1808]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 2037]]
-
-## Top bridge nodes
-- [[test_triage_cve_mitigations.py]] - degree 12, connects to 5 communities
-- [[_entry()_1]] - degree 15, connects to 3 communities
-- [[_not_yet_fixed()]] - degree 9, connects to 2 communities
-- [[TestTriageEntry]] - degree 12, connects to 1 community
-- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - degree 4, connects to 1 community

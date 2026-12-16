@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-bs/SKILL.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
 community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
-location: "L6"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,13 +12,12 @@ tags:
 # Skill: Branding Specialist (BS)
 
 ## Connections
-- [[dot-agentsskillsi-bsSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_28]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-bs]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_46]] - `contains` [EXTRACTED]
 - [[Brand System Components]] - `contains` [EXTRACTED]
 - [[Core Discipline Audit → Define → Apply → Enforce]] - `contains` [EXTRACTED]
 - [[Patterns by Output Type]] - `contains` [EXTRACTED]
-- [[Role_166]] - `contains` [EXTRACTED]
-- [[Rules_30]] - `contains` [EXTRACTED]
+- [[Role_195]] - `contains` [EXTRACTED]
+- [[Rules_49]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

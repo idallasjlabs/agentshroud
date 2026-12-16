@@ -12,6 +12,6 @@ tags:
 # Step 2: Configure approval requirements per tier
 
 ## Connections
-- [[Remediation_2]] - `contains` [EXTRACTED]
+- [[Remediation_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/mnemosyne.md"
+source_file: ".github/agents/i-odev.agent.md"
 type: "document"
-community: "Community 1999"
-location: "L9"
+community: "Community 495"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1999
+  - community/Community_495
 ---
 
 # Role
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1999
+#graphify/document #graphify/EXTRACTED #community/Community_495

@@ -1,40 +1,47 @@
 ---
 type: community
-members: 27
+members: 34
 ---
 
 # Community 226
 
-**Members:** 27 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[1Password Cloud]] - concept - docs/diagrams/images/diagram-12-credential-flow.svg
-- [[1Password op-proxy (POST credentialsop-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)]] - concept - docs/diagrams/images/diagram-12-credential-flow.png
-- [[AgentShroud Development Roadmap — 2026 Gantt Chart]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Alert Thresholds (health check 3x10s, 200K token hard limit196K compaction trigger, 1h approval timeout, 90-day ledger retention, op-proxy 6 cascading retries)]] - image - docs/diagrams/images/diagram-20-observability-map.png
-- [[Bot Container (starts with ZERO 1Password access)]] - concept - docs/diagrams/images/diagram-12-credential-flow.svg
-- [[Bot Environment (secrets live only in container memory as env vars; never written to disk, never logged)]] - image - docs/diagrams/images/diagram-12-credential-flow.png
-- [[Credential Flow Sequence Diagram (1Password op-proxy)]] - image - docs/diagrams/images/diagram-12-credential-flow.png
-- [[Gateway Container (has service account)]] - concept - docs/diagrams/images/diagram-12-credential-flow.svg
-- [[Incident Response Severity Flowchart]] - image - docs/diagrams/images/diagram-19-incident-response.png
-- [[Observability Gaps (future work) no centralised log aggregation (ELKLoki), no metrics export (Prometheus), no uptime monitor, Zabbix installed but not configured]] - image - docs/diagrams/images/diagram-20-observability-map.png
-- [[Observability Map Diagram]] - image - docs/diagrams/images/diagram-20-observability-map.png
-- [[OpenClaw auto-compaction (reserveTokensFloor=4000; triggers at ~196K of 200K tokens; hard overflow 200K after 3 failed retries → session reset)]] - concept - docs/diagrams/images/diagram-17-state-bot-session.png
-- [[POST credentialsop-proxy endpoint]] - concept - docs/diagrams/images/diagram-12-credential-flow.svg
-- [[Phase 1 — Foundation Gateway API+Ledger, Bot Container+Telegram, HMAC Auth+PII Sanitizer]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Phase 2 — Security Core HTTP CONNECT Proxy, MCP Proxy Inspector, Approval Queue, SSH Proxy]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Phase 3 — Credential Isolation Op-Proxy, 1Password service account, cascading retry+startup]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Phase 4 — Channels iMessage MCP integration, iCloud Email (replaces Gmail), Telegram startup notification]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Phase 5 — Stability Context limit fix (Patch 4), MCP key crash fix (Patch 3), Documentation & Diagrams]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Phase 6 — Observability (planned) Tailscale config & serve, Prometheus+Grafana, Log aggregation (Loki)]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Phase 7 — Enterprise Hardening (planned) IEC 62443 policy docs, Multi-tenant isolation, External contributor access]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.png
-- [[Runbook branch Container crash loop → docker logs → config invalid  op-proxy failed  OOM  Node.js error]] - image - docs/diagrams/images/diagram-18-runbook.png
-- [[Runbook branch Context resets → check reserveTokensFloor setting]] - image - docs/diagrams/images/diagram-18-runbook.png
-- [[Runbook branch Security alert → review blocked_domainHIGH threat entries → legitimate action allowlist vs kill switch]] - image - docs/diagrams/images/diagram-18-runbook.png
-- [[Severity matrix P1 Critical  P2 High  P3 Medium  P4 Low, with owners and response windows]] - image - docs/diagrams/images/diagram-19-incident-response.png
-- [[Troubleshooting Runbook Decision Tree]] - image - docs/diagrams/images/diagram-18-runbook.png
-- [[What Is Instrumented (bot apihealth, gateway status and ledger, MCP audit log, HTTP CONNECT proxy stats)]] - image - docs/diagrams/images/diagram-20-observability-map.png
-- [[op_proxy_read_with_retry() (cascading retries 5s,10s,15s,30s,60s)]] - concept - docs/diagrams/images/diagram-12-credential-flow.svg
+- [[1. Build and Start OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[2. Access OpenClaw Control UI]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Architecture Overview_2]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Communication Channels]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Control UI Not Accessible]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Current Security Posture]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Data Locations]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Gateway Can't Reach OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Initial Configuration]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Inside Container]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Next Steps_7]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[On Host (Docker Volumes)]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[OpenClaw Features Now Available]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[OpenClaw Won't Start]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Quick Start_2]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Recommendations_1]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[SSH Not Working]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Security Notes_2]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Step 1 Add Your OpenAI API Key]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Step 2 Configure Bot Identity]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Step 3 Load Persona (Optional)]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Step 4 Set Up Channels (Optional)]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Step 5 Configure SSH Access (For Bot to Work on Remote Systems)]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Through AgentShroud Gateway (Port 8080)]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Through Control UI (Port 18789)]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Troubleshooting_27]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Using OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[Via CLI]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[What Changed]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[✅ Agents]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[✅ MCP Servers]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[✅ Multi-LLM Support]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[✅ Skills]] - document - docs/setup/OPENCLAW_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,13 +51,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 523]]
-- 5 edges to [[_COMMUNITY_Community 421]]
-- 1 edge to [[_COMMUNITY_Community 1262]]
+- 1 edge to [[_COMMUNITY_Community 508]]
 
 ## Top bridge nodes
-- [[1Password op-proxy (POST credentialsop-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)]] - degree 11, connects to 2 communities
-- [[Phase 2 — Security Core HTTP CONNECT Proxy, MCP Proxy Inspector, Approval Queue, SSH Proxy]] - degree 6, connects to 2 communities
-- [[Runbook branch Security alert → review blocked_domainHIGH threat entries → legitimate action allowlist vs kill switch]] - degree 3, connects to 2 communities
-- [[Alert Thresholds (health check 3x10s, 200K token hard limit196K compaction trigger, 1h approval timeout, 90-day ledger retention, op-proxy 6 cascading retries)]] - degree 5, connects to 1 community
-- [[OpenClaw auto-compaction (reserveTokensFloor=4000; triggers at ~196K of 200K tokens; hard overflow 200K after 3 failed retries → session reset)]] - degree 4, connects to 1 community
+- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - degree 12, connects to 1 community

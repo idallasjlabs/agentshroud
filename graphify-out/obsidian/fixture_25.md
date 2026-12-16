@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/EnvelopeSigner
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()]] - `references` [EXTRACTED]
-- [[queue_config()]] - `references` [EXTRACTED]
+- [[signer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

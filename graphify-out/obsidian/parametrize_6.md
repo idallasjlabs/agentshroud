@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_sanitizer.py"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/EnvelopeSigner
 ---
 
 # parametrize
 
 ## Connections
-- [[test_min_confidence_cannot_be_lowered_below_floor()]] - `references` [EXTRACTED]
-- [[test_monitor_mode_reports_but_never_mutates()]] - `references` [EXTRACTED]
+- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

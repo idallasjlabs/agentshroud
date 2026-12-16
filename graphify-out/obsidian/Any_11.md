@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "parse_trivy_output"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/EnvelopeSigner
 ---
 
 # Any
 
 ## Connections
-- [[generate_summary()_1]] - `references` [EXTRACTED]
-- [[parse_trivy_output()]] - `references` [EXTRACTED]
-- [[run_trivy_scan()]] - `references` [EXTRACTED]
-- [[save_report()]] - `references` [EXTRACTED]
+- [[dot-_parse()]] - `references` [EXTRACTED]
+- [[dot-run()]] - `references` [EXTRACTED]
+- [[dot-run()_1]] - `references` [EXTRACTED]
+- [[dot-run()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

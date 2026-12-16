@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_main_endpoints.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "app"
-location: "L663"
+community: "TrustManager"
+location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/TrustManager
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestScanParameterAllowlists]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[TestTrustManager]] - `method` [EXTRACTED]
+- [[TrustManager]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/TrustManager

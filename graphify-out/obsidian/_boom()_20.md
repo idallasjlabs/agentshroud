@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_tts_kokoro_pipeline_load_failure_raises"
-location: "L188"
+community: "test_soc_router_coverage.py"
+location: "L1466"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tts_kokoro_pipeline_load_failure_raises
+  - community/test_soc_router_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `contains` [EXTRACTED]
+- [[test_group_memory_clear_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tts_kokoro_pipeline_load_failure_raises
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

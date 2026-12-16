@@ -9,9 +9,9 @@ members: 5
 
 ## Members
 - [[CICD Pipeline Advisor (CICD)_2]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[Purpose_138]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[Related Skills_68]] - document - docker/config/openclaw/skills/i-cicd/README.md
-- [[Usage_79]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[Purpose_96]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[Related Skills_58]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[Usage_64]] - document - docker/config/openclaw/skills/i-cicd/README.md
 - [[openclawskillsi-cicdREADME]] - document - docker/config/openclaw/skills/i-cicd/README.md
 
 ## Live Query (requires Dataview plugin)

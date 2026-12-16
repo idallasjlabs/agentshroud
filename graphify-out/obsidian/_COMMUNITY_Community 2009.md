@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 2009
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Example 1 Simple Navigation]] - document - skills/custom/securebrowser/README.md
-- [[Example 2 Fill Form (Non-Sensitive)]] - document - skills/custom/securebrowser/README.md
-- [[Example 3 Fill Password (Sensitive)]] - document - skills/custom/securebrowser/README.md
-- [[Example 4 Handle CAPTCHA]] - document - skills/custom/securebrowser/README.md
-- [[Usage Examples_2]] - document - skills/custom/securebrowser/README.md
+- [[.test_raw_web_fetch_json_domain_with_invalid_chars_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Domains containing invalid hostname characters must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_47]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[Usage Examples_2]] - degree 5, connects to 1 community
+- [[.test_raw_web_fetch_json_domain_with_invalid_chars_does_not_queue_approval()]] - degree 5, connects to 3 communities

@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[AgentShroud Setup Guide]] - document - docs/setup/setup-guide.md
-- [[Environment Variables_11]] - document - docs/setup/setup-guide.md
+- [[Environment Variables_1]] - document - docs/setup/setup-guide.md
 - [[Mac Studio Example]] - document - docs/setup/setup-guide.md
 - [[Multi-Instance Setup]] - document - docs/setup/setup-guide.md
 - [[Port Auto-Detection]] - document - docs/setup/setup-guide.md
@@ -31,7 +31,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_1Password Integration]]
 - 1 edge to [[_COMMUNITY_Configuration Reference]]
 - 1 edge to [[_COMMUNITY_Updating]]
-- 1 edge to [[_COMMUNITY_Troubleshooting_1]]
+- 1 edge to [[_COMMUNITY_Troubleshooting]]
 - 1 edge to [[_COMMUNITY_Security Verification]]
 
 ## Top bridge nodes

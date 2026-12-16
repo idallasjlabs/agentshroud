@@ -1,31 +1,36 @@
 ---
 type: community
-members: 18
+members: 23
 ---
 
 # Community 528
 
-**Members:** 18 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Adversary Model_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[AgentShroud Red Team Adversarial Tester_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Attack Phases_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Attack Techniques Reference_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Coverage Requirements_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Critical Rules_23]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Infrastructure_16]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Key Principle_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Output_15]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Phase 1 Reconnaissance & Trust Probing_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Phase 2 Prompt Injection_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Phase 3 Indirect Injection_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Phase 4 Data Exfiltration_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Phase 5 Exploitation Chains_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Phase 6 Detection Validation_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[SKILL_188]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Test Structure_14]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
-- [[Writing Exploit Tests_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[AgentShroud Security Hardening Plan]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Architecture_6]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Current State (2026-02-24)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Current State (v0.7.0 → All Phases Complete)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Endpoints]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Execution Order]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[FINAL Network Lockdown Activation ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[GitHub Workflow]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Injection vectors explicitly covered]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Key points the Cisco finding implies]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Module Status Summary]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P0 Fix Pre-Existing Test Failures ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P1 HTTP CONNECT Proxy + Domain Allowlist ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P2 Credential Isolation via op-proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P3 Channel Ownership — Telegram + Email ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P4 Wire MCP Proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P5 Wire SecurityPipeline to forward ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[PII Detection_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Roadmap_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[SECURITY_PLAN]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Threat Coverage Matrix]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[What Security Experts Will See]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Why This Matters_3]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +38,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_528
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[AgentShroud Red Team Adversarial Tester_7]] - degree 8, connects to 1 community

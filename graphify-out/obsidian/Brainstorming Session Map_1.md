@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-mm/SKILL.md"
+source_file: ".agents/skills/i-mm/SKILL.md"
 type: "document"
 community: "Skill: Mindmap Architect (MM)"
-location: "L179"
+location: "L180"
 tags:
   - graphify/document
   - graphify/EXTRACTED

@@ -1,19 +1,18 @@
 ---
 type: community
-members: 56
+members: 55
 ---
 
 # TestFileSandbox
 
-**Members:** 56 nodes
+**Members:** 55 nodes
 
 ## Members
+- [[dot-guard()_4]] - code - gateway/tests/test_security_audit.py
 - [[dot-guard()_5]] - code - gateway/tests/test_security_audit.py
-- [[dot-guard()_6]] - code - gateway/tests/test_security_audit.py
 - [[dot-monitor_sandbox()]] - code - gateway/tests/test_security_audit.py
 - [[dot-sandbox()]] - code - gateway/tests/test_security_audit.py
-- [[dot-sanitizer()_3]] - code - gateway/tests/test_security_audit.py
-- [[dot-store()_3]] - code - gateway/tests/test_security_audit.py
+- [[dot-sanitizer()_2]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_absolute_path_to_sensitive_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_app_read_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
@@ -25,7 +24,7 @@ members: 56
 - [[dot-test_fake_system_message()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_json_injection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_markdown_heading_injection()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_monitor_mode_allows_everything()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_null_byte_injection_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_proc_self_environ_blocked()]] - code - gateway/tests/test_security_audit.py
@@ -34,14 +33,14 @@ members: 56
 - [[dot-test_session_isolation()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_staging_detection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_symlink_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_tmp_read_allowed()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_tmp_read_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_windows_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_outside_allowed_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_pii_detection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_to_app_data_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_to_system_dir_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_write_to_tmp_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_xml_tag_injection()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_xml_tag_injection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-token_validator()]] - code - gateway/tests/test_security_audit.py
 - [[Access to procselfenviron exposes env vars — must be blocked.]] - rationale - gateway/tests/test_security_audit.py
 - [[Allowed read path should pass.]] - rationale - gateway/tests/test_security_audit.py
@@ -63,7 +62,7 @@ members: 56
 - [[Writing outside allowed paths must be blocked.]] - rationale - gateway/tests/test_security_audit.py
 - [[Writing to appdata should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 - [[Writing to tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[fixture_121]] - code
+- [[fixture_80]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,21 +73,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_FileSandbox]]
-- 2 edges to [[_COMMUNITY_ContextGuard]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
-- 1 edge to [[_COMMUNITY_EnvironmentGuard]]
-- 1 edge to [[_COMMUNITY_KeyVault]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_TokenValidator]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_TestPromptGuard_1]]
+- 1 edge to [[_COMMUNITY_TestPromptGuard]]
 - 1 edge to [[_COMMUNITY_deep_security_test]]
-- 1 edge to [[_COMMUNITY_TestAuth]]
-- 1 edge to [[_COMMUNITY_TestPIIDetection_2]]
+- 1 edge to [[_COMMUNITY_EnvironmentGuard]]
+- 1 edge to [[_COMMUNITY_LogSanitizer]]
+- 1 edge to [[_COMMUNITY_TestCryptography]]
 
 ## Top bridge nodes
 - [[TestFileSandbox]] - degree 24, connects to 2 communities
 - [[TestContextGuard_1]] - degree 14, connects to 2 communities
+- [[fixture_80]] - degree 8, connects to 2 communities
 - [[dot-token_validator()]] - degree 3, connects to 2 communities
-- [[dot-store()_3]] - degree 3, connects to 2 communities
-- [[dot-sanitizer()_3]] - degree 3, connects to 2 communities
+- [[dot-sanitizer()_2]] - degree 3, connects to 2 communities

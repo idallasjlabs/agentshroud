@@ -12,6 +12,6 @@ tags:
 # Test kill switch configuration.
 
 ## Connections
-- [[TestKillSwitchConfig_1]] - `rationale_for` [EXTRACTED]
+- [[TestKillSwitchConfig]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/KillSwitchConfig

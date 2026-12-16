@@ -93,7 +93,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 23 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 3 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 - 3 edges to [[_COMMUNITY_MiddlewareResult]]
 
 ## Top bridge nodes

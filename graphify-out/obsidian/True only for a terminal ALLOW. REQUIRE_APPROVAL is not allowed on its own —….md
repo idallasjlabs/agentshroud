@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "MCPPolicyEngine"
-location: "L72"
+community: "A2APolicyEngine"
+location: "L155"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/A2APolicyEngine
 ---
 
-# True only for a terminal ALLOW. REQUIRE_APPROVAL is *not* allowed on its own —…
+# True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on its own —…
 
 ## Connections
 - [[dot-allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine

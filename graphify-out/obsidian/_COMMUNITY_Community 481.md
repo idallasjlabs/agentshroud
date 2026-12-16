@@ -1,51 +1,37 @@
 ---
 type: community
-members: 38
+members: 24
 ---
 
 # Community 481
 
-**Members:** 38 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AGENTSHROUD_PLAN-RESET-20260222-0912]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Changes]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Changes_1]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Changes_2]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Changes_3]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Changes_4]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Changes_5]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Context_11]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Execution Order & Parallelism]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[FINAL Network Lockdown Activation]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Files to Modify]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[GitHub Workflow Rules]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[P0 Fix 54 Pre-Existing Test Failures ✅ DONE — PR 23 open]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[P1 HTTP CONNECT Proxy + Domain Allowlist]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[P2 Credential Isolation (op-proxy)]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[P3 Channel Ownership — Telegram + Email]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[P4 Wire MCP Proxy]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[P5 Wire SecurityPipeline to forward]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Plan AgentShroud Security Hardening — Real Agent Containment]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Pre-Flight Checklist]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Root Causes (5 distinct bugs)]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Tests_7]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Tests_8]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Tests (TDD)]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Tests (TDD)_1]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Tests (TDD)_2]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Verification_9]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Verification_10]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Verification_11]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Verification_12]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Verification_13]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Verification_14]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[Verification_15]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[What Exists]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[What Exists_1]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[What Exists_2]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[What Exists_3]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
-- [[What Exists_4]] - document - docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md
+- [[graphify_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[For --update and --cluster-only_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[For graphify add and --watch_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[For graphify query_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[For the commit hook and native CLAUDE.md integration_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Honesty Rules_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Interpreter guard for subcommands_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Part A - Structural extraction for code files_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Part B - Semantic extraction (parallel subagents)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Part C - Merge AST + semantic into final extraction_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 1 - Ensure graphify is installed_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 2 - Detect files_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 2.5 - Video and audio (only if video files detected)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 3 - Extract entities and relationships_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 5 - Label communities_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Usage_126]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[What You Must Do When Invoked_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[What graphify is for_2]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[hermesskillsgraphifySKILL]] - document - docker/config/hermes/skills/graphify/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

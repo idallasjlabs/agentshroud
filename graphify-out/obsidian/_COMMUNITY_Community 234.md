@@ -1,48 +1,47 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # Community 234
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.notifier()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_answer_callback_error()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_answer_callback_success()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_cleanup_expired_requests()_1]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_get_pending_count()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_allow_always_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_approve_permanent()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_deny()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_deny_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_invalid_format()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_missing_agent_id_safe()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_request_not_found()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_handle_callback_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_notification_recipients_owner_only_by_default()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_notify_pending_failure()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_notify_pending_success()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[.test_risk_emoji_mapping()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[Collaborators are never added to notification_recipients — only owner gets egres]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Denial result also includes agent_id so collaborator can be notified.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Missing agent_id in stored request returns empty string, not a crash.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Permanent approval also includes agent_id in result.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test Telegram egress notification system.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test answer_callback handles errors.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test answering callback query.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test callback for non-existent request.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test cleanup removes expired pending requests.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling deny callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling invalid callback data.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling permanent (allow_always) approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test notification handles API failure gracefully.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test risk level emoji display.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test successful notification sending.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[TestEgressTelegramNotify]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[handle_callback must include agent_id so the proxy can notify the originating co]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[test_egress_telegram_notify.py]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_deception_detection_authority_claims()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_benign_request()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_destructive_command_not_indicated()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_downplaying_language()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_get_stats()_2]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_initialization()_4]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_handles_empty()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_removes_misleading_phrases()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_different_params()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_hex()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_url()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_repeat_request_pattern_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening functionality.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test deception detection with legitimate request.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test description normalization removes misleading language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of URL-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of authoritylegitimacy claims.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of destructive commands not indicated in description.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of downplaying language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of hex-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of misleading descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of repeat request patterns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test getting hardening statistics.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardening initialization.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test normalization handles empty descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different parameters create different fingerprints.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that parameter fingerprinting is consistent.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardening]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,10 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 383]]
-- 2 edges to [[_COMMUNITY_Community 1423]]
+- 4 edges to [[_COMMUNITY_Community 942]]
+- 3 edges to [[_COMMUNITY_Community 1017]]
+- 3 edges to [[_COMMUNITY_Community 1492]]
+- 2 edges to [[_COMMUNITY_Community 1740]]
+- 1 edge to [[_COMMUNITY_Community 1095]]
+- 1 edge to [[_COMMUNITY_Community 453]]
 
 ## Top bridge nodes
-- [[TestEgressTelegramNotify]] - degree 22, connects to 2 communities
-- [[test_egress_telegram_notify.py]] - degree 2, connects to 1 community
-- [[.notifier()]] - degree 2, connects to 1 community
+- [[TestApprovalHardening]] - degree 31, connects to 6 communities

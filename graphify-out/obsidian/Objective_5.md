@@ -1,8 +1,8 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: ".github/agents/i-pr.agent.md"
 type: "document"
 community: "Skill: Pull Request (PR) Generator"
-location: "L13"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED

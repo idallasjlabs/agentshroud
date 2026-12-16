@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EdgeStore"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # tool_risk_config()
@@ -15,7 +15,7 @@ tags:
 - [[Create a test tool risk configuration.]] - `rationale_for` [EXTRACTED]
 - [[ToolRiskConfig]] - `uses` [INFERRED]
 - [[ToolRiskPolicy]] - `uses` [INFERRED]
-- [[fixture_88]] - `references` [EXTRACTED]
+- [[fixture_67]] - `references` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/proxy/dns_forwarder.py"
+source_file: "gateway/skills/scan.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
-location: "L309"
+community: "ScanResult"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/ScanResult
 ---
 
 # main()
 
 ## Connections
-- [[dns_forwarder.py]] - `contains` [EXTRACTED]
-- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
+- [[Recommendation]] - `uses` [INFERRED]
+- [[SkillGuard]] - `calls` [EXTRACTED]
+- [[_build_tree()]] - `calls` [EXTRACTED]
+- [[_print_findings()]] - `calls` [EXTRACTED]
+- [[scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ScanResult

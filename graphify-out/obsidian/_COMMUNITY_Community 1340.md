@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1340
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 13 — QUICK REFERENCE CARD_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 8 — DATA FLOW_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 9 — ERROR CATALOG_1]] - document - .agents/skills/sad/SKILL.md
-- [[SKILL_67]] - document - .agents/skills/sad/SKILL.md
-- [[System Audit & Documentation_1]] - document - .agents/skills/sad/SKILL.md
+- [[.ompagentsvulcan]] - document - .omp/agents/vulcan.md
+- [[Input Requirements_27]] - document - .omp/agents/vulcan.md
+- [[Output Format_42]] - document - .omp/agents/vulcan.md
+- [[Persona_21]] - document - .omp/agents/vulcan.md
+- [[Quality Checklist_27]] - document - .omp/agents/vulcan.md
+- [[Role_90]] - document - .omp/agents/vulcan.md
+- [[System Prompt_21]] - document - .omp/agents/vulcan.md
+- [[User Prompt Template_14]] - document - .omp/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor_5]] - document - .omp/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 

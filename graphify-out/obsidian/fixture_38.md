@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_redteam_probes.py"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/ServiceManager
 ---
 
 # fixture
 
 ## Connections
-- [[pipeline()_1]] - `references` [EXTRACTED]
+- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

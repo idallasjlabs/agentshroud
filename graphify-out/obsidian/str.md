@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/lifespanpy
 ---
 
 # str
 
 ## Connections
-- [[Action]] - `inherits` [EXTRACTED]
-- [[Resource]] - `inherits` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

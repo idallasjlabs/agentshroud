@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 496
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[1. Check MCP Configuration_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[2. Test GitHub MCP Server_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[3. Test Atlassian MCP Server_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[4. Test AWS API MCP Server_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Common Issues & Fixes_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Capabilities_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Workflow_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue AWS credentials not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Atlassian OAuth token expired_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Docker not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue GitHub MCP authentication failed_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue npx not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue uvx not found_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Output Format_90]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Related Skills_76]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Role_235]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[SKILL_107]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[When to Invoke_20]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[.ompagentsi-hdev]] - document - .omp/agents/i-hdev.md
+- [[Guardrails_36]] - document - .omp/agents/i-hdev.md
+- [[Invocation_20]] - document - .omp/agents/i-hdev.md
+- [[Jira ticket — every development batch gets one_12]] - document - .omp/agents/i-hdev.md
+- [[Mode A — Single task_12]] - document - .omp/agents/i-hdev.md
+- [[Mode B — Comprehensive review sweep_14]] - document - .omp/agents/i-hdev.md
+- [[Reviewers and fixer available to you_12]] - document - .omp/agents/i-hdev.md
+- [[Role_217]] - document - .omp/agents/i-hdev.md
+- [[Skill Hermes Dev Workflow (HDEV)_6]] - document - .omp/agents/i-hdev.md
+- [[Step 1 — Sync and confirm clean state_12]] - document - .omp/agents/i-hdev.md
+- [[Step 10 — Notify the owner_12]] - document - .omp/agents/i-hdev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_12]] - document - .omp/agents/i-hdev.md
+- [[Step 12 — Clean up_12]] - document - .omp/agents/i-hdev.md
+- [[Step 2 — Create a branch + worktree_12]] - document - .omp/agents/i-hdev.md
+- [[Step 2b — Create the Jira ticket_12]] - document - .omp/agents/i-hdev.md
+- [[Step 3 — Write and edit code_12]] - document - .omp/agents/i-hdev.md
+- [[Step 4 — Test and lint_12]] - document - .omp/agents/i-hdev.md
+- [[Step 5 — Multi-LLM review_12]] - document - .omp/agents/i-hdev.md
+- [[Step 6 — Build and validate containers_12]] - document - .omp/agents/i-hdev.md
+- [[Step 7 — Update documentation and website_12]] - document - .omp/agents/i-hdev.md
+- [[Step 8 — Update the knowledge graph_12]] - document - .omp/agents/i-hdev.md
+- [[Step 9 — Push and open the PR_12]] - document - .omp/agents/i-hdev.md
+- [[Step 9b — Update the Jira ticket with the PR link_12]] - document - .omp/agents/i-hdev.md
+- [[Tools you have for this workflow_12]] - document - .omp/agents/i-hdev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +39,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_496
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Skill MCP Doctor (MCPM-DOCTOR)_6]] - degree 9, connects to 1 community

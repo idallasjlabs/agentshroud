@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-gitops/SKILL.md
 
 ## Connections
-- [[Skill gitops_1]] - `contains` [EXTRACTED]
+- [[Skill gitops]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

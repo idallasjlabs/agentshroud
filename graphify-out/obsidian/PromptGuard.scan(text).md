@@ -12,6 +12,6 @@ tags:
 # PromptGuard.scan(text)
 
 ## Connections
-- [[Function Details_2]] - `contains` [EXTRACTED]
+- [[Function Details_19]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/prompt_guardpy

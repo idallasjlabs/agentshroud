@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1144
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AWS Agent (Athena data retrieval layer)]] - concept - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[AWS Athena  Data Lake]] - concept - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[i-data README — Data Validation (DATA-VAL)]] - document - docker/config/hermes/skills/i-data/README.md
-- [[i-data SKILL — Data Validation (DATA-VAL)]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[i-eightd README — 8D Root Cause Analysis]] - document - docker/config/hermes/skills/i-eightd/README.md
-- [[i-eightd SKILL — 8D Root Cause Analysis]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[.start-history Epoch Restart Ledger]] - concept - docker/config/hermes/cron/prompts/weekly-hermes-stability-report.txt
+- [[Hermes Failure Scenario Catalog (gateway crash, volume corruption, bot disconnect, dependency outage)]] - concept - docker/config/hermes/cron/prompts/monthly-chaos-engineering-drill.txt
+- [[OpenClaw cron AgentShroud Weekly Summary]] - code - docker/bots/openclaw/config/cron/jobs.json
+- [[Prompt AgentShroud Daily Check-in]] - document - docker/config/hermes/cron/prompts/agentshroud-daily-check-in.txt
+- [[Prompt Monthly Chaos Engineering Drill]] - document - docker/config/hermes/cron/prompts/monthly-chaos-engineering-drill.txt
+- [[Prompt Weekly Hermes Stability Report]] - document - docker/config/hermes/cron/prompts/weekly-hermes-stability-report.txt
+- [[Prompt Weekly Kaizen Review]] - document - docker/config/hermes/cron/prompts/weekly-kaizen-review.txt
+- [[Restart Backoff Pause (5-minute sleep)]] - concept - docker/config/hermes/cron/prompts/weekly-hermes-stability-report.txt
+- [[SHIPPED  FRICTION  IMPROVE Retrospective Format]] - concept - docker/config/hermes/cron/prompts/weekly-kaizen-review.txt
+- [[Telegram Formatting Rule (bold only, no headers or tables)]] - rationale - docker/config/hermes/cron/prompts/agentshroud-daily-check-in.txt
+- [[gateway-exit-diag.log RestartExit Telemetry]] - concept - docker/config/hermes/cron/prompts/weekly-hermes-stability-report.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +26,14 @@ members: 6
 TABLE source_file, type FROM #community/Community_1144
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 1138]]
+- 1 edge to [[_COMMUNITY_Community 916]]
+
+## Top bridge nodes
+- [[OpenClaw cron AgentShroud Weekly Summary]] - degree 4, connects to 2 communities
+- [[Prompt AgentShroud Daily Check-in]] - degree 3, connects to 2 communities
+- [[Telegram Formatting Rule (bold only, no headers or tables)]] - degree 6, connects to 1 community
+- [[Prompt Monthly Chaos Engineering Drill]] - degree 3, connects to 1 community

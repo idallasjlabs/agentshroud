@@ -16,7 +16,7 @@ tags:
 - [[String]] - `imports` [EXTRACTED]
 - [[_random_msg_id()]] - `contains` [EXTRACTED]
 - [[_sse()]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports_from` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports_from` [EXTRACTED]
 - [[test_anthropic_openai_translator.py]] - `imports_from` [EXTRACTED]
 - [[translate_openai_sse_to_anthropic()]] - `contains` [EXTRACTED]
 

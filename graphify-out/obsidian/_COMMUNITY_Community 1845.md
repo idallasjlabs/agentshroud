@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1845
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AWS RDS MCP server]] - concept - .llm_settings/docs/MCP_ADDITIONAL_SERVICES.md
+- [[_oc_config_set()]] - code - docker/scripts/init-openclaw-config.sh
+- [[_sha256()_1]] - code - docker/scripts/init-openclaw-config.sh
+- [[init-openclaw-config.sh]] - code - docker/scripts/init-openclaw-config.sh
+- [[init-openclaw-config.sh script]] - code - docker/scripts/init-openclaw-config.sh
 
 ## Live Query (requires Dataview plugin)
 

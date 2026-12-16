@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "TelegramAPIProxy"
-location: "L3955"
+location: "L3994"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,9 +15,9 @@ tags:
 - [[dot-_collaborator_safe_notice()]] - `calls` [EXTRACTED]
 - [[dot-_contains_critical_collaborator_leakage()]] - `calls` [EXTRACTED]
 - [[dot-_contains_high_risk_collaborator_leakage()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
 - [[dot-_resolve_collaborator_mode()]] - `calls` [EXTRACTED]
-- [[Any_54]] - `references` [EXTRACTED]
+- [[Any_20]] - `references` [EXTRACTED]
 - [[Return a safe-notice replacement when protected content would leak. Critical…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 

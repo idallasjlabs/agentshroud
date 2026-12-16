@@ -29,7 +29,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 2 edges to [[_COMMUNITY_Severity]]
+- 2 edges to [[_COMMUNITY_socmodels.py]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_dot-verify_export_integrity]]
 

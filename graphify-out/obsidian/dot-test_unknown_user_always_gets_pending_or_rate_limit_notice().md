@@ -12,16 +12,16 @@ tags:
 # .test_unknown_user_always_gets_pending_or_rate_limit_notice()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestNoResponseGuarantee]] - `method` [EXTRACTED]
 - [[Unknown users must always receive either a pending notice or a rate-limit…]] - `rationale_for` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[fake_owner_notice()_21]] - `contains` [EXTRACTED]
-- [[fake_owner_notice()_4]] - `indirect_call` [INFERRED]
-- [[fake_send()_23]] - `contains` [EXTRACTED]
-- [[fake_send()_11]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_owner_notice()]] - `contains` [EXTRACTED]
+- [[fake_owner_notice()_6]] - `indirect_call` [INFERRED]
+- [[fake_send()_2]] - `contains` [EXTRACTED]
+- [[fake_send()_14]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/test_unknown_user_always_gets_pending_or_rate_limit_notice

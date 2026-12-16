@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 963
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Input Requirements_69]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Output Format_97]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Persona_55]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Quality Checklist_62]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Role_255]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[SKILL_136]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[System Prompt_55]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[User Prompt Template_27]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Vulcan — Subject Matter Auditor_8]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[0. Session context]] - document - reports/upgrade-2026-09-14.md
+- [[1. Bugs found and fixed in the Sunday-upgrade tooling itself]] - document - reports/upgrade-2026-09-14.md
+- [[2. Baseline (captured before any change)]] - document - reports/upgrade-2026-09-14.md
+- [[3. Vendor version bumps]] - document - reports/upgrade-2026-09-14.md
+- [[4.1 OpenClaw 2026.9.4 — BLOCKED, root cause fully diagnosed]] - document - reports/upgrade-2026-09-14.md
+- [[4.2 Hermes v0.20.6 — BLOCKED after two real fixes landed]] - document - reports/upgrade-2026-09-14.md
+- [[5. CVE matrix updates]] - document - reports/upgrade-2026-09-14.md
+- [[6. Incident during apply exit 50, manual recovery required]] - document - reports/upgrade-2026-09-14.md
+- [[7. Apply  verify — final result PASS]] - document - reports/upgrade-2026-09-14.md
+- [[8. Post-rebuild CVE rescan]] - document - reports/upgrade-2026-09-14.md
+- [[9. Remaining work]] - document - reports/upgrade-2026-09-14.md
+- [[AgentShroud Sunday Upgrade — 2026-09-14 (dev account, agentshroud-bot@marvin)]] - document - reports/upgrade-2026-09-14.md
+- [[Summary line_7]] - document - reports/upgrade-2026-09-14.md
+- [[upgrade-2026-09-14]] - document - reports/upgrade-2026-09-14.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +29,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_963
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Vulcan — Subject Matter Auditor_8]] - degree 9, connects to 1 community

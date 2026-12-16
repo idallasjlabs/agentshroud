@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "MiddlewareManager"
+community: "TestContributingMdAccuracy"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/TestContributingMdAccuracy
 ---
 
 # .readme()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestReadmeAccuracy]] - `method` [EXTRACTED]
 - [[_read_file()]] - `calls` [EXTRACTED]
-- [[fixture_103]] - `references` [EXTRACTED]
+- [[fixture_79]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/TestContributingMdAccuracy

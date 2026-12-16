@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[docker_exec()]] - `calls` [EXTRACTED]
 - [[generate-job-schedule.py]] - `contains` [EXTRACTED]
-- [[main()_38]] - `calls` [EXTRACTED]
+- [[main()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/generate-job-schedulepy

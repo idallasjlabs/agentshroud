@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "asyncio"
+community: "load_config"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/load_config
 ---
 
 # .test_json_api_has_cache_control()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[JSON API responses should have Cache-Control no-store]] - `rationale_for` [EXTRACTED]
 - [[TestGlobalSecurityHeaders]] - `method` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_88]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/load_config

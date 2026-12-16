@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[API Call Structure_1]] - `contains` [EXTRACTED]
-- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_4]] - `contains` [EXTRACTED]
 - [[Audio Quality Settings_1]] - `contains` [EXTRACTED]
-- [[Error Handling_2]] - `contains` [EXTRACTED]
+- [[Error Handling_11]] - `contains` [EXTRACTED]
 - [[Primary API Text-to-Dialogue_1]] - `contains` [EXTRACTED]
 - [[Quick Mode Create Podcast API_1]] - `contains` [EXTRACTED]
 - [[Script Parsing_1]] - `contains` [EXTRACTED]

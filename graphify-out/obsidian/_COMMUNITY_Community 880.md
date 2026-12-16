@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 880
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Guardrails_30]] - document - .opencode/agents/i-odev.md
-- [[Invocation_18]] - document - .opencode/agents/i-odev.md
-- [[Jira ticket — every development batch gets one_11]] - document - .opencode/agents/i-odev.md
-- [[Mode A — Single task_11]] - document - .opencode/agents/i-odev.md
-- [[Mode B — Comprehensive review sweep_13]] - document - .opencode/agents/i-odev.md
-- [[Reviewers and fixer available to you_11]] - document - .opencode/agents/i-odev.md
-- [[Role_202]] - document - .opencode/agents/i-odev.md
-- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - document - .opencode/agents/i-odev.md
-- [[Step 1 — Sync and confirm clean state_11]] - document - .opencode/agents/i-odev.md
-- [[Step 10 — Notify the owner_11]] - document - .opencode/agents/i-odev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_11]] - document - .opencode/agents/i-odev.md
-- [[Step 12 — Clean up_11]] - document - .opencode/agents/i-odev.md
-- [[Step 2 — Create a branch + worktree_11]] - document - .opencode/agents/i-odev.md
-- [[Step 2b — Create the Jira ticket_11]] - document - .opencode/agents/i-odev.md
-- [[Step 3 — Write and edit code_11]] - document - .opencode/agents/i-odev.md
-- [[Step 4 — Test and lint_11]] - document - .opencode/agents/i-odev.md
-- [[Step 5 — Multi-LLM review_11]] - document - .opencode/agents/i-odev.md
-- [[Step 6 — Build and validate containers_11]] - document - .opencode/agents/i-odev.md
-- [[Step 7 — Update documentation and website_11]] - document - .opencode/agents/i-odev.md
-- [[Step 8 — Update the knowledge graph_11]] - document - .opencode/agents/i-odev.md
-- [[Step 9 — Push and open the PR_11]] - document - .opencode/agents/i-odev.md
-- [[Step 9b — Update the Jira ticket with the PR link_11]] - document - .opencode/agents/i-odev.md
-- [[Tools you have for this workflow_11]] - document - .opencode/agents/i-odev.md
-- [[i-odev_3]] - document - .opencode/agents/i-odev.md
+- [[.test_five_sbom_and_trivy_clean()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_sbom_and_trivy_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_with_zero_highs()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_one_when_not_run()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_one_when_only_sbom_exists()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_sbom_has_packages_no_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_with_sbom_trivy_no_criticals_but_has_highs()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_two_empty_sbom()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_zero_when_nothing_present()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_zero_without_sbom()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Return a mock Path that exists and whose glob() returns named mock files.]] - rationale - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreImageIntegrity]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreSupplyChain]] - code - gateway/tests/test_scorecard_scoring.py
+- [[_mock_dir_with_files()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[_mock_missing_dir()]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +30,17 @@ members: 24
 TABLE source_file, type FROM #community/Community_880
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 1174]]
+- 3 edges to [[_COMMUNITY_Community 1243]]
+- 2 edges to [[_COMMUNITY_Community 1754]]
+- 2 edges to [[_COMMUNITY_Community 1504]]
+- 1 edge to [[_COMMUNITY_Community 1601]]
+
+## Top bridge nodes
+- [[_mock_dir_with_files()]] - degree 13, connects to 5 communities
+- [[TestScoreImageIntegrity]] - degree 7, connects to 2 communities
+- [[_mock_missing_dir()]] - degree 6, connects to 2 communities
+- [[TestScoreSupplyChain]] - degree 6, connects to 1 community
+- [[.test_one_when_not_run()]] - degree 2, connects to 1 community

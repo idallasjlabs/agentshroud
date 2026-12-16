@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 1380
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Added_5]] - document - CHANGELOG.md
-- [[Added_13]] - document - CHANGELOG.md
-- [[Changed_2]] - document - CHANGELOG.md
-- [[Fixed_6]] - document - CHANGELOG.md
-- [[Fixed_16]] - document - CHANGELOG.md
-- [[Security_12]] - document - CHANGELOG.md
-- [[Security_17]] - document - CHANGELOG.md
-- [[Security_20]] - document - CHANGELOG.md
-- [[Summary_6]] - document - CHANGELOG.md
-- [[Summary_19]] - document - CHANGELOG.md
-- [[Summary_24]] - document - CHANGELOG.md
-- [[0.1.0 - 2026-02-16]] - document - CHANGELOG.md
-- [[0.7.0 - 2026-02-25]] - document - CHANGELOG.md
-- [[1.3.0 Reliability (2026-07-21)]] - document - CHANGELOG.md
+- [[Check Status]] - document - docker/README.md
+- [[Hermes  HCI]] - document - docker/README.md
+- [[Port Reference]] - document - docker/README.md
+- [[Start the Stack]] - document - docker/README.md
+- [[Stop the Stack]] - document - docker/README.md
+- [[Test Chat]] - document - docker/README.md
+- [[Usage_27]] - document - docker/README.md
+- [[View Logs]] - document - docker/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 773]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 1255]]
-- 3 edges to [[_COMMUNITY_Community 1386]]
-- 1 edge to [[_COMMUNITY_Community 2039]]
-- 1 edge to [[_COMMUNITY_Community 2016]]
+- 1 edge to [[_COMMUNITY_Community 654]]
 
 ## Top bridge nodes
-- [[Security_12]] - degree 9, connects to 5 communities
-- [[1.3.0 Reliability (2026-07-21)]] - degree 10, connects to 4 communities
-- [[0.7.0 - 2026-02-25]] - degree 9, connects to 3 communities
-- [[0.1.0 - 2026-02-16]] - degree 7, connects to 3 communities
+- [[Usage_27]] - degree 8, connects to 1 community

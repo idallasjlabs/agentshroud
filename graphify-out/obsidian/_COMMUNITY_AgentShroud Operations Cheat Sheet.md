@@ -9,11 +9,10 @@ members: 20
 
 ## Members
 - [[AgentShroud Operations Cheat Sheet]] - document - CHEATSHEET.md
-- [[CHEATSHEET_6]] - document - CHEATSHEET.md
+- [[CHEATSHEET_8]] - document - CHEATSHEET.md
 - [[Colima VM]] - document - CHEATSHEET.md
 - [[Container Basics]] - document - CHEATSHEET.md
 - [[Hermes Agent Management]] - document - CHEATSHEET.md
-- [[Hermes Bot]] - concept - README.md
 - [[Hermes Control Interface (HCI)]] - concept - CHEATSHEET.md
 - [[Host IPs (extra_hosts)]] - document - CHEATSHEET.md
 - [[Key Paths]] - document - CHEATSHEET.md
@@ -22,12 +21,13 @@ members: 20
 - [[OpenClaw (Bot) Management]] - document - CHEATSHEET.md
 - [[SOC API]] - concept - CHEATSHEET.md
 - [[SOC API — Common Queries]] - document - CHEATSHEET.md
-- [[Secrets_3]] - document - CHEATSHEET.md
+- [[Secrets]] - document - CHEATSHEET.md
 - [[Security Scanners]] - document - CHEATSHEET.md
 - [[Telegram Bot Commands (Owner)]] - document - CHEATSHEET.md
-- [[Tests_5]] - document - CHEATSHEET.md
+- [[Tests_4]] - document - CHEATSHEET.md
 - [[Upgrades & Rollbacks]] - document - CHEATSHEET.md
 - [[Web Management UI]] - document - CHEATSHEET.md
+- [[asb Wrapper Script]] - concept - CHEATSHEET.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,10 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Quickstart]]
 - 1 edge to [[_COMMUNITY_AgentShroud™ Security Policy]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ README]]
 
 ## Top bridge nodes
-- [[AgentShroud Operations Cheat Sheet]] - degree 20, connects to 2 communities
-- [[Hermes Bot]] - degree 2, connects to 1 community
+- [[AgentShroud Operations Cheat Sheet]] - degree 20, connects to 1 community

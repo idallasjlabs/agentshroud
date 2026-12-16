@@ -18,7 +18,7 @@ tags:
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestProxyInterception]] - `method` [EXTRACTED]
-- [[asyncio_1]] - `references` [EXTRACTED]
-- [[check_async()_31]] - `contains` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
+- [[check_async()_65]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

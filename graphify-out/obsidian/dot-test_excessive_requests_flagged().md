@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor_behavior.py"
 type: "code"
-community: "_fake_stats"
+community: "KillSwitchMonitor"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_fake_stats
+  - community/KillSwitchMonitor
 ---
 
 # .test_excessive_requests_flagged()
 
 ## Connections
 - [[KillSwitchMonitor]] - `calls` [EXTRACTED]
-- [[TestAnomalyDetection]] - `method` [EXTRACTED]
+- [[TestAnomalyDetection_1]] - `method` [EXTRACTED]
 - [[_fake_stats()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_fake_stats
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

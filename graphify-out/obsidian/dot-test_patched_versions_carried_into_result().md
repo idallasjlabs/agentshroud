@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[TestUpstreamAlertDedup]] - `method` [EXTRACTED]
-- [[__enter__()_2]] - `contains` [EXTRACTED]
-- [[__exit__()_2]] - `contains` [EXTRACTED]
-- [[read()_4]] - `contains` [EXTRACTED]
+- [[__enter__()]] - `contains` [EXTRACTED]
+- [[__exit__()]] - `contains` [EXTRACTED]
+- [[read()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestUpstreamAlertDedup

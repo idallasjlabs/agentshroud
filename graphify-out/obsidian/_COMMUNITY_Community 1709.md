@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1709
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Stale Cron Session Claim Cleanup]] - rationale - docker/config/openclaw/cron/JOBS-REFERENCE.md
+- [[Blue Team Security Auditor (SEC-DEFENSE)_2]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[Purpose_149]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[Related Skills_79]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[Usage_89]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
+- [[openclawskillsi-sec-defenseREADME]] - document - docker/config/openclaw/skills/i-sec-defense/README.md
 
 ## Live Query (requires Dataview plugin)
 

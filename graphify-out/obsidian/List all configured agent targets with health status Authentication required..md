@@ -12,6 +12,6 @@ tags:
 # List all configured agent targets with health status Authentication required.
 
 ## Connections
-- [[list_agents()_1]] - `rationale_for` [EXTRACTED]
+- [[list_agents()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy

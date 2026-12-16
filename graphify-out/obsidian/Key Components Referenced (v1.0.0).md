@@ -12,6 +12,6 @@ tags:
 # Key Components Referenced (v1.0.0)
 
 ## Connections
-- [[Summary_18]] - `contains` [EXTRACTED]
+- [[Summary_15]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud

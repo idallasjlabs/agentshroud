@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1855
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[cd (Continuous Delivery) SKILL stub (OpenClaw)]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
+- [[Notes_4]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
+- [[POST_FABLE5_TASK_DELEGATION]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
+- [[Post-fable-5 Task Delegation]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
+- [[Task list]] - document - docs/planning/v1.0/POST_FABLE5_TASK_DELEGATION.md
 
 ## Live Query (requires Dataview plugin)
 

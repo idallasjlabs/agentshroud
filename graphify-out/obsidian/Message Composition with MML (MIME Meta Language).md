@@ -18,7 +18,7 @@ tags:
 - [[MML Tag Reference]] - `contains` [EXTRACTED]
 - [[MML for Rich Emails]] - `contains` [EXTRACTED]
 - [[Plain Text Body]] - `contains` [EXTRACTED]
-- [[Tips_4]] - `contains` [EXTRACTED]
+- [[Tips_2]] - `contains` [EXTRACTED]
 - [[message-composition]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language

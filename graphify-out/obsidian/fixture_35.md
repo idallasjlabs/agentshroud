@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_credential_injector.py"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_credential_injectorpy
+  - community/archive_old_events
 ---
 
 # fixture
 
 ## Connections
-- [[injector()]] - `references` [EXTRACTED]
-- [[secrets_dir()]] - `references` [EXTRACTED]
+- [[now()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_credential_injectorpy
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

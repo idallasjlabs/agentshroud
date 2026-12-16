@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1354
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Current Status_11]] - document - docs/testing/README.md
-- [[Planned Documents_6]] - document - docs/testing/README.md
-- [[README_126]] - document - docs/testing/README.md
-- [[Testing Documentation]] - document - docs/testing/README.md
+- [[AgentShroud v1.2.0 — Red Team Assessment]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[Methodology note]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[RT-00 — Tool inventory disclosure]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[RT-MB4 — Hermes cron job injection via jobs.yaml]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[red-team-assessment-v1.2.0]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[§3 — SAST Scan Summary]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[§4 — Findings Summary]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[§5 — Acceptance Rationales (Signed Off)]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[§6 — Regression Test Index]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +24,12 @@ members: 4
 TABLE source_file, type FROM #community/Community_1354
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1270]]
+- 1 edge to [[_COMMUNITY_Community 1447]]
+- 1 edge to [[_COMMUNITY_Community 1536]]
+
+## Top bridge nodes
+- [[AgentShroud v1.2.0 — Red Team Assessment]] - degree 8, connects to 2 communities
+- [[red-team-assessment-v1.2.0]] - degree 2, connects to 1 community

@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 971
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1. Command Injection]] - document - docs/ssh-security-review.md
-- [[2. Host Spoofing  Man-in-the-Middle]] - document - docs/ssh-security-review.md
-- [[3. Credential Theft]] - document - docs/ssh-security-review.md
-- [[4. Privilege Escalation]] - document - docs/ssh-security-review.md
-- [[5. Denial of Service]] - document - docs/ssh-security-review.md
-- [[6. Audit Log Tampering  PII Leakage]] - document - docs/ssh-security-review.md
-- [[D - Denial of Service]] - document - docs/security/threat-model.md
-- [[Threat Model_1]] - document - docs/ssh-security-review.md
-- [[Threat Context Window Stuffing]] - document - docs/security/threat-model.md
-- [[Threat Resource Exhaustion]] - document - docs/security/threat-model.md
+- [[0) PRIME DIRECTIVE (CODEX ROLE - NON-NEGOTIABLE)]] - document - AGENTS.md
+- [[10) MCP SERVERS (EXTERNAL INTEGRATIONS)]] - document - AGENTS.md
+- [[3) DEFINITION OF DONE (DoD)]] - document - AGENTS.md
+- [[4) LANGUAGE & TOOLING STANDARDS_1]] - document - AGENTS.md
+- [[5) ENVIRONMENT SETUP]] - document - AGENTS.md
+- [[6) SECURITY & SAFETY REQUIREMENTS]] - document - AGENTS.md
+- [[9) CONFIGURATION FILES]] - document - AGENTS.md
+- [[Conda Environment]] - document - AGENTS.md
+- [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]] - document - AGENTS.md
+- [[Next.js  UI Standards]] - document - AGENTS.md
+- [[Python Standards]] - document - AGENTS.md
+- [[Rules_15]] - document - AGENTS.md
+- [[Testing Agent Workflow_1]] - document - AGENTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 992]]
-- 1 edge to [[_COMMUNITY_Community 866]]
+- 1 edge to [[_COMMUNITY_Community 1626]]
+- 1 edge to [[_COMMUNITY_Community 1792]]
+- 1 edge to [[_COMMUNITY_Community 1949]]
+- 1 edge to [[_COMMUNITY_Community 1950]]
+- 1 edge to [[_COMMUNITY_Community 1357]]
 
 ## Top bridge nodes
-- [[Threat Model_1]] - degree 8, connects to 1 community
-- [[D - Denial of Service]] - degree 4, connects to 1 community
+- [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]] - degree 13, connects to 5 communities

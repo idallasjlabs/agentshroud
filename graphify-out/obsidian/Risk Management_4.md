@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-pm.md"
+source_file: "docker/config/openclaw/skills/i-pm/SKILL.md"
 type: "document"
-community: "Community 1046"
-location: "L137"
+community: "Community 653"
+location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1046
+  - community/Community_653
 ---
 
 # Risk Management
@@ -16,4 +16,4 @@ tags:
 - [[Known Risks_4]] - `contains` [EXTRACTED]
 - [[Skill Project Management (PM)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1046
+#graphify/document #graphify/EXTRACTED #community/Community_653

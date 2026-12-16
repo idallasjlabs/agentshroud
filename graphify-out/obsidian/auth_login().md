@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[Exchange gateway token for a session cookie.]] - `rationale_for` [EXTRACTED]
-- [[JSONResponse]] - `references` [EXTRACTED]
+- [[JSONResponse_1]] - `references` [EXTRACTED]
 - [[LoginRequest]] - `references` [EXTRACTED]
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[issue_session_token()]] - `calls` [EXTRACTED]
-- [[post]] - `references` [EXTRACTED]
+- [[post_8]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

@@ -12,6 +12,6 @@ tags:
 # Security Controls
 
 ## Connections
-- [[Playwright_3]] - `contains` [EXTRACTED]
+- [[Playwright_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Playwright

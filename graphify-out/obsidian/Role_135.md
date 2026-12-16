@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pr.agent.md"
+source_file: "docker/config/hermes/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 1953"
-location: "L13"
+community: "Community 379"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1953
+  - community/Community_379
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_3]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1953
+#graphify/document #graphify/EXTRACTED #community/Community_379

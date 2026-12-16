@@ -12,6 +12,6 @@ tags:
 # TelegramAPIProxy.get_stats()
 
 ## Connections
-- [[Function Details_16]] - `contains` [EXTRACTED]
+- [[Function Details_35]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/telegram_proxypy

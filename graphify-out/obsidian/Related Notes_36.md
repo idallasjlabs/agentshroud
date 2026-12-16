@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/falco-rules.md"
+source_file: "docs/vault/05 - Dependencies/openclaw.md"
 type: "document"
-community: "falco-rules.yaml"
-location: "L64"
+community: "OpenClaw"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/falco-rulesyaml
+  - community/OpenClaw
 ---
 
 # Related Notes
 
 ## Connections
-- [[falco-rules.yaml]] - `contains` [EXTRACTED]
+- [[OpenClaw_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/falco-rulesyaml
+#graphify/document #graphify/EXTRACTED #community/OpenClaw

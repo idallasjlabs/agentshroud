@@ -16,19 +16,19 @@ members: 21
 - [[browser_specific_settings]] - code - browser-extension/manifest.json
 - [[default_popup]] - code - browser-extension/manifest.json
 - [[default_title]] - code - browser-extension/manifest.json
-- [[description_15]] - code - browser-extension/manifest.json
+- [[description_10]] - code - browser-extension/manifest.json
 - [[gecko]] - code - browser-extension/manifest.json
 - [[host_permissions]] - code - browser-extension/manifest.json
 - [[icons]] - code - browser-extension/manifest.json
 - [[id]] - code - browser-extension/manifest.json
 - [[manifest_version]] - code - browser-extension/manifest.json
-- [[name_5]] - code - browser-extension/manifest.json
+- [[name_4]] - code - browser-extension/manifest.json
 - [[open_in_tab]] - code - browser-extension/manifest.json
 - [[options_ui]] - code - browser-extension/manifest.json
 - [[page]] - code - browser-extension/manifest.json
-- [[permissions]] - code - browser-extension/manifest.json
+- [[permissions_1]] - code - browser-extension/manifest.json
 - [[service_worker]] - code - browser-extension/manifest.json
-- [[version_7]] - code - browser-extension/manifest.json
+- [[version_6]] - code - browser-extension/manifest.json
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,6 +12,6 @@ tags:
 # .test_get_config_reads_yaml()
 
 ## Connections
-- [[TestConfig]] - `method` [EXTRACTED]
+- [[TestConfig_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestConfig

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ProjectConfig]] - `uses` [INFERRED]
-- [[fixture_16]] - `references` [EXTRACTED]
+- [[fixture_28]] - `references` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TeamsConfig

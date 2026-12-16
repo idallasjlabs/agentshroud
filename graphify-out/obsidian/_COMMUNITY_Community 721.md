@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 721
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[01-enforce-by-default]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Constraints_9]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Evidence_1]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Flip core security modules from monitor to enforce mode]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Problem_4]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Remediation_2]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Root Cause_3]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Severity_4]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Step 1 Change default mode in gateway configuration]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Step 2 Add a permissive mode flag for development]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Step 3 Add a startup warning for monitor mode]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Step 4 Document the risk of monitor mode]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Step 5 Update docker-compose.yml defaults]] - document - docs/planning/redteam/01-enforce-by-default.md
-- [[Verification_3]] - document - docs/planning/redteam/01-enforce-by-default.md
+- [[Dialogue Adaptations_5]] - document - .github/agents/i-socrates.agent.md
+- [[Dialogue Techniques_5]] - document - .github/agents/i-socrates.agent.md
+- [[EXPERT_5]] - document - .github/agents/i-socrates.agent.md
+- [[ElevenLabs v3 Audio Tags_5]] - document - .github/agents/i-socrates.agent.md
+- [[Episode Closing (Mandatory for OKE)_5]] - document - .github/agents/i-socrates.agent.md
+- [[Expert Persona_5]] - document - .github/agents/i-socrates.agent.md
+- [[HOST_5]] - document - .github/agents/i-socrates.agent.md
+- [[Input Requirements_74]] - document - .github/agents/i-socrates.agent.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_5]] - document - .github/agents/i-socrates.agent.md
+- [[Output Format_108]] - document - .github/agents/i-socrates.agent.md
+- [[Persona_58]] - document - .github/agents/i-socrates.agent.md
+- [[Quality Checklist_66]] - document - .github/agents/i-socrates.agent.md
+- [[Role_282]] - document - .github/agents/i-socrates.agent.md
+- [[Socrates — Dialogue Architect_8]] - document - .github/agents/i-socrates.agent.md
+- [[Speaker Definitions_5]] - document - .github/agents/i-socrates.agent.md
+- [[System Prompt_58]] - document - .github/agents/i-socrates.agent.md
+- [[User Prompt Template_26]] - document - .github/agents/i-socrates.agent.md
+- [[i-socrates.agent]] - document - .github/agents/i-socrates.agent.md
 
 ## Live Query (requires Dataview plugin)
 

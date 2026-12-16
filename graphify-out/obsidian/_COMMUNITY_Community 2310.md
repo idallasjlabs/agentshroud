@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[sbom-verify.sh]] - code - scripts/testing/sbom-verify.sh
-- [[sbom-verify.sh script]] - code - scripts/testing/sbom-verify.sh
+- [[.opencodeagentsi-kaizen]] - document - .opencode/agents/i-kaizen.md
+- [[Skill kaizen_6]] - document - .opencode/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,6 +12,6 @@ tags:
 # WAL Mode
 
 ## Connections
-- [[aiosqlite_1]] - `contains` [EXTRACTED]
+- [[aiosqlite]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/aiosqlite

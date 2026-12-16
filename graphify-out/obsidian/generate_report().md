@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "code"
-community: "generate_report"
+community: "test_security_toolchain.py"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_report
+  - community/test_security_toolchainpy
 ---
 
 # generate_report()
@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[dot-test_generate_report()]] - `calls` [EXTRACTED]
 - [[dot-test_history_persistence()]] - `calls` [EXTRACTED]
-- [[Any_24]] - `references` [EXTRACTED]
+- [[Any_23]] - `references` [EXTRACTED]
 - [[Generate a full health report. Args summaries Dict mapping tool name to…]] - `rationale_for` [EXTRACTED]
-- [[Path_20]] - `references` [EXTRACTED]
+- [[Path_27]] - `references` [EXTRACTED]
 - [[calculate_overall_score()]] - `calls` [EXTRACTED]
 - [[calculate_tool_score()]] - `calls` [EXTRACTED]
 - [[get_trend()]] - `calls` [EXTRACTED]
-- [[health_report.py_2]] - `contains` [EXTRACTED]
+- [[health_report.py]] - `contains` [EXTRACTED]
 - [[save_to_history()]] - `calls` [EXTRACTED]
 - [[score_to_grade()]] - `calls` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_report
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

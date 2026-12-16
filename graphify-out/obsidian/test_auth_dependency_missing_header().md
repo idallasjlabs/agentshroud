@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test auth dependency with missing Authorization header]] - `rationale_for` [EXTRACTED]
-- [[asyncio_6]] - `references` [EXTRACTED]
+- [[asyncio_17]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
 - [[test_auth.py]] - `contains` [EXTRACTED]
 

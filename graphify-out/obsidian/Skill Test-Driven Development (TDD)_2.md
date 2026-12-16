@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-tdd.agent.md"
+source_file: ".opencode/agents/i-tdd.md"
 type: "document"
 community: "Skill: Test-Driven Development (TDD)"
-location: "L13"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,12 +12,12 @@ tags:
 # Skill: Test-Driven Development (TDD)
 
 ## Connections
-- [[Anti-Patterns to Flag_6]] - `contains` [EXTRACTED]
+- [[dot-opencodeagentsi-tdd]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_5]] - `contains` [EXTRACTED]
 - [[Core Discipline Red → Green → Refactor_2]] - `contains` [EXTRACTED]
-- [[Role_45]] - `contains` [EXTRACTED]
-- [[Rules_6]] - `contains` [EXTRACTED]
+- [[Role_10]] - `contains` [EXTRACTED]
+- [[Rules_5]] - `contains` [EXTRACTED]
 - [[Stack-Specific Testing Patterns_2]] - `contains` [EXTRACTED]
 - [[Test Structure_2]] - `contains` [EXTRACTED]
-- [[i-tdd.agent]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

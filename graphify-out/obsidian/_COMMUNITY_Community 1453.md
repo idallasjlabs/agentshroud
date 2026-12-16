@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1453
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[extraction-spec_1]] - document - docker/config/hermes/skills/graphify/references/extraction-spec.md
-- [[graphify reference extraction subagent prompt_1]] - document - docker/config/hermes/skills/graphify/references/extraction-spec.md
+- [[Get Shit Done (GSD) Governance Cadence]] - concept - docs/architecture/agentic-os.md
+- [[CICD Pipeline Integration Guide]] - document - docs/api/integration-guide.md
+- [[CICD Quality Gates (14 jobs, 6 workflows)]] - concept - docs/architecture/agentic-os.md
+- [[Gap Analysis & Recommendations]] - concept - docs/architecture/agentic-os.md
+- [[Git Worktrees (..agentshroud-worktrees)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.svg
+- [[GitHub Actions CI (test + lint + security-scan)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.svg
+- [[PrePost Tool Hook Enforcement Layer]] - concept - docs/architecture/agentic-os.md
 
 ## Live Query (requires Dataview plugin)
 

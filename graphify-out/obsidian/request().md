@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "_patch_http_connection"
-location: "L71"
+community: "._run_proxy"
+location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_http_connection
+  - community/_run_proxy
 ---
 
 # request()
 
 ## Connections
-- [[dot-connect()_2]] - `calls` [EXTRACTED]
-- [[_patch_http_connection()]] - `contains` [EXTRACTED]
+- [[dot-_run_proxy()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_http_connection
+#graphify/code #graphify/EXTRACTED #community/_run_proxy

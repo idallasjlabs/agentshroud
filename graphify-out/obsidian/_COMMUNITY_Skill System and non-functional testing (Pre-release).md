@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[Owned testing types_5]] - document - .agents/skills/i-system-nfr/SKILL.md
 - [[Skill System and non-functional testing (Pre-release)]] - document - .agents/skills/i-system-nfr/SKILL.md
-- [[Steps_5]] - document - .agents/skills/i-system-nfr/SKILL.md
+- [[Steps_6]] - document - .agents/skills/i-system-nfr/SKILL.md
 - [[i-system-nfrSKILL]] - document - .agents/skills/i-system-nfr/SKILL.md
 
 ## Live Query (requires Dataview plugin)

@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/approval_queue/enhanced_queue.py"
+source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L88"
+community: "EdgeStore"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # .initialize()
 
 ## Connections
-- [[dot-_schedule_timeout()]] - `calls` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
-- [[Initialize the store and restore pending items.]] - `rationale_for` [EXTRACTED]
+- [[ApprovalStore]] - `method` [EXTRACTED]
+- [[Open the database and create the schema. Idempotent a second call must not…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

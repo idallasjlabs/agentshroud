@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1093
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Deployment Matrix  (Direct to Prod)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[GitHub Actions Best Practices_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Quality Gates  (execution order)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Review Flags  (block the merge)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Role_261]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[SKILL_151]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
-- [[Skill CICD Pipeline Advisor (CICD)_7]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[._check_base64()]] - code - gateway/proxy/url_analyzer.py
+- [[.flagged()_1]] - code - gateway/proxy/url_analyzer.py
+- [[A single finding from URL analysis.]] - rationale - gateway/proxy/url_analyzer.py
+- [[Check for base64-encoded data in URL path and query values.]] - rationale - gateway/proxy/url_analyzer.py
+- [[Enum_6]] - code
+- [[Result of analyzing a URL.]] - rationale - gateway/proxy/url_analyzer.py
+- [[URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…]] - rationale - gateway/proxy/url_analyzer.py
+- [[URLAnalysisResult]] - code - gateway/proxy/url_analyzer.py
+- [[URLFinding]] - code - gateway/proxy/url_analyzer.py
+- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
+- [[str_5]] - code
+- [[url_analyzer.py_2]] - code - gateway/proxy/url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 1094]]
+- 3 edges to [[_COMMUNITY_Community 1248]]
+- 2 edges to [[_COMMUNITY_Community 1396]]
+- 1 edge to [[_COMMUNITY_Community 1333]]
+- 1 edge to [[_COMMUNITY_Community 1332]]
+- 1 edge to [[_COMMUNITY_Community 548]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[Skill CICD Pipeline Advisor (CICD)_7]] - degree 7, connects to 1 community
+- [[url_analyzer.py_2]] - degree 9, connects to 4 communities
+- [[URLVerdict]] - degree 8, connects to 4 communities
+- [[._check_base64()]] - degree 6, connects to 2 communities
+- [[URLAnalysisResult]] - degree 5, connects to 1 community
+- [[URLFinding]] - degree 4, connects to 1 community

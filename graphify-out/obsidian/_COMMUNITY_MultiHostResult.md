@@ -38,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_multi_host_test.py]]
 - 4 edges to [[_COMMUNITY_test_multi_host_test.py]]
+- 4 edges to [[_COMMUNITY_multi_host_test.py]]
 - 2 edges to [[_COMMUNITY_run_multi_host]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "code"
-community: "._relay"
+community: "HTTPConnectProxy"
 location: "L539"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_relay
+  - community/HTTPConnectProxy
 ---
 
 # ._relay_and_scan()
@@ -20,4 +20,4 @@ tags:
 - [[StreamReader_2]] - `references` [EXTRACTED]
 - [[StreamWriter_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_relay
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

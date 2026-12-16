@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 34
 ---
 
 # Community 235
 
-**Members:** 26 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[._store_path()]] - code - gateway/tests/test_rbac.py
@@ -28,12 +28,20 @@ members: 26
 - [[.test_revoke_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
 - [[.test_unpause_returns_false_on_inner_write_error()]] - code - gateway/tests/test_rbac.py
 - [[.test_unpause_returns_false_on_io_error()]] - code - gateway/tests/test_rbac.py
-- [[Bug 1 RBACConfig.__post_init__ must exclude persisted-removed IDs from the]] - rationale - gateway/tests/test_rbac.py
-- [[Bug 1 revoking a hardcoded default (never in approved_collaborators.json)]] - rationale - gateway/tests/test_rbac.py
+- [[Bug 1 RBACConfig.__post_init__ must exclude persisted-removed IDs from the…]] - rationale - gateway/tests/test_rbac.py
+- [[Bug 1 revoking a hardcoded default (never in approved_collaborators.json) must…]] - rationale - gateway/tests/test_rbac.py
 - [[Pausing is access-gating only, not a roleremoval change (constraint check).]] - rationale - gateway/tests/test_rbac.py
 - [[TestCollaboratorPersistence]] - code - gateway/tests/test_rbac.py
 - [[Writes to one exclusion set must not clobber the other persisted keys.]] - rationale - gateway/tests/test_rbac.py
-- [[removed_collaborator_ids  paused_collaborator_ids share approved_collaborators.]] - rationale - gateway/tests/test_rbac.py
+- [[boom()_6]] - code - gateway/tests/test_rbac.py
+- [[boom()_7]] - code - gateway/tests/test_rbac.py
+- [[boom()_8]] - code - gateway/tests/test_rbac.py
+- [[boom()_9]] - code - gateway/tests/test_rbac.py
+- [[boom()_10]] - code - gateway/tests/test_rbac.py
+- [[boom()_11]] - code - gateway/tests/test_rbac.py
+- [[boom()_12]] - code - gateway/tests/test_rbac.py
+- [[boom()_13]] - code - gateway/tests/test_rbac.py
+- [[removed_collaborator_ids  paused_collaborator_ids share…]] - rationale - gateway/tests/test_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,12 +51,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 194]]
+- 3 edges to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[TestCollaboratorPersistence]] - degree 30, connects to 3 communities
-- [[.test_removed_hardcoded_collaborator_excluded_from_effective_set()]] - degree 4, connects to 1 community
-- [[.test_pause_does_not_remove_from_collaborator_role()]] - degree 4, connects to 1 community
-- [[.test_removed_dynamic_collaborator_excluded_from_effective_set()]] - degree 3, connects to 1 community
+- [[TestCollaboratorPersistence]] - degree 24, connects to 1 community

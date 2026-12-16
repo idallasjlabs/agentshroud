@@ -1,30 +1,30 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "code"
-community: "lifespan.py"
+community: "WebProxy"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/WebProxy
 ---
 
 # WebProxyConfig
 
 ## Connections
-- [[dot-__init__()_156]] - `calls` [EXTRACTED]
-- [[dot-__init__()_159]] - `references` [EXTRACTED]
+- [[dot-__init__()_230]] - `calls` [EXTRACTED]
+- [[dot-__init__()_119]] - `references` [EXTRACTED]
 - [[dot-allowlist_config()]] - `calls` [EXTRACTED]
 - [[dot-get_domain_settings()]] - `method` [EXTRACTED]
 - [[dot-is_domain_allowed()]] - `method` [EXTRACTED]
 - [[dot-is_domain_denied()]] - `method` [EXTRACTED]
-- [[dot-test_case_insensitive()_2]] - `calls` [EXTRACTED]
-- [[dot-test_custom_denylist()]] - `calls` [EXTRACTED]
+- [[dot-test_case_insensitive()_3]] - `calls` [EXTRACTED]
+- [[dot-test_custom_denylist()_1]] - `calls` [EXTRACTED]
 - [[dot-test_custom_domain_size_limit()]] - `calls` [EXTRACTED]
 - [[dot-test_default_mode_is_denylist()]] - `calls` [EXTRACTED]
 - [[dot-test_different_domains_independent()]] - `calls` [EXTRACTED]
 - [[dot-test_empty_allowlist_blocks_everything()]] - `calls` [EXTRACTED]
-- [[dot-test_exact_match()]] - `calls` [EXTRACTED]
+- [[dot-test_exact_match()_1]] - `calls` [EXTRACTED]
 - [[dot-test_get_domain_settings_custom()]] - `calls` [EXTRACTED]
 - [[dot-test_rate_limit_blocks_excess()]] - `calls` [EXTRACTED]
 - [[dot-test_wildcard_does_not_match_other_root()]] - `calls` [EXTRACTED]
@@ -36,12 +36,12 @@ tags:
 - [[TestAllowlistMode]] - `uses` [INFERRED]
 - [[TestDomainDenylist]] - `uses` [INFERRED]
 - [[TestIsDomainAllowed]] - `uses` [INFERRED]
-- [[TestRateLimiting_1]] - `uses` [INFERRED]
+- [[TestRateLimiting_3]] - `uses` [INFERRED]
 - [[TestResponseSizeLimits]] - `uses` [INFERRED]
 - [[TestWebProxyConfig]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
 - [[_allowlist_proxy()]] - `calls` [EXTRACTED]
-- [[config()_2]] - `uses` [INFERRED]
+- [[config()_4]] - `uses` [INFERRED]
 - [[http_proxy.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[web_config.py_2]] - `contains` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

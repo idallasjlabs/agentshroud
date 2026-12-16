@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-20-dev.md"
 type: "document"
-community: "Community 1407"
+community: "Community 964"
 location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1407
+  - community/Community_964
 ---
 
 # Git hygiene
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Appendix Detailed preflighttroubleshooting log]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1407
+#graphify/document #graphify/EXTRACTED #community/Community_964

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-final.md"
 type: "document"
-community: "Community 1183"
+community: "Community 317"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1183
+  - community/Community_317
 ---
 
 # AgentShroud Phase Review — 2026-02-24-final
@@ -20,4 +20,4 @@ tags:
 - [[6. Conclusion — Mission-Critical Security Infrastructure Delivered]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-24-final]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1183
+#graphify/document #graphify/EXTRACTED #community/Community_317

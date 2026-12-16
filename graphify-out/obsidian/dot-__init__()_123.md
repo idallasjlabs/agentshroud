@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L108"
+community: "make_httpx_fetcher"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/make_httpx_fetcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_124]] - `calls` [EXTRACTED]
-- [[_Denied]] - `method` [EXTRACTED]
+- [[_FakeStreamResponse_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

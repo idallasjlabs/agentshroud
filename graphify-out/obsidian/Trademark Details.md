@@ -1,17 +1,17 @@
 ---
 source_file: "docs/project/legal/TRADEMARK.md"
 type: "document"
-community: "AgentShroud™ Brand Guidelines"
+community: "README.md"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/READMEmd
 ---
 
 # Trademark Details
 
 ## Connections
-- [[Trademark Notice_2]] - `contains` [EXTRACTED]
+- [[Trademark Notice]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/READMEmd

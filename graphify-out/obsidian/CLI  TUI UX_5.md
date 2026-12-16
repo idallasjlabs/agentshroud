@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 384"
-location: "L195"
+community: "Community 303"
+location: "L199"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_303
 ---
 
 # CLI / TUI UX
@@ -15,4 +15,4 @@ tags:
 - [[CLI UX Rules_5]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_384
+#graphify/document #graphify/EXTRACTED #community/Community_303

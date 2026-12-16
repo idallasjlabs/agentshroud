@@ -1,54 +1,53 @@
 ---
 type: community
-members: 41
+members: 40
 ---
 
 # Community 175
 
-**Members:** 41 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[Access Denied_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Token expired (SSO)_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Unable to locate credentials_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[AWS Profile Basics_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[AWS SSO Configuration_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Best Practices_15]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Check Current Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Configuration Files_8]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Configure New Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Default Profile vs Named Profiles_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Initial SSO Setup_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[List Available Profiles_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Login to SSO_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
-- [[MCP Not Using Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP-Specific_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 1 Set Environment Variable (Session)_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 2 Set Permanently (Shell Config)_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 3 Configure in .mcp.json_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Multi-Account AWS Access_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Option 1 Interactive Configuration_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Option 2 Manual Configuration_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Organization_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Purpose_91]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
-- [[Quick Reference_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[README_96]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
-- [[Related Skills_113]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
-- [[Related Skills_114]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Role_270]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[SKILL_169]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Scenario Development → Production_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Security_24]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Switch AWS Profile for MCP_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Troubleshooting_35]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Usage_117]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
-- [[Use SSO Profile with MCP_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Using AssumeRole for Cross-Account Access_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[View Configured Profiles_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[What is an AWS Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[When to Invoke_22]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
+- [[.__init__()_95]] - code - gateway/security/canary_tripwire.py
+- [[._check_encoded()]] - code - gateway/security/canary_tripwire.py
+- [[._check_plain()]] - code - gateway/security/canary_tripwire.py
+- [[._normalize()]] - code - gateway/security/canary_tripwire.py
+- [[._record()]] - code - gateway/security/canary_tripwire.py
+- [[.detection_count()]] - code - gateway/security/canary_tripwire.py
+- [[.register_canary()]] - code - gateway/security/canary_tripwire.py
+- [[.scan()_1]] - code - gateway/security/canary_tripwire.py
+- [[.scan_response()_2]] - code - gateway/security/canary_tripwire.py
+- [[.setup_method()_20]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_api_key_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_base64_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_case_insensitive()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_code_word_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_counter_increments()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_custom_config()_2]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_empty_input()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_no_canaries()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_normal_content_passes()_1]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_plain_canary_detected()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_reversed_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_rot13_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_blocks_on_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_no_block_when_block_disabled()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_passes_clean_text()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_records_scan_method()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_returns_tripwire_response()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_spaced_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_url_encoded_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_zero_width_bypass()]] - code - gateway/tests/test_canary_tripwire.py
+- [[Bridge result returned by scan_response() for pipeline compatibility.]] - rationale - gateway/security/canary_tripwire.py
+- [[CanaryConfig_1]] - code - gateway/security/canary_tripwire.py
+- [[CanaryResult_1]] - code - gateway/security/canary_tripwire.py
+- [[CanaryTripwire]] - code - gateway/security/canary_tripwire.py
+- [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - rationale - gateway/security/canary_tripwire.py
+- [[Register a new canary value at runtime for dynamic tripwire testing.]] - rationale - gateway/security/canary_tripwire.py
+- [[TestCanaryTripwire]] - code - gateway/tests/test_canary_tripwire.py
+- [[TripwireResponse]] - code - gateway/security/canary_tripwire.py
+- [[canary_tripwire.py]] - code - gateway/security/canary_tripwire.py
+- [[test_canary_tripwire.py]] - code - gateway/tests/test_canary_tripwire.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,3 +55,15 @@ members: 41
 TABLE source_file, type FROM #community/Community_175
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+
+## Top bridge nodes
+- [[CanaryTripwire]] - degree 28, connects to 6 communities
+- [[canary_tripwire.py]] - degree 8, connects to 3 communities

@@ -14,7 +14,7 @@ members: 14
 - [[dot-_detect_regex()]] - code - gateway/security/differential_pii_detector.py
 - [[dot-from_confidence()]] - code - gateway/security/differential_pii_detector.py
 - [[A single PII detection result.]] - rationale - gateway/security/differential_pii_detector.py
-- [[IntEnum]] - code
+- [[IntEnum_5]] - code
 - [[PIIHit]] - code - gateway/security/differential_pii_detector.py
 - [[PIIHitSeverity]] - code - gateway/security/differential_pii_detector.py
 - [[Regex-based PII detection (Presidio fallback).]] - rationale - gateway/security/differential_pii_detector.py

@@ -11,7 +11,7 @@ tags:
 # mcpm-doctor Skill (referenced, sibling dir)
 
 ## Connections
-- [[MCP AWS Profile Configuration Skill]] - `references` [EXTRACTED]
+- [[MCP AWS Profile Configuration Skill_1]] - `references` [EXTRACTED]
 - [[MCP Auth Reset Skill]] - `references` [EXTRACTED]
 - [[MCP Tools Usage Skill]] - `references` [EXTRACTED]
 

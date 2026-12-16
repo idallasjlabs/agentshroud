@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "AsyncMock"
+community: "_audit_entry"
 location: "L503"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/_audit_entry
 ---
 
 # TestCollectRecentEvents
@@ -17,7 +17,7 @@ tags:
 - [[dot-test_severity_filter_drops_lower()]] - `method` [EXTRACTED]
 - [[dot-test_store_error_returns_empty()]] - `method` [EXTRACTED]
 - [[SecurityEvent]] - `uses` [INFERRED]
-- [[Severity]] - `uses` [INFERRED]
+- [[Severity_1]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/EXTRACTED #community/_audit_entry

@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 2193"
+community: "Community 2029"
 location: "L203"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2193
+  - community/Community_2029
 ---
 
 # Role & Restrictions
@@ -16,4 +16,4 @@ tags:
 - [[What Copilot CLI CAN Do (in this repo)]] - `contains` [EXTRACTED]
 - [[What Copilot CLI CANNOT Do (in this repo)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2193
+#graphify/document #graphify/EXTRACTED #community/Community_2029

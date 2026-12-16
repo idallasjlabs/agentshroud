@@ -12,6 +12,6 @@ tags:
 # Rewrite ``status`` / ``mitigation`` / ``defense_layers`` in place. For each…
 
 ## Connections
-- [[rewrite_registry_text()]] - `rationale_for` [EXTRACTED]
+- [[rewrite_registry_text()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/triage-cve-mitigationspy

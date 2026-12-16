@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "TestInspectorEdgeCases"
+community: "test_mcp_proxy.py"
 location: "L1117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInspectorEdgeCases
+  - community/test_mcp_proxypy
 ---
 
 # TestInspectorEdgeCases
@@ -22,4 +22,4 @@ tags:
 - [[FindingType]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInspectorEdgeCases
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

@@ -12,7 +12,7 @@ tags:
 # sidecar.py
 
 ## Connections
-- [[ScanRequest_1]] - `contains` [EXTRACTED]
+- [[ScanRequest]] - `contains` [EXTRACTED]
 - [[ScanResponse]] - `contains` [EXTRACTED]
 - [[SidecarScanner]] - `contains` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `imports_from` [EXTRACTED]

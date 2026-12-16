@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1949
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Branch Naming]] - document - .agents/agents/i-gg.md
-- [[Commit Messages  (Conventional Commits)]] - document - .agents/agents/i-gg.md
-- [[Emergency Hotfix]] - document - .agents/agents/i-gg.md
-- [[Mandatory Workflow  (10 steps)]] - document - .agents/agents/i-gg.md
-- [[Protected Branch]] - document - .agents/agents/i-gg.md
-- [[REFUSE These]] - document - .agents/agents/i-gg.md
-- [[Role_14]] - document - .agents/agents/i-gg.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)]] - document - .agents/agents/i-gg.md
-- [[i-gg]] - document - .agents/agents/i-gg.md
+- [[1) REPOSITORY OVERVIEW]] - document - AGENTS.md
+- [[Primary Focus_1]] - document - AGENTS.md
+- [[Supporting Integrations]] - document - AGENTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +18,9 @@ members: 9
 TABLE source_file, type FROM #community/Community_1949
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 971]]
+
+## Top bridge nodes
+- [[1) REPOSITORY OVERVIEW]] - degree 3, connects to 1 community

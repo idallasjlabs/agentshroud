@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
 community: "MiddlewareResult"
-location: "L9428"
+location: "L9544"
 tags:
   - graphify/code
   - graphify/INFERRED

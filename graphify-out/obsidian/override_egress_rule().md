@@ -12,7 +12,7 @@ tags:
 # override_egress_rule()
 
 ## Connections
-- [[dot-from_dict()_3]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_10]] - `calls` [EXTRACTED]
 - [[Action]] - `uses` [INFERRED]
 - [[Add or override a specific egress domain rule (CC-10). Supports optional scope…]] - `rationale_for` [EXTRACTED]
 - [[ApprovalMode]] - `uses` [INFERRED]
@@ -20,9 +20,9 @@ tags:
 - [[EgressScope]] - `uses` [INFERRED]
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[post]] - `references` [EXTRACTED]
+- [[post_8]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

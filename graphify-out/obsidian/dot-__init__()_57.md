@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/soc/websocket.py"
+source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "SOCWebSocketHandler"
-location: "L38"
+community: "RateLimitGuard"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/RateLimitGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
-- [[WebSocket_1]] - `references` [EXTRACTED]
+- [[FakeClock_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

@@ -12,6 +12,6 @@ tags:
 # Build the ADF (Atlassian Document Format) body for POST .../comment.
 
 ## Connections
-- [[build_comment_payload()_1]] - `rationale_for` [EXTRACTED]
+- [[build_comment_payload()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/jira_dev_ticketpy

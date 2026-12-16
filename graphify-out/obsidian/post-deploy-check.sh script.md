@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_svc_container()]] - `calls` [EXTRACTED]
-- [[check()_16]] - `calls` [EXTRACTED]
+- [[check()_17]] - `calls` [EXTRACTED]
 - [[deployment_mode_resolve()]] - `calls` [EXTRACTED]
 - [[deployment_runs_edge()]] - `calls` [EXTRACTED]
 - [[deployment_runs_local_agents()]] - `calls` [EXTRACTED]

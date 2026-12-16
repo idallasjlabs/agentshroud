@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
 community: "._rewrite_known_runtime_errors"
-location: "L926"
+location: "L965"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

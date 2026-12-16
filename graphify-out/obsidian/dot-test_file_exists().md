@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestAllExampleConfigsExist]] - `method` [EXTRACTED]
-- [[parametrize_17]] - `references` [EXTRACTED]
+- [[parametrize_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L451"
+community: "TestPresidioPathContract"
+location: "L277"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - graphify/INFERRED
+  - community/TestPresidioPathContract
 ---
 
 # _boom()
 
 ## Connections
-- [[test_audit_verify_chain_raises()]] - `contains` [EXTRACTED]
+- [[dot-test_presidio_exception_falls_back_to_regex()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/INFERRED #community/TestPresidioPathContract

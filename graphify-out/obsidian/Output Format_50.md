@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-oracle.agent.md"
+source_file: ".cursor/agents/hermes.md"
 type: "document"
-community: "Community 1982"
-location: "L31"
+community: "Community 1367"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1982
+  - community/Community_1367
 ---
 
 # Output Format
 
 ## Connections
-- [[Oracle — Feedback Analyst_4]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1982
+#graphify/document #graphify/EXTRACTED #community/Community_1367

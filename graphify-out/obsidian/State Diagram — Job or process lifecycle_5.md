@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ti.md"
+source_file: ".github/agents/i-ti.agent.md"
 type: "document"
-community: "Community 898"
-location: "L164"
+community: "Community 550"
+location: "L168"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_898
+  - community/Community_550
 ---
 
 # State Diagram — Job or process lifecycle
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Diagram Types and Data Lakehouse Examples_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_898
+#graphify/document #graphify/EXTRACTED #community/Community_550

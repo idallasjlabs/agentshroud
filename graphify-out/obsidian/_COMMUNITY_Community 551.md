@@ -1,30 +1,35 @@
 ---
 type: community
-members: 17
+members: 22
 ---
 
 # Community 551
 
-**Members:** 17 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Follow-up (within 48 hours)_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Glue Job Rollback_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Immediate (within 2 hours)_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Incident Response Workflow_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Phase 1 ASSESS (Max 5 minutes)_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Phase 3 MITIGATE (Rollback First!)_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Post-Incident_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Post-Mortem Template_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Role_244]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[S3 Data Rollback_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[SKILL_117]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Severity Matrix_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Skill Incident Response (INCIDENT)_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Step Function Rollback_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
-- [[Zabbix Rollback_6]] - document - docker/config/hermes/skills/i-production/SKILL.md
+- [[1. Generate the voice gateway token]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[2. Create `wifi_credentials.h`]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[3. Start the voice gateway]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[4. Enable Tailscale Funnel]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[5. Build and flash the firmware]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Adding a future agent_1]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Agent toggle (MUTE button — BSP_BUTTON_MUTE)]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Architecture_7]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Installation_3]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Physical button (top button — BSP_BUTTON_MAIN)]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Prerequisites_9]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Security notes]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Success pattern — `docker logs agentshroud-voice-gateway`]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Tap to talk]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Troubleshooting_33]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Updating the firmware (OTA — the normal deploy path)]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Usage_106]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Voice volume]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Voice-gateway configuration (env vars, set in `dockerdocker-compose.yml`)]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[Wake word]] - document - docs/integrations/voice-terminal-esp32-s3.md
+- [[voice-terminal-esp32-s3]] - document - docs/integrations/voice-terminal-esp32-s3.md
 
 ## Live Query (requires Dataview plugin)
 

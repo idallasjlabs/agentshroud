@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/LOG_LEVEL.md"
+source_file: "docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md"
 type: "document"
-community: "LOG_LEVEL"
+community: "OPENCLAW_SANDBOX_MODE"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LOG_LEVEL
+  - community/OPENCLAW_SANDBOX_MODE
 ---
 
 # Description
 
 ## Connections
-- [[LOG_LEVEL_1]] - `contains` [EXTRACTED]
+- [[OPENCLAW_DISABLE_HOST_FILESYSTEM_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LOG_LEVEL
+#graphify/document #graphify/EXTRACTED #community/OPENCLAW_SANDBOX_MODE

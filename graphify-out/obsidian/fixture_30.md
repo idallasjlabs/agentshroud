@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyVault"
+community: "test_chat_completions_alias.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/test_chat_completions_aliaspy
 ---
 
 # fixture
 
 ## Connections
-- [[config()]] - `references` [EXTRACTED]
-- [[vault()]] - `references` [EXTRACTED]
+- [[client()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/EXTRACTED #community/test_chat_completions_aliaspy

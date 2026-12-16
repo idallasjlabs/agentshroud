@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-bdd/SKILL.md
 
 ## Connections
-- [[Skill bdd_4]] - `contains` [EXTRACTED]
+- [[Skill bdd_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-bdd/SKILLmd

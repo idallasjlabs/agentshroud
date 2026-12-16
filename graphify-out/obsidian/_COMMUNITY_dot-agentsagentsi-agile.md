@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-agile]] - document - .agents/agents/i-agile.md
-- [[Skill agile_1]] - document - .agents/agents/i-agile.md
+- [[Skill agile]] - document - .agents/agents/i-agile.md
 
 ## Live Query (requires Dataview plugin)
 

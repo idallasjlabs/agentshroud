@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2023
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[4. Technical Environment Baseline]] - document - .github/copilot-instructions.md
-- [[AI Workflow]] - document - .github/copilot-instructions.md
-- [[BESS Systems]] - document - .github/copilot-instructions.md
-- [[Cloud Infrastructure (AWS)]] - document - .github/copilot-instructions.md
-- [[Data Architecture]] - document - .github/copilot-instructions.md
-- [[Local Development Environment]] - document - .github/copilot-instructions.md
-- [[Programming Languages]] - document - .github/copilot-instructions.md
+- [[.test_logging()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that appropriate logging occurs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[patch_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
+- 1 edge to [[_COMMUNITY_Community 324]]
 
 ## Top bridge nodes
-- [[4. Technical Environment Baseline]] - degree 7, connects to 1 community
+- [[.test_logging()]] - degree 3, connects to 1 community

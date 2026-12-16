@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-gg.md"
+source_file: ".agents/skills/i-ab/SKILL.md"
 type: "document"
-community: "Community 1962"
-location: "L9"
+community: "Community 831"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1962
+  - community/Community_831
 ---
 
 # Role
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - `contains` [EXTRACTED]
+- [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1962
+#graphify/document #graphify/EXTRACTED #community/Community_831

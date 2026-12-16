@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 648
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Check A — Substantive change on the losing side_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Check B — Tied to a real ticket_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Check C — Still broken at HEAD (not self-healed)_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Guardrails_36]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Invocation Forms_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Jira  PR Comment Format_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Role_256]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[SKILL_138]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Step 1 — Verify the script exists_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Step 2 — Determine the target_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Step 3 — Run the audit script_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Step 4 — Triage each finding_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Step 5 — Classify findings_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
-- [[Step 6 — Output the report_7]] - document - docker/config/openclaw/skills/i-ab/SKILL.md
+- [[Anti-Patterns to Flag_29]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Brand Audit Checklist_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Brand System Components_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Color Token Definition_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Core Discipline Audit → Define → Apply → Enforce_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Deck  Slide Master Rules_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Dependencies_20]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Diagram Theme Block (Mermaid)_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[File & Directory Conventions_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[HTML  CSS Brand Variables_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Patterns by Output Type_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Role_168]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Rules_31]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Skill Branding Specialist (BS)_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Typography Scale_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Validate contrast ratio_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Voice & Tone Guide_1]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[hermesskillsi-bsSKILL]] - document - docker/config/hermes/skills/i-bs/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +36,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[Skill Audit Branch (AB) — Merge Regression Detection_7]] - degree 12, connects to 1 community
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_1]] - degree 10, connects to 1 community
+- [[Skill Branding Specialist (BS)_1]] - degree 8, connects to 1 community
+- [[Validate contrast ratio_1]] - degree 2, connects to 1 community

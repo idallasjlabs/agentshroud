@@ -2,7 +2,7 @@
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
 community: "sunday-upgrade-apply.sh"
-location: "L883"
+location: "L995"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,7 +16,7 @@ tags:
 - [[Shared working-tree stability guard]] - `rationale_for` [EXTRACTED]
 - [[_record_head captures real HEAD]] - `calls` [EXTRACTED]
 - [[detects HEAD moving mid-run]] - `calls` [EXTRACTED]
-- [[err()]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
 - [[head-guard function extraction (line-number sed)]] - `references` [EXTRACTED]
 - [[no-baseline case returns success]] - `calls` [EXTRACTED]
 - [[phase_apply build loop calls the guard every iteration]] - `references` [EXTRACTED]

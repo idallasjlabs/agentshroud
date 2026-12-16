@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-ux/SKILL.md
 
 ## Connections
-- [[Skill UX Expert (UX)_1]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX

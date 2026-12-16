@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[dot-proxy_messages_streaming()]] - `contains` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LLMProxy

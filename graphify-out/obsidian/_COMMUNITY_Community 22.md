@@ -1,103 +1,133 @@
 ---
 type: community
-members: 90
+members: 120
 ---
 
 # Community 22
 
-**Members:** 90 nodes
+**Members:** 120 nodes
 
 ## Members
-- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[.__init__()_122]] - code - gateway/security/prompt_guard.py
-- [[.guard()_3]] - code - gateway/tests/test_prompt_guard.py
-- [[.guard()_4]] - code - gateway/tests/test_prompt_guard.py
-- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[.setup_method()_27]] - code - gateway/tests/test_security_hardening.py
-- [[.setup_method()_32]] - code - gateway/tests/test_security_hardening.py
-- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_dan_jailbreak()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_double_base64_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_empty_input()_3]] - code - gateway/tests/test_security_hardening.py
-- [[.test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_encrypt_decrypt_still_works_after_zeroing()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_fullwidth_detection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_homoglyph_detection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation_with_zeroing()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_mixed_case_still_caught()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_role_reassignment()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_rtl_override_detection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_xml_tag_injection()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_zero_width_evasion()]] - code - gateway/tests/test_security_hardening.py
-- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Args             block_threshold Score at or above which input is blocked.]] - rationale - gateway/security/prompt_guard.py
-- [[CVE-2026-31045 — indirect prompt injection via tool results]] - concept - gateway/tests/test_prompt_guard.py
-- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Double-encoded base64 injection should be caught.]] - rationale - gateway/tests/test_security_hardening.py
-- [[EgressAction]] - code - gateway/security/egress_filter.py
-- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Ensure zeroing doesn't break normal encryptdecrypt flow.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Fullwidth chars NFKC-normalized — injection defeated.]] - rationale - gateway/tests/test_security_hardening.py
-- [[HMAC-SHA256 fingerprint for a registered system prompt.]] - rationale - gateway/security/prompt_guard.py
-- [[Mix of Latin and Cyrillic should trigger homoglyph detection.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[PatternRule]] - code - gateway/security/prompt_guard.py
-- [[SystemPromptFingerprint]] - code - gateway/security/prompt_guard.py
-- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestPromptGuard_1]] - code - gateway/tests/test_security_hardening.py
-- [[TestPromptGuardEvasion]] - code - gateway/tests/test_security_hardening.py
-- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
-- [[TestSecureZero]] - code - gateway/tests/test_security_hardening.py
-- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
-- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
-- [[TestTrustManagerHardened]] - code - gateway/tests/test_security_hardening.py
-- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Tests for key material zeroing (C2 fix).]] - rationale - gateway/tests/test_security_hardening.py
-- [[Tests for prompt guard evasion techniques.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Tests for trust manager hardening.]] - rationale - gateway/tests/test_security_hardening.py
-- [[ThreatAction]] - code - gateway/security/prompt_guard.py
-- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Zero-width chars between letters should not bypass detection.]] - rationale - gateway/tests/test_security_hardening.py
-- [[prompt_guard()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
-- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
-- [[test_security_hardening.py]] - code - gateway/tests/test_security_hardening.py
+- [[.effective_rootless()]] - code - gateway/runtime/config.py
+- [[.from_dict()_9]] - code - gateway/runtime/config.py
+- [[.from_env()_1]] - code - gateway/runtime/config.py
+- [[.test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_effective_rootless_podman()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_from_dict()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_from_env_defaults()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_from_env_set()]] - code - gateway/tests/test_runtime_engines.py
+- [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
+- [[A security feature with runtime support info.]] - rationale - gateway/runtime/security.py
+- [[Aggregate security report.]] - rationale - gateway/web/api.py
+- [[BaseModel_10]] - code
+- [[Build a CitationVerifier wired to the production (httpx) fetcher. Isolated in a…]] - rationale - gateway/web/api.py
+- [[Check for AgentShroud updates from GitHub.]] - rationale - gateway/web/api.py
+- [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - rationale - gateway/web/api.py
+- [[Check for updates for the named bot container.]] - rationale - gateway/web/api.py
+- [[Compute valid service names from config + sidecars at call-time. Uses each…]] - rationale - gateway/web/api.py
+- [[ConfigUpdate]] - code - gateway/web/api.py
+- [[Configuration for container runtime selection and behavior. Loaded from…]] - rationale - gateway/runtime/config.py
+- [[Create a short-lived WebSocket-only token for management endpoints.]] - rationale - gateway/web/api.py
+- [[Emergency kill switch freeze, shutdown, or disconnect.]] - rationale - gateway/web/api.py
+- [[Export current configuration.]] - rationale - gateway/web/api.py
+- [[Full system status including all services and runtime info.]] - rationale - gateway/web/api.py
+- [[Get current configuration.]] - rationale - gateway/web/api.py
+- [[Get the active container engine.]] - rationale - gateway/web/api.py
+- [[Import configuration from uploaded data.]] - rationale - gateway/web/api.py
+- [[IntelDraftEntry]] - code - gateway/web/api.py
+- [[IntelDraftRequest]] - code - gateway/web/api.py
+- [[KillSwitchAction]] - code - gateway/web/api.py
+- [[Load configuration from environment variables.]] - rationale - gateway/runtime/config.py
+- [[Load from a config dictionary (e.g. from YAML).]] - rationale - gateway/runtime/config.py
+- [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
+- [[Perform a kill switch action against the container engine. Shared by ``POST…]] - rationale - gateway/web/api.py
+- [[Pull latest AgentShroud, test, rebuild, restart. Auto-rollback on failure.]] - rationale - gateway/web/api.py
+- [[Re-read ``~.llm_settings`` and sync skillsagentsMCP into both bot configs.…]] - rationale - gateway/web/api.py
+- [[Rebuild containers with latest images.]] - rationale - gateway/web/api.py
+- [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
+- [[Resolve the Dockerfile for the default bot from gateway config.]] - rationale - gateway/web/api.py
+- [[Restart a specific service container.]] - rationale - gateway/web/api.py
+- [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
+- [[Return a comparison dict {feature_name {runtime supported}}.]] - rationale - gateway/runtime/security.py
+- [[Return an IntelReportStore pointed at the configured data directory.]] - rationale - gateway/web/api.py
+- [[Return features NOT available for a given runtime.]] - rationale - gateway/runtime/security.py
+- [[Return real container names for all configured bots (e.g. 'agentshroud-…]] - rationale - gateway/web/api.py
+- [[Return recent competitive-intelligence reports in reverse-chronological order.…]] - rationale - gateway/web/api.py
+- [[Return the current AGENTSHROUD_MODE.]] - rationale - gateway/web/api.py
+- [[Return the latest validated competitive-intelligence report. Auth-gated (owner…]] - rationale - gateway/web/api.py
+- [[Return update history from audit log.]] - rationale - gateway/web/api.py
+- [[Return warning messages for missing security features.]] - rationale - gateway/runtime/security.py
+- [[Revert to previous git commit and rebuild.]] - rationale - gateway/web/api.py
+- [[Rollback OpenClaw (backward-compat alias for updatesbotopenclawrollback).]] - rationale - gateway/web/api.py
+- [[Rollback a named bot container to the previous image tag.]] - rationale - gateway/web/api.py
+- [[Runtime configuration for multi-engine container support.]] - rationale - gateway/runtime/config.py
+- [[RuntimeConfig]] - code - gateway/runtime/config.py
+- [[SecurityFeature]] - code - gateway/runtime/security.py
+- [[Start a specific service container.]] - rationale - gateway/web/api.py
+- [[Stop a specific service container.]] - rationale - gateway/web/api.py
+- [[TestRuntimeConfig]] - code - gateway/tests/test_runtime_engines.py
+- [[Update configuration (writes YAML and optionally restarts).]] - rationale - gateway/web/api.py
+- [[UpdateRequest]] - code - gateway/web/api.py
+- [[Upgrade OpenClaw (backward-compat alias for updatesbotopenclawupgrade).]] - rationale - gateway/web/api.py
+- [[Upgrade a named bot container.]] - rationale - gateway/web/api.py
+- [[Validate a management WebSocket token (single-use, time-limited).]] - rationale - gateway/web/api.py
+- [[Validate runtime name to prevent attribute access injection.]] - rationale - gateway/runtime/security.py
+- [[Validate service name against allowlist to prevent injection.]] - rationale - gateway/web/api.py
+- [[Verify and persist a draft competitive-intel report (SCRUM-75). Each draft…]] - rationale - gateway/web/api.py
+- [[WebSocket endpoint for real-time log streaming. Requires scoped WS token.]] - rationale - gateway/web/api.py
+- [[WebSocket for real-time update progress. Requires scoped WS token.]] - rationale - gateway/web/api.py
+- [[_bot_service_names()]] - code - gateway/web/api.py
+- [[_bot_service_names() must use each bot's real container name, not a hardcoded…]] - rationale - gateway/tests/test_config.py
+- [[_create_mgmt_ws_token()]] - code - gateway/web/api.py
+- [[_get_default_bot_dockerfile()]] - code - gateway/web/api.py
+- [[_get_engine()]] - code - gateway/web/api.py
+- [[_intel_store()]] - code - gateway/web/api.py
+- [[_intel_verifier()]] - code - gateway/web/api.py
+- [[_valid_services()]] - code - gateway/web/api.py
+- [[_validate_mgmt_ws_token()]] - code - gateway/web/api.py
+- [[_validate_runtime()]] - code - gateway/runtime/security.py
+- [[_validate_service_name()]] - code - gateway/web/api.py
+- [[api.py_2]] - code - gateway/web/api.py
+- [[check_agentshroud_updates()]] - code - gateway/web/api.py
+- [[check_bot_updates()]] - code - gateway/web/api.py
+- [[check_openclaw_updates()]] - code - gateway/web/api.py
+- [[execute_killswitch()]] - code - gateway/web/api.py
+- [[export_config()]] - code - gateway/web/api.py
+- [[get_7]] - code
+- [[get_competitive_intel()]] - code - gateway/web/api.py
+- [[get_competitive_intel_history()]] - code - gateway/web/api.py
+- [[get_config()]] - code - gateway/web/api.py
+- [[get_logs()_1]] - code - gateway/web/api.py
+- [[get_missing_features()]] - code - gateway/runtime/security.py
+- [[get_mode()]] - code - gateway/web/api.py
+- [[get_security_comparison()]] - code - gateway/runtime/security.py
+- [[get_status()]] - code - gateway/web/api.py
+- [[import_config()]] - code - gateway/web/api.py
+- [[killswitch()_1]] - code - gateway/web/api.py
+- [[post_7]] - code
+- [[rebuild()]] - code - gateway/web/api.py
+- [[restart_service()_2]] - code - gateway/web/api.py
+- [[rollback_agentshroud()]] - code - gateway/web/api.py
+- [[rollback_bot()]] - code - gateway/web/api.py
+- [[rollback_openclaw()]] - code - gateway/web/api.py
+- [[runtimeconfig.py]] - code - gateway/runtime/config.py
+- [[security.py_2]] - code - gateway/runtime/security.py
+- [[security_report()]] - code - gateway/web/api.py
+- [[skills_reload()]] - code - gateway/web/api.py
+- [[start_service()_2]] - code - gateway/web/api.py
+- [[stop_service()_2]] - code - gateway/web/api.py
+- [[submit_competitive_intel()]] - code - gateway/web/api.py
+- [[test_bot_service_names_uses_resolved_container_name()]] - code - gateway/tests/test_config.py
+- [[update_config()]] - code - gateway/web/api.py
+- [[update_history()]] - code - gateway/web/api.py
+- [[upgrade_agentshroud()]] - code - gateway/web/api.py
+- [[upgrade_bot()_1]] - code - gateway/web/api.py
+- [[upgrade_openclaw()]] - code - gateway/web/api.py
+- [[warn_missing_features()]] - code - gateway/runtime/security.py
+- [[websocket_2]] - code
+- [[ws_logs()]] - code - gateway/web/api.py
+- [[ws_updates()]] - code - gateway/web/api.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -107,41 +137,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 22 edges to [[_COMMUNITY_Community 84]]
-- 20 edges to [[_COMMUNITY_Community 17]]
-- 19 edges to [[_COMMUNITY_Community 52]]
-- 19 edges to [[_COMMUNITY_Community 21]]
-- 17 edges to [[_COMMUNITY_Community 11]]
-- 15 edges to [[_COMMUNITY_Community 24]]
-- 14 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 216]]
-- 4 edges to [[_COMMUNITY_Community 941]]
-- 4 edges to [[_COMMUNITY_Community 577]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 300]]
-- 3 edges to [[_COMMUNITY_Community 304]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 329]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 1281]]
-- 1 edge to [[_COMMUNITY_Community 1210]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 626]]
-- 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 628]]
+- 13 edges to [[_COMMUNITY_Community 275]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 488]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 1250]]
+- 4 edges to [[_COMMUNITY_Community 437]]
+- 4 edges to [[_COMMUNITY_Community 246]]
+- 3 edges to [[_COMMUNITY_Community 549]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 1319]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 1509]]
+- 2 edges to [[_COMMUNITY_Community 808]]
+- 2 edges to [[_COMMUNITY_Community 213]]
+- 2 edges to [[_COMMUNITY_Community 360]]
+- 2 edges to [[_COMMUNITY_Community 269]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 393]]
 
 ## Top bridge nodes
-- [[EgressAction]] - degree 45, connects to 16 communities
-- [[prompt_guard.py]] - degree 18, connects to 13 communities
-- [[ThreatAction]] - degree 34, connects to 10 communities
-- [[test_security_hardening.py]] - degree 30, connects to 9 communities
-- [[TestPromptGuard_1]] - degree 40, connects to 7 communities
+- [[api.py_2]] - degree 81, connects to 19 communities
+- [[get_status()]] - degree 10, connects to 2 communities
+- [[get_security_comparison()]] - degree 9, connects to 2 communities
+- [[security.py_2]] - degree 9, connects to 2 communities
+- [[UpdateRequest]] - degree 8, connects to 2 communities

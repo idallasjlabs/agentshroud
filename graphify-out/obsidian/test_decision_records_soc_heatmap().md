@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MCPPolicyEngine]] - `calls` [EXTRACTED]
 - [[MonkeyPatch]] - `references` [EXTRACTED]
-- [[_base_config()]] - `calls` [EXTRACTED]
+- [[_base_config()_1]] - `calls` [EXTRACTED]
 - [[_fake_record()]] - `indirect_call` [INFERRED]
 - [[evaluate() records the decision for the SOC module heat-map.]] - `rationale_for` [EXTRACTED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]

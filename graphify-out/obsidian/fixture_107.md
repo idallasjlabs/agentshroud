@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PermissionLevel"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionLevel
+  - community/test_observatory_modepy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_3]] - `references` [EXTRACTED]
-- [[mgr()_2]] - `references` [EXTRACTED]
+- [[client()_15]] - `references` [EXTRACTED]
+- [[reset_env_and_task()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionLevel
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

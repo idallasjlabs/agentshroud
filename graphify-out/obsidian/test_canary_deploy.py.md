@@ -15,7 +15,7 @@ tags:
 - [[TestDryRun]] - `contains` [EXTRACTED]
 - [[TestGuard]] - `contains` [EXTRACTED]
 - [[Tests for scriptscanary-deploy.sh (SCRUM-62 bluegreen canary). Exercised via…]] - `rationale_for` [EXTRACTED]
-- [[_run()_2]] - `contains` [EXTRACTED]
+- [[_run()_13]] - `contains` [EXTRACTED]
 - [[test_help_prints_usage()]] - `contains` [EXTRACTED]
 - [[test_script_exists_and_is_executable()]] - `contains` [EXTRACTED]
 - [[test_syntax_is_valid()]] - `contains` [EXTRACTED]

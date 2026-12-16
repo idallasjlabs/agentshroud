@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[SessionManager]] - `calls` [INFERRED]
-- [[TestRateLimiting_3]] - `method` [EXTRACTED]
+- [[TestRateLimiting_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

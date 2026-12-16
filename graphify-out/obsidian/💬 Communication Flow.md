@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Identity Reference - AgentShroud System]] - `contains` [EXTRACTED]
-- [[Via Control UI_1]] - `contains` [EXTRACTED]
-- [[Via Telegram_2]] - `contains` [EXTRACTED]
+- [[Via Control UI]] - `contains` [EXTRACTED]
+- [[Via Telegram]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Identity_Reference_-_AgentShroud_System

@@ -12,6 +12,6 @@ tags:
 # SubagentMonitor.kill_agent(session_id, agent_id)
 
 ## Connections
-- [[Function Details_3]] - `contains` [EXTRACTED]
+- [[Function Details_20]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

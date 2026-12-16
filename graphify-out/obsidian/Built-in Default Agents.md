@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 1992"
+community: "Community 1427"
 location: "L332"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1992
+  - community/Community_1427
 ---
 
 # Built-in Default Agents
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1992
+#graphify/document #graphify/EXTRACTED #community/Community_1427

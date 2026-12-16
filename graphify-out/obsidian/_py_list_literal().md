@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Render a Python list-of-strings literal matching the file's style.]] - `rationale_for` [EXTRACTED]
-- [[rewrite_registry_text()]] - `calls` [EXTRACTED]
+- [[rewrite_registry_text()_1]] - `calls` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

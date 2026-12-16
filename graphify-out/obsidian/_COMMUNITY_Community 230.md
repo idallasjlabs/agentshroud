@@ -8,40 +8,40 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[.__init__()_41]] - code - gateway/proxy/mcp_inspector.py
-- [[.__init__()_43]] - code - gateway/proxy/mcp_proxy.py
-- [[.__init__()_44]] - code - gateway/proxy/mcp_proxy.py
-- [[.__init__()_46]] - code - gateway/proxy/mcp_proxy.py
-- [[._redact_pii()]] - code - gateway/proxy/mcp_inspector.py
-- [[._scan_text()]] - code - gateway/proxy/mcp_inspector.py
-- [[._scan_value()]] - code - gateway/proxy/mcp_inspector.py
-- [[._should_block()]] - code - gateway/proxy/mcp_inspector.py
-- [[.has_findings()]] - code - gateway/proxy/mcp_inspector.py
-- [[.highest_threat()]] - code - gateway/proxy/mcp_inspector.py
-- [[.inspect_tool_call()]] - code - gateway/proxy/mcp_inspector.py
-- [[.inspect_tool_result()]] - code - gateway/proxy/mcp_inspector.py
-- [[Any_27]] - code - gateway/proxy/mcp_inspector.py
-- [[Decide whether to block based on findings and mode.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[EnhancedApprovalQueue_2]] - code - gateway/proxy/mcp_proxy.py
-- [[Inspect a tool result for PII and encoding issues.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Inspect an outgoing tool call for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[InspectionResult]] - code - gateway/proxy/mcp_inspector.py
-- [[Inspects MCP tool calls and responses for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[MCPAuditTrail_1]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPInspector]] - code - gateway/proxy/mcp_inspector.py
-- [[MCPInspector_1]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPPermissionManager_1]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPProxy.process_tool_call]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPProxy.process_tool_result]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPProxyConfig_2]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPServerConfig_2]] - code - gateway/proxy/mcp_proxy.py
-- [[Recursively redact HIGH-severity PII from a value.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Recursively scan a value, appending findings in-place.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Result of inspecting a tool call or response.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Return the highest threat level from all findings.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Scan a single string for all threat types.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[inspector()]] - code - gateway/tests/test_mcp_proxy.py
-- [[strict_inspector()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.__init__()_27]] - code - gateway/security/key_vault.py
+- [[.inject_for_request()]] - code - gateway/security/key_vault.py
+- [[.test_default_config()_1]] - code - gateway/tests/test_key_vault.py
+- [[.test_delete_key()]] - code - gateway/tests/test_key_vault.py
+- [[.test_inject_auth_header()]] - code - gateway/tests/test_key_vault.py
+- [[.test_inject_fails_for_unscoped()]] - code - gateway/tests/test_key_vault.py
+- [[.test_inject_preserves_existing_headers()]] - code - gateway/tests/test_key_vault.py
+- [[.test_key_not_found()]] - code - gateway/tests/test_key_vault.py
+- [[.test_key_redacted_from_string()]] - code - gateway/tests/test_key_vault.py
+- [[.test_list_keys_no_values()]] - code - gateway/tests/test_key_vault.py
+- [[.test_multiple_keys_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[.test_no_keys_unchanged()]] - code - gateway/tests/test_key_vault.py
+- [[.test_old_key_in_redaction_after_rotation()]] - code - gateway/tests/test_key_vault.py
+- [[.test_partial_key_redacted()]] - code - gateway/tests/test_key_vault.py
+- [[.test_rotate_key()]] - code - gateway/tests/test_key_vault.py
+- [[.test_rotate_nonexistent_raises()]] - code - gateway/tests/test_key_vault.py
+- [[.test_rotation_logged()]] - code - gateway/tests/test_key_vault.py
+- [[.test_scope_enforcement_logged()]] - code - gateway/tests/test_key_vault.py
+- [[.test_scoped_agent_can_access()]] - code - gateway/tests/test_key_vault.py
+- [[.test_store_and_retrieve()]] - code - gateway/tests/test_key_vault.py
+- [[.test_unscoped_agent_denied()]] - code - gateway/tests/test_key_vault.py
+- [[.test_wildcard_scope_allows_all()]] - code - gateway/tests/test_key_vault.py
+- [[KeyInjector]] - code - gateway/security/key_vault.py
+- [[TestKeyInjection]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRedaction]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyRotation]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyScoping]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyStorage]] - code - gateway/tests/test_key_vault.py
+- [[TestKeyVaultConfig]] - code - gateway/tests/test_key_vault.py
+- [[Tests for API key isolation and vault.]] - rationale - gateway/tests/test_key_vault.py
+- [[config()_1]] - code - gateway/tests/test_key_vault.py
+- [[fixture_24]] - code
+- [[test_key_vault.py]] - code - gateway/tests/test_key_vault.py
+- [[vault()]] - code - gateway/tests/test_key_vault.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,17 +51,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 64]]
-- 31 edges to [[_COMMUNITY_Community 54]]
-- 30 edges to [[_COMMUNITY_Community 132]]
-- 8 edges to [[_COMMUNITY_Community 184]]
-- 2 edges to [[_COMMUNITY_Community 965]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 1290]]
+- 9 edges to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[MCPInspector]] - degree 77, connects to 6 communities
-- [[InspectionResult]] - degree 22, connects to 4 communities
-- [[MCPServerConfig_2]] - degree 10, connects to 4 communities
-- [[MCPProxyConfig_2]] - degree 8, connects to 3 communities
-- [[MCPPermissionManager_1]] - degree 8, connects to 3 communities
+- [[test_key_vault.py]] - degree 15, connects to 1 community
+- [[KeyInjector]] - degree 8, connects to 1 community
+- [[config()_1]] - degree 3, connects to 1 community
+- [[vault()]] - degree 3, connects to 1 community
+- [[.__init__()_27]] - degree 2, connects to 1 community

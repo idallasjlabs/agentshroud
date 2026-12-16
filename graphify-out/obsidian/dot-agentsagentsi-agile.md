@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-agile.md
 
 ## Connections
-- [[Skill agile_1]] - `contains` [EXTRACTED]
+- [[Skill agile]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-agilemd

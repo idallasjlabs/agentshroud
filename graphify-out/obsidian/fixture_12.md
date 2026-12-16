@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/middlewarepy
 ---
 
 # fixture
 
 ## Connections
-- [[_compose()]] - `references` [EXTRACTED]
+- [[session_manager()_1]] - `references` [EXTRACTED]
+- [[smm()]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
+- [[trust_manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

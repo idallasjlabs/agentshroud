@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[button_handle_t_2]] - `references` [EXTRACTED]
-- [[esp_err_t_2]] - `references` [EXTRACTED]
+- [[esp_err_t_1]] - `references` [EXTRACTED]
 - [[test_wakeword_statestubsbspesp-bsp.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/iot_button_register_cb

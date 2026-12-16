@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "SSHResult"
+community: "load_config"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHResult
+  - community/load_config
 ---
 
 # SSHResult
@@ -28,4 +28,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHResult
+#graphify/code #graphify/EXTRACTED #community/load_config

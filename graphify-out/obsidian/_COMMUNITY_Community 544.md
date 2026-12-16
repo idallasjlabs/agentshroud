@@ -1,24 +1,35 @@
 ---
 type: community
-members: 11
+members: 22
 ---
 
 # Community 544
 
-**Members:** 11 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Code Review (CR)]] - document - .agents/skills/i-cr/README.md
-- [[Code Review (CR)_1]] - document - docker/config/hermes/skills/i-cr/README.md
-- [[Code Review (i-cr)]] - document - .agents/skills/i-cr/SKILL.md
-- [[Purpose_10]] - document - .agents/skills/i-cr/README.md
-- [[Purpose_44]] - document - docker/config/hermes/skills/i-cr/README.md
-- [[README_10]] - document - .agents/skills/i-cr/README.md
-- [[README_49]] - document - docker/config/hermes/skills/i-cr/README.md
-- [[Related Skills_13]] - document - .agents/skills/i-cr/README.md
-- [[Related Skills_62]] - document - docker/config/hermes/skills/i-cr/README.md
-- [[Usage_15]] - document - .agents/skills/i-cr/README.md
-- [[Usage_66]] - document - docker/config/hermes/skills/i-cr/README.md
+- [[.__init__()_159]] - code - gateway/security/multi_turn_tracker.py
+- [[._cleanup_old_sessions()]] - code - gateway/security/multi_turn_tracker.py
+- [[._compile_detection_patterns()_1]] - code - gateway/security/multi_turn_tracker.py
+- [[.add_alert_callback()_2]] - code - gateway/security/multi_turn_tracker.py
+- [[.get_global_stats()_1]] - code - gateway/security/multi_turn_tracker.py
+- [[.get_session_stats()_1]] - code - gateway/security/multi_turn_tracker.py
+- [[.reset_session()_1]] - code - gateway/security/multi_turn_tracker.py
+- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[Add a callback function for alerts.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Any_66]] - code
+- [[Compile regex patterns for detecting disclosure categories.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Configuration for alert thresholds.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Get global tracking statistics.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Get statistics for a session._1]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Initialize the multi-turn tracker. Args config Configuration dictionary with…]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Main multi-turn disclosure tracking engine. Maintains session state and scores…]] - rationale - gateway/security/multi_turn_tracker.py
+- [[MultiTurnTracker]] - code - gateway/security/multi_turn_tracker.py
+- [[Remove old sessions to prevent memory bloat.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Reset session score after owner review. Args session_id Session to reset…]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[ThresholdConfig]] - code - gateway/security/multi_turn_tracker.py
+- [[callable_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 177]]
+- 10 edges to [[_COMMUNITY_Community 543]]
+- 3 edges to [[_COMMUNITY_Community 1170]]
+- 3 edges to [[_COMMUNITY_Community 1233]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 1867]]
 
 ## Top bridge nodes
-- [[Code Review (i-cr)]] - degree 10, connects to 3 communities
+- [[MultiTurnTracker]] - degree 31, connects to 9 communities
+- [[ThresholdConfig]] - degree 3, connects to 1 community
+- [[._cleanup_old_sessions()]] - degree 3, connects to 1 community
+- [[.test_disabled_tracker()]] - degree 3, connects to 1 community

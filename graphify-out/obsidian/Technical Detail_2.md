@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
+source_file: ".cursor/agents/i-pr.md"
 type: "document"
 community: "Skill: Pull Request (PR) Generator"
-location: "L21"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED

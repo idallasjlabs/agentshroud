@@ -1,20 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: ".agents/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 1921"
-location: "L26"
+community: "Community 603"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1921
+  - community/Community_603
 ---
 
 # Output Format
 
 ## Connections
-- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
-- [[architecture.puml (PlantUML)_5]] - `contains` [EXTRACTED]
-- [[diagramsREADME_5]] - `contains` [EXTRACTED]
-- [[flow.mmd (Mermaid)_5]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1921
+#graphify/document #graphify/EXTRACTED #community/Community_603

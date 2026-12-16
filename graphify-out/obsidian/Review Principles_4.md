@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-cr.md"
+source_file: ".github/agents/i-cr.agent.md"
 type: "document"
-community: "Community 2026"
-location: "L16"
+community: "Community 1513"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2026
+  - community/Community_1513
 ---
 
 # Review Principles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Code Review (CR)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2026
+#graphify/document #graphify/EXTRACTED #community/Community_1513

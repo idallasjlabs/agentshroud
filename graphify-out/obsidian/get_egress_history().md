@@ -18,8 +18,8 @@ tags:
 - [[Resource]] - `uses` [INFERRED]
 - [[Return egress decision history (approvedenytimeout) (CC-40).]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 

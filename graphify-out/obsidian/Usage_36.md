@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: ".agents/skills/sec-offense/README.md"
 type: "document"
-community: "1) PROJECT IDENTITY"
-location: "L589"
+community: "Red Team Adversarial Tester (SEC-OFFENSE)"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1_PROJECT_IDENTITY
+  - community/Red_Team_Adversarial_Tester_SEC-OFFENSE
 ---
 
 # Usage
 
 ## Connections
-- [[1) PROJECT IDENTITY]] - `contains` [EXTRACTED]
+- [[Red Team Adversarial Tester (SEC-OFFENSE)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1_PROJECT_IDENTITY
+#graphify/document #graphify/EXTRACTED #community/Red_Team_Adversarial_Tester_SEC-OFFENSE

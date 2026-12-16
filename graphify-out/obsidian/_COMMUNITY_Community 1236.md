@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1236
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[MCP Tools Usage (MCPM)_2]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[Purpose_93]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[README_98]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[Related Skills_117]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[Usage_119]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[.test_hash_chain_integrity()]] - code - gateway/tests/test_audit_export.py
+- [[.test_log_event()]] - code - gateway/tests/test_audit_export.py
+- [[.test_query_events()]] - code - gateway/tests/test_audit_export.py
+- [[.test_stats()_1]] - code - gateway/tests/test_audit_export.py
+- [[Test AuditStore functionality.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test audit store statistics.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test hash chain maintains integrity.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test logging audit events.]] - rationale - gateway/tests/test_audit_export.py
+- [[Test querying events with filters.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditStore]] - code - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 581]]
+- 2 edges to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 541]]
 
 ## Top bridge nodes
-- [[MCP Tools Usage (MCPM)_2]] - degree 5, connects to 1 community
+- [[TestAuditStore]] - degree 8, connects to 2 communities
+- [[.test_hash_chain_integrity()]] - degree 3, connects to 1 community
+- [[.test_log_event()]] - degree 3, connects to 1 community
+- [[.test_query_events()]] - degree 3, connects to 1 community
+- [[.test_stats()_1]] - degree 3, connects to 1 community

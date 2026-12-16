@@ -17,6 +17,6 @@ tags:
 - [[4.3 Create CHANGELOG]] - `contains` [EXTRACTED]
 - [[4.4 Tag v0.4.0]] - `contains` [EXTRACTED]
 - [[4.5 Deploy to Production]] - `contains` [EXTRACTED]
-- [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
+- [[AgentShroud Recovery Plan v0.4.0_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

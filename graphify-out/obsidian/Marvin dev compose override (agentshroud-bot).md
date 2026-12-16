@@ -1,16 +1,13 @@
 ---
 source_file: "docker/docker-compose.agentshroud-bot.marvin.yml"
 type: "code"
-community: "upgrade-2026-10-12.md"
+community: "Marvin dev compose override (agentshroud-bot)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/upgrade-2026-10-12md
+  - community/Marvin_dev_compose_override_agentshroud-bot
 ---
 
 # Marvin dev compose override (agentshroud-bot)
 
-## Connections
-- [[Base docker-compose stack]] - `references` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/upgrade-2026-10-12md
+#graphify/code #graphify/EXTRACTED #community/Marvin_dev_compose_override_agentshroud-bot

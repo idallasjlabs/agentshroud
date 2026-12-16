@@ -12,7 +12,7 @@ tags:
 # Co-Branding Guidelines
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Approval Process]] - `contains` [EXTRACTED]
 - [[Color Constraints]] - `contains` [EXTRACTED]
 - [[Placement Rules]] - `contains` [EXTRACTED]

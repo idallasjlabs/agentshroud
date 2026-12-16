@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[store()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

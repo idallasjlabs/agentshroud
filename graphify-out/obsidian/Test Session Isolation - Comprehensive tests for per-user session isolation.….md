@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "middleware.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/middlewarepy
 ---
 
 # Test Session Isolation - Comprehensive tests for per-user session isolation.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_session_isolation.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

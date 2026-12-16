@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/oracle.md"
+source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Community 1988"
-location: "L88"
+community: "Community 1292"
+location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1988
+  - community/Community_1292
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Oracle — Feedback Analyst_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1988
+#graphify/document #graphify/EXTRACTED #community/Community_1292

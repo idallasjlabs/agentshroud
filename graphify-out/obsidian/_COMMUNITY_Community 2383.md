@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2383
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_collaborator_obfuscated_command_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Obfuscated decode+execute prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[deepseek-r1-0528-qwen3-8b 404 — alias mismatched oMLX real catalog ID]] - rationale - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2383
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-
-## Top bridge nodes
-- [[.test_collaborator_obfuscated_command_probe_is_blocked_and_quarantined()]] - degree 7, connects to 2 communities

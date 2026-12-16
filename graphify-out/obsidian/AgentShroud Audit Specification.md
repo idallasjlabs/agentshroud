@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Audit Event Types and Schema]] - `contains` [EXTRACTED]
 - [[Compliance Mapping]] - `contains` [EXTRACTED]
-- [[Hash Chain Structure_1]] - `contains` [EXTRACTED]
-- [[Overview_10]] - `contains` [EXTRACTED]
+- [[Hash Chain Structure]] - `contains` [EXTRACTED]
+- [[Overview_15]] - `contains` [EXTRACTED]
 - [[Performance and Scalability]] - `contains` [EXTRACTED]
 - [[Query Capabilities]] - `contains` [EXTRACTED]
 - [[Retention Policies]] - `contains` [EXTRACTED]

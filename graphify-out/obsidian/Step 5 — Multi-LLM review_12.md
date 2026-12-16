@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
+source_file: ".omp/agents/i-hdev.md"
 type: "document"
-community: "Community 315"
-location: "L189"
+community: "Community 496"
+location: "L190"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_496
 ---
 
 # Step 5 — Multi-LLM review
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_12]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_315
+#graphify/document #graphify/EXTRACTED #community/Community_496

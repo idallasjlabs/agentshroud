@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 704
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1.1 Owner  Applicant]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[1.2 Attorney Information]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[AgentShroud -- USPTO Trademark Application]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Filing Reference_1]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Option A Section 1(a) — Use in Commerce (if mark is already in use)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Option B Section 1(b) — Intent to Use (if not yet in commerce)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Recommended Searches]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 10 ESTIMATED COSTS]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 1 APPLICANT INFORMATION]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 4 FILING BASIS]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 5 DECLARATION  SIGNATURE]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 6 PRIOR SEARCH RESULTS]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 8 POST-FILING TIMELINE]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[USPTO_TRADEMARK_APPLICATION]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Configuration_26]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[ContainerSnapshot.config_hash()]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Database Schema_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Drift Categories and Severity]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.acknowledge_alert(alert_id)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.check_drift(current)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.get_alerts(container_id, unacknowledged_only, limit)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[DriftDetector.set_baseline(snapshot)]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Environment Variables_15]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Function Details_47]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Key Classes  Functions_50]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Mode Enforce vs Monitor_9]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Purpose_191]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Related_54]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Responsibilities_54]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[Threat Model_23]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[drift_detector.py_2]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[drift_detector.py_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1158]]
-- 1 edge to [[_COMMUNITY_Community 1159]]
-- 1 edge to [[_COMMUNITY_Community 867]]
-- 1 edge to [[_COMMUNITY_Community 1252]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[AgentShroud -- USPTO Trademark Application]] - degree 12, connects to 4 communities
+- [[drift_detector.py_1]] - degree 2, connects to 1 community

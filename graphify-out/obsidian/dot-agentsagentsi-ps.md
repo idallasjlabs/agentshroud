@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-ps.md
 
 ## Connections
-- [[Skill Production Safety Checklist (PROD-SAFETY)_2]] - `contains` [EXTRACTED]
+- [[Skill Production Safety Checklist (PROD-SAFETY)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Pre-Deployment_Checklist

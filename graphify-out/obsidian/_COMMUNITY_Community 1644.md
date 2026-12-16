@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1644
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Presentation Title Slide]] - image - branding/presentation/title-slide-1920x1080.png
+- [[.agentsskillsi-psREADME]] - document - .agents/skills/i-ps/README.md
+- [[Production Safety Checklist (PROD-SAFETY)_1]] - document - .agents/skills/i-ps/README.md
+- [[Purpose_107]] - document - .agents/skills/i-ps/README.md
+- [[Related Skills_37]] - document - .agents/skills/i-ps/README.md
+- [[Usage_47]] - document - .agents/skills/i-ps/README.md
 
 ## Live Query (requires Dataview plugin)
 

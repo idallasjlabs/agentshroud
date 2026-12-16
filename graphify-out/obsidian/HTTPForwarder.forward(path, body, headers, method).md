@@ -12,6 +12,6 @@ tags:
 # HTTPForwarder.forward(path, body, headers, method)
 
 ## Connections
-- [[Function Details_36]] - `contains` [EXTRACTED]
+- [[Function Details_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/forwarderpy

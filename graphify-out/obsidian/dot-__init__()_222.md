@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_http_proxy.py"
+source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L91"
+community: "load_config"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/load_config
 ---
 
 # .__init__()
 
 ## Connections
-- [[_MockWriter_1]] - `method` [EXTRACTED]
+- [[DataLedger]] - `method` [EXTRACTED]
+- [[LedgerConfig]] - `references` [EXTRACTED]
+- [[Store configuration Actual database connection created in initialize(). Args…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/load_config

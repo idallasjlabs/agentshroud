@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 927
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[9. Deep Security Hardening (v0.9.0)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.1 Log Sanitizer (gatewaysecuritylog_sanitizer.py)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.2 Environment Leakage Guard (gatewaysecurityenv_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.3 Context Window Poisoning Defense (gatewaysecuritycontext_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.4 Git Hook Guard (gatewaysecuritygit_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.5 Metadata Channel Guard (gatewaysecuritymetadata_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.6 Network Isolation Validator (gatewaysecuritynetwork_validator.py)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.7 Resource Exhaustion Guard (gatewaysecurityresource_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.8 Tool Result Injection Scanning (MCP Inspector Enhancement)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[9.9 Deep Hardening Impact]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Architecture_4]] - document - docs/setup-slack.md
+- [[Sending Messages to the Bot]] - document - docs/setup-slack.md
+- [[Slack Channel Setup]] - document - docs/setup-slack.md
+- [[Step 10 Verify]] - document - docs/setup-slack.md
+- [[Step 1 Create a Slack App]] - document - docs/setup-slack.md
+- [[Step 2 Enable Socket Mode]] - document - docs/setup-slack.md
+- [[Step 3 Add Bot Token Scopes]] - document - docs/setup-slack.md
+- [[Step 4 Enable Event Subscriptions]] - document - docs/setup-slack.md
+- [[Step 5 Enable App Home Messages Tab]] - document - docs/setup-slack.md
+- [[Step 6 Install the App]] - document - docs/setup-slack.md
+- [[Step 7 Find Your Slack User ID]] - document - docs/setup-slack.md
+- [[Step 9 Rebuild and Start]] - document - docs/setup-slack.md
+- [[Troubleshooting_21]] - document - docs/setup-slack.md
+- [[setup-slack]] - document - docs/setup-slack.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 429]]
+- 1 edge to [[_COMMUNITY_Community 1726]]
+- 1 edge to [[_COMMUNITY_Community 1085]]
 
 ## Top bridge nodes
-- [[9. Deep Security Hardening (v0.9.0)]] - degree 10, connects to 1 community
+- [[Slack Channel Setup]] - degree 15, connects to 2 communities

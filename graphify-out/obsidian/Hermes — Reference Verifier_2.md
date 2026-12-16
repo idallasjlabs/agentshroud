@@ -1,23 +1,23 @@
 ---
 source_file: ".cursor/agents/hermes.md"
 type: "document"
-community: "Community 1986"
+community: "Community 1367"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1986
+  - community/Community_1367
 ---
 
 # Hermes — Reference Verifier
 
 ## Connections
-- [[Input Requirements_25]] - `contains` [EXTRACTED]
-- [[Output Format_32]] - `contains` [EXTRACTED]
-- [[Persona_19]] - `contains` [EXTRACTED]
-- [[Quality Checklist_22]] - `contains` [EXTRACTED]
-- [[Role_80]] - `contains` [EXTRACTED]
-- [[System Prompt_19]] - `contains` [EXTRACTED]
-- [[hermes_1]] - `contains` [EXTRACTED]
+- [[.cursoragentshermes]] - `contains` [EXTRACTED]
+- [[Input Requirements_35]] - `contains` [EXTRACTED]
+- [[Output Format_50]] - `contains` [EXTRACTED]
+- [[Persona_29]] - `contains` [EXTRACTED]
+- [[Quality Checklist_35]] - `contains` [EXTRACTED]
+- [[Role_100]] - `contains` [EXTRACTED]
+- [[System Prompt_29]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1986
+#graphify/document #graphify/EXTRACTED #community/Community_1367

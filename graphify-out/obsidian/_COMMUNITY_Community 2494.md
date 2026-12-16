@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[1Password iCloud Credential Retrieval]] - concept - skills/custom/icloud/SKILL.md
+- [[docker-compose.sidecar.yml — Sidecar Mode Deployment]] - document - docker-compose.sidecar.yml
 
 ## Live Query (requires Dataview plugin)
 

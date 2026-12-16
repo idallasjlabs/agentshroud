@@ -12,10 +12,10 @@ tags:
 # GATEWAY_URL
 
 ## Connections
-- [[Configuration_5]] - `contains` [EXTRACTED]
-- [[Description_1]] - `contains` [EXTRACTED]
+- [[Configuration_31]] - `contains` [EXTRACTED]
+- [[Description_12]] - `contains` [EXTRACTED]
 - [[GATEWAY_URL]] - `contains` [EXTRACTED]
-- [[Related Notes_2]] - `contains` [EXTRACTED]
+- [[Related Notes_67]] - `contains` [EXTRACTED]
 - [[Typical Value]] - `contains` [EXTRACTED]
 - [[Usage Contexts]] - `contains` [EXTRACTED]
 

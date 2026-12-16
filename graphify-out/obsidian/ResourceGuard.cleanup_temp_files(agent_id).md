@@ -12,6 +12,6 @@ tags:
 # ResourceGuard.cleanup_temp_files(agent_id)
 
 ## Connections
-- [[Function Details_50]] - `contains` [EXTRACTED]
+- [[Function Details_15]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

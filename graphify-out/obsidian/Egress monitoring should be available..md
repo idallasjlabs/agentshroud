@@ -12,6 +12,6 @@ tags:
 # Egress monitoring should be available.
 
 ## Connections
-- [[dot-test_egress_monitor_loaded()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_egress_monitor_loaded()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/FileSandbox

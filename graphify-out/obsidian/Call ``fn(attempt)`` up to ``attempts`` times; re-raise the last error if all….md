@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
-community: "discover_upstream_versions.py"
-location: "L271"
+community: "_retry"
+location: "L285"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/_retry
 ---
 
 # Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_retry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/rationale #graphify/EXTRACTED #community/_retry

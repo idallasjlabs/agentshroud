@@ -1,26 +1,26 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "lifespan.py"
+community: "WebProxy"
 location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/WebProxy
 ---
 
 # WebProxy
 
 ## Connections
-- [[dot-__init__()_156]] - `references` [EXTRACTED]
-- [[dot-__init__()_159]] - `method` [EXTRACTED]
+- [[dot-__init__()_230]] - `references` [EXTRACTED]
+- [[dot-__init__()_119]] - `method` [EXTRACTED]
 - [[dot-_audit()]] - `method` [EXTRACTED]
 - [[dot-allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[dot-check_request()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_8]] - `method` [EXTRACTED]
-- [[dot-scan_response()_2]] - `method` [EXTRACTED]
+- [[dot-get_stats()_4]] - `method` [EXTRACTED]
+- [[dot-scan_response()_1]] - `method` [EXTRACTED]
 - [[dot-setUp()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_denylist()]] - `calls` [EXTRACTED]
+- [[dot-test_custom_denylist()_1]] - `calls` [EXTRACTED]
 - [[dot-test_custom_domain_size_limit()]] - `calls` [EXTRACTED]
 - [[dot-test_different_domains_independent()]] - `calls` [EXTRACTED]
 - [[dot-test_no_audit_chain_no_crash()]] - `calls` [EXTRACTED]
@@ -37,9 +37,9 @@ tags:
 - [[NetworkValidator]] - `uses` [INFERRED]
 - [[OAuthSecurityValidator]] - `uses` [INFERRED]
 - [[TestAllowlistMode]] - `uses` [INFERRED]
-- [[TestAuditChain]] - `uses` [INFERRED]
+- [[TestAuditChain_1]] - `uses` [INFERRED]
 - [[TestDomainDenylist]] - `uses` [INFERRED]
-- [[TestRateLimiting_1]] - `uses` [INFERRED]
+- [[TestRateLimiting_3]] - `uses` [INFERRED]
 - [[TestResponseSizeLimits]] - `uses` [INFERRED]
 - [[TestWebProxySecurityIntegration]] - `uses` [INFERRED]
 - [[URLAnalyzer]] - `uses` [INFERRED]
@@ -50,7 +50,7 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `uses` [INFERRED]
-- [[proxy()_2]] - `uses` [INFERRED]
+- [[proxy()_3]] - `uses` [INFERRED]
 - [[test_blocked_domain_is_tracked_in_recent()]] - `uses` [INFERRED]
 - [[test_connect_blocked_domain_returns_403()]] - `uses` [INFERRED]
 - [[test_connect_denied_by_egress_filter_returns_403()]] - `uses` [INFERRED]
@@ -64,4 +64,4 @@ tags:
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/WebProxy

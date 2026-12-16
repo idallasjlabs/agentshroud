@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "hermes_dashboard_ws_proxy"
+community: "app"
 location: "L723"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/app
 ---
 
 # .test_alerts_rejected_from_non_localhost()
 
 ## Connections
 - [[TestAlertsLocalhostEnforcement]] - `method` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/code #graphify/EXTRACTED #community/app

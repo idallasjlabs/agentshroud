@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ti.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 898"
-location: "L288"
+community: "Community 438"
+location: "L237"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_898
+  - community/Community_438
 ---
 
 # Validation Checklist
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_5]] - `contains` [EXTRACTED]
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_898
+#graphify/document #graphify/EXTRACTED #community/Community_438

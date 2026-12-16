@@ -12,13 +12,13 @@ tags:
 # .test_non_owner_malformed_url_normalizes_for_egress_preflight()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Leading-dot hosts should be normalized before preflight approval check.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[check_async()_11]] - `contains` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[check_async()_36]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-gitops.agent.md"
 type: "document"
-community: "Community 2235"
+community: "Community 2267"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2235
+  - community/Community_2267
 ---
 
 # i-gitops.agent.md
 
 ## Connections
-- [[Skill gitops_3]] - `contains` [EXTRACTED]
+- [[Skill gitops_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2235
+#graphify/document #graphify/EXTRACTED #community/Community_2267

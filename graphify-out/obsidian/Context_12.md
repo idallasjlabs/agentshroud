@@ -1,17 +1,18 @@
 ---
-source_file: "docs/planning/HEXSTRIKE_PROXY_PLAN.md"
+source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
 type: "document"
-community: "Plan: Proxying HexStrike AI MCP Agents via AgentShroud"
+community: "ADR-001: Transparent Proxy vs Agent Modification"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Plan_Proxying_HexStrike_AI_MCP_Agents_via_AgentShroud
+  - community/ADR-001_Transparent_Proxy_vs_Agent_Modification
 ---
 
 # Context
 
 ## Connections
-- [[Plan Proxying HexStrike AI MCP Agents via AgentShroud]] - `contains` [EXTRACTED]
+- [[ADR-001 Transparent Proxy vs Agent Modification]] - `contains` [EXTRACTED]
+- [[Key Considerations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Plan_Proxying_HexStrike_AI_MCP_Agents_via_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/ADR-001_Transparent_Proxy_vs_Agent_Modification

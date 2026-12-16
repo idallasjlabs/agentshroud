@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L50"
+community: "test_progressive_lockdown.py"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/test_progressive_lockdownpy
 ---
 
 # .is_owner()
 
 ## Connections
-- [[FakeCaller]] - `method` [EXTRACTED]
+- [[FakeRBAC]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

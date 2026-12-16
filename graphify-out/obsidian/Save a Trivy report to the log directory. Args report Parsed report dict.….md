@@ -12,6 +12,6 @@ tags:
 # Save a Trivy report to the log directory. Args: report: Parsed report dict.…
 
 ## Connections
-- [[save_report()]] - `rationale_for` [EXTRACTED]
+- [[save_report()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/parse_trivy_output

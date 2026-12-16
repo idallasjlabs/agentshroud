@@ -15,9 +15,9 @@ tags:
 - [[Validate service name against allowlist to prevent injection.]] - `rationale_for` [EXTRACTED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
 - [[api.py_2]] - `contains` [EXTRACTED]
-- [[get_logs()_1]] - `calls` [EXTRACTED]
-- [[restart_service()_2]] - `calls` [EXTRACTED]
-- [[start_service()_2]] - `calls` [EXTRACTED]
-- [[stop_service()_2]] - `calls` [EXTRACTED]
+- [[get_logs()]] - `calls` [EXTRACTED]
+- [[restart_service()]] - `calls` [EXTRACTED]
+- [[start_service()]] - `calls` [EXTRACTED]
+- [[stop_service()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/apipy

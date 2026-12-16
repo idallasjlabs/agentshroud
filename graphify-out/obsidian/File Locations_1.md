@@ -1,17 +1,17 @@
 ---
-source_file: "docker/scripts/README.md"
+source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "OpenClaw Management Scripts"
-location: "L296"
+community: "AgentShroud Device Pairing Management"
+location: "L432"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Management_Scripts
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # File Locations
 
 ## Connections
-- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
+- [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

@@ -1,24 +1,19 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # Community 1558
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[00-discovery]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[1. Repo layout, build and test]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[2. Baseline measurements (run now)]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[3. Defense layers and reusable interfaces]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[4. Mechanisms the edge depends on]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[5. Hermes, local agents and networking]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[6. Pre-existing findings (not caused by this work)]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[7. External specs verified (2026-11-09)]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[8. Gaps this feature needs filled]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[9. Risks to existing services]] - document - docs/inbound-mcp-edge/00-discovery.md
-- [[Inbound MCP Edge — Phase 0 Discovery]] - document - docs/inbound-mcp-edge/00-discovery.md
+- [[Additional Dev Tools_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Docker & Docker Compose_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Git Configuration_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Node.js (for OpenClaw & AgentShroud)_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 2 Development Tools_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Python (for testing tools)_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +21,9 @@ members: 11
 TABLE source_file, type FROM #community/Community_1558
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 118]]
+
+## Top bridge nodes
+- [[Phase 2 Development Tools_1]] - degree 6, connects to 1 community

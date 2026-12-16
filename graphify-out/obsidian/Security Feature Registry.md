@@ -12,6 +12,6 @@ tags:
 # Security Feature Registry
 
 ## Connections
-- [[security.py_1]] - `contains` [EXTRACTED]
+- [[security.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/securitypy

@@ -1,21 +1,20 @@
 ---
-source_file: "docs/setup/SETUP_API_KEYS.md"
+source_file: ".opencode/agents/icloud.md"
 type: "document"
-community: "Community 510"
-location: "L204"
+community: "Community 412"
+location: "L143"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_510
+  - community/Community_412
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Missing auth for API providers]] - `contains` [EXTRACTED]
-- [[Missing auth for a provider]] - `contains` [EXTRACTED]
-- [[API Keys Setup Guide]] - `contains` [EXTRACTED]
-- [[Bot not responding on Telegram]] - `contains` [EXTRACTED]
-- [[Container won't start after adding Anthropic secret]] - `contains` [EXTRACTED]
+- [[401 Unauthorized_8]] - `contains` [EXTRACTED]
+- [[CalendarContacts not found_7]] - `contains` [EXTRACTED]
+- [[Connection timeout_8]] - `contains` [EXTRACTED]
+- [[iCloud Services_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_510
+#graphify/document #graphify/EXTRACTED #community/Community_412

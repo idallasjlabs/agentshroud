@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 657
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Config Keys Read_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Database Schema]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Environment Variables Used_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Function Details_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Imports From  Exports To_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Key Classes  Functions_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Known Issues  Notes_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Purpose_113]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Related_3]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[Responsibilities_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[enforce_retention()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[initialize()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[ledger.py_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[query(page, page_size, source, since, until, forwarded_to)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
-- [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Credential Isolation Architecture]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Enforce-by-Default Semantics (R-02, R-03)]] - rationale - docs/papers/agentshroud-ieee-paper.md
+- [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[Human-in-the-Loop Approval Gating (R-08, R-09)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Outbound Information Filter (R-01)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[PREREQUISITES]] - document - docs/reference/PREREQUISITES.md
+- [[Per-User Session Isolation (R-04, R-05)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[RELEASE-PLAN]] - document - docs/planning/RELEASE-PLAN.md
+- [[STPA-Sec Analysis of AgentShroud]] - rationale - docs/papers/agentshroud-ieee-paper.md
+- [[Secrets Backend Auto-Detection]] - concept - docs/reference/PREREQUISITES.md
+- [[Separation of Concerns  Isolated Bot Accounts]] - rationale - docs/reference/PREREQUISITES.md
+- [[Separation of Privilege (R-06, R-07)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Steve Hay Blue Team Assessment]] - concept - docs/planning/RELEASE-PLAN.md
+- [[v0.8.0 Watchtower — Security Fixes + Module Wiring]] - concept - docs/planning/RELEASE-PLAN.md
+- [[v0.9.0 Sentinel — Data Isolation + SOC]] - concept - docs/planning/RELEASE-PLAN.md
+- [[v1.0.0 Fortress — Ship-Ready Public Release]] - concept - docs/planning/RELEASE-PLAN.md
+- [[v1.1.0 Groups — Workspaces for Teams]] - concept - docs/planning/RELEASE-PLAN.md
+- [[v1.2.0 Local LLMs — Offline Model Support]] - concept - docs/planning/RELEASE-PLAN.md
+- [[v1.3.0 — Platform Expansion]] - concept - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +36,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 507]]
+- 1 edge to [[_COMMUNITY_Community 442]]
+- 1 edge to [[_COMMUNITY_Community 350]]
 
 ## Top bridge nodes
-- [[ledger.py_2]] - degree 11, connects to 1 community
+- [[STPA-Sec Analysis of AgentShroud]] - degree 9, connects to 1 community
+- [[RELEASE-PLAN]] - degree 7, connects to 1 community
+- [[Credential Isolation Architecture]] - degree 4, connects to 1 community
+- [[PREREQUISITES]] - degree 3, connects to 1 community
+- [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - degree 3, connects to 1 community

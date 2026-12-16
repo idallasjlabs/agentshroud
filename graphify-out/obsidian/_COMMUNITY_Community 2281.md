@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill Production Safety (PROD-SAFETY)_4]] - document - .omp/agents/i-prod-safety.md
-- [[i-prod-safety_2]] - document - .omp/agents/i-prod-safety.md
+- [[.ompagentsi-architecture-review]] - document - .omp/agents/i-architecture-review.md
+- [[Skill architecture-review_6]] - document - .omp/agents/i-architecture-review.md
 
 ## Live Query (requires Dataview plugin)
 

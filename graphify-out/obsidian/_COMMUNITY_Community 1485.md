@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1485
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[audio.c (ES7210 mic  ES8311 speaker driver)]] - code - firmware/voice-terminal/main/audio.c
-- [[audio.h (audio public API)]] - code - firmware/voice-terminal/main/audio.h
+- [[Field Validators]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Key Configuration Models]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Purpose_85]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Pydantic]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Related Notes_57]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[Where Used_3]] - document - docs/vault/05 - Dependencies/pydantic.md
+- [[v2 vs v1]] - document - docs/vault/05 - Dependencies/pydantic.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1485
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[Pydantic]] - degree 7, connects to 1 community

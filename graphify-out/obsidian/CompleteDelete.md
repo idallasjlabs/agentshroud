@@ -12,6 +12,6 @@ tags:
 # Complete/Delete
 
 ## Connections
-- [[Common Commands]] - `contains` [EXTRACTED]
+- [[Common Commands_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-check_request()]] - `calls` [EXTRACTED]
 - [[dot-flagged()_1]] - `method` [EXTRACTED]
-- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
-- [[dot-to_dict()_6]] - `method` [EXTRACTED]
+- [[dot-scan_response()_1]] - `calls` [EXTRACTED]
+- [[dot-to_dict()_4]] - `method` [EXTRACTED]
 - [[Result of proxying a web request.]] - `rationale_for` [EXTRACTED]
 - [[TestWebProxySecurityIntegration]] - `uses` [INFERRED]
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]

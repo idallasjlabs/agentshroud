@@ -8,7 +8,7 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Decision_1]] - document - docs/governance/SPRINT_CADENCE.md
+- [[Decision_7]] - document - docs/governance/SPRINT_CADENCE.md
 - [[GSD Issue Requirements]] - document - docs/governance/SPRINT_CADENCE.md
 - [[SPRINT_CADENCE]] - document - docs/governance/SPRINT_CADENCE.md
 - [[Skills Available (if needed)]] - document - docs/governance/SPRINT_CADENCE.md

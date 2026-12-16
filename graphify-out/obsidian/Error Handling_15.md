@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mac/SKILL.md"
+source_file: ".github/agents/i-mac.agent.md"
 type: "document"
-community: "Community 246"
+community: "Community 494"
 location: "L344"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_494
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_6]] - `contains` [EXTRACTED]
-- [[Mac App Discovery Skill_7]] - `contains` [EXTRACTED]
+- [[Mac App Discovery Skill_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_246
+#graphify/document #graphify/EXTRACTED #community/Community_494

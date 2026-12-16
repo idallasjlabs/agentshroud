@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_performance.py"
+source_file: "gateway/tests/test_prompt_guard.py"
 type: "code"
-community: "PromptGuard"
-location: "L96"
+community: "lifespan.py"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/lifespanpy
 ---
 
 # .guard()
 
 ## Connections
 - [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TestPromptGuardPerformance]] - `method` [EXTRACTED]
-- [[fixture_24]] - `references` [EXTRACTED]
+- [[TestSystemPromptHMAC]] - `method` [EXTRACTED]
+- [[fixture_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

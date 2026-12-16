@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[About AgentShroud™]] - `contains` [EXTRACTED]
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Approved Logo Assets for Media]] - `contains` [EXTRACTED]
 - [[Key Facts]] - `contains` [EXTRACTED]
 - [[Media Contact]] - `contains` [EXTRACTED]

@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1326
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_4]] - document - .omp/agents/sad.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_4]] - document - .omp/agents/sad.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_4]] - document - .omp/agents/sad.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_4]] - document - .omp/agents/sad.md
-- [[SECTION 13 — QUICK REFERENCE CARD_4]] - document - .omp/agents/sad.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_4]] - document - .omp/agents/sad.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_4]] - document - .omp/agents/sad.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_4]] - document - .omp/agents/sad.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_4]] - document - .omp/agents/sad.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_4]] - document - .omp/agents/sad.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_4]] - document - .omp/agents/sad.md
-- [[SECTION 8 — DATA FLOW_4]] - document - .omp/agents/sad.md
-- [[SECTION 9 — ERROR CATALOG_4]] - document - .omp/agents/sad.md
-- [[System Audit & Documentation_4]] - document - .omp/agents/sad.md
-- [[sad_2]] - document - .omp/agents/sad.md
+- [[.test_against_the_real_registry()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
+- [[.test_empty_registries_print_nothing()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
+- [[.test_prints_every_ghsa_id_one_per_line()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
+- [[.test_skips_none_ghsa_id_entries()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
+- [[Smoke test against the actual committed registry — every real ghsa_id currently…]] - rationale - gateway/tests/test_list_registry_ghsa_ids.py
+- [[TestListRegistryGhsaIds]] - code - gateway/tests/test_list_registry_ghsa_ids.py
+- [[Tests for scriptslist_registry_ghsa_ids.py. Exists so the daily CVE triage job…]] - rationale - gateway/tests/test_list_registry_ghsa_ids.py
+- [[_script()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
+- [[test_list_registry_ghsa_ids.py]] - code - gateway/tests/test_list_registry_ghsa_ids.py
 
 ## Live Query (requires Dataview plugin)
 

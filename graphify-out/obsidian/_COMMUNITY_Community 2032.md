@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2032
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Operating Rules (Non-Negotiable)_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Rule 1 All Regions, Every Time_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Rule 2 Default Read-Only_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Rule 3 Script Everything_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Rule 4 Evidence-First Recommendations_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Rule 5 Safe Tagging_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Rule 6 Never Delete Automatically_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)]] - document - .github/copilot-instructions.md
+- [[Definition of Done]] - document - .github/copilot-instructions.md
+- [[Preferred Workflow]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 494]]
+- 1 edge to [[_COMMUNITY_Community 1117]]
 
 ## Top bridge nodes
-- [[Operating Rules (Non-Negotiable)_6]] - degree 7, connects to 1 community
+- [[2) HOW TO WORK IN THIS REPO (SDLC EXPECTATIONS)]] - degree 3, connects to 1 community

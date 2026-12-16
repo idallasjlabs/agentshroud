@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm-doctor.agent.md"
+source_file: ".agents/skills/mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1017"
-location: "L160"
+community: "Community 1361"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1017
+  - community/Community_1361
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1017
+#graphify/document #graphify/EXTRACTED #community/Community_1361

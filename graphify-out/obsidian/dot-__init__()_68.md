@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "SecureBrowser"
-location: "L65"
+community: "test_e2e_proxy.py"
+location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/test_e2e_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_config()]] - `calls` [EXTRACTED]
-- [[SecureBrowser]] - `method` [EXTRACTED]
+- [[_PassInboundPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

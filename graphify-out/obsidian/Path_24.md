@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_cve"
+community: "Community 107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_cve
+  - community/Community_107
 ---
 
 # Path
 
 ## Connections
-- [[dot-_run_generate()]] - `references` [EXTRACTED]
+- [[.__init__()_87]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_cve
+#graphify/code #graphify/EXTRACTED #community/Community_107

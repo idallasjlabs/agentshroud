@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "TestAlertDispatcher"
+community: "AlertDispatcher"
 location: "L878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAlertDispatcher
+  - community/AlertDispatcher
 ---
 
 # TestAlertDispatcher
@@ -27,4 +27,4 @@ tags:
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

@@ -12,7 +12,7 @@ tags:
 # .query_events()
 
 ## Connections
-- [[dot-get_recent_entries()_1]] - `calls` [EXTRACTED]
+- [[dot-get_recent_entries()]] - `calls` [EXTRACTED]
 - [[AuditEvent]] - `calls` [EXTRACTED]
 - [[AuditStore]] - `method` [EXTRACTED]
 - [[Query audit events with optional filters. Args bot_id When set, restricts…]] - `rationale_for` [EXTRACTED]

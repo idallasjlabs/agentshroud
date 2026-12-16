@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1061
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[7. Security findings_1]] - document - reports/upgrade-2026-09-20.md
-- [[7a. Image scan (Trivy, CRITICAL+HIGH, prod's currently-running tags)_1]] - document - reports/upgrade-2026-09-20.md
-- [[7b. `npm audit` — browser-extension_1]] - document - reports/upgrade-2026-09-20.md
-- [[7c. AgentShroud CVE-mitigation triage — NEW FINDING 98-advisory scope gap]] - document - reports/upgrade-2026-09-20.md
-- [[7d. Python dependency audit]] - document - reports/upgrade-2026-09-20.md
-- [[7e. WazuhSOC alerts]] - document - reports/upgrade-2026-09-20.md
-- [[7f. Base images  other pinned components — inventoried, not re-verified against registry this run]] - document - reports/upgrade-2026-09-20.md
-- [[7g. Untracked host services — confirmed still out of repo scope]] - document - reports/upgrade-2026-09-20.md
+- [[Cron Telegram delivery bypassed v1.5.2 base_url patch — fixed via third patch anchor on _send_to_platform]] - rationale - CHANGELOG.md
+- [[Daily Check-in dumped raw ssh-exec JSON verbatim — rewritten to parse stdoutstderr]] - rationale - CHANGELOG.md
+- [[OpenClaw cron AgentShroud Daily Check-in (disabled, calls agentshroud-ssh-exec.sh)]] - code - docker/bots/openclaw/config/cron/jobs.json
+- [[Patch 1 — _send_telegram signature + Bot() construction (version-tolerant anchors)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
+- [[Patch 1b — _send_to_platform Telegram call site (fixes cron Delivertelegram bypass)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
+- [[Patch 2 — adapter.py _standalone_send passthrough]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
+- [[Vendor target _send_telegram (toolssend_message_tool.py or send_message_senders.py)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
+- [[Vendor target _send_to_platform (toolssend_message_tool.py, cron delivery call site)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
+- [[Vendor target _standalone_send (pluginsplatformstelegramadapter.py)]] - code - docker/bots/hermes/patch_telegram_send_base_url.py
+- [[dash echo XSI backslash-escape bug — fixed with printf '%sn']] - rationale - CHANGELOG.md
+- [[ssh-exec.sh  ssh-write-file.sh fixed-filename race — moved to PID-suffixed files]] - rationale - CHANGELOG.md
+- [[v1.5.3 Release — Telegramcron delivery fixes]] - rationale - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +27,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1061
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 671]]
-
-## Top bridge nodes
-- [[7. Security findings_1]] - degree 8, connects to 1 community

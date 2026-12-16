@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/skill_guard.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "SkillGuard"
-location: "L314"
+community: "EdgeStore"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[SkillGuard]] - `method` [EXTRACTED]
-- [[_Rule]] - `references` [EXTRACTED]
+- [[dot-__init__()_99]] - `calls` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[TokenService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

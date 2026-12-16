@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "descriptors.py"
+community: "sync-cve-registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/sync-cve-registrypy
 ---
 
 # RuntimeError
 
 ## Connections
-- [[DescriptorIntegrityError]] - `inherits` [EXTRACTED]
+- [[SyncError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

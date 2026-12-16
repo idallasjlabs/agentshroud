@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-cd/SKILL.md"
+source_file: ".agents/agents/i-cd.md"
 type: "document"
-community: ".agents/skills/i-cd/SKILL.md"
-location: "L5"
+community: ".agents/agents/i-cd.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-cd/SKILLmd
+  - community/agents/agents/i-cdmd
 ---
 
 # Skill: cd
 
 ## Connections
-- [[dot-agentsskillsi-cdSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-cd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cd/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-cdmd

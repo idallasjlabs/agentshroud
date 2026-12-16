@@ -12,6 +12,6 @@ tags:
 # Decision Points
 
 ## Connections
-- [[Next Steps_9]] - `contains` [EXTRACTED]
+- [[Next Steps_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Distributed_OpenClaw_Node_Architecture__Raspberry_Pi_4

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 855
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_group_a_write_invisible_from_group_b()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_b_write_invisible_from_group_a()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_id_uses_group_prefix_namespace()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_memory_physically_isolated()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_writes_are_independent_namespaces()]] - code - gateway/tests/test_group_isolation.py
-- [[Both groups store separate content with no cross-contamination.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Content appended to group-A memory must not appear in group-B memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Content appended to group-B must not appear in group-A memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[TestGroupMemoryNamespaceIsolation]] - code - gateway/tests/test_group_isolation.py
-- [[Writes in group-A must not be readable from group-B.]] - rationale - gateway/tests/test_group_isolation.py
-- [[group-A and group-B memory files must be in separate directories.]] - rationale - gateway/tests/test_group_isolation.py
-- [[group-{chat_id} sessions must live under the 'groups' subdirectory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[After Pairing]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Alternative Auto-Pairing URL]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Cannot save token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Get Token Again]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[OpenClaw Control UI Pairing Instructions]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[PAIRING_INSTRUCTIONS]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Security Note]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 1 Open the Control UI]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 2 Open Settings]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 3 Enter the Gateway Token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 4 Verify Connection]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Still shows pairing required]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Token field not visible]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Troubleshooting]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[✅ Step-by-Step Pairing Process]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 1305]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 508]]
 
 ## Top bridge nodes
-- [[TestGroupMemoryNamespaceIsolation]] - degree 13, connects to 5 communities
+- [[PAIRING_INSTRUCTIONS]] - degree 2, connects to 1 community

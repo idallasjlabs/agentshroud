@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/daedalus.md"
+source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L9"
+community: "Vulcan — Subject Matter Auditor"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Role
 
 ## Connections
-- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

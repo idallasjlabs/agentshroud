@@ -8,46 +8,46 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[1. System Overview]] - document - docs/architecture/agentic-os.md
-- [[10. Infrastructure & Runtime]] - document - docs/architecture/agentic-os.md
-- [[12. MCP Integrations]] - document - docs/architecture/agentic-os.md
-- [[13. Compliance Alignment]] - document - docs/architecture/agentic-os.md
-- [[14. Gap Analysis & Recommendations]] - document - docs/architecture/agentic-os.md
-- [[2. Multi-Agent Hierarchy]] - document - docs/architecture/agentic-os.md
-- [[3. Agent Inventory]] - document - docs/architecture/agentic-os.md
-- [[5. Orchestration Flow]] - document - docs/architecture/agentic-os.md
-- [[6 CI Workflows, 14 Jobs]] - document - docs/architecture/agentic-os.md
-- [[7. CICD Quality Gates]] - document - docs/architecture/agentic-os.md
-- [[9. Human-in-the-Loop Controls]] - document - docs/architecture/agentic-os.md
-- [[AI-Native Development Framework]] - document - docs/architecture/agentic-os.md
-- [[Actions Requiring Approval]] - document - docs/architecture/agentic-os.md
-- [[AgentShroud Agentic OS]] - document - docs/architecture/agentic-os.md
-- [[Agents by Domain]] - document - docs/architecture/agentic-os.md
-- [[Appendix A File Structure Reference]] - document - docs/architecture/agentic-os.md
-- [[Approval Queue Architecture]] - document - docs/architecture/agentic-os.md
-- [[Authorization Matrix]] - document - docs/architecture/agentic-os.md
-- [[Build-Time Security Scan (IEC 62443 4-1 SDL)]] - document - docs/architecture/agentic-os.md
-- [[Configuration Locations]] - document - docs/architecture/agentic-os.md
-- [[Container Architecture_1]] - document - docs/architecture/agentic-os.md
-- [[Container Hardening Summary]] - document - docs/architecture/agentic-os.md
-- [[Development Workflow — End to End]] - document - docs/architecture/agentic-os.md
-- [[Distribution by Platform]] - document - docs/architecture/agentic-os.md
-- [[Egress Approval (Domain-Level)]] - document - docs/architecture/agentic-os.md
-- [[Hook Enforcement Layer]] - document - docs/architecture/agentic-os.md
-- [[Identified Gaps]] - document - docs/architecture/agentic-os.md
-- [[Key Numbers]] - document - docs/architecture/agentic-os.md
-- [[Multi-Runtime Support]] - document - docs/architecture/agentic-os.md
-- [[Pipeline Overview]] - document - docs/architecture/agentic-os.md
-- [[Podcast Pipeline — Greek Mythology Agents]] - document - docs/architecture/agentic-os.md
-- [[Pre-commit Hook Chain]] - document - docs/architecture/agentic-os.md
-- [[Productivity Recommendations]] - document - docs/architecture/agentic-os.md
-- [[Security-Sensitive Paths (Claude-Only)]] - document - docs/architecture/agentic-os.md
-- [[Semgrep SAST Rules]] - document - docs/architecture/agentic-os.md
-- [[Standards Referenced]] - document - docs/architecture/agentic-os.md
-- [[Table of Contents]] - document - docs/architecture/agentic-os.md
-- [[What's Working Well]] - document - docs/architecture/agentic-os.md
-- [[`asb` CLI — Deployment Tool]] - document - docs/architecture/agentic-os.md
-- [[agentic-os]] - document - docs/architecture/agentic-os.md
+- [[.test_all_clean()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_empty_summaries()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_error_status_gets_50()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_format_report_string()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_generate_report()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_a()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_b()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_c()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_d()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_f()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_history_persistence()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_mixed_severities()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_one_critical()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_partial_tools()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_perfect_score()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_score_floor()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_trend_empty_db()]] - code - gateway/tests/test_security_toolchain.py
+- [[Any_27]] - code
+- [[Calculate score for a single tool (0-100). Args summary Tool summary dict…]] - rationale - gateway/security/health_report.py
+- [[Calculate weighted overall security score. Args summaries Dict mapping tool…]] - rationale - gateway/security/health_report.py
+- [[Connection]] - code
+- [[Convert score to letter grade. Args score Numeric score (0-100). Returns…]] - rationale - gateway/security/health_report.py
+- [[Format a health report as a human-readable string. Args report Full report…]] - rationale - gateway/security/health_report.py
+- [[Generate a full health report. Args summaries Dict mapping tool name to…]] - rationale - gateway/security/health_report.py
+- [[Get score trend for the last N days. Args days Number of days to look back.…]] - rationale - gateway/security/health_report.py
+- [[Initialize the SQLite database for history tracking. Args db_path Path to…]] - rationale - gateway/security/health_report.py
+- [[Path_16]] - code
+- [[Save a health report to history. Args score Overall score. grade Letter…]] - rationale - gateway/security/health_report.py
+- [[TestHealthOverallScore]] - code - gateway/tests/test_security_toolchain.py
+- [[TestHealthReport]] - code - gateway/tests/test_security_toolchain.py
+- [[TestHealthScoring]] - code - gateway/tests/test_security_toolchain.py
+- [[calculate_overall_score()]] - code - gateway/security/health_report.py
+- [[calculate_tool_score()]] - code - gateway/security/health_report.py
+- [[format_report()]] - code - gateway/security/health_report.py
+- [[generate_report()]] - code - gateway/security/health_report.py
+- [[get_trend()]] - code - gateway/security/health_report.py
+- [[health_report.py_2]] - code - gateway/security/health_report.py
+- [[init_db()]] - code - gateway/security/health_report.py
+- [[save_to_history()]] - code - gateway/security/health_report.py
+- [[score_to_grade()]] - code - gateway/security/health_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,10 +57,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1556]]
-- 1 edge to [[_COMMUNITY_Community 637]]
-- 1 edge to [[_COMMUNITY_Community 1022]]
-- 1 edge to [[_COMMUNITY_Community 639]]
+- 10 edges to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 105]]
 
 ## Top bridge nodes
-- [[AgentShroud Agentic OS]] - degree 19, connects to 4 communities
+- [[health_report.py_2]] - degree 11, connects to 3 communities
+- [[generate_report()]] - degree 12, connects to 1 community
+- [[TestHealthScoring]] - degree 11, connects to 1 community
+- [[calculate_tool_score()]] - degree 11, connects to 1 community
+- [[calculate_overall_score()]] - degree 9, connects to 1 community

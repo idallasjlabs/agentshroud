@@ -12,6 +12,6 @@ tags:
 # Step 3: Remove credential environment variables from agent container
 
 ## Connections
-- [[Remediation_4]] - `contains` [EXTRACTED]
+- [[Remediation_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

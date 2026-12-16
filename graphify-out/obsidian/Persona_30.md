@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-socrates.agent.md"
+source_file: ".cursor/agents/mnemosyne.md"
 type: "document"
-community: "Community 1076"
-location: "L19"
+community: "Community 1368"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1076
+  - community/Community_1368
 ---
 
 # Persona
 
 ## Connections
-- [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1076
+#graphify/document #graphify/EXTRACTED #community/Community_1368

@@ -15,6 +15,6 @@ tags:
 - [[Diagrams Not Yet Implemented]] - `contains` [EXTRACTED]
 - [[Index_1]] - `contains` [EXTRACTED]
 - [[Priority Reading Order]] - `contains` [EXTRACTED]
-- [[diagramsREADME_6]] - `contains` [EXTRACTED]
+- [[diagramsREADME_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud__Diagram_Library

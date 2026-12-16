@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Fixed"
-location: "L1082"
+community: "Summary"
+location: "L1034"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fixed
+  - community/Summary
 ---
 
 # Security
 
 ## Connections
-- [[Fixed_16]] - `contains` [EXTRACTED]
+- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fixed
+#graphify/document #graphify/EXTRACTED #community/Summary

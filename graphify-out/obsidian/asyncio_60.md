@@ -1,29 +1,32 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "AlertTelegramRelay"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/AlertTelegramRelay
 ---
 
 # asyncio
 
 ## Connections
-- [[test_forward_to_agent_http_error()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_offline()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_timeout()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_unexpected_error()]] - `references` [EXTRACTED]
-- [[test_forward_uses_chat_path()]] - `references` [EXTRACTED]
-- [[test_health_check_healthy_agent()]] - `references` [EXTRACTED]
-- [[test_health_check_offline_agent()]] - `references` [EXTRACTED]
-- [[test_health_check_single_target()]] - `references` [EXTRACTED]
-- [[test_health_check_uses_health_path()]] - `references` [EXTRACTED]
-- [[test_hermes_and_openclaw_coexist()]] - `references` [EXTRACTED]
-- [[test_resolve_target_default()]] - `references` [EXTRACTED]
-- [[test_resolve_target_explicit()]] - `references` [EXTRACTED]
-- [[test_resolve_target_invalid_explicit()]] - `references` [EXTRACTED]
-- [[test_resolves_hermes_target()]] - `references` [EXTRACTED]
+- [[test_api_alerts_endpoint_emits_bus_event()]] - `references` [EXTRACTED]
+- [[test_async_sanitizer_supported()]] - `references` [EXTRACTED]
+- [[test_critical_alert_relayed_to_owner()]] - `references` [EXTRACTED]
+- [[test_dedup_key_includes_source()]] - `references` [EXTRACTED]
+- [[test_dedup_same_alert_sent_once()]] - `references` [EXTRACTED]
+- [[test_final_text_capped_below_telegram_limit()]] - `references` [EXTRACTED]
+- [[test_info_severity_not_relayed()]] - `references` [EXTRACTED]
+- [[test_non_alert_events_ignored()]] - `references` [EXTRACTED]
+- [[test_outgoing_text_passes_through_sanitizer()]] - `references` [EXTRACTED]
+- [[test_plain_dict_event_tolerated()]] - `references` [EXTRACTED]
+- [[test_rate_limit_caps_sends_per_hour()]] - `references` [EXTRACTED]
+- [[test_send_failure_rolls_back_dedup_for_retry()]] - `references` [EXTRACTED]
+- [[test_send_failure_swallowed()]] - `references` [EXTRACTED]
+- [[test_subscribed_relay_receives_bus_emissions()]] - `references` [EXTRACTED]
+- [[test_tool_field_control_chars_stripped_and_capped()]] - `references` [EXTRACTED]
+- [[test_warning_alert_relayed_with_orange_marker()]] - `references` [EXTRACTED]
+- [[test_warning_flood_cannot_starve_critical()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

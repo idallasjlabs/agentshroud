@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-mcpm-auth-reset.md"
 type: "document"
-community: "Community 274"
+community: "Community 283"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/Community_283
 ---
 
 # Step 4: Restart Claude Code
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1. GitHub MCP Authentication Reset_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_274
+#graphify/document #graphify/EXTRACTED #community/Community_283

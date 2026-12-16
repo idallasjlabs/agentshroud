@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-oracle.agent.md"
+source_file: "docker/config/hermes/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1982"
-location: "L25"
+community: "Community 1373"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1982
+  - community/Community_1373
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Oracle — Feedback Analyst_4]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1982
+#graphify/document #graphify/EXTRACTED #community/Community_1373

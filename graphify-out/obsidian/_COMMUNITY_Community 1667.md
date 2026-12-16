@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1667
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ConfigurationSetting (data entity)]] - concept - docs/data/data-dictionary.md
+- [[Browser — Secure Browser Automation]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Purpose_41]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Related Skills_7]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[Usage_8]] - document - docker/config/hermes/skills/i-browser/README.md
+- [[hermesskillsi-browserREADME]] - document - docker/config/hermes/skills/i-browser/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,6 +12,6 @@ tags:
 # Session Security Module - Secure session management for MCP gateway. Provides…
 
 ## Connections
-- [[session_security.py_2]] - `rationale_for` [EXTRACTED]
+- [[session_security.py]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/SessionManager

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/oracle.md"
+source_file: ".omp/agents/i-hdev.md"
 type: "document"
-community: "Community 2000"
+community: "Community 496"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2000
+  - community/Community_496
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2000
+#graphify/document #graphify/EXTRACTED #community/Community_496

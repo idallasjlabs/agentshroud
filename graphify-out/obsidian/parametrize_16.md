@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "TestProductionCompose"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/TestProductionCompose
 ---
 
 # parametrize
 
 ## Connections
-- [[test_resolve_trust_level_maps_trust_score_to_tier()]] - `references` [EXTRACTED]
+- [[dot-test_has_services_key()]] - `references` [EXTRACTED]
+- [[dot-test_valid_yaml()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/TestProductionCompose

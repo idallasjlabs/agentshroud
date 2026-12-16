@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/manifest.json"
+source_file: "docker/config/openclaw/manifest.json"
 type: "code"
-community: "hermes/manifest.json"
+community: "openclaw/manifest.json"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/manifestjson
+  - community/openclaw/manifestjson
 ---
 
 # version
 
 ## Connections
-- [[hermesmanifest.json]] - `contains` [EXTRACTED]
+- [[openclawmanifest.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/manifestjson
+#graphify/code #graphify/EXTRACTED #community/openclaw/manifestjson

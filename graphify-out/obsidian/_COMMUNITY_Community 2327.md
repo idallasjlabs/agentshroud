@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2327
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_proxy_request_suppresses_starting_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_startup_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Starting notice dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Startup notice dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[codex-review.sh]] - code - scripts/codex-review.sh
+- [[codex-review.sh script]] - code - scripts/codex-review.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,10 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2327
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 2]]
-
-## Top bridge nodes
-- [[.test_proxy_request_suppresses_startup_notice_emoji_variants()]] - degree 5, connects to 1 community
-- [[.test_proxy_request_suppresses_starting_notice_emoji_variants()]] - degree 4, connects to 1 community

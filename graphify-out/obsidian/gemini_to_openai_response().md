@@ -16,7 +16,7 @@ tags:
 - [[Translate a Gemini generateContent response to OpenAI chatcompletions shape.…]] - `rationale_for` [EXTRACTED]
 - [[_parts_to_text()]] - `calls` [EXTRACTED]
 - [[gemini_openai_translator.py]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports` [EXTRACTED]
 - [[test_gemini_openai_translator.py]] - `imports` [EXTRACTED]
 - [[test_gemini_to_openai_response_empty_candidates_yields_empty_text()]] - `calls` [EXTRACTED]
 - [[test_gemini_to_openai_response_envelope()]] - `calls` [EXTRACTED]

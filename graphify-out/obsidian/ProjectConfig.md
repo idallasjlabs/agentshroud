@@ -16,11 +16,11 @@ tags:
 - [[dot-matches_topic()]] - `method` [EXTRACTED]
 - [[dot-normalise_topics()]] - `method` [EXTRACTED]
 - [[A project defines a scoped focus area for a team.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_1]] - `inherits` [EXTRACTED]
+- [[BaseModel_2]] - `inherits` [EXTRACTED]
 - [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[project()]] - `uses` [INFERRED]
-- [[teams()]] - `uses` [INFERRED]
+- [[teams()_1]] - `uses` [INFERRED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TeamsConfig

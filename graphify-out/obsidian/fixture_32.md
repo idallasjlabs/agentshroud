@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_differential_pii_detector.py"
+community: "TestResponseConsistency"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/TestResponseConsistency
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()]] - `references` [EXTRACTED]
-- [[detector()]] - `references` [EXTRACTED]
+- [[dot-tracker()]] - `references` [EXTRACTED]
+- [[mock_alert_callback()]] - `references` [EXTRACTED]
+- [[multi_turn_tracker()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 174"
-location: "L201"
+community: "Community 438"
+location: "L207"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_438
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_6]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Community_438

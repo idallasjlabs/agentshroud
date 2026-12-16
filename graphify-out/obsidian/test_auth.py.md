@@ -15,7 +15,7 @@ tags:
 - [[RateLimiter]] - `imports` [EXTRACTED]
 - [[Tests for authentication and rate limiting]] - `rationale_for` [EXTRACTED]
 - [[create_auth_dependency()]] - `imports` [EXTRACTED]
-- [[fastapi_1]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[ingest_apiauth.py]] - `imports_from` [EXTRACTED]
 - [[test_auth_dependency_invalid_scheme()]] - `contains` [EXTRACTED]
 - [[test_auth_dependency_invalid_token()]] - `contains` [EXTRACTED]

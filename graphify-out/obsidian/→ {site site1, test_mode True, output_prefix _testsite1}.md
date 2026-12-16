@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Changelog Entry]] - `contains` [EXTRACTED]
-- [[Dependencies_2]] - `contains` [EXTRACTED]
+- [[Dependencies]] - `contains` [EXTRACTED]
 - [[Validation Checklist]] - `contains` [EXTRACTED]
 - [[Writing Style Rules]] - `contains` [EXTRACTED]
 - [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]

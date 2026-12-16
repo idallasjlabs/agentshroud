@@ -12,7 +12,7 @@ tags:
 # .ensure_keys()
 
 ## Connections
-- [[dot-load_access_token()]] - `calls` [EXTRACTED]
+- [[dot-load_access_token()_1]] - `calls` [EXTRACTED]
 - [[GatewayBackedProvider]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

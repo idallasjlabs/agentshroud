@@ -2,7 +2,7 @@
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
 community: "sunday-upgrade-apply.sh"
-location: "L431"
+location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED

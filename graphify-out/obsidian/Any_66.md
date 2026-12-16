@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "canvas_proxy.py"
+community: "AppleContainerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/canvas_proxypy
+  - community/AppleContainerEngine
 ---
 
 # Any
 
 ## Connections
-- [[_handle_http()]] - `references` [EXTRACTED]
-- [[_handle_websocket()]] - `references` [EXTRACTED]
-- [[canvas_proxy_app()]] - `references` [EXTRACTED]
+- [[dot-inspect()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/canvas_proxypy
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-sec.md"
+source_file: ".agents/skills/i-pr/SKILL.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L9"
+community: "Skill: Pull Request (PR) Generator"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

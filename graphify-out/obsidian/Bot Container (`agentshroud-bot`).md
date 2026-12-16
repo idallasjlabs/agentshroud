@@ -12,6 +12,6 @@ tags:
 # Bot Container (`agentshroud-bot`)
 
 ## Connections
-- [[Container Architecture_1]] - `contains` [EXTRACTED]
+- [[Container Architecture]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Architecture_Overview

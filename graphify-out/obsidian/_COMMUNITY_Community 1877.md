@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1877
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[CICD Pipeline Advisor (CICD)]] - document - .agents/skills/i-cicd/README.md
-- [[CICD Pipeline Advisor (CICD)_1]] - document - docker/config/hermes/skills/i-cicd/README.md
-- [[CICD Pipeline Advisor (README)]] - document - docker/config/hermes/skills/i-cicd/README.md
-- [[Purpose_9]] - document - .agents/skills/i-cicd/README.md
-- [[Purpose_43]] - document - docker/config/hermes/skills/i-cicd/README.md
-- [[README_9]] - document - .agents/skills/i-cicd/README.md
-- [[README_48]] - document - docker/config/hermes/skills/i-cicd/README.md
-- [[Related Skills_12]] - document - .agents/skills/i-cicd/README.md
-- [[Related Skills_61]] - document - docker/config/hermes/skills/i-cicd/README.md
-- [[Usage_14]] - document - .agents/skills/i-cicd/README.md
-- [[Usage_65]] - document - docker/config/hermes/skills/i-cicd/README.md
+- [[.test_empty_files_skipped()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_invalid_then_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_missing_dir_returns_none()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestLoadLatestJson]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 210]]
+- 2 edges to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 220]]
 
 ## Top bridge nodes
-- [[CICD Pipeline Advisor (README)]] - degree 10, connects to 3 communities
+- [[TestLoadLatestJson]] - degree 4, connects to 1 community
+- [[.test_empty_files_skipped()]] - degree 2, connects to 1 community
+- [[.test_invalid_then_valid()]] - degree 2, connects to 1 community

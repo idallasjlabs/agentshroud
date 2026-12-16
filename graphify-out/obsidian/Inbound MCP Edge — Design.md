@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/02-design.md"
 type: "document"
-community: "Community 1359"
+community: "Community 1082"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1359
+  - community/Community_1082
 ---
 
 # Inbound MCP Edge — Design
@@ -21,4 +21,4 @@ tags:
 - [[6. Command Center (tailnet only)]] - `contains` [EXTRACTED]
 - [[7. Known limits]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1359
+#graphify/document #graphify/EXTRACTED #community/Community_1082

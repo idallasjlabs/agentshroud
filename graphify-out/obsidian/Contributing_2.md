@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/README.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Quick Navigation"
-location: "L36"
+community: "AgentShroud Security Architecture"
+location: "L515"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quick_Navigation
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Contributing
 
 ## Connections
-- [[Quick Navigation]] - `contains` [EXTRACTED]
+- [[For Open-Source Contributors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quick_Navigation
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

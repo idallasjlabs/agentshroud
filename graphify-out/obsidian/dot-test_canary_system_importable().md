@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "AlertDispatcher"
+community: "ContainerSnapshot"
 location: "L850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/ContainerSnapshot
 ---
 
 # .test_canary_system_importable()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditTrail_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

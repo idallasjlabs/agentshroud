@@ -1,29 +1,22 @@
 ---
 type: community
-members: 16
+members: 9
 ---
 
 # Community 1273
 
-**Members:** 16 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_json_without_content_type_empty_text_with_caption_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_without_content_type_empty_text_with_content_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_empty_text_with_caption_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_empty_text_with_content_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass caption filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass caption filtering for collabor]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass content filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass content filtering for collabor]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass draft filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass draft filtering for collaborat]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass message filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass message filtering for collabor]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.agentsagentsi-pr]] - document - .agents/agents/i-pr.md
+- [[Constraints]] - document - .agents/agents/i-pr.md
+- [[Content Requirements]] - document - .agents/agents/i-pr.md
+- [[Header]] - document - .agents/agents/i-pr.md
+- [[Objective]] - document - .agents/agents/i-pr.md
+- [[Role_77]] - document - .agents/agents/i-pr.md
+- [[Safety_1]] - document - .agents/agents/i-pr.md
+- [[Skill Pull Request (PR) Generator]] - document - .agents/agents/i-pr.md
+- [[Technical Detail]] - document - .agents/agents/i-pr.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +24,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_1273
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 2]]
-
-## Top bridge nodes
-- [[.test_json_without_content_type_empty_text_with_caption_is_still_filtered()]] - degree 5, connects to 1 community
-- [[.test_urlencoded_without_content_type_empty_text_with_message_is_still_filtered()]] - degree 5, connects to 1 community
-- [[.test_json_without_content_type_empty_text_with_message_is_still_filtered()]] - degree 5, connects to 1 community
-- [[.test_urlencoded_without_content_type_empty_text_with_content_is_still_filtered()]] - degree 5, connects to 1 community
-- [[.test_json_without_content_type_empty_text_with_content_is_still_filtered()]] - degree 5, connects to 1 community

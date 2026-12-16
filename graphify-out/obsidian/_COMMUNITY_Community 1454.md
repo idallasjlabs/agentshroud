@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1454
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Constrained query-vocabulary expansion]] - rationale - docker/config/hermes/skills/graphify/references/query.md
-- [[save-result Feedback Loop]] - concept - docker/config/openclaw/skills/graphify/references/query.md
+- [[Docker Compose (infra diagram)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[Docker Secrets (infra diagram)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[Docker Secrets Management (deployment doc)]] - concept - docs/architecture/deployment-diagram.md
+- [[Docker Secrets Structure (runsecrets)]] - concept - docs/data/schema-documentation.md
+- [[Named Docker Volumes]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[agentshroud-internal network (172.20.0.016)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[agentshroud-isolated network (172.21.0.016)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
 
 ## Live Query (requires Dataview plugin)
 

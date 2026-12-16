@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2066
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps]] - document - .agents/skills/aws/README.md
-- [[Purpose_3]] - document - .agents/skills/aws/README.md
-- [[README_3]] - document - .agents/skills/aws/README.md
-- [[Related Skills_6]] - document - .agents/skills/aws/README.md
-- [[Usage_6]] - document - .agents/skills/aws/README.md
+- [[.agentsagentsi-kanban]] - document - .agents/agents/i-kanban.md
+- [[Skill kanban_2]] - document - .agents/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

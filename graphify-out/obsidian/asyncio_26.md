@@ -1,26 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "test_forward_stream.py"
+community: "test_collaborator_greeter.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/test_collaborator_greeterpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_redaction_applies_to_released_sentence()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_releases_sentences_in_order()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_single_sentence_flushed_alone()]] - `references` [EXTRACTED]
-- [[test_filtered_stream_windows_are_pairs_joined_by_sentinel()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_empty_stream_yields_nothing()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_flushes_trailing_fragment_without_punctuation()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_single_delta_full_sentence()]] - `references` [EXTRACTED]
-- [[test_sentences_from_deltas_splits_on_boundaries()]] - `references` [EXTRACTED]
+- [[test_bot_isolation()]] - `references` [EXTRACTED]
+- [[test_exception_in_maybe_greet_returns_false()]] - `references` [EXTRACTED]
+- [[test_first_call_sends_greeting_and_persists_state()]] - `references` [EXTRACTED]
+- [[test_first_name_none_uses_there_fallback()]] - `references` [EXTRACTED]
+- [[test_missing_logo_returns_false()]] - `references` [EXTRACTED]
+- [[test_missing_taglines_falls_back_to_default()]] - `references` [EXTRACTED]
+- [[test_random_tagline_pulled_from_file()]] - `references` [EXTRACTED]
+- [[test_repeat_after_24h_greets_again()]] - `references` [EXTRACTED]
+- [[test_repeat_within_24h_is_suppressed()]] - `references` [EXTRACTED]
+- [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
+- [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy

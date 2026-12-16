@@ -16,7 +16,7 @@ tags:
 - [[BlockingPipeline]] - `contains` [EXTRACTED]
 - [[EncodingDetectingPipeline]] - `contains` [EXTRACTED]
 - [[FakePipelineResult]] - `contains` [EXTRACTED]
-- [[FakeRBAC]] - `contains` [EXTRACTED]
+- [[FakeRBAC_1]] - `contains` [EXTRACTED]
 - [[MiddlewareResult]] - `imports` [EXTRACTED]
 - [[PassthroughPipeline]] - `contains` [EXTRACTED]
 - [[RateLimiter]] - `imports` [EXTRACTED]
@@ -27,6 +27,7 @@ tags:
 - [[TestCommandTokenNormalization]] - `contains` [EXTRACTED]
 - [[TestFileDownload]] - `contains` [EXTRACTED]
 - [[TestFullAccessMiddlewareBypass]] - `contains` [EXTRACTED]
+- [[TestGroupCollaboratorCommandBlock]] - `contains` [EXTRACTED]
 - [[TestGroupMentionFilter]] - `contains` [EXTRACTED]
 - [[TestGroupPresenceProbe]] - `contains` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `contains` [EXTRACTED]
@@ -41,8 +42,8 @@ tags:
 - [[_no_owner_mirror()]] - `contains` [EXTRACTED]
 - [[_no_real_telegram_network()]] - `contains` [EXTRACTED]
 - [[_wrap_response()]] - `contains` [EXTRACTED]
-- [[asyncio_19]] - `imports` [EXTRACTED]
+- [[asyncio_59]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

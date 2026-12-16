@@ -12,6 +12,6 @@ tags:
 # Step 2 — Work through directories one at a time
 
 ## Connections
-- [[Mode B — Comprehensive review sweep_2]] - `contains` [EXTRACTED]
+- [[Mode B — Comprehensive review sweep_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

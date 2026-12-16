@@ -12,7 +12,7 @@ tags:
 # test_scan_bytes_binary_not_found()
 
 ## Connections
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 - [[scan_bytes()]] - `calls` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 

@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-pca.agent.md"
+source_file: ".cursor/agents/i-pca.md"
 type: "document"
 community: "Output Sections (ALL required)"
-location: "L128"
+location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED

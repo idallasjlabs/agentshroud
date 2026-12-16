@@ -12,10 +12,10 @@ tags:
 # face_animation_init()
 
 ## Connections
-- [[app_main()]] - `calls` [INFERRED]
+- [[app_main()_1]] - `calls` [INFERRED]
 - [[draw_eye()]] - `calls` [EXTRACTED]
 - [[draw_mouth()]] - `calls` [EXTRACTED]
-- [[esp_err_t_3]] - `references` [EXTRACTED]
+- [[esp_err_t_5]] - `references` [EXTRACTED]
 - [[face_config_t]] - `references` [EXTRACTED]
 - [[face_lock()]] - `calls` [EXTRACTED]
 - [[face_unlock()]] - `calls` [EXTRACTED]

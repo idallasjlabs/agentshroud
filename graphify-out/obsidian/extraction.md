@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/graphify/references/extraction.md"
 type: "document"
-community: "Community 2092"
+community: "Community 1634"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2092
+  - community/Community_1634
 ---
 
 # extraction.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[graphify Step 3 - Parts A, B and C]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2092
+#graphify/document #graphify/EXTRACTED #community/Community_1634

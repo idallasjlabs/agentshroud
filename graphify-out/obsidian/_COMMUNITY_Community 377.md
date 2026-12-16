@@ -1,33 +1,40 @@
 ---
 type: community
-members: 20
+members: 27
 ---
 
 # Community 377
 
-**Members:** 20 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[1Password App]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[AgentShroud Security Policy - Final Decision]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Console (Direct Command)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Internal Use (Bot)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 1.0 No Protection]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 2.0 Context-Aware (Attempted)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 3.0 Ultra-Conservative (FINAL)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[When asked for credentials via ANY chat]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[When executing console commands]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[✅ How to Access Credentials]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[✅ Implementation Status]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎓 Response Templates]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎯 Final Security Policy]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎯 Success Criteria]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📊 How We Got Here]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📋 Access Methods]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📚 Authoritative Documentation]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🔒 Security Benefits]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🚫 Removed Documentation]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🤖 Why Ultra-Conservative Won]] - document - docs/security/SECURITY-POLICY-FINAL.md
+- [[Anti-Patterns to Flag_16]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Brainstorming Session Map_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Core Discipline Frame → Structure → Generate → Validate_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Curriculum Design (with `i-atlas`)_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Decision Tree Map_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Dependencies_6]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Example FODL Pipeline Overview_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Export and Sharing Conventions_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Hierarchy Design — Outline First_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Invocation Pattern_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Knowledge Map (PKE  OKE integration)_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[MCP Tool markmap-mcp-server_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[MCP Tool xmind-generator-mcp_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Markdown-to-Mindmap Conversion_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Markmap Generation via MCP_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Markmap Invocation Pattern_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Markmap Source Format_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Outline Template_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Project Planning Map_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Role_134]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Rules_18]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Skill Mindmap Architect (MM)_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Use Case Patterns_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[Validation Checklist_2]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[When to Use Mindmaps vs Other Formats_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[XMind Generation via MCP_1]] - document - docker/config/hermes/skills/i-mm/SKILL.md
+- [[hermesskillsi-mmSKILL]] - document - docker/config/hermes/skills/i-mm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1315]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[AgentShroud Security Policy - Final Decision]] - degree 12, connects to 1 community
+- [[Skill Mindmap Architect (MM)_1]] - degree 15, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-hdev.agent.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Community 824"
-location: "L127"
+community: "Community 472"
+location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_824
+  - community/Community_472
 ---
 
 # Mode A — Single task
@@ -28,4 +28,4 @@ tags:
 - [[Step 9 — Push and open the PR_6]] - `contains` [EXTRACTED]
 - [[Step 9b — Update the Jira ticket with the PR link_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_824
+#graphify/document #graphify/EXTRACTED #community/Community_472

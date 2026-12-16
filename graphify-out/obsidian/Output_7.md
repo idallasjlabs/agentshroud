@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: "skills/openclaw/openai-image-gen/SKILL.md"
 type: "document"
-community: "Community 1075"
-location: "L359"
+community: "Community 1444"
+location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1075
+  - community/Community_1444
 ---
 
 # Output
 
 ## Connections
-- [[AgentShroud Red Team Adversarial Tester_3]] - `contains` [EXTRACTED]
+- [[OpenAI Image Gen]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1075
+#graphify/document #graphify/EXTRACTED #community/Community_1444

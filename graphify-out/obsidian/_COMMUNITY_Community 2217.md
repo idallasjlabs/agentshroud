@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill gitops]] - document - .agents/agents/i-gitops.md
-- [[i-gitops]] - document - .agents/agents/i-gitops.md
+- [[.test_tailscale_hostname_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that Tailscale hostnames are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_2217
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1410]]
+
+## Top bridge nodes
+- [[.test_tailscale_hostname_filtering()]] - degree 2, connects to 1 community

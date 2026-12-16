@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustLevel"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[trust_manager()_3]] - `references` [EXTRACTED]
+- [[default_config()_1]] - `references` [EXTRACTED]
+- [[sandbox()]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

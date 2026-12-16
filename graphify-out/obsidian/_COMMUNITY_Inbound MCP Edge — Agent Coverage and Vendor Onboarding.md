@@ -45,7 +45,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud™ README]]
+- 1 edge to [[_COMMUNITY_README]]
 
 ## Top bridge nodes
 - [[04-runbook]] - degree 3, connects to 1 community

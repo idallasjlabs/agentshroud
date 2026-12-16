@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_xml_leak_filter.py"
+source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "ContextGuard"
-location: "L20"
+community: "TestToolResultInjectionScanner"
+location: "L24"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/TestToolResultInjectionScanner
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/TestToolResultInjectionScanner

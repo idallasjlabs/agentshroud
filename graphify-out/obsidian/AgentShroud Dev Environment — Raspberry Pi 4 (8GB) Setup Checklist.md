@@ -17,8 +17,8 @@ tags:
 - [[Cost Estimate]] - `contains` [EXTRACTED]
 - [[Current System Profile_1]] - `contains` [EXTRACTED]
 - [[Current System Profile]] - `contains` [EXTRACTED]
-- [[Important Notes_2]] - `contains` [EXTRACTED]
 - [[Important Notes_1]] - `contains` [EXTRACTED]
+- [[Important Notes]] - `contains` [EXTRACTED]
 - [[Next Steps After Setup]] - `contains` [EXTRACTED]
 - [[Performance Considerations]] - `contains` [EXTRACTED]
 - [[Phase 10 Validation Checklist_1]] - `contains` [EXTRACTED]
@@ -41,6 +41,6 @@ tags:
 - [[Phase 8 Monitoring & Observability]] - `contains` [EXTRACTED]
 - [[Phase 9 OpenClaw Agent Configuration_1]] - `contains` [EXTRACTED]
 - [[Phase 9 OpenClaw Agent Configuration]] - `contains` [EXTRACTED]
-- [[Troubleshooting_10]] - `contains` [EXTRACTED]
+- [[Troubleshooting_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Dev_Environment__Raspberry_Pi_4_8GB_Setup_Checklist

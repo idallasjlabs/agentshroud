@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/agentic-os.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "AgentShroud Agentic OS"
-location: "L19"
+community: "MCP Server Configuration for Additional Services"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Agentic_OS
+  - community/MCP_Server_Configuration_for_Additional_Services
 ---
 
 # Table of Contents
 
 ## Connections
-- [[AgentShroud Agentic OS]] - `contains` [EXTRACTED]
+- [[MCP Server Configuration for Additional Services]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS
+#graphify/document #graphify/EXTRACTED #community/MCP_Server_Configuration_for_Additional_Services

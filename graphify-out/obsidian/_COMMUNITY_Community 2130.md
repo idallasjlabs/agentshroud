@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2130
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_14]] - document - .cursor/agents/i-test-architect.md
-- [[Testing types owned (priority order)_14]] - document - .cursor/agents/i-test-architect.md
-- [[i-test-architect — Test architect (planning)_1]] - document - .cursor/agents/i-test-architect.md
-- [[i-test-architect_1]] - document - .cursor/agents/i-test-architect.md
+- [[Skill incident-response_1]] - document - docker/config/hermes/skills/i-incident-response/SKILL.md
+- [[hermesskillsi-incident-responseSKILL]] - document - docker/config/hermes/skills/i-incident-response/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

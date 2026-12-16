@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "lifespan.py"
-location: "L24"
+community: "KeyVault"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/KeyVault
 ---
 
 # config()
 
 ## Connections
-- [[WebProxyConfig]] - `uses` [INFERRED]
-- [[fixture_106]] - `references` [EXTRACTED]
-- [[test_web_proxy.py]] - `contains` [EXTRACTED]
+- [[KeyVaultConfig]] - `uses` [INFERRED]
+- [[fixture_72]] - `references` [EXTRACTED]
+- [[test_key_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/KeyVault

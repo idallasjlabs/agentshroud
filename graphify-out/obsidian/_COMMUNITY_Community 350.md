@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 350
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[1Password Authentication Failed]] - document - docs/setup/setup-guide.md
-- [[1Password Integration_1]] - document - docs/setup/setup-guide.md
-- [[AgentShroud Setup Guide]] - document - docs/setup/setup-guide.md
-- [[Audit Trail Verification]] - document - docs/setup/setup-guide.md
-- [[Configure AgentShroud]] - document - docs/setup/setup-guide.md
-- [[Container Unhealthy]] - document - docs/setup/setup-guide.md
-- [[Create a Service Account]] - document - docs/setup/setup-guide.md
-- [[Dashboard Security Events]] - document - docs/setup/setup-guide.md
-- [[Environment Variables_1]] - document - docs/setup/setup-guide.md
-- [[Gmail Connection Issues]] - document - docs/setup/setup-guide.md
-- [[Health Check Verification]] - document - docs/setup/setup-guide.md
-- [[Important Notes_3]] - document - docs/setup/setup-guide.md
-- [[Mac Studio Example]] - document - docs/setup/setup-guide.md
-- [[Multi-Instance Setup]] - document - docs/setup/setup-guide.md
-- [[Multi-Instance Setup_1]] - document - docs/setup/setup-guide.md
-- [[Optional Requirements]] - document - docs/setup/setup-guide.md
-- [[Performance Issues_1]] - document - docs/setup/setup-guide.md
-- [[Port Already in Use_1]] - document - docs/setup/setup-guide.md
-- [[Port Auto-Detection]] - document - docs/setup/setup-guide.md
-- [[Prerequisites_12]] - document - docs/setup/setup-guide.md
-- [[Production Checklist]] - document - docs/setup/setup-guide.md
-- [[Quick Start (5 minutes)]] - document - docs/setup/setup-guide.md
-- [[Security Testing]] - document - docs/setup/setup-guide.md
-- [[Security Verification_1]] - document - docs/setup/setup-guide.md
-- [[Set Up Vault Access]] - document - docs/setup/setup-guide.md
-- [[Supported Platforms]] - document - docs/setup/setup-guide.md
-- [[System Requirements_1]] - document - docs/setup/setup-guide.md
-- [[Tests Failing_1]] - document - docs/setup/setup-guide.md
-- [[Troubleshooting_54]] - document - docs/setup/setup-guide.md
-- [[What is AgentShroud_2]] - document - docs/setup/setup-guide.md
-- [[What's Next]] - document - docs/setup/setup-guide.md
+- [[1. Multi-Runtime Testing (Podman + Apple Containers)]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[2. Multi-Host Deployment Orchestration]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[3. ARM32  Low-Resource Support]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[8. Comprehensive Multilingual Prompt Injection Defense]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[8. Comprehensive Multilingual Prompt Injection Defense_1]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[AgentShroud v0.8.0 — Release Plan]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[AgentShroud v0.9.0 — Release Plan]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[Also in v0.9.0]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Blocked By]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Components]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Current Execution Tracker (2026-03-14)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Current hard gate]] - document - docs/planning/RELEASE-PLAN.md
+- [[Current status snapshot]] - document - docs/planning/RELEASE-PLAN.md
+- [[Dependencies_9]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Features_2]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[Goal]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Live tracker files]] - document - docs/planning/RELEASE-PLAN.md
+- [[Milestones]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Prerequisites_8]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Risk Register]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Secure Voice Conversations (ElevenLabs + Twilio)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Status_4]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[Success Criteria_2]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[v0.8.0-release-plan]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[v0.9.0 — Apple Messages Integration]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[v0.9.0-release-plan]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[v1.1.0 Groups — Workspaces for Teams (6 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[v1.2.0 Local LLMs — Offline Model Support (4 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[🛡️ AgentShroud Release Plan]] - document - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,11 +46,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 413]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 726]]
-- 1 edge to [[_COMMUNITY_Community 559]]
+- 2 edges to [[_COMMUNITY_Community 468]]
+- 1 edge to [[_COMMUNITY_Community 1533]]
+- 1 edge to [[_COMMUNITY_Community 1932]]
+- 1 edge to [[_COMMUNITY_Community 657]]
+- 1 edge to [[_COMMUNITY_Community 1346]]
+- 1 edge to [[_COMMUNITY_Community 1345]]
+- 1 edge to [[_COMMUNITY_Community 959]]
+- 1 edge to [[_COMMUNITY_Community 898]]
+- 1 edge to [[_COMMUNITY_Community 1184]]
 
 ## Top bridge nodes
-- [[AgentShroud Setup Guide]] - degree 13, connects to 4 communities
-- [[Multi-Instance Setup]] - degree 5, connects to 1 community
+- [[🛡️ AgentShroud Release Plan]] - degree 18, connects to 7 communities
+- [[AgentShroud v0.8.0 — Release Plan]] - degree 7, connects to 1 community
+- [[Features_2]] - degree 6, connects to 1 community
+- [[Risk Register]] - degree 5, connects to 1 community

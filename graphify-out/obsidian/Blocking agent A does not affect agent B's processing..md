@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "PIISanitizer"
+community: "asyncio"
 location: "L322"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/asyncio
 ---
 
 # Blocking agent A does not affect agent B's processing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_agents_process_independently()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIISanitizer
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

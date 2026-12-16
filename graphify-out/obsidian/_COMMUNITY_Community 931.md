@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 931
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Abstract Method Reference]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Configuration  Environment Variables_17]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[ContainerEngine._run(cmd, check, capture, timeout)]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Function Details_23]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Key Classes  Functions_26]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Purpose_144]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Related_30]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Responsibilities_28]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[engine.py_2]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[engine.py_1]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Configuration  Environment Variables_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[ConnectionPool.get_or_create(server_name, config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Function Details_25]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Key Classes  Functions_27]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.check_approval_required(tool_call)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.process_tool_call(tool_call, execute)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Purpose_35]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Related_27]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Responsibilities_27]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[StdioConnection.send_request(method, params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[mcp_proxy.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +29,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_931
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[mcp_proxy.py]] - degree 7, connects to 1 community

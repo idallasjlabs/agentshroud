@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "rationale"
-community: "middleware.py"
+community: ".__init__"
 location: "L182"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/__init__
 ---
 
 # Resolve domain to an IP and cache it for 5 minutes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-resolve_and_cache()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/__init__

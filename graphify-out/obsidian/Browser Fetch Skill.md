@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[Features_1]] - `contains` [EXTRACTED]
-- [[Security_14]] - `contains` [EXTRACTED]
-- [[Usage_32]] - `contains` [EXTRACTED]
-- [[Use Cases_1]] - `contains` [EXTRACTED]
+- [[Security_5]] - `contains` [EXTRACTED]
+- [[Usage_13]] - `contains` [EXTRACTED]
+- [[Use Cases_2]] - `contains` [EXTRACTED]
 - [[browser-fetchSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser_Fetch_Skill

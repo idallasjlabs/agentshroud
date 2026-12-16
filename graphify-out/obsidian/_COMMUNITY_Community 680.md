@@ -1,40 +1,32 @@
 ---
 type: community
-members: 27
+members: 19
 ---
 
 # Community 680
 
-**Members:** 27 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[401 Unauthorized_4]] - document - .omp/agents/icloud.md
-- [[CalendarContacts not found_4]] - document - .omp/agents/icloud.md
-- [[Connection timeout_4]] - document - .omp/agents/icloud.md
-- [[Add Contact_4]] - document - .omp/agents/icloud.md
-- [[Calendar Operations_4]] - document - .omp/agents/icloud.md
-- [[Configuration_4]] - document - .omp/agents/icloud.md
-- [[Contact Operations_4]] - document - .omp/agents/icloud.md
-- [[Create Event_4]] - document - .omp/agents/icloud.md
-- [[Create Note_4]] - document - .omp/agents/icloud.md
-- [[Delete Event_4]] - document - .omp/agents/icloud.md
-- [[List Contacts_4]] - document - .omp/agents/icloud.md
-- [[List Events_4]] - document - .omp/agents/icloud.md
-- [[List Messages_4]] - document - .omp/agents/icloud.md
-- [[List Notes_4]] - document - .omp/agents/icloud.md
-- [[Mail Operations_4]] - document - .omp/agents/icloud.md
-- [[Notes Operations_4]] - document - .omp/agents/icloud.md
-- [[Search Contacts_4]] - document - .omp/agents/icloud.md
-- [[Search Mail_4]] - document - .omp/agents/icloud.md
-- [[Search Notes_4]] - document - .omp/agents/icloud.md
-- [[Security_9]] - document - .omp/agents/icloud.md
-- [[Send Email_4]] - document - .omp/agents/icloud.md
-- [[Setup_4]] - document - .omp/agents/icloud.md
-- [[Troubleshooting_20]] - document - .omp/agents/icloud.md
-- [[Update Contact_4]] - document - .omp/agents/icloud.md
-- [[Update Event_4]] - document - .omp/agents/icloud.md
-- [[iCloud Services_4]] - document - .omp/agents/icloud.md
-- [[icloud_2]] - document - .omp/agents/icloud.md
+- [[.opencodeagentsi-pm]] - document - .opencode/agents/i-pm.md
+- [[Assigning Work_7]] - document - .opencode/agents/i-pm.md
+- [[CHANGELOG.md Updates_7]] - document - .opencode/agents/i-pm.md
+- [[Continuity Files_7]] - document - .opencode/agents/i-pm.md
+- [[Definition of Done (from CLAUDE.md)_7]] - document - .opencode/agents/i-pm.md
+- [[Escalation_7]] - document - .opencode/agents/i-pm.md
+- [[Known Risks_7]] - document - .opencode/agents/i-pm.md
+- [[Project Roadmap_7]] - document - .opencode/agents/i-pm.md
+- [[Quick Status (for chatTelegram)_7]] - document - .opencode/agents/i-pm.md
+- [[README.md Updates_7]] - document - .opencode/agents/i-pm.md
+- [[Risk Management_7]] - document - .opencode/agents/i-pm.md
+- [[Role_270]] - document - .opencode/agents/i-pm.md
+- [[Skill Project Management (PM)_7]] - document - .opencode/agents/i-pm.md
+- [[Status Reporting_7]] - document - .opencode/agents/i-pm.md
+- [[Task Coordination_7]] - document - .opencode/agents/i-pm.md
+- [[Tracking Format_7]] - document - .opencode/agents/i-pm.md
+- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_7]] - document - .opencode/agents/i-pm.md
+- [[`session-notesCONTINUE.md` (always current)_7]] - document - .opencode/agents/i-pm.md
+- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_7]] - document - .opencode/agents/i-pm.md
 
 ## Live Query (requires Dataview plugin)
 

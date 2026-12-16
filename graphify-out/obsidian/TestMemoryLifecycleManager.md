@@ -12,7 +12,7 @@ tags:
 # TestMemoryLifecycleManager
 
 ## Connections
-- [[dot-setup_method()_8]] - `method` [EXTRACTED]
+- [[dot-setup_method()_11]] - `method` [EXTRACTED]
 - [[dot-teardown_method()_6]] - `method` [EXTRACTED]
 - [[dot-test_content_sanitization()]] - `method` [EXTRACTED]
 - [[dot-test_daily_notes_retention()]] - `method` [EXTRACTED]

@@ -36,15 +36,15 @@ members: 38
 - [[TestDlpFloor]] - code - gateway/tests/test_edge_profiles.py
 - [[TestEnableFromEnvironment]] - code - gateway/tests/test_edge_profiles.py
 - [[TestFailClosed]] - code - gateway/tests/test_edge_profiles.py
-- [[TestMonitorMode_2]] - code - gateway/tests/test_edge_profiles.py
+- [[TestMonitorMode_1]] - code - gateway/tests/test_edge_profiles.py
 - [[TestShippedProfiles]] - code - gateway/tests/test_edge_profiles.py
 - [[TestValidProfile]] - code - gateway/tests/test_edge_profiles.py
 - [[The per-host on switch lives in docker.env, not in the tracked profile, so a…]] - rationale - gateway/tests/test_edge_profiles.py
 - [[_no_enable_env()]] - code - gateway/tests/test_edge_profiles.py
 - [[_variant()]] - code - gateway/tests/test_edge_profiles.py
-- [[_write()_2]] - code - gateway/tests/test_edge_profiles.py
-- [[fixture_115]] - code
-- [[parametrize_21]] - code
+- [[_write()]] - code - gateway/tests/test_edge_profiles.py
+- [[fixture_53]] - code
+- [[parametrize_15]] - code
 - [[test_edge_profiles.py]] - code - gateway/tests/test_edge_profiles.py
 
 ## Live Query (requires Dataview plugin)
@@ -55,8 +55,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_PIIConfig]]
-- 1 edge to [[_COMMUNITY_test_soc_edge.py]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
 - [[test_edge_profiles.py]] - degree 11, connects to 2 communities

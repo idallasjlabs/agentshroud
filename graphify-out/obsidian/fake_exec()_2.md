@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "MCPServerConfig"
+community: "MCPPermissionManager"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/MCPPermissionManager
 ---
 
 # fake_exec()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_stop_kills_on_wait_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

@@ -11,6 +11,6 @@ tags:
 # _consume_field
 
 ## Connections
-- [[rewrite_registry_text()]] - `calls` [EXTRACTED]
+- [[rewrite_registry_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

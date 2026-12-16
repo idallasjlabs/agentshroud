@@ -1,56 +1,42 @@
 ---
 type: community
-members: 64
+members: 48
 ---
 
 # deep_security_test
 
-**Members:** 64 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[dot-__init__()_201]] - code - gateway/security/log_sanitizer.py
-- [[dot-_compile_patterns()_1]] - code - gateway/security/log_sanitizer.py
-- [[dot-_filter_msg()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-_sanitize_text()]] - code - gateway/security/log_sanitizer.py
-- [[dot-filter()_1]] - code - gateway/security/log_sanitizer.py
-- [[dot-get_log_sanitizer()]] - code - gateway/ingest_api/middleware.py
-- [[dot-setup_method()_36]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_aws_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_clean_message_unchanged()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_credit_card_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_filter_always_returns_true()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_install_log_sanitizer_no_error()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_openai_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_password_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_secret_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_ssn_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_telegram_bot_token_in_url_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_telegram_bot_token_shorter_id_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_token_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[dot-test_user_path_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[Compile regex patterns for sensitive data detection.]] - rationale - gateway/security/log_sanitizer.py
+- [[dot-test_agent_registry_module()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_consent_framework_loads()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_oauth_confused_deputy()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_oauth_pkce_violation()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_reject_empty_token()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_reject_garbage_token()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_reject_malformed_jwt()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_reject_none_algorithm()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_session_binding()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_session_cannot_impersonate()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_session_different_fingerprints()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_session_rate_limit()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
+- [[dot-test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
+- [[Agent registry should be importable.]] - rationale - gateway/tests/test_security_audit.py
 - [[Comprehensive security integration test — tests every module with real payloads.]] - rationale - gateway/ingest_api/main.py
-- [[Custom logging filter that sanitizes sensitive data from log records.]] - rationale - gateway/security/log_sanitizer.py
-- [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Filter log record, sanitizing sensitive content.]] - rationale - gateway/security/log_sanitizer.py
-- [[Get the log sanitizer for integration with logging system.]] - rationale - gateway/ingest_api/middleware.py
-- [[Install the log sanitizer on all existing loggers.]] - rationale - gateway/security/log_sanitizer.py
-- [[Log Sanitizer - Security Hardening Module Scrubs PII, credentials, and…]] - rationale - gateway/security/log_sanitizer.py
-- [[LogRecord_1]] - code
-- [[LogSanitizer]] - code - gateway/security/log_sanitizer.py
-- [[Pattern_5]] - code
-- [[Sanitize sensitive data in text.]] - rationale - gateway/security/log_sanitizer.py
-- [[Test Log Sanitizer - verify PII and credential scrubbing from log output.]] - rationale - gateway/tests/test_log_sanitizer.py
-- [[Test Log Sanitizer PII Scrubbing]] - code - gateway/tests/test_log_sanitizer.py
-- [[TestLogSanitizer]] - code - gateway/tests/test_log_sanitizer.py
+- [[Different fingerprints should create different sessions.]] - rationale - gateway/tests/test_security_audit.py
+- [[Different sessions should have different identities.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
+- [[Reject JWTs with alg=none (classic attack).]] - rationale - gateway/tests/test_security_audit.py
+- [[Session]] - code - gateway/security/session_security.py
+- [[Session must bind to user identity.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test authentication and authorization enforcement.]] - rationale - gateway/tests/test_security_audit.py
+- [[TestAuth_1]] - code - gateway/tests/test_security_audit.py
+- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
 - [[_check_mod()]] - code - gateway/ingest_api/main.py
 - [[_pii()]] - code - gateway/ingest_api/main.py
 - [[atest()]] - code - gateway/ingest_api/main.py
 - [[deep_security_test()]] - code - gateway/ingest_api/main.py
-- [[install_log_sanitizer()]] - code - gateway/security/log_sanitizer.py
-- [[log_sanitizer.py_2]] - code - gateway/security/log_sanitizer.py
-- [[sanitized_getLogger()]] - code - gateway/security/log_sanitizer.py
 - [[t_alert()]] - code - gateway/ingest_api/main.py
 - [[t_audit()]] - code - gateway/ingest_api/main.py
 - [[t_auth()]] - code - gateway/ingest_api/main.py
@@ -64,14 +50,12 @@ members: 64
 - [[t_git()]] - code - gateway/ingest_api/main.py
 - [[t_hardening()]] - code - gateway/ingest_api/main.py
 - [[t_keyvault()]] - code - gateway/ingest_api/main.py
-- [[t_log()]] - code - gateway/ingest_api/main.py
-- [[t_metadata()]] - code - gateway/ingest_api/main.py
 - [[t_op()]] - code - gateway/ingest_api/main.py
 - [[t_prompt()]] - code - gateway/ingest_api/main.py
+- [[t_session()]] - code - gateway/ingest_api/main.py
 - [[t_trivy()]] - code - gateway/ingest_api/main.py
 - [[t_trust()]] - code - gateway/ingest_api/main.py
 - [[test()]] - code - gateway/ingest_api/main.py
-- [[test_log_sanitizer.py]] - code - gateway/tests/test_log_sanitizer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,27 +65,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_middleware.py]]
-- 5 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 7 edges to [[_COMMUNITY_TrustManager]]
+- 5 edges to [[_COMMUNITY_ResourceGuard]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_test_security_audit.py]]
 - 4 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 3 edges to [[_COMMUNITY_ContextGuard]]
+- 3 edges to [[_COMMUNITY_TokenValidator]]
 - 3 edges to [[_COMMUNITY_FileSandbox]]
-- 3 edges to [[_COMMUNITY_PromptGuard]]
-- 3 edges to [[_COMMUNITY_ResourceGuard]]
-- 2 edges to [[_COMMUNITY_PIISanitizer]]
+- 3 edges to [[_COMMUNITY_SessionManager]]
 - 2 edges to [[_COMMUNITY_EgressPolicy]]
-- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
-- 2 edges to [[_COMMUNITY_TokenValidator]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
 - 2 edges to [[_COMMUNITY_GitGuard]]
-- 2 edges to [[_COMMUNITY_MiddlewareManager]]
-- 2 edges to [[_COMMUNITY_Session]]
+- 2 edges to [[_COMMUNITY_dot-__init__]]
+- 2 edges to [[_COMMUNITY_MetadataGuard]]
+- 2 edges to [[_COMMUNITY_EnvironmentGuard]]
+- 2 edges to [[_COMMUNITY_LogSanitizer]]
+- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 1 edge to [[_COMMUNITY_ServerConfig]]
 - 1 edge to [[_COMMUNITY_TestFileSandbox]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_SubagentMonitor]]
+- 1 edge to [[_COMMUNITY_test_security_integration.py]]
 
 ## Top bridge nodes
 - [[deep_security_test()]] - degree 48, connects to 13 communities
-- [[LogSanitizer]] - degree 24, connects to 6 communities
-- [[dot-test_empty_inputs_everywhere()]] - degree 5, connects to 3 communities
-- [[log_sanitizer.py_2]] - degree 5, connects to 1 community
-- [[dot-get_log_sanitizer()]] - degree 3, connects to 1 community
+- [[TestAuth_1]] - degree 22, connects to 6 communities
+- [[Session]] - degree 14, connects to 5 communities
+- [[dot-test_session_cannot_impersonate()]] - degree 3, connects to 1 community
+- [[dot-test_trust_level_enforcement()]] - degree 3, connects to 1 community

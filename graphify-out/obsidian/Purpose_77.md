@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docker/config/hermes/skills/i-mc/README.md"
 type: "document"
-community: "httpx"
-location: "L15"
+community: "GSDE&G Development Master Checklist (MC)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/httpx
+  - community/GSDEG_Development_Master_Checklist_MC
 ---
 
 # Purpose
 
 ## Connections
-- [[httpx]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist (MC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/httpx
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_MC

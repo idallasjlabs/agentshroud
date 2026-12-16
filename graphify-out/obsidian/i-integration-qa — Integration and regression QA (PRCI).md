@@ -1,19 +1,19 @@
 ---
 source_file: ".agents/agents/i-integration-qa.md"
 type: "document"
-community: "Community 2105"
+community: "Community 1795"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2105
+  - community/Community_1795
 ---
 
 # i-integration-qa — Integration and regression QA (PR/CI)
 
 ## Connections
+- [[.agentsagentsi-integration-qa]] - `contains` [EXTRACTED]
 - [[Playbook_2]] - `contains` [EXTRACTED]
 - [[Testing types owned (priority order)_2]] - `contains` [EXTRACTED]
-- [[i-integration-qa]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2105
+#graphify/document #graphify/EXTRACTED #community/Community_1795

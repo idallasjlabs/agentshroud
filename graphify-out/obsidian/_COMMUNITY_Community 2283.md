@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sdlc_4]] - document - .omp/agents/i-sdlc.md
-- [[i-sdlc_2]] - document - .omp/agents/i-sdlc.md
+- [[.ompagentsi-cd]] - document - .omp/agents/i-cd.md
+- [[Skill cd_5]] - document - .omp/agents/i-cd.md
 
 ## Live Query (requires Dataview plugin)
 

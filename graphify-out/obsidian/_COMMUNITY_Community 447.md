@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 447
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[.test_downgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_downgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_full_workflow()]] - code - gateway/tests/test_version_routes.py
-- [[.test_get_available()]] - code - gateway/tests/test_version_routes.py
-- [[.test_get_current_version()]] - code - gateway/tests/test_version_routes.py
-- [[.test_get_history_empty()]] - code - gateway/tests/test_version_routes.py
-- [[.test_review_version()]] - code - gateway/tests/test_version_routes.py
-- [[.test_rollback_no_history()]] - code - gateway/tests/test_version_routes.py
-- [[.test_rollback_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_dry_run()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_invalid_version()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
-- [[Create a test FastAPI app with version routes.]] - rationale - gateway/tests/test_version_routes.py
-- [[TestVersionRoutes]] - code - gateway/tests/test_version_routes.py
-- [[Use a temporary DB for all tests.]] - rationale - gateway/tests/test_version_routes.py
-- [[app()_1]] - code - gateway/tests/test_version_routes.py
-- [[client()_20]] - code - gateway/tests/test_version_routes.py
-- [[test_version_routes.py]] - code - gateway/tests/test_version_routes.py
-- [[tmp_version_db()]] - code - gateway/tests/test_version_routes.py
-- [[version_routes APIRouter — apiv1versions]] - code - gateway/ingest_api/version_routes.py
+- [[.new()]] - code - cli/src/main.rs
+- [[.ok()_2]] - code - cli/src/main.rs
+- [[.with()]] - code - cli/src/main.rs
+- [[Self]] - code
+- [[approvals_list_empty()]] - code - cli/src/main.rs
+- [[approvals_list_errors_on_401()]] - code - cli/src/main.rs
+- [[approvals_list_formats_rows()]] - code - cli/src/main.rs
+- [[approve_sends_correct_body_and_path()]] - code - cli/src/main.rs
+- [[cves_counts_array_when_no_total()]] - code - cli/src/main.rs
+- [[cves_formats_summary()]] - code - cli/src/main.rs
+- [[cves_reads_nested_summary()]] - code - cli/src/main.rs
+- [[cves_reads_summary_total_fallback()]] - code - cli/src/main.rs
+- [[cves_reports_unknown_bot_error()]] - code - cli/src/main.rs
+- [[cves_with_bot_id_appends_query()]] - code - cli/src/main.rs
+- [[decide_errors_on_404()]] - code - cli/src/main.rs
+- [[decide_errors_on_409_conflict()]] - code - cli/src/main.rs
+- [[deny_sends_false_and_formats()]] - code - cli/src/main.rs
+- [[deploy_status_errors_when_version_unauthorized()]] - code - cli/src/main.rs
+- [[deploy_status_reads_version_endpoint()]] - code - cli/src/main.rs
+- [[format_cves()]] - code - cli/src/main.rs
+- [[run_cves()]] - code - cli/src/main.rs
+- [[status_errors_on_401()]] - code - cli/src/main.rs
+- [[status_errors_when_gateway_down()]] - code - cli/src/main.rs
+- [[status_hits_correct_path()]] - code - cli/src/main.rs
+- [[status_parses_and_formats()]] - code - cli/src/main.rs
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +40,13 @@ members: 21
 TABLE source_file, type FROM #community/Community_447
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 50 edges to [[_COMMUNITY_Community 59]]
+
+## Top bridge nodes
+- [[.new()]] - degree 26, connects to 1 community
+- [[.ok()_2]] - degree 18, connects to 1 community
+- [[run_cves()]] - degree 14, connects to 1 community
+- [[.with()]] - degree 9, connects to 1 community
+- [[format_cves()]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "app"
+community: "TestTelegramWebhook"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/TestTelegramWebhook
 ---
 
 # .test_non_json_body_returns_200()
@@ -15,4 +15,4 @@ tags:
 - [[Malformed body is handled defensively (empty dict fallback).]] - `rationale_for` [EXTRACTED]
 - [[TestTelegramWebhook]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/TestTelegramWebhook

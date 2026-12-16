@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestPlanRemediation]] - `method` [EXTRACTED]
-- [[_entry()_1]] - `calls` [EXTRACTED]
+- [[_entry()]] - `calls` [EXTRACTED]
 - [[fixed_in = pin means the vulnerable code is not present at all. These are mis-…]] - `rationale_for` [EXTRACTED]
 - [[plan_remediation()]] - `calls` [INFERRED]
 

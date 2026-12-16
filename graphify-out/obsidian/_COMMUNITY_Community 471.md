@@ -1,33 +1,38 @@
 ---
 type: community
-members: 20
+members: 25
 ---
 
 # Community 471
 
-**Members:** 20 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[AGENT_ROLES]] - document - docs/governance/AGENT_ROLES.md
-- [[Authorization Matrix_1]] - document - docs/governance/AGENT_ROLES.md
-- [[Decision Tree for New Tasks]] - document - docs/governance/AGENT_ROLES.md
-- [[Diagram 21 Team Structure]] - image - docs/diagrams/images/diagram-21-team-structure.svg
-- [[Diagram 23 Roadmap Gantt (2026)]] - image - docs/diagrams/images/diagram-23-roadmap-gantt.svg
-- [[Escalation Path]] - document - docs/governance/AGENT_ROLES.md
-- [[GSD Cadence — Get Shit Done Governance]] - document - docs/governance/GSD_CADENCE.md
-- [[GSD Cadence — Get Shit Done Governance (doc)]] - document - docs/governance/GSD_CADENCE.md
-- [[GSD_CADENCE]] - document - docs/governance/GSD_CADENCE.md
-- [[Monthly (1st of month)]] - document - docs/governance/GSD_CADENCE.md
-- [[Multi-Agent Role Matrix]] - document - docs/governance/AGENT_ROLES.md
-- [[Multi-Agent Role Matrix (AGENT_ROLES.md)]] - document - docs/governance/AGENT_ROLES.md
-- [[Out of Scope]] - document - docs/governance/GSD_CADENCE.md
-- [[References_2]] - document - docs/governance/AGENT_ROLES.md
-- [[Rule 1 — GSD Issue Before the Branch]] - document - docs/governance/GSD_CADENCE.md
-- [[Rule 2 — Approval Tag (approvedisaiah) for High-Severity Changes]] - concept - docs/governance/GSD_CADENCE.md
-- [[Rule 2 — Approval Tag for High-Severity Changes]] - document - docs/governance/GSD_CADENCE.md
-- [[Rule 3 — Weekly Kaizen + Monthly Chaos Drill]] - document - docs/governance/GSD_CADENCE.md
-- [[Security-Sensitive Paths]] - document - docs/governance/AGENT_ROLES.md
-- [[Weekly (every Friday)]] - document - docs/governance/GSD_CADENCE.md
+- [[1. Hardware prep]] - document - firmware/voice-terminal/SETUP.md
+- [[1. Why this differs from a generic ESP32+Hermes build]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[10. Alternatives (only if needed)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[11. Open decisions (confirm before server-side coding)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[2. Server-side work this branch must implement]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[2.1 New `voice_gateway` service]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[2.2 Close the governed-path schema gap for Hermes  ⚠️ required]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[2.3 Compose + tailnet exposure]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[2.4 Egress & governance — what does NOT change]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[2.5 Tests (CLAUDE.md §4, coverage gate `fail_under=84`)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[3. Tailscale changes]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[4. iPhone & iPad (just hotspots — they do NOT tunnel the box)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[5. Hardware prep]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6. Firmware]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.1 Toolchain + board support]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.2 Roaming WiFi (join first reachable, skip captive portals)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.3 Join the tailnet (MicroLink)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.4 Connect to the Voice Gateway]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[6.5 Audio + display state machine]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[7. Bring-up order (one cause per failure)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[8. Gotchas (incl. AgentShroud-specific)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[9. hey buddy wake word — honest status]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[ESP32-S3-BOX-3 Voice Terminal for Hermes (behind AgentShroud)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[Sources]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[esp32-s3-hermes-voice-terminal]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,3 +40,10 @@ members: 20
 TABLE source_file, type FROM #community/Community_471
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 633]]
+
+## Top bridge nodes
+- [[ESP32-S3-BOX-3 Voice Terminal for Hermes (behind AgentShroud)]] - degree 15, connects to 1 community
+- [[1. Hardware prep]] - degree 2, connects to 1 community

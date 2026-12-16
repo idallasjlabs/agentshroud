@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/sec-defense.md"
+source_file: ".cursor/agents/sec-offense.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
-location: "L151"
+community: "AgentShroud Red Team Adversarial Tester"
+location: "L369"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # Infrastructure
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

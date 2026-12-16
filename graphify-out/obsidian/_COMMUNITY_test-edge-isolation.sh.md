@@ -13,7 +13,7 @@ members: 8
 - [[_container_ips()]] - code - scripts/smoke.d/test-edge-isolation.sh
 - [[_http_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
 - [[_tcp_probe()]] - code - scripts/smoke.d/test-edge-isolation.sh
-- [[check()_2]] - code - scripts/smoke.d/test-edge-isolation.sh
+- [[check()_1]] - code - scripts/smoke.d/test-edge-isolation.sh
 - [[test-edge-isolation.sh]] - code - scripts/smoke.d/test-edge-isolation.sh
 - [[test-edge-isolation.sh script]] - code - scripts/smoke.d/test-edge-isolation.sh
 

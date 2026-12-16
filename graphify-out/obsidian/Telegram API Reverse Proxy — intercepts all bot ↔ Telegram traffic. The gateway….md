@@ -12,6 +12,6 @@ tags:
 # Telegram API Reverse Proxy — intercepts all bot ↔ Telegram traffic. The gateway…
 
 ## Connections
-- [[telegram_proxy.py_2]] - `rationale_for` [EXTRACTED]
+- [[telegram_proxy.py]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

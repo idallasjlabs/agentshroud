@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1158
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[2.1 Mark Type]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[2.2 The Mark]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[2.3 Mark Literal Element]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[2.4 Translation  Transliteration]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[2.5 Mark Description (for standard character mark)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 2 MARK INFORMATION]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[.test_is_delegated_returns_false_after_expiry()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_for_other_privilege()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_for_other_user()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_true_for_active()]] - code - gateway/tests/test_delegation.py
+- [[DelegationPrivilege]] - code - gateway/security/delegation.py
+- [[Enum_3]] - code
+- [[Owner-Away Privilege Delegation (v0.9.0 Tranche 1) Owner can delegate specific…]] - rationale - gateway/security/delegation.py
+- [[Subset of privileges that can be delegated by the owner.]] - rationale - gateway/security/delegation.py
+- [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
+- [[delegation.py]] - code - gateway/security/delegation.py
+- [[str_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 704]]
+- 5 edges to [[_COMMUNITY_Community 1100]]
+- 4 edges to [[_COMMUNITY_Community 1018]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 1320]]
+- 2 edges to [[_COMMUNITY_Community 1321]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 1490]]
+- 1 edge to [[_COMMUNITY_Community 1741]]
+- 1 edge to [[_COMMUNITY_Community 1870]]
 
 ## Top bridge nodes
-- [[SECTION 2 MARK INFORMATION]] - degree 6, connects to 1 community
+- [[DelegationPrivilege]] - degree 22, connects to 10 communities
+- [[delegation.py]] - degree 7, connects to 4 communities
+- [[TestIsDelegated]] - degree 6, connects to 1 community

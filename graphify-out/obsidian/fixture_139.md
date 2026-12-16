@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2AProxy"
+community: "test_differential_pii_detector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/test_differential_pii_detectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[forwarder()_1]] - `references` [EXTRACTED]
-- [[proxy()_3]] - `references` [EXTRACTED]
+- [[default_config()_4]] - `references` [EXTRACTED]
+- [[detector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy

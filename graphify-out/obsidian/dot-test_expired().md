@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "TestRejected"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/TestRejected
 ---
 
 # .test_expired()
 
 ## Connections
 - [[TestRejected]] - `method` [EXTRACTED]
-- [[_token()_1]] - `calls` [EXTRACTED]
+- [[_token()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/TestRejected

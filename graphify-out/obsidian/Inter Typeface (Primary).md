@@ -11,6 +11,6 @@ tags:
 # Inter Typeface (Primary)
 
 ## Connections
-- [[typography_1]] - `references` [EXTRACTED]
+- [[typography_2]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines

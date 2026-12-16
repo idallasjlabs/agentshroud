@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-mcpm/SKILL.md
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_6]] - `contains` [EXTRACTED]
+- [[Skill MCP Tools Usage (MCP-TOOLS)_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_MCP_Tools_Usage_MCP-TOOLS

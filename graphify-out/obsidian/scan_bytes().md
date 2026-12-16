@@ -12,9 +12,9 @@ tags:
 # scan_bytes()
 
 ## Connections
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_6]] - `references` [EXTRACTED]
 - [[Stream bytes to clamdscan for inline malware scanning. Uses ``clamdscan…]] - `rationale_for` [EXTRACTED]
-- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[parse_clamscan_output()]] - `calls` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]

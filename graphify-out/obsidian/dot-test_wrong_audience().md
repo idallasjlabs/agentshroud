@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "EdgeStore"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/EdgeStore
 ---
 
 # .test_wrong_audience()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestRejected]] - `method` [EXTRACTED]
 - [[TokenService]] - `calls` [EXTRACTED]
-- [[_token()_1]] - `calls` [EXTRACTED]
+- [[_token()]] - `calls` [EXTRACTED]
 - [[generate_signing_key_pem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

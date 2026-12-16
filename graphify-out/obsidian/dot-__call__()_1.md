@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_cron_state_monitor.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L54"
+community: "ProgressiveLockdown"
+location: "L428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/ProgressiveLockdown
 ---
 
 # .__call__()
 
 ## Connections
-- [[_DispatchSpy]] - `method` [EXTRACTED]
+- [[FakeClock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

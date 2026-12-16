@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
 community: "_token"
-location: "L253"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Edge calls must not inherit the pipeline's owner exemption.]] - `rationale_for` [EXTRACTED]
 - [[TestT1ToolAbuse]] - `method` [EXTRACTED]
-- [[_token()]] - `calls` [EXTRACTED]
+- [[_token()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

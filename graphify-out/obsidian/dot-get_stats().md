@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "EventBus"
-location: "L95"
+community: "lifespan.py"
+location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/lifespanpy
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_7]] - `references` [EXTRACTED]
-- [[EventBus]] - `method` [EXTRACTED]
+- [[Any]] - `references` [EXTRACTED]
+- [[Get filter statistics.]] - `rationale_for` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EventBus
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

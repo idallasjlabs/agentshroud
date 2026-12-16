@@ -12,8 +12,8 @@ tags:
 # ToolChainAnalyzer
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_207]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_11]] - `method` [EXTRACTED]
 - [[dot-_calculate_risk_score()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_chain_patterns()]] - `method` [EXTRACTED]
@@ -27,8 +27,8 @@ tags:
 - [[dot-analyzer()_1]] - `calls` [EXTRACTED]
 - [[dot-analyzer()_2]] - `calls` [EXTRACTED]
 - [[dot-approve_pending_call()]] - `method` [EXTRACTED]
-- [[dot-get_global_stats()_1]] - `method` [EXTRACTED]
-- [[dot-get_session_stats()_1]] - `method` [EXTRACTED]
+- [[dot-get_global_stats()]] - `method` [EXTRACTED]
+- [[dot-get_session_stats()]] - `method` [EXTRACTED]
 - [[dot-sanitize_tool_params()]] - `method` [EXTRACTED]
 - [[dot-score_reversibility()]] - `method` [EXTRACTED]
 - [[dot-test_custom_patterns()_1]] - `calls` [EXTRACTED]
@@ -40,8 +40,8 @@ tags:
 - [[TestParamSanitization]] - `uses` [INFERRED]
 - [[TestReversibilityScoring]] - `uses` [INFERRED]
 - [[TestShellBleedPatterns]] - `uses` [INFERRED]
-- [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[TestToolChainAnalyzer]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer()]] - `uses` [INFERRED]

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-hdev.agent.md"
+source_file: ".agents/agents/i-hdev.md"
 type: "document"
-community: "Community 824"
-location: "L271"
+community: "Community 472"
+location: "L268"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_824
+  - community/Community_472
 ---
 
 # Step 8 — Update the knowledge graph
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_824
+#graphify/document #graphify/EXTRACTED #community/Community_472

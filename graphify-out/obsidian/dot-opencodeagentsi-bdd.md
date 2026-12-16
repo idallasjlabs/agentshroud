@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-bdd.md
 
 ## Connections
-- [[Skill bdd_7]] - `contains` [EXTRACTED]
+- [[Skill bdd_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/opencode/agents/i-bddmd

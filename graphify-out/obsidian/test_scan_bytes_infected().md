@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[_instant_wait_for()]] - `indirect_call` [INFERRED]
-- [[asyncio_33]] - `references` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 - [[scan_bytes()]] - `calls` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 

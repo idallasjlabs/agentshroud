@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Additional Controls Checklist]] - `contains` [EXTRACTED]
-- [[Context_8]] - `contains` [EXTRACTED]
+- [[Context_7]] - `contains` [EXTRACTED]
 - [[Critical Files (v0.8.0 Changes)]] - `contains` [EXTRACTED]
 - [[DELIVERABLE 1 — Domain-by-Domain Assessment]] - `contains` [EXTRACTED]
 - [[DELIVERABLE 2 — Maturity Scorecard]] - `contains` [EXTRACTED]

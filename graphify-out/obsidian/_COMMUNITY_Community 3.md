@@ -1,127 +1,281 @@
 ---
 type: community
-members: 114
+members: 268
 ---
 
 # Community 3
 
-**Members:** 114 nodes
+**Members:** 268 nodes
 
 ## Members
-- [[.__init__()_67]] - code - gateway/security/approval_hardening.py
-- [[._check_description_parameter_mismatch()]] - code - gateway/security/approval_hardening.py
-- [[._check_misleading_language()]] - code - gateway/security/approval_hardening.py
-- [[._check_parameter_obfuscation()]] - code - gateway/security/approval_hardening.py
-- [[._check_repeat_request_patterns()]] - code - gateway/security/approval_hardening.py
-- [[._cleanup_old_denied_requests()]] - code - gateway/security/approval_hardening.py
-- [[._create_parameter_fingerprint()]] - code - gateway/security/approval_hardening.py
-- [[._format_parameters_with_highlighting()]] - code - gateway/security/approval_hardening.py
-- [[._normalize_description()]] - code - gateway/security/approval_hardening.py
-- [[.analyze_request()]] - code - gateway/security/approval_hardening.py
-- [[.config()]] - code - gateway/tests/test_approval_hardening.py
-- [[.format_hardened_message()]] - code - gateway/security/approval_hardening.py
-- [[.get_stats()_13]] - code - gateway/security/approval_hardening.py
-- [[.hardening()]] - code - gateway/tests/test_approval_hardening.py
-- [[.is_request_in_cooldown()]] - code - gateway/security/approval_hardening.py
-- [[.record_denied_request()]] - code - gateway/security/approval_hardening.py
-- [[.test_basic_detection()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_cleanup_old_denied_requests()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_cooldown_disabled_when_feature_disabled()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_cooldown_period_enforcement()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_custom_config()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_authority_claims()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_benign_request()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_destructive_command_not_indicated()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_disabled()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_downplaying_language()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_default_config()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_default_detection()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_denied_request_creation()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_different_requests_not_in_cooldown()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_format_hardened_message_with_normalization()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_format_hardened_message_with_security_concerns()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_get_stats()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_initialization()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_normalize_description_handles_empty()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_normalize_description_removes_misleading_phrases()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_fingerprinting_different_params()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_obfuscation_detection_hex()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_parameter_obfuscation_detection_url()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_repeat_request_pattern_detection()]] - code - gateway/tests/test_approval_hardening.py
-- [[Analyze an approval request for potential deception or social engineering.]] - rationale - gateway/security/approval_hardening.py
-- [[Anti-social-engineering hardening for approval queue.]] - rationale - gateway/security/approval_hardening.py
-- [[Any_42]] - code - gateway/security/approval_hardening.py
-- [[ApprovalHardening]] - code - gateway/security/approval_hardening.py
-- [[ApprovalHardeningConfig]] - code - gateway/security/approval_hardening.py
-- [[Check for misleading language patterns in description.]] - rationale - gateway/security/approval_hardening.py
-- [[Check for mismatch between description and actual parameters.]] - rationale - gateway/security/approval_hardening.py
-- [[Check for obfuscated or encoded parameters.]] - rationale - gateway/security/approval_hardening.py
-- [[Check for patterns indicating repeat request attempts.]] - rationale - gateway/security/approval_hardening.py
-- [[Check if a similar request is still in cooldown period.]] - rationale - gateway/security/approval_hardening.py
-- [[Clean up old denied requests beyond cooldown period.]] - rationale - gateway/security/approval_hardening.py
-- [[Configuration for approval queue hardening.]] - rationale - gateway/security/approval_hardening.py
-- [[Create a fingerprint for request parameters.]] - rationale - gateway/security/approval_hardening.py
-- [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Create test configuration.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[DeceptionDetection]] - code - gateway/security/approval_hardening.py
-- [[DeniedRequest]] - code - gateway/security/approval_hardening.py
-- [[EgressFilterConfig_1]] - code - gateway/security/egress_filter.py
-- [[Format an approval message with hardening measures applied.]] - rationale - gateway/security/approval_hardening.py
-- [[Format parameters with risk highlighting.]] - rationale - gateway/security/approval_hardening.py
-- [[Get statistics about approval hardening.]] - rationale - gateway/security/approval_hardening.py
-- [[Normalize description by removing misleading language.]] - rationale - gateway/security/approval_hardening.py
-- [[Record a denied request for cooldown tracking.]] - rationale - gateway/security/approval_hardening.py
-- [[Record of a denied approval request.]] - rationale - gateway/security/approval_hardening.py
-- [[Result of deception detection analysis.]] - rationale - gateway/security/approval_hardening.py
-- [[Test DeceptionDetection dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test DeniedRequest dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test approval hardening functionality.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test basic detection result creation.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test cleanup of old denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test cooldown is disabled when feature is disabled.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test cooldown period enforcement for denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test deception detection with legitimate request.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test default configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test denied request creation.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test description normalization removes misleading language.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of URL-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of authoritylegitimacy claims.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of destructive commands not indicated in description.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of downplaying language.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of hex-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of misleading descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection of repeat request patterns.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test detection with default values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test getting hardening statistics.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test hardened message formatting when description is normalized.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test hardened message formatting with security concerns.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test hardening initialization.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test normalization handles empty descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test that deception detection can be disabled.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test that different parameters create different fingerprints.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test that different requests are not affected by cooldown.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test that parameter fingerprinting is consistent.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[TestApprovalHardening]] - code - gateway/tests/test_approval_hardening.py
-- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
-- [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
-- [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
-- [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
-- [[enforcement-audit-script.py]] - code - docs/planning/reviews/enforcement-audit-script.py
-- [[fail()_2]] - code - docs/planning/reviews/enforcement-audit-script.py
-- [[ok()]] - code - docs/planning/reviews/enforcement-audit-script.py
-- [[run()_2]] - code - docs/planning/reviews/enforcement-audit-script.py
-- [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
-- [[warn()_1]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[.__call__()_9]] - code - gateway/tests/test_edge_jwt.py
+- [[.__init__()_70]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.__init__()_116]] - code - gateway/inbound_edge/oauth_service.py
+- [[.__init__()_120]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.__init__()_121]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.__init__()_122]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.__init__()_149]] - code - gateway/inbound_edge/edge_jwt.py
+- [[.__init__()_150]] - code - gateway/inbound_edge/edge_jwt.py
+- [[.__init__()_151]] - code - gateway/inbound_edge/oauth_service.py
+- [[.__init__()_152]] - code - gateway/inbound_edge/store.py
+- [[.__init__()_153]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.__init__()_154]] - code - gateway/tests/test_edge_jwt.py
+- [[._alert()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._authenticate()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._check_limits()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._count_denial()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._denied()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._issue()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._one()]] - code - gateway/inbound_edge/store.py
+- [[._p0()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._profile()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._record()_1]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._refuse_if_killed()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._say()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._scrub()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._strike()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[._vendor_of()]] - code - gateway/inbound_edge/oauth_service.py
+- [[._visible_tools()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.add_client()]] - code - gateway/inbound_edge/store.py
+- [[.add_ticket()]] - code - gateway/inbound_edge/store.py
+- [[.approval_for_ticket()]] - code - gateway/inbound_edge/store.py
+- [[.authorize()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.call_tool()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.close()_11]] - code - gateway/inbound_edge/service.py
+- [[.close()_12]] - code - gateway/inbound_edge/store.py
+- [[.consent_submit()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.consent_view()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.consume_approval()]] - code - gateway/inbound_edge/store.py
+- [[.consume_enrollment()]] - code - gateway/inbound_edge/store.py
+- [[.denials()]] - code - gateway/tests/test_edge_oauth.py
+- [[.enforcing()]] - code - gateway/inbound_edge/profiles.py
+- [[.enrollment_window_vendor()]] - code - gateway/inbound_edge/store.py
+- [[.exchange_authorization_code()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.exchange_refresh_token()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.get_client()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.get_client()_2]] - code - gateway/inbound_edge/store.py
+- [[.get_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.get_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.has_jti()]] - code - gateway/inbound_edge/store.py
+- [[.hit()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.init()]] - code - gateway/inbound_edge/store.py
+- [[.jti_issued()]] - code - gateway/inbound_edge/store.py
+- [[.kill()_1]] - code - gateway/inbound_edge/store.py
+- [[.killed_reason()]] - code - gateway/inbound_edge/store.py
+- [[.list_clients()]] - code - gateway/inbound_edge/store.py
+- [[.list_kills()]] - code - gateway/inbound_edge/store.py
+- [[.list_tools()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.load_access_token()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.load_authorization_code()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.load_refresh_token()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.mint_access()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[.open_approval_for()]] - code - gateway/inbound_edge/store.py
+- [[.open_enrollment()]] - code - gateway/inbound_edge/store.py
+- [[.peek_code()]] - code - gateway/inbound_edge/store.py
+- [[.peek_pending()]] - code - gateway/inbound_edge/store.py
+- [[.peek_refresh()]] - code - gateway/inbound_edge/store.py
+- [[.principal_id()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[.profiles()]] - code - gateway/inbound_edge/service.py
+- [[.put_approval()]] - code - gateway/inbound_edge/store.py
+- [[.put_code()]] - code - gateway/inbound_edge/store.py
+- [[.put_pending()]] - code - gateway/inbound_edge/store.py
+- [[.put_refresh()]] - code - gateway/inbound_edge/store.py
+- [[.record_auth_denial()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.record_jti()]] - code - gateway/inbound_edge/store.py
+- [[.register_client()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.revoke_refresh_family()]] - code - gateway/inbound_edge/store.py
+- [[.revoke_token()]] - code - gateway/inbound_edge/oauth_service.py
+- [[.rotate_refresh()]] - code - gateway/inbound_edge/store.py
+- [[.run()_5]] - code - gateway/inbound_edge/call_pipeline.py
+- [[.run()_6]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.service_token_ok()]] - code - gateway/inbound_edge/service.py
+- [[.set_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.set_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.take_code()]] - code - gateway/inbound_edge/store.py
+- [[.take_pending()]] - code - gateway/inbound_edge/store.py
+- [[.test_auth_code_is_single_use()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_bad_kill_scope_rejected()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_client_secret_is_sealed_at_rest()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_code_bound_to_client()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_code_is_single_use()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_consent_view_shows_vendor_not_client_supplied_text()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_dcr_off_in_profile()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_declared_mode_and_drift()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_disabled_vendor_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_edge_can_check_signature_with_public_key_only()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_enrollment_code_single_use_and_vendor_bound()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_enrollment_expires()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_es256_with_wrong_curve_key_rejected()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_expired()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_expired_auth_code()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_failing_hook_never_breaks_the_refusal()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_foreign_resource_rejected()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_full_flow_issues_working_tokens()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_garbage_token_is_not_reported()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_hs256_signed_with_public_key()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_invalid_value_is_reported_not_guessed()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_issued_in_the_future()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_jti_never_issued_is_rejected()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_kill_takes_effect_within_one_second()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_killed_access_token_is_reported_with_jti()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_killed_client()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_killed_vendor_blocks_all_its_tokens()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_killed_vendor_cannot_refresh()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_lifetime_is_15_minutes()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_lifetime_longer_than_policy()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_minted_token_verifies()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_missing_required_claims()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_open_window_names_vendor()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_redirect_must_be_allowlisted()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refresh_rotates_and_reuse_kills_family()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refresh_rotation_and_reuse_revokes_family()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_refresh_token_survives_kill_and_works_after_unkill()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refused_code_exchange_is_reported()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_refused_refresh_is_reported()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_requires_open_enrollment_window()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_revoke_access_token()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_revoke_refresh_token()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_revoked_jti()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_secrets_are_stored_hashed()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_signed_by_another_key()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_sub_must_match_vendor_and_client()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_tampered_payload()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_unkill_restores()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_unset_reads_as_local()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_unsigned_alg_none()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_vendor_without_redirects_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_wrong_audience()]] - code - gateway/tests/test_edge_jwt.py
+- [[.test_wrong_enrollment_code_and_attempt_limit()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_wrong_issuer()]] - code - gateway/tests/test_edge_jwt.py
+- [[.tool_access()]] - code - gateway/inbound_edge/profiles.py
+- [[.unkill()]] - code - gateway/inbound_edge/store.py
+- [[.verify_access()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[A correctly signed token the issuer has no record of (e.g. from another…]] - rationale - gateway/tests/test_edge_jwt.py
+- [[A vendor profile is invalid. The edge must not start.]] - rationale - gateway/inbound_edge/profiles.py
+- [[AES-256 key for sealing client secrets, derived from the gateway-only signing…]] - rationale - gateway/inbound_edge/oauth_service.py
+- [[AGENTSHROUD_DEPLOYMENT (scriptslibdeployment-mode.sh) shown next to what runs.]] - rationale - gateway/tests/test_soc_edge.py
+- [[Algorithm confusion HMAC 'signed' with the published public key.]] - rationale - gateway/tests/test_edge_jwt.py
+- [[Any_46]] - code
+- [[Any_49]] - code
+- [[Any_62]] - code
+- [[Any_64]] - code
+- [[Async SQLite store. One instance per gateway process.]] - rationale - gateway/inbound_edge/store.py
+- [[Atomically mark an approval used. True for exactly one caller.]] - rationale - gateway/inbound_edge/store.py
+- [[Audit an OAuth-layer refusal of an identified vendor…]] - rationale - gateway/inbound_edge/call_pipeline.py
+- [[CallContext]] - code - gateway/inbound_edge/call_pipeline.py
+- [[Clock]] - code - gateway/tests/test_edge_jwt.py
+- [[Consume a refresh token. Reuse of a consumed token revokes its family.]] - rationale - gateway/inbound_edge/store.py
+- [[Draft202012Validator]] - code
+- [[Edge-side pre-screen signature, alg, iss, aud, exp. No revocation check.]] - rationale - gateway/inbound_edge/edge_jwt.py
+- [[EdgeCallPipeline]] - code - gateway/inbound_edge/call_pipeline.py
+- [[EdgeDeps]] - code - gateway/inbound_edge/call_pipeline.py
+- [[EdgeOAuthService]] - code - gateway/inbound_edge/oauth_service.py
+- [[EdgePrincipal]] - code - gateway/inbound_edge/edge_jwt.py
+- [[EdgeService]] - code - gateway/inbound_edge/service.py
+- [[EdgeStore]] - code - gateway/inbound_edge/store.py
+- [[Exception_10]] - code
+- [[Exception_12]] - code
+- [[Exception_16]] - code
+- [[Facade]] - code - gateway/inbound_edge/call_pipeline.py
+- [[Facade_1]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[K1 rerun on prod a killed vendor whose access token had lapsed was refused at…]] - rationale - gateway/tests/test_edge_oauth.py
+- [[Load and validate every ``.yaml````.yml`` profile in ``directory``. Raises…]] - rationale - gateway/inbound_edge/profiles.py
+- [[Maps onto an RFC 6749  7591 error code at the HTTP layer.]] - rationale - gateway/inbound_edge/oauth_service.py
+- [[MemoryTokenStorage]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[Mint a one-time code the owner types on the consent page. Returned once.]] - rationale - gateway/inbound_edge/store.py
+- [[Mint and authoritatively verify edge access tokens (gateway only).]] - rationale - gateway/inbound_edge/edge_jwt.py
+- [[Namespaced identity used by every downstream module. Never an owner ID.]] - rationale - gateway/inbound_edge/edge_jwt.py
+- [[Notify]] - code
+- [[OAuthFailure]] - code - gateway/inbound_edge/oauth_service.py
+- [[Path_39]] - code
+- [[Path_40]] - code
+- [[ProfileError]] - code - gateway/inbound_edge/profiles.py
+- [[Protocol_1]] - code
+- [[RFC 7009 revocation of a refresh token kills its whole family.]] - rationale - gateway/inbound_edge/store.py
+- [[Return and delete an unexpired code. A second call returns None.]] - rationale - gateway/inbound_edge/store.py
+- [[Sign arbitrary claims with the real key (as if minted outside the issuer).]] - rationale - gateway/tests/test_edge_jwt.py
+- [[Sliding one-minute window counter keyed by principal or vendor.]] - rationale - gateway/inbound_edge/call_pipeline.py
+- [[TestAuthorizeAndConsent]] - code - gateway/tests/test_edge_oauth.py
+- [[TestDeploymentMode]] - code - gateway/tests/test_soc_edge.py
+- [[TestEnrollment]] - code - gateway/tests/test_edge_jwt.py
+- [[TestKilledAuthIsAuditedAndRecoverable]] - code - gateway/tests/test_edge_oauth.py
+- [[TestRefreshAndRevoke]] - code - gateway/tests/test_edge_oauth.py
+- [[TestRegistration]] - code - gateway/tests/test_edge_oauth.py
+- [[TestRejected]] - code - gateway/tests/test_edge_jwt.py
+- [[TestRevocationAndKill]] - code - gateway/tests/test_edge_jwt.py
+- [[TestSingleUseGrants]] - code - gateway/tests/test_edge_jwt.py
+- [[TestValidToken]] - code - gateway/tests/test_edge_jwt.py
+- [[The MCP ``Tool`` view of a descriptor (internal fields stripped).]] - rationale - gateway/inbound_edge/descriptors.py
+- [[The newest unconsumed, unexpired request_id for this idempotency key.]] - rationale - gateway/inbound_edge/store.py
+- [[The presented token must not be honoured. ``str(exc)`` is safe to audit.…]] - rationale - gateway/inbound_edge/edge_jwt.py
+- [[The validated vendor profiles the pipeline enforces (read by the Command…]] - rationale - gateway/inbound_edge/service.py
+- [[The vendor with an open (unused, unexpired) enrollment, if exactly one.]] - rationale - gateway/inbound_edge/store.py
+- [[TokenRejected]] - code - gateway/inbound_edge/edge_jwt.py
+- [[TokenService]] - code - gateway/inbound_edge/edge_jwt.py
+- [[True exactly once for an unexpired code bound to ``vendor``; else None.]] - rationale - gateway/inbound_edge/store.py
+- [[ValueError_2]] - code
+- [[VendorProfile]] - code - gateway/inbound_edge/profiles.py
+- [[Whether ``jti`` was ever issued (and not yet purged) — guards a typo'd kill.]] - rationale - gateway/inbound_edge/store.py
+- [[_Denied]] - code - gateway/inbound_edge/call_pipeline.py
+- [[_Window]] - code - gateway/inbound_edge/call_pipeline.py
+- [[_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[_client_info()]] - code - gateway/tests/test_edge_oauth.py
+- [[_decode()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[_forge()]] - code - gateway/tests/test_edge_jwt.py
+- [[_h()]] - code - gateway/inbound_edge/store.py
+- [[_linked()]] - code - gateway/tests/test_edge_oauth.py
+- [[_no_rows()]] - code - gateway/tests/test_soc_edge.py
+- [[_parse()]] - code - gateway/inbound_edge/profiles.py
+- [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
+- [[_profile()_1]] - code - gateway/tests/test_edge_oauth.py
+- [[_profile()_2]] - code - gateway/tests/test_soc_edge.py
+- [[_rank()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[_result()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[_schema_validator()]] - code - gateway/inbound_edge/profiles.py
+- [[_string_leaves()]] - code - gateway/inbound_edge/call_pipeline.py
+- [[_token()_1]] - code - gateway/tests/test_edge_jwt.py
+- [[``read````write`` when the vendor may call ``tool``, else ``None``.]] - rationale - gateway/inbound_edge/profiles.py
+- [[aiosqlite]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[boom()_15]] - code - gateway/tests/test_edge_oauth.py
+- [[call_pipeline.py]] - code - gateway/inbound_edge/call_pipeline.py
+- [[callback_handler()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[client()_19]] - code - gateway/tests/test_soc_edge.py
+- [[derive_seal_key()]] - code - gateway/inbound_edge/oauth_service.py
+- [[edge()_1]] - code - gateway/tests/test_soc_edge.py
+- [[edge_jwt.py]] - code - gateway/inbound_edge/edge_jwt.py
+- [[emit()_7]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[fixture_109]] - code
+- [[fixture_130]] - code
+- [[fixture_134]] - code
+- [[generate_signing_key_pem()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[holder()_1]] - code - gateway/tests/test_soc_edge.py
+- [[hook()]] - code - gateway/tests/test_edge_oauth.py
+- [[inbound_edgestore.py]] - code - gateway/inbound_edge/store.py
+- [[load_profiles()]] - code - gateway/inbound_edge/profiles.py
+- [[mcp_tool()]] - code - gateway/inbound_edge/descriptors.py
+- [[notify()_2]] - code - gateway/tests/test_edge_oauth.py
+- [[oauth_service.py]] - code - gateway/inbound_edge/oauth_service.py
+- [[parametrize_24]] - code
+- [[profiles.py]] - code - gateway/inbound_edge/profiles.py
+- [[redirect_handler()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[service.py]] - code - gateway/inbound_edge/service.py
+- [[stack()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[state()_1]] - code - gateway/tests/test_soc_edge.py
+- [[store()_2]] - code - gateway/tests/test_edge_jwt.py
+- [[svc()]] - code - gateway/tests/test_edge_jwt.py
+- [[svc()_1]] - code - gateway/tests/test_edge_oauth.py
+- [[test_command_center_has_agents_and_edge_tabs()]] - code - gateway/tests/test_soc_edge.py
+- [[test_command_center_shows_deployment_and_connection()]] - code - gateway/tests/test_soc_edge.py
+- [[test_edge_e2e_sdk.py]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[test_edge_guard()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[test_edge_jwt.py]] - code - gateway/tests/test_edge_jwt.py
+- [[test_edge_oauth.py]] - code - gateway/tests/test_edge_oauth.py
+- [[test_edge_service_exposes_enforced_profiles()]] - code - gateway/tests/test_soc_edge.py
+- [[test_full_oauth_and_tool_calls_with_sdk_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[test_gateway_rpc_requires_service_token()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[test_registration_refused_without_enrollment_window()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[test_soc_edge.py]] - code - gateway/tests/test_soc_edge.py
+- [[verify_signature_only()]] - code - gateway/inbound_edge/edge_jwt.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -131,27 +285,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 84]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 431]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 141]]
+- 64 edges to [[_COMMUNITY_Community 0]]
+- 39 edges to [[_COMMUNITY_Community 24]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 459]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 175]]
+- 4 edges to [[_COMMUNITY_Community 130]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 322]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 547]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 355]]
+- 2 edges to [[_COMMUNITY_Community 392]]
+- 2 edges to [[_COMMUNITY_Community 1418]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 - 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 541]]
+- 1 edge to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 1419]]
+- 1 edge to [[_COMMUNITY_Community 1032]]
+- 1 edge to [[_COMMUNITY_Community 1756]]
+- 1 edge to [[_COMMUNITY_Community 1569]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[enforcement-audit-script.py]] - degree 34, connects to 17 communities
-- [[run()_2]] - degree 29, connects to 14 communities
-- [[ApprovalHardening]] - degree 38, connects to 2 communities
-- [[ApprovalHardeningConfig]] - degree 26, connects to 2 communities
-- [[approval_hardening.py]] - degree 5, connects to 1 community
+- [[test_soc_edge.py]] - degree 46, connects to 13 communities
+- [[test_edge_e2e_sdk.py]] - degree 52, connects to 12 communities
+- [[service.py]] - degree 39, connects to 10 communities
+- [[stack()]] - degree 31, connects to 8 communities
+- [[call_pipeline.py]] - degree 36, connects to 6 communities

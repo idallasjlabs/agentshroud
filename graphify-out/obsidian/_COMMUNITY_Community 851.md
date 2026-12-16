@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 851
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Emit a structured per-transcription latency record for the STT AB.      Tags ea]] - rationale - voice_gateway/stt.py
-- [[Read WHISPER_MODEL_SIZE from the environment and validate it (AB knob).]] - rationale - voice_gateway/stt.py
-- [[Release the loaded model (for testing  memory pressure).]] - rationale - voice_gateway/stt.py
-- [[Resolve a requested Whisper model size, with a safe default fallback.      Pure]] - rationale - voice_gateway/stt.py
-- [[Transcribe raw 16-bit signed PCM mono audio to text.      Args         pcm_byte]] - rationale - voice_gateway/stt.py
-- [[_get_model()]] - code - voice_gateway/stt.py
-- [[_resolve_model_size()]] - code - voice_gateway/stt.py
-- [[record_transcription_latency()]] - code - voice_gateway/stt.py
-- [[reset_model()]] - code - voice_gateway/stt.py
-- [[select_model_size()]] - code - voice_gateway/stt.py
-- [[stt.py]] - code - voice_gateway/stt.py
-- [[transcribe()]] - code - voice_gateway/stt.py
+- [[Guardrails_29]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Invocation_13]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Role_205]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 0 — Pre-flight checks_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 1 — Check for an in-progress merge_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 2 — Merge without committing_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 3 — Audit the pending merge_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 3a — Present and resolve confirmed regressions_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 3b — Re-audit to confirm clean_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 3c — Commit the merge_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 4 — Push the branch_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 5 — Generate the PR description_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Step 6 — Create the PR_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[openclawskillsi-crprSKILL]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 305]]
-- 1 edge to [[_COMMUNITY_Community 1006]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[stt.py]] - degree 9, connects to 3 communities
-- [[transcribe()]] - degree 5, connects to 1 community
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_7]] - degree 15, connects to 1 community

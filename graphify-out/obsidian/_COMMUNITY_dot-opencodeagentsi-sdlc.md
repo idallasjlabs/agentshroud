@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-opencodeagentsi-sdlc]] - document - .opencode/agents/i-sdlc.md
-- [[Skill sdlc_7]] - document - .opencode/agents/i-sdlc.md
+- [[Skill sdlc_6]] - document - .opencode/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

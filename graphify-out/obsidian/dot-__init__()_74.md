@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/context_integrity.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "context_guard.py"
-location: "L64"
+community: "_PipelineCaptor"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/_PipelineCaptor
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
-- [[ContextIntegrityScorer]] - `method` [EXTRACTED]
+- [[_PipelineCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/_PipelineCaptor

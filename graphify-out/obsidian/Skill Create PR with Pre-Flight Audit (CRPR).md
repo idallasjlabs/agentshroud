@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-agentsagentsi-crpr]] - `contains` [EXTRACTED]
-- [[Guardrails_1]] - `contains` [EXTRACTED]
-- [[Invocation]] - `contains` [EXTRACTED]
-- [[Role_14]] - `contains` [EXTRACTED]
+- [[Guardrails_27]] - `contains` [EXTRACTED]
+- [[Invocation_17]] - `contains` [EXTRACTED]
+- [[Role_249]] - `contains` [EXTRACTED]
 - [[Step 0 — Pre-flight checks]] - `contains` [EXTRACTED]
 - [[Step 1 — Check for an in-progress merge]] - `contains` [EXTRACTED]
 - [[Step 2 — Merge without committing]] - `contains` [EXTRACTED]

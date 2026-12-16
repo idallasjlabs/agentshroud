@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[command_5]] - `contains` [EXTRACTED]
-- [[enabled_6]] - `contains` [EXTRACTED]
+- [[enabled_5]] - `contains` [EXTRACTED]
 - [[mcp]] - `contains` [EXTRACTED]
-- [[type_22]] - `contains` [EXTRACTED]
+- [[type_9]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp

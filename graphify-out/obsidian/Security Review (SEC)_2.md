@@ -12,9 +12,9 @@ tags:
 # Security Review (SEC)
 
 ## Connections
-- [[Purpose_187]] - `contains` [EXTRACTED]
-- [[Related Skills_129]] - `contains` [EXTRACTED]
-- [[Usage_146]] - `contains` [EXTRACTED]
+- [[Purpose_166]] - `contains` [EXTRACTED]
+- [[Related Skills_125]] - `contains` [EXTRACTED]
+- [[Usage_137]] - `contains` [EXTRACTED]
 - [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 - [[hermesskillsi-secREADME]] - `contains` [EXTRACTED]
 

@@ -14,7 +14,7 @@ members: 7
 - [[dot-test_title_and_tags_sanitized_sync()]] - code - gateway/tests/test_report_store.py
 - [[SCRUM-79 adversarial-review follow-ups (2026-07-13).]] - rationale - gateway/tests/test_report_store.py
 - [[TestReviewHardening]] - code - gateway/tests/test_report_store.py
-- [[_san()_2]] - code - gateway/tests/test_report_store.py
+- [[_san()]] - code - gateway/tests/test_report_store.py
 
 ## Live Query (requires Dataview plugin)
 

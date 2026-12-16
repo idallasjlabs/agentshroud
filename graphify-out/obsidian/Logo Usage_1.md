@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/workspace/BRAND.md"
+source_file: "BRAND.md"
 type: "document"
 community: "AgentShroud™ Brand Guidelines"
 location: "L30"
@@ -12,6 +12,7 @@ tags:
 # Logo Usage
 
 ## Connections
+- [[AgentShroud Transparent Logo (SVG)]] - `references` [EXTRACTED]
 - [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

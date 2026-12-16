@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_voice_latency_guard.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "test_voice_latency_guard.py"
-location: "L189"
+community: "AgentTarget"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_latency_guardpy
+  - community/AgentTarget
 ---
 
 # mock_stream()
 
 ## Connections
-- [[test_call_agent_records_latency_on_read_timeout()]] - `contains` [EXTRACTED]
+- [[_mock_stream_response()]] - `calls` [EXTRACTED]
+- [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "ContextGuard"
+community: "lifespan.py"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/lifespanpy
 ---
 
 # ContextGuard
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
 - [[dot-__init__()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_hidden_instructions()]] - `method` [EXTRACTED]
 - [[dot-_detect_instruction_injection()]] - `method` [EXTRACTED]
@@ -21,8 +21,8 @@ tags:
 - [[dot-analyze_message()]] - `method` [EXTRACTED]
 - [[dot-get_segment_provenance()]] - `method` [EXTRACTED]
 - [[dot-get_session_risk_level()]] - `method` [EXTRACTED]
-- [[dot-guard()_1]] - `calls` [EXTRACTED]
-- [[dot-guard()_5]] - `calls` [EXTRACTED]
+- [[dot-guard()_3]] - `calls` [EXTRACTED]
+- [[dot-guard()_4]] - `calls` [EXTRACTED]
 - [[dot-record_segment()]] - `method` [EXTRACTED]
 - [[dot-tag_segment()]] - `method` [EXTRACTED]
 - [[dot-test_context_guard_instantiates()]] - `calls` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[dot-test_oversized_json_payload()]] - `calls` [INFERRED]
 - [[Guard against context window poisoning attacks.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[TestConcurrency_1]] - `uses` [INFERRED]
+- [[TestConcurrency]] - `uses` [INFERRED]
 - [[TestContextGuard_1]] - `uses` [INFERRED]
 - [[TestDoSPrevention]] - `uses` [INFERRED]
 - [[TestHTTPSecurity]] - `uses` [INFERRED]
@@ -47,9 +47,9 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[get_context_guard()]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[pipeline()]] - `uses` [INFERRED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
 - [[t_context()]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_context_guard.py]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_make_proxy"
+community: "_run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/_run
 ---
 
 # parametrize
 
 ## Connections
-- [[test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone()]] - `references` [EXTRACTED]
-- [[test_model_ref_round_trip()]] - `references` [EXTRACTED]
+- [[dot-test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
+- [[dot-test_pulse_off_passes()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/_run

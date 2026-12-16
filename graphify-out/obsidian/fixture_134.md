@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustConfig"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_4]] - `references` [EXTRACTED]
-- [[strict_config()_3]] - `references` [EXTRACTED]
-- [[strict_manager()]] - `references` [EXTRACTED]
-- [[trust_db()]] - `references` [EXTRACTED]
+- [[auth_headers()_2]] - `references` [EXTRACTED]
+- [[client()_16]] - `references` [EXTRACTED]
+- [[test_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustConfig
+#graphify/code #graphify/EXTRACTED #community/load_config

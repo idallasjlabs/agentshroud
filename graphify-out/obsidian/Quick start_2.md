@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/summarize/SKILL.md"
+source_file: "skills/openclaw/model-usage/SKILL.md"
 type: "document"
-community: "Summarize"
-location: "L38"
+community: "Model usage"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summarize
+  - community/Model_usage
 ---
 
 # Quick start
 
 ## Connections
-- [[Summarize]] - `contains` [EXTRACTED]
+- [[Model usage]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summarize
+#graphify/document #graphify/EXTRACTED #community/Model_usage

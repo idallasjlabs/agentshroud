@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[Collaborator callback attempts must not approvedeny egress requests.]] - `rationale_for` [EXTRACTED]
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[answer_callback()]] - `contains` [EXTRACTED]
-- [[approve()]] - `contains` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[deny()]] - `contains` [EXTRACTED]
-- [[handle_callback()]] - `contains` [EXTRACTED]
+- [[answer_callback()_2]] - `contains` [EXTRACTED]
+- [[approve()_2]] - `contains` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[deny()_2]] - `contains` [EXTRACTED]
+- [[handle_callback()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

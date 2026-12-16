@@ -1,17 +1,18 @@
 ---
-source_file: "README.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Quickstart"
-location: "L287"
+community: "MCP / OAuth Environment Configuration Guide"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quickstart
+  - community/MCP_/_OAuth_Environment_Configuration_Guide
 ---
 
 # Prerequisites
 
 ## Connections
-- [[Quickstart]] - `contains` [EXTRACTED]
+- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
+- [[UV Package Manager (Required for AWS MCP)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quickstart
+#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

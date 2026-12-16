@@ -12,16 +12,16 @@ tags:
 # ServiceActionRequest
 
 ## Connections
-- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[killswitch_freeze()]] - `references` [EXTRACTED]
 - [[killswitch_shutdown()]] - `references` [EXTRACTED]
 - [[rebuild_all_services()]] - `references` [EXTRACTED]
-- [[restart_service()]] - `references` [EXTRACTED]
+- [[restart_service()_2]] - `references` [EXTRACTED]
 - [[rollback_gateway()]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
-- [[stop_service()]] - `references` [EXTRACTED]
+- [[stop_service()_2]] - `references` [EXTRACTED]
 - [[update_service()]] - `references` [EXTRACTED]
-- [[upgrade_bot()]] - `references` [EXTRACTED]
+- [[upgrade_bot()_1]] - `references` [EXTRACTED]
 - [[upgrade_gateway()]] - `references` [EXTRACTED]
 - [[upgrade_hermes()]] - `references` [EXTRACTED]
 

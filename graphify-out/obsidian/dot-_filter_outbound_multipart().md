@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
 community: "TelegramAPIProxy"
-location: "L3507"
+location: "L3546"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_collaborator_safe_notice()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
 - [[dot-_is_owner_chat()]] - `calls` [EXTRACTED]
 - [[dot-_multipart_boundary()]] - `calls` [EXTRACTED]
 - [[dot-_multipart_get_field()]] - `calls` [EXTRACTED]

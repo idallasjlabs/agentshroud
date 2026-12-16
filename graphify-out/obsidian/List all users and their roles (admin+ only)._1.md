@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/rbac.py"
+source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 6"
-location: "L315"
+community: "Community 1"
+location: "L3924"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_1
 ---
 
 # List all users and their roles (admin+ only).
 
 ## Connections
-- [[.list_users_and_roles()]] - `rationale_for` [EXTRACTED]
+- [[list_users_and_roles()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

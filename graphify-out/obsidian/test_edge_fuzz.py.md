@@ -1,22 +1,25 @@
 ---
 source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "Community 80"
+community: "Community 321"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_321
 ---
 
 # test_edge_fuzz.py
 
 ## Connections
 - [[EdgeGuard]] - `imports` [EXTRACTED]
-- [[EnvelopeSigner_1]] - `imports` [EXTRACTED]
+- [[EnvelopeSigner]] - `imports` [EXTRACTED]
 - [[HermesDelegate]] - `imports` [EXTRACTED]
 - [[LabSearch]] - `imports` [EXTRACTED]
 - [[_keys()]] - `contains` [EXTRACTED]
+- [[descriptors.py]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
+- [[httpx]] - `imports` [EXTRACTED]
 - [[no_exec()]] - `contains` [EXTRACTED]
 - [[test_control_characters_rejected_in_single_line_fields()]] - `contains` [EXTRACTED]
 - [[test_control_characters_rejected_in_task()]] - `contains` [EXTRACTED]
@@ -30,4 +33,4 @@ tags:
 - [[test_ticket_format()]] - `contains` [EXTRACTED]
 - [[test_unknown_keys_always_rejected()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_321

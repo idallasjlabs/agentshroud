@@ -1,34 +1,45 @@
 ---
 type: community
-members: 21
+members: 32
 ---
 
 # Community 253
 
-**Members:** 21 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[ARM64 Support]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[All Dependencies]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[ClamAV]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[First Boot]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Gateway Usage]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Gateway Usage_1]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Installation_2]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[PII Pipeline Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
-- [[Purpose_185]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Purpose_195]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Related Notes_40]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Related Notes_50]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Script Usage]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[Trivy]] - document - docs/vault/05 - Dependencies/trivy.md
-- [[ci-workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[clamav]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[openscap]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[presidio-analyzer]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[pytest.ini]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[spacy]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[trivy]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[1. Pre-cache the Lima disk image]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[2. Start Colima]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[3. Apply the VPN networking fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[4. Verify]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[ADR-006-multi-runtime-support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[ADR-006 Multi-Runtime Container Support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Cisco AnyConnect VPN Networking Fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Colima (primary macOS runtime)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Colima Initial Setup Procedure]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Consequences_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Context_3]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Decision_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Docker Desktop (network topology diagram)]] - image - docs/diagrams/images/diagram-05-network-topology.svg
+- [[Fix (Colima)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Fix (Docker Desktop)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Mitigation_1]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Multi-Runtime Support (DockerPodmanApple Containers)]] - concept - docs/architecture/deployment-diagram.md
+- [[Negative]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Per-Host Runtime Selection]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Positive]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Problem_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Roadmap]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Runtime Abstraction Layer]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Status_3]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Supported Runtimes]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Tailscale (encrypted overlay network)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Tailscale Overlay Network (tail240ea8.ts.net)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[macOS Host (Development Machine)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[marvin (100.90.175.83, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[raspberrypi (100.107.248.66, agentshroud-bot user)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[trillian (100.94.68.61, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,25 +49,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1082]]
-- 2 edges to [[_COMMUNITY_Community 389]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 1360]]
-- 1 edge to [[_COMMUNITY_Community 1428]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 579]]
-- 1 edge to [[_COMMUNITY_Community 1284]]
-- 1 edge to [[_COMMUNITY_Community 1569]]
-- 1 edge to [[_COMMUNITY_Community 800]]
-- 1 edge to [[_COMMUNITY_Community 707]]
-- 1 edge to [[_COMMUNITY_Community 690]]
-- 1 edge to [[_COMMUNITY_Community 1084]]
-- 1 edge to [[_COMMUNITY_Community 2053]]
-- 1 edge to [[_COMMUNITY_Community 1559]]
+- 1 edge to [[_COMMUNITY_Community 982]]
 
 ## Top bridge nodes
-- [[All Dependencies]] - degree 14, connects to 7 communities
-- [[PII Pipeline Errors_1]] - degree 5, connects to 2 communities
-- [[clamav]] - degree 5, connects to 1 community
-- [[presidio-analyzer]] - degree 4, connects to 1 community
-- [[spacy]] - degree 4, connects to 1 community
+- [[Tailscale (encrypted overlay network)]] - degree 2, connects to 1 community

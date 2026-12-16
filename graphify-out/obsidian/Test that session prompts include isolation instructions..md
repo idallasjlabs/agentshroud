@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "TestUserSessionManager"
+community: "middleware.py"
 location: "L154"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestUserSessionManager
+  - community/middlewarepy
 ---
 
 # Test that session prompts include isolation instructions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_session_prompt_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestUserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

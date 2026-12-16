@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/references/hooks.md"
 type: "concept"
-community: "sunday-scan.sh"
+community: "graphify Skill"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/sunday-scansh
+  - community/graphify_Skill
 ---
 
 # Post-commit Auto-rebuild Hook
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Structural (AST) Extraction — Part A]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/sunday-scansh
+#graphify/concept #graphify/EXTRACTED #community/graphify_Skill

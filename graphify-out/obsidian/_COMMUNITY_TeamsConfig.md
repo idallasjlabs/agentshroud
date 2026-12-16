@@ -1,13 +1,16 @@
 ---
 type: community
-members: 144
+members: 150
 ---
 
 # TeamsConfig
 
-**Members:** 144 nodes
+**Members:** 150 nodes
 
 ## Members
+- [[dot-_handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_handle_groupinfo_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-coerce_members()]] - code - gateway/security/group_config.py
 - [[dot-get_all_member_ids()]] - code - gateway/security/group_config.py
 - [[dot-get_group_safe_response_prefix()]] - code - gateway/security/group_config.py
@@ -71,7 +74,7 @@ members: 144
 - [[dot-validate_mode()]] - code - gateway/security/group_config.py
 - [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
 - [[A team group with members, admin, projects, and collab mode.]] - rationale - gateway/security/group_config.py
-- [[BaseModel_1]] - code
+- [[BaseModel_2]] - code
 - [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
 - [[Calling persist_user_collab_mode twice updates the stored value.]] - rationale - gateway/tests/test_group_config.py
 - [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
@@ -79,6 +82,9 @@ members: 144
 - [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
 - [[Group and Project configuration models for v0.9.0 Team Collaboration. Defines…]] - rationale - gateway/security/group_config.py
 - [[GroupConfig]] - code - gateway/security/group_config.py
+- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groupinfo group_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Merge group_overrides.json additions into the in-memory TeamsConfig.]] - rationale - gateway/security/group_config.py
 - [[Per-user collab_mode override persists to group_overrides.json and takes…]] - rationale - gateway/tests/test_group_config.py
 - [[Per-user override beats group-derived collab_mode.]] - rationale - gateway/tests/test_group_config.py
@@ -126,8 +132,8 @@ members: 144
 - [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
 - [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
 - [[field_validator]] - code
-- [[fixture_16]] - code
-- [[fixture_17]] - code
+- [[fixture_28]] - code
+- [[fixture_29]] - code
 - [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
 - [[format_already_member()]] - code - gateway/proxy/collaborator_responses.py
 - [[format_group_info()]] - code - gateway/proxy/collaborator_responses.py
@@ -147,9 +153,9 @@ members: 144
 - [[persist_user_collab_mode writes under __user_overrides__ key.]] - rationale - gateway/tests/test_group_config.py
 - [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
 - [[project()]] - code - gateway/tests/test_collaborator_responses.py
-- [[teams()]] - code - gateway/tests/test_collaborator_responses.py
-- [[teams()_1]] - code - gateway/tests/test_group_config.py
-- [[telegram_proxy.py_2]] - code - gateway/proxy/telegram_proxy.py
+- [[teams()_1]] - code - gateway/tests/test_collaborator_responses.py
+- [[teams()_2]] - code - gateway/tests/test_group_config.py
+- [[telegram_proxy.py]] - code - gateway/proxy/telegram_proxy.py
 - [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
 - [[test_group_config.py]] - code - gateway/tests/test_group_config.py
 
@@ -161,32 +167,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 19 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 17 edges to [[_COMMUNITY_RBACConfig]]
 - 14 edges to [[_COMMUNITY_socrouter.py]]
-- 10 edges to [[_COMMUNITY_RBACConfig]]
-- 9 edges to [[_COMMUNITY_SharedMemoryManager]]
 - 6 edges to [[_COMMUNITY_GroupWorkspaceManager]]
-- 4 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 4 edges to [[_COMMUNITY_test_tool_acl.py]]
+- 6 edges to [[_COMMUNITY_middleware.py]]
 - 3 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 3 edges to [[_COMMUNITY_GroupRoleResolver]]
-- 2 edges to [[_COMMUNITY_ToolResultInjectionScanner]]
-- 2 edges to [[_COMMUNITY_secrets.py]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_SharedMemoryManager]]
+- 2 edges to [[_COMMUNITY_load_config]]
 - 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_DelegationPrivilege]]
+- 2 edges to [[_COMMUNITY_BotConfig]]
 - 1 edge to [[_COMMUNITY_ApprovalMode]]
-- 1 edge to [[_COMMUNITY_RateLimiter]]
 - 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
+- 1 edge to [[_COMMUNITY_DelegationPrivilege]]
+- 1 edge to [[_COMMUNITY_RateLimiter]]
+- 1 edge to [[_COMMUNITY_read_secret]]
+- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 - 1 edge to [[_COMMUNITY_test_progressive_lockdown.py]]
 - 1 edge to [[_COMMUNITY_test_telegram_pipeline.py]]
-- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
-- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 1 edge to [[_COMMUNITY_BotConfig]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
-- [[telegram_proxy.py_2]] - degree 39, connects to 15 communities
-- [[group_config.py]] - degree 27, connects to 8 communities
+- [[telegram_proxy.py]] - degree 39, connects to 15 communities
 - [[TeamsConfig]] - degree 40, connects to 7 communities
+- [[group_config.py]] - degree 27, connects to 7 communities
 - [[persist_group_collab_mode()]] - degree 8, connects to 2 communities
-- [[persist_group_member_add()]] - degree 8, connects to 2 communities
+- [[GroupConfig]] - degree 18, connects to 1 community

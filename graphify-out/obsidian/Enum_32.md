@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "tool_result_injection.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/tool_result_injectionpy
 ---
 
 # Enum
 
 ## Connections
-- [[MCPPolicyAction]] - `inherits` [EXTRACTED]
-- [[mcp_policy.py]] - `imports_from` [EXTRACTED]
+- [[InjectionAction]] - `inherits` [EXTRACTED]
+- [[InjectionSeverity]] - `inherits` [EXTRACTED]
+- [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy

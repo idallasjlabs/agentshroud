@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_stranger_within_limit_triggers_approval_workflow"
-location: "L7828"
+community: "_make_update"
+location: "L3229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_stranger_within_limit_triggers_approval_workflow
+  - community/_make_update
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_stranger_rate_limit_notice_includes_reset_time()]] - `contains` [EXTRACTED]
-- [[__enter__()]] - `contains` [EXTRACTED]
-- [[__exit__()]] - `contains` [EXTRACTED]
-- [[read()_3]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_safe_info_query_gets_local_safe_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow
+#graphify/code #graphify/EXTRACTED #community/_make_update

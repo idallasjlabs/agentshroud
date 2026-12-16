@@ -12,9 +12,9 @@ tags:
 # RollbackRequest
 
 ## Connections
-- [[BaseModel_13]] - `inherits` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[Request for rollback operation.]] - `rationale_for` [EXTRACTED]
 - [[rollback_version()]] - `references` [EXTRACTED]
-- [[version_routes.py_2]] - `contains` [EXTRACTED]
+- [[version_routes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/version_routespy

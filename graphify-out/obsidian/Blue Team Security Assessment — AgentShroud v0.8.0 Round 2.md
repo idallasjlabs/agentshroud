@@ -12,12 +12,12 @@ tags:
 # Blue Team Security Assessment — AgentShroud v0.8.0 Round 2
 
 ## Connections
-- [[CRITICAL Findings_2]] - `contains` [EXTRACTED]
-- [[Executive Summary_15]] - `contains` [EXTRACTED]
+- [[CRITICAL Findings]] - `contains` [EXTRACTED]
+- [[Executive Summary_13]] - `contains` [EXTRACTED]
 - [[HIGH Findings]] - `contains` [EXTRACTED]
 - [[LOW Findings_1]] - `contains` [EXTRACTED]
 - [[MEDIUM Findings_1]] - `contains` [EXTRACTED]
-- [[Recommendations_2]] - `contains` [EXTRACTED]
+- [[Recommendations_1]] - `contains` [EXTRACTED]
 - [[Verification of Round 1 Fixes]] - `contains` [EXTRACTED]
 - [[blue-team-assessment-v0.8.0-r2]] - `contains` [EXTRACTED]
 

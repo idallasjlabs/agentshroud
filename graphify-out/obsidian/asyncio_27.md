@@ -1,23 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "test_forward_stream.py"
+community: "EgressAction"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/EgressAction
 ---
 
 # asyncio
 
 ## Connections
-- [[test_stream_ignores_lines_without_data_prefix()]] - `references` [EXTRACTED]
-- [[test_stream_payload_sets_stream_true()]] - `references` [EXTRACTED]
-- [[test_stream_raises_forward_error_on_connect_failure()]] - `references` [EXTRACTED]
-- [[test_stream_raises_forward_error_on_http_status_error()]] - `references` [EXTRACTED]
-- [[test_stream_raises_forward_error_on_malformed_json()]] - `references` [EXTRACTED]
-- [[test_stream_rejects_non_openai_compat_target()]] - `references` [EXTRACTED]
-- [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `references` [EXTRACTED]
-- [[test_stream_yields_content_deltas_in_order()]] - `references` [EXTRACTED]
+- [[dot-test_allow_is_not_persisted_to_audit_store()]] - `references` [EXTRACTED]
+- [[dot-test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `references` [EXTRACTED]
+- [[dot-test_deny_is_persisted_to_audit_store()]] - `references` [EXTRACTED]
+- [[dot-test_emits_egress_event_to_event_bus()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_domain_allowed_when_approved()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_domain_denied_when_denied()]] - `references` [EXTRACTED]
+- [[test_egress_filter_flush_without_notifier()]] - `references` [EXTRACTED]
+- [[test_egress_filter_no_notification_on_allow()]] - `references` [EXTRACTED]
+- [[test_egress_filter_notifies_on_deny()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/EgressAction

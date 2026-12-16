@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1772
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ws_client.h]] - code - firmware/voice-terminal/main/ws_client.h
+- [[agentshroud-manage.sh]] - code - scripts/agentshroud-manage.sh
+- [[agentshroud-manage.sh script]] - code - scripts/agentshroud-manage.sh
+- [[api_call()]] - code - scripts/agentshroud-manage.sh
+- [[usage()]] - code - scripts/agentshroud-manage.sh
+- [[validate_input()]] - code - scripts/agentshroud-manage.sh
 
 ## Live Query (requires Dataview plugin)
 

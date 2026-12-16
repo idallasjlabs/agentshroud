@@ -18,6 +18,6 @@ tags:
 - [[test_docker_exec_bot_create_failures()]] - `calls` [EXTRACTED]
 - [[test_docker_exec_bot_socket_error()]] - `calls` [EXTRACTED]
 - [[test_docker_exec_bot_success_and_frame_parsing()]] - `calls` [EXTRACTED]
-- [[upgrade_bot()]] - `calls` [EXTRACTED]
+- [[upgrade_bot()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

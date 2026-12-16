@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-cursoragentsmnemosyne]] - `contains` [EXTRACTED]
-- [[Input Requirements_36]] - `contains` [EXTRACTED]
-- [[Output Format_51]] - `contains` [EXTRACTED]
-- [[Persona_30]] - `contains` [EXTRACTED]
-- [[Quality Checklist_36]] - `contains` [EXTRACTED]
-- [[Role_102]] - `contains` [EXTRACTED]
-- [[System Prompt_30]] - `contains` [EXTRACTED]
+- [[Input Requirements_31]] - `contains` [EXTRACTED]
+- [[Output Format_39]] - `contains` [EXTRACTED]
+- [[Persona_31]] - `contains` [EXTRACTED]
+- [[Quality Checklist_31]] - `contains` [EXTRACTED]
+- [[Role_76]] - `contains` [EXTRACTED]
+- [[System Prompt_31]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

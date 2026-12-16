@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 834
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Configuration  Environment Variables_10]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Function Details_16]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Key Classes  Functions_19]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Purpose_137]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Related_23]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Responsibilities_21]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig.get_domain_settings(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig.is_domain_allowed(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig.is_domain_denied(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[web_config.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[web_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 13 — QUICK REFERENCE CARD_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 8 — DATA FLOW_1]] - document - .agents/skills/sad/SKILL.md
+- [[SECTION 9 — ERROR CATALOG_1]] - document - .agents/skills/sad/SKILL.md
+- [[System Audit & Documentation_1]] - document - .agents/skills/sad/SKILL.md
+- [[sadSKILL]] - document - .agents/skills/sad/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

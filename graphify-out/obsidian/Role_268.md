@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-hermes/SKILL.md"
+source_file: ".opencode/agents/i-bs.md"
 type: "document"
-community: "Community 1031"
-location: "L8"
+community: "Community 678"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1031
+  - community/Community_678
 ---
 
 # Role
 
 ## Connections
-- [[Hermes — Reference Verifier_7]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1031
+#graphify/document #graphify/EXTRACTED #community/Community_678

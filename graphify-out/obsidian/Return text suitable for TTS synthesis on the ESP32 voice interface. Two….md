@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/tts.py"
 type: "rationale"
-community: "tts.py"
+community: "test_voice_gateway.py"
 location: "L222"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ttspy
+  - community/test_voice_gatewaypy
 ---
 
 # Return *text* suitable for TTS synthesis on the ESP32 voice interface. Two…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[normalize_for_speech()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ttspy
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy

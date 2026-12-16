@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 - [[Detection Locations]] - `contains` [EXTRACTED]
-- [[Detection Patterns_1]] - `contains` [EXTRACTED]
+- [[Detection Patterns]] - `contains` [EXTRACTED]
 - [[Effectiveness Metrics]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

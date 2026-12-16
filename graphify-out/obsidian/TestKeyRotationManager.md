@@ -12,7 +12,7 @@ tags:
 # TestKeyRotationManager
 
 ## Connections
-- [[dot-manager()_2]] - `method` [EXTRACTED]
+- [[dot-manager()]] - `method` [EXTRACTED]
 - [[dot-sample_credential()]] - `method` [EXTRACTED]
 - [[dot-test_get_credential_status()]] - `method` [EXTRACTED]
 - [[dot-test_get_health_score_all_healthy()]] - `method` [EXTRACTED]

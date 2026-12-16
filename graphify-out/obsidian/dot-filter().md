@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan"
+community: "TestParanoidConfig"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/TestParanoidConfig
 ---
 
 # .filter()
@@ -15,4 +15,4 @@ tags:
 - [[LogRecord]] - `references` [EXTRACTED]
 - [[_DropInvalidHTTPRequestFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

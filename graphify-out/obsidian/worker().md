@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestAtomicRegistryWrites"
+community: "middleware.py"
 location: "L412"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestAtomicRegistryWrites
+  - community/middlewarepy
 ---
 
 # worker()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_concurrent_saves_do_not_lose_entries()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TestAtomicRegistryWrites
+#graphify/code #graphify/INFERRED #community/middlewarepy

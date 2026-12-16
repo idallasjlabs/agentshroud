@@ -1,37 +1,50 @@
 ---
 type: community
-members: 24
+members: 37
 ---
 
 # Community 197
 
-**Members:** 24 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[.__init__()_34]] - code - gateway/proxy/collaborator_greeter.py
-- [[._get_client()]] - code - gateway/proxy/collaborator_greeter.py
-- [[._load_state()]] - code - gateway/proxy/collaborator_greeter.py
-- [[._load_taglines()]] - code - gateway/proxy/collaborator_greeter.py
-- [[._persist_state()]] - code - gateway/proxy/collaborator_greeter.py
-- [[.maybe_greet()]] - code - gateway/proxy/collaborator_greeter.py
-- [[CollaboratorGreeter]] - code - gateway/proxy/collaborator_greeter.py
-- [[CollaboratorGreeter creates its own httpx client lazily.]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[Greet user if cooldown has expired. Returns True when greeting was sent.]] - rationale - gateway/proxy/collaborator_greeter.py
-- [[Sends a branded greeting photo to each (bot, user) pair once per 24 h.]] - rationale - gateway/proxy/collaborator_greeter.py
-- [[When state JSON is corrupt AND writing the empty recovery file fails, no excepti]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[_load_state reads and returns a pre-existing valid JSON dict.]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[_load_state returns {} when state file is a JSON list (not a dict).]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[_load_taglines falls back to default when JSON is valid but not a list.]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[_persist_state failure must not raise.]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[collaborator_greeter.py]] - code - gateway/proxy/collaborator_greeter.py
-- [[test_caption_length_clamped()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_get_client_creates_own_when_not_injected()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_load_state_loads_existing_valid_dict()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_load_state_non_dict_json_returns_empty()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_load_state_write_empty_fails_silently()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_load_taglines_with_non_list_json_falls_back()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_missing_logo_returns_false()]] - code - gateway/tests/test_collaborator_greeter.py
-- [[test_persist_state_exception_is_swallowed()]] - code - gateway/tests/test_collaborator_greeter.py
+- [[Owner messages are now recorded with is_owner=True (not silently dropped).]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[Real Telegram UIDs (9-10 digits) must NOT be pruned.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[Unit tests for CollaboratorActivityTracker.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[fixture_87]] - code
+- [[get_activity_summary returns a by_bot breakdown keyed by bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[record_activity with bot_id='hermes' stores bot_id in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[record_activity without bot_id stores bot_id=None in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_collaborator_entry_has_is_owner_false()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_collaborator_tracker.py]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_correlation_id_absent_when_not_provided()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_correlation_id_included_when_provided()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_ignores_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_respects_limit()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_respects_since()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_returns_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_returns_entries_newest_first()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_summary_includes_by_bot()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_message_preview_newlines_normalized()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_message_preview_truncated()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_multiple_entries_appended()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_owner_correlation_id_is_stored()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_owner_is_recorded_with_is_owner_flag()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_pruner_real_telegram_uids_not_flagged()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirror_handles_delimiter_chars_in_username()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirror_is_single_line_for_multiline_message()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirrors_to_contributor_daily_log()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_stores_bot_id_none_when_omitted()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_stores_bot_id_when_provided()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_records_known_collaborator()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_counts()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_handles_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_last_activity_is_latest_timestamp()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_unknown_user_is_skipped()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_username_is_normalized_for_log_safety()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[tracker()_1]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,14 +54,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 738]]
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 2 edges to [[_COMMUNITY_Community 1248]]
-- 1 edge to [[_COMMUNITY_Community 547]]
+- 7 edges to [[_COMMUNITY_Community 455]]
+- 1 edge to [[_COMMUNITY_Community 432]]
+- 1 edge to [[_COMMUNITY_Community 1986]]
+- 1 edge to [[_COMMUNITY_Community 2195]]
+- 1 edge to [[_COMMUNITY_Community 2196]]
+- 1 edge to [[_COMMUNITY_Community 2197]]
+- 1 edge to [[_COMMUNITY_Community 662]]
 
 ## Top bridge nodes
-- [[CollaboratorGreeter]] - degree 22, connects to 3 communities
-- [[.__init__()_34]] - degree 4, connects to 1 community
-- [[._get_client()]] - degree 3, connects to 1 community
-- [[test_load_taglines_with_non_list_json_falls_back()]] - degree 3, connects to 1 community
-- [[test_load_state_non_dict_json_returns_empty()]] - degree 3, connects to 1 community
+- [[test_collaborator_tracker.py]] - degree 42, connects to 7 communities
+- [[tracker()_1]] - degree 3, connects to 1 community

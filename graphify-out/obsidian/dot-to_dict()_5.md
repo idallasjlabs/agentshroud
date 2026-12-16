@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/soc_correlation.py"
+source_file: "gateway/security/delegation.py"
 type: "code"
-community: "soc_correlation.py"
-location: "L44"
+community: "Delegation"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/Delegation
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_28]] - `references` [EXTRACTED]
-- [[CorrelationSummary]] - `method` [EXTRACTED]
+- [[Delegation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/Delegation

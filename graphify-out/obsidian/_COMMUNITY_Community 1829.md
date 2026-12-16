@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1829
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Bug Report Issue Template]] - document - .github/ISSUE_TEMPLATE/bug_report.yml
+- [[.cursoragentsi-test-architect]] - document - .cursor/agents/i-test-architect.md
+- [[Playbook_14]] - document - .cursor/agents/i-test-architect.md
+- [[Testing types owned (priority order)_14]] - document - .cursor/agents/i-test-architect.md
+- [[i-test-architect — Test architect (planning)_1]] - document - .cursor/agents/i-test-architect.md
 
 ## Live Query (requires Dataview plugin)
 

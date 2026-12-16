@@ -13,7 +13,7 @@ members: 11
 - [[Final report]] - document - reports/upgrade-2026-09-25.md
 - [[Rollback instructions (dev)]] - document - reports/upgrade-2026-09-25.md
 - [[Security findings]] - document - reports/upgrade-2026-09-25.md
-- [[Summary line_2]] - document - reports/upgrade-2026-09-25.md
+- [[Summary line_3]] - document - reports/upgrade-2026-09-25.md
 - [[Time spent]] - document - reports/upgrade-2026-09-25.md
 - [[Updated summary line]] - document - reports/upgrade-2026-09-25.md
 - [[Upgrade table]] - document - reports/upgrade-2026-09-25.md

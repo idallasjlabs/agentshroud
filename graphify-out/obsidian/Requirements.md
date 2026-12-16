@@ -1,17 +1,17 @@
 ---
-source_file: "firmware/voice-terminal/components/lvgl_kawaii_face/README.md"
+source_file: "CONTRIBUTING.md"
 type: "document"
-community: "LVGL KAWAII FACE"
-location: "L120"
+community: "Contributing to AgentShroud™"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LVGL_KAWAII_FACE
+  - community/Contributing_to_AgentShroud
 ---
 
 # Requirements
 
 ## Connections
-- [[LVGL KAWAII FACE]] - `contains` [EXTRACTED]
+- [[Pull Request Process]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LVGL_KAWAII_FACE
+#graphify/document #graphify/EXTRACTED #community/Contributing_to_AgentShroud

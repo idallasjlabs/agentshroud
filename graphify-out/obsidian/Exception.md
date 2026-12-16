@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "make_proxy"
+community: "test_security_audit.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_proxy
+  - community/test_security_auditpy
 ---
 
 # Exception
 
 ## Connections
-- [[dot-__init__()_22]] - `references` [EXTRACTED]
+- [[OAuthError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

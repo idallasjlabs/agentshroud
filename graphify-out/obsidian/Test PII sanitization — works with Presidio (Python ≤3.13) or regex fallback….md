@@ -12,6 +12,6 @@ tags:
 # Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback…
 
 ## Connections
-- [[TestPIIDetection_2]] - `rationale_for` [EXTRACTED]
+- [[TestPIIDetection_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection

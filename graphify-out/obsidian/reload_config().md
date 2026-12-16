@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[GatewayConfig]] - `references` [EXTRACTED]
-- [[Path_15]] - `references` [EXTRACTED]
+- [[Path_74]] - `references` [EXTRACTED]
 - [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.…]] - `rationale_for` [EXTRACTED]
 - [[apply_reloadable_config()]] - `calls` [EXTRACTED]
 - [[config_watcher()]] - `calls` [EXTRACTED]

@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditStore"
+community: "MetadataGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/MetadataGuard
 ---
 
 # fixture
 
 ## Connections
-- [[dot-audit_store()]] - `references` [EXTRACTED]
-- [[dot-audit_store()_1]] - `references` [EXTRACTED]
-- [[dot-export_config()]] - `references` [EXTRACTED]
-- [[dot-store()_1]] - `references` [EXTRACTED]
-- [[dot-store()_2]] - `references` [EXTRACTED]
+- [[dot-guard()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

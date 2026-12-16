@@ -1,16 +1,13 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/prefetch-ghsa-registry.sh"
 type: "concept"
-community: "8. Governance Model"
+community: "gateway/security/agent_cve_registry.py GHSA registry"
 tags:
   - graphify/concept
-  - graphify/INFERRED
-  - community/8_Governance_Model
+  - graphify/EXTRACTED
+  - community/gateway/security/agent_cve_registrypy_GHSA_registry
 ---
 
 # gateway/security/agent_cve_registry.py GHSA registry
 
-## Connections
-- [[Weekly Upgrades EVERYTHING Means Everything]] - `conceptually_related_to` [INFERRED]
-
-#graphify/concept #graphify/INFERRED #community/8_Governance_Model
+#graphify/concept #graphify/EXTRACTED #community/gateway/security/agent_cve_registrypy_GHSA_registry

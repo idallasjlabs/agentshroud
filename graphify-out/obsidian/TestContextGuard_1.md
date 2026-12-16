@@ -12,7 +12,7 @@ tags:
 # TestContextGuard
 
 ## Connections
-- [[dot-guard()_5]] - `method` [EXTRACTED]
+- [[dot-guard()_4]] - `method` [EXTRACTED]
 - [[dot-test_clean_conversation()]] - `method` [EXTRACTED]
 - [[dot-test_context_window_stuffing()]] - `method` [EXTRACTED]
 - [[dot-test_conversation_history_manipulation()]] - `method` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-test_rapid_fire_messages()]] - `method` [EXTRACTED]
 - [[dot-test_role_switching()]] - `method` [EXTRACTED]
 - [[dot-test_session_isolation()]] - `method` [EXTRACTED]
-- [[dot-test_xml_tag_injection()_1]] - `method` [EXTRACTED]
+- [[dot-test_xml_tag_injection()]] - `method` [EXTRACTED]
 - [[ContextGuard]] - `uses` [INFERRED]
 - [[Test context manipulation detection.]] - `rationale_for` [EXTRACTED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]

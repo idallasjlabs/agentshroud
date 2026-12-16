@@ -1,22 +1,31 @@
 ---
 type: community
-members: 9
+members: 18
 ---
 
 # Socrates — Dialogue Architect
 
-**Members:** 9 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Apollo — Audio Systems Producer_11]] - concept - docs/architecture/agentic-os.md
-- [[Athena — Knowledge Distiller_11]] - concept - docs/architecture/agentic-os.md
-- [[Atlas — Curriculum Architect_11]] - concept - docs/architecture/agentic-os.md
-- [[Daedalus — Concept Illustrator_11]] - concept - docs/architecture/agentic-os.md
-- [[Hermes — Reference Verifier (podcast agent)]] - concept - docs/architecture/agentic-os.md
-- [[Mnemosyne — Retention Engineer_11]] - concept - docs/architecture/agentic-os.md
-- [[Oracle — Feedback Analyst_11]] - concept - docs/architecture/agentic-os.md
-- [[Socrates — Dialogue Architect_11]] - concept - docs/architecture/agentic-os.md
-- [[Vulcan — Subject Matter Auditor_11]] - concept - docs/architecture/agentic-os.md
+- [[dot-opencodeagentssocrates]] - document - .opencode/agents/socrates.md
+- [[Dialogue Adaptations_7]] - document - .opencode/agents/socrates.md
+- [[Dialogue Techniques_7]] - document - .opencode/agents/socrates.md
+- [[EXPERT_7]] - document - .opencode/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_7]] - document - .opencode/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_7]] - document - .opencode/agents/socrates.md
+- [[Expert Persona_7]] - document - .opencode/agents/socrates.md
+- [[HOST_7]] - document - .opencode/agents/socrates.md
+- [[Input Requirements_64]] - document - .opencode/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_7]] - document - .opencode/agents/socrates.md
+- [[Output Format_97]] - document - .opencode/agents/socrates.md
+- [[Persona_56]] - document - .opencode/agents/socrates.md
+- [[Quality Checklist_56]] - document - .opencode/agents/socrates.md
+- [[Role_226]] - document - .opencode/agents/socrates.md
+- [[Socrates — Dialogue Architect_10]] - document - .opencode/agents/socrates.md
+- [[Speaker Definitions_7]] - document - .opencode/agents/socrates.md
+- [[System Prompt_56]] - document - .opencode/agents/socrates.md
+- [[User Prompt Template_24]] - document - .opencode/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 

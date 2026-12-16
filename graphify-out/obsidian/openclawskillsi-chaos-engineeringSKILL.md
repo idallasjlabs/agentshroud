@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-chaos-engineering/SKILL.md
 
 ## Connections
-- [[Skill chaos-engineering_2]] - `contains` [EXTRACTED]
+- [[Skill chaos-engineering_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-chaos-engineering/SKILLmd

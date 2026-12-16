@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/audit_export.py"
+source_file: "gateway/soc/auth.py"
 type: "code"
-community: "AuditExporter"
-location: "L65"
+community: "RBACConfig"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditExporter
+  - community/RBACConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[AuditExportConfig]] - `references` [EXTRACTED]
-- [[AuditExporter]] - `method` [EXTRACTED]
-- [[AuditStore]] - `references` [EXTRACTED]
+- [[RBACManager]] - `references` [EXTRACTED]
+- [[Role]] - `references` [EXTRACTED]
+- [[SCLCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditExporter
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

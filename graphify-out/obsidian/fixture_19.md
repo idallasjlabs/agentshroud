@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_url_analyzer.py"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/ProxyResult
 ---
 
 # fixture
 
 ## Connections
-- [[analyzer()]] - `references` [EXTRACTED]
+- [[client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

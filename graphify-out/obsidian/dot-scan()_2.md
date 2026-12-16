@@ -1,20 +1,22 @@
 ---
-source_file: "gateway/proxy/sidecar.py"
+source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L66"
+community: "CanaryTripwire"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/CanaryTripwire
 ---
 
 # .scan()
 
 ## Connections
-- [[Scan a message through the security pipeline.]] - `rationale_for` [EXTRACTED]
-- [[ScanRequest_1]] - `references` [EXTRACTED]
-- [[ScanResponse]] - `calls` [EXTRACTED]
-- [[SidecarScanner]] - `method` [EXTRACTED]
+- [[dot-_check_encoded()]] - `calls` [EXTRACTED]
+- [[dot-_check_plain()]] - `calls` [EXTRACTED]
+- [[dot-_record()_1]] - `calls` [EXTRACTED]
+- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
+- [[CanaryResult]] - `calls` [EXTRACTED]
+- [[CanaryTripwire]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

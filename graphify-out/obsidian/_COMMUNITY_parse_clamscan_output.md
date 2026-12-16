@@ -23,7 +23,7 @@ members: 25
 - [[dot-test_security_toolchain_falco()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_security_toolchain_trivy()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_security_toolchain_wazuh()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_summary_clean()_3]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_summary_clean()_2]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_summary_error()_1]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_summary_infected()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
@@ -42,17 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_clamav_scanner.py]]
+- 5 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
 - 3 edges to [[_COMMUNITY_test_security_toolchain.py]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
 - 2 edges to [[_COMMUNITY_NetworkValidator]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_run_trivy_scan]]
-- 1 edge to [[_COMMUNITY_test_clamav_pipeline.py]]
+- 1 edge to [[_COMMUNITY_parse_trivy_output]]
 
 ## Top bridge nodes
-- [[parse_clamscan_output()]] - degree 18, connects to 4 communities
 - [[TestContainerSecurity]] - degree 14, connects to 4 communities
+- [[parse_clamscan_output()]] - degree 18, connects to 3 communities
 - [[TestClamAVParser]] - degree 8, connects to 1 community
 - [[TestClamAVSummary_1]] - degree 4, connects to 1 community
 - [[dot-test_network_validator_init()]] - degree 2, connects to 1 community

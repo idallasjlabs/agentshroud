@@ -15,7 +15,7 @@ members: 12
 - [[Option 1 — Professional (email, formal)]] - document - docker/bot-capabilities.md
 - [[Option 2 — Compact (Telegram, Slack — default)]] - document - docker/bot-capabilities.md
 - [[Option 3 — Full Collaborator Notice (first contact only)]] - document - docker/bot-capabilities.md
-- [[Rules_61]] - document - docker/bot-capabilities.md
+- [[Rules_6]] - document - docker/bot-capabilities.md
 - [[SYSTEM-INSTRUCTIONS-SECURITY]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Trademark Statements]] - document - docker/bot-capabilities.md
 - [[Which statement to use]] - document - docker/bot-capabilities.md
@@ -29,9 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_System Instructions Credential Security (Ultra-Conservative)]]
 - 1 edge to [[_COMMUNITY_Credential Isolation — Gateway op-proxy (ACTIVE)]]
 - 1 edge to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 1 edge to [[_COMMUNITY_System Instructions Credential Security (Ultra-Conservative)]]
 
 ## Top bridge nodes
 - [[AgentShroud Bot Capabilities]] - degree 4, connects to 2 communities

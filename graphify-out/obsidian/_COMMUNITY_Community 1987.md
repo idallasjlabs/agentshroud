@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1987
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_26]] - document - .cursor/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer_3]] - document - .cursor/agents/mnemosyne.md
-- [[Output Format_37]] - document - .cursor/agents/mnemosyne.md
-- [[Persona_20]] - document - .cursor/agents/mnemosyne.md
-- [[Quality Checklist_23]] - document - .cursor/agents/mnemosyne.md
-- [[Role_108]] - document - .cursor/agents/mnemosyne.md
-- [[System Prompt_20]] - document - .cursor/agents/mnemosyne.md
-- [[mnemosyne_1]] - document - .cursor/agents/mnemosyne.md
+- [[Test Kill Switch Monitor]] - code - gateway/tests/test_killswitch_monitor.py
+- [[Test Kill Switch Script Modes]] - code - gateway/tests/test_killswitch_modes.py
+- [[Test Observatory Mode API and Kill Switch Verification]] - code - gateway/tests/test_observatory_mode.py
 
 ## Live Query (requires Dataview plugin)
 

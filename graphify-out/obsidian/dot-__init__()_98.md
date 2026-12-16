@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L45"
+community: "EdgeStore"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig_1]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[AsyncBaseTransport]] - `references` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

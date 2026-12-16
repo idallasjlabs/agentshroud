@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1116
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[canary-deploy.sh]] - code - scripts/canary-deploy.sh
-- [[canary-deploy.sh script]] - code - scripts/canary-deploy.sh
-- [[deploy_ref()]] - code - scripts/canary-deploy.sh
-- [[die()]] - code - scripts/canary-deploy.sh
-- [[log()_6]] - code - scripts/canary-deploy.sh
-- [[run()_3]] - code - scripts/canary-deploy.sh
-- [[run_in_repo()]] - code - scripts/canary-deploy.sh
+- [[Emergency Hotfix_4]] - document - .github/agents/i-mc.agent.md
+- [[GSDE&G Development Master Checklist_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 3 · QA  → `qaSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_4]] - document - .github/agents/i-mc.agent.md
+- [[Quick Commands_4]] - document - .github/agents/i-mc.agent.md
+- [[Skill Index_4]] - document - .github/agents/i-mc.agent.md
+- [[i-mc.agent]] - document - .github/agents/i-mc.agent.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
-location: "L300"
+community: ".get_status"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/get_status
 ---
 
 # .get_status()
 
 ## Connections
-- [[Any_33]] - `references` [EXTRACTED]
-- [[OutputCanary]] - `method` [EXTRACTED]
-- [[Return canary status for dashboard. Args session_id Session identifier…]] - `rationale_for` [EXTRACTED]
+- [[dot-_refresh()]] - `calls` [EXTRACTED]
+- [[dot-all_statuses()]] - `calls` [EXTRACTED]
+- [[ProgressiveLockdown]] - `method` [EXTRACTED]
+- [[Return current lockdown state for a principal (for collabs or owner…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/get_status

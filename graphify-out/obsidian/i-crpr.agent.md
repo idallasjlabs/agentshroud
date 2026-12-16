@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-crpr.agent.md"
 type: "document"
-community: "Community 1282"
+community: "Community 885"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1282
+  - community/Community_885
 ---
 
 # i-crpr.agent.md
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - `contains` [EXTRACTED]
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1282
+#graphify/document #graphify/EXTRACTED #community/Community_885

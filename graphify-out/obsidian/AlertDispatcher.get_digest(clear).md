@@ -12,6 +12,6 @@ tags:
 # AlertDispatcher.get_digest(clear)
 
 ## Connections
-- [[Function Details_46]] - `contains` [EXTRACTED]
+- [[Function Details_11]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/alert_dispatcherpy

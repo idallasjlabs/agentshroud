@@ -12,6 +12,6 @@ tags:
 # Step 5: Update docker-compose.yml defaults
 
 ## Connections
-- [[Remediation_6]] - `contains` [EXTRACTED]
+- [[Remediation_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Flip_core_security_modules_from_monitor_to_enforce_mode

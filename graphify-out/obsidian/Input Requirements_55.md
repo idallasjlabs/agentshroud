@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/hermes.md"
+source_file: "docker/config/openclaw/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1998"
-location: "L21"
+community: "Community 151"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1998
+  - community/Community_151
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1998
+#graphify/document #graphify/EXTRACTED #community/Community_151

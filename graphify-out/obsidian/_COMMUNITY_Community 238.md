@@ -1,45 +1,46 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 238
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[Build (url, body, headers) for a POST to the gateway op-proxy.      Mirrors emai]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Build the Atlassian Document Format (ADF) body for POST ...comment.      The RE]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Build the REST v3 add-comment URL against the cloud-id gateway.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Compose the human-readable weekly summary posted as the comment.      - commits]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Extract SCRUM-n keys mentioned in commit subjects.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Fetch one secret field from the gateway op-proxy. Returns the value._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Jira Dev-Ticket Helper Module]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
-- [[Jira Weekly Review]] - document - docker/config/hermes/cron/prompts/jira-weekly-review.txt
-- [[POST and return (status_code, response_text). Raises urllib errors up.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[POST the ADF comment to Jira with Basic auth. Returns (status, text).]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Resolve a site domain to its Atlassian cloud ID via the public,     unauthentica_1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Return 'shorthash subject' lines for commits in the last 7 days.      Degrades t]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Return the HTTP Basic auth header value base64(emailtoken)._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[SCRUM-81 (Jira weekly review ticket)]] - concept - docker/config/hermes/cron/prompts/jira-weekly-review.txt
-- [[Unauthenticated site-to-cloud-ID discovery URL._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[_adf_paragraph()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[_git_commits_last_week()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[_http_post_json()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_basic_auth_header()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_comment_payload()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_comment_url()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_op_proxy_request()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_tenant_info_url()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_weekly_summary()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[datetime]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[extract_scrum_items()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[fetch_op_secret()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[jira_weekly_review.py]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[post_comment()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[resolve_cloud_id()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[run()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[1. System Profiler (most comprehensive single source)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[10. Spotlight Catch-All]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[2. Applications Folders (catch drag-and-drop installs)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[3. Homebrew (formulae + casks)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[4. Mac App Store (via `mas` CLI)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[5. Setapp Detection]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[6. Package Receipts (direct .pkg installs)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[7. CLI Tools & Utilities (non-.app installs)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[8. Launch Agents & Daemons (background services)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[9. Browser Extensions (optional but useful)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Discovery Strategy]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Error Handling_7]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[Error Handling_8]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Future Extensions (for collaborative sharing)]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[Future Extensions (for collaborative sharing)_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Mac App Discovery Skill]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[Mac App Discovery Skill_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Performance Notes]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[Performance Notes_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Phase 1 — Raw Collection]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Phase 2 — Deduplication & Normalization]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Phase 3 — Categorization]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Phase 4 — Enrichment]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[Phase 5 — Output Generation]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[When to Use This Skill]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[When to Use This Skill_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[hermesskillsi-macSKILL]] - document - docker/config/hermes/skills/i-mac/SKILL.md
+- [[i-mac README (macOS System Administrator)]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[mac_app_catalog.json output artifact]] - concept - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[mac_app_catalog.md output artifact]] - concept - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[openclawskillsi-macSKILL]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,14 +50,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 794]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 2407]]
-- 1 edge to [[_COMMUNITY_Community 303]]
+- 2 edges to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 693]]
 
 ## Top bridge nodes
-- [[run()_1]] - degree 11, connects to 2 communities
-- [[resolve_cloud_id()_1]] - degree 6, connects to 2 communities
-- [[jira_weekly_review.py]] - degree 18, connects to 1 community
-- [[fetch_op_secret()_1]] - degree 5, connects to 1 community
-- [[build_op_proxy_request()_1]] - degree 4, connects to 1 community
+- [[Mac App Discovery Skill]] - degree 16, connects to 3 communities
+- [[Mac App Discovery Skill_1]] - degree 7, connects to 1 community

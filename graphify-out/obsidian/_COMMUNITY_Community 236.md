@@ -1,45 +1,46 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 236
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[1. Pre-cache the Lima disk image]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[2. Start Colima]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[3. Apply the VPN networking fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[4. Verify_1]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[ADR-006-multi-runtime-support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[ADR-006 Multi-Runtime Container Support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Cisco AnyConnect VPN Networking Fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Colima (primary macOS runtime)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Colima Initial Setup Procedure]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Consequences_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Context_6]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Decision_7]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Docker Desktop (network topology diagram)]] - image - docs/diagrams/images/diagram-05-network-topology.svg
-- [[Fix (Colima)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Fix (Docker Desktop)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Mitigation_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Multi-Runtime Support (DockerPodmanApple Containers)]] - concept - docs/architecture/deployment-diagram.md
-- [[Negative]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Per-Host Runtime Selection]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Positive]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Problem_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Roadmap]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Runtime Abstraction Layer]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Status_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Supported Runtimes]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Tailscale (encrypted overlay network)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[Tailscale Overlay Network (tail240ea8.ts.net)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[macOS Host (Development Machine)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[marvin (100.90.175.83, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[raspberrypi (100.107.248.66, agentshroud-bot user)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[trillian (100.94.68.61, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[3A.1 Re-enable seccomp profiles ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3A.2 Make OpenClaw container read-only ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3A.3 Remove NET_RAW capability ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3A.4 Add mDNSBonjour disable ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3A.5 Move gateway password to Docker secrets ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3A.6 Create verify-security.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3A.7 Create scan.sh (OpenSCAP) ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3A.8 Change DM policy to allowlist ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[3B.1 Create killswitch.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Created]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[DM Policy Allowlist Configuration]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Disable seccomp (if causing startup failures)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Emergency container access]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Files Changed]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Gateway Password Moved to Docker Secrets]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Kill Switch (freeze  shutdown  disconnect)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Modified]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[NET_RAW Capability Removal]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Next Steps_8]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[No Changes (Already Correct)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[PHASE_3A_3B_IMPLEMENTATION]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Phase 3A & 3B Implementation Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Phase 3A Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Phase 3A Security Completion (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Phase 3B.1 Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Phase 3B.1 Kill Switch (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Pre-Test Preparation]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Re-enable Seccomp Profiles (ARM64 syscalls)]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Restore hardcoded gateway password (if secret mounting fails)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Rollback Plan]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Security Improvements Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[Testing Checklist]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[verify-security.sh (13 Security Checks)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,9 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 747]]
+- 3 edges to [[_COMMUNITY_Community 258]]
+- 2 edges to [[_COMMUNITY_Community 1370]]
+- 1 edge to [[_COMMUNITY_Community 646]]
+- 1 edge to [[_COMMUNITY_Community 983]]
 
 ## Top bridge nodes
-- [[ADR-006 Multi-Runtime Container Support]] - degree 19, connects to 1 community
-- [[Tailscale (encrypted overlay network)]] - degree 2, connects to 1 community
+- [[Kill Switch (freeze  shutdown  disconnect)]] - degree 3, connects to 2 communities
+- [[PHASE_3A_3B_IMPLEMENTATION]] - degree 15, connects to 1 community
+- [[DM Policy Allowlist Configuration]] - degree 2, connects to 1 community
+- [[Gateway Password Moved to Docker Secrets]] - degree 2, connects to 1 community
+- [[NET_RAW Capability Removal]] - degree 2, connects to 1 community

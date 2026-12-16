@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "rationale"
-community: "WebContentScanner"
+community: "ScanResult"
 location: "L451"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/ScanResult
 ---
 
 # Scan response content for PII.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_scan_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebContentScanner
+#graphify/rationale #graphify/EXTRACTED #community/ScanResult

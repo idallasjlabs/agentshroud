@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EdgeStore"
 location: "L317"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # TestPersistence
@@ -22,4 +22,4 @@ tags:
 - [[ToolRiskPolicy]] - `uses` [INFERRED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_mfa_guardpy
+#graphify/code #graphify/INFERRED #community/EdgeStore

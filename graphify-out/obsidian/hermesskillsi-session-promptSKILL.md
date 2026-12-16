@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-session-prompt/SKILL.md
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_7]] - `contains` [EXTRACTED]
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

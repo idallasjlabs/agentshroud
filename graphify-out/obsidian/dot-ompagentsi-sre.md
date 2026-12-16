@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-sre.md
 
 ## Connections
-- [[Skill sre_6]] - `contains` [EXTRACTED]
+- [[Skill sre_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/omp/agents/i-sremd

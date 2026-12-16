@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
-location: "L637"
+community: ".test_short_text_passes_through_unchanged"
+location: "L494"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/test_short_text_passes_through_unchanged
 ---
 
 # read()
 
 ## Connections
-- [[test_relay_and_scan_idle_timeout_no_data_no_scan()]] - `contains` [EXTRACTED]
+- [[dot-test_truncates_over_length_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_short_text_passes_through_unchanged

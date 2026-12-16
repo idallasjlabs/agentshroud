@@ -12,7 +12,7 @@ members: 25
 - [[API Reference]] - document - docs/api/api-reference.md
 - [[AgentShroud v0.9.0_1]] - document - docs/api/integration-guide.md
 - [[AgentShroud v1.3.0_1]] - document - docs/api/api-reference.md
-- [[Authentication_2]] - document - docs/api/api-reference.md
+- [[Authentication_1]] - document - docs/api/api-reference.md
 - [[CICD Pipeline Integration]] - document - docs/api/integration-guide.md
 - [[Docker Security Scanning]] - document - docs/api/integration-guide.md
 - [[Error responses]] - document - docs/api/api-reference.md
@@ -23,10 +23,10 @@ members: 25
 - [[HTTP Proxy Mode]] - document - docs/api/integration-guide.md
 - [[Integration Guide]] - document - docs/api/integration-guide.md
 - [[MCP Proxy Configuration]] - document - docs/api/integration-guide.md
-- [[MCP Server Integration_1]] - document - docs/api/integration-guide.md
+- [[MCP Server Integration_2]] - document - docs/api/integration-guide.md
 - [[Monitoring System Integration]] - document - docs/api/integration-guide.md
-- [[Overview_18]] - document - docs/api/api-reference.md
-- [[Overview_19]] - document - docs/api/integration-guide.md
+- [[Overview_27]] - document - docs/api/api-reference.md
+- [[Overview_28]] - document - docs/api/integration-guide.md
 - [[Prometheus Metrics]] - document - docs/api/integration-guide.md
 - [[Service Account Setup]] - document - docs/api/integration-guide.md
 - [[Source of truth_4]] - document - docs/api/api-reference.md

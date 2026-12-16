@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[Automation Examples]] - `contains` [EXTRACTED]
-- [[Best Practices_18]] - `contains` [EXTRACTED]
+- [[Best Practices_19]] - `contains` [EXTRACTED]
 - [[Monitoring Integration]] - `contains` [EXTRACTED]
 - [[SECURITY_SCRIPTS_REFERENCE]] - `contains` [EXTRACTED]
 - [[Script Permissions]] - `contains` [EXTRACTED]
-- [[Troubleshooting_58]] - `contains` [EXTRACTED]
+- [[Troubleshooting_54]] - `contains` [EXTRACTED]
 - [[killswitch.sh_1]] - `contains` [EXTRACTED]
 - [[scan.sh_1]] - `contains` [EXTRACTED]
 - [[verify-security.sh_1]] - `contains` [EXTRACTED]

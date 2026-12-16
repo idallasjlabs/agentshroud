@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1690
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[LLM writes its own Whisper domain-hint prompt]] - rationale - docker/config/hermes/skills/graphify/references/transcribe.md
+- [[CICD Pipeline Advisor (CICD)_2]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[Purpose_136]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[Related Skills_66]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[Usage_76]] - document - docker/config/openclaw/skills/i-cicd/README.md
+- [[openclawskillsi-cicdREADME]] - document - docker/config/openclaw/skills/i-cicd/README.md
 
 ## Live Query (requires Dataview plugin)
 

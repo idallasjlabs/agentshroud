@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "ToolResultInjectionScanner"
-location: "L24"
+community: "TestWebProxySecurityIntegration"
+location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/TestWebProxySecurityIntegration
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_12]] - `rationale_for` [EXTRACTED]
+- [[dot-setUp()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/rationale #graphify/EXTRACTED #community/TestWebProxySecurityIntegration

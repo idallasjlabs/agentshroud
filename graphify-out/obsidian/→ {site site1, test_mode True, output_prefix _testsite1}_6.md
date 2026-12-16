@@ -1,22 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
+source_file: ".omp/agents/i-tw.md"
 type: "document"
-community: "Community 174"
-location: "L176"
+community: "Community 439"
+location: "L178"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_439
 ---
 
 # → {"site": "site1", "test_mode": True, "output_prefix": "_test/site1/"}
 
 ## Connections
+- [[.ompagentsi-tw]] - `contains` [EXTRACTED]
 - [[Changelog Entry_6]] - `contains` [EXTRACTED]
-- [[Dependencies_39]] - `contains` [EXTRACTED]
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_132]] - `contains` [EXTRACTED]
-- [[Validation Checklist_20]] - `contains` [EXTRACTED]
+- [[Dependencies_38]] - `contains` [EXTRACTED]
+- [[Validation Checklist_17]] - `contains` [EXTRACTED]
 - [[Writing Style Rules_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Community_439

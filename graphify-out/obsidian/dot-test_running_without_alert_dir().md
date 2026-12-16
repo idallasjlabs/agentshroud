@@ -12,6 +12,6 @@ tags:
 # .test_running_without_alert_dir()
 
 ## Connections
-- [[TestFalcoSummary_1]] - `method` [EXTRACTED]
+- [[TestFalcoSummary]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestFalcoSummary

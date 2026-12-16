@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/socrates.md"
+source_file: ".agents/skills/socrates/SKILL.md"
 type: "document"
 community: "Socrates — Dialogue Architect"
-location: "L22"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED

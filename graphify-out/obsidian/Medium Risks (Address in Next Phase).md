@@ -12,6 +12,6 @@ tags:
 # Medium Risks (Address in Next Phase)
 
 ## Connections
-- [[4. Risks & Gaps]] - `contains` [EXTRACTED]
+- [[4. Risks & Gaps_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_Review_P0_-_Core_Pipeline_Wiring

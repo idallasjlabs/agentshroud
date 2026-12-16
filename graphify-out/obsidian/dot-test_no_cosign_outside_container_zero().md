@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "_w"
+community: "TestImageSigningProvenance"
 location: "L779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_w
+  - community/TestImageSigningProvenance
 ---
 
 # .test_no_cosign_outside_container_zero()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestImageSigningProvenance]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_w
+#graphify/code #graphify/EXTRACTED #community/TestImageSigningProvenance

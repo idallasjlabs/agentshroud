@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-bs.md"
+source_file: ".cursor/agents/i-bs.md"
 type: "document"
-community: "Community 1043"
-location: "L57"
+community: "Community 643"
+location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1043
+  - community/Community_643
 ---
 
 # Patterns by Output Type
@@ -15,4 +15,4 @@ tags:
 - [[Color Token Definition_4]] - `contains` [EXTRACTED]
 - [[Skill Branding Specialist (BS)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1043
+#graphify/document #graphify/EXTRACTED #community/Community_643

@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/ingest_api/ledger.py"
+source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L114"
+community: "web_proxy.py"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/web_proxypy
 ---
 
 # .record()
 
 ## Connections
-- [[dot-_hash_content()]] - `calls` [EXTRACTED]
-- [[Create a new ledger entry Args source Source identifier (shortcut,…]] - `rationale_for` [EXTRACTED]
-- [[DataLedger]] - `method` [EXTRACTED]
-- [[LedgerEntry]] - `references` [EXTRACTED]
+- [[EgressEvent]] - `references` [EXTRACTED]
+- [[EgressMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

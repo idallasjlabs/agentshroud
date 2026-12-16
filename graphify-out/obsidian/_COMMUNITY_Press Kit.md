@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines_1]]
+- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines]]
 
 ## Top bridge nodes
 - [[Press Kit]] - degree 5, connects to 1 community

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2071
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.to_dict()_12]] - code - gateway/security/soc_correlation.py
-- [[Any_67]] - code - gateway/security/soc_correlation.py
-- [[CorrelationSummary]] - code - gateway/security/soc_correlation.py
-- [[_renderCorrelation()]] - code - gateway/soc/static/soc.js
-- [[soc_correlation.py]] - code - gateway/security/soc_correlation.py
+- [[.agentsagentsi-security-reviewer]] - document - .agents/agents/i-security-reviewer.md
+- [[security-reviewer_2]] - document - .agents/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,14 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2071
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 917]]
-
-## Top bridge nodes
-- [[CorrelationSummary]] - degree 5, connects to 2 communities
-- [[_renderCorrelation()]] - degree 3, connects to 2 communities
-- [[soc_correlation.py]] - degree 2, connects to 1 community

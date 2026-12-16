@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_wrap_response"
-location: "L524"
+community: "_run_forward"
+location: "L5431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/_run_forward
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_collaborator_help_uses_local_notice()]] - `contains` [EXTRACTED]
+- [[_FakeResp]] - `calls` [EXTRACTED]
+- [[_run_forward()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/_run_forward

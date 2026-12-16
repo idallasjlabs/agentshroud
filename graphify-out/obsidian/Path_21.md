@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "check_benchmark_regression.py"
+community: "Community 1250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_benchmark_regressionpy
+  - community/Community_1250
 ---
 
 # Path
 
 ## Connections
-- [[_load_json()]] - `references` [EXTRACTED]
-- [[check()]] - `references` [EXTRACTED]
+- [[_skills_reload_paths()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/Community_1250

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-agile/SKILL.md"
+source_file: ".opencode/agents/i-agile.md"
 type: "document"
-community: "Community 1472"
-location: "L5"
+community: "Community 2301"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1472
+  - community/Community_2301
 ---
 
 # Skill: agile
 
 ## Connections
-- [[SKILL_139]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-agile]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1472
+#graphify/document #graphify/EXTRACTED #community/Community_2301

@@ -1,52 +1,51 @@
 ---
 type: community
-members: 39
+members: 38
 ---
 
 # Community 188
 
-**Members:** 39 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.__call__()_10]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[.__init__()_185]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[Records requests; serves op-proxy secrets then a scripted Jira response.]] - rationale - gateway/tests/test_jira_dev_ticket.py
-- [[_MockTransport]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[_load_module()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_basic_auth_header_is_base64_email_colon_token()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_basic_auth_header_rejects_empty()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_comment_payload_is_valid_adf_doc()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_comment_payload_never_empty()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_comment_url_rejects_empty_issue_key()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_comment_url_targets_arbitrary_issue()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_create_issue_payload_full()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_create_issue_payload_minimal()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_create_issue_payload_rejects_missing_project()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_create_issue_payload_rejects_missing_summary()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_find_transition_id_matches_destination_status_name()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_find_transition_id_matches_transition_name()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_find_transition_id_returns_none_when_no_match()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_issue_url_rejects_empty_cloud_id()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_issue_url_targets_cloud_id_gateway()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_jira_dev_ticket.py]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_op_proxy_request_has_bearer_and_system_header()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_op_refs_target_the_atlassian_item()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_resolve_cloud_id_parses_response()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_resolve_cloud_id_raises_on_non_200()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_resolve_cloud_id_raises_when_field_missing()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_aborts_without_gateway_token()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_comment_posts_to_correct_issue()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_create_posts_issue_with_basic_auth()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_create_with_labels_and_parent()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_returns_1_on_jira_rejection()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_returns_1_when_op_proxy_denies()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_transition_applies_matching_transition()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_run_transition_fails_when_no_matching_transition()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_tenant_info_url_accepts_full_https_domain()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_tenant_info_url_rejects_empty_domain()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_tenant_info_url_targets_edge_endpoint()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_transitions_url_rejects_empty_issue_key()]] - code - gateway/tests/test_jira_dev_ticket.py
-- [[test_transitions_url_targets_arbitrary_issue()]] - code - gateway/tests/test_jira_dev_ticket.py
+- [[.__init__()_106]] - code - gateway/security/module_stats.py
+- [[.record()_2]] - code - gateway/security/module_stats.py
+- [[.reset()]] - code - gateway/security/module_stats.py
+- [[.setup_method()_22]] - code - gateway/tests/test_module_stats.py
+- [[.setup_method()_23]] - code - gateway/tests/test_module_stats.py
+- [[.snapshot()]] - code - gateway/security/module_stats.py
+- [[.test_allowed_egress_counts_as_allowed()]] - code - gateway/tests/test_module_stats.py
+- [[.test_denied_egress_counts_as_blocked()]] - code - gateway/tests/test_module_stats.py
+- [[.test_record_decision_helper()]] - code - gateway/tests/test_module_stats.py
+- [[.test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
+- [[.test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
+- [[Decision]] - code - gateway/security/module_stats.py
+- [[Enum_24]] - code
+- [[Ergonomic recorder for enforcement points — never raises. ``sanitized=True``…]] - rationale - gateway/security/module_stats.py
+- [[Live per-module enforcement counters (SCRUM-80). Feeds the SOC dashboard's per-…]] - rationale - gateway/security/module_stats.py
+- [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
+- [[Record one enforcement decision for ``module``. Never raises an…]] - rationale - gateway/security/module_stats.py
+- [[Return a per-module stats snapshot with totals and block rate.]] - rationale - gateway/security/module_stats.py
+- [[SCRUM-80 F1 regression — a DENIED egress attempt must count as blocked. The…]] - rationale - gateway/tests/test_module_stats.py
+- [[SCRUM-80 — the record helper + wrapped enforcement points feed real data.]] - rationale - gateway/tests/test_module_stats.py
+- [[TestEgressWiringEndToEnd]] - code - gateway/tests/test_module_stats.py
+- [[TestEnforcementWiring]] - code - gateway/tests/test_module_stats.py
+- [[Tests for ModuleStatsCollector (SCRUM-80) — live per-module enforcement counts.]] - rationale - gateway/tests/test_module_stats.py
+- [[Thread-safe per-module allowblocksanitize counters.]] - rationale - gateway/security/module_stats.py
+- [[get_collector()]] - code - gateway/security/module_stats.py
+- [[module_stats.py]] - code - gateway/security/module_stats.py
+- [[record_decision()]] - code - gateway/security/module_stats.py
+- [[str_12]] - code
+- [[test_block_rate_computed()]] - code - gateway/tests/test_module_stats.py
+- [[test_empty_module_zero_rate_not_division_error()]] - code - gateway/tests/test_module_stats.py
+- [[test_module_stats.py]] - code - gateway/tests/test_module_stats.py
+- [[test_record_and_snapshot()]] - code - gateway/tests/test_module_stats.py
+- [[test_record_ignores_invalid_decision_safely()]] - code - gateway/tests/test_module_stats.py
+- [[test_reset()]] - code - gateway/tests/test_module_stats.py
+- [[test_sanitize_decision()]] - code - gateway/tests/test_module_stats.py
+- [[test_thread_safe_under_concurrency()]] - code - gateway/tests/test_module_stats.py
+- [[test_unknown_module_created_on_demand()]] - code - gateway/tests/test_module_stats.py
+- [[worker()_1]] - code - gateway/tests/test_module_stats.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,7 +55,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 794]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[test_jira_dev_ticket.py]] - degree 36, connects to 1 community
+- [[record_decision()]] - degree 16, connects to 7 communities
+- [[test_module_stats.py]] - degree 19, connects to 3 communities
+- [[TestEgressWiringEndToEnd]] - degree 7, connects to 2 communities
+- [[get_collector()]] - degree 11, connects to 1 community
+- [[TestEnforcementWiring]] - degree 7, connects to 1 community

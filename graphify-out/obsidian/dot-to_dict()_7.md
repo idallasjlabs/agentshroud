@@ -1,19 +1,19 @@
 ---
-source_file: "scripts/auto_remediate_cves.py"
+source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "plan_remediation"
-location: "L153"
+community: "KillSwitchConfig"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/KillSwitchConfig
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_57]] - `references` [EXTRACTED]
-- [[RemediationPlan]] - `method` [EXTRACTED]
-- [[Serialise for the unattended run's audit trail.]] - `rationale_for` [EXTRACTED]
+- [[Any_27]] - `references` [EXTRACTED]
+- [[Convert configuration to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
+- [[KillSwitchConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

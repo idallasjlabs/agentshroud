@@ -1,19 +1,19 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "AgentShroud™ README"
+community: "README.md"
 location: "L385"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_README
+  - community/READMEmd
 ---
 
 # Why AgentShroud
 
 ## Connections
 - [[AgentShroud vs Unprotected Agent]] - `contains` [EXTRACTED]
-- [[AgentShroud™ README]] - `contains` [EXTRACTED]
 - [[Core Objectives]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_README
+#graphify/document #graphify/EXTRACTED #community/READMEmd

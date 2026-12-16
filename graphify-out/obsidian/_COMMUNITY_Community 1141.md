@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1141
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Claude Code — Primary development agent]] - concept - docs/TEAM.md
-- [[Codex Prime Directive Not Primary Developer]] - rationale - AGENTS.md
-- [[Gemini CLI + Codex — Embedded QATest Engineers]] - concept - docs/TEAM.md
-- [[Git Worktrees — parallel branch development]] - concept - docs/TEAM.md
-- [[Product Owner — Isaiah Jefferson]] - concept - docs/TEAM.md
-- [[Scrum Master  Agile Coach — AgentShroud Bot (OpenClaw)]] - concept - docs/TEAM.md
+- [[.cursoragentsdaedalus]] - document - .cursor/agents/daedalus.md
+- [[Daedalus — Concept Illustrator_4]] - document - .cursor/agents/daedalus.md
+- [[Input Requirements_18]] - document - .cursor/agents/daedalus.md
+- [[Output Format_32]] - document - .cursor/agents/daedalus.md
+- [[Persona_12]] - document - .cursor/agents/daedalus.md
+- [[Quality Checklist_18]] - document - .cursor/agents/daedalus.md
+- [[Role_59]] - document - .cursor/agents/daedalus.md
+- [[System Prompt_12]] - document - .cursor/agents/daedalus.md
+- [[architecture.puml (PlantUML)_2]] - document - .cursor/agents/daedalus.md
+- [[diagramsREADME_2]] - document - .cursor/agents/daedalus.md
+- [[flow.mmd (Mermaid)_2]] - document - .cursor/agents/daedalus.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +26,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1141
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 977]]
-- 1 edge to [[_COMMUNITY_Community 1140]]
-
-## Top bridge nodes
-- [[Claude Code — Primary development agent]] - degree 5, connects to 1 community
-- [[Codex Prime Directive Not Primary Developer]] - degree 2, connects to 1 community

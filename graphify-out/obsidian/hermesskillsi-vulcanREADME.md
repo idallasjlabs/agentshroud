@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-vulcan/README.md
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_9]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_10]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

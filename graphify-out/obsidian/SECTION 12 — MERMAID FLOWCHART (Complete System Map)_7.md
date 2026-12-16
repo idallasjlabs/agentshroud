@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sad/SKILL.md"
+source_file: ".opencode/agents/sad.md"
 type: "document"
-community: "Community 652"
-location: "L150"
+community: "Community 896"
+location: "L151"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_652
+  - community/Community_896
 ---
 
 # SECTION 12 — MERMAID FLOWCHART (Complete System Map)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit & Documentation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_652
+#graphify/document #graphify/EXTRACTED #community/Community_896

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1806
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Test Cron Jobs Prompts Module]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[Owned testing types_4]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[Skill Security scanning (Pre-commit)]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[Steps_4]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[i-security-scannerSKILL]] - document - .agents/skills/i-security-scanner/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

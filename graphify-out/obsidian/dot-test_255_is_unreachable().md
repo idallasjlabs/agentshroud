@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestClassify_1]] - `method` [EXTRACTED]
-- [[classify()_2]] - `calls` [EXTRACTED]
+- [[classify()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/classify

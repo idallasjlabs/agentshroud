@@ -1,30 +1,35 @@
 ---
 type: community
-members: 17
+members: 22
 ---
 
 # Community 552
 
-**Members:** 17 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_10]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[CPA Curriculum Frontmatter Addition_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Coverage Types_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Episode Closing_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Exam Weight Integration_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Gleim Unit Mapping_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Input Requirements_72]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Mandatory Acronym Expansion_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Output Format_99]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Persona_57]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Quality Checklist_65]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Role_259]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[SKILL_143]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[System Prompt_57]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[User Prompt Template_29]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[User Prompt Template — OKE Channel_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[.ompagentsi-ti]] - document - .omp/agents/i-ti.md
+- [[ASCII Art (fallback — no renderer available)_6]] - document - .omp/agents/i-ti.md
+- [[Anti-Patterns to Flag_57]] - document - .omp/agents/i-ti.md
+- [[Architecture (C4  block) — System boundaries and components_6]] - document - .omp/agents/i-ti.md
+- [[Brand Theme Block (Mermaid)_6]] - document - .omp/agents/i-ti.md
+- [[Core Discipline Understand → Diagram → Validate → Export_6]] - document - .omp/agents/i-ti.md
+- [[Data Flow — How data moves and transforms_6]] - document - .omp/agents/i-ti.md
+- [[Dependencies_43]] - document - .omp/agents/i-ti.md
+- [[Diagram Types and Data Lakehouse Examples_6]] - document - .omp/agents/i-ti.md
+- [[ER Diagram — Table relationships and control schema_6]] - document - .omp/agents/i-ti.md
+- [[File and Directory Conventions_6]] - document - .omp/agents/i-ti.md
+- [[Gantt — Daily pipeline schedule_6]] - document - .omp/agents/i-ti.md
+- [[Online renderer_6]] - document - .omp/agents/i-ti.md
+- [[Render locally with mmdc_6]] - document - .omp/agents/i-ti.md
+- [[Rendering and Export_6]] - document - .omp/agents/i-ti.md
+- [[Role_233]] - document - .omp/agents/i-ti.md
+- [[Rules_59]] - document - .omp/agents/i-ti.md
+- [[Sequence — Order of operations between systems_6]] - document - .omp/agents/i-ti.md
+- [[Skill Technical Illustrator (TI)_6]] - document - .omp/agents/i-ti.md
+- [[State Diagram — Job or process lifecycle_6]] - document - .omp/agents/i-ti.md
+- [[Validate syntax without exporting_6]] - document - .omp/agents/i-ti.md
+- [[Validation Checklist_22]] - document - .omp/agents/i-ti.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +37,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_552
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Atlas — Curriculum Architect_10]] - degree 11, connects to 1 community

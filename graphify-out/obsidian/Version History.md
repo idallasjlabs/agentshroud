@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/README.md"
+source_file: ".llm_settings/docs/AWS_AGENT_README.md"
 type: "document"
-community: "AgentShroud Documentation"
-location: "L279"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L332"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Documentation
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Version History
 
 ## Connections
-- [[AgentShroud Documentation_1]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

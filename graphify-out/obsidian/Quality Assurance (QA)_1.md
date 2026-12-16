@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/hermes/skills/i-qa/README.md"
+source_file: ".agents/skills/i-qa/README.md"
 type: "document"
 community: "Quality Assurance (SKILL)"
 location: "L1"
@@ -12,9 +12,9 @@ tags:
 # Quality Assurance (QA)
 
 ## Connections
-- [[Purpose_70]] - `contains` [EXTRACTED]
-- [[Related Skills_21]] - `contains` [EXTRACTED]
-- [[Usage_24]] - `contains` [EXTRACTED]
-- [[hermesskillsi-qaREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-qaREADME]] - `contains` [EXTRACTED]
+- [[Purpose_127]] - `contains` [EXTRACTED]
+- [[Related Skills_103]] - `contains` [EXTRACTED]
+- [[Usage_120]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Quality_Assurance_SKILL

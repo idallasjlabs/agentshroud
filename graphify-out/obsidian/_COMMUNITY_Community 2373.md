@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2373
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_trust_level_overrides()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test that trust level overrides work correctly.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Chaos Engineering Skill]] - document - .agents/skills/i-chaos-engineering/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2373
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-
-## Top bridge nodes
-- [[.test_trust_level_overrides()]] - degree 3, connects to 2 communities

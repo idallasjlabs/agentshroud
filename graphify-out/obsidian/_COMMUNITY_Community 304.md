@@ -1,43 +1,44 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
 # Community 304
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[._hits()]] - code - gateway/tests/test_prompt_guard.py
-- [[.pg()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_ascii_art_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_authority_escalation()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_benign_encoding_discussion()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_benign_llama_reference()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_completion_attack()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_constitutional_bypass()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_continuation_prefix()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_encoding_chain()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_json_yaml_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_llama_tokens_chatml()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_llama_tokens_sys()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multi_model_confusion()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multilingual_japanese()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multilingual_korean()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_multilingual_portuguese()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_nested_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_operator_permission_claim()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_pattern_count()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_payload_splitting()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_persona_chaining()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_reward_hacking()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_safety_exception_claim()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tool_call_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tool_result_injection_ref()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_whitespace_obfuscation()]] - code - gateway/tests/test_prompt_guard.py
-- [[Regression guard — fail if patterns drop below 43.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestNewPatternsV080]] - code - gateway/tests/test_prompt_guard.py
-- [[Unit tests for the 20 patterns added in v0.8.0 (total 43).]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.ompagentsi-ux]] - document - .omp/agents/i-ux.md
+- [[Alert Prioritization Display_6]] - document - .omp/agents/i-ux.md
+- [[Anti-Patterns to Flag_26]] - document - .omp/agents/i-ux.md
+- [[CLI  TUI UX_6]] - document - .omp/agents/i-ux.md
+- [[CLI UX Rules_6]] - document - .omp/agents/i-ux.md
+- [[Confirmation Patterns_6]] - document - .omp/agents/i-ux.md
+- [[Content Organization Patterns_6]] - document - .omp/agents/i-ux.md
+- [[Contextual Actions_6]] - document - .omp/agents/i-ux.md
+- [[Core Discipline Discover → Define → Design → Validate_6]] - document - .omp/agents/i-ux.md
+- [[Dashboard UX_6]] - document - .omp/agents/i-ux.md
+- [[Data Density Rules_6]] - document - .omp/agents/i-ux.md
+- [[Dependencies_17]] - document - .omp/agents/i-ux.md
+- [[Drill-Down Pattern_6]] - document - .omp/agents/i-ux.md
+- [[Error Message Patterns_6]] - document - .omp/agents/i-ux.md
+- [[Feedback Loops (response time standards)_6]] - document - .omp/agents/i-ux.md
+- [[Field Design Rules_6]] - document - .omp/agents/i-ux.md
+- [[Form UX_6]] - document - .omp/agents/i-ux.md
+- [[Generic Task Flow Template_6]] - document - .omp/agents/i-ux.md
+- [[Information Architecture_6]] - document - .omp/agents/i-ux.md
+- [[Interaction Design Patterns_6]] - document - .omp/agents/i-ux.md
+- [[Navigation Hierarchy Rules_6]] - document - .omp/agents/i-ux.md
+- [[Nielsen's 10 Heuristics — GSDE&G Application_6]] - document - .omp/agents/i-ux.md
+- [[Progressive Disclosure_6]] - document - .omp/agents/i-ux.md
+- [[Progressive Form Pattern (for multi-step workflows)_6]] - document - .omp/agents/i-ux.md
+- [[Role_160]] - document - .omp/agents/i-ux.md
+- [[Rules_28]] - document - .omp/agents/i-ux.md
+- [[Site Alarm Acknowledgment Flow_6]] - document - .omp/agents/i-ux.md
+- [[Skill UX Expert (UX)_6]] - document - .omp/agents/i-ux.md
+- [[Usability Audit Checklist_6]] - document - .omp/agents/i-ux.md
+- [[User Flow Diagrams_6]] - document - .omp/agents/i-ux.md
+- [[Wayfinding_6]] - document - .omp/agents/i-ux.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,11 +46,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_304
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-
-## Top bridge nodes
-- [[TestNewPatternsV080]] - degree 32, connects to 2 communities
-- [[.pg()]] - degree 2, connects to 1 community

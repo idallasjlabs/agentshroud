@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/trello/SKILL.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Usage"
-location: "L84"
+community: "MCP / OAuth Environment Configuration Guide"
+location: "L353"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Usage
+  - community/MCP_/_OAuth_Environment_Configuration_Guide
 ---
 
 # Examples
 
 ## Connections
-- [[Trello Skill]] - `contains` [EXTRACTED]
+- [[7. Relationship to MCP Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Usage
+#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

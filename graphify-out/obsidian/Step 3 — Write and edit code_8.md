@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-hdev.md"
+source_file: ".cursor/agents/i-hdev.md"
 type: "document"
-community: "Community 871"
-location: "L175"
+community: "Community 477"
+location: "L176"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_871
+  - community/Community_477
 ---
 
 # Step 3 — Write and edit code
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_871
+#graphify/document #graphify/EXTRACTED #community/Community_477

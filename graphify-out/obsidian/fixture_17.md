@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "CredentialInfo"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/CredentialInfo
 ---
 
 # fixture
 
 ## Connections
-- [[teams()_1]] - `references` [EXTRACTED]
+- [[dot-manager()]] - `references` [EXTRACTED]
+- [[dot-sample_credential()]] - `references` [EXTRACTED]
+- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/CredentialInfo

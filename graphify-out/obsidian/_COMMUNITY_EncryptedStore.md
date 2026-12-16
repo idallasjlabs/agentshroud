@@ -1,14 +1,14 @@
 ---
 type: community
-members: 56
+members: 58
 ---
 
 # EncryptedStore
 
-**Members:** 56 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[dot-__init__()_12]] - code - gateway/security/encrypted_store.py
+- [[dot-__init__()_7]] - code - gateway/security/encrypted_store.py
 - [[dot-_derive_key()]] - code - gateway/security/encrypted_store.py
 - [[dot-_resolve_secret()]] - code - gateway/security/encrypted_store.py
 - [[dot-decrypt()]] - code - gateway/security/encrypted_store.py
@@ -19,7 +19,7 @@ members: 56
 - [[dot-encrypt_b64()]] - code - gateway/security/encrypted_store.py
 - [[dot-get_blob_key_id()]] - code - gateway/security/encrypted_store.py
 - [[dot-rotate()]] - code - gateway/security/encrypted_store.py
-- [[dot-setup_method()_5]] - code - gateway/tests/test_security_hardening.py
+- [[dot-setup_method()_2]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
@@ -61,9 +61,11 @@ members: 56
 - [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
 - [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
 - [[TestSecureZero]] - code - gateway/tests/test_security_hardening.py
+- [[Tests for Phase 7 Security Hardening modules. Tests encrypted_store,…]] - rationale - gateway/tests/test_security_hardening.py
 - [[Tests for key material zeroing (C2 fix).]] - rationale - gateway/tests/test_security_hardening.py
 - [[_secure_zero()]] - code - gateway/security/encrypted_store.py
 - [[encrypted_store.py]] - code - gateway/security/encrypted_store.py
+- [[test_security_hardening.py]] - code - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,19 +75,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_AgentRegistry]]
-- 3 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 2 edges to [[_COMMUNITY_KeyVault]]
-- 2 edges to [[_COMMUNITY_EnvironmentGuard]]
-- 2 edges to [[_COMMUNITY_TestHTTPSecurity]]
-- 1 edge to [[_COMMUNITY_TestFileSandbox]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 7 edges to [[_COMMUNITY_lifespan.py]]
+- 5 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
+- 4 edges to [[_COMMUNITY_EgressFilter]]
+- 4 edges to [[_COMMUNITY_AgentRegistry]]
+- 3 edges to [[_COMMUNITY_TestCryptography]]
+- 3 edges to [[_COMMUNITY_test_security_integration.py]]
+- 2 edges to [[_COMMUNITY_LogSanitizer]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 2 edges to [[_COMMUNITY_ContainerConfig]]
+- 2 edges to [[_COMMUNITY_TestPromptGuard_1]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_TestPromptGuardEvasion]]
+- 1 edge to [[_COMMUNITY_EgressAction]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
 
 ## Top bridge nodes
-- [[EncryptedStore]] - degree 37, connects to 9 communities
-- [[encrypted_store.py]] - degree 5, connects to 2 communities
-- [[TestEncryptedStore]] - degree 19, connects to 1 community
-- [[_secure_zero()]] - degree 9, connects to 1 community
-- [[TestSecureZero]] - degree 7, connects to 1 community
+- [[test_security_hardening.py]] - degree 36, connects to 11 communities
+- [[EncryptedStore]] - degree 37, connects to 6 communities
+- [[encrypted_store.py]] - degree 5, connects to 1 community
+- [[dot-test_encrypted_store_constant_time()]] - degree 3, connects to 1 community

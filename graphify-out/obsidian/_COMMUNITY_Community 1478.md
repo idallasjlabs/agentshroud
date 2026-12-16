@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1478
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SKILL_198]] - document - docker/config/openclaw/skills/i-value-stream-mapping/SKILL.md
-- [[Skill value-stream-mapping_7]] - document - docker/config/openclaw/skills/i-value-stream-mapping/SKILL.md
+- [[CI Workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Coverage Threshold]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Expected Pipeline (Inferred)]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Key Test Command]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Purpose_82]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Related Notes_53]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[ci-workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
 
 ## Live Query (requires Dataview plugin)
 

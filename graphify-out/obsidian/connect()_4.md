@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/soc/services.py"
 type: "code"
-community: "_patch_open"
-location: "L186"
+community: "test_soc_realtime_coverage.py"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/test_soc_realtime_coveragepy
 ---
 
 # connect()
 
 ## Connections
-- [[dot-test_running_via_proc_scan()]] - `contains` [EXTRACTED]
+- [[_inspect_via_socket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

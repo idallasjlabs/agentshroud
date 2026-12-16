@@ -1,45 +1,49 @@
 ---
 type: community
-members: 32
+members: 36
 ---
 
 # Community 211
 
-**Members:** 32 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[2. Atlassian MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[3. AWS API MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[AWS Credentials]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[AWS Token expired (SSO)]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[AWS Unable to locate credentials]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth flow failed]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Authentication Reset Procedures]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[GitHub PAT]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[GitHub Bad credentials]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[GitHub Docker image not found]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[If Using SSO]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Manual Re-authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Option A Default AWS Profile]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Option B Named Profile]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Related Skills]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Role_16]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Security Best Practices]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 1 Generate New Personal Access Token]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 2 Update .env File]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 3 Verify Authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 4 Restart Claude Code]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Troubleshooting_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Usage_2]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Verification Checklist]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[When Authentication Expires]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[When to Invoke]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[i-mcpm-auth-reset]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[..' escaping the allowed root is rejected — never reaches proxy.write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_absolute_path_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_content_at_exact_cap_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_dotdot_traversal_from_absolute_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_dotdot_traversal_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_null_byte_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_prefix_collision_sibling_dir_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_relative_path_resolved_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_root_itself_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_unknown_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_whitespace_only_path_rejected_at_proxy_layer()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_absolute_path_prefix_collision_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_denial_is_audited()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_disallowed_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_empty_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_no_auth()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_path_traversal_dotdot_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_ssh_disabled_returns_503()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[A directory that shares the root as a raw string prefix but is not actually…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[A host not present in the SSH allowlist is rejected with 404.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[A sibling directory that merely shares the root as a string prefix (no ''…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Absolute path outside the approved root is rejected.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Decoded content exceeding the ~500KB cap is rejected with 413, and…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Denied write attempts are logged to the ledger for audit (no raw content stored…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Direct unit coverage of validate_write_file()'s own empty-path guard (the…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Malformed base64 is rejected at the Pydantic model layer (422), never silently…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestSSHProxyValidateWriteFile]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestSSHWriteFileEndpoint]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Unit tests for SSHProxy.validate_write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +51,17 @@ members: 32
 TABLE source_file, type FROM #community/Community_211
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 14 edges to [[_COMMUNITY_Community 131]]
+- 7 edges to [[_COMMUNITY_Community 1023]]
+- 6 edges to [[_COMMUNITY_Community 348]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 1506]]
+
+## Top bridge nodes
+- [[_b64()]] - degree 33, connects to 4 communities
+- [[TestSSHProxyValidateWriteFile]] - degree 16, connects to 2 communities
+- [[TestSSHWriteFileEndpoint]] - degree 14, connects to 2 communities
+- [[.test_prefix_collision_sibling_dir_rejected()]] - degree 4, connects to 1 community
+- [[.test_whitespace_only_path_rejected_at_proxy_layer()]] - degree 4, connects to 1 community

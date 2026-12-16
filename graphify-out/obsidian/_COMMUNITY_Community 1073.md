@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1073
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_empty()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_keeps_last_n_lines()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_only_newlines()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_shorter_than_n()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_strips_trailing_newline()_1]] - code - gateway/tests/test_multi_host_test.py
-- [[Return the last ``lines`` non-trailing-empty lines of ``text``.]] - rationale - gateway/tools/multi_host_test.py
-- [[TestTail]] - code - gateway/tests/test_multi_host_test.py
-- [[tail()_1]] - code - gateway/tools/multi_host_test.py
+- [[.constructor()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[.createConnection()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[ConnectProxyAgent]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[NO_PROXY_HOSTS]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[PatchedWebSocket]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[http_1]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[https_1]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[net]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[proxyCreateConnection()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[setup-https-proxy.js]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[shouldBypass()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[tls]] - code - docker/config/openclaw/setup-https-proxy.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +27,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1073
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 973]]
-- 2 edges to [[_COMMUNITY_Community 514]]
-- 1 edge to [[_COMMUNITY_Community 1072]]
-- 1 edge to [[_COMMUNITY_Community 942]]
-- 1 edge to [[_COMMUNITY_Community 886]]
-
-## Top bridge nodes
-- [[TestTail]] - degree 9, connects to 3 communities
-- [[tail()_1]] - degree 9, connects to 3 communities

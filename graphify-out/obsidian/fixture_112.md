@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "test_mfa_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/test_mfa_guardpy
 ---
 
 # fixture
 
 ## Connections
-- [[fake_httpx_client()]] - `references` [EXTRACTED]
-- [[gateway_password()]] - `references` [EXTRACTED]
+- [[enhanced_mfa_queue()]] - `references` [EXTRACTED]
+- [[now()_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

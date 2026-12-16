@@ -17,7 +17,7 @@ members: 12
 - [[TestResourceGuardLifecycle]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[TestResourceGuardWiring]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[The lifespan must stop the background monitor task on shutdown.]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[asyncio_12]] - code
+- [[asyncio_7]] - code
 - [[setup_resource_guard()]] - code - gateway/security/resource_guard.py
 - [[test_resource_guard_wiring.py]] - code - gateway/tests/test_resource_guard_wiring.py
 
@@ -29,13 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_ResourceGuard]]
+- 9 edges to [[_COMMUNITY_ResourceGuard]]
 - 1 edge to [[_COMMUNITY_TestResourceGuardAlertBridge]]
 - 1 edge to [[_COMMUNITY_lifespan]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_resource_guard_limits.py]]
 
 ## Top bridge nodes
-- [[setup_resource_guard()]] - degree 9, connects to 3 communities
+- [[setup_resource_guard()]] - degree 9, connects to 4 communities
 - [[test_resource_guard_wiring.py]] - degree 7, connects to 2 communities
 - [[TestResourceGuardWiring]] - degree 6, connects to 1 community
 - [[TestResourceGuardLifecycle]] - degree 5, connects to 1 community

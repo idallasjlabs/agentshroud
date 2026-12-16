@@ -12,6 +12,6 @@ tags:
 # Convert configuration to dictionary for serialization.
 
 ## Connections
-- [[dot-to_dict()_15]] - `rationale_for` [EXTRACTED]
+- [[dot-to_dict()_7]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/KillSwitchConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "rationale"
-community: "service.py"
+community: "InstructionEnvelope"
 location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/InstructionEnvelope
 ---
 
 # A signed instruction or tool result.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[InstructionEnvelope]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/servicepy
+#graphify/rationale #graphify/EXTRACTED #community/InstructionEnvelope

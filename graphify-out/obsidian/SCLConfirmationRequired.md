@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "soc/models.py"
+community: "test_soc_realtime_coverage.py"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # SCLConfirmationRequired
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_confirmation_required()]] - `calls` [EXTRACTED]
 - [[dot-test_destructive_requires_confirmation()]] - `calls` [EXTRACTED]
-- [[BaseModel_11]] - `inherits` [EXTRACTED]
+- [[BaseModel_9]] - `inherits` [EXTRACTED]
 - [[TestConfirmationModel]] - `uses` [INFERRED]
 - [[TestSCLError]] - `uses` [INFERRED]
 - [[_confirmation_required()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[test_soc_egress.py]] - `imports` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

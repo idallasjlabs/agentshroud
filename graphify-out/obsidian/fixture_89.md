@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "_is_op_reference_allowed"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/_is_op_reference_allowed
 ---
 
 # fixture
 
 ## Connections
-- [[enhanced_mfa_queue()]] - `references` [EXTRACTED]
-- [[now()_7]] - `references` [EXTRACTED]
+- [[client()_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "_patch_open"
-location: "L251"
+community: "TestWazuhSummary"
+location: "L405"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/TestWazuhSummary
 ---
 
 # .test_not_installed()
 
 ## Connections
-- [[TestCheckWazuhAgent]] - `method` [EXTRACTED]
-- [[_patch_exists()]] - `calls` [EXTRACTED]
+- [[TestWazuhSummary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/TestWazuhSummary

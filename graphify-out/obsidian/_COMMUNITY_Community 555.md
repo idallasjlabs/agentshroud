@@ -1,30 +1,35 @@
 ---
 type: community
-members: 17
+members: 22
 ---
 
 # Community 555
 
-**Members:** 17 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Base-Image Change Flagged For Decision, Not Attempted]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Currently Unmitigable Residual Class]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Dev-Side Copy of the 2026-09-06 Report]] - document - reports/upgrade-2026-09-06-dev.md
-- [[DevProd Mapping Keyed Off $USER via scriptsasb]] - rationale - reports/upgrade-2026-09-06.md
-- [[Governed Voice Path (device to gateway to Hermes)]] - concept - firmware/voice-terminal/SETUP.md
-- [[Hermes Vendored-Base Residual (upstream-owned)]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[One-Cause-Per-Failure Bring-Up Order]] - rationale - firmware/voice-terminal/SETUP.md
-- [[OpenClaw BLOCKED — nodesqlite NUL Truncation]] - rationale - reports/upgrade-2026-09-14.md
-- [[Post-Rebuild CVE Rescan Delta (40 to 22 CRITICAL)]] - concept - reports/upgrade-2026-09-14.md
-- [[Reachability Context (cap_drop ALL, isolated network)]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Spoken High-Risk Command Approval Pause]] - rationale - firmware/voice-terminal/SETUP.md
-- [[Sunday Upgrade 2026-09-06 (dev-only scoped run)]] - document - reports/upgrade-2026-09-06.md
-- [[Tailscale Funnel Exposure (supersedes on-device client)]] - rationale - firmware/voice-terminal/SETUP.md
-- [[Two-Terminal-State Finding Taxonomy]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Voice Gateway Service (STTTTS on marvin)]] - concept - firmware/voice-terminal/SETUP.md
-- [[Voice-Gateway Bookworm Rebase Measured And Reverted]] - rationale - reports/upgrade-2026-09-06.md
-- [[Zeroed .trivyignore (no suppressions)]] - rationale - docs/security/cve-mitigation-matrix.md
+- [[API Key Setup]] - document - docs/setup/HERMES_SETUP.md
+- [[Authentication Flow]] - document - docs/setup/HERMES_SETUP.md
+- [[Chatbox]] - document - docs/setup/HERMES_SETUP.md
+- [[Frontend Client Setup]] - document - docs/setup/HERMES_SETUP.md
+- [[HCI (Hermes Control Interface)]] - document - docs/setup/HERMES_SETUP.md
+- [[HCI Network Access]] - document - docs/setup/HERMES_SETUP.md
+- [[HCI Tailscale Serve Configuration]] - document - docs/setup/HERMES_SETUP.md
+- [[Hermes Agent — Connection Setup]] - document - docs/setup/HERMES_SETUP.md
+- [[Hermes OpenAI-Compatible API]] - document - docs/setup/HERMES_SETUP.md
+- [[Inbound Path]] - document - docs/setup/HERMES_SETUP.md
+- [[LibreChat]] - document - docs/setup/HERMES_SETUP.md
+- [[Mitigations in Place]] - document - docs/setup/HERMES_SETUP.md
+- [[Network Access]] - document - docs/setup/HERMES_SETUP.md
+- [[Open WebUI]] - document - docs/setup/HERMES_SETUP.md
+- [[Outbound Path]] - document - docs/setup/HERMES_SETUP.md
+- [[Overview_16]] - document - docs/setup/HERMES_SETUP.md
+- [[Prerequisites_10]] - document - docs/setup/HERMES_SETUP.md
+- [[Security Model_1]] - document - docs/setup/HERMES_SETUP.md
+- [[Starting the HCI Container]] - document - docs/setup/HERMES_SETUP.md
+- [[Table of Contents_1]] - document - docs/setup/HERMES_SETUP.md
+- [[Tailscale Serve Configuration]] - document - docs/setup/HERMES_SETUP.md
+- [[Troubleshooting_34]] - document - docs/setup/HERMES_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 215]]
-- 1 edge to [[_COMMUNITY_Community 445]]
-- 1 edge to [[_COMMUNITY_Community 901]]
-- 1 edge to [[_COMMUNITY_Community 700]]
+- 1 edge to [[_COMMUNITY_Community 482]]
 
 ## Top bridge nodes
-- [[Currently Unmitigable Residual Class]] - degree 6, connects to 1 community
-- [[Governed Voice Path (device to gateway to Hermes)]] - degree 4, connects to 1 community
-- [[OpenClaw BLOCKED — nodesqlite NUL Truncation]] - degree 3, connects to 1 community
-- [[Post-Rebuild CVE Rescan Delta (40 to 22 CRITICAL)]] - degree 2, connects to 1 community
+- [[Hermes Agent — Connection Setup]] - degree 8, connects to 1 community

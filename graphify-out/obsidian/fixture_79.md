@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "PathIsolationManager"
+community: "TestContributingMdAccuracy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/TestContributingMdAccuracy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()]] - `references` [EXTRACTED]
-- [[dot-manager()]] - `references` [EXTRACTED]
-- [[dot-temp_dir()]] - `references` [EXTRACTED]
+- [[dot-contributing()]] - `references` [EXTRACTED]
+- [[dot-readme()]] - `references` [EXTRACTED]
+- [[dot-security_md()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/TestContributingMdAccuracy

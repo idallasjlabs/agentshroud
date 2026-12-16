@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-odev.md"
+source_file: ".github/agents/i-odev.agent.md"
 type: "document"
-community: "Community 880"
-location: "L293"
+community: "Community 495"
+location: "L297"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_880
+  - community/Community_495
 ---
 
 # Step 9 — Push and open the PR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_880
+#graphify/document #graphify/EXTRACTED #community/Community_495

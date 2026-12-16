@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
 type: "document"
-community: "router.py"
-location: "L23"
+community: "agent_isolation.py"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/routerpy
+  - community/agent_isolationpy
 ---
 
 # Key Classes / Functions
 
 ## Connections
-- [[router.py]] - `contains` [EXTRACTED]
+- [[agent_isolation.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/routerpy
+#graphify/document #graphify/EXTRACTED #community/agent_isolationpy

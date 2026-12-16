@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-atlas/SKILL.md"
+source_file: ".cursor/agents/atlas.md"
 type: "document"
-community: "Community 552"
-location: "L112"
+community: "Community 737"
+location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_552
+  - community/Community_737
 ---
 
 # OKE Channel — CPA Exam Context
@@ -20,4 +20,4 @@ tags:
 - [[Gleim Unit Mapping_7]] - `contains` [EXTRACTED]
 - [[Mandatory Acronym Expansion_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_552
+#graphify/document #graphify/EXTRACTED #community/Community_737

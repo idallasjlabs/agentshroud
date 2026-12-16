@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-observability.md
 
 ## Connections
-- [[Skill observability_1]] - `contains` [EXTRACTED]
+- [[Skill observability]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-observabilitymd

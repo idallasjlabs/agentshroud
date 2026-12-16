@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/cli/client.py"
+source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "SCLClient"
-location: "L83"
+community: "web_proxy.py"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/web_proxypy
 ---
 
 # .get_events()
 
 ## Connections
-- [[dot-get()]] - `calls` [EXTRACTED]
-- [[SCLClient]] - `method` [EXTRACTED]
+- [[EgressChannel]] - `references` [EXTRACTED]
+- [[EgressEvent]] - `references` [EXTRACTED]
+- [[EgressMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

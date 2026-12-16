@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "ApprovalRequest"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/ApprovalRequest
 ---
 
 # store()
 
 ## Connections
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[Path_37]] - `references` [EXTRACTED]
-- [[fixture_86]] - `references` [EXTRACTED]
+- [[Path_65]] - `references` [EXTRACTED]
+- [[fixture_123]] - `references` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

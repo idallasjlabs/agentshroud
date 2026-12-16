@@ -17,9 +17,9 @@ tags:
 - [[Resource]] - `uses` [INFERRED]
 - [[Revoke a privilege delegation. Omit privilege to revoke all for the user.]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[delete]] - `references` [EXTRACTED]
+- [[delete_1]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

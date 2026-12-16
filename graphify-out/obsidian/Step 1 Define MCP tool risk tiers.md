@@ -12,6 +12,6 @@ tags:
 # Step 1: Define MCP tool risk tiers
 
 ## Connections
-- [[Remediation_2]] - `contains` [EXTRACTED]
+- [[Remediation_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

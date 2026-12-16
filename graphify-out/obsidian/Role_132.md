@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-oracle.agent.md"
+source_file: ".agents/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 1982"
-location: "L13"
+community: "Community 369"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1982
+  - community/Community_369
 ---
 
 # Role
 
 ## Connections
-- [[Oracle — Feedback Analyst_4]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1982
+#graphify/document #graphify/EXTRACTED #community/Community_369

@@ -15,7 +15,7 @@ tags:
 - [[AuthRequired_1]] - `references` [EXTRACTED]
 - [[Detailed health check endpoint — authentication required. Returns full system…]] - `rationale_for` [EXTRACTED]
 - [[StatusResponse]] - `uses` [INFERRED]
-- [[get_2]] - `references` [EXTRACTED]
+- [[get_1]] - `references` [EXTRACTED]
 - [[health.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fastapimd

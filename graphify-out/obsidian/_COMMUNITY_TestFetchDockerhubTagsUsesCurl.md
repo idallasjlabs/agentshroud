@@ -14,7 +14,7 @@ members: 7
 - [[dot-test_ipv4_retry_attempts_pass_dash_4_to_curl()]] - code - gateway/tests/test_discover_upstream_versions.py
 - [[2026-10-23 on marvin every Python HTTPS read to hub.docker.com hung (Homebrew…]] - rationale - gateway/tests/test_discover_upstream_versions.py
 - [[TestFetchDockerhubTagsUsesCurl]] - code - gateway/tests/test_discover_upstream_versions.py
-- [[run()_1]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[run()]] - code - gateway/tests/test_discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
+- 1 edge to [[_COMMUNITY_test_discover_upstream_versions.py]]
 
 ## Top bridge nodes
 - [[TestFetchDockerhubTagsUsesCurl]] - degree 6, connects to 1 community

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "PassthroughPipeline"
-location: "L439"
+community: "RateLimiter"
+location: "L3876"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/RateLimiter
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_owner_start_uses_local_notice_and_does_not_forward()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/RateLimiter

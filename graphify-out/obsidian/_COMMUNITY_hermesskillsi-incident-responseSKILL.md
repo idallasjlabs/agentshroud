@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill incident-response_1]] - document - docker/config/hermes/skills/i-incident-response/SKILL.md
+- [[Skill incident-response_3]] - document - docker/config/hermes/skills/i-incident-response/SKILL.md
 - [[hermesskillsi-incident-responseSKILL]] - document - docker/config/hermes/skills/i-incident-response/SKILL.md
 
 ## Live Query (requires Dataview plugin)

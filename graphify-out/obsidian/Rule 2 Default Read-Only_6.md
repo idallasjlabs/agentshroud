@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 2032"
-location: "L41"
+community: "Community 284"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2032
+  - community/Community_284
 ---
 
 # Rule 2: Default Read-Only
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Operating Rules (Non-Negotiable)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2032
+#graphify/document #graphify/EXTRACTED #community/Community_284

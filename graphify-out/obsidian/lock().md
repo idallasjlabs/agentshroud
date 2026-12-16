@@ -1,0 +1,18 @@
+---
+source_file: "gateway/tests/test_docker_overload_guards.py"
+type: "code"
+community: "fixture"
+location: "L248"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/fixture
+---
+
+# lock()
+
+## Connections
+- [[fixture_68]] - `references` [EXTRACTED]
+- [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/fixture

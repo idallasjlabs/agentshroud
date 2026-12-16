@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "app"
+community: "TestTelegramWebhook"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/TestTelegramWebhook
 ---
 
 # TestTelegramWebhook
@@ -20,4 +20,4 @@ tags:
 - [[dot-test_valid_payload_returns_200()]] - `method` [EXTRACTED]
 - [[test_channel_ownership.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/TestTelegramWebhook

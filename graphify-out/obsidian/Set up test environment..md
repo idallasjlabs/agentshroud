@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "MemoryLifecycleConfig"
-location: "L193"
+community: "TestMemoryIntegrityMonitor"
+location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MemoryLifecycleConfig
+  - community/TestMemoryIntegrityMonitor
 ---
 
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_8]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MemoryLifecycleConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor

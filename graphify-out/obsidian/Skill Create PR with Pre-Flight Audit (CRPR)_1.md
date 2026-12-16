@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-crpr.md"
+source_file: ".agents/skills/i-crpr/SKILL.md"
 type: "document"
 community: "Skill: Create PR with Pre-Flight Audit (CRPR)"
-location: "L8"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,10 +12,11 @@ tags:
 # Skill: Create PR with Pre-Flight Audit (CRPR)
 
 ## Connections
-- [[dot-cursoragentsi-crpr]] - `contains` [EXTRACTED]
-- [[Guardrails_3]] - `contains` [EXTRACTED]
-- [[Invocation_1]] - `contains` [EXTRACTED]
-- [[Role_16]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-crprSKILL]] - `contains` [EXTRACTED]
+- [[Guardrails_29]] - `contains` [EXTRACTED]
+- [[Invocation_18]] - `contains` [EXTRACTED]
+- [[Role_251]] - `contains` [EXTRACTED]
 - [[Step 0 — Pre-flight checks_1]] - `contains` [EXTRACTED]
 - [[Step 1 — Check for an in-progress merge_1]] - `contains` [EXTRACTED]
 - [[Step 2 — Merge without committing_1]] - `contains` [EXTRACTED]

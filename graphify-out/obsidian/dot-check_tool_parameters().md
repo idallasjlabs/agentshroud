@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "PermissionCheck"
+community: "MCPPermissionManager"
 location: "L493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionCheck
+  - community/MCPPermissionManager
 ---
 
 # .check_tool_parameters()
@@ -20,4 +20,4 @@ tags:
 - [[PermissionCheck]] - `calls` [EXTRACTED]
 - [[_walk()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionCheck
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

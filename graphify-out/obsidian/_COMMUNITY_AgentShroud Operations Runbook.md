@@ -30,7 +30,7 @@ members: 33
 - [[High Memory Usage]] - document - docs/operations/runbook.md
 - [[OpenClaw API Key]] - document - docs/operations/runbook.md
 - [[Performance Issues_1]] - document - docs/operations/runbook.md
-- [[Restart Procedure_2]] - document - docs/operations/runbook.md
+- [[Restart Procedure_1]] - document - docs/operations/runbook.md
 - [[Restore Procedures]] - document - docs/operations/runbook.md
 - [[SSL Certificates]] - document - docs/operations/runbook.md
 - [[SSLTLS Certificate Issues]] - document - docs/operations/runbook.md

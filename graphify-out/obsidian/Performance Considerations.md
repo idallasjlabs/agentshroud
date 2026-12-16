@@ -16,7 +16,7 @@ tags:
 - [[CPU Throttling]] - `contains` [EXTRACTED]
 - [[Disk IO]] - `contains` [EXTRACTED]
 - [[Memory Management]] - `contains` [EXTRACTED]
-- [[Network_1]] - `contains` [EXTRACTED]
+- [[Network]] - `contains` [EXTRACTED]
 - [[Temperature Management]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Performance_Considerations

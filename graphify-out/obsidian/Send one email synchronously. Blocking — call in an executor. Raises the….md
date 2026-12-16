@@ -12,6 +12,6 @@ tags:
 # Send one email synchronously. Blocking — call in an executor. Raises the…
 
 ## Connections
-- [[dot-send()]] - `rationale_for` [EXTRACTED]
+- [[dot-send()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/GatewayEmailService

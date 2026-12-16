@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_file_sandbox.py"
+source_file: "gateway/tests/test_subagent_monitor.py"
 type: "code"
-community: "FileSandbox"
+community: "SubagentMonitor"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/SubagentMonitor
 ---
 
 # default_config()
 
 ## Connections
-- [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[fixture_49]] - `references` [EXTRACTED]
-- [[test_file_sandbox.py]] - `contains` [EXTRACTED]
+- [[SubagentMonitorConfig]] - `uses` [INFERRED]
+- [[fixture_121]] - `references` [EXTRACTED]
+- [[test_subagent_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

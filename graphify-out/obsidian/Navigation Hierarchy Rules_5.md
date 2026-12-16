@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 384"
-location: "L59"
+community: "Community 303"
+location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_303
 ---
 
 # Navigation Hierarchy Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Information Architecture_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_384
+#graphify/document #graphify/EXTRACTED #community/Community_303

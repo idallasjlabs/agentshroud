@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill kanban_4]] - document - .github/agents/i-kanban.agent.md
+- [[Skill kanban_5]] - document - .github/agents/i-kanban.agent.md
 - [[i-kanban.agent]] - document - .github/agents/i-kanban.agent.md
 
 ## Live Query (requires Dataview plugin)

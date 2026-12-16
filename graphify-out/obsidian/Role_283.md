@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sec/SKILL.md"
+source_file: ".omp/agents/socrates.md"
 type: "document"
-community: "Community 759"
-location: "L7"
+community: "Community 723"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_759
+  - community/Community_723
 ---
 
 # Role
 
 ## Connections
-- [[Skill Security Review (SEC)_7]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_759
+#graphify/document #graphify/EXTRACTED #community/Community_723

@@ -21,6 +21,6 @@ tags:
 - [[_local_linkgroup_handler()]] - `calls` [EXTRACTED]
 - [[_local_newgroup_handler()]] - `calls` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

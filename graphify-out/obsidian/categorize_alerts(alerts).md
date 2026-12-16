@@ -12,6 +12,6 @@ tags:
 # categorize_alerts(alerts)
 
 ## Connections
-- [[Function Details_22]] - `contains` [EXTRACTED]
+- [[Function Details_41]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/falco_monitorpy

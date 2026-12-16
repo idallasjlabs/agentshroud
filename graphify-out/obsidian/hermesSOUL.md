@@ -18,7 +18,7 @@ tags:
 - [[EgressFilter_1]] - `references` [EXTRACTED]
 - [[Isaiah Jefferson (Owner)]] - `references` [EXTRACTED]
 - [[OpenClaw_3]] - `references` [EXTRACTED]
-- [[PII Sanitizer_1]] - `references` [EXTRACTED]
+- [[PII Sanitizer_2]] - `references` [EXTRACTED]
 - [[TrustManager_1]] - `references` [EXTRACTED]
 - [[agentshroud-ssh-exec.sh helper]] - `references` [EXTRACTED]
 - [[marvin (lab host)]] - `references` [EXTRACTED]

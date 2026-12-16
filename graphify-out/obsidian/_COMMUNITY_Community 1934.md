@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1934
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Claude Duet]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Enabling a vendor]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Gemini Spark]] - document - docs/inbound-mcp-edge/vendors.md
-- [[How each personal agent is covered]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Inbound MCP Edge — Agent Coverage and Vendor Onboarding]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Meta Muse]] - document - docs/inbound-mcp-edge/vendors.md
-- [[OpenAI Dots]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Poke]] - document - docs/inbound-mcp-edge/vendors.md
-- [[vendors]] - document - docs/inbound-mcp-edge/vendors.md
-- [[xAI Grok Bot]] - document - docs/inbound-mcp-edge/vendors.md
+- [[Manual Usage (Current Method)]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Step 1 Create 1Password Share Link]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Step 2 Fetch with Browser-Fetch Skill]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[Step 3 Parse Output]] - document - docs/reference/BROWSER_FETCH_SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +19,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_1934
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1124]]
+
+## Top bridge nodes
+- [[Manual Usage (Current Method)]] - degree 4, connects to 1 community

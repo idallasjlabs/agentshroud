@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "._s"
+community: "TelegramAPIProxy"
 location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_s
+  - community/TelegramAPIProxy
 ---
 
 # .test_multi_sentence_returns_ordered_chunks()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_s()]] - `calls` [EXTRACTED]
 - [[TestSplitForSpeech]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_s
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

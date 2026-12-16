@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1037
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1.1 Application Type]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[1.2 Inventor(s)]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[1.3 Title of Invention]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[1.4 Correspondence Address]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[1.5 AttorneyAgent (if applicable)]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[1.6 U.S. Government Interest]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[1.7 Entity Status]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 1 COVER SHEET (Form PTOSB16)]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[Re-injection Command (for reference)_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Role_43]] - document - .github/agents/i-session-prompt.agent.md
+- [[Rules_5]] - document - .github/agents/i-session-prompt.agent.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 1 — Survey the Repo_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 2 — Answer Six Questions_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 3 — Write SESSION_PROMPT_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 4 — Write the File_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 5 — Inject into All Three LLMs_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Step 6 — Confirm_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[Trigger_4]] - document - .github/agents/i-session-prompt.agent.md
+- [[Workflow Survey → Draft → Inject → Confirm_3]] - document - .github/agents/i-session-prompt.agent.md
+- [[i-session-prompt.agent]] - document - .github/agents/i-session-prompt.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +28,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1037
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 867]]
-
-## Top bridge nodes
-- [[SECTION 1 COVER SHEET (Form PTOSB16)]] - degree 8, connects to 1 community

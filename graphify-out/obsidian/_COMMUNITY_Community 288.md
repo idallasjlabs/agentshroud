@@ -1,36 +1,44 @@
 ---
 type: community
-members: 23
+members: 31
 ---
 
 # Community 288
 
-**Members:** 23 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[10. Troubleshooting]] - document - firmware/voice-terminal/SETUP.md
-- [[AWS Token expired (SSO)_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Unable to locate credentials_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth flow failed_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Issues_1]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Authentication Issues_7]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[Boot loop — abort() in i2c.c before app_main]] - document - firmware/voice-terminal/SETUP.md
-- [[Button component v4.x API error at build time]] - document - firmware/voice-terminal/SETUP.md
-- [[Common Errors_1]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Common Errors_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[First reply is slow (~5-7 s extra thinking)]] - document - firmware/voice-terminal/SETUP.md
-- [[GitHub Bad credentials_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Docker image not found_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[LVGL compile error — undefined symbol `lv_screen_active` or `.rotate` field]] - document - firmware/voice-terminal/SETUP.md
-- [[MCP Troubleshooting_1]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[MCP Troubleshooting_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[Opening serial monitor resets the device]] - document - firmware/voice-terminal/SETUP.md
-- [[PSRAM shows 0 KB in logs]] - document - firmware/voice-terminal/SETUP.md
-- [[Troubleshooting_5]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Undeclared symbol `lv_font_montserrat_28`]] - document - firmware/voice-terminal/SETUP.md
-- [[WebSocket connect times out forever (handshake reaches HTTP 101, then dies)]] - document - firmware/voice-terminal/SETUP.md
-- [[WiFi won't connect — reason=201 NO_AP_FOUND]] - document - firmware/voice-terminal/SETUP.md
-- [[sdkconfig.defaults SSID change doesn't take]] - document - firmware/voice-terminal/SETUP.md
+- [[.agentsagentsi-ux]] - document - .agents/agents/i-ux.md
+- [[Alert Prioritization Display_2]] - document - .agents/agents/i-ux.md
+- [[Anti-Patterns to Flag_22]] - document - .agents/agents/i-ux.md
+- [[CLI  TUI UX_2]] - document - .agents/agents/i-ux.md
+- [[CLI UX Rules_2]] - document - .agents/agents/i-ux.md
+- [[Confirmation Patterns_2]] - document - .agents/agents/i-ux.md
+- [[Content Organization Patterns_2]] - document - .agents/agents/i-ux.md
+- [[Contextual Actions_2]] - document - .agents/agents/i-ux.md
+- [[Core Discipline Discover → Define → Design → Validate_2]] - document - .agents/agents/i-ux.md
+- [[Dashboard UX_2]] - document - .agents/agents/i-ux.md
+- [[Data Density Rules_2]] - document - .agents/agents/i-ux.md
+- [[Dependencies_13]] - document - .agents/agents/i-ux.md
+- [[Drill-Down Pattern_2]] - document - .agents/agents/i-ux.md
+- [[Error Message Patterns_2]] - document - .agents/agents/i-ux.md
+- [[Feedback Loops (response time standards)_2]] - document - .agents/agents/i-ux.md
+- [[Field Design Rules_2]] - document - .agents/agents/i-ux.md
+- [[Form UX_2]] - document - .agents/agents/i-ux.md
+- [[Generic Task Flow Template_2]] - document - .agents/agents/i-ux.md
+- [[Information Architecture_2]] - document - .agents/agents/i-ux.md
+- [[Interaction Design Patterns_2]] - document - .agents/agents/i-ux.md
+- [[Navigation Hierarchy Rules_2]] - document - .agents/agents/i-ux.md
+- [[Nielsen's 10 Heuristics — GSDE&G Application_2]] - document - .agents/agents/i-ux.md
+- [[Progressive Disclosure_2]] - document - .agents/agents/i-ux.md
+- [[Progressive Form Pattern (for multi-step workflows)_2]] - document - .agents/agents/i-ux.md
+- [[Role_154]] - document - .agents/agents/i-ux.md
+- [[Rules_24]] - document - .agents/agents/i-ux.md
+- [[Site Alarm Acknowledgment Flow_2]] - document - .agents/agents/i-ux.md
+- [[Skill UX Expert (UX)_2]] - document - .agents/agents/i-ux.md
+- [[Usability Audit Checklist_2]] - document - .agents/agents/i-ux.md
+- [[User Flow Diagrams_2]] - document - .agents/agents/i-ux.md
+- [[Wayfinding_2]] - document - .agents/agents/i-ux.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,15 +46,3 @@ members: 23
 TABLE source_file, type FROM #community/Community_288
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 583]]
-- 2 edges to [[_COMMUNITY_Community 1085]]
-- 2 edges to [[_COMMUNITY_Community 2020]]
-- 1 edge to [[_COMMUNITY_Community 367]]
-
-## Top bridge nodes
-- [[10. Troubleshooting]] - degree 23, connects to 4 communities
-- [[Troubleshooting_5]] - degree 6, connects to 1 community
-- [[MCP Troubleshooting_1]] - degree 3, connects to 1 community
-- [[MCP Troubleshooting_6]] - degree 3, connects to 1 community

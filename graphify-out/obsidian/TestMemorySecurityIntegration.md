@@ -12,10 +12,10 @@ tags:
 # TestMemorySecurityIntegration
 
 ## Connections
-- [[dot-setup_method()_28]] - `method` [EXTRACTED]
-- [[dot-teardown_method()_3]] - `method` [EXTRACTED]
+- [[dot-setup_method()_23]] - `method` [EXTRACTED]
+- [[dot-teardown_method()_4]] - `method` [EXTRACTED]
 - [[dot-test_integrated_memory_protection()]] - `method` [EXTRACTED]
-- [[dot-test_status_reporting()_1]] - `method` [EXTRACTED]
+- [[dot-test_status_reporting()]] - `method` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `uses` [INFERRED]
 - [[MemoryLifecycleManager]] - `uses` [INFERRED]
 - [[MemorySecurityConfig]] - `uses` [INFERRED]

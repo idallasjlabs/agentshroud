@@ -11,7 +11,7 @@ members: 8
 - [[Contributing Factors]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 - [[Follow-Up Actions]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 - [[Incident Summary]] - document - .github/ISSUE_TEMPLATE/postmortem.md
-- [[Remediation]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Remediation_1]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 - [[Root Cause_1]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 - [[Test Added to Prevent Recurrence (MANDATORY)]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 - [[Timeline]] - document - .github/ISSUE_TEMPLATE/postmortem.md

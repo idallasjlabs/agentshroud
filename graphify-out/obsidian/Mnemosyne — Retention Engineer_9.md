@@ -1,21 +1,20 @@
 ---
 source_file: "docker/config/openclaw/skills/i-mnemosyne/README.md"
 type: "document"
-community: "Community 1237"
+community: "Community 1700"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1237
+  - community/Community_1700
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[Purpose_94]] - `contains` [EXTRACTED]
-- [[README_99]] - `contains` [EXTRACTED]
-- [[Related Skills_118]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[Usage_120]] - `contains` [EXTRACTED]
+- [[Purpose_140]] - `contains` [EXTRACTED]
+- [[Related Skills_70]] - `contains` [EXTRACTED]
+- [[Usage_80]] - `contains` [EXTRACTED]
+- [[openclawskillsi-mnemosyneREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1237
+#graphify/document #graphify/EXTRACTED #community/Community_1700

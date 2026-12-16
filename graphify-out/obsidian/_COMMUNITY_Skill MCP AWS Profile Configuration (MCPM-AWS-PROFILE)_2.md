@@ -8,42 +8,42 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[Access Denied_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Token expired (SSO)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Unable to locate credentials_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[dot-cursoragentsi-mcpm-aws-profile]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[AWS Profile Basics_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[AWS SSO Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Best Practices_7]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Check Current Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_5]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Configure New Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Default Profile vs Named Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Initial SSO Setup_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[List Available Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Login to SSO_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[MCP Not Using Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[MCP-Specific_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 1 Set Environment Variable (Session)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 2 Set Permanently (Shell Config)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 3 Configure in .mcp.json_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Multi-Account AWS Access_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Option 1 Interactive Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Option 2 Manual Configuration_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Organization_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Quick Reference_7]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Related Skills_91]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Role_138]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Scenario Development → Production_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Security_19]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Switch AWS Profile for MCP_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_23]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Use SSO Profile with MCP_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Using AssumeRole for Cross-Account Access_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[View Configured Profiles_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[What is an AWS Profile_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[When to Invoke_3]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[Access Denied_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Token expired (SSO)_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Unable to locate credentials_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[dot-agentsskillsi-mcpm-aws-profileSKILL]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[AWS Profile Basics_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[AWS SSO Configuration_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Best Practices_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Check Current Profile_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Configuration Files_7]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Configure New Profile_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Default Profile vs Named Profiles_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Initial SSO Setup_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[List Available Profiles_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Login to SSO_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[MCP Not Using Profile_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[MCP-Specific_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 1 Set Environment Variable (Session)_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 2 Set Permanently (Shell Config)_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 3 Configure in .mcp.json_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Multi-Account AWS Access_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Option 1 Interactive Configuration_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Option 2 Manual Configuration_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Organization_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Quick Reference_6]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Related Skills_86]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Role_111]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Scenario Development → Production_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Security_7]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Switch AWS Profile for MCP_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Troubleshooting_13]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Use SSO Profile with MCP_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[Using AssumeRole for Cross-Account Access_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[View Configured Profiles_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[What is an AWS Profile_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
+- [[When to Invoke_2]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,3 +51,10 @@ members: 36
 TABLE source_file, type FROM #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+- 1 edge to [[_COMMUNITY_Himalaya Email CLI]]
+
+## Top bridge nodes
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - degree 16, connects to 2 communities

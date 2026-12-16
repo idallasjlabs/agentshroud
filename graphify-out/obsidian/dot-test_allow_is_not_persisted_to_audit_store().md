@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[EgressFilterConfig]] - `calls` [EXTRACTED]
-- [[FakeAuditStore_1]] - `calls` [EXTRACTED]
+- [[FakeAuditStore]] - `calls` [EXTRACTED]
 - [[TestAuditStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_63]] - `references` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressAction

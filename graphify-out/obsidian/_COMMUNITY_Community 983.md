@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 983
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Gateway Pipeline]] - document - docs/planning/RELEASE-PLAN.md
-- [[Module Enforcement]] - document - docs/planning/RELEASE-PLAN.md
-- [[Prompt Injection Hardening]] - document - docs/planning/RELEASE-PLAN.md
-- [[v0.8.0 Watchtower — Security Fixes + Module Wiring (104 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[📊 Exit Criteria (5 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🔧 Code Quality (2 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🔴 P0 — Security Fixes (17 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟡 P1 — High Priority (8 items)]] - document - docs/planning/RELEASE-PLAN.md
-- [[🟢 P2 — Quick Wins (11 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Architecture_11]] - document - docs/architecture/per-agent-isolation.md
+- [[Container Configuration]] - document - docs/architecture/per-agent-isolation.md
+- [[Design Principles]] - document - docs/architecture/per-agent-isolation.md
+- [[Docker Compose Template]] - document - docs/architecture/per-agent-isolation.md
+- [[Future Enhancements_2]] - document - docs/architecture/per-agent-isolation.md
+- [[IsolationVerifier Class]] - concept - docs/architecture/per-agent-isolation.md
+- [[Overview_27]] - document - docs/architecture/per-agent-isolation.md
+- [[Per-Agent Audit Trails]] - document - docs/architecture/per-agent-isolation.md
+- [[Per-Agent Container Isolation Architecture]] - document - docs/architecture/per-agent-isolation.md
+- [[Request Routing]] - document - docs/architecture/per-agent-isolation.md
+- [[Security Verification_1]] - document - docs/architecture/per-agent-isolation.md
+- [[Shared-Nothing Isolation Design Principle]] - rationale - docs/architecture/per-agent-isolation.md
+- [[per-agent-isolation]] - document - docs/architecture/per-agent-isolation.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 406]]
+- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 335]]
 
 ## Top bridge nodes
-- [[v0.8.0 Watchtower — Security Fixes + Module Wiring (104 items)]] - degree 6, connects to 1 community
+- [[Shared-Nothing Isolation Design Principle]] - degree 3, connects to 2 communities

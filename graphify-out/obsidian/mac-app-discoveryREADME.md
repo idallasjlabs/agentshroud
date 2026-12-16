@@ -12,6 +12,6 @@ tags:
 # mac-app-discovery/README.md
 
 ## Connections
-- [[macOS System Administrator (MAC)]] - `contains` [EXTRACTED]
+- [[macOS System Administrator (MAC)_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/macOS_System_Administrator_MAC

@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 497
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Assigning Work_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[CHANGELOG.md Updates_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Continuity Files_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Definition of Done (from CLAUDE.md)_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Escalation_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Known Risks_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Project Roadmap_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Quick Status (for chatTelegram)_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[README.md Updates_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Risk Management_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Role_242]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[SKILL_115]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Skill Project Management (PM)_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Status Reporting_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Task Coordination_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[Tracking Format_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[`session-notesCONTINUE.md` (always current)_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_6]] - document - docker/config/hermes/skills/i-pm/SKILL.md
+- [[.ompagentsi-odev]] - document - .omp/agents/i-odev.md
+- [[Guardrails_37]] - document - .omp/agents/i-odev.md
+- [[Invocation_21]] - document - .omp/agents/i-odev.md
+- [[Jira ticket — every development batch gets one_13]] - document - .omp/agents/i-odev.md
+- [[Mode A — Single task_13]] - document - .omp/agents/i-odev.md
+- [[Mode B — Comprehensive review sweep_15]] - document - .omp/agents/i-odev.md
+- [[Reviewers and fixer available to you_13]] - document - .omp/agents/i-odev.md
+- [[Role_218]] - document - .omp/agents/i-odev.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_6]] - document - .omp/agents/i-odev.md
+- [[Step 1 — Sync and confirm clean state_13]] - document - .omp/agents/i-odev.md
+- [[Step 10 — Notify the owner_13]] - document - .omp/agents/i-odev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_13]] - document - .omp/agents/i-odev.md
+- [[Step 12 — Clean up_13]] - document - .omp/agents/i-odev.md
+- [[Step 2 — Create a branch + worktree_13]] - document - .omp/agents/i-odev.md
+- [[Step 2b — Create the Jira ticket_13]] - document - .omp/agents/i-odev.md
+- [[Step 3 — Write and edit code_13]] - document - .omp/agents/i-odev.md
+- [[Step 4 — Test and lint_13]] - document - .omp/agents/i-odev.md
+- [[Step 5 — Multi-LLM review_13]] - document - .omp/agents/i-odev.md
+- [[Step 6 — Build and validate containers_13]] - document - .omp/agents/i-odev.md
+- [[Step 7 — Update documentation and website_13]] - document - .omp/agents/i-odev.md
+- [[Step 8 — Update the knowledge graph_13]] - document - .omp/agents/i-odev.md
+- [[Step 9 — Push and open the PR_13]] - document - .omp/agents/i-odev.md
+- [[Step 9b — Update the Jira ticket with the PR link_13]] - document - .omp/agents/i-odev.md
+- [[Tools you have for this workflow_13]] - document - .omp/agents/i-odev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +39,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_497
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Skill Project Management (PM)_6]] - degree 8, connects to 1 community

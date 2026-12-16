@@ -12,8 +12,8 @@ tags:
 # TestRBACIntegration
 
 ## Connections
-- [[dot-setup_method()_24]] - `method` [EXTRACTED]
-- [[dot-teardown_method()_1]] - `method` [EXTRACTED]
+- [[dot-setup_method()_30]] - `method` [EXTRACTED]
+- [[dot-teardown_method()_5]] - `method` [EXTRACTED]
 - [[dot-test_rbac_allows_authorized_access()]] - `method` [EXTRACTED]
 - [[dot-test_rbac_blocks_unauthorized_access()]] - `method` [EXTRACTED]
 - [[dot-test_rbac_handles_missing_user_id()]] - `method` [EXTRACTED]

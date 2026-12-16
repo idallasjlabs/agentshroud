@@ -1,22 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_image_verifier.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_image_verifierpy
+  - community/ApprovalRequest
 ---
 
 # asyncio
 
 ## Connections
-- [[test_cosign_fails_bad_signature()]] - `references` [EXTRACTED]
-- [[test_cosign_not_found()]] - `references` [EXTRACTED]
-- [[test_cosign_success()]] - `references` [EXTRACTED]
-- [[test_cosign_timeout()]] - `references` [EXTRACTED]
-- [[test_image_verifier.py]] - `imports` [EXTRACTED]
-- [[test_verify_images_exception_handled()]] - `references` [EXTRACTED]
-- [[test_verify_images_mixed()]] - `references` [EXTRACTED]
+- [[test_audit_store_initialize_is_idempotent()]] - `references` [EXTRACTED]
+- [[test_decide_persists()]] - `references` [EXTRACTED]
+- [[test_expired_items_on_reload()]] - `references` [EXTRACTED]
+- [[test_initialize_is_idempotent()]] - `references` [EXTRACTED]
+- [[test_persist_and_reload()]] - `references` [EXTRACTED]
+- [[test_store_survives_restart()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

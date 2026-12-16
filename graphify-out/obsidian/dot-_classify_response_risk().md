@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "outbound_filter.py"
+community: "lifespan.py"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/outbound_filterpy
+  - community/lifespanpy
 ---
 
 # ._classify_response_risk()
 
 ## Connections
-- [[dot-filter_response()_2]] - `calls` [EXTRACTED]
+- [[dot-filter_response()]] - `calls` [EXTRACTED]
 - [[Classify the risk level of a response based on info disclosure density.]] - `rationale_for` [EXTRACTED]
 - [[FilterMatch]] - `references` [EXTRACTED]
 - [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/outbound_filterpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

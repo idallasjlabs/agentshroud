@@ -15,7 +15,7 @@ tags:
 - [[AgentShroud Semgrep SAST Configuration]] - `references` [EXTRACTED]
 - [[Checklist]] - `contains` [EXTRACTED]
 - [[IEC 62443 Reference]] - `contains` [EXTRACTED]
-- [[Summary]] - `contains` [EXTRACTED]
+- [[Summary_40]] - `contains` [EXTRACTED]
 - [[Test Strategy (docsgovernanceTEST_STRATEGY.md)]] - `references` [EXTRACTED]
 - [[Type of Change]] - `contains` [EXTRACTED]
 

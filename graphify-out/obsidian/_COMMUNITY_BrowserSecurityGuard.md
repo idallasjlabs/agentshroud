@@ -8,7 +8,7 @@ members: 45
 **Members:** 45 nodes
 
 ## Members
-- [[dot-__init__()_79]] - code - gateway/security/browser_security.py
+- [[dot-__init__()_142]] - code - gateway/security/browser_security.py
 - [[dot-analyze_content()]] - code - gateway/security/browser_security.py
 - [[dot-analyze_screenshot()]] - code - gateway/security/browser_security.py
 - [[dot-can_enter_credentials()]] - code - gateway/security/browser_security.py
@@ -40,7 +40,7 @@ members: 45
 - [[Browser Security Module - Detects social engineering in web content. Provides…]] - rationale - gateway/security/browser_security.py
 - [[BrowserSecurityGuard]] - code - gateway/security/browser_security.py
 - [[CredentialEntryBlocked]] - code - gateway/security/browser_security.py
-- [[Exception_8]] - code
+- [[Exception_16]] - code
 - [[IntEnum_2]] - code
 - [[TestCredentialProtection]] - code - gateway/tests/test_browser_security.py
 - [[TestScreenshotAnalysis]] - code - gateway/tests/test_browser_security.py
@@ -50,8 +50,8 @@ members: 45
 - [[ThreatAssessment]] - code - gateway/security/browser_security.py
 - [[ThreatLevel_1]] - code - gateway/security/browser_security.py
 - [[browser_security.py]] - code - gateway/security/browser_security.py
-- [[fixture_59]] - code
-- [[guard()_1]] - code - gateway/tests/test_browser_security.py
+- [[fixture_87]] - code
+- [[guard()_3]] - code - gateway/tests/test_browser_security.py
 - [[test_browser_security.py]] - code - gateway/tests/test_browser_security.py
 
 ## Live Query (requires Dataview plugin)
@@ -62,15 +62,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_middleware.py]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_web_proxy.py]]
+- 2 edges to [[_COMMUNITY_FileSandbox]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
 - 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 2 edges to [[_COMMUNITY_TestModuleInstantiationInEnforceMode]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
+- 1 edge to [[_COMMUNITY_dot-__init__]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_MetadataGuard]]
 
 ## Top bridge nodes
-- [[BrowserSecurityGuard]] - degree 17, connects to 6 communities
+- [[BrowserSecurityGuard]] - degree 17, connects to 7 communities
 - [[browser_security.py]] - degree 8, connects to 3 communities
-- [[ThreatAssessment]] - degree 8, connects to 1 community
+- [[ThreatAssessment]] - degree 8, connects to 2 communities
 - [[dot-test_browser_security_guard_instantiates()]] - degree 2, connects to 1 community

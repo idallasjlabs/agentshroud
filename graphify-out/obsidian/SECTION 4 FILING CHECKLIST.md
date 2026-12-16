@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md"
 type: "document"
-community: "Community 867"
+community: "Community 1151"
 location: "L771"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_867
+  - community/Community_1151
 ---
 
 # SECTION 4: FILING CHECKLIST
@@ -17,4 +17,4 @@ tags:
 - [[Post-Filing]] - `contains` [EXTRACTED]
 - [[Pre-Filing Preparation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_867
+#graphify/document #graphify/EXTRACTED #community/Community_1151

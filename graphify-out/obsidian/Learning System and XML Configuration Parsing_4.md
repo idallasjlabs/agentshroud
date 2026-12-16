@@ -1,17 +1,17 @@
 ---
 source_file: ".omp/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 795"
+community: "Community 466"
 location: "L419"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_795
+  - community/Community_466
 ---
 
 # Learning System and XML Configuration Parsing
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_4]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_795
+#graphify/document #graphify/EXTRACTED #community/Community_466

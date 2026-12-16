@@ -1,37 +1,40 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Community 407
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[CONNECT Retry Logic]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Configuration  Environment Variables_1]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Constructor Parameters]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Domain Policy Decision Tree]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Function Details_7]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Internal State (`_stats`)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Key Classes]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Module-level Constants]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Purpose_128]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Related_12]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Responsibilities_12]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Security Notes_6]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[TCP Keepalive]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._agent_id_for_peer(peer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._clamav_scan_bytes(data bytes, host str)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._handle_client(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._process_connect(reader, writer)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._relay(reader, writer, idle_timeout=120.0)` (static)]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy._relay_and_scan(reader, writer, host, scan_limit=410241024)`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy.get_stats()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy.start()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[`HTTPConnectProxy.stop()`]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[http_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[http_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[.ompagentsi-mm]] - document - .omp/agents/i-mm.md
+- [[Anti-Patterns to Flag_39]] - document - .omp/agents/i-mm.md
+- [[Brainstorming Session Map_6]] - document - .omp/agents/i-mm.md
+- [[Core Discipline Frame → Structure → Generate → Validate_6]] - document - .omp/agents/i-mm.md
+- [[Curriculum Design (with `i-atlas`)_6]] - document - .omp/agents/i-mm.md
+- [[Decision Tree Map_6]] - document - .omp/agents/i-mm.md
+- [[Dependencies_30]] - document - .omp/agents/i-mm.md
+- [[Example FODL Pipeline Overview_6]] - document - .omp/agents/i-mm.md
+- [[Export and Sharing Conventions_6]] - document - .omp/agents/i-mm.md
+- [[Hierarchy Design — Outline First_6]] - document - .omp/agents/i-mm.md
+- [[Invocation Pattern_6]] - document - .omp/agents/i-mm.md
+- [[Knowledge Map (PKE  OKE integration)_6]] - document - .omp/agents/i-mm.md
+- [[MCP Tool markmap-mcp-server_6]] - document - .omp/agents/i-mm.md
+- [[MCP Tool xmind-generator-mcp_6]] - document - .omp/agents/i-mm.md
+- [[Markdown-to-Mindmap Conversion_6]] - document - .omp/agents/i-mm.md
+- [[Markmap Generation via MCP_6]] - document - .omp/agents/i-mm.md
+- [[Markmap Invocation Pattern_6]] - document - .omp/agents/i-mm.md
+- [[Markmap Source Format_6]] - document - .omp/agents/i-mm.md
+- [[Outline Template_6]] - document - .omp/agents/i-mm.md
+- [[Project Planning Map_6]] - document - .omp/agents/i-mm.md
+- [[Role_191]] - document - .omp/agents/i-mm.md
+- [[Rules_41]] - document - .omp/agents/i-mm.md
+- [[Skill Mindmap Architect (MM)_6]] - document - .omp/agents/i-mm.md
+- [[Use Case Patterns_6]] - document - .omp/agents/i-mm.md
+- [[Validation Checklist_11]] - document - .omp/agents/i-mm.md
+- [[When to Use Mindmaps vs Other Formats_6]] - document - .omp/agents/i-mm.md
+- [[XMind Generation via MCP_6]] - document - .omp/agents/i-mm.md
 
 ## Live Query (requires Dataview plugin)
 

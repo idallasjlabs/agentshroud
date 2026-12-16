@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 272"
-location: "L265"
+community: "Community 280"
+location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_280
 ---
 
 # Script Templates
 
 ## Connections
-- [[Deliverables_4]] - `contains` [EXTRACTED]
+- [[Deliverables_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_272
+#graphify/document #graphify/EXTRACTED #community/Community_280

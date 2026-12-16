@@ -12,7 +12,7 @@ tags:
 # P1: HTTP CONNECT Proxy (PR #24)
 
 ## Connections
-- [[Added]] - `contains` [EXTRACTED]
-- [[Added_4]] - `contains` [EXTRACTED]
+- [[Added_2]] - `contains` [EXTRACTED]
+- [[Added_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "FakeClock"
-location: "L425"
+community: "EnvelopeSigner"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeClock
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeClock]] - `method` [EXTRACTED]
+- [[EnvelopeSigner]] - `references` [EXTRACTED]
+- [[HermesDelegate]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeClock
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

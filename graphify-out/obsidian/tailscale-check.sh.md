@@ -16,6 +16,6 @@ tags:
 - [[infra-check.sh]] - `semantically_similar_to` [INFERRED]
 - [[ok()_2]] - `defines` [EXTRACTED]
 - [[tailscale-check.sh script]] - `contains` [EXTRACTED]
-- [[warn()_6]] - `defines` [EXTRACTED]
+- [[warn()_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/verify-proxysh

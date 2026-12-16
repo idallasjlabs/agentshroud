@@ -1,16 +1,13 @@
 ---
 source_file: ".mcp.json"
 type: "code"
-community: "MCP tools available — GitHub (repos/PRs/issues), Atlassian (Jira/Confluence)"
+community: "MCP Server: github-agentshroud"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/MCP_tools_available__GitHub_repos/PRs/issues_Atlassian_Jira/Confluence
+  - graphify/EXTRACTED
+  - community/MCP_Server_github-agentshroud
 ---
 
 # MCP Server: github-agentshroud
 
-## Connections
-- [[MCP tools available — GitHub (reposPRsissues), Atlassian (JiraConfluence)]] - `conceptually_related_to` [INFERRED]
-
-#graphify/code #graphify/INFERRED #community/MCP_tools_available__GitHub_repos/PRs/issues_Atlassian_Jira/Confluence
+#graphify/code #graphify/EXTRACTED #community/MCP_Server_github-agentshroud

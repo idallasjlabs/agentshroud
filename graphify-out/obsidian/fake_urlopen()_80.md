@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_multibot.py"
+source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "TestMultiBotContextvarRouting"
-location: "L265"
+community: "test_llm_proxy_failover.py"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiBotContextvarRouting
+  - community/test_llm_proxy_failoverpy
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_send_telegram_text_falls_back_to_default_token()]] - `contains` [EXTRACTED]
+- [[test_forward_request_default_still_retries_429()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

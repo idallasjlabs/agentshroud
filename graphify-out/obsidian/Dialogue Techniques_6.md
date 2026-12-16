@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
+source_file: ".omp/agents/socrates.md"
 type: "document"
-community: "Community 527"
-location: "L78"
+community: "Community 723"
+location: "L79"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_527
+  - community/Community_723
 ---
 
 # Dialogue Techniques
 
 ## Connections
-- [[Socrates — Dialogue Architect_8]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_527
+#graphify/document #graphify/EXTRACTED #community/Community_723

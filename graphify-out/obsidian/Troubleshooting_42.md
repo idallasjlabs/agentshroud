@@ -1,22 +1,22 @@
 ---
-source_file: "docs/runbooks/RUNBOOK.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Community 726"
-location: "L53"
+community: "Community 327"
+location: "L282"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_726
+  - community/Community_327
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Fatal glibc error Cannot allocate TLS block]] - `contains` [EXTRACTED]
-- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
-- [[Colima won't start]] - `contains` [EXTRACTED]
-- [[Container starts but unhealthy]] - `contains` [EXTRACTED]
-- [[Docker says Cannot connect to Docker daemon]] - `contains` [EXTRACTED]
-- [[Tests failing after deploy]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_7]] - `contains` [EXTRACTED]
+- [[Browser timeout_8]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_8]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_7]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_8]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_726
+#graphify/document #graphify/EXTRACTED #community/Community_327

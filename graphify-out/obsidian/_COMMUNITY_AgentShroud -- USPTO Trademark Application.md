@@ -11,7 +11,7 @@ members: 14
 - [[1.1 Owner  Applicant]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 - [[1.2 Attorney Information]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 - [[AgentShroud -- USPTO Trademark Application]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Filing Reference]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Filing Reference_1]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 - [[Option A Section 1(a) — Use in Commerce (if mark is already in use)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 - [[Option B Section 1(b) — Intent to Use (if not yet in commerce)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 - [[Recommended Searches]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
@@ -31,10 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_AgentShroud -- USPTO Provisional Patent Application]]
 - 1 edge to [[_COMMUNITY_SECTION 2 MARK INFORMATION]]
 - 1 edge to [[_COMMUNITY_AGENTSHROUD standard character mark]]
 - 1 edge to [[_COMMUNITY_SECTION 9 IMPORTANT NOTES]]
-- 1 edge to [[_COMMUNITY_AgentShroud -- USPTO Provisional Patent Application]]
 
 ## Top bridge nodes
 - [[AgentShroud -- USPTO Trademark Application]] - degree 12, connects to 4 communities

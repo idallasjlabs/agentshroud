@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/security/trust_manager.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "TrustLevel"
-location: "L97"
+community: "EdgeStore"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_init_db()_1]] - `calls` [EXTRACTED]
-- [[ProgressiveTrustConfig]] - `references` [EXTRACTED]
-- [[TrustConfig]] - `calls` [EXTRACTED]
-- [[TrustLevel_1]] - `references` [EXTRACTED]
-- [[TrustManager]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
+- [[Path_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

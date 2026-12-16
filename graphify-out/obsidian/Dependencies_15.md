@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-ux.md"
+source_file: ".cursor/agents/i-ui.md"
 type: "document"
-community: "Skill: UX Expert (UX)"
-location: "L282"
+community: "Skill: UI Expert (UI)"
+location: "L393"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UX_Expert_UX
+  - community/Skill_UI_Expert_UI
 ---
 
 # Dependencies
 
 ## Connections
-- [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UX_Expert_UX
+#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

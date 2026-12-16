@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-hermes.agent.md"
+source_file: ".agents/skills/hermes/SKILL.md"
 type: "document"
-community: "Community 1980"
-location: "L31"
+community: "Community 1360"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1980
+  - community/Community_1360
 ---
 
 # Output Format
 
 ## Connections
-- [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1980
+#graphify/document #graphify/EXTRACTED #community/Community_1360

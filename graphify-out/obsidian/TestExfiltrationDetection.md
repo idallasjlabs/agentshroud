@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_dns_tunneling_detection()]] - `method` [EXTRACTED]
-- [[dot-test_egress_monitor_loaded()_1]] - `method` [EXTRACTED]
+- [[dot-test_egress_monitor_loaded()]] - `method` [EXTRACTED]
 - [[dot-test_env_guard_detects_data_access()]] - `method` [EXTRACTED]
 - [[dot-test_file_sandbox_staging_detection()]] - `method` [EXTRACTED]
 - [[dot-test_git_guard_detects_credential_patterns()]] - `method` [EXTRACTED]

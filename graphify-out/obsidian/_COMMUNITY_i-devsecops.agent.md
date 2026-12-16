@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill devsecops_4]] - document - .github/agents/i-devsecops.agent.md
+- [[Skill devsecops_5]] - document - .github/agents/i-devsecops.agent.md
 - [[i-devsecops.agent]] - document - .github/agents/i-devsecops.agent.md
 
 ## Live Query (requires Dataview plugin)

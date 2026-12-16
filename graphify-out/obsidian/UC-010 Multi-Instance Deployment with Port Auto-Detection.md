@@ -12,6 +12,6 @@ tags:
 # UC-010: Multi-Instance Deployment with Port Auto-Detection
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

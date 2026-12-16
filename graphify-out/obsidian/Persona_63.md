@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-vulcan/SKILL.md"
+source_file: ".cursor/agents/atlas.md"
 type: "document"
-community: "Community 967"
-location: "L14"
+community: "Community 737"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_967
+  - community/Community_737
 ---
 
 # Persona
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_10]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_967
+#graphify/document #graphify/EXTRACTED #community/Community_737

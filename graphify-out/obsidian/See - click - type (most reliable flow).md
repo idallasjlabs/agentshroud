@@ -12,6 +12,6 @@ tags:
 # See -> click -> type (most reliable flow)
 
 ## Connections
-- [[Examples]] - `contains` [EXTRACTED]
+- [[Examples_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Examples

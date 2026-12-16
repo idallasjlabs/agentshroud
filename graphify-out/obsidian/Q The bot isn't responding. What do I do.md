@@ -12,6 +12,6 @@ tags:
 # Q: The bot isn't responding. What do I do?
 
 ## Connections
-- [[FAQ]] - `contains` [EXTRACTED]
+- [[FAQ_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

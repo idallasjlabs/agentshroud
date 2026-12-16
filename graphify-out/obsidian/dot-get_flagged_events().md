@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "SubagentMonitor"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SubagentMonitor
 ---
 
 # .get_flagged_events()
@@ -15,4 +15,4 @@ tags:
 - [[SubagentEvent]] - `references` [EXTRACTED]
 - [[SubagentMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

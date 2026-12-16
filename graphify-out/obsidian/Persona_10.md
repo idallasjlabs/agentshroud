@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/daedalus.md"
+source_file: ".cursor/agents/daedalus.md"
 type: "document"
 community: "Daedalus — Concept Illustrator"
 location: "L16"

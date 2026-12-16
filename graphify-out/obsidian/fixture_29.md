@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestServiceManagerGetLogs"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestServiceManagerGetLogs
+  - community/TeamsConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
+- [[teams()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

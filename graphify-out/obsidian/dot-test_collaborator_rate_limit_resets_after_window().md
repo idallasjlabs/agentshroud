@@ -12,15 +12,15 @@ tags:
 # .test_collaborator_rate_limit_resets_after_window()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Messages within the window are blocked; after the window passes they succeed.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[TestCollaboratorRateLimitRecovery]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
-- [[fake_rl_notice()_2]] - `contains` [EXTRACTED]
-- [[fake_rl_notice()]] - `indirect_call` [INFERRED]
+- [[asyncio_59]] - `references` [EXTRACTED]
+- [[fake_rl_notice()]] - `contains` [EXTRACTED]
+- [[fake_rl_notice()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

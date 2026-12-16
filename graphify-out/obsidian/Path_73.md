@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "test_multi_host_test.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/test_multi_host_testpy
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_219]] - `references` [EXTRACTED]
-- [[read_alerts()]] - `references` [EXTRACTED]
+- [[_run_wrapper()]] - `references` [EXTRACTED]
+- [[_write_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/test_multi_host_testpy

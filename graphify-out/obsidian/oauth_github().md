@@ -12,7 +12,7 @@ tags:
 # oauth_github()
 
 ## Connections
-- [[_http_request()]] - `calls` [EXTRACTED]
+- [[_http_request()_1]] - `calls` [EXTRACTED]
 - [[cmd_oauth()]] - `calls` [EXTRACTED]
 - [[getenv_required()]] - `calls` [EXTRACTED]
 - [[mcp_oauth_preflight.py]] - `contains` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # upstream_to_client()
 
 ## Connections
-- [[dot-send()]] - `calls` [INFERRED]
+- [[dot-send()_1]] - `calls` [INFERRED]
 - [[_handle_websocket()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GatewayEmailService

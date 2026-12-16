@@ -12,7 +12,7 @@ tags:
 # .test_one_when_only_sbom_exists()
 
 ## Connections
-- [[TestScoreImageIntegrity]] - `method` [EXTRACTED]
+- [[TestScoreImageIntegrity_1]] - `method` [EXTRACTED]
 - [[_mock_dir_with_files()]] - `calls` [EXTRACTED]
 - [[_mock_missing_dir()]] - `calls` [EXTRACTED]
 

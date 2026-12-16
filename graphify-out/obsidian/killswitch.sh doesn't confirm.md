@@ -12,6 +12,6 @@ tags:
 # killswitch.sh doesn't confirm
 
 ## Connections
-- [[Troubleshooting_58]] - `contains` [EXTRACTED]
+- [[Troubleshooting_54]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Scripts_Reference

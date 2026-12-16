@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sf.agent.md"
+source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
 type: "document"
-community: "Community 1494"
-location: "L13"
+community: "Community 264"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1494
+  - community/Community_264
 ---
 
 # Identity
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_4]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1494
+#graphify/document #graphify/EXTRACTED #community/Community_264

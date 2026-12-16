@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIConfig"
+community: "test_voice_gateway.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/test_voice_gatewaypy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
-- [[dot-default_config()]] - `references` [EXTRACTED]
-- [[dot-mock_config()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
-- [[dot-tool_config()]] - `references` [EXTRACTED]
+- [[_reset_reply_resume()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

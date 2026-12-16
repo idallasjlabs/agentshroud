@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-session-prompt.md
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)]] - `contains` [EXTRACTED]
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

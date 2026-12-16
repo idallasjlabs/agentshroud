@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-data.md"
+source_file: ".agents/skills/i-data/SKILL.md"
 type: "document"
 community: "Skill: Data Validation (DATA-VAL)"
-location: "L14"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED

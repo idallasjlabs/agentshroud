@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "service.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/ApprovalRequest
 ---
 
 # Any
 
 ## Connections
-- [[dot-_parse()]] - `references` [EXTRACTED]
-- [[dot-run()_9]] - `references` [EXTRACTED]
-- [[dot-run()_10]] - `references` [EXTRACTED]
-- [[dot-run()_11]] - `references` [EXTRACTED]
+- [[dot-__init__()_213]] - `references` [EXTRACTED]
+- [[dot-_default_send()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

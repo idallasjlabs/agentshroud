@@ -13,7 +13,7 @@ members: 10
 - [[button_event_t_1]] - code
 - [[button_handle_t_2]] - code
 - [[button_handle_t_3]] - code
-- [[esp_err_t_2]] - code
+- [[esp_err_t_1]] - code
 - [[iot_button_delete()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/iot_button.h
 - [[iot_button_register_cb()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/iot_button.h
 - [[test_wakeword_statestubsbspesp-bsp.h]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h

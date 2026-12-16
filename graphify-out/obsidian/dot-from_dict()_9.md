@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/runtime/config.py"
+source_file: "gateway/security/privacy_policy.py"
 type: "code"
-community: "api.py"
+community: "PrivacyPolicyEnforcer"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/PrivacyPolicyEnforcer
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_from_dict()]] - `calls` [EXTRACTED]
-- [[Load from a config dictionary (e.g. from YAML).]] - `rationale_for` [EXTRACTED]
-- [[RuntimeConfig]] - `method` [EXTRACTED]
+- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[ServicePolicy]] - `method` [EXTRACTED]
+- [[ServicePrivacy]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

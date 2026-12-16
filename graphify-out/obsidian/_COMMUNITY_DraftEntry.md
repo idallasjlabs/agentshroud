@@ -8,8 +8,8 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[dot-__call__()_14]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-__init__()_231]] - code - gateway/tests/test_citation_verifier.py
+- [[dot-__call__()_10]] - code - gateway/tests/test_citation_verifier.py
+- [[dot-__init__()_118]] - code - gateway/tests/test_citation_verifier.py
 - [[dot-_verifier()]] - code - gateway/tests/test_citation_verifier.py
 - [[dot-_verifier()_1]] - code - gateway/tests/test_citation_verifier.py
 - [[dot-test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py
@@ -37,8 +37,8 @@ members: 33
 - [[TestVerifyReport]] - code - gateway/tests/test_citation_verifier.py
 - [[Tests for the citation verifier (SCRUM-75). The verifier ENFORCES that every…]] - rationale - gateway/tests/test_citation_verifier.py
 - [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
-- [[_FakeFetcher_1]] - code - gateway/tests/test_citation_verifier.py
-- [[parametrize_34]] - code
+- [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
+- [[parametrize_18]] - code
 - [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
 
@@ -53,8 +53,8 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_CompetitiveIntelReport]]
 - 6 edges to [[_COMMUNITY_test_intel_endpoint.py]]
 - 5 edges to [[_COMMUNITY_dot-verify_entry]]
-- 4 edges to [[_COMMUNITY_make_httpx_fetcher]]
 - 4 edges to [[_COMMUNITY_api.py]]
+- 4 edges to [[_COMMUNITY_make_httpx_fetcher]]
 - 3 edges to [[_COMMUNITY_IntelReportStore]]
 
 ## Top bridge nodes
@@ -62,4 +62,4 @@ SORT file.name ASC
 - [[test_citation_verifier.py]] - degree 16, connects to 4 communities
 - [[DraftEntry]] - degree 26, connects to 3 communities
 - [[TestVerifyReport]] - degree 11, connects to 2 communities
-- [[_FakeFetcher_1]] - degree 10, connects to 1 community
+- [[_FakeFetcher]] - degree 10, connects to 1 community

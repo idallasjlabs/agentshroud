@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - document - docs/security/threat-model.md
-- [[E — Elevation of Privilege Cross-Process Isolation Break]] - document - docs/security/threat-model.md
-- [[I — Information Disclosure  Elevation of Privilege Unsandboxed Live-Session Injection]] - document - docs/security/threat-model.md
-- [[I — Information Disclosure SSRF via Push-Notification Callback URLs]] - document - docs/security/threat-model.md
-- [[Not Yet Mitigated (Explicitly Deferred)]] - document - docs/security/threat-model.md
-- [[R — Repudiation Rejected Auth Attempts Not Audited]] - document - docs/security/threat-model.md
-- [[S — Spoofing Peer Identity Collapse Behind a Reverse Proxy]] - document - docs/security/threat-model.md
-- [[T — Tampering Cross-Tenant Task Ownership via `contextId` Collision]] - document - docs/security/threat-model.md
+- [[dot-setup_method()_14]] - code - gateway/tests/test_dns_blocklist.py
+- [[dot-test_allowlist_skip()]] - code - gateway/tests/test_dns_blocklist.py
+- [[dot-test_comments_skipped()]] - code - gateway/tests/test_dns_blocklist.py
+- [[dot-test_deduplication()]] - code - gateway/tests/test_dns_blocklist.py
+- [[dot-test_empty_text()]] - code - gateway/tests/test_dns_blocklist.py
+- [[dot-test_multi_line_parsing()]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestLoadFromText]] - code - gateway/tests/test_dns_blocklist.py
+- [[load_from_text() — multi-line parsing, dedup, allowlist skip.]] - rationale - gateway/tests/test_dns_blocklist.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Threat Model (STRIDE Analysis)]]
+- 3 edges to [[_COMMUNITY_DNSBlocklist]]
 
 ## Top bridge nodes
-- [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - degree 8, connects to 1 community
+- [[TestLoadFromText]] - degree 9, connects to 1 community
+- [[dot-setup_method()_14]] - degree 2, connects to 1 community

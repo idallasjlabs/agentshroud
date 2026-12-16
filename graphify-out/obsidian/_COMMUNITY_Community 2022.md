@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2022
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CLAUDE]] - document - .github/copilot-instructions.md
-- [[Guidance for Claude Code (claude.aicode) when working in this repository.]] - document - .github/copilot-instructions.md
-- [[KNOWLEDGE MAP — READ THIS FIRST]] - document - .github/copilot-instructions.md
-- [[Keep actions deterministic, minimal, and aligned with how this repo is actually run.]] - document - .github/copilot-instructions.md
-- [[LLM OPERATING CONTEXT (llm-init)]] - document - .github/copilot-instructions.md
-- [[These instructions are authoritative. Follow them strictly.]] - document - .github/copilot-instructions.md
-- [[copilot-instructions]] - document - .github/copilot-instructions.md
+- [[.test_outbound_pipeline_called_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[When pipeline is set, process_outbound must be called on outbound messages.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_17]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[copilot-instructions]] - degree 5, connects to 1 community
+- [[.test_outbound_pipeline_called_when_available()]] - degree 5, connects to 3 communities

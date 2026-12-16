@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "test_http_proxy.py"
 location: "L230"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/HTTPConnectProxy
+  - community/test_http_proxypy
 ---
 
 # _open_conn()
@@ -18,4 +18,4 @@ tags:
 - [[test_system_bypass_domain_logs_external_decision()]] - `indirect_call` [INFERRED]
 - [[test_system_bypass_without_egress_filter()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/HTTPConnectProxy
+#graphify/code #graphify/INFERRED #community/test_http_proxypy

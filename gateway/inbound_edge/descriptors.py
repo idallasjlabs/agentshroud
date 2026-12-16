@@ -26,8 +26,9 @@ import binascii
 import copy
 import hashlib
 import json
+import re
 from pathlib import Path
-from typing import Any, Dict, Mapping
+from typing import Any, Dict, Mapping, Optional
 
 from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives import serialization
@@ -49,6 +50,180 @@ _SINGLE_LINE = "^[^\\u0000-\\u001f\\u007f]+(?![\\s\\S])"
 _MULTI_LINE = "^[^\\u0000-\\u0008\\u000b-\\u001f\\u007f]+(?![\\s\\S])"
 # secrets.token_urlsafe(32) — the format approval tickets are minted in.
 _TICKET = {"type": "string", "pattern": "^[A-Za-z0-9_-]{43}$", "maxLength": 43}
+
+# ── Obsidian vault "Tasks and Projects" (ObsidianVault facade) ─────────────
+# Callers name a note by enum + title only; the facade builds the vault path.
+# A title is one line of letters, digits, space and -_.() (≤120), never "..",
+# never a leading/trailing dot or space and never ending in ".sync" in any case
+# (sync-owned notes are <name>.sync.md, and macOS volumes are case-insensitive).
+_TITLE = {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 120,
+    "pattern": (
+        "^(?![ .])(?![\\s\\S]*\\.\\.)(?![\\s\\S]*[ .](?![\\s\\S]))"
+        "(?![\\s\\S]*\\.[sS][yY][nN][cC](?![\\s\\S]))[A-Za-z0-9 _.()-]+(?![\\s\\S])"
+    ),
+}
+_DATE = {
+    "type": "string",
+    "maxLength": 10,
+    "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])(?![\\s\\S])",
+}
+PERSONAL_PROJECTS = (
+    "llm-settings",
+    "local-llms",
+    "gtd",
+    "ha",
+    "agentshroud",
+    "omarchy",
+    "safari-agent",
+    "homeassistant",
+    "feeds",
+    "pke",
+    "mac-perf-analysis",
+    "shortcuts-playground",
+    "coe",
+    "obsidian",
+)
+WORK_PROJECTS = (
+    "ai-diagnostics-ot",
+    "services-data-lake",
+    "tenable-cloud-security",
+    "nessus-pro",
+    "azure-arc",
+)
+_PROJECT = {"type": "string", "enum": [*PERSONAL_PROJECTS, *WORK_PROJECTS]}
+VAULT_READ_FOLDERS = (
+    "00 Inbox",
+    "01 GTD/Personal",
+    "01 GTD/Work",
+    "30 Resources",
+    "40 Journal/Daily",
+    "40 Journal/Weekly",
+    "90 Templates",
+    "99 Archive",
+    "root",
+)
+VAULT_NOTE_FOLDERS = ("00 Inbox", "30 Resources", "40 Journal/Daily", "40 Journal/Weekly")
+_APPROVAL_NOTE = (
+    " Needs the owner's approval: the first call returns an approval ticket; repeat "
+    "the identical call with that ticket once it is approved."
+)
+
+
+def _vault_write(description: str, required: list, properties: Dict[str, Any]) -> Dict[str, Any]:
+    return {
+        "version": "1.0.0",
+        "access": "write",
+        # Counted against the vendor's daily_vault_writes, not daily_delegations.
+        "write_budget": "vault_writes",
+        "description": description + _APPROVAL_NOTE,
+        "inputSchema": {
+            "type": "object",
+            "additionalProperties": False,
+            "required": required,
+            "properties": {**properties, "approval_ticket": _TICKET},
+        },
+    }
+
+
+def _vault_read(description: str, required: list, properties: Dict[str, Any]) -> Dict[str, Any]:
+    return {
+        "version": "1.0.0",
+        "access": "read",
+        "description": description,
+        "inputSchema": {
+            "type": "object",
+            "additionalProperties": False,
+            "required": required,
+            "properties": properties,
+        },
+    }
+
+
+def _text(max_length: int) -> Dict[str, Any]:
+    return {"type": "string", "minLength": 1, "maxLength": max_length, "pattern": _MULTI_LINE}
+
+
+VAULT_TOOL_DESCRIPTORS: Dict[str, Dict[str, Any]] = {
+    "vault_search": _vault_read(
+        "Search the owner's Obsidian vault 'Tasks and Projects'. Returns note "
+        "titles, folders and a short snippet per match.",
+        ["query"],
+        {
+            "query": {"type": "string", "minLength": 1, "maxLength": 256, "pattern": _SINGLE_LINE},
+            "max_results": {"type": "integer", "enum": [5, 10, 20]},
+        },
+    ),
+    "vault_read": _vault_read(
+        "Read one note from the owner's Obsidian vault by folder and title.",
+        ["folder", "title"],
+        {"folder": {"type": "string", "enum": list(VAULT_READ_FOLDERS)}, "title": _TITLE},
+    ),
+    "vault_project": _vault_read(
+        "Read a project's hub note, its sync-generated status note, or both.",
+        ["project"],
+        {"project": _PROJECT, "part": {"type": "string", "enum": ["hub", "sync", "both"]}},
+    ),
+    "vault_tasks": _vault_read(
+        "List open tasks (unchecked '- [ ]' lines) from the vault by scope.",
+        ["scope"],
+        {
+            "scope": {
+                "type": "string",
+                "enum": ["inbox", "today", "overdue", "work", "personal"],
+            }
+        },
+    ),
+    "vault_inbox_add": _vault_write(
+        "Append text to the vault inbox note (00 Inbox/Inbox.md).",
+        ["text"],
+        {"text": _text(2000)},
+    ),
+    "vault_note_create": _vault_write(
+        "Create a new note in an allowed vault folder. Fails if the note exists.",
+        ["folder", "title", "body"],
+        {
+            "folder": {"type": "string", "enum": list(VAULT_NOTE_FOLDERS)},
+            "title": _TITLE,
+            "body": _text(8000),
+        },
+    ),
+    "vault_project_add_task": _vault_write(
+        "Add an open task, with an optional due date, under '## Tasks' in a project hub note.",
+        ["project", "task"],
+        {
+            "project": _PROJECT,
+            "task": {"type": "string", "minLength": 1, "maxLength": 300, "pattern": _SINGLE_LINE},
+            "due": _DATE,
+        },
+    ),
+    "vault_project_append": _vault_write(
+        "Append text under the Tasks, Grooming or Notes heading of a project hub note.",
+        ["project", "heading", "text"],
+        {
+            "project": _PROJECT,
+            "heading": {"type": "string", "enum": ["Tasks", "Grooming", "Notes"]},
+            "text": _text(4000),
+        },
+    ),
+    "vault_journal_append": _vault_write(
+        "Append text to the daily journal note for a date, creating the note if missing.",
+        ["date", "text"],
+        {"date": _DATE, "text": _text(4000)},
+    ),
+    "vault_project_archive": _vault_write(
+        "Move a project's folder into '99 Archive'.",
+        ["project"],
+        {"project": _PROJECT},
+    ),
+    "vault_note_delete": _vault_write(
+        "Delete one note from an allowed vault folder (moved to the trash).",
+        ["folder", "title"],
+        {"folder": {"type": "string", "enum": list(VAULT_NOTE_FOLDERS)}, "title": _TITLE},
+    ),
+}
 
 TOOL_DESCRIPTORS: Dict[str, Dict[str, Any]] = {
     "lab_search": {
@@ -113,6 +288,7 @@ TOOL_DESCRIPTORS: Dict[str, Dict[str, Any]] = {
             },
         },
     },
+    **VAULT_TOOL_DESCRIPTORS,
 }
 
 
@@ -203,18 +379,59 @@ def mcp_tool(name: str) -> dict:
 
 # ── owner signing workflow ───────────────────────────────────────────────────
 #
-#   python -m gateway.inbound_edge.descriptors keygen | keyring set agentshroud-edge descriptors
+#   python -m gateway.inbound_edge.descriptors keygen --keychain agentshroud-edge
 #   python -m gateway.inbound_edge.descriptors manifest
-#   keyring get agentshroud-edge descriptors | python -m gateway.inbound_edge.descriptors sign
+#   python -m gateway.inbound_edge.descriptors sign --keychain agentshroud-edge
 #
-# keygen prints the raw Ed25519 private key once, base64 on one line, for a
-# keychain/1Password to store; only the public key is written to disk. sign reads
-# the key from stdin (never argv), refuses a key that does not match the committed
-# public key, and verifies the result before writing the signature.
+# The key signs what the edge lets vendors call, so every use needs the owner: run
+# in a desktop Terminal and choose Allow, never Always Allow, in the dialog. With
+# --keychain the key goes to and from the login keychain through ``security`` on
+# stdin only (never argv, never printed).
+# Without it, keygen prints the key once (base64, one line) for 1Password and sign
+# reads it from stdin. sign refuses a key that does not match the committed public
+# key and verifies the result before writing the signature.
+
+_ITEM_ACCOUNT = "descriptors"
+_KEYCHAIN_SERVICE_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}")
 
 
-def main(argv=None, stdin=None) -> int:
+def _keychain_has(run, service: str) -> bool:
+    found = run(
+        ["security", "find-generic-password", "-s", service, "-a", _ITEM_ACCOUNT],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    return found.returncode == 0
+
+
+def _keychain_store(run, service: str, secret: str) -> bool:
+    # `security -i` reads the command from stdin, so the key never appears in argv.
+    # -T "" trusts no application: without it macOS trusts /usr/bin/security, and any
+    # process in this account could read the key with no dialog.
+    stored = run(
+        ["security", "-i"],
+        input=f'add-generic-password -s {service} -a {_ITEM_ACCOUNT} -T "" -w {secret}\n',
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    return stored.returncode == 0 and _keychain_has(run, service)
+
+
+def _keychain_read(run, service: str) -> Optional[str]:
+    found = run(
+        ["security", "find-generic-password", "-s", service, "-a", _ITEM_ACCOUNT, "-w"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    return found.stdout if found.returncode == 0 else None
+
+
+def main(argv=None, stdin=None, run=None) -> int:
     import argparse
+    import subprocess
     import sys
 
     from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
@@ -224,29 +441,49 @@ def main(argv=None, stdin=None) -> int:
     parser.add_argument("--manifest", type=Path, default=MANIFEST_PATH)
     parser.add_argument("--signature", type=Path, default=SIGNATURE_PATH)
     parser.add_argument("--public-key", type=Path, default=PUBLIC_KEY_PATH)
+    parser.add_argument("--keychain", metavar="SERVICE", help="macOS login keychain service")
     args = parser.parse_args(argv)
     stdin = stdin or sys.stdin
+    run = run or subprocess.run
+    if args.keychain is not None and not _KEYCHAIN_SERVICE_RE.fullmatch(args.keychain):
+        print("--keychain: service must be letters, digits, '.', '_' or '-'", file=sys.stderr)
+        return 1
 
     if args.command == "keygen":
-        key = Ed25519PrivateKey.generate()
-        args.public_key.write_bytes(
-            key.public_key().public_bytes(
-                serialization.Encoding.PEM, serialization.PublicFormat.SubjectPublicKeyInfo
+        if args.keychain and _keychain_has(run, args.keychain):
+            print(
+                f"keygen: keychain already holds {args.keychain}; not replacing it", file=sys.stderr
             )
-        )
+            return 1
+        key = Ed25519PrivateKey.generate()
         raw = key.private_bytes(
             serialization.Encoding.Raw,
             serialization.PrivateFormat.Raw,
             serialization.NoEncryption(),
         )
-        print(base64.b64encode(raw).decode())
+        secret = base64.b64encode(raw).decode()
+        if args.keychain and not _keychain_store(run, args.keychain, secret):
+            print("keygen: storing the key in the keychain failed", file=sys.stderr)
+            return 1
+        # Public key only once the private key is safely stored.
+        args.public_key.write_bytes(
+            key.public_key().public_bytes(
+                serialization.Encoding.PEM, serialization.PublicFormat.SubjectPublicKeyInfo
+            )
+        )
+        if not args.keychain:
+            print(secret)
         return 0
     if args.command == "manifest":
         args.manifest.write_text(json.dumps(build_manifest(), indent=2, sort_keys=True) + "\n")
         return 0
     if args.command == "sign":
+        line = stdin.readline() if not args.keychain else _keychain_read(run, args.keychain)
+        if line is None:
+            print(f"sign: no {args.keychain} key readable in the keychain", file=sys.stderr)
+            return 1
         try:
-            key = Ed25519PrivateKey.from_private_bytes(base64.b64decode(stdin.readline().strip()))
+            key = Ed25519PrivateKey.from_private_bytes(base64.b64decode(line.strip()))
         except (binascii.Error, ValueError):
             print("sign: stdin did not contain a base64 Ed25519 private key", file=sys.stderr)
             return 1

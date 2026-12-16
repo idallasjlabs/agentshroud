@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/dns_blocklist.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "DNSBlocklist"
-location: "L95"
+community: "DNSForwarderProtocol"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/DNSForwarderProtocol
 ---
 
 # .is_blocked()
 
 ## Connections
-- [[Check if a domain should be blocked. Checks the domain and all parent domains…]] - `rationale_for` [EXTRACTED]
-- [[DNSBlocklist]] - `method` [EXTRACTED]
+- [[_BlockAll]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/DNSForwarderProtocol

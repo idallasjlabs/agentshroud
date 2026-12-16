@@ -12,6 +12,6 @@ tags:
 # ResourceGuard.get_usage_stats(agent_id)
 
 ## Connections
-- [[Function Details_50]] - `contains` [EXTRACTED]
+- [[Function Details_15]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

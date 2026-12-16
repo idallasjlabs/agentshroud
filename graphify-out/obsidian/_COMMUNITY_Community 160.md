@@ -8,48 +8,48 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[.__init__()_227]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._classify_risk()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._domain_matches()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._init_browser()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._load_config()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._log_action()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._log_security_event()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._requires_approval()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._take_screenshot()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[._validate_url()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[.click()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[.close()_22]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[.extract()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[.fill_field()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[.get_audit_log()_7]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[.navigate()_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[CLI interface for SecureBrowser_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Check if action requires approval          Security Approval queue integration_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Check if domain matches pattern (supports wildcards)_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Classify action risk level          Security Determines if approval is needed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Clean up browser resources_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Click an element          Security Risk classification for destructive actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Extract data from page          Security No credential extraction allowed_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Fill a single form field          Security Risk classification, approval for se_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Initialize browser with security settings_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Load security configuration_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Log browser action to audit trail_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Log security-related events_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Navigate to URL          Security URL validation, audit logging_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Raised when security policy is violated_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Return complete audit log_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Risk classification for browser actions_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[RiskLevel_6]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[Secure browser automation with enterprise controls      Security guarantees_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[SecureBrowser_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[Security configuration for browser automation_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[SecurityConfig_4]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[SecurityError_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[Take screenshot and save to audit directory_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[Validate URL against allowlistblocklist          Security This is the primary_3]] - rationale - skills/custom/securebrowser/scripts/browse.py
-- [[browse.py_3]] - code - skills/custom/securebrowser/scripts/browse.py
-- [[main()_31]] - code - skills/custom/securebrowser/scripts/browse.py
+- [[1. Executive Summary_1]] - document - docs/testing/test-plan.md
+- [[10. Test Reporting]] - document - docs/testing/test-plan.md
+- [[10.1 Test Metrics Dashboard]] - document - docs/testing/test-plan.md
+- [[10.2 Release Readiness Criteria]] - document - docs/testing/test-plan.md
+- [[11. Test Environment Maintenance]] - document - docs/testing/test-plan.md
+- [[11.1 Environment Health Monitoring]] - document - docs/testing/test-plan.md
+- [[2. Test Strategy]] - document - docs/testing/test-plan.md
+- [[2.1 Testing Philosophy]] - document - docs/testing/test-plan.md
+- [[2.2 Test Levels]] - document - docs/testing/test-plan.md
+- [[3. Test Environments]] - document - docs/testing/test-plan.md
+- [[3.1 Development Environment]] - document - docs/testing/test-plan.md
+- [[3.2 Staging Environment (Pi)]] - document - docs/testing/test-plan.md
+- [[3.3 CICD Environment]] - document - docs/testing/test-plan.md
+- [[4. Test Categories]] - document - docs/testing/test-plan.md
+- [[4.1 Security Modules Testing]] - document - docs/testing/test-plan.md
+- [[4.2 Core System Testing]] - document - docs/testing/test-plan.md
+- [[4.3 Infrastructure Testing]] - document - docs/testing/test-plan.md
+- [[5. Test Execution]] - document - docs/testing/test-plan.md
+- [[5.1 Test Automation Framework]] - document - docs/testing/test-plan.md
+- [[5.2 Test Execution Schedule]] - document - docs/testing/test-plan.md
+- [[6. Test Coverage]] - document - docs/testing/test-plan.md
+- [[6.1 Coverage Targets]] - document - docs/testing/test-plan.md
+- [[6.2 Current Test Metrics (v0.9.0)]] - document - docs/testing/test-plan.md
+- [[6.3 Critical Path Coverage]] - document - docs/testing/test-plan.md
+- [[7. Security Testing]] - document - docs/testing/test-plan.md
+- [[7.1 Vulnerability Assessment]] - document - docs/testing/test-plan.md
+- [[7.2 Threat Model Validation]] - document - docs/testing/test-plan.md
+- [[8. Performance Benchmarks]] - document - docs/testing/test-plan.md
+- [[8.1 Latency Requirements]] - document - docs/testing/test-plan.md
+- [[8.2 Resource Utilization]] - document - docs/testing/test-plan.md
+- [[9. Regression Testing]] - document - docs/testing/test-plan.md
+- [[9.1 Regression Strategy]] - document - docs/testing/test-plan.md
+- [[9.2 Regression Triggers]] - document - docs/testing/test-plan.md
+- [[Adversarial Red-Team  Blue-Team Assessment]] - document - docs/testing/test-coverage-report.md
+- [[AgentShroud v0.9.0]] - document - docs/testing/test-plan.md
+- [[AgentShroud v1.3.0]] - document - docs/testing/test-coverage-report.md
+- [[Executive Summary_3]] - document - docs/testing/test-coverage-report.md
+- [[How to regenerate this report accurately]] - document - docs/testing/test-coverage-report.md
+- [[Test Coverage Report]] - document - docs/testing/test-coverage-report.md
+- [[Test Plan]] - document - docs/testing/test-plan.md
+- [[test-coverage-report]] - document - docs/testing/test-coverage-report.md
+- [[test-plan]] - document - docs/testing/test-plan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,15 +57,3 @@ members: 42
 TABLE source_file, type FROM #community/Community_160
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
-
-## Top bridge nodes
-- [[.fill_field()_3]] - degree 9, connects to 1 community
-- [[.click()_3]] - degree 9, connects to 1 community
-- [[.extract()_3]] - degree 7, connects to 1 community
-- [[SecurityError_3]] - degree 7, connects to 1 community
-- [[browse.py_3]] - degree 6, connects to 1 community

@@ -12,7 +12,7 @@ tags:
 # Container Security Audit — AgentShroud v0.8.0
 
 ## Connections
-- [[Architecture_13]] - `contains` [EXTRACTED]
+- [[Architecture_10]] - `contains` [EXTRACTED]
 - [[Audit Methodology]] - `contains` [EXTRACTED]
 - [[Colima VM Networking]] - `contains` [EXTRACTED]
 - [[Controls Summary]] - `contains` [EXTRACTED]

@@ -12,15 +12,15 @@ tags:
 # models.py
 
 ## Connections
-- [[Config Keys Read_1]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_1]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To_1]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_1]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_1]] - `contains` [EXTRACTED]
+- [[Config Keys Read_3]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_5]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_3]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_19]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_4]] - `contains` [EXTRACTED]
 - [[Model Details]] - `contains` [EXTRACTED]
-- [[Purpose_1]] - `contains` [EXTRACTED]
-- [[Related_1]] - `contains` [EXTRACTED]
-- [[Responsibilities_1]] - `contains` [EXTRACTED]
+- [[Purpose_139]] - `contains` [EXTRACTED]
+- [[Related_23]] - `contains` [EXTRACTED]
+- [[Responsibilities_23]] - `contains` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/modelspy

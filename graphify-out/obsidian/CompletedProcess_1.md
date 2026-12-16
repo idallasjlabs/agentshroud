@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_bots_ssh_exec_wrapper.py"
+community: "test_setup_store_one_cli.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_bots_ssh_exec_wrapperpy
+  - community/test_setup_store_one_clipy
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[_run_wrapper_capture_bearer()]] - `references` [EXTRACTED]
+- [[_run()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_bots_ssh_exec_wrapperpy
+#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy

@@ -12,7 +12,7 @@ tags:
 # main.py.md
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 - [[Data Flow]] - `references` [EXTRACTED]
 - [[main.py_1]] - `contains` [EXTRACTED]
 

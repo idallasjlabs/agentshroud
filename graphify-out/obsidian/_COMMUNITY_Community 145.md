@@ -1,60 +1,56 @@
 ---
 type: community
-members: 47
+members: 43
 ---
 
 # Community 145
 
-**Members:** 47 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[--verify flag causes switch_model.sh to check both bots are healthy.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[._run_and_read()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[._run_and_read()_1]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[._run_twice()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_anthropic_sets_cloud_mode()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_cloud_anthropic_idempotent()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_cloud_switch_writes_hermes_main_model()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_anchor_idempotent()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_coder_idempotent()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_coder_sets_local_multi_mode()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_coder_switch_both_bots()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_default_idempotent()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_model_mode_is_local()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_multi_writes_anchor_coding_reasoning()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_sets_required_keys()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_switch_hermes_and_openclaw_models_match()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_switch_writes_hermes_main_model()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_with_explicit_model_idempotent()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_local_with_model_ref_sets_correct_model()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_verify_flag_accepted_without_error()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[.test_verify_flag_with_model_ref()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[After cloud switch, HERMES_MAIN_MODEL is written for Hermes too.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[After local switch, HERMES_MAIN_MODEL is written to .env.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[CompletedProcess_6]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[Expected keys are present in docker.env after a switch.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[HERMES_MAIN_MODEL and OPENCLAW_MAIN_MODEL must reference the same model.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[Parse a docker.env file into a dict.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[Path_44]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[Returns (env_after_first_run, env_after_second_run).]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[Run switch_model.sh with mocked external commands.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[TestSwitchModelBothBots]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[TestSwitchModelEnvKeys]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[TestSwitchModelIdempotent]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[TestSwitchModelVerifyFlag]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[_read_env()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[_run_switch()]] - code - gateway/tests/test_switch_model_idempotent.py
-- [[anthropic target second run leaves env identical.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[local qwen314b second run leaves env identical.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[local target second run leaves env identical.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[local-anchor target second run leaves env identical.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[local-coder switch writes matching HERMES_MAIN_MODEL.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[local-coder target second run leaves env identical.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[switch_model.sh local --verify exits 0 (mocked health checks).]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[switch_model.sh local m twice must leave docker.env unchanged on second run.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[switch_model.sh local qwen314b --verify exits 0.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[switch_model.sh must write model config for both OpenClaw and Hermes.]] - rationale - gateway/tests/test_switch_model_idempotent.py
-- [[test_switch_model_idempotent.py]] - code - gateway/tests/test_switch_model_idempotent.py
+- [[1Password Integration (Optional)]] - document - docs/operations/deployment-procedure.md
+- [[AgentShroud Deployment Procedure]] - document - docs/operations/deployment-procedure.md
+- [[Container Won't Start]] - document - docs/operations/deployment-procedure.md
+- [[Database Connection Issues]] - document - docs/operations/deployment-procedure.md
+- [[Deployment Modes_1]] - document - docs/operations/deployment-procedure.md
+- [[Functional Testing]] - document - docs/operations/deployment-procedure.md
+- [[Grafana Dashboard Configuration]] - document - docs/operations/deployment-procedure.md
+- [[Maintenance Procedures]] - document - docs/operations/deployment-procedure.md
+- [[Monitoring Setup]] - document - docs/operations/deployment-procedure.md
+- [[Network Requirements]] - document - docs/operations/deployment-procedure.md
+- [[Option A Manual Secret Creation]] - document - docs/operations/deployment-procedure.md
+- [[Option A Self-Signed Certificate (DevelopmentTesting)]] - document - docs/operations/deployment-procedure.md
+- [[Option B 1Password Integration]] - document - docs/operations/deployment-procedure.md
+- [[Option B Let's Encrypt Certificate (Production)]] - document - docs/operations/deployment-procedure.md
+- [[Option C Corporate Certificate Authority]] - document - docs/operations/deployment-procedure.md
+- [[Performance Tuning]] - document - docs/operations/deployment-procedure.md
+- [[Port Already in Use_2]] - document - docs/operations/deployment-procedure.md
+- [[Post-Deployment Validation]] - document - docs/operations/deployment-procedure.md
+- [[Prerequisites_3]] - document - docs/operations/deployment-procedure.md
+- [[Production Hardening]] - document - docs/operations/deployment-procedure.md
+- [[Prometheus Configuration]] - document - docs/operations/deployment-procedure.md
+- [[Proxy Mode (Recommended)_1]] - document - docs/operations/deployment-procedure.md
+- [[Regular Maintenance Tasks]] - document - docs/operations/deployment-procedure.md
+- [[SSL Certificate Issues]] - document - docs/operations/deployment-procedure.md
+- [[Security Hardening_3]] - document - docs/operations/deployment-procedure.md
+- [[Security Validation]] - document - docs/operations/deployment-procedure.md
+- [[Sidecar Mode (Advanced)]] - document - docs/operations/deployment-procedure.md
+- [[Software Dependencies]] - document - docs/operations/deployment-procedure.md
+- [[Step 10 Initial Configuration]] - document - docs/operations/deployment-procedure.md
+- [[Step 1 System Preparation]] - document - docs/operations/deployment-procedure.md
+- [[Step 2 Repository Clone and Configuration]] - document - docs/operations/deployment-procedure.md
+- [[Step 3 Secret Configuration]] - document - docs/operations/deployment-procedure.md
+- [[Step 4 SSL Certificate Setup]] - document - docs/operations/deployment-procedure.md
+- [[Step 5 Configuration Customization]] - document - docs/operations/deployment-procedure.md
+- [[Step 6 Port Configuration]] - document - docs/operations/deployment-procedure.md
+- [[Step 7 Docker Secrets Creation]] - document - docs/operations/deployment-procedure.md
+- [[Step 8 Service Startup]] - document - docs/operations/deployment-procedure.md
+- [[Step 9 Health Verification]] - document - docs/operations/deployment-procedure.md
+- [[Step-by-Step Deployment]] - document - docs/operations/deployment-procedure.md
+- [[System Requirements]] - document - docs/operations/deployment-procedure.md
+- [[Troubleshooting Common Issues]] - document - docs/operations/deployment-procedure.md
+- [[Update Procedure]] - document - docs/operations/deployment-procedure.md
+- [[deployment-procedure]] - document - docs/operations/deployment-procedure.md
 
 ## Live Query (requires Dataview plugin)
 

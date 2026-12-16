@@ -12,6 +12,6 @@ tags:
 # .test_export_config_delegates_to_get()
 
 ## Connections
-- [[TestConfig]] - `method` [EXTRACTED]
+- [[TestConfig_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestConfig

@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-bs/SKILL.md"
+source_file: ".agents/agents/i-bs.md"
 type: "document"
 community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
-location: "L92"
+location: "L94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,11 +12,10 @@ tags:
 # Required: ≥ 4.5 for text, ≥ 3.0 for UI elements
 
 ## Connections
-- [[dot-agentsskillsi-bsSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-bs]] - `contains` [EXTRACTED]
 - [[Brand Audit Checklist]] - `contains` [EXTRACTED]
 - [[Deck  Slide Master Rules]] - `contains` [EXTRACTED]
-- [[Dependencies_20]] - `contains` [EXTRACTED]
+- [[Dependencies_41]] - `contains` [EXTRACTED]
 - [[Diagram Theme Block (Mermaid)]] - `contains` [EXTRACTED]
 - [[File & Directory Conventions]] - `contains` [EXTRACTED]
 - [[HTML  CSS Brand Variables]] - `contains` [EXTRACTED]

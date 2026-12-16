@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1056
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Current Status_5]] - document - docs/project/README.md
-- [[Current Status_7]] - document - docs/requirements/README.md
-- [[Planned Documents_4]] - document - docs/project/README.md
-- [[Planned Documents_5]] - document - docs/requirements/README.md
-- [[Project Documentation]] - document - docs/project/README.md
-- [[README_124]] - document - docs/project/README.md
-- [[README_125]] - document - docs/requirements/README.md
-- [[Requirements Documentation]] - document - docs/requirements/README.md
+- [[ADR-008-progressive-trust-levels]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[ADR-008 Progressive Trust Levels for Agents]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Consequences_7]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Context_10]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Decision_10]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Mitigation_3]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Negative Consequences_6]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Positive Consequences_6]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Progressive Controls]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Status_10]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Trust Calculation]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Trust Levels (0-4)]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
 
 ## Live Query (requires Dataview plugin)
 

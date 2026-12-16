@@ -1,23 +1,20 @@
 ---
-source_file: "gateway/tests/test_scanner_integration_coverage.py"
+source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "_age"
-location: "L49"
+community: "_run_lock"
+location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_age
+  - community/_run_lock
 ---
 
 # _age()
 
 ## Connections
-- [[dot-test_clean_fresh_and_stale_reports()]] - `calls` [EXTRACTED]
-- [[dot-test_malware_30h_old_scan_measured()]] - `calls` [EXTRACTED]
-- [[dot-test_old_file_returns_false()]] - `calls` [EXTRACTED]
-- [[dot-test_two_day_old_clean_is_measured()]] - `calls` [EXTRACTED]
-- [[Path_74]] - `references` [EXTRACTED]
-- [[Set a file's mtime to `hours` hours in the past.]] - `rationale_for` [EXTRACTED]
-- [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
+- [[Path_35]] - `references` [EXTRACTED]
+- [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
+- [[test_lock_without_an_owner_falls_back_to_its_age()]] - `calls` [EXTRACTED]
+- [[test_old_lock_with_a_live_owner_is_respected()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_age
+#graphify/code #graphify/EXTRACTED #community/_run_lock

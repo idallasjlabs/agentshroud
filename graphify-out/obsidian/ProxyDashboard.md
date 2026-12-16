@@ -12,7 +12,7 @@ tags:
 # ProxyDashboard
 
 ## Connections
-- [[dot-__init__()_81]] - `method` [EXTRACTED]
+- [[dot-__init__()_41]] - `method` [EXTRACTED]
 - [[dot-get_display()]] - `method` [EXTRACTED]
 - [[dot-get_report()]] - `method` [EXTRACTED]
 - [[dot-record_message_proxied()]] - `method` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-update_canary()]] - `method` [EXTRACTED]
 - [[dot-update_direct_access()]] - `method` [EXTRACTED]
 - [[Collects status from all security components and generates reports.]] - `rationale_for` [EXTRACTED]
-- [[proxy_status.py_2]] - `contains` [EXTRACTED]
+- [[proxy_status.py]] - `contains` [EXTRACTED]
 - [[test_dashboard_audit_broken()]] - `calls` [EXTRACTED]
 - [[test_dashboard_audit_status()]] - `calls` [EXTRACTED]
 - [[test_dashboard_canary_failed()]] - `calls` [EXTRACTED]

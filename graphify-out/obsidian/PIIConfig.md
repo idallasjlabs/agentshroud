@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "PIIConfig"
+community: "lifespan.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/lifespanpy
 ---
 
 # PIIConfig
 
 ## Connections
-- [[dot-__init__()_101]] - `references` [EXTRACTED]
-- [[dot-__init__()_17]] - `references` [EXTRACTED]
+- [[dot-__init__()_214]] - `references` [EXTRACTED]
+- [[dot-__init__()]] - `references` [EXTRACTED]
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-default_config()]] - `calls` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
@@ -59,11 +59,11 @@ tags:
 - [[TestSecurityPipelineChainLatency]] - `uses` [INFERRED]
 - [[TestSetConfig]] - `uses` [INFERRED]
 - [[TestToolResultPIIConfig]] - `uses` [INFERRED]
-- [[TestToolResultSanitizer]] - `uses` [INFERRED]
+- [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[ToolResultPIIConfig]] - `uses` [INFERRED]
-- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[_app_state()]] - `calls` [EXTRACTED]
 - [[_make_pii_sanitizer()]] - `calls` [EXTRACTED]
-- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
+- [[_make_pipeline()]] - `calls` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[_presidio_sanitizer()]] - `calls` [EXTRACTED]
 - [[_regex_sanitizer()]] - `calls` [EXTRACTED]
@@ -73,14 +73,14 @@ tags:
 - [[full_pipeline_config()]] - `uses` [INFERRED]
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[pii_config()_1]] - `uses` [INFERRED]
 - [[pii_config()]] - `uses` [INFERRED]
 - [[profiles.py]] - `imports` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
+- [[run()_5]] - `calls` [INFERRED]
 - [[sanitizer()]] - `uses` [INFERRED]
 - [[sanitizer()_2]] - `uses` [INFERRED]
-- [[sanitizer.py_2]] - `imports` [EXTRACTED]
+- [[sanitizer.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[test_block_credentials.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
@@ -113,4 +113,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

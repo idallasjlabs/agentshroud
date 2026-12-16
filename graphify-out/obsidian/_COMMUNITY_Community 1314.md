@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1314
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[bsp_iot_button_create()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
-- [[button_handle_t_2]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
-- [[esp-bsp.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
-- [[esp_err_t_5]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/bsp/esp-bsp.h
+- [[Container Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Container Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Container Won't Stop (Stuck in Stopping)]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Exit Code Reference]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[OOM Kill (Exit Code 137)]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Port Already in Use]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Read-Only Filesystem Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[Related Notes_40]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
+- [[`no-new-privileges` Security Denial]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +24,9 @@ members: 4
 TABLE source_file, type FROM #community/Community_1314
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Container Errors_1]] - degree 2, connects to 1 community

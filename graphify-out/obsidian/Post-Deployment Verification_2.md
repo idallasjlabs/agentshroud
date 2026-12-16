@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-ps.md"
+source_file: ".cursor/agents/i-ps.md"
 type: "document"
 community: "Pre-Deployment Checklist"
 location: "L152"

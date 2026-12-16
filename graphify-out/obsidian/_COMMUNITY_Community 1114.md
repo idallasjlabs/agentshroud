@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1114
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[1. Accomplishments This Phase]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[featureterminal-control-center (1 commit)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[featureweb-control-center (2 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p0pipeline-wiring (4 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p1middleware-modules (3 commits, builds on p0)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p2network-modules (3 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p3infra-modules (0 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[.test_10_x_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_127_0_0_1_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_169_254_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_decimal_ip_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_hex_ip_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv4_mapped_ipv6_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv6_loopback_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_localhost_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_public_ip_allowed()_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestSSRFBlocking]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[1. Accomplishments This Phase]] - degree 7, connects to 1 community
+- [[TestSSRFBlocking]] - degree 12, connects to 1 community

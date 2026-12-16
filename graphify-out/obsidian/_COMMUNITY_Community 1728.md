@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1728
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[script.md (Vulcan-approved dialogue input)]] - concept - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[AgentShroud — Diagram Library]] - document - docs/diagrams/README.md
+- [[Diagrams Not Yet Implemented]] - document - docs/diagrams/README.md
+- [[Index]] - document - docs/diagrams/README.md
+- [[Priority Reading Order]] - document - docs/diagrams/README.md
+- [[diagramsREADME_6]] - document - docs/diagrams/README.md
 
 ## Live Query (requires Dataview plugin)
 

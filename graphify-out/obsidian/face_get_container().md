@@ -12,7 +12,7 @@ tags:
 # face_get_container()
 
 ## Connections
-- [[lv_obj_t]] - `references` [EXTRACTED]
+- [[lv_obj_t_1]] - `references` [EXTRACTED]
 - [[lvgl_kawaii_face.c]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lvgl_kawaii_facec

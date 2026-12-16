@@ -43,9 +43,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
-- 1 edge to [[_COMMUNITY_AgentShroud — Master Feature List (Everything Ever Mentioned)]]
 - 1 edge to [[_COMMUNITY_v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]]
 - 1 edge to [[_COMMUNITY_AgentShroud™ v0.8.0 Watchtower — Complete Feature List]]
+- 1 edge to [[_COMMUNITY_AgentShroud — Master Feature List (Everything Ever Mentioned)]]
 
 ## Top bridge nodes
 - [[v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]] - degree 17, connects to 2 communities

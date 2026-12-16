@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1308
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_2]] - document - .cursor/agents/sad.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_2]] - document - .cursor/agents/sad.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_2]] - document - .cursor/agents/sad.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_2]] - document - .cursor/agents/sad.md
-- [[SECTION 13 — QUICK REFERENCE CARD_2]] - document - .cursor/agents/sad.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_2]] - document - .cursor/agents/sad.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_2]] - document - .cursor/agents/sad.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_2]] - document - .cursor/agents/sad.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_2]] - document - .cursor/agents/sad.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_2]] - document - .cursor/agents/sad.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_2]] - document - .cursor/agents/sad.md
-- [[SECTION 8 — DATA FLOW_2]] - document - .cursor/agents/sad.md
-- [[SECTION 9 — ERROR CATALOG_2]] - document - .cursor/agents/sad.md
-- [[System Audit & Documentation_2]] - document - .cursor/agents/sad.md
-- [[sad_1]] - document - .cursor/agents/sad.md
+- [[Key Endpoints_1]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[Purpose_72]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[Pydantic Models]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[Related Notes_34]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[Responsibilities_45]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[Runtime Engine Integration]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[Security_7]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[api.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[api.py]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +24,9 @@ members: 15
 TABLE source_file, type FROM #community/Community_1308
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[api.py]] - degree 2, connects to 1 community

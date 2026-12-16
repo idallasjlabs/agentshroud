@@ -1,17 +1,17 @@
 ---
-source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
+source_file: ".llm_settings/docs/CONFIGURATION_SUMMARY.md"
 type: "document"
-community: "Browser-Fetch Skill for 1Password Share Links"
-location: "L381"
+community: "AI Tools Configuration Summary"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser-Fetch_Skill_for_1Password_Share_Links
+  - community/AI_Tools_Configuration_Summary
 ---
 
 # Quick Reference
 
 ## Connections
-- [[Browser-Fetch Skill for 1Password Share Links]] - `contains` [EXTRACTED]
+- [[AI Tools Configuration Summary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser-Fetch_Skill_for_1Password_Share_Links
+#graphify/document #graphify/EXTRACTED #community/AI_Tools_Configuration_Summary

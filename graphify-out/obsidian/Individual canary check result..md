@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary.py"
 type: "rationale"
-community: "test_canary.py"
+community: "lifespan"
 location: "L33"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/lifespan
 ---
 
 # Individual canary check result.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CanaryCheck]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_canarypy
+#graphify/rationale #graphify/EXTRACTED #community/lifespan

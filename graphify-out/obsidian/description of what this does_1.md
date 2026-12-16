@@ -12,9 +12,9 @@ tags:
 # <description of what this does>
 
 ## Connections
-- [[Quality Checklist_11]] - `contains` [EXTRACTED]
-- [[System Prompt_5]] - `contains` [EXTRACTED]
-- [[User Prompt Template_4]] - `contains` [EXTRACTED]
+- [[Quality Checklist_1]] - `contains` [EXTRACTED]
+- [[System Prompt_1]] - `contains` [EXTRACTED]
+- [[User Prompt Template_1]] - `contains` [EXTRACTED]
 - [[athenaSKILL]] - `contains` [EXTRACTED]
 - [[cheatsheet_1]] - `contains` [EXTRACTED]
 

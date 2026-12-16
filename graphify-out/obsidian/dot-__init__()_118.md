@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/oauth_service.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "EdgeOAuthService"
-location: "L67"
+community: "DraftEntry"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/DraftEntry
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_119]] - `calls` [EXTRACTED]
-- [[EdgeOAuthService]] - `method` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[Notify]] - `references` [EXTRACTED]
-- [[TokenService]] - `references` [EXTRACTED]
-- [[VendorProfile]] - `references` [EXTRACTED]
+- [[_FakeFetcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

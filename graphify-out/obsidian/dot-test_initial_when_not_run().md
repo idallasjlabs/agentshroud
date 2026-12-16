@@ -12,7 +12,7 @@ tags:
 # .test_initial_when_not_run()
 
 ## Connections
-- [[TestScoreMalwareDefense_1]] - `method` [EXTRACTED]
+- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
 - [[_score_malware_defense()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

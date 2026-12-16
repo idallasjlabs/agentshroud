@@ -1,87 +1,43 @@
 ---
 type: community
-members: 74
+members: 30
 ---
 
 # Community 307
 
-**Members:** 74 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[.__init__()_32]] - code - gateway/proxy/a2a_proxy.py
-- [[.__init__()_33]] - code - gateway/proxy/a2a_proxy.py
-- [[.__init__()_146]] - code - gateway/tests/test_a2a_integration.py
-- [[.__init__()_150]] - code - gateway/tests/test_a2a_proxy.py
-- [[._audit()]] - code - gateway/proxy/a2a_proxy.py
-- [[._decide()]] - code - gateway/security/a2a_policy.py
-- [[._handle()_1]] - code - gateway/tests/test_a2a_integration.py
-- [[._record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
-- [[._tier_for()]] - code - gateway/security/a2a_policy.py
-- [[.close()_9]] - code - gateway/proxy/a2a_proxy.py
-- [[.extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
-- [[.forward()]] - code - gateway/proxy/a2a_proxy.py
-- [[.forward()_3]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[.log_event()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[.parse_jsonrpc_request()]] - code - gateway/proxy/a2a_proxy.py
-- [[.process_agent_card_request()]] - code - gateway/proxy/a2a_proxy.py
-- [[.process_inbound_request()]] - code - gateway/proxy/a2a_proxy.py
-- [[.resolve_peer_id()]] - code - gateway/proxy/a2a_proxy.py
-- [[A plain default-deny (unknownunlisted peer) is a routing decision, not     evid]] - rationale - gateway/tests/test_a2a_trust_scoring.py
-- [[A2AMethod]] - code - gateway/security/a2a_policy.py
-- [[A2APeerTestDouble]] - code - gateway/tests/test_a2a_integration.py
-- [[A2APolicyEngine]] - code - gateway/proxy/a2a_proxy.py
-- [[A2APolicyEngine_1]] - code - gateway/security/a2a_policy.py
-- [[A2AProxy]] - code - gateway/proxy/a2a_proxy.py
-- [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
-- [[Any_21]] - code - gateway/proxy/a2a_proxy.py
-- [[Canonical (v1.0 PascalCase) A2A JSON-RPC methods this engine governs.]] - rationale - gateway/security/a2a_policy.py
-- [[Decides allow  deny  require-approval for inbound A2A requests.      Usage]] - rationale - gateway/security/a2a_policy.py
-- [[Flatten an A2A Message's `parts` array to plain text for PII         scanning.]] - rationale - gateway/proxy/a2a_proxy.py
-- [[GET .well-knownagent-card.json — never policy-gated (the A2A         spec requ]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Hermes A2A Plugin Upstream Gaps (83701, 8053480779, 78298, 77872, 81042)]] - concept - docs/security/threat-model.md
-- [[HermesA2AForwarder]] - code - gateway/proxy/a2a_proxy.py
-- [[Minimal JSON-RPC 2.0 responder standing in for a real A2A peer.      Explicitly]] - rationale - gateway/tests/test_a2a_integration.py
-- [[Negative control for the SSRF suite above — a genuinely public     callback URL]] - rationale - gateway/tests/test_a2a_integration.py
-- [[Parse a JSON-RPC 2.0 A2A request body into methodtask_id         callback_url.]] - rationale - gateway/proxy/a2a_proxy.py
-- [[ParsedA2ARequest]] - code - gateway/proxy/a2a_proxy.py
-- [[Real HTTP forwarder to Hermes's internal A2A JSON-RPC listener.      Matches the]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Record a typed violation against the peer's trust score for the         two A2A-]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Request_8]] - code - gateway/tests/test_a2a_integration.py
-- [[Resolve peer identity from the Authorization Bearer token.          Never falls]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Response]] - code - gateway/tests/test_a2a_integration.py
-- [[Result of proxying a single inbound A2A request.]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Return a copy of raw_body with the first text Part's content replaced     by the]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Terminates inbound A2A HTTP requests, enforces policy, forwards.      Usage]] - rationale - gateway/proxy/a2a_proxy.py
-- [[TrustManager_2]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[Unambiguous malicious intent — immediate demotion, not a slow decay.]] - rationale - gateway/tests/test_a2a_trust_scoring.py
-- [[Upstream A2A Gap 78298 — SSRF Push-Notification Callback URL Bypass]] - concept - gateway/tests/test_a2a_integration.py
-- [[Upstream A2A Gap 83701 — TaskContextId Collision Hijack]] - concept - gateway/tests/test_a2a_integration.py
-- [[Upstream Hermes Gap 80534 — Peer Identity Resolved From SocketX-Forwarded-For Instead Of Bearer Token]] - concept - gateway/tests/test_a2a_proxy.py
-- [[_Event]] - code - gateway/tests/test_a2a_proxy.py
-- [[_StubForwarder_1]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[_jsonrpc()]] - code - gateway/tests/test_a2a_integration.py
-- [[_jsonrpc()_2]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
-- [[a2a_proxy.py]] - code - gateway/proxy/a2a_proxy.py
-- [[alice legitimately creates a task; bob (a distinct, also-allowlisted     peer) a]] - rationale - gateway/tests/test_a2a_integration.py
-- [[test_a2a_integration.py]] - code - gateway/tests/test_a2a_integration.py
-- [[test_a2a_ssrf_callback_is_a_severe_violation_by_default()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_a2a_ssrf_callback_penalty_matches_malicious_intent_tier()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_a2a_task_ownership_violation_has_a_configured_penalty_heavier_than_generic_policy()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_a2a_trust_scoring.py]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_a2a_violation_types_exist()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - code - gateway/tests/test_a2a_integration.py
-- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - code - gateway/tests/test_a2a_integration.py
-- [[test_double_peer()]] - code - gateway/tests/test_a2a_integration.py
-- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - code - gateway/tests/test_a2a_integration.py
-- [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - code - gateway/tests/test_a2a_integration.py
-- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - code - gateway/tests/test_a2a_integration.py
-- [[test_proxy_without_trust_manager_does_not_raise()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_task_ownership_violation_records_a2a_violation_type()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[trust_manager is an optional dependency — a proxy built without one     (e.g. be]] - rationale - gateway/tests/test_a2a_trust_scoring.py
-- [[trust_manager()_1]] - code - gateway/tests/test_a2a_trust_scoring.py
+- [[.agentsagentssav]] - document - .agents/agents/sav.md
+- [[.cursoragentssav]] - document - .cursor/agents/sav.md
+- [[.ompagentssav]] - document - .omp/agents/sav.md
+- [[.opencodeagentssav]] - document - .opencode/agents/sav.md
+- [[Architecture Overview]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Complete System Diagram]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
+- [[Crash Recovery_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Data Flow]] - document - docs/vault/01 - Architecture/Data Flow.md
+- [[Error Index]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
+- [[First Time Setup_1]] - document - docs/vault/08 - Runbooks/First Time Setup.md
+- [[Full System Flowchart_1]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
+- [[Full System Flowchart]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
+- [[Home]] - document - docs/vault/00 - START HERE/Home.md
+- [[Kill Switch Procedure_1]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Legend]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
+- [[Quick Reference]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Related Notes_23]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
+- [[Restart Procedure]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Shutdown & Recovery_1]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Startup Flow Diagram (vault note)]] - document - docs/vault/09 - Diagrams/Startup Flow Diagram.md
+- [[Startup Sequence_1]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[i-sav README (System Audit Vault)]] - document - docker/config/hermes/skills/i-sav/README.md
+- [[i-sav SKILL (System Audit Vault, Obsidian)]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[i-sav.agent]] - document - .github/agents/i-sav.agent.md
+- [[main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[mcp_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[openclawskillsi-savSKILL]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[pipeline.py]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[router.py_1]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[savSKILL]] - document - .agents/skills/sav/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -91,20 +47,70 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 11]]
-- 27 edges to [[_COMMUNITY_Community 116]]
-- 21 edges to [[_COMMUNITY_Community 111]]
-- 20 edges to [[_COMMUNITY_Community 947]]
-- 6 edges to [[_COMMUNITY_Community 221]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 744]]
+- 1 edge to [[_COMMUNITY_Community 746]]
+- 1 edge to [[_COMMUNITY_Community 748]]
+- 1 edge to [[_COMMUNITY_Community 750]]
+- 1 edge to [[_COMMUNITY_Community 788]]
+- 1 edge to [[_COMMUNITY_Community 789]]
+- 1 edge to [[_COMMUNITY_Community 790]]
+- 1 edge to [[_COMMUNITY_Community 791]]
+- 1 edge to [[_COMMUNITY_Community 795]]
+- 1 edge to [[_COMMUNITY_Community 796]]
+- 1 edge to [[_COMMUNITY_Community 798]]
+- 1 edge to [[_COMMUNITY_Community 799]]
+- 1 edge to [[_COMMUNITY_Community 800]]
+- 1 edge to [[_COMMUNITY_Community 859]]
+- 1 edge to [[_COMMUNITY_Community 866]]
+- 1 edge to [[_COMMUNITY_Community 869]]
+- 1 edge to [[_COMMUNITY_Community 929]]
+- 1 edge to [[_COMMUNITY_Community 930]]
+- 1 edge to [[_COMMUNITY_Community 931]]
+- 1 edge to [[_COMMUNITY_Community 934]]
+- 1 edge to [[_COMMUNITY_Community 937]]
+- 1 edge to [[_COMMUNITY_Community 1002]]
+- 1 edge to [[_COMMUNITY_Community 1009]]
+- 1 edge to [[_COMMUNITY_Community 1010]]
+- 1 edge to [[_COMMUNITY_Community 1011]]
+- 1 edge to [[_COMMUNITY_Community 1086]]
+- 1 edge to [[_COMMUNITY_Community 1087]]
+- 1 edge to [[_COMMUNITY_Community 1088]]
+- 1 edge to [[_COMMUNITY_Community 1091]]
+- 1 edge to [[_COMMUNITY_Community 1153]]
+- 1 edge to [[_COMMUNITY_Community 1156]]
+- 1 edge to [[_COMMUNITY_Community 511]]
+- 1 edge to [[_COMMUNITY_Community 743]]
+- 1 edge to [[_COMMUNITY_Community 703]]
+- 1 edge to [[_COMMUNITY_Community 704]]
+- 1 edge to [[_COMMUNITY_Community 705]]
+- 1 edge to [[_COMMUNITY_Community 572]]
+- 1 edge to [[_COMMUNITY_Community 708]]
+- 1 edge to [[_COMMUNITY_Community 1394]]
+- 1 edge to [[_COMMUNITY_Community 777]]
+- 1 edge to [[_COMMUNITY_Community 1480]]
+- 1 edge to [[_COMMUNITY_Community 1314]]
+- 1 edge to [[_COMMUNITY_Community 1306]]
+- 1 edge to [[_COMMUNITY_Community 1386]]
+- 1 edge to [[_COMMUNITY_Community 1308]]
+- 1 edge to [[_COMMUNITY_Community 1309]]
+- 1 edge to [[_COMMUNITY_Community 1225]]
+- 1 edge to [[_COMMUNITY_Community 1487]]
+- 1 edge to [[_COMMUNITY_Community 1565]]
+- 1 edge to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 313]]
+- 1 edge to [[_COMMUNITY_Community 326]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 316]]
+- 1 edge to [[_COMMUNITY_Community 328]]
+- 1 edge to [[_COMMUNITY_Community 509]]
+- 1 edge to [[_COMMUNITY_Community 1228]]
+- 1 edge to [[_COMMUNITY_Community 660]]
+- 1 edge to [[_COMMUNITY_Community 1229]]
 
 ## Top bridge nodes
-- [[A2AMethod]] - degree 29, connects to 6 communities
-- [[A2APolicyEngine_1]] - degree 58, connects to 5 communities
-- [[_Event]] - degree 10, connects to 3 communities
-- [[A2AProxy]] - degree 37, connects to 2 communities
-- [[test_a2a_trust_scoring.py]] - degree 19, connects to 2 communities
+- [[Data Flow]] - degree 31, connects to 16 communities
+- [[Architecture Overview]] - degree 31, connects to 15 communities
+- [[Startup Sequence_1]] - degree 21, connects to 7 communities
+- [[Quick Reference]] - degree 8, connects to 3 communities
+- [[Shutdown & Recovery_1]] - degree 8, connects to 2 communities

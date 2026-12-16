@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "MCPServerConfig"
+community: "MCPPermissionManager"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/MCPPermissionManager
 ---
 
 # ConnectionPool
 
 ## Connections
-- [[dot-__init__()_53]] - `calls` [EXTRACTED]
-- [[dot-__init__()_69]] - `method` [EXTRACTED]
+- [[dot-__init__()_87]] - `calls` [EXTRACTED]
+- [[dot-__init__()_85]] - `method` [EXTRACTED]
 - [[dot-get_or_create()]] - `method` [EXTRACTED]
 - [[dot-remove()]] - `method` [EXTRACTED]
 - [[dot-stop_all()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[MCPTransport]] - `uses` [INFERRED]
 - [[Pool of connections to MCP servers.]] - `rationale_for` [EXTRACTED]
 - [[TestConnectionPool]] - `uses` [INFERRED]
-- [[mcp_proxy.py_2]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `contains` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

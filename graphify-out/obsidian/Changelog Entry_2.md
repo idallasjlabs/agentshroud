@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-tw.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
-location: "L183"
+community: ".agents/skills/i-tw/SKILL.md"
+location: "L181"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/agents/skills/i-tw/SKILLmd
 ---
 
 # Changelog Entry
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[→ {site site1, test_mode True, output_prefix _testsite1}_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd

@@ -15,7 +15,7 @@ tags:
 - [[The verdict for one advisory.]] - `rationale_for` [EXTRACTED]
 - [[final_status()]] - `references` [EXTRACTED]
 - [[render_gap_report()]] - `references` [EXTRACTED]
-- [[rewrite_registry_text()]] - `references` [EXTRACTED]
+- [[rewrite_registry_text()_1]] - `references` [EXTRACTED]
 - [[summarize()]] - `references` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 - [[triage_agent()]] - `references` [EXTRACTED]

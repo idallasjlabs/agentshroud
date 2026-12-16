@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 886
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_all_pass()_1]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_empty_host_list_is_not_ok()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_mixed_pass_fail_unreachable()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_on_host_callback_invoked_per_host()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_output_tail_is_truncated()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_runner_exception_marks_unreachable()]] - code - gateway/tests/test_multi_host_test.py
-- [[Return a runner that looks up (exit_code, output) by host name.]] - rationale - gateway/tests/test_multi_host_test.py
-- [[Run ``command`` on each host via ``runner`` and aggregate the results.      A ru]] - rationale - gateway/tools/multi_host_test.py
-- [[TestRunMultiHost]] - code - gateway/tests/test_multi_host_test.py
-- [[_fake_runner()]] - code - gateway/tests/test_multi_host_test.py
-- [[run_multi_host()]] - code - gateway/tools/multi_host_test.py
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 13 — QUICK REFERENCE CARD_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 8 — DATA FLOW_5]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 9 — ERROR CATALOG_5]] - document - .github/agents/i-sad.agent.md
+- [[System Audit & Documentation_5]] - document - .github/agents/i-sad.agent.md
+- [[i-sad.agent]] - document - .github/agents/i-sad.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,17 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_886
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 785]]
-- 4 edges to [[_COMMUNITY_Community 514]]
-- 3 edges to [[_COMMUNITY_Community 973]]
-- 2 edges to [[_COMMUNITY_Community 1072]]
-- 1 edge to [[_COMMUNITY_Community 942]]
-- 1 edge to [[_COMMUNITY_Community 1073]]
-- 1 edge to [[_COMMUNITY_Community 1172]]
-
-## Top bridge nodes
-- [[run_multi_host()]] - degree 15, connects to 7 communities
-- [[TestRunMultiHost]] - degree 10, connects to 3 communities
-- [[_fake_runner()]] - degree 10, connects to 2 communities

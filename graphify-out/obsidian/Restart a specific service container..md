@@ -12,6 +12,6 @@ tags:
 # Restart a specific service container.
 
 ## Connections
-- [[restart_service()_2]] - `rationale_for` [EXTRACTED]
+- [[restart_service()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/apipy

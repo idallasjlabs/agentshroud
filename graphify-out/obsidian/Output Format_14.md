@@ -1,17 +1,18 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".opencode/agents/athena.md"
 type: "document"
-community: "Skill: Security Review (SEC)"
-location: "L84"
+community: "Athena — Knowledge Distiller"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Security_Review_SEC
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_7]] - `contains` [EXTRACTED]
+- [[show_notes_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

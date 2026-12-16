@@ -12,7 +12,7 @@ tags:
 # test_log_audit_survives_app_state_failure()
 
 ## Connections
-- [[_boom()_7]] - `indirect_call` [INFERRED]
+- [[_boom()_21]] - `indirect_call` [INFERRED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 

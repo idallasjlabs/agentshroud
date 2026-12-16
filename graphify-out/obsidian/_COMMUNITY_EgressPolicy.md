@@ -1,19 +1,18 @@
 ---
 type: community
-members: 47
+members: 44
 ---
 
 # EgressPolicy
 
-**Members:** 47 nodes
+**Members:** 44 nodes
 
 ## Members
 - [[dot-matches_domain()]] - code - gateway/security/egress_filter.py
 - [[dot-matches_ip()]] - code - gateway/security/egress_filter.py
 - [[dot-matches_port()]] - code - gateway/security/egress_filter.py
 - [[dot-set_agent_policy()]] - code - gateway/security/egress_filter.py
-- [[dot-setup_method()_7]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
+- [[dot-setup_method()_8]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
@@ -45,12 +44,10 @@ members: 47
 - [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
 - [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
 - [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Port 465 on an un-allowlisted domain is still denied in enforce mode.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
 - [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
 - [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
-- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
 - [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
 - [[http_connect_proxy policy allows CONNECT smtp.gmail.com465.]] - rationale - gateway/tests/test_egress_filter.py
@@ -64,23 +61,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_EgressAction]]
-- 10 edges to [[_COMMUNITY_EgressFilter]]
-- 6 edges to [[_COMMUNITY_EgressFilterConfig]]
-- 6 edges to [[_COMMUNITY__make_filter]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
+- 21 edges to [[_COMMUNITY_EgressAction]]
+- 16 edges to [[_COMMUNITY_EgressFilter]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_deep_security_test]]
-- 2 edges to [[_COMMUNITY_test_redteam_probes.py]]
-- 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_FileSandbox]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_MetadataGuard]]
+- 2 edges to [[_COMMUNITY_EncryptedStore]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_test_security_integration.py]]
 - 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes
-- [[EgressPolicy]] - degree 58, connects to 14 communities
+- [[EgressPolicy]] - degree 58, connects to 11 communities
 - [[TestEgressSSRF]] - degree 14, connects to 3 communities
 - [[dot-test_connect_proxy_policy_allows_smtp_gmail_465()]] - degree 4, connects to 2 communities
 - [[dot-test_connect_proxy_policy_allows_smtp_mail_me_587()]] - degree 4, connects to 2 communities

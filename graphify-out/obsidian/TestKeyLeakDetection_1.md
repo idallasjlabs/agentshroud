@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "asyncio"
+community: "TestKeyLeakDetection"
 location: "L573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestKeyLeakDetection
 ---
 
 # TestKeyLeakDetection
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_make_vault_pipeline()]] - `method` [EXTRACTED]
 - [[dot-_passthrough_pii()]] - `method` [EXTRACTED]
-- [[dot-test_clean_response_passes_unchanged()_1]] - `method` [EXTRACTED]
+- [[dot-test_clean_response_passes_unchanged()]] - `method` [EXTRACTED]
 - [[dot-test_detector_failure_fails_closed_for_non_owner()]] - `method` [EXTRACTED]
 - [[dot-test_generic_key_pattern_audited_but_not_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_key_leak_increments_sanitized_stat_and_audits()]] - `method` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[test_pipeline_unit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestKeyLeakDetection

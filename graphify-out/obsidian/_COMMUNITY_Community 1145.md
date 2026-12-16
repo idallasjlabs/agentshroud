@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1145
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Browser Fetch Skill]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Features_5]] - document - skills/custom/browser-fetch/SKILL.md
-- [[SKILL_202]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Security_27]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Usage_144]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Use Cases_3]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Daedalus — Concept Illustrator_9]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Input Requirements_67]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Output Format_92]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Persona_51]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Quality Checklist_59]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Role_245]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[System Prompt_51]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[architecture.puml (PlantUML)_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[diagramsREADME_7]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[flow.mmd (Mermaid)_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[hermesskillsi-daedalusSKILL]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

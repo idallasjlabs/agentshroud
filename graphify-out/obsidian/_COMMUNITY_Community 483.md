@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 483
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_8]] - document - .agents/skills/i-bs/SKILL.md
-- [[Brand Audit Checklist_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Brand System Components_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Color Token Definition_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Core Discipline Audit → Define → Apply → Enforce_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Deck  Slide Master Rules_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Dependencies_6]] - document - .agents/skills/i-bs/SKILL.md
-- [[Diagram Theme Block (Mermaid)_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[File & Directory Conventions_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[HTML  CSS Brand Variables_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Patterns by Output Type_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Role_45]] - document - .agents/skills/i-bs/SKILL.md
-- [[Rules_8]] - document - .agents/skills/i-bs/SKILL.md
-- [[SKILL_13]] - document - .agents/skills/i-bs/SKILL.md
-- [[Skill Branding Specialist (BS)_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Typography Scale_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Validate contrast ratio_1]] - document - .agents/skills/i-bs/SKILL.md
-- [[Voice & Tone Guide_1]] - document - .agents/skills/i-bs/SKILL.md
+- [[graphify_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[For --update and --cluster-only_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[For graphify add and --watch_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[For graphify query_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[For the commit hook and native CLAUDE.md integration_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Honesty Rules_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Interpreter guard for subcommands_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Part A - Structural extraction for code files_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Part B - Semantic extraction (parallel subagents)_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Part C - Merge AST + semantic into final extraction_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 1 - Ensure graphify is installed_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 2 - Detect files_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 2.5 - Video and audio (only if video files detected)_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 3 - Extract entities and relationships_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 5 - Label communities_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[Usage_100]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[What You Must Do When Invoked_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[What graphify is for_1]] - document - docker/config/openclaw/skills/graphify/SKILL.md
+- [[openclawskillsgraphifySKILL]] - document - docker/config/openclaw/skills/graphify/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +39,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_483
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 117]]
-
-## Top bridge nodes
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_1]] - degree 10, connects to 1 community
-- [[Skill Branding Specialist (BS)_1]] - degree 8, connects to 1 community
-- [[Validate contrast ratio_1]] - degree 2, connects to 1 community

@@ -1,18 +1,18 @@
 ---
-source_file: "docker/scripts/security-scheduler.sh"
+source_file: "scripts/openclaw_triage.sh"
 type: "code"
-community: "security-scheduler.sh"
-location: "L24"
+community: "openclaw_triage.sh"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/security-schedulersh
+  - community/openclaw_triagesh
 ---
 
 # log()
 
 ## Connections
-- [[security-scheduler.sh]] - `defines` [EXTRACTED]
-- [[security-scheduler.sh script]] - `calls` [EXTRACTED]
+- [[openclaw_triage.sh]] - `defines` [EXTRACTED]
+- [[openclaw_triage.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/security-schedulersh
+#graphify/code #graphify/EXTRACTED #community/openclaw_triagesh

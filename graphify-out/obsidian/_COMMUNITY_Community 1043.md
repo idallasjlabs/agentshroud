@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1043
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_32]] - document - .omp/agents/i-bs.md
-- [[Brand Audit Checklist_4]] - document - .omp/agents/i-bs.md
-- [[Brand System Components_4]] - document - .omp/agents/i-bs.md
-- [[Color Token Definition_4]] - document - .omp/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce_4]] - document - .omp/agents/i-bs.md
-- [[Deck  Slide Master Rules_4]] - document - .omp/agents/i-bs.md
-- [[Dependencies_24]] - document - .omp/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)_4]] - document - .omp/agents/i-bs.md
-- [[File & Directory Conventions_4]] - document - .omp/agents/i-bs.md
-- [[HTML  CSS Brand Variables_4]] - document - .omp/agents/i-bs.md
-- [[Patterns by Output Type_4]] - document - .omp/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]] - document - .omp/agents/i-bs.md
-- [[Role_154]] - document - .omp/agents/i-bs.md
-- [[Rules_32]] - document - .omp/agents/i-bs.md
-- [[Skill Branding Specialist (BS)_4]] - document - .omp/agents/i-bs.md
-- [[Typography Scale_4]] - document - .omp/agents/i-bs.md
-- [[Validate contrast ratio_4]] - document - .omp/agents/i-bs.md
-- [[Voice & Tone Guide_4]] - document - .omp/agents/i-bs.md
-- [[i-bs_2]] - document - .omp/agents/i-bs.md
+- [[.ompagentsi-tdd]] - document - .omp/agents/i-tdd.md
+- [[Anti-Patterns to Flag_8]] - document - .omp/agents/i-tdd.md
+- [[Core Discipline Red → Green → Refactor_3]] - document - .omp/agents/i-tdd.md
+- [[Glue Job Logic  →  test transformations outside Spark_3]] - document - .omp/agents/i-tdd.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_3]] - document - .omp/agents/i-tdd.md
+- [[Python  Boto3  AWS  →  `moto`_3]] - document - .omp/agents/i-tdd.md
+- [[Role_47]] - document - .omp/agents/i-tdd.md
+- [[Rules_8]] - document - .omp/agents/i-tdd.md
+- [[Skill Test-Driven Development (TDD)_3]] - document - .omp/agents/i-tdd.md
+- [[Stack-Specific Testing Patterns_3]] - document - .omp/agents/i-tdd.md
+- [[Step Function Input Validation_3]] - document - .omp/agents/i-tdd.md
+- [[Test Structure_3]] - document - .omp/agents/i-tdd.md
+- [[Zabbix API  →  `unittest.mock`_3]] - document - .omp/agents/i-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

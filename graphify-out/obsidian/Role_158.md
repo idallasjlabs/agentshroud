@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-data.md"
+source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 1938"
-location: "L9"
+community: "Community 297"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1938
+  - community/Community_297
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_4]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1938
+#graphify/document #graphify/EXTRACTED #community/Community_297

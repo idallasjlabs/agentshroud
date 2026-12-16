@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1776
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[esp_log.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/esp_log.h
+- [[log()_2]] - code - scripts/openclaw_triage.sh
+- [[openclaw_triage.sh]] - code - scripts/openclaw_triage.sh
+- [[openclaw_triage.sh script]] - code - scripts/openclaw_triage.sh
+- [[save_cmd()]] - code - scripts/openclaw_triage.sh
+- [[save_shell()]] - code - scripts/openclaw_triage.sh
 
 ## Live Query (requires Dataview plugin)
 

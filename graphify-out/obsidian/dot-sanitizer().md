@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIISanitizer"
+community: "lifespan.py"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/lifespanpy
 ---
 
 # .sanitizer()
@@ -15,6 +15,6 @@ tags:
 - [[PIIConfig]] - `calls` [EXTRACTED]
 - [[PIISanitizer]] - `calls` [EXTRACTED]
 - [[TestPIISanitizerPerformance]] - `method` [EXTRACTED]
-- [[fixture_24]] - `references` [EXTRACTED]
+- [[fixture_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-002-default-allow-security-philosophy.md"
+source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
 type: "document"
-community: "ADR-002: Default-Allow Security Philosophy"
-location: "L62"
+community: "ADR-001: Transparent Proxy vs Agent Modification"
+location: "L78"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-002_Default-Allow_Security_Philosophy
+  - community/ADR-001_Transparent_Proxy_vs_Agent_Modification
 ---
 
 # Mitigation Strategies
 
 ## Connections
-- [[Consequences_5]] - `contains` [EXTRACTED]
+- [[Consequences_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-002_Default-Allow_Security_Philosophy
+#graphify/document #graphify/EXTRACTED #community/ADR-001_Transparent_Proxy_vs_Agent_Modification

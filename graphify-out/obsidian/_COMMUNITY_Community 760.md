@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 760
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Role_284]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Rules_61]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[SKILL_190]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 1 — Survey the Repo_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 2 — Answer Six Questions_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 3 — Write SESSION_PROMPT_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 4 — Write the File_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 5 — Inject into All Three LLMs_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 6 — Confirm_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Trigger_8]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Workflow Survey → Draft → Inject → Confirm_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Any_74]] - code
+- [[Frequencies well below the Nyquist (≤3 kHz) must pass through with minimal…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Kaiser-windowed sinc anti-aliasing filter suppresses content above the output…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Resample raw S16LE mono PCM from src_rate Hz to dst_rate Hz. For…]] - rationale - voice_gateway/tts.py
+- [[Return text suitable for TTS synthesis on the ESP32 voice interface. Two…]] - rationale - voice_gateway/tts.py
+- [[Split an agent reply into ordered sentence-sized TTS chunks. Applies…]] - rationale - voice_gateway/tts.py
+- [[Synthesize text to raw S16LE PCM mono audio bytes at TARGET_SAMPLE_RATE.…]] - rationale - voice_gateway/tts.py
+- [[Text-to-Speech using Kokoro (local neural TTS, outputs S16LE PCM).]] - rationale - voice_gateway/tts.py
+- [[_get_pipeline()]] - code - voice_gateway/tts.py
+- [[_resample_s16le_mono()]] - code - voice_gateway/tts.py
+- [[normalize_for_speech()]] - code - voice_gateway/tts.py
+- [[split_for_speech()]] - code - voice_gateway/tts.py
+- [[synthesize()]] - code - voice_gateway/tts.py
+- [[test_resample_antialias_attenuates_above_nyquist()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_resample_passband_preserved()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_empty_text_returns_empty()]] - code - gateway/tests/test_voice_gateway.py
+- [[tts.py]] - code - voice_gateway/tts.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +32,16 @@ members: 13
 TABLE source_file, type FROM #community/Community_760
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 1113]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+
+## Top bridge nodes
+- [[tts.py]] - degree 8, connects to 2 communities
+- [[normalize_for_speech()]] - degree 6, connects to 2 communities
+- [[split_for_speech()]] - degree 5, connects to 2 communities
+- [[_resample_s16le_mono()]] - degree 6, connects to 1 community
+- [[test_resample_antialias_attenuates_above_nyquist()]] - degree 3, connects to 1 community

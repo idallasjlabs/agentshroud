@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1913
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[xmind-generator-mcp (MCP server)]] - concept - docker/config/hermes/skills/i-mm/SKILL.md
+- [[.ompagentsi-data-ai-ot]] - document - .omp/agents/i-data-ai-ot.md
+- [[Playbook_25]] - document - .omp/agents/i-data-ai-ot.md
+- [[Testing types owned (priority order)_25]] - document - .omp/agents/i-data-ai-ot.md
+- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_3]] - document - .omp/agents/i-data-ai-ot.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,8 +1,8 @@
 ---
-source_file: ".opencode/agents/i-production.md"
+source_file: ".cursor/agents/i-production.md"
 type: "document"
 community: "Phase 3: MITIGATE (Rollback First!)"
-location: "L53"
+location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED

@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 542
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[AgentShroud Typography Guidelines]] - document - branding/typography/typography.md
-- [[Body Text]] - document - branding/typography/typography.md
-- [[CodeMonospace]] - document - branding/typography/typography.md
-- [[Do's_1]] - document - branding/typography/typography.md
-- [[Don'ts_1]] - document - branding/typography/typography.md
-- [[Font Families]] - document - branding/typography/typography.md
-- [[Font Weights]] - document - branding/typography/typography.md
-- [[Headings]] - document - branding/typography/typography.md
-- [[Inter Typeface (Primary)]] - concept - branding/typography/typography.md
-- [[JetBrains Mono Typeface (Monospace)]] - concept - branding/typography/typography.md
-- [[Letter Spacing]] - document - branding/typography/typography.md
-- [[Line Heights]] - document - branding/typography/typography.md
-- [[Mobile]] - document - branding/typography/typography.md
-- [[Monospace (CodeTechnical)]] - document - branding/typography/typography.md
-- [[Platform-Specific]] - document - branding/typography/typography.md
-- [[Primary Typeface]] - document - branding/typography/typography.md
-- [[Print]] - document - branding/typography/typography.md
-- [[Type Scale]] - document - branding/typography/typography.md
-- [[Usage Guidelines_2]] - document - branding/typography/typography.md
-- [[Web]] - document - branding/typography/typography.md
-- [[typography]] - document - branding/typography/typography.md
+- [[Test replacement for asyncio.wait_for — awaits coroutine directly._1]] - rationale - gateway/tests/test_image_verifier.py
+- [[Test replacement for asyncio.wait_for — raises TimeoutError. Closes the un-…_1]] - rationale - gateway/tests/test_image_verifier.py
+- [[Tests for gatewaysecurityimage_verifier.py. Covers - verify_image cosign…]] - rationale - gateway/tests/test_image_verifier.py
+- [[Verify an image signature using cosign keyless OIDC verification. Args…]] - rationale - gateway/security/image_verifier.py
+- [[Verify multiple image signatures concurrently. Returns Dict mapping image_ref…]] - rationale - gateway/security/image_verifier.py
+- [[_instant_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
+- [[_mock_verify()]] - code - gateway/tests/test_image_verifier.py
+- [[_mock_verify()_1]] - code - gateway/tests/test_image_verifier.py
+- [[_timeout_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
+- [[asyncio_78]] - code
+- [[image_verifier.py]] - code - gateway/security/image_verifier.py
+- [[test_cosign_fails_bad_signature()]] - code - gateway/tests/test_image_verifier.py
+- [[test_cosign_not_found()]] - code - gateway/tests/test_image_verifier.py
+- [[test_cosign_success()]] - code - gateway/tests/test_image_verifier.py
+- [[test_cosign_timeout()]] - code - gateway/tests/test_image_verifier.py
+- [[test_image_verifier.py]] - code - gateway/tests/test_image_verifier.py
+- [[test_verify_images_exception_handled()]] - code - gateway/tests/test_image_verifier.py
+- [[test_verify_images_mixed()]] - code - gateway/tests/test_image_verifier.py
+- [[verify_image()]] - code - gateway/security/image_verifier.py
+- [[verify_images()]] - code - gateway/security/image_verifier.py
+- [[verify_images exception from one task is caught, others continue.]] - rationale - gateway/tests/test_image_verifier.py
+- [[verify_images one succeeds, one fails → results keyed by ref.]] - rationale - gateway/tests/test_image_verifier.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +39,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[typography]] - degree 4, connects to 1 community
+- [[verify_images()]] - degree 7, connects to 1 community
+- [[test_cosign_fails_bad_signature()]] - degree 5, connects to 1 community
+- [[test_cosign_success()]] - degree 5, connects to 1 community

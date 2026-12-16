@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 2195"
+community: "Community 2031"
 location: "L578"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2195
+  - community/Community_2031
 ---
 
 # Key Files
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1) PROJECT IDENTITY]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2195
+#graphify/document #graphify/EXTRACTED #community/Community_2031

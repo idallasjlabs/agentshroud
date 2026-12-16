@@ -15,7 +15,7 @@ tags:
 - [[4 Architectural Gaps (No Existing Module)]] - `contains` [EXTRACTED]
 - [[Critical Finding]] - `contains` [EXTRACTED]
 - [[Implementation Notes_1]] - `contains` [EXTRACTED]
-- [[Loss Categories_9]] - `contains` [EXTRACTED]
+- [[Loss Categories_1]] - `contains` [EXTRACTED]
 - [[Red Team Engagement Plan (Pending)]] - `contains` [EXTRACTED]
 - [[Source_1]] - `contains` [EXTRACTED]
 - [[Tier 1 Must-Have (Deployment Blockers) — v0.7.0 Scope]] - `contains` [EXTRACTED]

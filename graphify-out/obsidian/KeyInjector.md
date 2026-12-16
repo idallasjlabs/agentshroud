@@ -12,7 +12,7 @@ tags:
 # KeyInjector
 
 ## Connections
-- [[dot-__init__()_27]] - `method` [EXTRACTED]
+- [[dot-__init__()_111]] - `method` [EXTRACTED]
 - [[dot-inject_for_request()]] - `method` [EXTRACTED]
 - [[dot-test_inject_auth_header()]] - `calls` [EXTRACTED]
 - [[dot-test_inject_fails_for_unscoped()]] - `calls` [EXTRACTED]

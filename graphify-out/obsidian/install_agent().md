@@ -16,6 +16,6 @@ tags:
 - [[install.sh script]] - `calls` [EXTRACTED]
 - [[launchdinstall.sh]] - `defines` [EXTRACTED]
 - [[plist_label()]] - `calls` [EXTRACTED]
-- [[say()]] - `calls` [EXTRACTED]
+- [[say()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/launchd/installsh

@@ -12,7 +12,7 @@ members: 5
 - [[dot-test_not_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_running_with_alerts_sets_timestamp()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_running_without_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestFalcoSummary_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestFalcoSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,5 +26,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY__w]]
 
 ## Top bridge nodes
-- [[TestFalcoSummary_1]] - degree 5, connects to 1 community
+- [[TestFalcoSummary]] - degree 5, connects to 1 community
 - [[dot-test_installed_not_running_is_clean_note()]] - degree 2, connects to 1 community

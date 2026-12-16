@@ -12,6 +12,6 @@ tags:
 # TrustManager._apply_decay(score, last_action_time)
 
 ## Connections
-- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Function Details_16]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/trust_managerpy

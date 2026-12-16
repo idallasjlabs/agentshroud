@@ -21,7 +21,7 @@ tags:
 - [[dot-test_on_host_callback_invoked_per_host()]] - `calls` [EXTRACTED]
 - [[dot-test_output_tail_is_truncated()]] - `calls` [EXTRACTED]
 - [[Return a runner that looks up (exit_code, output) by host name.]] - `rationale_for` [EXTRACTED]
-- [[_run()_3]] - `indirect_call` [INFERRED]
+- [[_run()]] - `indirect_call` [INFERRED]
 - [[test_multi_host_test.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run_multi_host

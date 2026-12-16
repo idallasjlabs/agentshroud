@@ -12,6 +12,6 @@ tags:
 # Bot Not Responding to Telegram Messages
 
 ## Connections
-- [[Common Issues_2]] - `contains` [EXTRACTED]
+- [[Common Issues_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Known_Log_Messages

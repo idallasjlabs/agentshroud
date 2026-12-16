@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/metadata_guard.py"
+source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "middleware.py"
-location: "L39"
+community: "AuditExportConfig"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/AuditExportConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[MetadataGuard]] - `method` [EXTRACTED]
+- [[AuditExportConfig]] - `references` [EXTRACTED]
+- [[AuditExporter]] - `method` [EXTRACTED]
+- [[AuditStore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/AuditExportConfig

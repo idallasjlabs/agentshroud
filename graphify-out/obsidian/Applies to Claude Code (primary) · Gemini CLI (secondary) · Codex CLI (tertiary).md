@@ -12,7 +12,7 @@ tags:
 # Applies to: Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)
 
 ## Connections
-- [[0) PRIME DIRECTIVE (NON-NEGOTIABLE)_1]] - `contains` [EXTRACTED]
+- [[0) PRIME DIRECTIVE (NON-NEGOTIABLE)_2]] - `contains` [EXTRACTED]
 - [[0.0) PROVE THE OUTCOME, NEVER THE STEPS (NON-NEGOTIABLE)]] - `contains` [EXTRACTED]
 - [[0.05) WEEKLY UPGRADES — UNATTENDED, AND ON DEMAND]] - `contains` [EXTRACTED]
 - [[0.1) MULTI-AGENT HIERARCHY]] - `contains` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[3) SDLC — HOW TO WORK IN THIS REPO]] - `contains` [EXTRACTED]
 - [[4) TEST-DRIVEN DEVELOPMENT (DEFAULT)]] - `contains` [EXTRACTED]
 - [[5) LANGUAGE & TOOLING STANDARDS]] - `contains` [EXTRACTED]
-- [[6) SECURITY & SAFETY REQUIREMENTS_1]] - `contains` [EXTRACTED]
+- [[6) SECURITY & SAFETY REQUIREMENTS]] - `contains` [EXTRACTED]
 - [[7) AGENTSHROUD-SPECIFIC CONSTRAINTS]] - `contains` [EXTRACTED]
 - [[8) OUTPUT FORMATTING CONTRACT]] - `contains` [EXTRACTED]
 - [[9) GOVERNANCE & DECISION-MAKING]] - `contains` [EXTRACTED]

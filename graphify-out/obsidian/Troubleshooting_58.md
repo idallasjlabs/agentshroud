@@ -1,22 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/SKILL.md"
+source_file: "docs/setup-telegram.md"
 type: "document"
-community: "Community 193"
-location: "L317"
+community: "Community 1085"
+location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_1085
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_8]] - `contains` [EXTRACTED]
-- [[Browser timeout_9]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_9]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_8]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_9]] - `contains` [EXTRACTED]
-- [[SecureBrowser - Enterprise Secure Browser Automation]] - `contains` [EXTRACTED]
+- [[Telegram Channel Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_193
+#graphify/document #graphify/EXTRACTED #community/Community_1085

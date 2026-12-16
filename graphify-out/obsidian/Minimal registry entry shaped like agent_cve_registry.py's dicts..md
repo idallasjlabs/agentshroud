@@ -12,6 +12,6 @@ tags:
 # Minimal registry entry shaped like agent_cve_registry.py's dicts.
 
 ## Connections
-- [[_entry()_1]] - `rationale_for` [EXTRACTED]
+- [[_entry()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/plan_remediation

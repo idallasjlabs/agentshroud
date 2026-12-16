@@ -1,44 +1,57 @@
 ---
 type: community
-members: 31
+members: 44
 ---
 
 # Community 144
 
-**Members:** 31 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[AgentShroud White Paper (HTML rendering)]] - paper - docs/papers/agentshroud-whitepaper.html
-- [[AgentShroud White Paper v1.1 (Feb 2026)]] - paper - docs/papers/agentshroud-whitepaper.md
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[AgentShroud v0.7.0 Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[AgentShroud v0.7.0 — Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[ContextGuard (context window poisoning defense)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Egress Filter  SSRF Protection]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[End-to-End Verification]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[FileSandbox (path isolation)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[GitGuard (supply-chain hook scanning)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Known Gaps (Documented for v0.8.0)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[MCP Proxy Layer (tool-call interception)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[P0 — Critical Path (1616 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[P1 — Active Defense (1414 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[P2 — Infrastructure (1010 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[PII Sanitizer (Presidio + regex hybrid)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[PromptGuard (Prompt Injection Defense)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[RBAC (Role-Based Access Control)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Summary_29]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Trust Manager  Progressive Trust System]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Verdict ✅ CONDITIONAL GO]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Wazuh CVE-2025-24016 (CVSS 9.9 RCE)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - code - docs/planning/reviews/enforcement-audit-script.py
-- [[enforcement-audit-v0.7.0]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[v0.8.0 Feature Interactive Egress Firewall + Observatory Mode]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[voice-gateway service (ESP32 voice terminal backend)]] - concept - docs/integrations/voice-terminal-esp32-s3.md
-- [[⚠️ Warning ContextGuard Enforcement]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[⚠️ Warning SecurityPipeline]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[⚠️ Warning killswitch.sh Path]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[⚠️ Warnings]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[1. Changes in This Diff]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[1. Changes in This Diff (Summary)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[2. Findings]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[2. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2a. Owner Bypass (`OWNER_USER_IDS`) — ⚠️ WARNING]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2b. Telegram SDK Patch Removal — ⚠️ WARNING]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2c. Telegram Proxy Auth Added — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2d. Credential Reference Fixes — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2e. Gateway Auth Simplification — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3. Code Quality]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3a. Enforcement Mode Flip — ✅ EXCELLENT]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3a. IEEE Paper]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3b. ContextGuard Pipeline Integration — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3b. Restore Script Simplification]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3c. Deleted Files]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3c. Observatory Mode API — ✅ GOOD with note]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3d. 20 New Prompt Injection Patterns — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3e. Docker Hardening — ✅ GOOD (minus YAML bugs)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[4. Test Coverage Assessment]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[4. Test Results Summary]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[5. Errors & Warnings Summary]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[5. Errors & Warnings Summary_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[6. Verdict]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[6. Verdict_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[7. Post-Fix Verification]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[Action Items Before Merge]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[AgentShroud Phase Review — 2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[AgentShroud Phase Review — 2026-03-05]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[E1 YAML indentation error in `docker-compose.pi.yml`]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[E2 YAML indentation error in `docker-compose.trillian.yml`]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[Fix Status]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I1 Pipeline encoding detector API change]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I2 f-string in logger call]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I3 Owner ID still hardcoded (improved)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I4 Copyright headers added consistently]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[W1 `if True  keep indentation` anti-pattern in tests]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[W2 Stale compose snapshot committed to tree]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[W3 Empty test file placeholder]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[phase-review-2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[phase-review-2026-03-05]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🔴 ERRORS (must fix)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🟡 WARNINGS (should fix)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🟢 INFO (nice to have)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,20 +59,3 @@ members: 31
 TABLE source_file, type FROM #community/Community_144
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 1268]]
-- 5 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 1985]]
-- 2 edges to [[_COMMUNITY_Community 523]]
-- 1 edge to [[_COMMUNITY_Community 1333]]
-- 1 edge to [[_COMMUNITY_Community 1336]]
-- 1 edge to [[_COMMUNITY_Community 357]]
-- 1 edge to [[_COMMUNITY_Community 543]]
-
-## Top bridge nodes
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - degree 18, connects to 3 communities
-- [[AgentShroud White Paper v1.1 (Feb 2026)]] - degree 12, connects to 2 communities
-- [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - degree 11, connects to 2 communities
-- [[AgentShroud v0.7.0 Enforcement Audit Results]] - degree 20, connects to 1 community
-- [[Egress Filter  SSRF Protection]] - degree 7, connects to 1 community

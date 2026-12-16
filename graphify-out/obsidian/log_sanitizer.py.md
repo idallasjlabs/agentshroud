@@ -1,17 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
-type: "document"
-community: "log_sanitizer.py"
+source_file: "gateway/security/log_sanitizer.py"
+type: "code"
+community: "LogSanitizer"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/log_sanitizerpy
+  - community/LogSanitizer
 ---
 
-# log_sanitizer.py.md
+# log_sanitizer.py
 
 ## Connections
-- [[log_sanitizer.py_1]] - `contains` [EXTRACTED]
+- [[Log Sanitizer - Security Hardening Module Scrubs PII, credentials, and…]] - `rationale_for` [EXTRACTED]
+- [[LogSanitizer]] - `contains` [EXTRACTED]
+- [[install_log_sanitizer()]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_log_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/log_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

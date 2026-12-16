@@ -1,17 +1,18 @@
 ---
-source_file: "docs/api/integration-guide.md"
+source_file: "skills/openclaw/canvas/SKILL.md"
 type: "document"
-community: "OpenSCAP"
-location: "L22"
+community: "Canvas Skill"
+location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenSCAP
+  - community/Canvas_Skill
 ---
 
 # Configuration
 
 ## Connections
-- [[OpenClaw Integration (Primary Target)]] - `contains` [EXTRACTED]
+- [[Canvas Skill]] - `contains` [EXTRACTED]
+- [[Live Reload]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenSCAP
+#graphify/document #graphify/EXTRACTED #community/Canvas_Skill

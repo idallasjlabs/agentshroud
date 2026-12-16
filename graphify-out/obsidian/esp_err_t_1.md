@@ -11,6 +11,6 @@ tags:
 # esp_err_t
 
 ## Connections
-- [[bsp_iot_button_create()]] - `references` [EXTRACTED]
+- [[bsp_iot_button_create()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/iot_button_register_cb

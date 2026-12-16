@@ -16,6 +16,7 @@ tags:
 - [[_dns_warmup_probe()]] - `calls` [EXTRACTED]
 - [[_enforce_sandbox_cap()]] - `calls` [EXTRACTED]
 - [[_poll_openclaw_ready()]] - `calls` [EXTRACTED]
+- [[_ps_select()]] - `calls` [EXTRACTED]
 - [[_read_hc_secret()]] - `calls` [EXTRACTED]
 - [[_read_secret_file()]] - `calls` [EXTRACTED]
 - [[_reap_exited_sandboxes()]] - `calls` [EXTRACTED]

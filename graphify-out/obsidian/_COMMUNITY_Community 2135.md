@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2135
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[1. Add Test Coverage]] - document - .github/COPILOT_CLI_SETUP.md
-- [[2. Run Validation Suite]] - document - .github/COPILOT_CLI_SETUP.md
-- [[3. Safe Refactor]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Common Workflows]] - document - .github/COPILOT_CLI_SETUP.md
+- [[GSDE&G Skills Reference Guide_1]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[i-session-prompt SKILL (Session Prompt Generator)]] - document - docker/config/hermes/skills/i-session-prompt/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2135
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1992]]
-
-## Top bridge nodes
-- [[Common Workflows]] - degree 4, connects to 1 community

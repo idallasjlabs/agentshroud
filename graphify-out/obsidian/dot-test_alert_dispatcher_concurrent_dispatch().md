@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestConcurrency"
+community: "AlertDispatcher"
 location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestConcurrency
+  - community/AlertDispatcher
 ---
 
 # .test_alert_dispatcher_concurrent_dispatch()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AlertDispatcher]] - `calls` [INFERRED]
 - [[Concurrent alert dispatch shouldn't lose or corrupt alerts.]] - `rationale_for` [EXTRACTED]
-- [[TestConcurrency_1]] - `method` [EXTRACTED]
+- [[TestConcurrency]] - `method` [EXTRACTED]
 - [[dispatch()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestConcurrency
+#graphify/code #graphify/EXTRACTED #community/AlertDispatcher

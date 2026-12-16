@@ -12,6 +12,6 @@ tags:
 # IsolationVerifier.verify_shared_nothing()
 
 ## Connections
-- [[Function Details_11]] - `contains` [EXTRACTED]
+- [[Function Details_30]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agent_isolationpy

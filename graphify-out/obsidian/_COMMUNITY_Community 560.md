@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 560
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[A. Private Service Data Isolation]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[AgentShroud Shared Tasks]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[AgentShroud Tasks (all overdue, added to v0.8.0)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Apple Reminders — Items Recovered]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[B. Security Operations Center (SOC)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[C. Steve Hay Remediation]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Collaborators]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[D. Apple Messages Integration]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[E. Security Tools (Full Integration, Not Stubs)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[G. Multi-Agent Architecture]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[H. Development Infrastructure]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Infrastructure_17]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[L. Multi-Agent Architecture]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[MASTER-FEATURE-LIST]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Summary_27]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[⚠️ STATUS UPDATE — 2026-07-09 (read before the per-item marks below)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[1Password (op-proxy)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Anthropic API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Approval Queue (human gate)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Audit Ledger (SHA-256 hash only)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Cron Scheduler (8 scheduled jobs)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Execute Action (tool call  reply)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[GitHub API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[HTTP CONNECT Proxy (domain allowlist)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[LLM Inference (OpenAI  Anthropic)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[MCP Inspector]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[OpenAI API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[PII Sanitizer (Presidio  regex)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Receive message  cron trigger]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[SSH Proxy]] - concept - docs/architecture/system-architecture.md
+- [[Telegram API_1]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Telegram Input (@agentshroud_bot)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Web UI Input (localhost18790)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[agentshroud-config volume (openclaw.json)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[iMessage Input (imsg-ssh bridge)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[ledger.db (90-day retention)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[ssh_proxy (approved hosts only)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 430]]
-- 1 edge to [[_COMMUNITY_Community 831]]
-- 1 edge to [[_COMMUNITY_Community 2001]]
-- 1 edge to [[_COMMUNITY_Community 521]]
+- 1 edge to [[_COMMUNITY_Community 1271]]
+- 1 edge to [[_COMMUNITY_Community 1281]]
+- 1 edge to [[_COMMUNITY_Community 731]]
+- 1 edge to [[_COMMUNITY_Community 778]]
 
 ## Top bridge nodes
-- [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - degree 10, connects to 3 communities
-- [[v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]] - degree 10, connects to 1 community
-- [[L. Multi-Agent Architecture]] - degree 2, connects to 1 community
+- [[Audit Ledger (SHA-256 hash only)]] - degree 7, connects to 3 communities
+- [[ssh_proxy (approved hosts only)]] - degree 2, connects to 1 community

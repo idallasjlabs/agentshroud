@@ -8,7 +8,7 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[Context_12]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Context_4]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
 - [[Deliverable & branch]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
 - [[HEXSTRIKE_PROXY_PLAN]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
 - [[Known integration gaps to document (not fix in this planning branch)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md

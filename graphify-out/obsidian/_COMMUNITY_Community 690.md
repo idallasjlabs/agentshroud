@@ -1,24 +1,31 @@
 ---
 type: community
-members: 11
+members: 18
 ---
 
 # Community 690
 
-**Members:** 11 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Configuration_8]] - document - docs/api/integration-guide.md
-- [[Installation in Gateway]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Integration Point]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Integration Testing]] - document - docs/api/integration-guide.md
-- [[Key Commands]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[OpenClaw Integration (Primary Target)]] - document - docs/api/integration-guide.md
-- [[OpenSCAP]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Purpose_189]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Related Notes_44]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Relationship to Other Security Tools]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[What It Checks_1]] - document - docs/vault/05 - Dependencies/openscap.md
+- [[.cursoragentssocrates]] - document - .cursor/agents/socrates.md
+- [[Dialogue Adaptations_3]] - document - .cursor/agents/socrates.md
+- [[Dialogue Techniques_3]] - document - .cursor/agents/socrates.md
+- [[EXPERT_3]] - document - .cursor/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_3]] - document - .cursor/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_3]] - document - .cursor/agents/socrates.md
+- [[Expert Persona_3]] - document - .cursor/agents/socrates.md
+- [[HOST_3]] - document - .cursor/agents/socrates.md
+- [[Input Requirements_71]] - document - .cursor/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_3]] - document - .cursor/agents/socrates.md
+- [[Output Format_105]] - document - .cursor/agents/socrates.md
+- [[Persona_55]] - document - .cursor/agents/socrates.md
+- [[Quality Checklist_63]] - document - .cursor/agents/socrates.md
+- [[Role_273]] - document - .cursor/agents/socrates.md
+- [[Socrates — Dialogue Architect_6]] - document - .cursor/agents/socrates.md
+- [[Speaker Definitions_3]] - document - .cursor/agents/socrates.md
+- [[System Prompt_55]] - document - .cursor/agents/socrates.md
+- [[User Prompt Template_23]] - document - .cursor/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +33,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_690
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 546]]
-- 1 edge to [[_COMMUNITY_Community 429]]
-- 1 edge to [[_COMMUNITY_Community 674]]
-- 1 edge to [[_COMMUNITY_Community 253]]
-
-## Top bridge nodes
-- [[OpenClaw Integration (Primary Target)]] - degree 4, connects to 2 communities
-- [[OpenSCAP]] - degree 9, connects to 1 community
-- [[Integration Testing]] - degree 3, connects to 1 community

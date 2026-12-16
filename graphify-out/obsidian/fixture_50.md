@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "fs"
+community: "TestParanoidConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fs
+  - community/TestParanoidConfig
 ---
 
 # fixture
 
 ## Connections
-- [[flags()]] - `references` [EXTRACTED]
-- [[fs()]] - `references` [EXTRACTED]
-- [[tools()]] - `references` [EXTRACTED]
+- [[dot-config()_2]] - `references` [EXTRACTED]
+- [[dot-config()_3]] - `references` [EXTRACTED]
+- [[dot-config()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fs
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

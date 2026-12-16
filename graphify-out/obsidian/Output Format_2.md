@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/atlas.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
-location: "L27"
+community: "Skill: Security Review (SEC)"
+location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Skill_Security_Review_SEC
 ---
 
 # Output Format
 
 ## Connections
-- [[Atlas — Curriculum Architect_2]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

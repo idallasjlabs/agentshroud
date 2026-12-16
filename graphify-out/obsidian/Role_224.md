@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-bs/SKILL.md"
+source_file: "docker/config/hermes/skills/i-mnemosyne/SKILL.md"
 type: "document"
-community: "Community 495"
-location: "L7"
+community: "Community 1374"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_495
+  - community/Community_1374
 ---
 
 # Role
 
 ## Connections
-- [[Skill Branding Specialist (BS)_6]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_495
+#graphify/document #graphify/EXTRACTED #community/Community_1374

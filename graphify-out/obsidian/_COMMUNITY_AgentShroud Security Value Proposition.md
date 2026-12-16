@@ -25,7 +25,7 @@ members: 23
 - [[Phase 3 Plan Reality Check]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[SKIP (Over-Engineering)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[TL;DR - The Honest Answer]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[The Bottom Line]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[The Bottom Line_1]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[The Honest Assessment]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[The Real Security Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 - [[What Makes AgentShroud Different]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md

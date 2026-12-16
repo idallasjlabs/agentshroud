@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_svc_container()]] - `defines` [EXTRACTED]
-- [[check()_16]] - `defines` [EXTRACTED]
+- [[check()_17]] - `defines` [EXTRACTED]
 - [[check-soak-status.sh]] - `references` [EXTRACTED]
 - [[deployment-mode.sh]] - `imports_from` [INFERRED]
 - [[post-deploy-check.sh script]] - `contains` [EXTRACTED]

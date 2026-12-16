@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "iot_button_register_cb"
+community: "ota.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iot_button_register_cb
+  - community/otac
 ---
 
 # esp_err_t
 
 ## Connections
-- [[bsp_iot_button_create()_1]] - `references` [EXTRACTED]
+- [[_http_event_handler()]] - `references` [EXTRACTED]
+- [[ota_check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iot_button_register_cb
+#graphify/code #graphify/EXTRACTED #community/otac

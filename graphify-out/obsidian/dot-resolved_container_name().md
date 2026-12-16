@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[BotConfig]] - `method` [EXTRACTED]
 - [[The real docker container name for this bot — see container_name field.]] - `rationale_for` [EXTRACTED]
-- [[list_agents()]] - `indirect_call` [INFERRED]
+- [[list_agents()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/BotConfig

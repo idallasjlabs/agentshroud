@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "TestInjectionDetection"
+community: "test_mcp_proxy.py"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInjectionDetection
+  - community/test_mcp_proxypy
 ---
 
 # TestInjectionDetection
@@ -21,7 +21,7 @@ tags:
 - [[dot-test_prompt_override_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_special_token_injection()]] - `method` [EXTRACTED]
 - [[FindingType]] - `uses` [INFERRED]
-- [[ThreatLevel]] - `uses` [INFERRED]
+- [[ThreatLevel_2]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInjectionDetection
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

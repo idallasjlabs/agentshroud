@@ -12,8 +12,8 @@ tags:
 # EnvironmentGuard
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_20]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_205]] - `method` [EXTRACTED]
 - [[dot-_contains_env_access_patterns()]] - `method` [EXTRACTED]
 - [[dot-_looks_like_credential()]] - `method` [EXTRACTED]
 - [[dot-_record_leakage()]] - `method` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[dot-test_env_guard_scrub_output()]] - `calls` [EXTRACTED]
 - [[dot-test_env_guard_scrubs_output()]] - `calls` [INFERRED]
 - [[dot-test_natural_language_question_is_allowed()]] - `calls` [EXTRACTED]
-- [[dot-test_unparseable_text_is_allowed()]] - `calls` [EXTRACTED]
+- [[dot-test_unparseable_text_is_allowed()_1]] - `calls` [EXTRACTED]
 - [[Guard against environment variable leakage and unauthorized access.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestEnvGuardFailOpen]] - `uses` [INFERRED]
@@ -40,9 +40,9 @@ tags:
 - [[deep_security_test()]] - `uses` [INFERRED]
 - [[env_guard.py]] - `contains` [EXTRACTED]
 - [[get_env_guard()]] - `references` [EXTRACTED]
-- [[guard()_3]] - `uses` [INFERRED]
+- [[guard()_1]] - `uses` [INFERRED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[t_env()]] - `calls` [EXTRACTED]
 - [[test_env_guard_class.py]] - `imports` [EXTRACTED]
 - [[test_round2_hardening.py]] - `imports` [EXTRACTED]

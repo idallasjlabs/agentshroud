@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1519
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[canary-cron.sh]] - code - scripts/canary-cron.sh
-- [[canary-cron.sh script]] - code - scripts/canary-cron.sh
+- [[.ompagentsi-cicd]] - document - .omp/agents/i-cicd.md
+- [[Deployment Matrix  (Direct to Prod)_6]] - document - .omp/agents/i-cicd.md
+- [[GitHub Actions Best Practices_6]] - document - .omp/agents/i-cicd.md
+- [[Quality Gates  (execution order)_6]] - document - .omp/agents/i-cicd.md
+- [[Review Flags  (block the merge)_6]] - document - .omp/agents/i-cicd.md
+- [[Role_124]] - document - .omp/agents/i-cicd.md
+- [[Skill CICD Pipeline Advisor (CICD)_6]] - document - .omp/agents/i-cicd.md
 
 ## Live Query (requires Dataview plugin)
 

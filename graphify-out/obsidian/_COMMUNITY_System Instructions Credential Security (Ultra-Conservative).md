@@ -20,8 +20,8 @@ members: 26
 - [[System Instructions Credential Security (Ultra-Conservative)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[The Problems with Trusted Chat]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Via Console]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Via Control UI]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Via Telegram_1]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Via Control UI_1]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Via Telegram_2]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[Why This Rule]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[✅ Summary]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 - [[🎓 Why No Exceptions]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
@@ -43,10 +43,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
-- 1 edge to [[_COMMUNITY_ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]]
 - 1 edge to [[_COMMUNITY_Trademark Statements]]
+- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
 - 1 edge to [[_COMMUNITY_Credential Isolation — Gateway op-proxy (ACTIVE)]]
+- 1 edge to [[_COMMUNITY_ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]]
 
 ## Top bridge nodes
 - [[System Instructions Credential Security (Ultra-Conservative)]] - degree 15, connects to 2 communities

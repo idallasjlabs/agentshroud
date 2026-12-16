@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-bdd/SKILL.md"
+source_file: ".agents/agents/i-bdd.md"
 type: "document"
-community: "hermes/skills/i-cr/SKILL.md"
-location: "L5"
+community: ".agents/agents/i-bdd.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-cr/SKILLmd
+  - community/agents/agents/i-bddmd
 ---
 
 # Skill: bdd
 
 ## Connections
-- [[hermesskillsi-bddSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-bdd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-bddmd

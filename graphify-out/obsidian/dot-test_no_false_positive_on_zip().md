@@ -12,8 +12,8 @@ tags:
 # .test_no_false_positive_on_zip()
 
 ## Connections
-- [[TestPIIDetection_2]] - `method` [EXTRACTED]
+- [[TestPIIDetection_1]] - `method` [EXTRACTED]
 - [[ZIP codes should not be flagged as SSNphoneCC.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_43]] - `references` [EXTRACTED]
+- [[asyncio_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

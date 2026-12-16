@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestParanoidConfig"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/SessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()_2]] - `references` [EXTRACTED]
-- [[dot-config()_3]] - `references` [EXTRACTED]
-- [[dot-config()_4]] - `references` [EXTRACTED]
+- [[dot-manager()_2]] - `references` [EXTRACTED]
+- [[manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/SessionManager

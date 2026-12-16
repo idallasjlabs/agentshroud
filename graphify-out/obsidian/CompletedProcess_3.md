@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "DockerEngine"
+community: "test_bots_ssh_exec_wrapper.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/test_bots_ssh_exec_wrapperpy
 ---
 
 # CompletedProcess
 
 ## Connections
-- [[dot-_run()_3]] - `references` [EXTRACTED]
+- [[_run_wrapper_capture_bearer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/test_bots_ssh_exec_wrapperpy

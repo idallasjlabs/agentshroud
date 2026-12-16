@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1239
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Production Safety Checklist (PROD-SAFETY)_2]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[Purpose_99]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[README_104]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[Related Skills_123]] - document - docker/config/openclaw/skills/i-ps/README.md
-- [[Usage_125]] - document - docker/config/openclaw/skills/i-ps/README.md
+- [[.mcp_proxy_with_approval()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_critical_tool_requires_approval()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_low_risk_tool_allowed()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_owner_bypass()_1]] - code - gateway/tests/test_enhanced_approval.py
+- [[Create an MCP proxy with approval queue.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[Test MCP proxy integration with approval queue.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[Test owner bypass for high-tier tools.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[Test that critical tools are identified as requiring approval.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[Test that low-risk tools are allowed without approval.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[TestMCPProxyIntegration]] - code - gateway/tests/test_enhanced_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[Production Safety Checklist (PROD-SAFETY)_2]] - degree 5, connects to 1 community
+- [[TestMCPProxyIntegration]] - degree 8, connects to 3 communities
+- [[.mcp_proxy_with_approval()]] - degree 4, connects to 2 communities
+- [[.test_low_risk_tool_allowed()]] - degree 4, connects to 2 communities
+- [[.test_owner_bypass()_1]] - degree 4, connects to 2 communities
+- [[.test_critical_tool_requires_approval()]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
+community: "OutputCanary"
 location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/OutputCanary
 ---
 
 # .cleanup_expired_canaries()
@@ -15,4 +15,4 @@ tags:
 - [[Clean up old canaries to prevent memory leaks. Args max_age_seconds Maximum…]] - `rationale_for` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/OutputCanary

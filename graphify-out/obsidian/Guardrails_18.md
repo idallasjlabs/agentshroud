@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-crpr.agent.md"
+source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
 type: "document"
-community: "Community 1282"
-location: "L260"
+community: "Community 261"
+location: "L388"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1282
+  - community/Community_261
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_3]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1282
+#graphify/document #graphify/EXTRACTED #community/Community_261

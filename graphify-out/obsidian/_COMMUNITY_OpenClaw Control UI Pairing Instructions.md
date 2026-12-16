@@ -14,14 +14,14 @@ members: 15
 - [[Get Token Again]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[OpenClaw Control UI Pairing Instructions]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[PAIRING_INSTRUCTIONS]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Security Note]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Security Note_3]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Step 1 Open the Control UI]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Step 2 Open Settings]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Step 3 Enter the Gateway Token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Step 4 Verify Connection]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Still shows pairing required]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[Token field not visible]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Troubleshooting]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Troubleshooting_61]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 - [[✅ Step-by-Step Pairing Process]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 
 ## Live Query (requires Dataview plugin)

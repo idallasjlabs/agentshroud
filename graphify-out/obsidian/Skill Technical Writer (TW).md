@@ -12,12 +12,12 @@ tags:
 # Skill: Technical Writer (TW)
 
 ## Connections
-- [[Anti-Patterns to Flag_11]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_6]] - `contains` [EXTRACTED]
 - [[Core Discipline Understand → Structure → Write → Validate]] - `contains` [EXTRACTED]
 - [[Document Structure]] - `contains` [EXTRACTED]
 - [[Document-Type Patterns]] - `contains` [EXTRACTED]
-- [[Role_69]] - `contains` [EXTRACTED]
-- [[Rules_11]] - `contains` [EXTRACTED]
+- [[Role_44]] - `contains` [EXTRACTED]
+- [[Rules_7]] - `contains` [EXTRACTED]
 - [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[hermesskillsi-twSKILL]] - `contains` [EXTRACTED]
 

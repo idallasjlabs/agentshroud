@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2208
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_no_skip_dirs_flag_when_omitted()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_skip_dirs_added_to_command()]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestTrivySkipDirs]] - code - gateway/tests/test_daily_cve_report.py
-- [[The daily fs scan of  must exclude varlogsecurity (trivy's own         cache]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[.test_multiple_categories()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test filtering with multiple information categories.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 1410]]
 
 ## Top bridge nodes
-- [[TestTrivySkipDirs]] - degree 4, connects to 1 community
+- [[.test_multiple_categories()]] - degree 2, connects to 1 community

@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 723
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[2. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[2a. Owner Bypass (`OWNER_USER_IDS`) — ⚠️ WARNING]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[2b. Telegram SDK Patch Removal — ⚠️ WARNING]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[2c. Telegram Proxy Auth Added — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[2d. Credential Reference Fixes — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[2e. Gateway Auth Simplification — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
-- [[3. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[3a. Enforcement Mode Flip — ✅ EXCELLENT]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[3b. ContextGuard Pipeline Integration — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[3c. Observatory Mode API — ✅ GOOD with note]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[3d. 20 New Prompt Injection Patterns — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[3e. Docker Hardening — ✅ GOOD (minus YAML bugs)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[4. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[4a. Blue Team Fixes — ✅ EXCELLENT]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[4b. Remaining Risk Tailscale Networking (E1)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[4c. Test Coverage Improvements]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[.ompagentssocrates]] - document - .omp/agents/socrates.md
+- [[Dialogue Adaptations_6]] - document - .omp/agents/socrates.md
+- [[Dialogue Techniques_6]] - document - .omp/agents/socrates.md
+- [[EXPERT_6]] - document - .omp/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_6]] - document - .omp/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_6]] - document - .omp/agents/socrates.md
+- [[Expert Persona_6]] - document - .omp/agents/socrates.md
+- [[HOST_6]] - document - .omp/agents/socrates.md
+- [[Input Requirements_75]] - document - .omp/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_6]] - document - .omp/agents/socrates.md
+- [[Output Format_109]] - document - .omp/agents/socrates.md
+- [[Persona_59]] - document - .omp/agents/socrates.md
+- [[Quality Checklist_67]] - document - .omp/agents/socrates.md
+- [[Role_283]] - document - .omp/agents/socrates.md
+- [[Socrates — Dialogue Architect_9]] - document - .omp/agents/socrates.md
+- [[Speaker Definitions_6]] - document - .omp/agents/socrates.md
+- [[System Prompt_59]] - document - .omp/agents/socrates.md
+- [[User Prompt Template_27]] - document - .omp/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +33,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_723
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 153]]
-
-## Top bridge nodes
-- [[2. Security Analysis]] - degree 15, connects to 1 community
-- [[3. Security Analysis]] - degree 6, connects to 1 community
-- [[4. Security Analysis]] - degree 4, connects to 1 community

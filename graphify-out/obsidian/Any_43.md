@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "parse_trivy_output"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/parse_trivy_output
 ---
 
 # Any
 
 ## Connections
-- [[dot-broadcast()]] - `references` [EXTRACTED]
-- [[dot-submit_tool_request()_2]] - `references` [EXTRACTED]
+- [[generate_summary()_1]] - `references` [EXTRACTED]
+- [[parse_trivy_output()]] - `references` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `references` [EXTRACTED]
+- [[save_report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Access OpenClaw Dashboard Remotely]] - `contains` [EXTRACTED]
-- [[Current Status_1]] - `contains` [EXTRACTED]
+- [[Current Status]] - `contains` [EXTRACTED]
 - [[Next Steps_2]] - `contains` [EXTRACTED]
 - [[Security Tailscale ACLs]] - `contains` [EXTRACTED]
 - [[Stop Tailscale Serve]] - `contains` [EXTRACTED]

@@ -12,6 +12,6 @@ tags:
 # Do's
 
 ## Connections
-- [[Usage Guidelines]] - `contains` [EXTRACTED]
+- [[Usage Guidelines_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

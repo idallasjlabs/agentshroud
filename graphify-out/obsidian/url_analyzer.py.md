@@ -1,17 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md"
-type: "document"
+source_file: "gateway/proxy/url_analyzer.py"
+type: "code"
 community: "url_analyzer.py"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
   - community/url_analyzerpy
 ---
 
-# url_analyzer.py.md
+# url_analyzer.py
 
 ## Connections
-- [[url_analyzer.py_1]] - `contains` [EXTRACTED]
+- [[Enum_3]] - `imports_from` [EXTRACTED]
+- [[URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…]] - `rationale_for` [EXTRACTED]
+- [[URLAnalysisResult]] - `contains` [EXTRACTED]
+- [[URLAnalyzer]] - `contains` [EXTRACTED]
+- [[URLFinding]] - `contains` [EXTRACTED]
+- [[URLVerdict]] - `contains` [EXTRACTED]
+- [[_looks_like_base64()]] - `contains` [EXTRACTED]
+- [[test_url_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/url_analyzerpy

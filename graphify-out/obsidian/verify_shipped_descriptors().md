@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 1968"
-location: "L183"
+community: "Community 24"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1968
+  - community/Community_24
 ---
 
 # verify_shipped_descriptors()
@@ -17,8 +17,9 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[descriptors.py]] - `contains` [EXTRACTED]
 - [[edge_app.py]] - `imports` [EXTRACTED]
-- [[main()_13]] - `calls` [EXTRACTED]
+- [[main()_24]] - `calls` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
+- [[test_cli_verify_ok_and_bad_stdin()]] - `calls` [EXTRACTED]
 - [[verify_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1968
+#graphify/code #graphify/EXTRACTED #community/Community_24

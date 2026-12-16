@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_config_hot_reload.py"
+community: "_make_cve"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_hot_reloadpy
+  - community/_make_cve
 ---
 
 # Path
 
 ## Connections
-- [[_load()_1]] - `references` [EXTRACTED]
-- [[_write()]] - `references` [EXTRACTED]
+- [[dot-_run_generate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy
+#graphify/code #graphify/EXTRACTED #community/_make_cve

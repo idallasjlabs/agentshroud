@@ -482,6 +482,7 @@ restore() {
         sunday_stack_check()    { n=$((n + 1)); echo check >> "$CALLS"; [ "$PASS_ON" -ne 0 ] && [ "$n" -ge "$PASS_ON" ]; }
         sunday_stack_start()    { echo start >> "$CALLS"; }
         sunday_stack_rollback() { echo "rollback $1" >> "$CALLS"; }
+        sunday_wait_docker()    { return 0; }   # Docker answering: T46 covers the wait
         sunday_restore_stack "$2"' _ "$LIB" "$2"
 }
 RB13="$H13/rollback.sh"; printf '#!/bin/sh\n' > "$RB13"
@@ -605,7 +606,7 @@ s15e="$(summary 8 STACK_OK 1 0 'ABORTED (fetch)')"
 check "T15: exit 8 (ABORTED finish) says it stays retryable" \
     "$(printf '%s' "$s15e" | grep -q 'exit 8' && printf '%s' "$s15e" | grep -q 'ABORTED (fetch)' && printf '%s' "$s15e" | grep -q 'retries' && echo true || echo false)" "got=$s15e"
 check "T15: wrapper passes the finish status to the notice" \
-    "$(grep -q '"${FINISH_STATUS:-}")")"' "$WRAP_SH" && echo true || echo false)"
+    "$(grep -qE 'msg="\$\(sunday_run_summary .*"\$\{FINISH_STATUS:-\}"\)"' "$WRAP_SH" && grep -q '"\$msg")" || true' "$WRAP_SH" && echo true || echo false)"
 
 check "T15: wrapper sends the notice from an EXIT trap (covers preflight exits too)" \
     "$(grep -qE '^trap _notify_on_exit EXIT' "$WRAP_SH" && echo true || echo false)"
@@ -804,6 +805,8 @@ esac
 [ "$1" = timeout ] && shift 2
 case "$1 $2" in
   "hermes doctor")   cat "$T20_DIR/hdoc"; exit "$(cat "$T20_DIR/hrc")" ;;
+  "hermes --version")   echo "Hermes Agent v${T48_HERMES:-0.23.6} (2026.9.24)" ;;
+  "openclaw --version") echo "OpenClaw ${T48_OPENCLAW:-2026.12.3} (abc1234)" ;;
   "openclaw config") exit "$(cat "$T20_DIR/vrc")" ;;
   "openclaw health") cat "$T20_DIR/och" ;;
   "node -e")         node -e "$3" "$T20_DIR/oc.json" ;;
@@ -822,6 +825,8 @@ t20_run() {  # <name> <hermes-doctor-output> <hermes-rc> <validate-rc> <health-j
     printf '%s\n' "$2" > "$d/hdoc"; echo "$3" > "$d/hrc"; echo "$4" > "$d/vrc"
     printf '%s\n' "$5" > "$d/och"; printf '%s\n' "$6" > "$d/oc.json"
     env -i PATH="$B20:$(dirname "$(command -v node)"):/usr/bin:/bin" T20_DIR="$d" \
+        HERMES_VERSION=0.23.6 OPENCLAW_VERSION=2026.12.3 \
+        T48_HERMES="${T48_HERMES:-}" T48_OPENCLAW="${T48_OPENCLAW:-}" \
         SUNDAY_VERIFY_SETTLE_SECONDS=0 SUNDAY_VERIFY_POLL_SECONDS=0 "$BASH_BIN" -c "
         log() { echo \"LOG \$*\"; }; err() { echo \"ERR \$*\"; }; warn() { echo \"WARN \$*\"; }
         _attempt_rollback() { echo ROLLBACK; }
@@ -864,25 +869,29 @@ check "T20: openclaw health reporting plugin errors fails verify" \
 # dev-merge-commit-<date>.txt, which dev writes only after its PR merges. A
 # one-shot check at 06:00 loses the week whenever dev is still working.
 T21="$TMPROOT/t21"; mkdir -p "$T21"
+# 2026-12-12: the wait now runs only while dev's run for today is live
+# (sunday_wait_for_dev_signal); a day with no dev run must not wait at all.
 # shellcheck disable=SC2016  # expands in the child shell, by design
-waitf() {
+waitd() {
     env -i PATH="/usr/bin:/bin" SUNDAY_WAIT_POLL=1 "$BASH_BIN" -c \
-        '. "$1"; shift; sunday_wait_for_file "$@"' _ "$LIB" "$@" 2>/dev/null
+        '. "$1"; shift; sunday_wait_for_dev_signal "$@"' _ "$LIB" "$@" 2>/dev/null
 }
 now21="$(date +%s)"
-touch "$T21/present"
+mkdir -p "$T21/present" "$T21/none" "$T21/late"
+touch "$T21/present/dev-merge-commit-2026-12-13.txt"
+printf '{\n  "pid": %s,\n  "final": false,\n}\n' "$$" > "$T21/late/launcher-agentshroud-bot-2026-12-13.json"
 check "T21: signal already there -> found, no wait" \
-    "$([ "$(waitf "$T21/present" "$((now21 + 30))")" = found ] && echo true || echo false)"
-check "T21: deadline already past -> timeout, no wait" \
-    "$([ "$(waitf "$T21/absent" "$((now21 - 1))")" = timeout ] && echo true || echo false)"
+    "$([ "$(waitd "$T21/present" 2026-12-13 "$((now21 + 30))")" = found ] && echo true || echo false)"
+check "T21: no dev run today -> dev-not-running, no wait" \
+    "$([ "$(waitd "$T21/none" 2026-12-13 "$((now21 + 30))")" = dev-not-running ] && echo true || echo false)"
 check "T21: no deadline armed (launch after it) -> one look, no wait" \
-    "$([ "$(waitf "$T21/absent" '')" = no-deadline ] && echo true || echo false)"
-( sleep 2; touch "$T21/late" ) &
-got21="$(waitf "$T21/late" "$((now21 + 30))")"
+    "$([ "$(waitd "$T21/none" 2026-12-13 '')" = no-deadline ] && echo true || echo false)"
+( sleep 2; touch "$T21/late/dev-merge-commit-2026-12-13.txt" ) &
+got21="$(waitd "$T21/late" 2026-12-13 "$((now21 + 30))")"
 wait
-check "T21: signal that lands while waiting -> found" \
+check "T21: signal that lands while dev runs -> found" \
     "$([ "$got21" = found ] && echo true || echo false)" "got=$got21"
-pre21="$(awk '/_session_guard "\$SESSION"/{g=NR} /sunday_wait_for_file/{w=NR} /git fetch origin main/{if(!f)f=NR} END{print g, w, f}' "$WRAP_SH")"
+pre21="$(awk '/_session_guard "\$SESSION"/{g=NR} /sunday_wait_for_dev_signal "\$HANDOFF_DIR"/{w=NR} /git fetch origin main/{if(!f)f=NR} END{print g, w, f}' "$WRAP_SH")"
 check "T21: wrapper waits after the session guard and before fetching main" \
     "$(set -- $pre21; [ -n "${3:-}" ] && [ "$1" -lt "$2" ] && [ "$2" -lt "$3" ] && echo true || echo false)" "lines=$pre21"
 check "T21: the wait is armed only by SUNDAY_WAIT_FOR_DEV_UNTIL (prod's plist)" \
@@ -896,8 +905,10 @@ check "T22: wrapper clears a stale finished file before launching" \
     "$(awk '/rm -f "\$FINISHED_FILE"/{r=NR} /^tmux new-session/{t=NR} END{exit !(r && t && r<t)}' "$WRAP_SH" && echo true || echo false)"
 check "T22: the wait loop ends the session when it reports finished" \
     "$(printf '%s\n' "$wait_loop" | grep -q 'FINISHED_FILE' && echo true || echo false)"
-check "T22: only an ABORTED finish stays retryable" \
-    "$(grep -qF "ABORTED*|'')" "$WRAP_SH" && echo true || echo false)"
+# Since 2026-11-30 BLOCKED stays retryable too (exit 9, see T35): only the
+# outcome's sentinel flag gates the touch of the done marker.
+check "T22: the sentinel is written only after a final outcome" \
+    "$(awk '/if \[ "\$_finish_sentinel" != 1 \]/{g=NR} /^touch "\$DONE_MARKER"/{t=NR} END{exit !(g && t && g<t)}' "$WRAP_SH" && echo true || echo false)"
 
 # ── T23: the handoff window (2026-11-01) ────────────────────────────────────
 # Prod fires once at 06:00 while dev's PASS lands anywhere from 04:13 to the
@@ -1142,6 +1153,547 @@ check "T31: no ~/.agentshroud -> ~/.cache/trivy" \
     "$([ "$(tc31 "$H31/b")" = "$H31/b/.cache/trivy" ] && echo true || echo false)" "got=$(tc31 "$H31/b")"
 check "T31: the refresh uses that default and SUNDAY_TRIVY_CACHE still overrides" \
     "$(grep -q 'cache="\${SUNDAY_TRIVY_CACHE:-\$(sunday_default_trivy_cache)}"' "$LIB" && echo true || echo false)"
+
+set +e
+# ── T33: a blocking Claude Code dialog at boot is detected (2026-11-29) ─────
+# All five dev fires on 2026-11-29 sat 170 minutes each on Claude Code
+# 2.1.326's per-session folder-trust dialog for --add-dir, and nothing noticed
+# until the watch timeout. FIX33_TRUST is that dialog byte-for-byte from the
+# run's raw tmux log (reports/upgrade-run-2026-11-29.log), only its 80-wide
+# rule shortened.
+FIX33_TRUST=$'\033[?25l\033[?2004h\033[?2031h\033[?1004h\033[<u\033[>5u\033[>4;2m\r\r\n'
+FIX33_TRUST+=$'\033[38;5;220m────────\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[2G\033[38;5;220m\033[1mAdding\033[9Ga\033[11Gnew\033[15Gdirectory:\033[22m\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[2G\033[1m/Users/Shared/agentshroud-sunday\033[22m\r\r\n'
+FIX33_TRUST+=$'\033[2GThis\033[7Gsession\033[15Ghasn\'t\033[22Gworked\033[29Ghere\033[34Gbefore.\033[42GIs\033[45Gthis\033[50Ga\033[52Gdirectory\033[62Gyou\033[66Gcreated\033[74Gor\033[77Gone\r\r\n'
+FIX33_TRUST+=$'\033[2Gyou\033[6Gtrust?\r\r\n'
+FIX33_TRUST+=$'\033[2GClaude\033[9GCode\'ll\033[17Gbe\033[20Gable\033[25Gto\033[28Gread,\033[34Gedit,\033[40Gand\033[44Gexecute\033[52Gfiles\033[58Ghere.\033[64GIts\033[68Gskills,\r\r\n'
+FIX33_TRUST+=$'\033[2Gcommands,\033[12Gand\033[16Gagents\033[23Gload\033[28Gand\033[32Gcan\033[36Grun\033[40Gcommands,\033[50Gand\033[54Gso\033[57Gcan\033[61Gthe\033[65Ggit\033[69Gsettings\033[78Gof\r\r\n'
+FIX33_TRUST+=$'\033[2Gits\033[6Grepository.\033[18GYour\033[23Ganswer\033[30Gholds\033[36Gfor\033[40Gthis\033[45Gsession.\r\r\n'
+FIX33_TRUST+=$'\033[2G\033]8;id=zaxmda;https://code.claude.com/docs/en/security\007\033[38;5;246mSecurity guide\033[39m\033]8;;\007\r\r\n'
+FIX33_TRUST+=$'\033[4G\033[38;5;246mNo,\033[8Gexit\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[4G\033[38;5;246mYes,\033[9Gadd\033[13Git\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[2G\033[38;5;246mEnter\033[8Gto\033[11Gconfirm\033[19G·\033[21GEsc\033[25Gto\033[28Gcancel\033[39m\r\r\n'
+FIX33_TRUST+=$'\033[>0q\033[?u\033]7501;?\007\033[c\033[?2026$p\033[c\r\033[1C\033[3A\033[38;5;153m❯\033[4GNo, exit\r\033[3C\033[1B\033[39mYes, add it'
+# A session that is simply working: its own mission echo mentions trust and
+# edits, but no modal footer is on screen (tmux capture-pane -p, 2026-11-30).
+FIX33_WORKING=' ▐▛███▛█   Claude Code v2.1.326
+❯ Run the Sunday upgrade. Never answer "Do you trust" or "Do you want to make this edit" prompts.
+  Listing first entries of shared directory
+✻ Blanching… (3s · ↓ 91 tokens)
+  ⏵⏵ don'"'"'t ask on (shift+tab to cycle) · esc to interrupt · ← for agents'
+FIX33_PERM=' Bash command
+   rm -rf build/
+ Do you want to proceed?
+ ❯ 1. Yes
+   2. No
+ Esc to cancel · Tab to amend'
+# shellcheck disable=SC2016
+d33() { printf '%s' "$1" | env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_blocking_dialog' _ "$LIB"; }
+o33a="$(d33 "$FIX33_TRUST")"; rc33a=$?
+check "T33: the 2026-11-29 folder-trust dialog (raw tmux bytes) is blocking" \
+    "$([ "$rc33a" -eq 0 ] && echo true || echo false)" "rc=$rc33a"
+check "T33: the note quotes the dialog's first line, escapes stripped" \
+    "$([ "$o33a" = "Adding a new directory:" ] && echo true || echo false)" "got=[$o33a]"
+o33b="$(d33 "$FIX33_WORKING")"; rc33b=$?
+check "T33: a working session is not blocking, even when its mission mentions prompts" \
+    "$([ "$rc33b" -eq 1 ] && [ -z "$o33b" ] && echo true || echo false)" "rc=$rc33b out=[$o33b]"
+o33c="$(d33 "$FIX33_PERM")"; rc33c=$?
+check "T33: a tool permission prompt is blocking, noted by its question" \
+    "$([ "$rc33c" -eq 0 ] && [ "$o33c" = "Do you want to proceed?" ] && echo true || echo false)" "rc=$rc33c out=[$o33c]"
+o33d="$(d33 "")"; rc33d=$?
+check "T33: an empty pane is not blocking" \
+    "$([ "$rc33d" -eq 1 ] && echo true || echo false)" "rc=$rc33d"
+
+# ── T34: the launcher wiring for the dialog check and the handoff dir ───────
+_l34="$(grep -v '^[[:space:]]*#' "$LAUNCHER")"
+# --add-dir stays (prod's 2026-10-28 probe: only it makes the dir readable under
+# blockReadsOutsideWorkingDirectories); the account trusts the dir instead.
+check "T34: the session still gets the handoff dir with --add-dir" \
+    "$(printf '%s\n' "$_l34" | grep -q -- '--add-dir' && echo true || echo false)"
+check "T34: the handoff dir stays readable via the committed additionalDirectories" \
+    "$(python3 -I -c 'import json,sys; p=json.load(open(sys.argv[1]))["permissions"]; assert "/Users/Shared/agentshroud-sunday" in p["additionalDirectories"]' "$REPO/.claude/settings.json" && echo true || echo false)"
+check "T34: the pane is checked for a dialog at boot and again later" \
+    "$([ "$(printf '%s\n' "$_l34" | grep -c '_check_dialog "')" -ge 2 ] && echo true || echo false)"
+check "T34: a dialog ends the run with stage blocked-dialog and exit 10, no sentinel" \
+    "$(printf '%s\n' "$_l34" | grep -q 'LAUNCHER_STAGE=blocked-dialog' && printf '%s\n' "$_l34" | grep -q 'exit 10' && echo true || echo false)"  # pragma: allowlist secret
+
+# ── T35: the session's finish status decides stage, exit and sentinel ───────
+# 2026-11-29 prod: the session reported "BLOCKED (dev handoff gate)" and the
+# launcher recorded stage done, exit 0 and wrote the sentinel.
+# shellcheck disable=SC2016
+fo35() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_finish_outcome "$2"' _ "$LIB" "$1"; }
+check "T35: ALL GREEN -> done 0 sentinel" "$([ "$(fo35 'ALL GREEN')" = "done 0 1" ] && echo true || echo false)" "got=$(fo35 'ALL GREEN')"
+check "T35: PARTIAL -> done 0 sentinel" "$([ "$(fo35 'PARTIAL (2 components failed/blocked)')" = "done 0 1" ] && echo true || echo false)"
+check "T35: ROLLED BACK -> done 0 sentinel" "$([ "$(fo35 'ROLLED BACK')" = "done 0 1" ] && echo true || echo false)"
+check "T35: BLOCKED -> blocked 9, no sentinel (a later fire retries)" \
+    "$([ "$(fo35 'BLOCKED (dev handoff gate)')" = "blocked 9 0" ] && echo true || echo false)" "got=$(fo35 'BLOCKED (dev handoff gate)')"
+check "T35: ABORTED -> incomplete 8, no sentinel" "$([ "$(fo35 'ABORTED (preflight)')" = "incomplete 8 0" ] && echo true || echo false)"
+check "T35: no status -> incomplete 8, no sentinel" "$([ "$(fo35 '')" = "incomplete 8 0" ] && echo true || echo false)"
+check "T35: an unknown status is not a success" "$([ "$(fo35 'LOOKS FINE')" = "incomplete 8 0" ] && echo true || echo false)"
+check "T35: the launcher uses sunday_finish_outcome" \
+    "$(grep -q 'sunday_finish_outcome "\$FINISH_STATUS"' "$LAUNCHER" && echo true || echo false)"
+# shellcheck disable=SC2016
+sum35() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_run_summary "$2" STACK_OK 1 0 "$3"' _ "$LIB" "$1" "$2"; }
+check "T35: the owner notice names BLOCKED (exit 9)" \
+    "$(grep -q 'BLOCKED (exit 9).*BLOCKED (dev handoff gate)' <<<"$(sum35 9 'BLOCKED (dev handoff gate)')" && echo true || echo false)" "got=$(sum35 9 'BLOCKED (dev handoff gate)' | head -1)"
+check "T35: the owner notice names a blocking dialog (exit 10)" \
+    "$(grep -q 'BLOCKED BY A DIALOG (exit 10)' <<<"$(sum35 10 '')" && echo true || echo false)" "got=$(sum35 10 '' | head -1)"
+check "T35: sunday_run_summary has exactly one case per exit code" \
+    "$([ "$(sed -n '/^sunday_run_summary()/,/^}/p' "$LIB" | grep -cE '^[[:space:]]+8\)')" -eq 1 ] && echo true || echo false)"
+
+# ── T36: dev and prod write different report files ──────────────────────────
+# Both wrote reports/upgrade-<date>.md, so prod's 11-22 run overwrote dev's.
+# shellcheck disable=SC2016
+rp36() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_report_path "$2" "$3" "$4"' _ "$LIB" "$@"; }
+check "T36: the dev account writes upgrade-<date>-dev.md" \
+    "$([ "$(rp36 /r 2026-12-06 agentshroud-bot)" = "/r/reports/upgrade-2026-12-06-dev.md" ] && echo true || echo false)" "got=$(rp36 /r 2026-12-06 agentshroud-bot)"
+check "T36: any other account writes upgrade-<date>-prod.md" \
+    "$([ "$(rp36 /r 2026-12-06 ijefferson.admin)" = "/r/reports/upgrade-2026-12-06-prod.md" ] && echo true || echo false)"
+check "T36: the launcher's REPORT_MD comes from sunday_report_path" \
+    "$(grep -q 'REPORT_MD="$(sunday_report_path ' "$LAUNCHER" && echo true || echo false)"
+check "T36: the mission is told its exact report path" \
+    "$(grep -q 'Report file for this run' "$LAUNCHER" && echo true || echo false)"
+check "T36: approve reads dev's report (the PR is dev's), legacy name as fallback" \
+    "$(grep -q 'upgrade-${DATE}-dev.md' "$REPO/scripts/sunday-upgrade-approve.sh" && echo true || echo false)"
+check "T36: the prompt no longer names the shared report file" \
+    "$(! grep -q 'reports/upgrade-YYYY-MM-DD\.md' "$REPO/prompts/sunday-upgrade.md" && grep -q 'reports/upgrade-YYYY-MM-DD-<env>\.md' "$REPO/prompts/sunday-upgrade.md" && echo true || echo false)"
+
+# ── T37: the launcher, not the agent, publishes dev's merge signal ──────────
+# Without --add-dir the session's write into the shared dir is not something to
+# depend on; the launcher publishes merge-commit.txt after checking the SHA is
+# on origin/main, the same check the prompt asked the session to make.
+G37="$TMPROOT/t37"; H37="$TMPROOT/t37h"; mkdir -p "$G37" "$H37"
+git -C "$G37" init -q -b main 2>/dev/null || git -C "$G37" init -q
+git -C "$G37" -c user.email=t@t -c user.name=t commit -q --allow-empty -m on-main
+on37="$(git -C "$G37" rev-parse HEAD)"
+git -C "$G37" update-ref refs/remotes/origin/main "$on37"
+git -C "$G37" -c user.email=t@t -c user.name=t commit -q --allow-empty -m local-only
+off37="$(git -C "$G37" rev-parse HEAD)"
+# shellcheck disable=SC2016
+pub37() { env -i PATH="/usr/bin:/bin:/opt/homebrew/bin" "$BASH_BIN" -c '. "$1"; sunday_publish_dev_merge_signal "$2" "$3" 2026-12-06' _ "$LIB" "$G37" "$H37"; }
+o37a="$(pub37)"; rc37a=$?
+check "T37: no merge-commit.txt -> nothing published" \
+    "$([ "$rc37a" -ne 0 ] && [ ! -e "$H37/dev-merge-commit-2026-12-06.txt" ] && echo true || echo false)" "rc=$rc37a out=$o37a"
+mkdir -p "$G37/reports/sunday/2026-12-06"; echo "$off37" > "$G37/reports/sunday/2026-12-06/merge-commit.txt"
+o37b="$(pub37)"; rc37b=$?
+check "T37: a SHA not on origin/main is never published" \
+    "$([ "$rc37b" -ne 0 ] && [ ! -e "$H37/dev-merge-commit-2026-12-06.txt" ] && echo true || echo false)" "rc=$rc37b out=$o37b"
+echo "$on37" > "$G37/reports/sunday/2026-12-06/merge-commit.txt"
+o37c="$(pub37)"; rc37c=$?
+check "T37: a SHA on origin/main is published as dev-merge-commit-<date>.txt" \
+    "$([ "$rc37c" -eq 0 ] && [ "$(cat "$H37/dev-merge-commit-2026-12-06.txt" 2>/dev/null)" = "$on37" ] && echo true || echo false)" "rc=$rc37c out=$o37c"
+echo keep > "$H37/dev-merge-commit-2026-12-06.txt"
+pub37 >/dev/null; rc37d=$?
+check "T37: an existing signal is left alone" \
+    "$([ "$rc37d" -eq 0 ] && [ "$(cat "$H37/dev-merge-commit-2026-12-06.txt")" = keep ] && echo true || echo false)" "rc=$rc37d"
+check "T37: the launcher publishes it after the session, on dev only" \
+    "$(grep -q 'sunday_publish_dev_merge_signal "\$REPO" "\$HANDOFF_DIR" "\$TODAY"' "$LAUNCHER" && echo true || echo false)"
+
+
+# ── T38: the apply records how far it got, in its run lock ──────────────────
+# 2026-12-01 attempt 3: deployed, post-deploy-check 15/15, then the 07:20 cutoff
+# killed it before verify/soak/promote. The launcher could not tell "still
+# building, old stack serving" (safe to stop) from "new stack live, verifying"
+# (stopping leaves it unverified and unpromoted). The phase file tells it.
+L38="$TMPROOT/t38/apply-running.lock.d"; mkdir -p "$(dirname "$L38")"
+sleep 0 & dead38=$!; wait "$dead38" 2>/dev/null || true
+# shellcheck disable=SC2016
+past38() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_apply_past_deploy "$2"' _ "$LIB" "$L38"; }
+# shellcheck disable=SC2016
+mark38() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_apply_phase_mark "$2" "$3"' _ "$LIB" "$L38" "$1"; }
+past38; rc38a=$?
+check "T38: no run lock -> not past deploy" "$([ "$rc38a" -ne 0 ] && echo true || echo false)" "rc=$rc38a"
+mkdir -p "$L38"; echo "$$" > "$L38/pid"; mark38 apply
+past38; rc38b=$?
+check "T38: live apply still building -> not past deploy" "$([ "$rc38b" -ne 0 ] && [ "$(cat "$L38/phase")" = apply ] && echo true || echo false)" "rc=$rc38b phase=$(cat "$L38/phase" 2>/dev/null)"
+mark38 deployed; past38; rc38c=$?
+check "T38: live apply that has deployed -> past deploy" "$([ "$rc38c" -eq 0 ] && echo true || echo false)" "rc=$rc38c"
+mark38 verify; past38; rc38d=$?
+check "T38: live apply verifying -> past deploy" "$([ "$rc38d" -eq 0 ] && echo true || echo false)" "rc=$rc38d"
+echo "$dead38" > "$L38/pid"; past38; rc38e=$?
+check "T38: dead apply pid -> not past deploy (nothing to wait for)" "$([ "$rc38e" -ne 0 ] && echo true || echo false)" "rc=$rc38e"
+mark38 'x;rm -rf /' 2>/dev/null; rc38f=$?
+check "T38: an unknown phase name is refused, not written" "$([ "$rc38f" -ne 0 ] && [ "$(cat "$L38/phase")" = verify ] && echo true || echo false)" "rc=$rc38f phase=$(cat "$L38/phase")"
+
+# ── T39: at the cutoff, a deployed apply gets a bounded grace period ────────
+echo "$$" > "$L38/pid"; echo verify > "$L38/phase"
+# shellcheck disable=SC2016
+act39() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_cutoff_action "$2" "$3" "$4"' _ "$LIB" "$L38" "$1" "$2"; }
+check "T39: deployed apply, inside grace -> wait" "$([ "$(act39 1000 2000)" = wait ] && echo true || echo false)" "got=$(act39 1000 2000)"
+check "T39: deployed apply, grace used up -> stop" "$([ "$(act39 2000 2000)" = stop ] && echo true || echo false)" "got=$(act39 2000 2000)"
+echo apply > "$L38/phase"
+check "T39: apply still building -> stop at once (old stack is serving)" "$([ "$(act39 1000 2000)" = stop ] && echo true || echo false)" "got=$(act39 1000 2000)"
+rm -rf "$L38"
+check "T39: no apply at all -> stop" "$([ "$(act39 1000 2000)" = stop ] && echo true || echo false)" "got=$(act39 1000 2000)"
+check "T39: both launcher stop paths consult sunday_cutoff_action" \
+    "$([ "$(grep -c 'sunday_cutoff_action "\$APPLY_LOCK_DIR"' "$LAUNCHER")" -ge 2 ] && echo true || echo false)" "count=$(grep -c 'sunday_cutoff_action' "$LAUNCHER")"
+
+# ── T40: a launcher that died mid-run reads as stale, not as its last stage ─
+# 2026-12-01: tmux restarted at 05:33, the launcher died, and its record said
+# stage "start" for the rest of the day.
+H40="$TMPROOT/t40"; mkdir -p "$H40"
+# shellcheck disable=SC2016
+w40() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_write_launcher_status "$2" 2026-12-06 "$3" 0 note "$4"' _ "$LIB" "$H40" "$1" "$2"; }
+# shellcheck disable=SC2016
+st40() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_launcher_state "$2"' _ "$LIB" "$1"; }
+w40 session 0; f40="$(ls "$H40"/launcher-*-2026-12-06.json)"
+check "T40: the record carries the launcher pid and final=false mid-run" \
+    "$(grep -q '"pid": [0-9]' "$f40" && grep -q '"final": false' "$f40" && echo true || echo false)" "$(tr -d '\n' < "$f40")"
+check "T40: writer's pid is dead (it exited) and not final -> stale" "$([ "$(st40 "$f40")" = stale ] && echo true || echo false)" "got=$(st40 "$f40")"
+w40 done 1
+check "T40: a final record keeps its stage" "$([ "$(st40 "$f40")" = done ] && echo true || echo false)" "got=$(st40 "$f40")"
+sed -i.bak -e 's/"final": true/"final": false/' -e "s/\"pid\": [0-9]*/\"pid\": $$/" "$f40"
+check "T40: a live launcher mid-run keeps its stage" "$([ "$(st40 "$f40")" = done ] && echo true || echo false)" "got=$(st40 "$f40")"
+printf '{\n  "stage": "start",\n  "exit_code": 0\n}\n' > "$H40/old.json"
+check "T40: an old record without pid is reported as-is" "$([ "$(st40 "$H40/old.json")" = start ] && echo true || echo false)" "got=$(st40 "$H40/old.json")"
+check "T40: the exit trap writes the final record" \
+    "$(grep -q 'sunday_write_launcher_status "\$HANDOFF_DIR" "\$TODAY" "\${LAUNCHER_STAGE:-unknown}" "\$rc" "\${LAUNCHER_NOTE:-}" 1' "$LAUNCHER" && echo true || echo false)"
+check "T40: the launcher reports a stale earlier record before overwriting it" \
+    "$(grep -q 'sunday_launcher_state' "$LAUNCHER" && echo true || echo false)"
+
+# ── T41: both scripts keep their own log, whoever started them ──────────────
+# 2026-12-01: the launcher ran in tmux, so its output died with tmux; and a
+# refused duplicate apply's `> attempt4.log` truncated the live run's log.
+check "T41: the launcher appends its own output to a per-day log" \
+    "$(grep -q 'exec > >(tee -a "\$LAUNCHER_LOG") 2>&1' "$LAUNCHER" && echo true || echo false)"
+check "T41: the apply appends its own output to a per-day log before taking the lock" \
+    "$(awk '/exec > >\(tee -a "\$APPLY_SELF_LOG"\) 2>&1/{t=NR} /_take_apply_lock \|\| exit 10/{l=NR} END{exit !(t && l && t<l)}' "$APPLY_SH" && echo true || echo false)"
+check "T41: the apply marks 'deployed' right after compose up succeeds" \
+    "$(grep -q '_mark_phase deployed' "$APPLY_SH" && echo true || echo false)"
+
+
+# ── T42: the deploy is gated on a scan of the images it deploys (2026-12-01) ─
+# phase_scan ran BEFORE the build, so it scanned the previous :1.7.0 images and
+# the run deployed images nothing had scanned. The post-build gate scans each
+# freshly built image BY IMAGE ID and proves trivy reported on that ID.
+BIN42="$TMPROOT/t42/bin"; LOG42="$TMPROOT/t42/trivy-args.log"; mkdir -p "$TMPROOT/t42"
+# shellcheck disable=SC2016
+write_fake "$BIN42" docker '
+case "$1" in
+  image)
+    ref="${*: -1}"
+    case "$ref" in *missing*) exit 1 ;; esac
+    printf "sha256:id-%s\n" "$(printf %s "$ref" | tr -c "a-z0-9" "-")" ;;
+  *) exit 0 ;;
+esac
+'
+# shellcheck disable=SC2016
+write_fake "$BIN42" trivy '
+case "$1" in
+  --version) echo "Version: 0.0.0-fake" ;;
+  image)
+    t="${*: -1}"; echo "$t" >> "'"$LOG42"'"
+    case "$t" in *"${FAKE_FAIL:-@@none@@}"*) echo "boom" >&2; exit 1 ;; esac
+    rid="$t"; [ -n "${FAKE_WRONG_ID:-}" ] && rid="sha256:somethingelse"
+    v=""
+    case "$t" in *"${FAKE_CRIT:-@@none@@}"*) v="{\"Severity\": \"CRITICAL\"}" ;; esac
+    printf "{\"ArtifactName\": \"%s\", \"Metadata\": {\"ImageID\": \"%s\"}, \"Results\": [{\"Vulnerabilities\": [%s]}]}\n" "$t" "$rid" "$v" ;;
+esac
+'
+# Args: <scan-json> <max-critical> <image>...   (FAKE_* pass through)
+bgate42() {
+    local j="$1" m="$2"; shift 2
+    env -i PATH="$BIN42:/usr/bin:/bin" HOME="$HOME" SUNDAY_SCAN_RETRY_SLEEP=0 \
+        SUNDAY_TRIVY_CACHE="$TMPROOT/t42/cache" SUNDAY_IGNORE_FILE="$TMPROOT/t42/none.yaml" \
+        FAKE_FAIL="${FAKE_FAIL:-}" FAKE_CRIT="${FAKE_CRIT:-}" FAKE_WRONG_ID="${FAKE_WRONG_ID:-}" \
+        "$BASH_BIN" -c '. "$1"; j="$2"; m="$3"; shift 3; sunday_run_built_image_gate "$j" "$m" "$@"' \
+        _ "$LIB" "$j" "$m" "$@"
+}
+: > "$LOG42"
+o42a="$(bgate42 "$TMPROOT/t42/a.json" "" agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42a=$?
+check "T42: clean freshly built images -> post-build gate passes" \
+    "$([ "$rc42a" -eq 0 ] && grep -q 'post-build scan: PASS' <<<"$o42a" && echo true || echo false)" "rc=$rc42a out=$o42a"
+check "T42: trivy is pointed at the IMAGE ID, never at a tag that can move" \
+    "$([ "$(grep -c '^sha256:id-' "$LOG42" 2>/dev/null)" -eq 2 ] && ! grep -q ':1.8.0$' "$LOG42" && echo true || echo false)" "args=$(tr '\n' ' ' < "$LOG42" 2>/dev/null)"
+check "T42: scan.json records each image ID, and is valid JSON" \
+    "$(python3 -I -c 'import json,sys; d=json.load(open(sys.argv[1])); ids=[v["image_id"] for v in d["images"].values()]; assert d["phase"]=="post-build" and len(ids)==2 and all(i.startswith("sha256:id-") for i in ids) and d["scanned"]==2 and d["failed"]==0' "$TMPROOT/t42/a.json" 2>/dev/null && echo true || echo false)" "json=$(cat "$TMPROOT/t42/a.json" 2>/dev/null)"
+o42b="$(FAKE_CRIT=hermes bgate42 "$TMPROOT/t42/b.json" "" agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42b=$?
+check "T42: one unaccepted CRITICAL in a built image -> gate fails (no --max-critical needed)" \
+    "$([ "$rc42b" -ne 0 ] && ! grep -q 'post-build scan: PASS' <<<"$o42b" && echo true || echo false)" "rc=$rc42b"
+o42c="$(FAKE_CRIT=hermes bgate42 "$TMPROOT/t42/c.json" 1 agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42c=$?
+check "T42: --max-critical still sets the allowance (1 CRITICAL, --max-critical 1 -> pass)" \
+    "$([ "$rc42c" -eq 0 ] && echo true || echo false)" "rc=$rc42c out=$o42c"
+o42d="$(FAKE_FAIL=hermes bgate42 "$TMPROOT/t42/d.json" "" agentshroud-gateway:1.8.0 agentshroud/hermes:1.8.0 2>&1)"; rc42d=$?
+check "T42: an image scan that ERRORED fails the gate, never PASS" \
+    "$([ "$rc42d" -ne 0 ] && ! grep -q 'scan: PASS' <<<"$o42d" && grep -q '"failed": 1' "$TMPROOT/t42/d.json" && echo true || echo false)" "rc=$rc42d out=$o42d"
+o42e="$(bgate42 "$TMPROOT/t42/e.json" "" agentshroud-gateway:1.8.0 agentshroud-missing:1.8.0 2>&1)"; rc42e=$?
+check "T42: a built image that does not exist is a failure, never a fallback to an older tag" \
+    "$([ "$rc42e" -ne 0 ] && echo true || echo false)" "rc=$rc42e out=$o42e"
+o42f="$(FAKE_WRONG_ID=1 bgate42 "$TMPROOT/t42/f.json" "" agentshroud-gateway:1.8.0 2>&1)"; rc42f=$?
+check "T42: a report on some other image ID is not a scan of this one" \
+    "$([ "$rc42f" -ne 0 ] && echo true || echo false)" "rc=$rc42f out=$o42f"
+_pa42="$(sed -n '/^phase_apply() {/,/^}/p' "$APPLY_SH")"
+check "T42: apply runs the post-build gate after the builds and before compose up" \
+    "$(awk '/for svc in \$build_list; do/{b=NR} /sunday_run_built_image_gate/{g=NR} /if ! \$COMPOSE_CMD up -d \$up_services/{u=NR} END{exit !(b && g && u && b<g && g<u)}' <<<"$_pa42" && echo true || echo false)"
+check "T42: a failed post-build gate rolls back and exits 35 (documented in the header)" \
+    "$(awk '/sunday_run_built_image_gate/{g=NR} g && NR>g && NR<=g+8 && /_attempt_rollback/{r=NR} g && r && NR>r && NR<=r+3 && /exit 35/{e=1} END{exit !e}' <<<"$_pa42" && grep -qE '^#   35 ' "$APPLY_SH" && echo true || echo false)"
+# The gate's image list comes from the normalized compose config: every service
+# with a build context, by the tag its build writes.
+FX42="$TMPROOT/t42/config.yml"
+printf 'name: x\nservices:\n  gateway:\n    build:\n      context: /r\n    image: agentshroud-gateway:1.8.0\n  wazuh-manager:\n    image: wazuh/wazuh-manager:4\n  hermes:\n    image: agentshroud/hermes:1.8.0\n    build:\n      context: /r\n  voice-gateway:\n    build:\n      context: /r\nvolumes:\n  v:\n    build: x\n' > "$FX42"
+write_fake "$BIN42" fakecompose "cat '$FX42'"
+_fn42="$(sed -n '/^_buildable_service_images() {/,/^}/p' "$APPLY_SH")"
+# shellcheck disable=SC2016
+si42="$(env -i PATH="$BIN42:/usr/bin:/bin" COMPOSE_CMD=fakecompose PROJECT=agentshroud "$BASH_BIN" -c "$_fn42"$'\n_buildable_service_images' 2>/dev/null | tr '\n' ' ')"
+check "T42: built services map to the tags their builds write (pulled-only services excluded)" \
+    "$([ "$si42" = "gateway=agentshroud-gateway:1.8.0 hermes=agentshroud/hermes:1.8.0 voice-gateway=agentshroud-voice-gateway " ] && echo true || echo false)" "got=$si42"
+check "T42: in a full run the pre-build scan is only the 'before' baseline (scan-before.json)" \
+    "$(grep -q 'scan-before.json' "$APPLY_SH" && echo true || echo false)"
+
+# ── T43: a scan that errored is never reported as PASS (2026-12-01 attempt 4) ─
+# Attempt 4 printed "scan: PASS (3 image(s) scanned)" while the hermes scan had
+# failed. Dev does not die on it, but it must not say PASS.
+BIN43="$TMPROOT/t43/bin"
+# shellcheck disable=SC2016
+write_fake "$BIN43" docker '
+case "$1" in
+  image) case "$3" in *:1.6.0) exit 0 ;; *) exit 1 ;; esac ;;
+  images) repo="${4:-}"; printf "%s:1.6.0\n" "$repo" ;;
+  *) exit 0 ;;
+esac
+'
+# shellcheck disable=SC2016
+write_fake "$BIN43" trivy '
+case "$1" in
+  --version) echo "Version: 0.0.0-fake" ;;
+  image) case "${*: -1}" in *hermes*) echo "scan error" >&2; exit 1 ;; esac
+         echo "{\"Results\":[{\"Vulnerabilities\":[]}]}" ;;
+esac
+'
+set +e
+SUNDAY_SCAN_RETRY_SLEEP=0 run_gate "$BIN43" "$TMPROOT/t43/scan.json" "" "agentshroud-gateway:9.9.9" "agentshroud/hermes:9.9.9" >"$TMPROOT/t43/out" 2>"$TMPROOT/t43/err"; rc43=$?
+check "T43: dev, one of two scans errored -> no 'scan: PASS', says INCOMPLETE" \
+    "$([ "$rc43" -eq 0 ] && ! grep -q 'scan: PASS' "$TMPROOT/t43/out" && grep -q 'scan: INCOMPLETE' "$TMPROOT/t43/out" && echo true || echo false)" \
+    "rc=$rc43 out=$(cat "$TMPROOT/t43/out")"
+
+# ── T44: rollback anchors: today's set and the last promoted set, nothing else ─
+H44="$TMPROOT/t44/h"; mkdir -p "$H44"
+# shellcheck disable=SC2016
+keep44() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_rollback_keep_date "$2" "$3"' _ "$LIB" "$1" "$H44" 2>/dev/null; }
+check "T44: prod, no prod-promoted file -> no promoted date (nothing assumed)" \
+    "$([ -z "$(keep44 prod)" ] && echo true || echo false)" "got=$(keep44 prod)"
+printf '{\n  "dev_handoff": "2026-11-08",\n  "promoted_on": "2026-11-09"\n}\n' > "$H44/prod-promoted-2026-11-08.json"
+printf '{\n  "dev_handoff": "2026-11-15",\n  "promoted_on": "2026-11-17"\n}\n' > "$H44/prod-promoted-2026-11-15.json"
+check "T44: prod keeps the date in the newest prod-promoted-*.json" \
+    "$([ "$(keep44 prod)" = 2026-11-17 ] && echo true || echo false)" "got=$(keep44 prod)"
+printf '{\n  "date": "2026-11-28",\n  "status": "PASS"\n}\n' > "$H44/dev-result-2026-11-28.json"
+printf '{\n  "date": "2026-11-30",\n  "status": "FAIL"\n}\n' > "$H44/dev-result-2026-11-30.json"
+check "T44: dev keeps the newest dev-result PASS date (a later FAIL does not count)" \
+    "$([ "$(keep44 dev)" = 2026-11-28 ] && echo true || echo false)" "got=$(keep44 dev)"
+BIN44="$TMPROOT/t44/bin"; RM44="$TMPROOT/t44/rmi.log"; : > "$RM44"
+# shellcheck disable=SC2016
+write_fake "$BIN44" docker '
+case "$1" in
+  images) printf "%s\n" agentshroud-rollback/agentshroud-gateway:2026-11-17 agentshroud-rollback/agentshroud-gateway:2026-11-24 \
+            agentshroud-rollback/agentshroud-gateway:2026-11-30 agentshroud-rollback/agentshroud-gateway:2026-12-01 \
+            agentshroud-rollback/agentshroud-dev-openclaw:2026-11-22 agentshroud-rollback/agentshroud-dev-openclaw:2026-12-01 \
+            agentshroud-gateway:1.8.0 alpine:3 ;;
+  rmi|image) echo "$*" >> "'"$RM44"'" ;;
+  *) exit 0 ;;
+esac
+'
+# shellcheck disable=SC2016
+env -i PATH="$BIN44:/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_prune_rollback_anchors 2026-12-01 2026-11-17' _ "$LIB" >/dev/null 2>&1
+check "T44: every other agentshroud-rollback/* tag is removed" \
+    "$(for t in agentshroud-gateway:2026-11-24 agentshroud-gateway:2026-11-30 agentshroud-dev-openclaw:2026-11-22; do grep -q "agentshroud-rollback/$t" "$RM44" || exit 1; done && echo true || echo false)" "rmi=$(tr '\n' ';' < "$RM44")"
+check "T44: today's and the promoted set are kept; non-rollback images are never touched; never -f" \
+    "$(! grep -qE '2026-12-01|2026-11-17|agentshroud-gateway:1\.8\.0|alpine| -f' "$RM44" && [ "$(wc -l < "$RM44" | tr -d ' ')" -eq 3 ] && echo true || echo false)" "rmi=$(tr '\n' ';' < "$RM44")"
+P44="$TMPROOT/t44/passed.txt"; printf 'agentshroud-gateway sha256:verified\n' > "$P44"
+# shellcheck disable=SC2016
+act44() { env -i PATH="/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; shift; sunday_anchor_action "$@"' _ "$LIB" "$@" 2>/dev/null; }
+check "T44: no anchor for today yet -> tag" "$([ "$(act44 '' sha256:run "$P44" agentshroud-gateway)" = tag ] && echo true || echo false)"
+check "T44: anchor already is the running image -> same" "$([ "$(act44 sha256:run sha256:run "$P44" agentshroud-gateway)" = same ] && echo true || echo false)"
+check "T44: running image differs and never passed the gate -> keep the existing anchor (attempt 4)" \
+    "$([ "$(act44 sha256:old sha256:unverified "$P44" agentshroud-gateway)" = keep ] && echo true || echo false)" "got=$(act44 sha256:old sha256:unverified "$P44" agentshroud-gateway)"
+check "T44: running image differs but passed the gate today -> re-anchor" \
+    "$([ "$(act44 sha256:old sha256:verified "$P44" agentshroud-gateway)" = tag ] && echo true || echo false)"
+BIN44b="$TMPROOT/t44/binb"
+# shellcheck disable=SC2016
+write_fake "$BIN44b" docker 'case "$1" in inspect) echo "sha256:img-${*: -1}" ;; *) exit 0 ;; esac'
+# shellcheck disable=SC2016
+env -i PATH="$BIN44b:/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; sunday_record_gate_passed "$2" c1 c2' _ "$LIB" "$TMPROOT/t44/rec.txt" >/dev/null 2>&1
+check "T44: the gate-passed record lists each container's running image ID" \
+    "$([ "$(cat "$TMPROOT/t44/rec.txt" 2>/dev/null)" = "$(printf 'c1 sha256:img-c1\nc2 sha256:img-c2')" ] && echo true || echo false)" "got=$(cat "$TMPROOT/t44/rec.txt" 2>/dev/null)"
+_pb44="$(sed -n '/^phase_baseline() {/,/^}/p' "$APPLY_SH")"
+check "T44: baseline decides each anchor with sunday_anchor_action and prunes old anchors" \
+    "$(grep -q 'sunday_anchor_action' <<<"$_pb44" && grep -q 'sunday_prune_rollback_anchors' <<<"$_pb44" && echo true || echo false)"
+check "T44: a passing full run records its images as gate-passed" \
+    "$(grep -q 'sunday_record_gate_passed "\$GATE_PASSED_FILE"' "$APPLY_SH" && echo true || echo false)"
+
+# ── T45: disk headroom is estimated up front, before anything mutates ───────
+# Attempt 4 failed the per-build 25GiB guard 105 minutes in, before openclaw.
+BIN45="$TMPROOT/t45/bin"
+# shellcheck disable=SC2016
+write_fake "$BIN45" docker '
+case "${*: -1}" in
+  agentshroud-gateway:*) echo 3758096384 ;;
+  agentshroud-openclaw:*) echo 6442450944 ;;
+  *) exit 1 ;;
+esac
+'
+# shellcheck disable=SC2016
+need45() { env -i PATH="$BIN45:/usr/bin:/bin" SUNDAY_BUILD_ESTIMATE_GB_OPENCLAW="${OV45:-}" "$BASH_BIN" -c '. "$1"; shift; sunday_build_space_needed_gb "$@"' _ "$LIB" "$@" 2>/dev/null; }
+check "T45: needed = current image sizes (3.5 + 6), default for an absent image (8), plus margin (10)" \
+    "$([ "$(need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)" = 28 ] && echo true || echo false)" \
+    "got=$(need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)"
+check "T45: a configured per-service estimate wins over the image size" \
+    "$([ "$(OV45=2 need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)" = 24 ] && echo true || echo false)" \
+    "got=$(OV45=2 need45 10 8 gateway=agentshroud-gateway:1.8.0 openclaw=agentshroud-openclaw:1.8.0 hermes=agentshroud/hermes:1.8.0)"
+_pp45="$(sed -n '/^phase_preflight() {/,/^}/p' "$APPLY_SH")"
+check "T45: preflight refuses on the estimate (exit 10) before edge-ensure mutates anything" \
+    "$(awk '/sunday_build_space_needed_gb/{n=NR} /die 10 .*build headroom/{d=NR} /edge-ensure \\/{e=NR} END{exit !(n && d && e && n<e && d<e)}' <<<"$_pp45" && echo true || echo false)"
+check "T45: the per-build guard is still there" \
+    "$(grep -q '_ensure_build_space "\$svc"' "$APPLY_SH" && echo true || echo false)"
+
+# ── T46: the restore waits for Docker before rolling back ───────────────────
+# Attempt 4's rollback hit `docker.sock/_ping: EOF` and declared DEGRADED at once.
+BIN46="$TMPROOT/t46/bin"; C46="$TMPROOT/t46/count"; echo 0 > "$C46"
+# shellcheck disable=SC2016
+write_fake "$BIN46" docker '
+n=$(( $(cat "'"$C46"'") + 1 )); echo "$n" > "'"$C46"'"
+[ "$n" -ge "${FAKE_UP_AT:-999}" ] || { echo "error during connect: Get \"http://docker.sock/_ping\": EOF" >&2; exit 1; }
+echo 29.5.2
+'
+# shellcheck disable=SC2016
+restore46() {
+    env -i PATH="$BIN46:/usr/bin:/bin" FAKE_UP_AT="$1" SUNDAY_ROLLBACK_DOCKER_WAIT=20 SUNDAY_DOCKER_BACKOFF=1 SUNDAY_SLEEP_CMD=: \
+        C46="$C46" R46="$TMPROOT/t46/rolled" "$BASH_BIN" -c '. "$1"
+        sunday_stack_check() { [ -f "$R46" ]; }
+        sunday_stack_start() { return 1; }
+        sunday_stack_rollback() { cat "$C46" > "$R46"; }
+        sunday_restore_stack "$2"' _ "$LIB" "$TMPROOT/t46/rollback.sh"
+}
+: > "$TMPROOT/t46/rollback.sh"; rm -f "$TMPROOT/t46/rolled"; echo 0 > "$C46"
+s46a="$(restore46 3 2>/dev/null)"
+check "T46: Docker answers on the 3rd try -> rollback runs only after it answered" \
+    "$([ "$s46a" = STACK_ROLLED_BACK ] && [ "$(cat "$TMPROOT/t46/rolled" 2>/dev/null || echo 0)" -ge 3 ] && echo true || echo false)" "state=$s46a count_at_rollback=$(cat "$TMPROOT/t46/rolled" 2>/dev/null)"
+rm -f "$TMPROOT/t46/rolled"; echo 0 > "$C46"
+s46b="$(restore46 999 2>"$TMPROOT/t46/err")"
+check "T46: Docker never answers within the budget -> DEGRADED, rollback not attempted, says why" \
+    "$([ "$s46b" = STACK_DEGRADED ] && [ ! -f "$TMPROOT/t46/rolled" ] && grep -qi 'docker' "$TMPROOT/t46/err" && [ "$(cat "$C46")" -gt 1 ] && echo true || echo false)" "state=$s46b tries=$(cat "$C46") err=$(tr '\n' ' ' < "$TMPROOT/t46/err")"
+
+# ── T47: the sandbox reaper's over-cap removal actually removes (prod 12-01) ─
+# CreatedAt has spaces ("2026-12-01 10:25:53 +0000 UTC"), so reading it as one
+# field put a time string in _cid, and the image filter named :latest while the
+# MCP image is pinned (v2.0.2 / @sha256). Prod had 41-49 github-mcp-server
+# containers against a cap of 8.
+START47="$REPO/docker/scripts/start-agentshroud.sh"
+BIN47="$TMPROOT/t47/bin"; FX47="$TMPROOT/t47/containers"; RM47="$TMPROOT/t47/rm.log"; mkdir -p "$TMPROOT/t47"
+# Fixture: id|name|image|created|procs
+{
+  for i in 01 02 03 04 05 06 07 08 09 10 11 12; do
+    img="ghcr.io/github/github-mcp-server:v2.0.2"; [ "$i" = 05 ] && img="ghcr.io/github/github-mcp-server@sha256:abc"
+    printf 'mcp%s|openclaw-mcp-github-mcp%s|%s|2026-11-30 %s:00:00 +0000 UTC|1\n' "$i" "$i" "$img" "$i"
+  done
+  for i in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22; do
+    p=1; [ "$i" = 01 ] && p=6
+    printf 'sbx%s|openclaw-sbx-%s|openclaw-sandbox:1|2026-12-01 %s:10:00 +0000 UTC|%s\n' "$i" "$i" "$i" "$p"
+  done
+} > "$FX47"
+# shellcheck disable=SC2016
+write_fake "$BIN47" docker '
+FX="'"$FX47"'"; RM="'"$RM47"'"
+case "$1" in
+  ps)
+    shift; filt=""; fmt=""
+    while [ $# -gt 0 ]; do case "$1" in --filter) filt="$filt $2"; shift 2 ;; --format) fmt="$2"; shift 2 ;; *) shift ;; esac; done
+    while IFS="|" read -r id name img created procs; do
+      grep -qx "$id" "$RM" 2>/dev/null && continue
+      ok=1
+      for f in $filt; do
+        case "$f" in
+          name=^/*) case "$name" in "${f#name=^/}"*) ;; *) ok=0 ;; esac ;;
+          ancestor=*) [ "$img" = "${f#ancestor=}" ] || ok=0 ;;
+          status=exited) ok=0 ;;
+        esac
+      done
+      [ "$ok" = 1 ] || continue
+      line="$fmt"
+      line="${line//\{\{.ID\}\}/$id}"; line="${line//\{\{.Names\}\}/$name}"
+      line="${line//\{\{.Image\}\}/$img}"; line="${line//\{\{.CreatedAt\}\}/$created}"
+      line="${line//\\t/	}"
+      printf "%s\n" "$line"
+    done < "$FX" ;;
+  top)
+    procs="$(awk -F"|" -v id="$2" "\$1==id {print \$5}" "$FX")"
+    [ -n "$procs" ] || exit 1
+    echo "UID PID CMD"; i=0; while [ "$i" -lt "$procs" ]; do echo "x $i y"; i=$((i+1)); done ;;
+  rm) echo "${*: -1}" >> "$RM" ;;
+  *) exit 0 ;;
+esac
+'
+# The reaper's helpers, as the file defines them: from the first helper to the
+# first call of the rename pass.
+_h47="$(awk '/^    _container_age_seconds\(\) \{/{p=1} /^    _rename_to_meaningful "/{exit} p' "$START47")"
+_mcpcall47="$(grep -m1 -E '^[[:space:]]*_enforce_sandbox_cap .*(github-mcp|mcp-github)' "$START47" | sed 's/^[[:space:]]*//')"
+_sbxcall47="$(grep -m1 -E '^[[:space:]]*_enforce_sandbox_cap "name=\^/openclaw-sbx-"' "$START47" | sed 's/^[[:space:]]*//')"
+reap47() { : > "$RM47"; env -i PATH="$BIN47:/usr/bin:/bin" "$BASH_BIN" -c "$_h47"$'\n'"$1" >/dev/null 2>&1; }
+reap47 "$_mcpcall47"
+check "T47: 12 pinned github-mcp-server containers, cap 8 -> the 4 oldest are removed by ID" \
+    "$([ "$(sort "$RM47" | tr '\n' ' ')" = "mcp01 mcp02 mcp03 mcp04 " ] && echo true || echo false)" "removed=$(tr '\n' ' ' < "$RM47") call=$_mcpcall47"
+reap47 "$_sbxcall47"
+check "T47: 22 sandboxes, cap 20 -> the 2 oldest IDLE ones go, a busy one is spared" \
+    "$([ "$(sort "$RM47" | tr '\n' ' ')" = "sbx02 sbx03 " ] && echo true || echo false)" "removed=$(tr '\n' ' ' < "$RM47")"
+check "T47: no reaper pass selects github-mcp-server by the :latest tag any more" \
+    "$(! grep -q 'ancestor=ghcr.io/github/github-mcp-server:latest' "$START47" && echo true || echo false)"
+
+# ── T48: verify asserts the RUNNING agent version equals the pin ─────────────
+# 2026-12-06: the run reported PASS and merged "Hermes 0.23.6" while the healthy
+# container still ran 0.23.5 (the new pin did not even build).
+OC48='{"models":{"providers":{"openai-local":{}}},"agents":{"defaults":{"model":"openai-local/m"}}}'
+T48_HERMES=0.23.5 t20_run stale_h '  ✓ No active security advisories' 0 0 '{"ok":true}' "$OC48" >/dev/null 2>&1
+check "T48: a healthy Hermes running the OLD version fails verify" \
+    "$(grep -q "running version 0.23.5 != pinned 0.23.6" "$T20/stale_h/out" && grep -q ROLLBACK "$T20/stale_h/out" && echo true || echo false)" \
+    "out=$(tail -4 "$T20/stale_h/out")"
+T48_OPENCLAW=2026.11.12 t20_run stale_o '  ✓ No active security advisories' 0 0 '{"ok":true}' "$OC48" >/dev/null 2>&1
+check "T48: a healthy OpenClaw running the OLD version fails verify" \
+    "$(grep -q "running version 2026.11.12 != pinned 2026.12.3" "$T20/stale_o/out" && echo true || echo false)" \
+    "out=$(tail -4 "$T20/stale_o/out")"
+t20_run current '  ✓ No active security advisories' 0 0 '{"ok":true}' "$OC48" >/dev/null 2>&1
+check "T48: matching versions pass verify" \
+    "$(grep -q 'verify: PASS' "$T20/current/out" && echo true || echo false)" "out=$(tail -4 "$T20/current/out")"
+
+# ── T49: `asb up` must not exit 0 on a failed post-deploy check ──────────────
+mkdir -p "$TMPROOT/t49/scripts"
+echo 'exit 7' > "$TMPROOT/t49/scripts/post-deploy-check.sh"
+{ echo 'case up in'; sed -n '/^  up)$/,/^  down)$/p' "$REPO/scripts/asb" | sed '$d'; echo 'esac'; } > "$TMPROOT/t49/up.sh"
+rc49=0
+env -i PATH=/usr/bin:/bin "$BASH_BIN" -c "
+    set -euo pipefail
+    _deployment_setup() { :; }; setup_ephemeral_secrets() { :; }; _ensure_sandbox_image() { :; }
+    _hermes_up() { :; }; _prune_docker() { echo PRUNED; }
+    COMPOSE=true; _DEPLOY_PROFILE=''; _DEPLOY_UP=''; REPO_DIR='$TMPROOT/t49'
+    . '$TMPROOT/t49/up.sh'" > "$TMPROOT/t49/out" 2>&1 || rc49=$?
+check "T49: asb up propagates a failed post-deploy check, after pruning" \
+    "$([ "$rc49" = 7 ] && grep -q PRUNED "$TMPROOT/t49/out" && echo true || echo false)" "rc=$rc49"
+rc49h=0
+env -i PATH=/usr/bin:/bin "$BASH_BIN" -c "
+    set -euo pipefail
+    _deployment_setup() { :; }; setup_ephemeral_secrets() { :; }; _ensure_sandbox_image() { :; }
+    _hermes_up() { :; }; _prune_docker() { :; }
+    COMPOSE=true; _DEPLOY_PROFILE=''; _DEPLOY_UP=''; REPO_DIR='$TMPROOT/t49'
+    . '$TMPROOT/t49/up.sh'" asb up hermes > "$TMPROOT/t49/outh" 2>&1 || rc49h=$?
+check "T49: asb up hermes reports the failure but stays advisory for the Sunday caller" \
+    "$([ "$rc49h" = 0 ] && grep -q 'post-deploy-check failed' "$TMPROOT/t49/outh" && echo true || echo false)" "rc=$rc49h"
+
+# ── T50: the Hermes API probe waits for a slow start ─────────────────────────
+# 2026-12-07: one probe fired before 0.23.6's API was listening.
+B50="$TMPROOT/t50/bin"
+# shellcheck disable=SC2016
+write_fake "$B50" docker '
+n=$(( $(cat "$T50_N" 2>/dev/null || echo 0) + 1 )); echo "$n" > "$T50_N"
+[ "$n" -ge 3 ]
+'
+sed -n '/^    hermes_api_ok=false$/,/Hermes API :8642 reachable/{p;}' "$REPO/scripts/post-deploy-check.sh" > "$TMPROOT/t50/probe.sh"
+echo '        "$hermes_api_ok"' >> "$TMPROOT/t50/probe.sh"
+env -i PATH="$B50:/usr/bin:/bin" T50_N="$TMPROOT/t50/n" "$BASH_BIN" -c "
+    check() { echo \"\$1=\$2\"; }; HERMES_CONTAINER=h; WAIT_SECS=30; HERMES_API_POLL_SECS=0
+    . '$TMPROOT/t50/probe.sh'" > "$TMPROOT/t50/out" 2>&1 || true
+check "T50: the :8642 probe retries until the API answers" \
+    "$(grep -q 'reachable=true' "$TMPROOT/t50/out" && echo true || echo false)" "out=$(cat "$TMPROOT/t50/out")"
+
+set -e
 
 # ── Summary ──────────────────────────────────────────────────────────────────
 echo ""

@@ -1,50 +1,64 @@
 ---
 type: community
-members: 37
+members: 51
 ---
 
 # Community 105
 
-**Members:** 37 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[._allowed_networks()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[._mock_app_state_with_registry()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[._mock_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_both_bots_registered_distinct_ids()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_empty_registry_fails_closed()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_hermes_token_resolves_to_hermes()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_debounced_within_rebuild_interval()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_rebuilds_and_recovers_when_secret_becomes_available()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_still_rejected_after_rebuild_if_truly_unknown()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_no_token_collision()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_openclaw_token_resolves_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_case_variant()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_empty_string()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_registry_rejects_partial_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_unknown_token_rejected()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_unknown_token_resolves_to_none()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_valid_hermes_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_valid_openclaw_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[A genuinely-unregistered token must not be falsely accepted by the         rebui]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[A request bearing the Hermes token resolves to 'hermes' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[A request bearing the OpenClaw token resolves to 'openclaw' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[A token missing from a stale cached registry is picked up on retry         once]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[An unregistered token must not be matched — fail-closed.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[If no tokens are registered, any token must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Integration tests for the telegram-api{path} route with multi-bot registry.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Proxy Telegram Bot API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Registry maps two distinct tokens to two distinct bot_ids.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Repeated misses within the debounce window must not re-read secrets         on e]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramProxyRouteMultiBot]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramTokenRegistry]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[The token registry is built lazily on the first telegram-api{path} request]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Token matching must be exact — case-sensitive.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Tokens are the registry keys — no two bots share a token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Validate the token → bot_id registry logic extracted from the route handler.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[telegram_api_proxy()]] - code - gateway/ingest_api/main.py
-- [[test_telegram_proxy_multibot.py]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.__init__()_200]] - code - gateway/security/oauth_security.py
+- [[.check_state_reuse()]] - code - gateway/security/oauth_security.py
+- [[.create_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.record_state_used()]] - code - gateway/security/oauth_security.py
+- [[.register_known_shared_ids()]] - code - gateway/security/oauth_security.py
+- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_path_traversal_rejected()_1]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.validate_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.validate_redirect_uri()]] - code - gateway/security/oauth_security.py
+- [[.validate_request()]] - code - gateway/security/oauth_security.py
+- [[.verify_pkce()]] - code - gateway/security/oauth_security.py
+- [[ConfusedDeputyError]] - code - gateway/security/oauth_security.py
+- [[Exception_20]] - code
+- [[OAuth Security Module - Prevents confused deputy attacks on MCP OAuth proxy…]] - rationale - gateway/security/oauth_security.py
+- [[OAuthError]] - code - gateway/security/oauth_security.py
+- [[OAuthRequest]] - code - gateway/security/oauth_security.py
+- [[OAuthSecurityValidator]] - code - gateway/security/oauth_security.py
+- [[PKCEViolation]] - code - gateway/security/oauth_security.py
+- [[RedirectMismatch]] - code - gateway/security/oauth_security.py
+- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
+- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
+- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
+- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
+- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
+- [[Tests for oauth_security module - MCP OAuth proxy security. TDD Written before…]] - rationale - gateway/tests/test_oauth_security.py
+- [[fixture_129]] - code
+- [[oauth_security.py_2]] - code - gateway/security/oauth_security.py
+- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
+- [[test_security_audit.py]] - code - gateway/tests/test_security_audit.py
+- [[validator()]] - code - gateway/tests/test_oauth_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,19 +68,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 181]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 474]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 485]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 208]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 454]]
+- 2 edges to [[_COMMUNITY_Community 872]]
+- 2 edges to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 1175]]
+- 1 edge to [[_COMMUNITY_Community 1108]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 575]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 463]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 875]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 580]]
 
 ## Top bridge nodes
-- [[telegram_api_proxy()]] - degree 12, connects to 5 communities
-- [[test_telegram_proxy_multibot.py]] - degree 9, connects to 4 communities
-- [[TestTelegramTokenRegistry]] - degree 12, connects to 2 communities
-- [[TestTelegramProxyRouteMultiBot]] - degree 9, connects to 2 communities
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - degree 9, connects to 2 communities
+- [[test_security_audit.py]] - degree 53, connects to 34 communities
+- [[OAuthSecurityValidator]] - degree 21, connects to 4 communities
+- [[oauth_security.py_2]] - degree 10, connects to 2 communities
+- [[ConfusedDeputyError]] - degree 6, connects to 1 community
+- [[PKCEViolation]] - degree 6, connects to 1 community

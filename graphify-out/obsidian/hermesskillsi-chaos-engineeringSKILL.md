@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-chaos-engineering/SKILL.md
 
 ## Connections
-- [[Skill chaos-engineering_1]] - `contains` [EXTRACTED]
+- [[Skill chaos-engineering_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-chaos-engineering/SKILLmd

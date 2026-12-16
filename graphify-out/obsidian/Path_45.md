@@ -1,17 +1,16 @@
 ---
-source_file: "gateway/tests/test_update_conduit_push.py"
+source_file: ""
 type: "code"
-community: "Community 1042"
-location: "L76"
+community: "Community 392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1042
+  - community/Community_392
 ---
 
 # Path
 
 ## Connections
-- [[_versions_file()]] - `references` [EXTRACTED]
+- [[.__init__()_175]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1042
+#graphify/code #graphify/EXTRACTED #community/Community_392

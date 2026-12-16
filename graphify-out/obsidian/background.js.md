@@ -19,9 +19,9 @@ tags:
 - [[forwardUrl()]] - `contains` [EXTRACTED]
 - [[getActiveTab()]] - `contains` [EXTRACTED]
 - [[loadConfig()]] - `contains` [EXTRACTED]
-- [[notify()_1]] - `contains` [EXTRACTED]
+- [[notify()_2]] - `contains` [EXTRACTED]
 - [[popup.js]] - `references` [EXTRACTED]
 - [[reportResult()]] - `contains` [EXTRACTED]
-- [[send()_3]] - `references` [EXTRACTED]
+- [[send()_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/backgroundjs

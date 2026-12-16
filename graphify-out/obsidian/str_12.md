@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "WebContentScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/WebContentScanner
 ---
 
 # str
 
 ## Connections
-- [[GroupRole]] - `inherits` [EXTRACTED]
+- [[FindingSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

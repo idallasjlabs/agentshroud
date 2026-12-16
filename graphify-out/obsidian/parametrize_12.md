@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_coerce_to_ws_event"
+community: "_run_lock"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/_run_lock
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
-- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
+- [[test_lock_without_an_owner_falls_back_to_its_age()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/_run_lock

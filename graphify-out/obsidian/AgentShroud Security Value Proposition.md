@@ -17,7 +17,7 @@ tags:
 - [[Phase 3 Plan Reality Check]] - `contains` [EXTRACTED]
 - [[SECURITY_VALUE_PROPOSITION]] - `contains` [EXTRACTED]
 - [[TL;DR - The Honest Answer]] - `contains` [EXTRACTED]
-- [[The Bottom Line]] - `contains` [EXTRACTED]
+- [[The Bottom Line_1]] - `contains` [EXTRACTED]
 - [[The Honest Assessment]] - `contains` [EXTRACTED]
 - [[The Real Security Value]] - `contains` [EXTRACTED]
 - [[What Makes AgentShroud Different]] - `contains` [EXTRACTED]

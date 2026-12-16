@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_edge.py"
+community: "version_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/version_routespy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_19]] - `references` [EXTRACTED]
-- [[edge()_1]] - `references` [EXTRACTED]
-- [[holder()_1]] - `references` [EXTRACTED]
-- [[state()_1]] - `references` [EXTRACTED]
+- [[tmp_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/version_routespy

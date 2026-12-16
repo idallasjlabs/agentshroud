@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_ctx"
 location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_ctx
 ---
 
 # .test_unknown_request_and_garbage()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCallback]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_ctx

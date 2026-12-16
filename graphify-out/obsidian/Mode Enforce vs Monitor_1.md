@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md"
 type: "document"
-community: "prompt_guard.py"
-location: "L97"
+community: "alert_dispatcher.py"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/alert_dispatcherpy
 ---
 
 # Mode: Enforce vs Monitor
 
 ## Connections
-- [[prompt_guard.py_1]] - `contains` [EXTRACTED]
+- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/document #graphify/EXTRACTED #community/alert_dispatcherpy

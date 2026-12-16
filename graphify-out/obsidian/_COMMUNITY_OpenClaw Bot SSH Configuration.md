@@ -34,14 +34,14 @@ members: 38
 - [[SSH Config File Location]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[SSH Configuration Details]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[SSH Key Generated]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Security Considerations_1]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Security Considerations]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Setup Instructions]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Step 1 Add Public Key to Raspberry Pi]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Step 2 Test SSH Connection from OpenClaw Bot]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Step 3 Verify from OpenClaw UI or Telegram]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Test Connection]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Troubleshooting_11]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Usage Examples]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Usage Examples_5]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Verification Checklist]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[⚠️ Important Security Notes]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[✅ Security Features Enabled]] - document - docs/setup/OPENCLAW_SSH_SETUP.md

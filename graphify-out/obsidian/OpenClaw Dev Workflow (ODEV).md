@@ -11,7 +11,7 @@ tags:
 # OpenClaw Dev Workflow (ODEV)
 
 ## Connections
-- [[Codex CLI]] - `references` [EXTRACTED]
+- [[Codex CLI_2]] - `references` [EXTRACTED]
 - [[LM Studio local model (Qwen3-14B)]] - `references` [EXTRACTED]
 - [[graphify Skill]] - `references` [EXTRACTED]
 - [[omlx DeepSeek-R1-Qwen3-8B (local model)]] - `references` [EXTRACTED]

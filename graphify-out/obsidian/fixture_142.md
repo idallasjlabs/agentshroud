@@ -1,18 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_middleware_coverage.py"
+community: "WebProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/WebProxy
 ---
 
 # fixture
 
 ## Connections
-- [[mm()]] - `references` [EXTRACTED]
-- [[temp_workspace()_1]] - `references` [EXTRACTED]
-- [[usm()]] - `references` [EXTRACTED]
+- [[dot-allowlist_config()]] - `references` [EXTRACTED]
+- [[dot-allowlist_proxy()]] - `references` [EXTRACTED]
+- [[audit_chain()]] - `references` [EXTRACTED]
+- [[config()_4]] - `references` [EXTRACTED]
+- [[passthrough_proxy()_1]] - `references` [EXTRACTED]
+- [[proxy()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

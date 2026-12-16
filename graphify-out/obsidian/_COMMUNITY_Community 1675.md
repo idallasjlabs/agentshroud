@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1675
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[OpenClaw cron Agentic AI Threat Intelligence]] - code - docker/bots/openclaw/config/cron/jobs.json
+- [[Mnemosyne — Retention Engineer_8]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[Purpose_125]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[Related Skills_55]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[Usage_65]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[hermesskillsi-mnemosyneREADME]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
 
 ## Live Query (requires Dataview plugin)
 

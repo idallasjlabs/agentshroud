@@ -12,6 +12,6 @@ tags:
 # Record one enforcement decision for ``module``. Never raises: an…
 
 ## Connections
-- [[dot-record()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-record()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_module_statspy

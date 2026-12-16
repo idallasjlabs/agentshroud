@@ -12,6 +12,6 @@ tags:
 # SidecarScanner.get_stats()
 
 ## Connections
-- [[Function Details_38]] - `contains` [EXTRACTED]
+- [[Function Details_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/sidecarpy

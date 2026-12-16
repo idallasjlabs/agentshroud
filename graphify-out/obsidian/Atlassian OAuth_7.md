@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md"
+source_file: ".agents/skills/i-mcpm-auth-reset/SKILL.md"
 type: "document"
-community: "Community 553"
-location: "L208"
+community: "Community 781"
+location: "L209"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_553
+  - community/Community_781
 ---
 
 # Atlassian OAuth
 
 ## Connections
-- [[Security Best Practices_7]] - `contains` [EXTRACTED]
+- [[Security Best Practices_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_553
+#graphify/document #graphify/EXTRACTED #community/Community_781

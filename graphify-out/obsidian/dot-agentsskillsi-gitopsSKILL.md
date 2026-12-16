@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-gitops/SKILL.md
 
 ## Connections
-- [[Skill gitops]] - `contains` [EXTRACTED]
+- [[Skill gitops_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

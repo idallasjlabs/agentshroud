@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Security Architecture"
-location: "L350"
+community: "AgentShroud Security Architecture"
+location: "L530"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Security Checklist
 
 ## Connections
-- [[Security Architecture_2]] - `contains` [EXTRACTED]
+- [[Quick Reference_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

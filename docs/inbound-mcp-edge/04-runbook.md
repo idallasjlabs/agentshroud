@@ -6,14 +6,20 @@ All commands run on marvin from the repo root. Dev uses the `agentshroud-bot` co
 
 ### 1. Sign the tool descriptors (owner only, interactive terminal)
 
+Run these in **your own** macOS account (on marvin, `ijefferson.admin`), in Terminal on your desktop. The key decides which tools vendors may call. Agents also run in this account, so the account alone does not protect the key: `keygen --keychain` stores it with no trusted application, and macOS asks you before every read. Choose **Allow**, never **Always Allow** (that lets any process in the account read it silently), and **Deny** any dialog you did not start.
+
+Check it: in the output of `security dump-keychain -a ~/Library/Keychains/login.keychain-db` (no secrets without `-d`), the key's `decrypt` entry must show `applications (0)`.
+
 ```bash
-python -m gateway.inbound_edge.descriptors keygen | keyring set agentshroud-edge descriptors
+python -m gateway.inbound_edge.descriptors keygen --keychain agentshroud-edge-2   # first time / rotation only
 python -m gateway.inbound_edge.descriptors manifest
-keyring get agentshroud-edge descriptors | python -m gateway.inbound_edge.descriptors sign
+python -m gateway.inbound_edge.descriptors sign --keychain agentshroud-edge-2
 python -m gateway.inbound_edge.descriptors verify          # → verify: OK
 ```
 
-Commit `config/inbound-edge/descriptors.{manifest.json,manifest.sig,pub.pem}`. The private key exists only in your keychain (or use `op` in place of `keyring`).
+Commit `config/inbound-edge/descriptors.{manifest.json,manifest.sig,pub.pem}`. `--keychain` keeps the private key in your login keychain: it goes in and out through `security` on stdin, never argv or the screen. `keygen` refuses to replace an existing key. Without `--keychain`, `keygen` prints the key once for 1Password and `sign` reads it from stdin. If `sign` says *no … key readable in the keychain*, you denied the dialog or the shell has no desktop session (`su`, ssh, some tmux servers), so macOS could not show it.
+
+**Rotating the key**: `keygen --keychain <new service name>` writes a new `descriptors.pub.pem`. Then `sign` and `verify` as above, and commit the new `pub.pem` and `.sig` together in one PR. Every open PR that changes descriptors must be re-signed after it rebases. Use the new service name above from then on. Delete the old keychain item once the PR is merged.
 
 ### 2. Create the edge secrets
 
@@ -116,6 +122,25 @@ Duet's traffic comes from Anthropic's cloud, not from your phone, so everything 
 Forged/replayed tokens, unlisted tools and schema abuse (H1–H3) cannot be driven from Duet; `gateway/tests/test_edge_*.py` covers them, and they can be repeated against the public URL with the MCP SDK.
 
 **Between sessions:** `asb edge kill --vendor claude-duet --confirm`, set `AGENTSHROUD_EDGE_FUNNEL=0` (and `docker stop agentshroud-edge-funnel`), remove `claude-duet` from `AGENTSHROUD_EDGE_ENABLE_VENDORS` and run `asb up`, toggle the connector off in Claude, and remove any Duet standing instruction that calls AgentShroud.
+
+## 1b. Obsidian vault "Tasks and Projects" (`vault_*` tools)
+
+**Only works while marvin is awake with Obsidian open** on the vault: the Local REST API plugin runs inside the Obsidian app, so a sleeping Mac or a closed Obsidian means every `vault_*` call fails (the edge fails closed and audits `internal error`).
+
+1. In Obsidian → Settings → Local REST API (plugin 5.5.2): enable the **HTTP** server (port 27123). Do not use HTTPS 27124 (its self-signed certificate is rejected). Copy the API key. Leave the binding host at `127.0.0.1` until the network decision in the PR is made.
+2. Store the key where the gateway reads it, never in the repo:
+   - preferred: a Docker secret file `obsidian_api_key` mounted into the gateway (`/run/secrets/obsidian_api_key`), which wins when present; or
+   - `AGENTSHROUD_EDGE_OBSIDIAN_KEY=<key>` in `docker/.env` (gitignored). An environment value is visible to `docker inspect`; prefer the secret.
+3. Set `AGENTSHROUD_EDGE_OBSIDIAN_URL=http://host.docker.internal:27123` in `docker/.env`. The gateway accepts only `http://` on host.docker.internal, localhost, a single-label container name or a private/loopback IP, with a port and no path; anything else hides the tools and logs `Obsidian vault tools NOT offered`.
+4. `asb up`, then confirm the gateway log lists the `vault_*` tools in `Inbound MCP Edge ready: … tools=[…]`.
+5. Reachability check from inside the gateway (no key needed; the plugin's `/` answers without auth): `docker exec agentshroud-gateway python -c "import httpx;print(httpx.get('http://host.docker.internal:27123/', trust_env=False).status_code)"` → `200`.
+
+**Pilot (reads first):** the tracked profile ships `daily_vault_writes: 0`, so every vault write is refused by budget before an approval card is even sent.
+1. In the Claude connector's tool permissions, set `vault_search` to *ask before use* and every other `vault_*` tool to *never*.
+2. In Duet: "Use AgentShroud vault_search to find notes about AgentShroud." Confirm in the audit trail that the call arrived as `vendor=claude-duet tool=vault_search outcome=ok`. If no audit row appears, Duet did not call the connector: stop and record it.
+3. Repeat from claude.ai chat and from the iPhone/iPad app.
+4. Then allow `vault_read`, `vault_project`, `vault_tasks` the same way.
+5. Writes: in a reviewed change raise `daily_vault_writes` (for example to 25), then test one write at a time (`vault_inbox_add` first) and approve or deny on Telegram. Archive and delete last.
 
 ## 2. Killswitch
 

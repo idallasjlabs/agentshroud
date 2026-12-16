@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1930
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[1. Schema Validation_3]] - document - .github/agents/i-data.agent.md
-- [[2. Partition Coverage_3]] - document - .github/agents/i-data.agent.md
-- [[3. Data Quality Checks_3]] - document - .github/agents/i-data.agent.md
-- [[4. Cross-Site Comparison_3]] - document - .github/agents/i-data.agent.md
-- [[Critical Cost Control_3]] - document - .github/agents/i-data.agent.md
-- [[Role_121]] - document - .github/agents/i-data.agent.md
-- [[Skill Data Validation (DATA-VAL)_3]] - document - .github/agents/i-data.agent.md
-- [[Test Data Validation Pattern_3]] - document - .github/agents/i-data.agent.md
-- [[Validation Layers_3]] - document - .github/agents/i-data.agent.md
-- [[i-data.agent]] - document - .github/agents/i-data.agent.md
+- [[1. The Problem Unsecured AI Agents]] - document - docs/papers/agentshroud-whitepaper.md
+- [[1.1 The New Attack Surface]] - document - docs/papers/agentshroud-whitepaper.md
+- [[1.2 The Industry Gap]] - document - docs/papers/agentshroud-whitepaper.md
+- [[1.3 Threat Model]] - document - docs/papers/agentshroud-whitepaper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +19,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_1930
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 371]]
+
+## Top bridge nodes
+- [[1. The Problem Unsecured AI Agents]] - degree 4, connects to 1 community

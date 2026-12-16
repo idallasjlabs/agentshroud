@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-production.md
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_1]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

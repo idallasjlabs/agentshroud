@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestAuth"
+community: "deep_security_test"
 location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/deep_security_test
 ---
 
 # .test_oauth_pkce_violation()
 
 ## Connections
-- [[TestAuth]] - `method` [EXTRACTED]
+- [[TestAuth_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_utils_secrets.py"
 type: "code"
-community: "secrets.py"
+community: "read_secret"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/secretspy
+  - community/read_secret
 ---
 
 # .test_all_whitespace_returns_empty()
@@ -16,4 +16,4 @@ tags:
 - [[TestNormalizeSecret]] - `method` [EXTRACTED]
 - [[_normalize_secret()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/secretspy
+#graphify/code #graphify/EXTRACTED #community/read_secret

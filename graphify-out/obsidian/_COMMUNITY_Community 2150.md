@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2150
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_4]] - document - .agents/skills/i-security-scanner/SKILL.md
-- [[SKILL_51]] - document - .agents/skills/i-security-scanner/SKILL.md
-- [[Skill Security scanning (Pre-commit)]] - document - .agents/skills/i-security-scanner/SKILL.md
-- [[Steps_5]] - document - .agents/skills/i-security-scanner/SKILL.md
+- [[Skill scrum_4]] - document - docker/config/openclaw/skills/i-scrum/SKILL.md
+- [[openclawskillsi-scrumSKILL]] - document - docker/config/openclaw/skills/i-scrum/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard.py"
 type: "rationale"
-community: "TestResourceGuard"
+community: "ResourceGuard"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestResourceGuard
+  - community/ResourceGuard
 ---
 
 # Test request count per minute limiting.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_request_count_limiting()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestResourceGuard
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

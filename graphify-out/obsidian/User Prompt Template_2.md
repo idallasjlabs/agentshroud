@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/atlas.md"
+source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
-location: "L155"
+community: "Athena — Knowledge Distiller"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Athena__Knowledge_Distiller
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[Atlas — Curriculum Architect_2]] - `contains` [EXTRACTED]
+- [[description of what this does_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

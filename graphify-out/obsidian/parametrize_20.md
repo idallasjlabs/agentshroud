@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ServiceManager"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/A2APolicyConfig
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_engine_health_mapping()]] - `references` [EXTRACTED]
-- [[dot-test_engine_status_mapping()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

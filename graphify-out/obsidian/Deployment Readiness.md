@@ -12,7 +12,7 @@ tags:
 # Deployment Readiness
 
 ## Connections
-- [[Development Environment_1]] - `contains` [EXTRACTED]
+- [[Development Environment]] - `contains` [EXTRACTED]
 - [[Phase 3A3B Implementation Verification Results]] - `contains` [EXTRACTED]
 - [[Production Environment]] - `contains` [EXTRACTED]
 

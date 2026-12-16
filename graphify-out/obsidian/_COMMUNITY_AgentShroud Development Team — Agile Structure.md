@@ -14,12 +14,12 @@ members: 19
 - [[Container Architecture_2]] - document - docs/TEAM.md
 - [[Data Engineers  Analysts]] - document - docs/TEAM.md
 - [[DevOps  Platform Engineer — CICD, Infrastructure, Reliability]] - document - docs/TEAM.md
-- [[Development Environment]] - document - docs/TEAM.md
+- [[Development Environment_1]] - document - docs/TEAM.md
 - [[Development Team]] - document - docs/TEAM.md
 - [[Development Workflow_1]] - document - docs/TEAM.md
 - [[Engineers (Backend, Frontend, Full-Stack)]] - document - docs/TEAM.md
-- [[Hardware]] - document - docs/TEAM.md
-- [[How It Works_4]] - document - docs/TEAM.md
+- [[Hardware_1]] - document - docs/TEAM.md
+- [[How It Works_2]] - document - docs/TEAM.md
 - [[Key Principles]] - document - docs/TEAM.md
 - [[Product Owner]] - document - docs/TEAM.md
 - [[QA  Test Engineers — Embedded, Not a Separate Gate]] - document - docs/TEAM.md

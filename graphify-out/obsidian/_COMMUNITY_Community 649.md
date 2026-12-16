@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 649
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Guardrails_38]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Invocation_22]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Role_263]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[SKILL_153]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 0 — Pre-flight checks_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 1 — Check for an in-progress merge_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 2 — Merge without committing_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 3 — Audit the pending merge_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 3a — Present and resolve confirmed regressions_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 3b — Re-audit to confirm clean_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 3c — Commit the merge_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 4 — Push the branch_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 5 — Generate the PR description_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Step 6 — Create the PR_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[1. Check MCP Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[2. Test GitHub MCP Server_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[3. Test Atlassian MCP Server_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[4. Test AWS API MCP Server_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Common Issues & Fixes_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Capabilities_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Workflow_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue AWS credentials not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Atlassian OAuth token expired_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Docker not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue GitHub MCP authentication failed_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue npx not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Issue uvx not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Output Format_99]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Related Skills_117]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Role_256]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[When to Invoke_20]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[hermesskillsi-mcpm-doctorSKILL]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +34,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_649
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_7]] - degree 15, connects to 1 community

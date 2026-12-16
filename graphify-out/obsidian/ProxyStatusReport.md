@@ -15,7 +15,7 @@ tags:
 - [[dot-get_report()]] - `calls` [EXTRACTED]
 - [[dot-to_display()]] - `method` [EXTRACTED]
 - [[Complete proxy status report for the dashboard.]] - `rationale_for` [EXTRACTED]
-- [[proxy_status.py_2]] - `contains` [EXTRACTED]
+- [[proxy_status.py]] - `contains` [EXTRACTED]
 - [[test_proxy_dashboard.py]] - `imports` [EXTRACTED]
 - [[test_status_report_to_display()]] - `calls` [EXTRACTED]
 

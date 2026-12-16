@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "_mock_dir_with_files"
-location: "L345"
+community: "TestScoreVulnerabilityManagement"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_mock_dir_with_files
+  - community/TestScoreVulnerabilityManagement
 ---
 
 # .test_one_when_not_run()
 
 ## Connections
-- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
-- [[_mock_missing_dir()]] - `calls` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_mock_dir_with_files
+#graphify/code #graphify/EXTRACTED #community/TestScoreVulnerabilityManagement

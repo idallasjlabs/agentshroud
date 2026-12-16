@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 408
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Buffered streaming filter (`_filter_outbound_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Claude Opus intercept]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Configuration_14]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Constructor dependencies (dependency injection)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Environment variables]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Failover chain]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Failover controls]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Failover notifications]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Header pass-through policy]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Key Classes  Functions_10]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[LLM Providers]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Model prefix routing (`LOCAL_MODEL_ROUTES`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Overview_27]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Provider prefix normalization]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Quota Failover]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Related_13]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Retry policy (`_forward_request`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Stats tracked]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Streaming]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[True-streaming path (`proxy_messages_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[`think` tag stripping]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[llm_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[llm_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[.ompagentsi-ui]] - document - .omp/agents/i-ui.md
+- [[Accessibility Requirements_6]] - document - .omp/agents/i-ui.md
+- [[Anti-Patterns to Flag_40]] - document - .omp/agents/i-ui.md
+- [[BEM (Block Element Modifier)_6]] - document - .omp/agents/i-ui.md
+- [[Breakpoints (mobile-first)_6]] - document - .omp/agents/i-ui.md
+- [[Button_6]] - document - .omp/agents/i-ui.md
+- [[CSS Architecture Recommendations_6]] - document - .omp/agents/i-ui.md
+- [[CSS Modules (React  Next.js)_6]] - document - .omp/agents/i-ui.md
+- [[Component Patterns_6]] - document - .omp/agents/i-ui.md
+- [[Component contract rules_6]] - document - .omp/agents/i-ui.md
+- [[Component file structure_6]] - document - .omp/agents/i-ui.md
+- [[Container Query Pattern (preferred over breakpoints for components)_6]] - document - .omp/agents/i-ui.md
+- [[Core Discipline Structure → Component → Layout → Validate_6]] - document - .omp/agents/i-ui.md
+- [[Dark  Light Theme Implementation_6]] - document - .omp/agents/i-ui.md
+- [[Dashboard Grid_6]] - document - .omp/agents/i-ui.md
+- [[Data Table_6]] - document - .omp/agents/i-ui.md
+- [[Dependencies_31]] - document - .omp/agents/i-ui.md
+- [[Form Field_6]] - document - .omp/agents/i-ui.md
+- [[Modal  Dialog_6]] - document - .omp/agents/i-ui.md
+- [[Navigation_6]] - document - .omp/agents/i-ui.md
+- [[React  Next.js Component Architecture_6]] - document - .omp/agents/i-ui.md
+- [[Responsive Layout System_6]] - document - .omp/agents/i-ui.md
+- [[Role_192]] - document - .omp/agents/i-ui.md
+- [[Rules_42]] - document - .omp/agents/i-ui.md
+- [[Skill UI Expert (UI)_6]] - document - .omp/agents/i-ui.md
+- [[UI Validation Checklist_6]] - document - .omp/agents/i-ui.md
+- [[Utility-First (Tailwind  custom utilities)_6]] - document - .omp/agents/i-ui.md
 
 ## Live Query (requires Dataview plugin)
 

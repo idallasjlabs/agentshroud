@@ -22,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Slack Channel Setup]]
 - 1 edge to [[_COMMUNITY_Telegram Channel Setup]]
+- 1 edge to [[_COMMUNITY_Slack Channel Setup]]
 - 1 edge to [[_COMMUNITY_34 Security Modules Pipeline (P0-P3)]]
 
 ## Top bridge nodes

@@ -1,17 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
 type: "document"
-community: "Brand Applications"
-location: "L121"
+community: "2. Gemini CLI (SECONDARY Agent)"
+location: "L214"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brand_Applications
+  - community/2_Gemini_CLI_SECONDARY_Agent
 ---
 
 # Documentation
 
 ## Connections
-- [[Brand Applications]] - `contains` [EXTRACTED]
+- [[2. Gemini CLI (SECONDARY Agent)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brand_Applications
+#graphify/document #graphify/EXTRACTED #community/2_Gemini_CLI_SECONDARY_Agent

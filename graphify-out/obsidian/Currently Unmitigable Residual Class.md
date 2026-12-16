@@ -11,7 +11,6 @@ tags:
 # Currently Unmitigable Residual Class
 
 ## Connections
-- [[1Password Desktop App Integration Flow]] - `conceptually_related_to` [AMBIGUOUS]
 - [[Base-Image Change Flagged For Decision, Not Attempted]] - `rationale_for` [EXTRACTED]
 - [[Hermes Vendored-Base Residual (upstream-owned)]] - `references` [EXTRACTED]
 - [[Post-Rebuild CVE Rescan Delta (40 to 22 CRITICAL)]] - `references` [EXTRACTED]

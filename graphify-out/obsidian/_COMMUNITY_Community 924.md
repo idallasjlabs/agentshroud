@@ -1,45 +1,27 @@
 ---
 type: community
-members: 32
+members: 14
 ---
 
 # Community 924
 
-**Members:** 32 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.__init__()_131]] - code - gateway/security/skill_guard.py
-- [[._line_at()]] - code - gateway/security/skill_guard.py
-- [[._scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
-- [[.blocked()]] - code - gateway/security/skill_guard.py
-- [[.extend()]] - code - gateway/security/skill_guard.py
-- [[.recommendation()]] - code - gateway/security/skill_guard.py
-- [[.scan_file()_1]] - code - gateway/security/skill_guard.py
-- [[.scan_skill_tree()]] - code - gateway/security/skill_guard.py
-- [[.severity()]] - code - gateway/security/skill_guard.py
-- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
-- [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - rationale - gateway/security/skill_guard.py
-- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
-- [[Finding]] - code - gateway/security/skill_guard.py
-- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
-- [[Highest severity across all findings (``NONE`` when clean).]] - rationale - gateway/security/skill_guard.py
-- [[Path_24]] - code - gateway/skills/scan.py
-- [[Read every manifest entry under source, failing CLOSED on unreadable files.]] - rationale - gateway/skills/scan.py
-- [[Recommendation]] - code - gateway/security/skill_guard.py
-- [[Scan every file in a skillMCPagent tree and aggregate findings.          ``fil]] - rationale - gateway/security/skill_guard.py
-- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
-- [[Scan skill  MCP  agent-definition payloads for supply-chain risk.      Usage]] - rationale - gateway/security/skill_guard.py
-- [[ScanResult_2]] - code - gateway/security/skill_guard.py
-- [[ScanResult_3]] - code - gateway/skills/scan.py
-- [[SkillGuard]] - code - gateway/security/skill_guard.py
-- [[What the caller should do with the scanned skill.]] - rationale - gateway/security/skill_guard.py
-- [[_Rule]] - code - gateway/security/skill_guard.py
-- [[_build_tree()]] - code - gateway/skills/scan.py
-- [[_c()]] - code - gateway/security/skill_guard.py
-- [[_print_findings()]] - code - gateway/skills/scan.py
-- [[main()_15]] - code - gateway/skills/scan.py
-- [[scan.py]] - code - gateway/skills/scan.py
-- [[skill_guard.py]] - code - gateway/security/skill_guard.py
+- [[command, ...commandArgs]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[auditResult()]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[child]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[dashDash]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[gatewayPost()]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[http]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[https]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[inboundRl]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[inspectCall()]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[mcp-proxy-wrapper.js]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[outboundRl]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[pendingCalls]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[readline]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[{ spawn }]] - code - docker/scripts/mcp-proxy-wrapper.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,18 +29,3 @@ members: 32
 TABLE source_file, type FROM #community/Community_924
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 133]]
-- 20 edges to [[_COMMUNITY_Community 281]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 2072]]
-
-## Top bridge nodes
-- [[SkillGuard]] - degree 34, connects to 5 communities
-- [[skill_guard.py]] - degree 9, connects to 3 communities
-- [[ScanResult_2]] - degree 32, connects to 2 communities
-- [[Recommendation]] - degree 27, connects to 2 communities
-- [[scan.py]] - degree 8, connects to 2 communities

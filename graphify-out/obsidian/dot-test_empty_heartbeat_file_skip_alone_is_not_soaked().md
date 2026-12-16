@@ -15,6 +15,6 @@ tags:
 - [[TestClassify_2]] - `method` [EXTRACTED]
 - [[The benign skip alone proves nothing — still need a real success.]] - `rationale_for` [EXTRACTED]
 - [[_job()]] - `calls` [EXTRACTED]
-- [[classify()_2]] - `calls` [INFERRED]
+- [[classify()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/classify

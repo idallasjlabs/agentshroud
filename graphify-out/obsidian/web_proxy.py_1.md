@@ -12,12 +12,12 @@ tags:
 # web_proxy.py
 
 ## Connections
-- [[Configuration  Environment Variables_20]] - `contains` [EXTRACTED]
-- [[Function Details_33]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_35]] - `contains` [EXTRACTED]
-- [[Purpose_54]] - `contains` [EXTRACTED]
-- [[Related_35]] - `contains` [EXTRACTED]
-- [[Responsibilities_35]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_1]] - `contains` [EXTRACTED]
+- [[Function Details_2]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_2]] - `contains` [EXTRACTED]
+- [[Purpose_2]] - `contains` [EXTRACTED]
+- [[Related_2]] - `contains` [EXTRACTED]
+- [[Responsibilities_2]] - `contains` [EXTRACTED]
 - [[Security Check Order (check_request)]] - `contains` [EXTRACTED]
 - [[web_proxy.py]] - `contains` [EXTRACTED]
 

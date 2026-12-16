@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ux.md"
+source_file: ".github/agents/i-mm.agent.md"
 type: "document"
-community: "Community 352"
-location: "L31"
+community: "Community 405"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/Community_405
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)_4]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_352
+#graphify/document #graphify/EXTRACTED #community/Community_405

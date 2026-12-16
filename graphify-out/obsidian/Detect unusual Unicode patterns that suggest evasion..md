@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "rationale"
-community: "TestHeuristicClassifier"
+community: "HeuristicClassifier"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestHeuristicClassifier
+  - community/HeuristicClassifier
 ---
 
 # Detect unusual Unicode patterns that suggest evasion.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_compute_unicode_anomaly()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestHeuristicClassifier
+#graphify/rationale #graphify/EXTRACTED #community/HeuristicClassifier

@@ -20,7 +20,7 @@ members: 13
 - [[Monospace (CodeTechnical)]] - document - branding/typography/typography.md
 - [[Primary Typeface]] - document - branding/typography/typography.md
 - [[Usage Guidelines_3]] - document - branding/typography/typography.md
-- [[typography_1]] - document - branding/typography/typography.md
+- [[typography_2]] - document - branding/typography/typography.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,4 +36,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[AgentShroud Typography Guidelines]] - degree 8, connects to 2 communities
-- [[typography_1]] - degree 4, connects to 1 community
+- [[typography_2]] - degree 4, connects to 1 community

@@ -1,17 +1,21 @@
 ---
-source_file: "docs/setup/TELEGRAM_SETUP.md"
+source_file: "docs/archive/SESSION-SUMMARY.md"
 type: "document"
-community: "Telegram Bot Setup for OpenClaw"
-location: "L162"
+community: "Session Summary - February 14, 2026"
+location: "L466"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Telegram_Bot_Setup_for_OpenClaw
+  - community/Session_Summary_-_February_14_2026
 ---
 
 # Next Steps
 
 ## Connections
-- [[Telegram Bot Setup for OpenClaw]] - `contains` [EXTRACTED]
+- [[Immediate (This Session)]] - `contains` [EXTRACTED]
+- [[Long-Term (3-12 Months)]] - `contains` [EXTRACTED]
+- [[Mid-Term (Next 1-3 Months)]] - `contains` [EXTRACTED]
+- [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
+- [[Short-Term (Next 1-2 Weeks)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Telegram_Bot_Setup_for_OpenClaw
+#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026

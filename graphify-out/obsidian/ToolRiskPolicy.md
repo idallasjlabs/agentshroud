@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EdgeStore"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # ToolRiskPolicy
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_schedule_timeout()]] - `references` [EXTRACTED]
 - [[dot-get_policy_for_tier()]] - `references` [EXTRACTED]
-- [[dot-request()_1]] - `calls` [EXTRACTED]
+- [[dot-request()]] - `calls` [EXTRACTED]
 - [[dot-submit()]] - `references` [EXTRACTED]
 - [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
 - [[BaseModel_5]] - `inherits` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
 - [[tool_risk_config()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

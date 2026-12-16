@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[Authentication Reset Procedures_2]] - `contains` [EXTRACTED]
-- [[Related Skills_98]] - `contains` [EXTRACTED]
-- [[Role_147]] - `contains` [EXTRACTED]
+- [[Related Skills_94]] - `contains` [EXTRACTED]
+- [[Role_119]] - `contains` [EXTRACTED]
 - [[Security Best Practices_3]] - `contains` [EXTRACTED]
-- [[Troubleshooting_31]] - `contains` [EXTRACTED]
-- [[Usage_106]] - `contains` [EXTRACTED]
+- [[Troubleshooting_24]] - `contains` [EXTRACTED]
+- [[Usage_94]] - `contains` [EXTRACTED]
 - [[Verification Checklist_3]] - `contains` [EXTRACTED]
 - [[When to Invoke_10]] - `contains` [EXTRACTED]
 - [[hermesskillsi-mcpm-auth-resetSKILL]] - `contains` [EXTRACTED]

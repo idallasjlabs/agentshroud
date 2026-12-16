@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1778
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[esp_err.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/esp_err.h
+- [[PYTHONPATH]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[SKILLGUARD_TEST_DEST_ROOT]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[check()_5]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[test-skills-sync.sh]] - code - scripts/smoke.d/test-skills-sync.sh
+- [[test-skills-sync.sh script]] - code - scripts/smoke.d/test-skills-sync.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
-location: "L4437"
+community: "test_forward_stream.py"
+location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/test_forward_streampy
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_parse_mode_preserved_and_placeholder_escaped_pipeline_path()]] - `contains` [EXTRACTED]
+- [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

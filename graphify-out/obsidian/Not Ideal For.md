@@ -12,6 +12,6 @@ tags:
 # Not Ideal For
 
 ## Connections
-- [[Use Cases_2]] - `contains` [EXTRACTED]
+- [[Use Cases_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Distributed_OpenClaw_Node_Architecture__Raspberry_Pi_4

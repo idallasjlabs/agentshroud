@@ -16,8 +16,8 @@ tags:
 - [[dot-test_ssh_runner_uses_subprocess()]] - `calls` [EXTRACTED]
 - [[HostRunner]] - `references` [EXTRACTED]
 - [[Return a HostRunner that executes the command on the host over SSH. SSH…]] - `rationale_for` [EXTRACTED]
-- [[_run()_1]] - `indirect_call` [INFERRED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[_run()_12]] - `indirect_call` [INFERRED]
+- [[main()_36]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 

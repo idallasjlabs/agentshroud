@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 817
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AgentShroud Security Inventory v0.8.0 (58 Modules)]] - document - docs/security/security-inventory.md
-- [[Competitive Security Matrix (28 Modules vs 11 Platforms)]] - document - docs/security/competitive-security-matrix.md
-- [[KeyVault Zero-Exposure In-Memory Secret Storage]] - concept - docs/security/security-inventory.md
-- [[PromptGuard Prompt Injection Defense (49 Patterns, 35+ Languages)]] - concept - docs/security/security-inventory.md
-- [[RT-MB2 Cross-Bot Shared Memory Leak (Fixed in PR)]] - concept - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-MB4 Hermes Cron Job Injection via jobs.yaml (Accepted Risk)]] - concept - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[Red Team Assessment v1.2.0]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[Security Module 27 Cross-Bot Trust Ledger (v1.2.0)]] - concept - docs/security/competitive-security-matrix.md
-- [[Security Module 28 Differential PII Detector on Tool Results 0.7-floor (v1.2.0)]] - concept - docs/security/competitive-security-matrix.md
-- [[SecurityPipeline Central InboundOutbound Module Orchestrator]] - concept - docs/security/security-inventory.md
-- [[SharedMemoryManager Per-User Per-Bot Memory Isolation]] - concept - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[TrustManager Progressive Trust Scoring (5 Levels)]] - concept - docs/security/security-inventory.md
+- [[03-session-isolation]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Constraints_8]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Evidence_2]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Implement per-user session isolation using Telegram user ID]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Problem_5]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Remediation_3]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Root Cause_4]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Severity_4]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Step 1 Add user session registry to the gateway]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Step 2 Partition conversation context at the gateway]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Step 3 Isolate file workspaces per user]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Step 4 Scope the system prompt per session]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Step 5 Isolate memory persistence]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Step 6 Add cross-session access controls to sessions_send]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Step 7 Add session listing protections]] - document - docs/planning/redteam/03-session-isolation.md
+- [[Verification_14]] - document - docs/planning/redteam/03-session-isolation.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,18 +31,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_817
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 387]]
-- 1 edge to [[_COMMUNITY_Community 501]]
-- 1 edge to [[_COMMUNITY_Community 1197]]
-- 1 edge to [[_COMMUNITY_Community 1973]]
-- 1 edge to [[_COMMUNITY_Community 2034]]
-- 1 edge to [[_COMMUNITY_Community 703]]
-
-## Top bridge nodes
-- [[PromptGuard Prompt Injection Defense (49 Patterns, 35+ Languages)]] - degree 5, connects to 2 communities
-- [[Red Team Assessment v1.2.0]] - degree 7, connects to 1 community
-- [[AgentShroud Security Inventory v0.8.0 (58 Modules)]] - degree 6, connects to 1 community
-- [[SecurityPipeline Central InboundOutbound Module Orchestrator]] - degree 4, connects to 1 community
-- [[Competitive Security Matrix (28 Modules vs 11 Platforms)]] - degree 4, connects to 1 community

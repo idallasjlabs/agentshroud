@@ -9,7 +9,7 @@ members: 4
 
 ## Members
 - [[Optional Requirements]] - document - docs/setup/setup-guide.md
-- [[Prerequisites_5]] - document - docs/setup/setup-guide.md
+- [[Prerequisites_6]] - document - docs/setup/setup-guide.md
 - [[Supported Platforms]] - document - docs/setup/setup-guide.md
 - [[System Requirements_1]] - document - docs/setup/setup-guide.md
 
@@ -24,4 +24,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_AgentShroud Setup Guide]]
 
 ## Top bridge nodes
-- [[Prerequisites_5]] - degree 4, connects to 1 community
+- [[Prerequisites_6]] - degree 4, connects to 1 community

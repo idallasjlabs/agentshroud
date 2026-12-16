@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
+source_file: ".omp/agents/sec-offense.md"
 type: "document"
-community: "Community 526"
-location: "L23"
+community: "Community 722"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_526
+  - community/Community_722
 ---
 
 # Phase 1: Reconnaissance & Trust Probing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_526
+#graphify/document #graphify/EXTRACTED #community/Community_722

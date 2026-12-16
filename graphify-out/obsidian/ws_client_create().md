@@ -12,7 +12,7 @@ tags:
 # ws_client_create()
 
 ## Connections
-- [[app_main()_1]] - `calls` [INFERRED]
+- [[app_main()]] - `calls` [INFERRED]
 - [[voice_task()]] - `calls` [INFERRED]
 - [[ws_client.c]] - `contains` [EXTRACTED]
 - [[ws_client_handle_t_1]] - `references` [EXTRACTED]

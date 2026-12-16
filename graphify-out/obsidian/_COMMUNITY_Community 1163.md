@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1163
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[BaseException_1]] - code - gateway/proxy/telegram_egress_notify.py
-- [[_err_text()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[_is_stale_callback_error()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[_is_stale_edit_error()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[telegram_egress_notify.py]] - code - gateway/proxy/telegram_egress_notify.py
-- [[urllib HTTPError carries the response body on .read(); fall back to str.]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[.by_name()]] - code - gateway/skills/manifest.py
+- [[.from_file()]] - code - gateway/skills/manifest.py
+- [[.test_hash_changes_when_content_changes()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_hash_is_sha256_of_content()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_serialise_roundtrip()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.to_dict()_4]] - code - gateway/skills/manifest.py
+- [[A single item in the skills manifest.]] - rationale - gateway/skills/manifest.py
+- [[Build a ManifestEntry by reading path from disk.]] - rationale - gateway/skills/manifest.py
+- [[ManifestEntry]] - code - gateway/skills/manifest.py
+- [[TestManifestEntry]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[_sha256()]] - code - gateway/tests/test_skills_manifest_sync.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 996]]
-- 3 edges to [[_COMMUNITY_Community 383]]
+- 11 edges to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[_is_stale_callback_error()]] - degree 6, connects to 2 communities
-- [[_is_stale_edit_error()]] - degree 6, connects to 2 communities
-- [[telegram_egress_notify.py]] - degree 4, connects to 1 community
+- [[ManifestEntry]] - degree 7, connects to 1 community
+- [[.from_file()]] - degree 7, connects to 1 community
+- [[TestManifestEntry]] - degree 5, connects to 1 community
+- [[_sha256()]] - degree 4, connects to 1 community
+- [[.test_hash_is_sha256_of_content()]] - degree 4, connects to 1 community

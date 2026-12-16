@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 897
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Change Default Model]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Check Current Profile_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Check Current Profile_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Check Telegram Channel Status]] - document - docs/setup/SETUP_API_KEYS.md
-- [[List Available Models]] - document - docs/setup/SETUP_API_KEYS.md
-- [[List Available Profiles_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[List Available Profiles_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Quick Reference_13]] - document - docs/setup/SETUP_API_KEYS.md
-- [[View Configured Profiles_1]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[View Configured Profiles_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[View Configured Providers]] - document - docs/setup/SETUP_API_KEYS.md
+- [[.opencodeagentssec-defense]] - document - .opencode/agents/sec-defense.md
+- [[AgentShroud Blue Team Security Auditor_5]] - document - .opencode/agents/sec-defense.md
+- [[Audit Procedure_5]] - document - .opencode/agents/sec-defense.md
+- [[Critical Rules_5]] - document - .opencode/agents/sec-defense.md
+- [[Heat Map Legend_5]] - document - .opencode/agents/sec-defense.md
+- [[Infrastructure_5]] - document - .opencode/agents/sec-defense.md
+- [[Loss Categories_5]] - document - .opencode/agents/sec-defense.md
+- [[Methodology_5]] - document - .opencode/agents/sec-defense.md
+- [[Output Format_9]] - document - .opencode/agents/sec-defense.md
+- [[Phase 1 Code-Level Module Audit_5]] - document - .opencode/agents/sec-defense.md
+- [[Phase 2 Heat Map Reconstruction_5]] - document - .opencode/agents/sec-defense.md
+- [[Phase 3 Integration Gap Analysis_5]] - document - .opencode/agents/sec-defense.md
+- [[Phase 4 Configuration Audit_5]] - document - .opencode/agents/sec-defense.md
+- [[Phase 5 Steve Hay's Specific Probes_5]] - document - .opencode/agents/sec-defense.md
+- [[Unsafe Control Actions (UCAs)_5]] - document - .opencode/agents/sec-defense.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_897
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 317]]
-- 1 edge to [[_COMMUNITY_Community 510]]
-
-## Top bridge nodes
-- [[Quick Reference_13]] - degree 5, connects to 1 community
-- [[List Available Profiles_1]] - degree 4, connects to 1 community
-- [[List Available Profiles_6]] - degree 4, connects to 1 community

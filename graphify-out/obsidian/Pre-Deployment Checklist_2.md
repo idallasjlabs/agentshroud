@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-ps.md"
+source_file: ".cursor/agents/i-ps.md"
 type: "document"
 community: "Pre-Deployment Checklist"
 location: "L23"
@@ -15,7 +15,7 @@ tags:
 - [[1. Change Documentation_2]] - `contains` [EXTRACTED]
 - [[2. Testing Evidence_2]] - `contains` [EXTRACTED]
 - [[3. Backups & Rollback_2]] - `contains` [EXTRACTED]
-- [[4. Blast Radius_9]] - `contains` [EXTRACTED]
+- [[4. Blast Radius_3]] - `contains` [EXTRACTED]
 - [[5. Observability_2]] - `contains` [EXTRACTED]
 - [[6. Security_2]] - `contains` [EXTRACTED]
 - [[7. Communication_2]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-mc/SKILL.md"
+source_file: ".agents/agents/i-mc.md"
 type: "document"
-community: ".agents/skills/i-cr/SKILL.md"
-location: "L17"
+community: "GSDE&G Development Master Checklist"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-cr/SKILLmd
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # Phase 2 · TDD  → `tdd/SKILL.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GSDE&G Development Master Checklist]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

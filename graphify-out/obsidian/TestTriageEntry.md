@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "code"
-community: "_t"
+community: "_entry"
 location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_t
+  - community/_entry
 ---
 
 # TestTriageEntry
@@ -24,4 +24,4 @@ tags:
 - [[dot-test_unknown_class_not_source_fixed_stays_under_review()]] - `method` [EXTRACTED]
 - [[test_triage_cve_mitigations.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_t
+#graphify/code #graphify/EXTRACTED #community/_entry

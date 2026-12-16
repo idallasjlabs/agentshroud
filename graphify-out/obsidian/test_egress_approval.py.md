@@ -19,7 +19,7 @@ tags:
 - [[RiskLevel]] - `imports` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `contains` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `contains` [EXTRACTED]
-- [[asyncio_22]] - `imports` [EXTRACTED]
+- [[asyncio_51]] - `imports` [EXTRACTED]
 - [[egress_approval.py]] - `imports_from` [EXTRACTED]
 - [[httpx_1]] - `imports` [EXTRACTED]
 

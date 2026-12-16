@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 904
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[05-behavior]] - document - docs/diagrams/05-behavior.md
-- [[14. Logic Flow  Flowchart — Request Execution]] - document - docs/diagrams/05-behavior.md
-- [[15. Sequence Diagram — Telegram Message to Response]] - document - docs/diagrams/05-behavior.md
-- [[16. State Machine Diagram — Approval Queue Item Lifecycle]] - document - docs/diagrams/05-behavior.md
-- [[17. State Machine — Bot Session  Context Lifecycle]] - document - docs/diagrams/05-behavior.md
-- [[AgentShroud — System Behavior Diagrams]] - document - docs/diagrams/05-behavior.md
-- [[Logic Flow — Request Execution]] - concept - docs/diagrams/05-behavior.md
-- [[Sequence Diagram — Telegram Message to Response]] - concept - docs/diagrams/05-behavior.md
-- [[State Machine — Approval Queue Item Lifecycle]] - concept - docs/diagrams/05-behavior.md
-- [[State Machine — Bot Session  Context Lifecycle]] - concept - docs/diagrams/05-behavior.md
+- [[ConsentFramework.add_to_blacklist(command)  remove_from_blacklist(command)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[ConsentFramework.add_to_whitelist(command)  remove_from_whitelist(command)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[ConsentFramework.get_whitelist()  get_blacklist()]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[ConsentFramework.validate_config(config)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[ConsentFramework.validate_configs(configs)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Function Details_44]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Key Classes  Functions_46]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Purpose_172]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Related_48]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Responsibilities_51]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Secret Patterns in Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Shell Injection Patterns Detected]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[Threat Model_20]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[consent_framework.py_2]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[consent_framework.py_1]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +30,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_904
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 466]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 589]]
-
-## Top bridge nodes
-- [[State Machine — Approval Queue Item Lifecycle]] - degree 4, connects to 2 communities
-- [[05-behavior]] - degree 6, connects to 1 community

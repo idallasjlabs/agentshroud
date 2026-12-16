@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[String]] - `references` [EXTRACTED]
-- [[Value_5]] - `references` [EXTRACTED]
+- [[Value_3]] - `references` [EXTRACTED]
 - [[format_approvals()]] - `calls` [EXTRACTED]
 - [[format_decision()]] - `calls` [EXTRACTED]
 - [[format_deploy_status()]] - `calls` [EXTRACTED]

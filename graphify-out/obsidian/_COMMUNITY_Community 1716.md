@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1716
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Native CLAUDE.md Integration]] - concept - docker/config/openclaw/skills/graphify/references/hooks.md
+- [[Purpose_156]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Related Skills_86]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Usage_96]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[Vulcan — Subject Matter Auditor_8]] - document - docker/config/openclaw/skills/i-vulcan/README.md
+- [[openclawskillsi-vulcanREADME]] - document - docker/config/openclaw/skills/i-vulcan/README.md
 
 ## Live Query (requires Dataview plugin)
 

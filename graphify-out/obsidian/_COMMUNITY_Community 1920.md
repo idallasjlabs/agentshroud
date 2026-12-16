@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1920
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_5]] - document - .omp/agents/daedalus.md
-- [[Input Requirements_43]] - document - .omp/agents/daedalus.md
-- [[Output Format_59]] - document - .omp/agents/daedalus.md
-- [[Persona_34]] - document - .omp/agents/daedalus.md
-- [[Quality Checklist_39]] - document - .omp/agents/daedalus.md
-- [[Role_151]] - document - .omp/agents/daedalus.md
-- [[System Prompt_34]] - document - .omp/agents/daedalus.md
-- [[architecture.puml (PlantUML)_4]] - document - .omp/agents/daedalus.md
-- [[daedalus_2]] - document - .omp/agents/daedalus.md
-- [[diagramsREADME_4]] - document - .omp/agents/daedalus.md
-- [[flow.mmd (Mermaid)_4]] - document - .omp/agents/daedalus.md
+- [[8D Root Cause Analysis README (OpenClaw)]] - document - docker/config/openclaw/skills/i-eightd/README.md
+- [[8D Root Cause Analysis SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Data Validation (DATA-VAL) README (OpenClaw)]] - document - docker/config/openclaw/skills/i-data/README.md
+- [[Data Validation (DATA-VAL) SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-data/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +19,9 @@ members: 11
 TABLE source_file, type FROM #community/Community_1920
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 908]]
+
+## Top bridge nodes
+- [[8D Root Cause Analysis SKILL (OpenClaw)]] - degree 3, connects to 1 community

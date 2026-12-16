@@ -2,7 +2,7 @@
 source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
 community: "start-agentshroud.sh"
-location: "L444"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED

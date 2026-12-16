@@ -1,0 +1,135 @@
+---
+type: community
+members: 92
+---
+
+# RuntimeConfig
+
+**Members:** 92 nodes
+
+## Members
+- [[dot-effective_rootless()]] - code - gateway/runtime/config.py
+- [[dot-from_dict()_4]] - code - gateway/runtime/config.py
+- [[dot-from_env()_1]] - code - gateway/runtime/config.py
+- [[dot-test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-test_effective_rootless_podman()]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-test_from_dict()]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-test_from_env_defaults()]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-test_from_env_set()]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-test_update_request_defaults()]] - code - gateway/tests/test_web_api_coverage.py
+- [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
+- [[Aggregate security report.]] - rationale - gateway/web/api.py
+- [[BaseModel_7]] - code
+- [[Build a CitationVerifier wired to the production (httpx) fetcher. Isolated in a…]] - rationale - gateway/web/api.py
+- [[Check for AgentShroud updates from GitHub.]] - rationale - gateway/web/api.py
+- [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - rationale - gateway/web/api.py
+- [[Check for updates for the named bot container.]] - rationale - gateway/web/api.py
+- [[Compute valid service names from config + sidecars at call-time. Uses each…]] - rationale - gateway/web/api.py
+- [[ConfigUpdate]] - code - gateway/web/api.py
+- [[Configuration for container runtime selection and behavior. Loaded from…]] - rationale - gateway/runtime/config.py
+- [[Emergency kill switch freeze, shutdown, or disconnect.]] - rationale - gateway/web/api.py
+- [[Export current configuration.]] - rationale - gateway/web/api.py
+- [[Full system status including all services and runtime info.]] - rationale - gateway/web/api.py
+- [[Get current configuration.]] - rationale - gateway/web/api.py
+- [[Get the active container engine.]] - rationale - gateway/web/api.py
+- [[Import configuration from uploaded data.]] - rationale - gateway/web/api.py
+- [[IntelDraftEntry]] - code - gateway/web/api.py
+- [[IntelDraftRequest]] - code - gateway/web/api.py
+- [[Load configuration from environment variables._1]] - rationale - gateway/runtime/config.py
+- [[Load from a config dictionary (e.g. from YAML).]] - rationale - gateway/runtime/config.py
+- [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
+- [[Pull latest AgentShroud, test, rebuild, restart. Auto-rollback on failure.]] - rationale - gateway/web/api.py
+- [[Re-read ``~.llm_settings`` and sync skillsagentsMCP into both bot configs.…]] - rationale - gateway/web/api.py
+- [[Rebuild containers with latest images.]] - rationale - gateway/web/api.py
+- [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
+- [[Restart a specific service container.]] - rationale - gateway/web/api.py
+- [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
+- [[Return an IntelReportStore pointed at the configured data directory.]] - rationale - gateway/web/api.py
+- [[Return recent competitive-intelligence reports in reverse-chronological order.…]] - rationale - gateway/web/api.py
+- [[Return the current AGENTSHROUD_MODE.]] - rationale - gateway/web/api.py
+- [[Return the latest validated competitive-intelligence report. Auth-gated (owner…]] - rationale - gateway/web/api.py
+- [[Return update history from audit log.]] - rationale - gateway/web/api.py
+- [[Revert to previous git commit and rebuild.]] - rationale - gateway/web/api.py
+- [[Rollback OpenClaw (backward-compat alias for updatesbotopenclawrollback).]] - rationale - gateway/web/api.py
+- [[Rollback a named bot container to the previous image tag.]] - rationale - gateway/web/api.py
+- [[Runtime configuration for multi-engine container support.]] - rationale - gateway/runtime/config.py
+- [[RuntimeConfig]] - code - gateway/runtime/config.py
+- [[Start a specific service container.]] - rationale - gateway/web/api.py
+- [[Stop a specific service container.]] - rationale - gateway/web/api.py
+- [[TestRuntimeConfig]] - code - gateway/tests/test_runtime_engines.py
+- [[Update configuration (writes YAML and optionally restarts).]] - rationale - gateway/web/api.py
+- [[UpdateRequest]] - code - gateway/web/api.py
+- [[Upgrade OpenClaw (backward-compat alias for updatesbotopenclawupgrade).]] - rationale - gateway/web/api.py
+- [[Upgrade a named bot container.]] - rationale - gateway/web/api.py
+- [[Validate service name against allowlist to prevent injection.]] - rationale - gateway/web/api.py
+- [[Verify and persist a draft competitive-intel report (SCRUM-75). Each draft…]] - rationale - gateway/web/api.py
+- [[_get_engine()]] - code - gateway/web/api.py
+- [[_intel_store()]] - code - gateway/web/api.py
+- [[_intel_verifier()]] - code - gateway/web/api.py
+- [[_valid_services()]] - code - gateway/web/api.py
+- [[_validate_service_name()]] - code - gateway/web/api.py
+- [[check_agentshroud_updates()]] - code - gateway/web/api.py
+- [[check_bot_updates()]] - code - gateway/web/api.py
+- [[check_openclaw_updates()]] - code - gateway/web/api.py
+- [[export_config()]] - code - gateway/web/api.py
+- [[get_5]] - code
+- [[get_competitive_intel()]] - code - gateway/web/api.py
+- [[get_competitive_intel_history()]] - code - gateway/web/api.py
+- [[get_config()]] - code - gateway/web/api.py
+- [[get_logs()]] - code - gateway/web/api.py
+- [[get_mode()]] - code - gateway/web/api.py
+- [[get_status()]] - code - gateway/web/api.py
+- [[import_config()]] - code - gateway/web/api.py
+- [[killswitch()_1]] - code - gateway/web/api.py
+- [[post_3]] - code
+- [[put_2]] - code
+- [[rebuild()]] - code - gateway/web/api.py
+- [[restart_service()]] - code - gateway/web/api.py
+- [[rollback_agentshroud()]] - code - gateway/web/api.py
+- [[rollback_bot()]] - code - gateway/web/api.py
+- [[rollback_openclaw()]] - code - gateway/web/api.py
+- [[runtimeconfig.py]] - code - gateway/runtime/config.py
+- [[security_report()]] - code - gateway/web/api.py
+- [[skills_reload()]] - code - gateway/web/api.py
+- [[start_service()]] - code - gateway/web/api.py
+- [[stop_service()]] - code - gateway/web/api.py
+- [[submit_competitive_intel()]] - code - gateway/web/api.py
+- [[update_config()]] - code - gateway/web/api.py
+- [[update_history()]] - code - gateway/web/api.py
+- [[upgrade_agentshroud()]] - code - gateway/web/api.py
+- [[upgrade_bot()]] - code - gateway/web/api.py
+- [[upgrade_openclaw()]] - code - gateway/web/api.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/RuntimeConfig
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 39 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 4 edges to [[_COMMUNITY_socrouter.py]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_detect_runtime]]
+- 2 edges to [[_COMMUNITY__engine]]
+- 2 edges to [[_COMMUNITY_test_runtime_engines.py]]
+- 2 edges to [[_COMMUNITY_TestAgentshroudUpdates]]
+- 2 edges to [[_COMMUNITY_DraftEntry]]
+- 2 edges to [[_COMMUNITY_get_engine]]
+- 2 edges to [[_COMMUNITY__resolve_bot_container]]
+- 2 edges to [[_COMMUNITY_TestSecurityFeatures]]
+- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
+- 1 edge to [[_COMMUNITY_IntelReportStore]]
+- 1 edge to [[_COMMUNITY_ModeRequest]]
+- 1 edge to [[_COMMUNITY_set_mode]]
+- 1 edge to [[_COMMUNITY__skills_reload_impl]]
+- 1 edge to [[_COMMUNITY_make_httpx_fetcher]]
+
+## Top bridge nodes
+- [[get_status()]] - degree 10, connects to 4 communities
+- [[RuntimeConfig]] - degree 20, connects to 3 communities
+- [[_get_engine()]] - degree 17, connects to 3 communities
+- [[UpdateRequest]] - degree 8, connects to 3 communities
+- [[security_report()]] - degree 6, connects to 3 communities

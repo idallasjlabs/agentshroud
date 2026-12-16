@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2345
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_full_stack()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_missing_auth_module_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestIdentityAuth]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[sql-fixtures.sh]] - code - scripts/testing/sql-fixtures.sh
+- [[sql-fixtures.sh script]] - code - scripts/testing/sql-fixtures.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_2345
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 516]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-
-## Top bridge nodes
-- [[TestIdentityAuth]] - degree 3, connects to 1 community
-- [[.test_full_stack()_1]] - degree 2, connects to 1 community

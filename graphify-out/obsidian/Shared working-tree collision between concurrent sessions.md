@@ -12,7 +12,6 @@ tags:
 
 ## Connections
 - [[Exclusive mkdir run lock + HEAD-pinned build guard (PR 475)]] - `conceptually_related_to` [EXTRACTED]
-- [[sunday-upgrade.sh]] - `conceptually_related_to` [EXTRACTED]
 - [[upgrade-2026-09-21]] - `references` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/upgrade-2026-09-21md

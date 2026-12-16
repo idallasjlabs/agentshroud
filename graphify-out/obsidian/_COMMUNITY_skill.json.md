@@ -9,20 +9,20 @@ members: 15
 
 ## Members
 - [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
-- [[author]] - code - skills/custom/browser-fetch/skill.json
-- [[dependencies_1]] - code - skills/custom/browser-fetch/skill.json
-- [[description_4]] - code - skills/custom/browser-fetch/skill.json
+- [[author_4]] - code - skills/custom/browser-fetch/skill.json
+- [[dependencies_50]] - code - skills/custom/browser-fetch/skill.json
+- [[description_16]] - code - skills/custom/browser-fetch/skill.json
 - [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[keywords]] - code - skills/custom/browser-fetch/skill.json
-- [[name]] - code - skills/custom/browser-fetch/skill.json
+- [[keywords_4]] - code - skills/custom/browser-fetch/skill.json
+- [[name_6]] - code - skills/custom/browser-fetch/skill.json
 - [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright_1]] - concept - skills/custom/browser-fetch/skill.json
+- [[playwright_2]] - code - skills/custom/browser-fetch/skill.json
+- [[playwright_3]] - concept - skills/custom/browser-fetch/skill.json
 - [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
-- [[security_1]] - code - skills/custom/browser-fetch/skill.json
+- [[security_31]] - code - skills/custom/browser-fetch/skill.json
 - [[skill.json]] - code - skills/custom/browser-fetch/skill.json
-- [[tools]] - code - skills/custom/browser-fetch/skill.json
-- [[version]] - code - skills/custom/browser-fetch/skill.json
+- [[tools_1]] - code - skills/custom/browser-fetch/skill.json
+- [[version_8]] - code - skills/custom/browser-fetch/skill.json
 
 ## Live Query (requires Dataview plugin)
 

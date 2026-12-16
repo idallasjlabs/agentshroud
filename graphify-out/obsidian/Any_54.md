@@ -1,26 +1,34 @@
 ---
 source_file: ""
 type: "code"
-community: "TelegramAPIProxy"
+community: "discover_upstream_versions.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/discover_upstream_versionspy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_apply_outbound_model_error_rewrites()]] - `references` [EXTRACTED]
-- [[dot-_apply_outbound_status_notices()]] - `references` [EXTRACTED]
-- [[dot-_build_ack_only_updates()]] - `references` [EXTRACTED]
-- [[dot-_check_collaborator_leakage()]] - `references` [EXTRACTED]
-- [[dot-_extract_embedded_tool_call_json()]] - `references` [EXTRACTED]
-- [[dot-_handle_outbound_tool_calls()]] - `references` [EXTRACTED]
-- [[dot-_parse_tool_call_json()]] - `references` [EXTRACTED]
-- [[dot-_redact_owner_ids()]] - `references` [EXTRACTED]
-- [[dot-_resolve_text_field()]] - `references` [EXTRACTED]
-- [[dot-_trigger_web_fetch_approval()]] - `references` [EXTRACTED]
-- [[dot-_trigger_web_search_log()]] - `references` [EXTRACTED]
+- [[dot-dependabot_prs()]] - `references` [EXTRACTED]
+- [[dot-hub_tags()]] - `references` [EXTRACTED]
+- [[_agent_rows()]] - `references` [EXTRACTED]
+- [[_apply_row()]] - `references` [EXTRACTED]
+- [[_arg_rows()]] - `references` [EXTRACTED]
+- [[_conduit_row()]] - `references` [EXTRACTED]
+- [[_digest_for_tag()]] - `references` [EXTRACTED]
+- [[_image_rows()]] - `references` [EXTRACTED]
+- [[_report_rows()]] - `references` [EXTRACTED]
+- [[_retry()]] - `references` [EXTRACTED]
+- [[_row()]] - `references` [EXTRACTED]
+- [[_wazuh_row()]] - `references` [EXTRACTED]
+- [[apply_and_commit()]] - `references` [EXTRACTED]
+- [[apply_inventory()]] - `references` [EXTRACTED]
+- [[build_inventory()]] - `references` [EXTRACTED]
+- [[discover()]] - `references` [EXTRACTED]
+- [[fetch_dockerhub_tags()]] - `references` [EXTRACTED]
+- [[merge_green_dependabot()]] - `references` [EXTRACTED]
+- [[render_markdown()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

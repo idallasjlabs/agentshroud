@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[DifferentialPIIDetector]] - `references` [EXTRACTED]
 - [[TestPresidioPathContract]] - `method` [EXTRACTED]
-- [[_boom()_15]] - `indirect_call` [INFERRED]
+- [[_boom()_3]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract

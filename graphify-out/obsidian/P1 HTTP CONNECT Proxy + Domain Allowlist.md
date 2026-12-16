@@ -15,8 +15,8 @@ tags:
 - [[Changes]] - `contains` [EXTRACTED]
 - [[Plan AgentShroud Security Hardening — Real Agent Containment]] - `contains` [EXTRACTED]
 - [[Tests (TDD)]] - `contains` [EXTRACTED]
-- [[Verification_5]] - `contains` [EXTRACTED]
-- [[Verification_6]] - `contains` [EXTRACTED]
+- [[Verification_3]] - `contains` [EXTRACTED]
+- [[Verification_4]] - `contains` [EXTRACTED]
 - [[What Exists]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment

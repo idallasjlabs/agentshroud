@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[TestInteractiveApproval]] - `method` [EXTRACTED]
-- [[__init__()_17]] - `contains` [EXTRACTED]
+- [[__init__()_9]] - `contains` [EXTRACTED]
 - [[_make_filter()]] - `calls` [EXTRACTED]
-- [[asyncio_63]] - `references` [EXTRACTED]
-- [[emit()_8]] - `contains` [EXTRACTED]
+- [[asyncio_27]] - `references` [EXTRACTED]
+- [[emit()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressAction

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1715
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Hyperedges Rule (max 3chunk)]] - concept - docker/config/openclaw/skills/graphify/references/extraction-spec.md
+- [[Purpose_155]] - document - docker/config/openclaw/skills/i-tw/README.md
+- [[Related Skills_85]] - document - docker/config/openclaw/skills/i-tw/README.md
+- [[Technical Writer (TW)_1]] - document - docker/config/openclaw/skills/i-tw/README.md
+- [[Usage_95]] - document - docker/config/openclaw/skills/i-tw/README.md
+- [[openclawskillsi-twREADME]] - document - docker/config/openclaw/skills/i-tw/README.md
 
 ## Live Query (requires Dataview plugin)
 

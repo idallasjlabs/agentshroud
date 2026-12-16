@@ -1,18 +1,20 @@
 ---
-source_file: "src/interfaces/text_control_center.py"
+source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "ControlCenter"
-location: "L408"
+community: "export-bot-conversations.py"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/export-bot-conversationspy
 ---
 
 # main()
 
 ## Connections
-- [[ControlCenter]] - `calls` [EXTRACTED]
-- [[text_control_center.py_1]] - `contains` [EXTRACTED]
+- [[_parse_since()_1]] - `calls` [EXTRACTED]
+- [[export-bot-conversations.py]] - `contains` [EXTRACTED]
+- [[export_hermes()]] - `calls` [EXTRACTED]
+- [[export_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ControlCenter
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

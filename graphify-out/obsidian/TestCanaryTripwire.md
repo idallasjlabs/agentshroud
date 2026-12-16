@@ -12,16 +12,16 @@ tags:
 # TestCanaryTripwire
 
 ## Connections
-- [[dot-setup_method()_17]] - `method` [EXTRACTED]
+- [[dot-setup_method()_15]] - `method` [EXTRACTED]
 - [[dot-test_api_key_canary()]] - `method` [EXTRACTED]
 - [[dot-test_base64_canary()]] - `method` [EXTRACTED]
 - [[dot-test_case_insensitive()]] - `method` [EXTRACTED]
 - [[dot-test_code_word_canary()]] - `method` [EXTRACTED]
 - [[dot-test_counter_increments()]] - `method` [EXTRACTED]
 - [[dot-test_custom_config()_1]] - `method` [EXTRACTED]
-- [[dot-test_empty_input()]] - `method` [EXTRACTED]
+- [[dot-test_empty_input()_1]] - `method` [EXTRACTED]
 - [[dot-test_no_canaries()]] - `method` [EXTRACTED]
-- [[dot-test_normal_content_passes()_1]] - `method` [EXTRACTED]
+- [[dot-test_normal_content_passes()]] - `method` [EXTRACTED]
 - [[dot-test_plain_canary_detected()]] - `method` [EXTRACTED]
 - [[dot-test_reversed_canary()]] - `method` [EXTRACTED]
 - [[dot-test_rot13_canary()]] - `method` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[dot-test_spaced_canary()]] - `method` [EXTRACTED]
 - [[dot-test_url_encoded_canary()]] - `method` [EXTRACTED]
 - [[dot-test_zero_width_bypass()]] - `method` [EXTRACTED]
-- [[CanaryConfig_1]] - `uses` [INFERRED]
+- [[CanaryConfig]] - `uses` [INFERRED]
 - [[CanaryTripwire]] - `uses` [INFERRED]
 - [[TripwireResponse]] - `uses` [INFERRED]
 - [[test_canary_tripwire.py]] - `contains` [EXTRACTED]

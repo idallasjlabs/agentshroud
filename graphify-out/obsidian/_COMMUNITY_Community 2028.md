@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2028
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Feedback Guidelines_5]] - document - .opencode/agents/i-cr.md
-- [[Output Format_75]] - document - .opencode/agents/i-cr.md
-- [[Production-Specific Review Checks_5]] - document - .opencode/agents/i-cr.md
-- [[Review Principles_5]] - document - .opencode/agents/i-cr.md
-- [[Role_192]] - document - .opencode/agents/i-cr.md
-- [[Skill Code Review (CR)_5]] - document - .opencode/agents/i-cr.md
-- [[i-cr_3]] - document - .opencode/agents/i-cr.md
+- [[Configuration Files_2]] - document - .github/COPILOT_CLI_SETUP.md
+- [[MCP Servers]] - document - .github/COPILOT_CLI_SETUP.md
+- [[User-Level Config]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +18,9 @@ members: 7
 TABLE source_file, type FROM #community/Community_2028
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Configuration Files_2]] - degree 3, connects to 1 community

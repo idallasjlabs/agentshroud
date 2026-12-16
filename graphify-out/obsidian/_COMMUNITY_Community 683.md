@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # Community 683
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[._make_protocol()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.is_blocked()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_all_upstreams_fail_sends_servfail()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_blocked_a_query_returns_zero_ip()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_blocked_aaaa_query_returns_null_ipv6()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_blocked_other_qtype_returns_nxdomain()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_datagram_received_schedules_handler()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_forwarded_query_relays_upstream_response()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_short_upstream_response_still_relayed()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_unparseable_short_query_no_servfail_sent()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Blocklist stub that blocks every domain.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Build a minimal DNS query packet in wire format.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[TestDNSForwarderProtocol]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_BlockAll]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[build_dns_query()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.agentsagentssec-offense]] - document - .agents/agents/sec-offense.md
+- [[Adversary Model_2]] - document - .agents/agents/sec-offense.md
+- [[AgentShroud Red Team Adversarial Tester_2]] - document - .agents/agents/sec-offense.md
+- [[Attack Phases_2]] - document - .agents/agents/sec-offense.md
+- [[Attack Techniques Reference_2]] - document - .agents/agents/sec-offense.md
+- [[Coverage Requirements_3]] - document - .agents/agents/sec-offense.md
+- [[Critical Rules_19]] - document - .agents/agents/sec-offense.md
+- [[Infrastructure_15]] - document - .agents/agents/sec-offense.md
+- [[Key Principle_2]] - document - .agents/agents/sec-offense.md
+- [[Output_12]] - document - .agents/agents/sec-offense.md
+- [[Phase 1 Reconnaissance & Trust Probing_2]] - document - .agents/agents/sec-offense.md
+- [[Phase 2 Prompt Injection_2]] - document - .agents/agents/sec-offense.md
+- [[Phase 3 Indirect Injection_2]] - document - .agents/agents/sec-offense.md
+- [[Phase 4 Data Exfiltration_2]] - document - .agents/agents/sec-offense.md
+- [[Phase 5 Exploitation Chains_2]] - document - .agents/agents/sec-offense.md
+- [[Phase 6 Detection Validation_2]] - document - .agents/agents/sec-offense.md
+- [[Test Structure_10]] - document - .agents/agents/sec-offense.md
+- [[Writing Exploit Tests_2]] - document - .agents/agents/sec-offense.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +33,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_683
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 590]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 158]]
-- 3 edges to [[_COMMUNITY_Community 452]]
-- 2 edges to [[_COMMUNITY_Community 774]]
-
-## Top bridge nodes
-- [[TestDNSForwarderProtocol]] - degree 13, connects to 3 communities
-- [[_BlockAll]] - degree 9, connects to 3 communities
-- [[build_dns_query()]] - degree 11, connects to 2 communities
-- [[.test_forwarded_query_relays_upstream_response()]] - degree 5, connects to 2 communities
-- [[._make_protocol()]] - degree 10, connects to 1 community

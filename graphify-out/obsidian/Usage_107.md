@@ -1,17 +1,23 @@
 ---
-source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
-location: "L24"
+community: "Browser — Secure Browser Automation"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Usage
 
 ## Connections
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
+- [[Click Element_8]] - `contains` [EXTRACTED]
+- [[Extract Data_8]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - `contains` [EXTRACTED]
+- [[Fill Form_7]] - `contains` [EXTRACTED]
+- [[Navigate to URL_8]] - `contains` [EXTRACTED]
+- [[Take Screenshot_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

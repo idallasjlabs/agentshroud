@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 419
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[ASCII Art (fallback — no renderer available)_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Anti-Patterns to Flag_12]] - document - .agents/skills/i-ti/SKILL.md
-- [[Architecture (C4  block) — System boundaries and components_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Brand Theme Block (Mermaid)_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Core Discipline Understand → Diagram → Validate → Export_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Data Flow — How data moves and transforms_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Dependencies_8]] - document - .agents/skills/i-ti/SKILL.md
-- [[Diagram Types and Data Lakehouse Examples_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[ER Diagram — Table relationships and control schema_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[File and Directory Conventions_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Gantt — Daily pipeline schedule_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Online renderer_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Render locally with mmdc_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Rendering and Export_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Role_68]] - document - .agents/skills/i-ti/SKILL.md
-- [[Rules_12]] - document - .agents/skills/i-ti/SKILL.md
-- [[SKILL_57]] - document - .agents/skills/i-ti/SKILL.md
-- [[Sequence — Order of operations between systems_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Skill Technical Illustrator (TI)_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[State Diagram — Job or process lifecycle_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Validate syntax without exporting_1]] - document - .agents/skills/i-ti/SKILL.md
-- [[Validation Checklist_4]] - document - .agents/skills/i-ti/SKILL.md
+- [[.agentsskillsgraphifyreferencesadd-watch]] - document - .agents/skills/graphify/references/add-watch.md
+- [[.agentsskillsgraphifyreferencesexports]] - document - .agents/skills/graphify/references/exports.md
+- [[.agentsskillsgraphifyreferenceshooks]] - document - .agents/skills/graphify/references/hooks.md
+- [[.agentsskillsgraphifyreferencesquery]] - document - .agents/skills/graphify/references/query.md
+- [[.agentsskillsgraphifyreferencesupdate]] - document - .agents/skills/graphify/references/update.md
+- [[For --cluster-only_2]] - document - .agents/skills/graphify/references/update.md
+- [[For --update (incremental re-extraction)_2]] - document - .agents/skills/graphify/references/update.md
+- [[For --watch_2]] - document - .agents/skills/graphify/references/add-watch.md
+- [[For graphify add_2]] - document - .agents/skills/graphify/references/add-watch.md
+- [[For graphify explain_2]] - document - .agents/skills/graphify/references/query.md
+- [[For graphify path_2]] - document - .agents/skills/graphify/references/query.md
+- [[For git commit hook_2]] - document - .agents/skills/graphify/references/hooks.md
+- [[For native CLAUDE.md integration_2]] - document - .agents/skills/graphify/references/hooks.md
+- [[Step 0 — Constrained query expansion (REQUIRED before traversal)_2]] - document - .agents/skills/graphify/references/query.md
+- [[Step 1 — Traversal_2]] - document - .agents/skills/graphify/references/query.md
+- [[Step 6b - Wiki (only if --wiki flag)_2]] - document - .agents/skills/graphify/references/exports.md
+- [[Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag)_2]] - document - .agents/skills/graphify/references/exports.md
+- [[Step 7b - SVG export (only if --svg flag)_2]] - document - .agents/skills/graphify/references/exports.md
+- [[Step 7c - GraphML export (only if --graphml flag)_2]] - document - .agents/skills/graphify/references/exports.md
+- [[Step 7d - MCP server (only if --mcp flag)_2]] - document - .agents/skills/graphify/references/exports.md
+- [[Step 8 - Token reduction benchmark (only if total_words  5000)_2]] - document - .agents/skills/graphify/references/exports.md
+- [[graphify reference add a URL and watch a folder_2]] - document - .agents/skills/graphify/references/add-watch.md
+- [[graphify reference commit hook and native CLAUDE.md integration_2]] - document - .agents/skills/graphify/references/hooks.md
+- [[graphify reference extra exports and benchmark_2]] - document - .agents/skills/graphify/references/exports.md
+- [[graphify reference incremental update and cluster-only_2]] - document - .agents/skills/graphify/references/update.md
+- [[graphify reference query, path, explain_2]] - document - .agents/skills/graphify/references/query.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +41,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_419
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-
-## Top bridge nodes
-- [[Skill Technical Illustrator (TI)_1]] - degree 12, connects to 1 community

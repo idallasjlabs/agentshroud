@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/agents/sec-defense.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
-location: "L8"
+community: "agentshroud-blueteam/SKILL.md"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # AgentShroud Blue Team Security Auditor
 
 ## Connections
-- [[dot-agentsagentssec-defense]] - `contains` [EXTRACTED]
 - [[Audit Procedure]] - `contains` [EXTRACTED]
-- [[Critical Rules]] - `contains` [EXTRACTED]
+- [[Critical Rules_2]] - `contains` [EXTRACTED]
 - [[Infrastructure]] - `contains` [EXTRACTED]
 - [[Methodology]] - `contains` [EXTRACTED]
-- [[Output Format_4]] - `contains` [EXTRACTED]
+- [[Output Format_71]] - `contains` [EXTRACTED]
+- [[agentshroud-blueteamSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

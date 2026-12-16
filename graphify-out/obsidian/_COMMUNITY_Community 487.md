@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 487
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[1Password (op-proxy)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Anthropic API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Approval Queue (human gate)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Audit Ledger (SHA-256 hash only)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Cron Scheduler (8 scheduled jobs)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Execute Action (tool call  reply)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[GitHub API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[HTTP CONNECT Proxy (domain allowlist)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[LLM Inference (OpenAI  Anthropic)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[MCP Inspector]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[OpenAI API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[PII Sanitizer (Presidio  regex)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Receive message  cron trigger]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[SSH Proxy]] - concept - docs/architecture/system-architecture.md
-- [[Telegram API_1]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Telegram Input (@agentshroud_bot)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Web UI Input (localhost18790)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[agentshroud-config volume (openclaw.json)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[iMessage Input (imsg-ssh bridge)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[ledger.db (90-day retention)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[ssh_proxy (approved hosts only)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
+- [[.__init__()_81]] - code - gateway/runtime/docker_engine.py
+- [[._cmd()]] - code - gateway/runtime/docker_engine.py
+- [[.build()]] - code - gateway/runtime/docker_engine.py
+- [[.compose_down()]] - code - gateway/runtime/docker_engine.py
+- [[.compose_up()]] - code - gateway/runtime/docker_engine.py
+- [[.exec()]] - code - gateway/runtime/docker_engine.py
+- [[.health_check()]] - code - gateway/runtime/docker_engine.py
+- [[.inspect()]] - code - gateway/runtime/docker_engine.py
+- [[.logs()]] - code - gateway/runtime/docker_engine.py
+- [[.network_create()]] - code - gateway/runtime/docker_engine.py
+- [[.network_rm()]] - code - gateway/runtime/docker_engine.py
+- [[.pause()]] - code - gateway/runtime/docker_engine.py
+- [[.pull()]] - code - gateway/runtime/docker_engine.py
+- [[.push()]] - code - gateway/runtime/docker_engine.py
+- [[.rm()]] - code - gateway/runtime/docker_engine.py
+- [[.run()_2]] - code - gateway/runtime/docker_engine.py
+- [[.setup_method()_16]] - code - gateway/tests/test_runtime_engines.py
+- [[.stop()_6]] - code - gateway/runtime/docker_engine.py
+- [[.unpause()]] - code - gateway/runtime/docker_engine.py
+- [[.volume_create()]] - code - gateway/runtime/docker_engine.py
+- [[.volume_rm()]] - code - gateway/runtime/docker_engine.py
+- [[Any_32]] - code
+- [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
+- [[DockerEngine]] - code - gateway/runtime/docker_engine.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,13 +41,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1219]]
-- 1 edge to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 630]]
-- 1 edge to [[_COMMUNITY_Community 1066]]
-- 1 edge to [[_COMMUNITY_Community 637]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 1319]]
+- 1 edge to [[_COMMUNITY_Community 275]]
 
 ## Top bridge nodes
-- [[Audit Ledger (SHA-256 hash only)]] - degree 7, connects to 3 communities
-- [[Approval Queue (human gate)]] - degree 3, connects to 1 community
-- [[ssh_proxy (approved hosts only)]] - degree 2, connects to 1 community
+- [[DockerEngine]] - degree 31, connects to 4 communities
+- [[.setup_method()_16]] - degree 2, connects to 1 community

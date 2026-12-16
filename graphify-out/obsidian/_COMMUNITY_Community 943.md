@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 943
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[._enforce_count_cap()]] - code - gateway/security/report_store.py
-- [[._path()]] - code - gateway/security/report_store.py
-- [[._persist()]] - code - gateway/security/report_store.py
-- [[._valid_id()]] - code - gateway/security/report_store.py
-- [[.delete()_1]] - code - gateway/security/report_store.py
-- [[.get()_4]] - code - gateway/security/report_store.py
-- [[.list()]] - code - gateway/security/report_store.py
-- [[Any_62]] - code - gateway/security/report_store.py
-- [[Metadata (no content) for all reports, newest first.          O(n) file reads pe]] - rationale - gateway/security/report_store.py
-- [[Prune oldest reports so the shared volume can't be filled.]] - rationale - gateway/security/report_store.py
+- [[._deduplicate()]] - code - gateway/security/differential_pii_detector.py
+- [[._detect_pii()]] - code - gateway/security/differential_pii_detector.py
+- [[._detect_presidio()]] - code - gateway/security/differential_pii_detector.py
+- [[._detect_regex()]] - code - gateway/security/differential_pii_detector.py
+- [[.from_confidence()]] - code - gateway/security/differential_pii_detector.py
+- [[A single PII detection result.]] - rationale - gateway/security/differential_pii_detector.py
+- [[IntEnum]] - code
+- [[PIIHit]] - code - gateway/security/differential_pii_detector.py
+- [[PIIHitSeverity]] - code - gateway/security/differential_pii_detector.py
+- [[Regex-based PII detection (Presidio fallback).]] - rationale - gateway/security/differential_pii_detector.py
+- [[Relative risk of a detected PII entity.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Remove overlapping hits, preferring higher confidence.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Run PII detection, returning hits at or above floor.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Use Presidio (entity-restricted) unioned with the core regex. Two guarantees…]] - rationale - gateway/security/differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,15 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 2 edges to [[_COMMUNITY_Community 1565]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 577]]
+- 4 edges to [[_COMMUNITY_Community 873]]
+- 2 edges to [[_COMMUNITY_Community 1019]]
 
 ## Top bridge nodes
-- [[._path()]] - degree 8, connects to 4 communities
-- [[._persist()]] - degree 5, connects to 2 communities
-- [[.get()_4]] - degree 6, connects to 1 community
-- [[._enforce_count_cap()]] - degree 5, connects to 1 community
-- [[.list()]] - degree 5, connects to 1 community
+- [[PIIHit]] - degree 9, connects to 3 communities
+- [[PIIHitSeverity]] - degree 6, connects to 3 communities
+- [[._detect_pii()]] - degree 6, connects to 2 communities
+- [[._detect_presidio()]] - degree 7, connects to 1 community
+- [[._detect_regex()]] - degree 7, connects to 1 community

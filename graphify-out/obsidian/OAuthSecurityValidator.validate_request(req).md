@@ -12,6 +12,6 @@ tags:
 # OAuthSecurityValidator.validate_request(req)
 
 ## Connections
-- [[Function Details_40]] - `contains` [EXTRACTED]
+- [[Function Details_21]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

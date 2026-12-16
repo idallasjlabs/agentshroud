@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-mcpm.md"
+source_file: ".cursor/agents/i-mcpm.md"
 type: "document"
 community: "Available MCP Servers"
 location: "L14"

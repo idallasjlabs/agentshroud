@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L252"
+community: "AuditChain"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/AuditChain
 ---
 
 # .__init__()
 
 ## Connections
-- [[MCPPolicyConfig]] - `calls` [EXTRACTED]
-- [[MCPPolicyEngine]] - `method` [EXTRACTED]
+- [[AuditChain]] - `calls` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/AuditChain

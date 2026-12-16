@@ -12,6 +12,6 @@ tags:
 # API Queries
 
 ## Connections
-- [[Common Commands_1]] - `contains` [EXTRACTED]
+- [[Common Commands_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/GitHub_Skill

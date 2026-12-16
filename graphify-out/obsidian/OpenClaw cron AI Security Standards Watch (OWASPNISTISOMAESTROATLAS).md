@@ -1,16 +1,13 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "code"
-community: "75 Active Security Modules — no stubs, fully wired"
+community: "OpenClaw cron: AI Security Standards Watch (OWASP/NIST/ISO/MAESTRO/ATLAS)"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/75_Active_Security_Modules__no_stubs_fully_wired
+  - graphify/EXTRACTED
+  - community/OpenClaw_cron_AI_Security_Standards_Watch_OWASP/NIST/ISO/MAESTRO/ATLAS
 ---
 
 # OpenClaw cron: AI Security Standards Watch (OWASP/NIST/ISO/MAESTRO/ATLAS)
 
-## Connections
-- [[75 Active Security Modules — no stubs, fully wired]] - `conceptually_related_to` [INFERRED]
-
-#graphify/code #graphify/INFERRED #community/75_Active_Security_Modules__no_stubs_fully_wired
+#graphify/code #graphify/EXTRACTED #community/OpenClaw_cron_AI_Security_Standards_Watch_OWASP/NIST/ISO/MAESTRO/ATLAS

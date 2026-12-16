@@ -12,7 +12,7 @@ tags:
 # SSHExecResponse
 
 ## Connections
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[Response from SSH command execution]] - `rationale_for` [EXTRACTED]
 - [[_execute_and_record()]] - `calls` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]

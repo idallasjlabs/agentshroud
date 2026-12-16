@@ -1,79 +1,80 @@
 ---
 type: community
-members: 66
+members: 67
 ---
 
 # Community 67
 
-**Members:** 66 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[._patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_baseline_three_when_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_capped_at_five()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_defined_when_all_passing_no_report_on_disk()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_defined_when_oscap_binary_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_five_when_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_four_when_openscap_running_with_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_four_when_sbom_and_clean_trivy()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_initial_when_not_run()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_managed_when_has_criticals()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_managed_when_has_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_one_when_no_tools()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_one_when_no_wazuh_no_fluent()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_one_when_sbom_exists()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_optimizing_when_clean_zero_findings()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_clean_when_all_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_critical_when_any_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_not_configured_when_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_overall_warning_when_high_only()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_scanners_dict_has_all_tools()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_three_when_both_running()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_timestamp_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_totals_sum_across_scanners()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_two_when_falco_running()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_two_when_wazuh_running()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_zero_when_no_sbom_no_trivy()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_zero_when_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[Aggregate results from all security scanners into a unified dict.      Returns]] - rationale - gateway/security/scanner_integration.py
-- [[Any_64]] - code - gateway/security/scanner_integration.py
-- [[Any_77]] - code - gateway/tests/test_scanner_integration.py
-- [[Read and return the Docker daemon config from daemon.json, or {} if unavailable.]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 10 Compliance Auditing (0-5).      0=not run, 2=has failures, 3=ze]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 12 Incident Response (0-5).      1=SOC exists, 2=Falco running, 3=]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 1 Image Integrity (0-5).      1=SBOM exists, 2=Trivy ran, 3=zero c]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 4 Container Hardening (0-5).      Baseline of 3 because docker-com]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 5 Runtime Protection (0-5).      1=module exists, 2=running with c]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 9 Logging & Monitoring (0-5).      1=SOC exists, 2=Wazuh running,]] - rationale - gateway/security/scanner_integration.py
-- [[TestAggregateResults]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreComplianceAuditing]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreContainerHardening]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreImageIntegrity]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreIncidentResponse]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreLoggingMonitoring]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreRuntimeProtection]] - code - gateway/tests/test_scanner_integration.py
-- [[_clamav_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_clamav_infected()]] - code - gateway/tests/test_scanner_integration.py
-- [[_falco_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_falco_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[_falco_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[_openscap_warn()]] - code - gateway/tests/test_scanner_integration.py
-- [[_read_docker_daemon_config()]] - code - gateway/security/scanner_integration.py
-- [[_score_compliance_auditing()]] - code - gateway/security/scanner_integration.py
-- [[_score_container_hardening()]] - code - gateway/security/scanner_integration.py
-- [[_score_image_integrity()]] - code - gateway/security/scanner_integration.py
-- [[_score_incident_response()]] - code - gateway/security/scanner_integration.py
-- [[_score_logging_monitoring()]] - code - gateway/security/scanner_integration.py
-- [[_score_runtime_protection()]] - code - gateway/security/scanner_integration.py
-- [[_trivy_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_trivy_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[_trivy_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[_wazuh_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_wazuh_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[aggregate_results()]] - code - gateway/security/scanner_integration.py
-- [[test_scanner_integration.py]] - code - gateway/tests/test_scanner_integration.py
+- [[.__init__()_20]] - code - gateway/security/env_guard.py
+- [[._contains_env_access_patterns()]] - code - gateway/security/env_guard.py
+- [[._looks_like_credential()]] - code - gateway/security/env_guard.py
+- [[._make_record()]] - code - gateway/tests/test_security_audit.py
+- [[._record_leakage()]] - code - gateway/security/env_guard.py
+- [[.check_command_execution()]] - code - gateway/security/env_guard.py
+- [[.check_file_access()]] - code - gateway/security/env_guard.py
+- [[.clear_detected_leakages()]] - code - gateway/security/env_guard.py
+- [[.export_leakage_report()]] - code - gateway/security/env_guard.py
+- [[.get_leakage_summary()]] - code - gateway/security/env_guard.py
+- [[.monitor_environment_access()]] - code - gateway/security/env_guard.py
+- [[.scrub_command_output()]] - code - gateway/security/env_guard.py
+- [[.test_aws_key_redaction()]] - code - gateway/tests/test_security_audit.py
+- [[.test_aws_key_redaction_via_pattern()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_in_logs()]] - code - gateway/tests/test_security_audit.py
+- [[.test_dns_tunneling_detection()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_encrypted_store_error_no_key_leak()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_env_guard_command_check()]] - code - gateway/tests/test_security_audit.py
+- [[.test_env_guard_detects_data_access()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_env_guard_monitoring()]] - code - gateway/tests/test_security_audit.py
+- [[.test_env_guard_scrub_output()]] - code - gateway/tests/test_security_audit.py
+- [[.test_env_guard_scrubs_output()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_git_guard_detects_credential_patterns()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_git_guard_no_path_leak()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_git_guard_scan_repo()]] - code - gateway/tests/test_security_audit.py
+- [[.test_github_token_redaction()]] - code - gateway/tests/test_security_audit.py
+- [[.test_jwt_redaction()]] - code - gateway/tests/test_security_audit.py
+- [[.test_log_sanitizer_covers_stack_traces()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_metadata_guard_strips_internal_headers()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_natural_language_question_is_allowed()]] - code - gateway/tests/test_round2_hardening.py
+- [[.test_ssn_redaction_in_logs()]] - code - gateway/tests/test_security_audit.py
+- [[.test_token_error_no_secret_leak()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_unparseable_text_is_allowed()]] - code - gateway/tests/test_round2_hardening.py
+- [[Any_11]] - code
+- [[Check if a value looks like a credential.]] - rationale - gateway/security/env_guard.py
+- [[Check if command contains patterns that could access environment.]] - rationale - gateway/security/env_guard.py
+- [[Check if command execution should be blocked to prevent environment leakage.…]] - rationale - gateway/security/env_guard.py
+- [[Check if file access should be blocked to prevent environment leakage. Args…]] - rationale - gateway/security/env_guard.py
+- [[Clear the list of detected leakages.]] - rationale - gateway/security/env_guard.py
+- [[Decryption errors shouldn't expose the encryption key.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Detected environment variable leakage.]] - rationale - gateway/security/env_guard.py
+- [[Egress monitoring should be available.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Environment guard should monitor data access patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Environment guard should scrub sensitive output.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[EnvironmentGuard]] - code - gateway/security/env_guard.py
+- [[EnvironmentLeakage]] - code - gateway/security/env_guard.py
+- [[Export leakage findings to a report file.]] - rationale - gateway/security/env_guard.py
+- [[Get summary of all detected leakages.]] - rationale - gateway/security/env_guard.py
+- [[Git guard errors shouldn't expose full file paths.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Git guard should catch credential patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Guard against environment variable leakage and unauthorized access.]] - rationale - gateway/security/env_guard.py
+- [[High-entropy DNS queries indicate tunneling.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Internal infrastructure headers should be stripped.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Monitor an agent's environment access attempts. Args agent_id ID of agent to…]] - rationale - gateway/security/env_guard.py
+- [[Record a detected environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Scrub environment variables and API keys from command output. Args output…]] - rationale - gateway/security/env_guard.py
+- [[Stack traces containing secrets should be sanitized.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test detection of data exfiltration patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test log sanitization and information leakage prevention.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test that errors don't leak sensitive information.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[TestEnvGuardFailOpen]] - code - gateway/tests/test_round2_hardening.py
+- [[TestExfiltrationDetection]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestInfoLeakage]] - code - gateway/tests/test_security_audit_advanced.py
+- [[TestLoggingSecurity]] - code - gateway/tests/test_security_audit.py
+- [[Token validation errors shouldn't expose signing keys.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[t_env()]] - code - gateway/ingest_api/main.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,18 +84,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_Community 29]]
-- 13 edges to [[_COMMUNITY_Community 311]]
-- 11 edges to [[_COMMUNITY_Community 207]]
-- 9 edges to [[_COMMUNITY_Community 842]]
-- 8 edges to [[_COMMUNITY_Community 102]]
-- 7 edges to [[_COMMUNITY_Community 363]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 111]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 394]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[Any_64]] - degree 22, connects to 7 communities
-- [[aggregate_results()]] - degree 19, connects to 7 communities
-- [[test_scanner_integration.py]] - degree 61, connects to 6 communities
-- [[_trivy_clean()]] - degree 7, connects to 2 communities
-- [[_trivy_not_run()]] - degree 7, connects to 2 communities
+- [[EnvironmentGuard]] - degree 35, connects to 9 communities
+- [[TestExfiltrationDetection]] - degree 14, connects to 5 communities
+- [[TestInfoLeakage]] - degree 13, connects to 5 communities
+- [[TestLoggingSecurity]] - degree 17, connects to 4 communities
+- [[TestEnvGuardFailOpen]] - degree 4, connects to 1 community

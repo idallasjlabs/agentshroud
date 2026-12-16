@@ -37,6 +37,6 @@ tags:
 - [[format_unknown_group()]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[project()]] - `contains` [EXTRACTED]
-- [[teams()]] - `contains` [EXTRACTED]
+- [[teams()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TeamsConfig

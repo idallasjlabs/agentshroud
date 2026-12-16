@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_filter_xml_blocks.py"
+community: "test_url_analyzer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_filter_xml_blockspy
+  - community/test_url_analyzerpy
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()_2]] - `references` [EXTRACTED]
+- [[analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy
+#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy

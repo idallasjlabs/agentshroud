@@ -1,20 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 106"
-location: "L1173"
+community: "Community 986"
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_986
 ---
 
 # Added
 
 ## Connections
-- [[Phase 1 Foundation]] - `contains` [EXTRACTED]
-- [[Phase 2 Gateway Layer]] - `contains` [EXTRACTED]
-- [[Phase 3A3B Security Hardening]] - `contains` [EXTRACTED]
-- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
+- [[1.6.0 (2026-08-28)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_106
+#graphify/document #graphify/EXTRACTED #community/Community_986

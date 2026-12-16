@@ -14,17 +14,27 @@
 #   - stdlib / x-crypto / x-net  -> fixed by the patched Go 1.26 toolchain
 #   - google.golang.org/grpc     -> CVE-2026-33186 fixed in 1.79.3   (same-major, overridden)
 #   - github.com/docker/cli      -> CVE-2025-15558 fixed in 29.2.0   (same-major, overridden)
-# NOTE: two vendored deps CANNOT be force-overridden in-place and are documented as
-# "currently unmitigable" in cve-mitigation-matrix.md (verified, no in-place fix exists):
-#   - github.com/sigstore/fulcio CVE-2025-66506: its fix (1.8.3) drags in a newer
-#     sigstore-common-go that removes cryptoutils.ValidatePubKey, which the pinned
-#     cosign v2.4.1 (transitive) still calls -> compile break. Requires an upstream
-#     slsa-verifier dependency-tree bump (unreleased).
+# 2026-12-01 (trivy offline scan of agentshroud-gateway:1.7.0, 8 fixable HIGH in
+# this binary): overrides raised to the first fixed release of each module —
+#   - golang.org/x/net        0.57.0 -> 0.62.0  (CVE-2026-78661, CVE-2026-78669)
+#   - go-jose/go-jose/v4      4.1.4  -> 4.1.6   (CVE-2026-116587)
+#   - klauspost/compress      1.18.1 -> 1.18.7  (CVE-2026-63209)
+#   - google.golang.org/grpc  1.83.1 -> 1.83.2  (CVE-2026-84445)
+#   - sigstore/fulcio         1.6.5  -> 1.8.6   (CVE-2025-66506, CVE-2026-49478)
+# The fulcio override USED to break the compile (its 1.8.3 fix pulled a
+# sigstore-common-go without cryptoutils.ValidatePubKey). Re-tested 2026-12-01
+# with the override set below: `go mod tidy && go build` succeeds, and the built
+# binary verifies slsa-verifier v2.7.1's own release provenance (PASSED) and
+# rejects the same artifact with one byte appended (hash mismatch, FAILED).
+# One residual remains, unfixable in-place:
 #   - github.com/sigstore/timestamp-authority CVE-2025-66564: fix (2.0.3) is a MAJOR
 #     version whose module path changes to `/v2`; slsa-verifier v2.7.1 imports the v1
-#     path -> cannot override without patching upstream source (unreleased).
+#     path, and the v1 line's newest release (v1.2.9, proxy.golang.org @latest,
+#     2025-09-08) predates the fix -> cannot override without patching upstream
+#     source (unreleased). The flaw is a DoS in the TSA *server* request parser
+#     (api.ParseJSONRequest / api.getContentType); slsa-verifier is a client.
 # Reproducible: pinned Go base digest + pinned module version + go.sum re-verified.
-FROM golang:1.26-trixie@sha256:f06b7122f888680048afb247c4e5f49c0069eb6c4c1ccae0f3f4834527a8d22c AS slsa-builder
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS slsa-builder
 ARG SLSA_VERSION=2.7.1
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
@@ -32,14 +42,16 @@ RUN set -eux; \
         https://github.com/slsa-framework/slsa-verifier /src; \
     cd /src; \
     go mod edit \
-        -require=google.golang.org/grpc@v1.83.1 \
+        -require=google.golang.org/grpc@v1.83.2 \
         -require=github.com/docker/cli@v29.2.0+incompatible \
         -require=golang.org/x/crypto@v0.55.0 \
-        -require=golang.org/x/net@v0.56.0 \
+        -require=golang.org/x/net@v0.62.0 \
         -require=golang.org/x/mod@v0.40.0 \
-        -require=github.com/go-jose/go-jose/v4@v4.1.4 \
+        -require=github.com/go-jose/go-jose/v4@v4.1.6 \
+        -require=github.com/klauspost/compress@v1.18.7 \
         -require=go.opentelemetry.io/otel@v1.41.0 \
-        -require=github.com/sigstore/rekor@v1.5.2; \
+        -require=github.com/sigstore/rekor@v1.5.2 \
+        -require=github.com/sigstore/fulcio@v1.8.6; \
     go mod tidy; \
     go build -o /out-slsa-verifier ./cli/slsa-verifier; \
     chmod 0755 /out-slsa-verifier; \
@@ -67,8 +79,8 @@ RUN set -eux; \
 # — see slsa-builder above), so the base image is bumped instead of relaxing
 # that. Bumped this stage only: slsa/cosign/docker-cli builders above/below
 # still build clean on 1.26 with their own dep sets.
-FROM golang:1.27-trixie@sha256:2f84bc93ecfb2689f782b153fdcd368b5a7ab96c1386c65cdaccf35e726d6a44 AS falcoctl-builder
-ARG FALCOCTL_VERSION=0.14.2
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS falcoctl-builder
+ARG FALCOCTL_VERSION=0.14.3
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
     git clone --depth 1 --branch "v${FALCOCTL_VERSION}" \
@@ -76,7 +88,8 @@ RUN set -eux; \
     cd /src; \
     go mod edit \
         -require=golang.org/x/crypto@v0.55.0 \
-        -require=golang.org/x/net@v0.56.0 \
+        -require=golang.org/x/net@v0.62.0 \
+        -require=github.com/go-jose/go-jose/v4@v4.1.6 \
         -require=golang.org/x/text@v0.39.0 \
         -require=golang.org/x/mod@v0.40.0 \
         -require=google.golang.org/grpc@v1.83.1 \
@@ -97,8 +110,8 @@ RUN set -eux; \
 # falcoctl-builder above: rebuild from the same source tag with the deps
 # forced current, then overlay the result onto the release-binary install
 # below instead of using the download as-is.
-FROM golang:1.27-trixie@sha256:2f84bc93ecfb2689f782b153fdcd368b5a7ab96c1386c65cdaccf35e726d6a44 AS cosign-builder
-ARG COSIGN_VERSION=3.1.4
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS cosign-builder
+ARG COSIGN_VERSION=3.1.6
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath GOTOOLCHAIN=local
 RUN set -eux; \
     git clone --depth 1 --branch "v${COSIGN_VERSION}" \
@@ -124,8 +137,8 @@ RUN set -eux; \
 # (vs. upstream's CGO_ENABLED=1 + external static link) trades PIE hardening
 # for build simplicity, consistent with every other builder stage in this
 # file — same static, self-contained binary either way.
-FROM golang:1.26-trixie@sha256:f06b7122f888680048afb247c4e5f49c0069eb6c4c1ccae0f3f4834527a8d22c AS docker-cli-builder
-ARG DOCKER_CLI_VERSION=29.9.2
+FROM golang:1.27-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS docker-cli-builder
+ARG DOCKER_CLI_VERSION=29.10.2
 # docker/cli ships vendor.mod + a committed vendor/ dir instead of go.mod —
 # pre-modules GOPATH vendoring, not the standard module layout every other
 # builder stage in this file uses. Must clone into $GOPATH/src/... and build
@@ -147,7 +160,7 @@ RUN set -eux; \
 # M8: Base image pinned to SHA256 digest for supply chain integrity
 # SCRUM-101: digest refreshed 2026-07-14 to latest patched python:3.13-slim (clears base OS CVEs).
 # 2026-09-26 Sunday upgrade: digest refreshed again (same tag) — was 8d9d0b8b..., now 7c61056e...
-FROM python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f AS builder
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS builder
 
 WORKDIR /build
 ENV PIP_ROOT_USER_ACTION=ignore
@@ -170,13 +183,20 @@ RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 # === Runtime Stage ===
 # SCRUM-101: digest refreshed 2026-07-14 to latest patched python:3.13-slim (clears base OS CVEs).
 # 2026-09-26 Sunday upgrade: digest refreshed again (same tag) — was 8d9d0b8b..., now 7c61056e...
-FROM python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 WORKDIR /app
 ENV PIP_ROOT_USER_ACTION=ignore
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1
 ENV DEBIAN_FRONTEND=noninteractive
 
+# 1Password CLI floor (2026-12-01): `op` 2.42.0 was built with golang.org/x/net
+# 0.61.0 (CVE-2026-78661, fixed 0.62.0); 2.43.0 (stable channel, apt Packages
+# 2.43.0-1, published 2026-12-01) clears it in the rescan. The apt install stays
+# unpinned so it tracks the latest stable release, but the build fails if apt
+# hands back anything older than this floor. Referencing the ARG in the RUN also
+# invalidates a cached layer that still holds an older op.
+ARG OP_CLI_MIN_VERSION=2.43.0
 # Install system dependencies: OpenSCAP (compliance), SSH client, ClamAV (malware scanning),
 # 1Password CLI, libelf1 (Falco dep) — consolidated single layer (~100MB saved).
 # Wazuh HIDS agent moved to its own sidecar container (docker/wazuh-agent/) 2026-09-06:
@@ -192,15 +212,16 @@ ENV DEBIAN_FRONTEND=noninteractive
 # a trust-everything flag for an apt 2.6 arm64/bookworm gpgv bug; trixie's apt verifies
 # correctly (OpenClaw dropped it 2026-09-24), so it is gone here too.
 #
-# ClamAV comes from trixie-proposed-updates: trixie's 1.4.3 carries CVE-2026-20213..20216
-# (crafted PE/FSG/7z/InstallShield files, which is exactly what this container scans), and
-# the fix 1.4.6+dfsg-1~deb13u1 is only in proposed-updates until the next point release.
-# The pin keeps every other package on stable. Drop both once trixie ships >= 1.4.6.
+# ClamAV comes from forky (Debian testing): trixie's 1.4.6 (stable AND proposed-updates) is
+# still vulnerable to the CVE-2026-76xxx batch (XAR/OLE2/UPX/CHM/InstallShield parsers, which is
+# exactly what this container scans); fixed upstream in 1.4.7 (2026-11-18) and in forky 1.4.7+dfsg-1
+# only. The pin pulls clamav* plus libpcre2-8-0 (libclamav12 needs >= 10.47); apt adds libxml2-16
+# on its own. Everything else stays on stable. Drop the pin once trixie ships >= 1.4.7.
 RUN mkdir -p /apt-dl/partial \
-    && printf 'Types: deb\nURIs: http://deb.debian.org/debian\nSuites: trixie-proposed-updates\nComponents: main\nSigned-By: /usr/share/keyrings/debian-archive-keyring.gpg\n' \
-        > /etc/apt/sources.list.d/debian-proposed-updates.sources \
-    && printf 'Package: *\nPin: release a=trixie-proposed-updates\nPin-Priority: 1\n\nPackage: clamav* clamdscan libclamav*\nPin: release a=trixie-proposed-updates\nPin-Priority: 990\n' \
-        > /etc/apt/preferences.d/clamav-proposed-updates \
+    && printf 'Types: deb\nURIs: http://deb.debian.org/debian\nSuites: forky\nComponents: main\nSigned-By: /usr/share/keyrings/debian-archive-keyring.gpg\n' \
+        > /etc/apt/sources.list.d/debian-forky.sources \
+    && printf 'Package: *\nPin: release n=forky\nPin-Priority: 1\n\nPackage: clamav* clamdscan libclamav* libpcre2-8-0\nPin: release n=forky\nPin-Priority: 990\n' \
+        > /etc/apt/preferences.d/clamav-forky \
     && apt-get update \
     && apt-get -o Dir::Cache::archives=/apt-dl upgrade -y \
     && apt-get -o Dir::Cache::archives=/apt-dl install -y --no-install-recommends \
@@ -225,12 +246,15 @@ RUN mkdir -p /apt-dl/partial \
     && apt-get update \
     && apt-get -o Dir::Cache::archives=/apt-dl upgrade -y \
     && apt-get -o Dir::Cache::archives=/apt-dl install -y --no-install-recommends 1password-cli \
-    && rm -rf /apt-dl /var/lib/apt/lists/*
+    && rm -rf /apt-dl /var/lib/apt/lists/* \
+    && op_v="$(op --version)" \
+    && dpkg --compare-versions "$op_v" ge "$OP_CLI_MIN_VERSION" \
+    || { echo "ERROR: 1password-cli ${op_v:-missing} < required ${OP_CLI_MIN_VERSION}" >&2; exit 1; }
 
 # cosign bootstrap — supply-chain verification tool used to verify Trivy below.
 # Installed early so it is available during Trivy download/verification.
 # Pinned to SHA256 digest via published cosign_checksums.txt.
-ARG COSIGN_BOOTSTRAP_VERSION=2.6.5  # SCRUM-100: patched Go (stayed on 2.x to keep verify-blob flags); SCRUM-174 bump
+ARG COSIGN_BOOTSTRAP_VERSION=2.6.6  # SCRUM-100: patched Go (stayed on 2.x to keep verify-blob flags); SCRUM-174 bump
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
       arm64) COSIGN_ARCH="arm64" ;; \
@@ -248,7 +272,7 @@ RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     rm /tmp/cosign_checksums.txt
 
 # Syft SBOM generator — pinned version
-ARG SYFT_VERSION=1.55.0  # SCRUM-100: patched Go; SCRUM-174 bump
+ARG SYFT_VERSION=1.57.2  # SCRUM-100: patched Go; SCRUM-174 bump
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
       arm64) SYFT_ARCH="arm64" ;; \
@@ -262,7 +286,7 @@ RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     rm "/tmp/syft_${SYFT_VERSION}_linux_${SYFT_ARCH}.deb"
 
 # Trivy vulnerability scanner — pinned version (M7 fix)
-ARG TRIVY_VERSION=0.76.1  # SCRUM-100: patched Go; SCRUM-174 bump
+ARG TRIVY_VERSION=0.77.0  # SCRUM-100: patched Go; SCRUM-174 bump; 2026-12-01 latest (GitHub Releases)
 # R2-M1: Download Trivy with SHA256 + cosign signature verification for supply chain integrity
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
@@ -317,7 +341,7 @@ RUN chmod +x /usr/local/bin/docker
 # Fluent Bit log processor — pinned version, arch-aware (same pattern as Trivy/Syft)
 # SCRUM-101: 3.2.7 → 5.0.9 (latest maintenance; clears C/Go lib CVEs). Config is
 # plain-INI ([SERVICE]/[INPUT]/[FILTER]/[OUTPUT]) — stable across 3.x→5.x; sidecar intact.
-ARG FLUENT_BIT_VERSION=5.1.5
+ARG FLUENT_BIT_VERSION=5.2.2
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     ( curl -sSfL --retry 5 --retry-delay 10 --retry-all-errors -o "/tmp/fluent-bit_${FLUENT_BIT_VERSION}_${DPKG_ARCH}.deb" \
         "https://packages.fluentbit.io/debian/bookworm/pool/main/f/fluent-bit/fluent-bit_${FLUENT_BIT_VERSION}_${DPKG_ARCH}.deb" && \
@@ -337,7 +361,7 @@ RUN DPKG_ARCH=$(dpkg --print-architecture) && \
 # Uses modern_ebpf engine for ARM64/AMD64 syscall monitoring.
 # SCRUM-101: 0.39.2 → 0.44.1 (latest stable; libs 0.25.4, patched Go/C deps). Sidecar intact.
 # 2026-09-22 Sunday upgrade: 0.44.1 → 0.45.0 (latest stable per GitHub releases).
-ARG FALCO_VERSION=0.45.1
+ARG FALCO_VERSION=0.45.2
 RUN DPKG_ARCH=$(dpkg --print-architecture) && \
     case "$DPKG_ARCH" in \
       arm64) FALCO_ARCH="aarch64" ;; \
@@ -437,6 +461,12 @@ COPY --from=builder /install /usr/local
 # GHSA-6q48-6c7w-9gw2 (CRITICAL): the base image's pip 26.2.1 vendors certifi 2026.06.17,
 # which bundles the compromised emSign roots. pip 26.2.2 vendors certifi 2026.10.19.
 # The base image's ensurepip wheel carries the same old copy and is never used at runtime.
+# 2026-12-01: this resolves to pip 26.3 (PyPI latest). Trivy still reports
+# setuptools 70.3.0 / CVE-2025-47273 from pip's vendored-deps SBOM
+# (pip/_vendor/bom.cdx.json): pip vendors ONLY pkg_resources from setuptools
+# 70.3.0 (vendor.txt), and pip main still pins setuptools==70.3.0 there, so no
+# pip release carries a newer copy. The CVE is a path traversal in
+# setuptools.package_index.PackageIndex.download, a module pip does not vendor.
 RUN pip install --no-cache-dir --upgrade "pip>=26.2.2" \
     && rm -f /usr/local/lib/python3.13/ensurepip/_bundled/pip-*.whl
 

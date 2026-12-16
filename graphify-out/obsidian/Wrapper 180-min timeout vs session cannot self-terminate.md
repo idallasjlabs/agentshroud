@@ -12,7 +12,6 @@ tags:
 
 ## Connections
 - [[Same-day reinvocation verify-only, no rebuild]] - `semantically_similar_to` [INFERRED]
-- [[sunday-upgrade.sh]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-26]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/upgrade-2026-09-21md

@@ -1,17 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/i-cr/README.md"
+source_file: ".agents/skills/i-tdd/README.md"
 type: "document"
-community: "Community 58"
+community: "Community 637"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_637
 ---
 
 # Related Skills
 
 ## Connections
-- [[Code Review (CR)_2]] - `contains` [EXTRACTED]
+- [[Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
+- [[Test-Driven Development README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_637

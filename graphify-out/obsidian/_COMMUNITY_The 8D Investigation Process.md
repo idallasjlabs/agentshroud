@@ -12,7 +12,7 @@ members: 32
 - [[Agent Interaction Protocol]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Architecture Context]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Confidence Scoring_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Critical Rules_6]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Critical Rules]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[D0 — Planning & Scoping]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[D1 — Team & Expertise Identification]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[D2 — Problem Description (Data Collection & Characterization)]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
@@ -25,10 +25,10 @@ members: 32
 - [[Device Hierarchy_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[How to Collaborate with the AWS Agent]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[How to Interact with the Human Investigator]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Input Requirements_50]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Input Requirements_48]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Knowledge Base Schema_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Learning System (Continuous Improvement)_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Overview_8]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Overview_23]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Pattern Matching for New Incidents_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Step 1 Collect the Error Event Data]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
 - [[Step 2 Collect ALL Data in the Time Window]] - document - docker/config/hermes/skills/i-eightd/SKILL.md

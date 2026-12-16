@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[STRIDE Threat Analysis]] - `contains` [EXTRACTED]
-- [[Threat Model_29]] - `contains` [EXTRACTED]
+- [[Threat Model]] - `contains` [EXTRACTED]
 - [[Threat Context Window Stuffing]] - `contains` [EXTRACTED]
 - [[Threat Resource Exhaustion]] - `contains` [EXTRACTED]
 

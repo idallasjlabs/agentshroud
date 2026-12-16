@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[llm_api_v1_prefix_alias]] - code - gateway/ingest_api/main.py
+- [[openclaw-ghsa-snapshot.json]] - document - scripts/data/openclaw-ghsa-snapshot.json
 
 ## Live Query (requires Dataview plugin)
 

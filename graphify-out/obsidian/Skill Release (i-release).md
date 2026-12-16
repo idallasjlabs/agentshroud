@@ -12,10 +12,10 @@ tags:
 # Skill: Release (i-release)
 
 ## Connections
-- [[Guardrails_40]] - `contains` [EXTRACTED]
-- [[Invocation_24]] - `contains` [EXTRACTED]
-- [[Role_232]] - `contains` [EXTRACTED]
-- [[Steps_8]] - `contains` [EXTRACTED]
+- [[Guardrails]] - `contains` [EXTRACTED]
+- [[Invocation]] - `contains` [EXTRACTED]
+- [[Role_4]] - `contains` [EXTRACTED]
+- [[Steps]] - `contains` [EXTRACTED]
 - [[i-releaseSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Steps

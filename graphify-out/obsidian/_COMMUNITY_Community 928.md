@@ -1,24 +1,27 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Community 928
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
-- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
-- [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
-- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
-- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
-- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
-- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
-- [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
-- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
-- [[Scan text for protected content and return redacted version.          Args]] - rationale - gateway/security/prompt_protection.py
-- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
+- [[1.1 Owner  Applicant]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[1.2 Attorney Information]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[AgentShroud -- USPTO Trademark Application]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Filing Reference]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Option A Section 1(a) — Use in Commerce (if mark is already in use)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Option B Section 1(b) — Intent to Use (if not yet in commerce)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Recommended Searches]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 10 ESTIMATED COSTS]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 1 APPLICANT INFORMATION]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 4 FILING BASIS]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 5 DECLARATION  SIGNATURE]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 6 PRIOR SEARCH RESULTS]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 8 POST-FILING TIMELINE]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[USPTO_TRADEMARK_APPLICATION]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 431]]
+- 1 edge to [[_COMMUNITY_Community 1563]]
+- 1 edge to [[_COMMUNITY_Community 1564]]
+- 1 edge to [[_COMMUNITY_Community 1734]]
+- 1 edge to [[_COMMUNITY_Community 1151]]
 
 ## Top bridge nodes
-- [[prompt_protection.py]] - degree 4, connects to 2 communities
-- [[ProtectedContent]] - degree 5, connects to 1 community
-- [[.scan_response()_2]] - degree 5, connects to 1 community
-- [[._calculate_similarity()]] - degree 4, connects to 1 community
-- [[._redact_fuzzy_match()]] - degree 4, connects to 1 community
+- [[AgentShroud -- USPTO Trademark Application]] - degree 12, connects to 4 communities

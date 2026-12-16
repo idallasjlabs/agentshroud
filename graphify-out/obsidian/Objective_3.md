@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-pr.agent.md"
+source_file: "docker/config/hermes/skills/i-pr/SKILL.md"
 type: "document"
 community: "Skill: Pull Request (PR) Generator"
-location: "L17"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED

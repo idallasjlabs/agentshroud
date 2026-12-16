@@ -12,6 +12,6 @@ tags:
 # Auto-Configuration Features
 
 ## Connections
-- [[Decision_9]] - `contains` [EXTRACTED]
+- [[Decision_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-007_Zero-Config_Security_docker-compose_up__fully_secured

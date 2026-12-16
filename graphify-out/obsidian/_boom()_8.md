@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L367"
+community: "ServiceManager"
+location: "L573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/ServiceManager
 ---
 
 # _boom()
 
 ## Connections
-- [[test_risk_defaults_low_on_error()]] - `contains` [EXTRACTED]
+- [[dot-test_internal_probe_failure_keeps_container_descriptors()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

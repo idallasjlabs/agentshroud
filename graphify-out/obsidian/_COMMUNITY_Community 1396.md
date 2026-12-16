@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1396
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[TickType_t_1]] - code - firmware/voice-terminal/test/test_playback_state/stubs/freertos/task.h
-- [[task.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/freertos/task.h
-- [[vTaskDelay()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/freertos/task.h
+- [[.test_actual_base64()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_all_lowercase_not_base64()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_non_base64_chars()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_short_string_not_base64()]] - code - gateway/tests/test_url_analyzer.py
+- [[Heuristic does this string look like base64-encoded data]] - rationale - gateway/proxy/url_analyzer.py
+- [[Test the _looks_like_base64 helper.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[TestBase64Heuristic]] - code - gateway/tests/test_url_analyzer.py
+- [[_looks_like_base64()]] - code - gateway/proxy/url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +23,11 @@ members: 3
 TABLE source_file, type FROM #community/Community_1396
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 1248]]
+- 2 edges to [[_COMMUNITY_Community 1093]]
+
+## Top bridge nodes
+- [[_looks_like_base64()]] - degree 8, connects to 2 communities
+- [[TestBase64Heuristic]] - degree 6, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-kaizen.md"
+source_file: ".cursor/agents/i-kaizen.md"
 type: "document"
-community: ".agents/agents/i-kaizen.md"
+community: ".cursor/agents/i-kaizen.md"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-kaizenmd
+  - community/cursor/agents/i-kaizenmd
 ---
 
 # Skill: kaizen
 
 ## Connections
-- [[dot-agentsagentsi-kaizen]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-kaizen]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-kaizenmd
+#graphify/document #graphify/EXTRACTED #community/cursor/agents/i-kaizenmd

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2396
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_context_aware_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test context-aware user ID filtering.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[MCP Server github-idallasj]] - code - .mcp.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2396
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 98]]
-
-## Top bridge nodes
-- [[.test_context_aware_user_id_filtering()]] - degree 2, connects to 1 community

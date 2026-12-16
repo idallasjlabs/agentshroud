@@ -12,6 +12,6 @@ tags:
 # Q: Can I request the AI to do something on the server?
 
 ## Connections
-- [[FAQ]] - `contains` [EXTRACTED]
+- [[FAQ_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

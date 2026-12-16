@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "middleware.py"
+community: ".__init__"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/__init__
 ---
 
 # .test_low_entropy_string()
@@ -15,4 +15,4 @@ tags:
 - [[dot-shannon_entropy()]] - `calls` [EXTRACTED]
 - [[TestEntropyCalculator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/__init__

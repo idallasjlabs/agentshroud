@@ -16,13 +16,13 @@ tags:
 - [[background]] - `contains` [EXTRACTED]
 - [[background.js]] - `references` [EXTRACTED]
 - [[browser_specific_settings]] - `contains` [EXTRACTED]
-- [[description_15]] - `contains` [EXTRACTED]
+- [[description_10]] - `contains` [EXTRACTED]
 - [[host_permissions]] - `contains` [EXTRACTED]
 - [[icons]] - `contains` [EXTRACTED]
 - [[manifest_version]] - `contains` [EXTRACTED]
-- [[name_5]] - `contains` [EXTRACTED]
+- [[name_4]] - `contains` [EXTRACTED]
 - [[options_ui]] - `contains` [EXTRACTED]
-- [[permissions]] - `contains` [EXTRACTED]
-- [[version_7]] - `contains` [EXTRACTED]
+- [[permissions_1]] - `contains` [EXTRACTED]
+- [[version_6]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/browser-extension/manifestjson

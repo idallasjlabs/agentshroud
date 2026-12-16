@@ -1,18 +1,18 @@
 ---
-source_file: "docker/tests/test-op-auth.sh"
+source_file: "docker/tests/test-get-credential.sh"
 type: "code"
-community: "test-op-auth.sh"
+community: "test-get-credential.sh"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test-op-authsh
+  - community/test-get-credentialsh
 ---
 
 # pass()
 
 ## Connections
-- [[test-op-auth.sh]] - `defines` [EXTRACTED]
-- [[test-op-auth.sh script]] - `calls` [EXTRACTED]
+- [[test-get-credential.sh]] - `defines` [EXTRACTED]
+- [[test-get-credential.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test-op-authsh
+#graphify/code #graphify/EXTRACTED #community/test-get-credentialsh

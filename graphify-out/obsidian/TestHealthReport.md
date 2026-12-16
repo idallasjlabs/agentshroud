@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "generate_report"
+community: "test_security_toolchain.py"
 location: "L794"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_report
+  - community/test_security_toolchainpy
 ---
 
 # TestHealthReport
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_trend_empty_db()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_report
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

@@ -2,7 +2,7 @@
 source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
 community: "colima-health-check.sh"
-location: "L188"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_op_proxy.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "_is_op_reference_allowed"
-location: "L121"
+community: "load_config"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/load_config
 ---
 
 # client()
 
 ## Connections
-- [[auth_dep()]] - `indirect_call` [INFERRED]
-- [[fixture_108]] - `references` [EXTRACTED]
-- [[test_op_proxy.py]] - `contains` [EXTRACTED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_135]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/load_config

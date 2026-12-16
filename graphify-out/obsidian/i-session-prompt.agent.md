@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-session-prompt.agent.md"
 type: "document"
-community: "Community 1484"
+community: "Community 1037"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1484
+  - community/Community_1037
 ---
 
 # i-session-prompt.agent.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Session Prompt Generator (SESSION-PROMPT)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1484
+#graphify/document #graphify/EXTRACTED #community/Community_1037

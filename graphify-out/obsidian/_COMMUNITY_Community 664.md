@@ -1,40 +1,32 @@
 ---
 type: community
-members: 27
+members: 19
 ---
 
 # Community 664
 
-**Members:** 27 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Accessibility Requirements_4]] - document - .omp/agents/i-ui.md
-- [[Anti-Patterns to Flag_38]] - document - .omp/agents/i-ui.md
-- [[BEM (Block Element Modifier)_4]] - document - .omp/agents/i-ui.md
-- [[Breakpoints (mobile-first)_4]] - document - .omp/agents/i-ui.md
-- [[Button_4]] - document - .omp/agents/i-ui.md
-- [[CSS Architecture Recommendations_4]] - document - .omp/agents/i-ui.md
-- [[CSS Modules (React  Next.js)_4]] - document - .omp/agents/i-ui.md
-- [[Component Patterns_4]] - document - .omp/agents/i-ui.md
-- [[Component contract rules_4]] - document - .omp/agents/i-ui.md
-- [[Component file structure_4]] - document - .omp/agents/i-ui.md
-- [[Container Query Pattern (preferred over breakpoints for components)_4]] - document - .omp/agents/i-ui.md
-- [[Core Discipline Structure → Component → Layout → Validate_4]] - document - .omp/agents/i-ui.md
-- [[Dark  Light Theme Implementation_4]] - document - .omp/agents/i-ui.md
-- [[Dashboard Grid_4]] - document - .omp/agents/i-ui.md
-- [[Data Table_4]] - document - .omp/agents/i-ui.md
-- [[Dependencies_28]] - document - .omp/agents/i-ui.md
-- [[Form Field_4]] - document - .omp/agents/i-ui.md
-- [[Modal  Dialog_4]] - document - .omp/agents/i-ui.md
-- [[Navigation_4]] - document - .omp/agents/i-ui.md
-- [[React  Next.js Component Architecture_4]] - document - .omp/agents/i-ui.md
-- [[Responsive Layout System_4]] - document - .omp/agents/i-ui.md
-- [[Role_178]] - document - .omp/agents/i-ui.md
-- [[Rules_38]] - document - .omp/agents/i-ui.md
-- [[Skill UI Expert (UI)_4]] - document - .omp/agents/i-ui.md
-- [[UI Validation Checklist_4]] - document - .omp/agents/i-ui.md
-- [[Utility-First (Tailwind  custom utilities)_4]] - document - .omp/agents/i-ui.md
-- [[i-ui_2]] - document - .omp/agents/i-ui.md
+- [[AuditStore same idempotency contract as ApprovalStore.]] - rationale - gateway/tests/test_approval_store.py
+- [[Deciding an item persists the new status.]] - rationale - gateway/tests/test_approval_store.py
+- [[Expired items are marked expired during load_pending.]] - rationale - gateway/tests/test_approval_store.py
+- [[Items saved by one store instance are visible to another.]] - rationale - gateway/tests/test_approval_store.py
+- [[Path_48]] - code
+- [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…_1]] - rationale - gateway/tests/test_approval_store.py
+- [[Simulates a full restart cycle save, close, reopen, verify.]] - rationale - gateway/tests/test_approval_store.py
+- [[Tests for SQLite-backed approval queue persistence.]] - rationale - gateway/tests/test_approval_store.py
+- [[_make_item()]] - code - gateway/tests/test_approval_store.py
+- [[asyncio_72]] - code
+- [[fixture_124]] - code
+- [[store()_3]] - code - gateway/tests/test_approval_store.py
+- [[test_approval_store.py]] - code - gateway/tests/test_approval_store.py
+- [[test_audit_store_initialize_is_idempotent()]] - code - gateway/tests/test_approval_store.py
+- [[test_decide_persists()]] - code - gateway/tests/test_approval_store.py
+- [[test_expired_items_on_reload()]] - code - gateway/tests/test_approval_store.py
+- [[test_initialize_is_idempotent()_1]] - code - gateway/tests/test_approval_store.py
+- [[test_persist_and_reload()]] - code - gateway/tests/test_approval_store.py
+- [[test_store_survives_restart()]] - code - gateway/tests/test_approval_store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +34,14 @@ members: 27
 TABLE source_file, type FROM #community/Community_664
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 392]]
+
+## Top bridge nodes
+- [[test_approval_store.py]] - degree 14, connects to 2 communities
+- [[_make_item()]] - degree 6, connects to 1 community
+- [[test_decide_persists()]] - degree 6, connects to 1 community
+- [[test_expired_items_on_reload()]] - degree 6, connects to 1 community
+- [[test_persist_and_reload()]] - degree 6, connects to 1 community

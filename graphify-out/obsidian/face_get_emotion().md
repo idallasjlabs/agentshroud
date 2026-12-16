@@ -12,7 +12,7 @@ tags:
 # face_get_emotion()
 
 ## Connections
-- [[face_emotion_t]] - `references` [EXTRACTED]
+- [[face_emotion_t_1]] - `references` [EXTRACTED]
 - [[lvgl_kawaii_face.c]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lvgl_kawaii_facec

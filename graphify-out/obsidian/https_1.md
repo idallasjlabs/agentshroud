@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/setup-https-proxy.js"
+source_file: ".agents/skills/icloud/scripts/calendar.js"
 type: "code"
-community: "setup-https-proxy.js"
-location: "L49"
+community: "skills/icloud/scripts/calendar.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setup-https-proxyjs
+  - community/skills/icloud/scripts/calendarjs
 ---
 
 # https
 
 ## Connections
-- [[setup-https-proxy.js]] - `contains` [EXTRACTED]
+- [[skillsicloudscriptscalendar.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setup-https-proxyjs
+#graphify/code #graphify/EXTRACTED #community/skills/icloud/scripts/calendarjs

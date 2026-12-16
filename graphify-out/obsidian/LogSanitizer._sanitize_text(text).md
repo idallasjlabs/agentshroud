@@ -12,6 +12,6 @@ tags:
 # LogSanitizer._sanitize_text(text)
 
 ## Connections
-- [[Function Details_29]] - `contains` [EXTRACTED]
+- [[Function Details_50]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/log_sanitizerpy

@@ -17,6 +17,6 @@ tags:
 - [[Attempt to detect the source of a file modification. Detection strategy (in…]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
 - [[ModificationSource]] - `references` [EXTRACTED]
-- [[Path_56]] - `references` [EXTRACTED]
+- [[Path_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MemoryIntegrityMonitor

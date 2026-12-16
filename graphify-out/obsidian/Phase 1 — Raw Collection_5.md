@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/mac-app-discovery.md"
+source_file: ".github/agents/i-mac.agent.md"
 type: "document"
-community: "Community 883"
-location: "L29"
+community: "Community 494"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_883
+  - community/Community_494
 ---
 
 # Phase 1 — Raw Collection
@@ -24,4 +24,4 @@ tags:
 - [[9. Browser Extensions (optional but useful)_5]] - `contains` [EXTRACTED]
 - [[Discovery Strategy_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_883
+#graphify/document #graphify/EXTRACTED #community/Community_494

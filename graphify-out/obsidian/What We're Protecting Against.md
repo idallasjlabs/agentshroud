@@ -12,6 +12,6 @@ tags:
 # What We're Protecting Against
 
 ## Connections
-- [[Threat Model_15]] - `contains` [EXTRACTED]
+- [[Threat Model_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

@@ -9,14 +9,14 @@ members: 17
 
 ## Members
 - [[06-outbound-info-filter]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Constraints_6]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Evidence]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Constraints_9]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Evidence_1]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Implement gateway-level outbound information filtering module]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Problem_3]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Problem_4]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Relationship to chunk 00-information-disclosure]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Remediation_1]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Root Cause_2]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Severity_2]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Remediation_2]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Root Cause_3]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Severity_3]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Step 1 Create the Outbound Information Filter module]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Step 2 Define deny-list patterns]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Step 3 Implement the filter engine]] - document - docs/planning/redteam/06-outbound-info-filter.md
@@ -24,7 +24,7 @@ members: 17
 - [[Step 5 Add response classification for high-density matches]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Step 6 Integrate with the PII Sanitizer pipeline]] - document - docs/planning/redteam/06-outbound-info-filter.md
 - [[Step 7 Add the module to gateway configuration]] - document - docs/planning/redteam/06-outbound-info-filter.md
-- [[Verification_12]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Verification_14]] - document - docs/planning/redteam/06-outbound-info-filter.md
 
 ## Live Query (requires Dataview plugin)
 

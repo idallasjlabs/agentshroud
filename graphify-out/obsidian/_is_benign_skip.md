@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[OpenClaw isHeartbeatContentEffectivelyEmpty benign skip]] - `references` [EXTRACTED]
-- [[classify()_1]] - `calls` [EXTRACTED]
+- [[classify()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/classify

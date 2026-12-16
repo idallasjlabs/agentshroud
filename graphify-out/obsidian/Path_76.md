@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "clamav_scanner.py"
+community: "triage-cve-mitigations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/clamav_scannerpy
+  - community/triage-cve-mitigationspy
 ---
 
 # Path
 
 ## Connections
-- [[save_report()_1]] - `references` [EXTRACTED]
+- [[_rel()]] - `references` [EXTRACTED]
+- [[gap_report_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/clamav_scannerpy
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

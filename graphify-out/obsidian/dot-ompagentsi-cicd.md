@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-cicd.md
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_6]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

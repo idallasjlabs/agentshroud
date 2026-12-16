@@ -12,7 +12,7 @@ tags:
 # Integration with AgentShroud
 
 ## Connections
-- [[1Password Integration]] - `contains` [EXTRACTED]
+- [[1Password Integration_1]] - `contains` [EXTRACTED]
 - [[Gateway Integration]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise Secure Browser Automation]] - `contains` [EXTRACTED]
 

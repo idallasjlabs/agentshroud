@@ -12,8 +12,8 @@ tags:
 # .test_apply_writes_registry_and_gap()
 
 ## Connections
-- [[TestMain_1]] - `method` [EXTRACTED]
-- [[_entry()]] - `calls` [EXTRACTED]
+- [[TestMain]] - `method` [EXTRACTED]
+- [[_entry()_1]] - `calls` [EXTRACTED]
 - [[_t()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_t

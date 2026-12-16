@@ -1,40 +1,31 @@
 ---
 type: community
-members: 27
+members: 18
 ---
 
 # Community 711
 
-**Members:** 27 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[401 Unauthorized_9]] - document - skills/custom/icloud/SKILL.md
-- [[CalendarContacts not found_8]] - document - skills/custom/icloud/SKILL.md
-- [[Connection timeout_9]] - document - skills/custom/icloud/SKILL.md
-- [[Add Contact_8]] - document - skills/custom/icloud/SKILL.md
-- [[Calendar Operations_8]] - document - skills/custom/icloud/SKILL.md
-- [[Configuration_24]] - document - skills/custom/icloud/SKILL.md
-- [[Contact Operations_8]] - document - skills/custom/icloud/SKILL.md
-- [[Create Event_8]] - document - skills/custom/icloud/SKILL.md
-- [[Create Note_8]] - document - skills/custom/icloud/SKILL.md
-- [[Delete Event_8]] - document - skills/custom/icloud/SKILL.md
-- [[List Contacts_8]] - document - skills/custom/icloud/SKILL.md
-- [[List Events_8]] - document - skills/custom/icloud/SKILL.md
-- [[List Messages_8]] - document - skills/custom/icloud/SKILL.md
-- [[List Notes_8]] - document - skills/custom/icloud/SKILL.md
-- [[Mail Operations_8]] - document - skills/custom/icloud/SKILL.md
-- [[Notes Operations_8]] - document - skills/custom/icloud/SKILL.md
-- [[SKILL_203]] - document - skills/custom/icloud/SKILL.md
-- [[Search Contacts_8]] - document - skills/custom/icloud/SKILL.md
-- [[Search Mail_8]] - document - skills/custom/icloud/SKILL.md
-- [[Search Notes_8]] - document - skills/custom/icloud/SKILL.md
-- [[Security_28]] - document - skills/custom/icloud/SKILL.md
-- [[Send Email_8]] - document - skills/custom/icloud/SKILL.md
-- [[Setup_9]] - document - skills/custom/icloud/SKILL.md
-- [[Troubleshooting_56]] - document - skills/custom/icloud/SKILL.md
-- [[Update Contact_8]] - document - skills/custom/icloud/SKILL.md
-- [[Update Event_8]] - document - skills/custom/icloud/SKILL.md
-- [[iCloud Services_9]] - document - skills/custom/icloud/SKILL.md
+- [[Build the H2 heading block for one agent's CVE section.]] - rationale - scripts/generate-cve-page.py
+- [[Build the full paginated CVE table block for one agent's section. Args cves…]] - rationale - scripts/generate-cve-page.py
+- [[Regenerate all CVE sections in docsindex.html. Returns True if changed.]] - rationale - scripts/generate-cve-page.py
+- [[Regenerate the CVE sections of docsindex.html from…]] - rationale - scripts/generate-cve-page.py
+- [[Return a mapping of bot_id → CVE list, using the new API when available. Falls…]] - rationale - scripts/generate-cve-page.py
+- [[Return the human-readable display name for a bot_id.]] - rationale - scripts/generate-cve-page.py
+- [[Return the list of registered agent bot IDs with CVE coverage. Returns List of…]] - rationale - gateway/security/agent_cve_registry.py
+- [[_agent_display_name()]] - code - scripts/generate-cve-page.py
+- [[_build_heading()]] - code - scripts/generate-cve-page.py
+- [[_build_table()]] - code - scripts/generate-cve-page.py
+- [[_replace_between()]] - code - scripts/generate-cve-page.py
+- [[_resolve_registries()]] - code - scripts/generate-cve-page.py
+- [[generate()]] - code - scripts/generate-cve-page.py
+- [[generate-cve-page.py]] - code - scripts/generate-cve-page.py
+- [[list_cve_agents()]] - code - gateway/security/agent_cve_registry.py
+- [[test_all_registered_sources_are_wrapped_agents_plus_security_tools()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_list_cve_agents_is_list_of_str()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - code - gateway/tests/test_agent_cve_registry.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +33,17 @@ members: 27
 TABLE source_file, type FROM #community/Community_711
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 434]]
+
+## Top bridge nodes
+- [[list_cve_agents()]] - degree 14, connects to 5 communities
+- [[generate-cve-page.py]] - degree 10, connects to 2 communities
+- [[_resolve_registries()]] - degree 5, connects to 1 community
+- [[test_all_registered_sources_are_wrapped_agents_plus_security_tools()]] - degree 2, connects to 1 community
+- [[test_list_cve_agents_is_list_of_str()]] - degree 2, connects to 1 community

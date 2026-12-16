@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "version_routes.py"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/load_config
 ---
 
 # BaseModel
 
 ## Connections
-- [[RollbackRequest]] - `inherits` [EXTRACTED]
-- [[VersionRequest]] - `inherits` [EXTRACTED]
+- [[SSHConfig]] - `inherits` [EXTRACTED]
+- [[SSHHostConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/version_routespy
+#graphify/code #graphify/EXTRACTED #community/load_config

@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "SubagentMonitor"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/SubagentMonitor
 ---
 
 # SubagentMonitorConfig
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_65]] - `references` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_212]] - `references` [EXTRACTED]
 - [[dot-test_subagent_monitor_default_enforce()]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestModuleConfigDefaults]] - `uses` [INFERRED]
-- [[default_config()_4]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[default_config()_3]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_config()_2]] - `uses` [INFERRED]
-- [[strict_config()_2]] - `uses` [INFERRED]
-- [[subagent_monitor.py_2]] - `contains` [EXTRACTED]
+- [[strict_config()_3]] - `uses` [INFERRED]
+- [[subagent_monitor.py]] - `contains` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

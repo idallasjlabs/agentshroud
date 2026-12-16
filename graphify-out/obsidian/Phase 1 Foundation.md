@@ -12,7 +12,7 @@ tags:
 # Phase 1: Foundation
 
 ## Connections
-- [[Added]] - `contains` [EXTRACTED]
-- [[Added_3]] - `contains` [EXTRACTED]
+- [[Added_2]] - `contains` [EXTRACTED]
+- [[Added_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

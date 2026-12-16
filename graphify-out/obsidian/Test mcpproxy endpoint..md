@@ -12,6 +12,6 @@ tags:
 # Test /mcp/proxy endpoint.
 
 ## Connections
-- [[TestMCPProxyEndpoint]] - `rationale_for` [EXTRACTED]
+- [[TestMCPProxyEndpoint_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/app

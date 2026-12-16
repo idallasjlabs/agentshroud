@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2197
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[4) LANGUAGE & TOOLING STANDARDS]] - document - .github/copilot-instructions.md
-- [[Bash Standards]] - document - .github/copilot-instructions.md
-- [[Config Validation]] - document - .github/copilot-instructions.md
+- [[IDs  10000 should be treated as test fixtures by the pruner heuristic.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_pruner_short_numeric_ids_are_test_fixtures()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[4) LANGUAGE & TOOLING STANDARDS]] - degree 3, connects to 1 community
+- [[test_pruner_short_numeric_ids_are_test_fixtures()]] - degree 2, connects to 1 community

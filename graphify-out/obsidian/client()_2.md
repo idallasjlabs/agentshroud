@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_dashboard.py"
+source_file: "gateway/tests/test_chat_completions_alias.py"
 type: "code"
-community: "app"
-location: "L32"
+community: "test_chat_completions_alias.py"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_chat_completions_aliaspy
 ---
 
 # client()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_4]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_dashboard.py]] - `contains` [EXTRACTED]
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[app()_1]] - `indirect_call` [INFERRED]
+- [[fixture_30]] - `references` [EXTRACTED]
+- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_chat_completions_aliaspy

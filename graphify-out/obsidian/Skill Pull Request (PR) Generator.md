@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-agentsagentsi-pr]] - `contains` [EXTRACTED]
-- [[Constraints]] - `contains` [EXTRACTED]
+- [[Constraints_1]] - `contains` [EXTRACTED]
 - [[Content Requirements]] - `contains` [EXTRACTED]
 - [[Objective]] - `contains` [EXTRACTED]
-- [[Role_78]] - `contains` [EXTRACTED]
+- [[Role_46]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

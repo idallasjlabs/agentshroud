@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIHit"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIHit
+  - community/lifespanpy
 ---
 
 # IntEnum
 
 ## Connections
-- [[PIIHitSeverity]] - `inherits` [EXTRACTED]
+- [[BotIncidentSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIHit
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

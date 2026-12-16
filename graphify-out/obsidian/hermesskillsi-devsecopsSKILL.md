@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-devsecops/SKILL.md
 
 ## Connections
-- [[Skill devsecops_1]] - `contains` [EXTRACTED]
+- [[Skill devsecops_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-devsecops/SKILLmd

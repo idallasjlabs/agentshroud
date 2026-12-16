@@ -1,19 +1,18 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # aiosqlite
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
 - [[Database Files]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Purpose_67]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Related Notes_32]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[Purpose_43]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[Related Notes_56]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 - [[WAL Mode]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Where Used_1]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[aiosqlite_1]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[Where Used_4]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 - [[aiosqlite]] - document - docs/vault/05 - Dependencies/aiosqlite.md
 
 ## Live Query (requires Dataview plugin)
@@ -24,10 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_mfa_guard.py]]
-- 1 edge to [[_COMMUNITY_test_edge_pipeline.py]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_test_audit_export.py]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
-- [[aiosqlite]] - degree 5, connects to 4 communities
+- [[aiosqlite]] - degree 6, connects to 1 community

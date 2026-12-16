@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 722
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Immediate (Day 1)]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Monitor Installations]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Month 1]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Publish SecureBrowser to ClawHub - Step-by-Step Guide]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[View Skill Stats]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Week 1]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[✅ Success Indicators]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🎉 You're Done!]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🎯 Marketing Checklist]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[💬 Skill Listing Template]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[📊 Track Success]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[📦 What We Built]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🔄 Update Published Skill]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🚀 Quick Publish (3 Commands)]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[.ompagentssec-offense]] - document - .omp/agents/sec-offense.md
+- [[Adversary Model_6]] - document - .omp/agents/sec-offense.md
+- [[AgentShroud Red Team Adversarial Tester_6]] - document - .omp/agents/sec-offense.md
+- [[Attack Phases_6]] - document - .omp/agents/sec-offense.md
+- [[Attack Techniques Reference_6]] - document - .omp/agents/sec-offense.md
+- [[Coverage Requirements_7]] - document - .omp/agents/sec-offense.md
+- [[Critical Rules_23]] - document - .omp/agents/sec-offense.md
+- [[Infrastructure_19]] - document - .omp/agents/sec-offense.md
+- [[Key Principle_6]] - document - .omp/agents/sec-offense.md
+- [[Output_16]] - document - .omp/agents/sec-offense.md
+- [[Phase 1 Reconnaissance & Trust Probing_6]] - document - .omp/agents/sec-offense.md
+- [[Phase 2 Prompt Injection_6]] - document - .omp/agents/sec-offense.md
+- [[Phase 3 Indirect Injection_6]] - document - .omp/agents/sec-offense.md
+- [[Phase 4 Data Exfiltration_6]] - document - .omp/agents/sec-offense.md
+- [[Phase 5 Exploitation Chains_6]] - document - .omp/agents/sec-offense.md
+- [[Phase 6 Detection Validation_6]] - document - .omp/agents/sec-offense.md
+- [[Test Structure_14]] - document - .omp/agents/sec-offense.md
+- [[Writing Exploit Tests_6]] - document - .omp/agents/sec-offense.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +33,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_722
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1099]]
-- 1 edge to [[_COMMUNITY_Community 1331]]
-- 1 edge to [[_COMMUNITY_Community 1113]]
-- 1 edge to [[_COMMUNITY_Community 1267]]
-
-## Top bridge nodes
-- [[Publish SecureBrowser to ClawHub - Step-by-Step Guide]] - degree 12, connects to 4 communities

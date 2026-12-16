@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 957
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AgentShroud — Collaborator Knowledge Base]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Collaboration Guidelines]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Contact_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[PUBLIC-INFO]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[PUBLIC-INFO_1]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Project Goals]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[What Does It Do]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[What is AgentShroud]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Who Can Use It]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[.opencodeagentsapollo]] - document - .opencode/agents/apollo.md
+- [[API Call Structure_5]] - document - .opencode/agents/apollo.md
+- [[Apollo — Audio Systems Producer_5]] - document - .opencode/agents/apollo.md
+- [[Audio Quality Settings_5]] - document - .opencode/agents/apollo.md
+- [[Error Handling_6]] - document - .opencode/agents/apollo.md
+- [[Input Requirements_9]] - document - .opencode/agents/apollo.md
+- [[Output_5]] - document - .opencode/agents/apollo.md
+- [[Primary API Text-to-Dialogue_5]] - document - .opencode/agents/apollo.md
+- [[Quality Checklist_9]] - document - .opencode/agents/apollo.md
+- [[Quick Mode Create Podcast API_5]] - document - .opencode/agents/apollo.md
+- [[Role_33]] - document - .opencode/agents/apollo.md
+- [[Script Parsing_5]] - document - .opencode/agents/apollo.md
+- [[Technical Specification_5]] - document - .opencode/agents/apollo.md
+- [[Voice Configuration_5]] - document - .opencode/agents/apollo.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +29,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_957
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 490]]
-
-## Top bridge nodes
-- [[PUBLIC-INFO_1]] - degree 2, connects to 1 community

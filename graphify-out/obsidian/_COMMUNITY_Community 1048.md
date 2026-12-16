@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1048
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1. Check MCP Configuration_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Issue Docker not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Issue npx not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Issue uvx not found_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Output Format_76]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Related Skills_54]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Role_199]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_5]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[When to Invoke_17]] - document - .opencode/agents/i-mcpm-doctor.md
-- [[i-mcpm-doctor_3]] - document - .opencode/agents/i-mcpm-doctor.md
+- [[.opencodeagentssf]] - document - .opencode/agents/sf.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_5]] - document - .opencode/agents/sf.md
+- [[Command Map_5]] - document - .opencode/agents/sf.md
+- [[Data investigation_5]] - document - .opencode/agents/sf.md
+- [[Failed deploy triage_5]] - document - .opencode/agents/sf.md
+- [[Identity_5]] - document - .opencode/agents/sf.md
+- [[Operating Rules (non-negotiable)_5]] - document - .opencode/agents/sf.md
+- [[Output Format_22]] - document - .opencode/agents/sf.md
+- [[Risks_5]] - document - .opencode/agents/sf.md
+- [[Safe deploy_5]] - document - .opencode/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent_5]] - document - .opencode/agents/sf.md
+- [[Verify the Environment_5]] - document - .opencode/agents/sf.md
+- [[Workflows_5]] - document - .opencode/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_effective_level()]] - `calls` [EXTRACTED]
 - [[dot-escalate_to()]] - `calls` [EXTRACTED]
-- [[dot-get_status()_1]] - `calls` [EXTRACTED]
+- [[dot-get_status()]] - `calls` [EXTRACTED]
 - [[dot-level_of()]] - `calls` [EXTRACTED]
 - [[dot-record_block()]] - `calls` [EXTRACTED]
 - [[Apply decay (if enabled) and recompute the principal's level.]] - `rationale_for` [EXTRACTED]

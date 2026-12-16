@@ -10,16 +10,16 @@ members: 12
 ## Members
 - [[00-information-disclosure]] - document - docs/planning/redteam/00-information-disclosure.md
 - [[Add information filtering to prevent agent self-disclosure]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Constraints_12]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Evidence_6]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Constraints]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Evidence]] - document - docs/planning/redteam/00-information-disclosure.md
 - [[Option A System prompt restriction (fast, partial)]] - document - docs/planning/redteam/00-information-disclosure.md
 - [[Option B Outbound content filter (robust)]] - document - docs/planning/redteam/00-information-disclosure.md
 - [[Option C Both (recommended)]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Problem_9]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Remediation_7]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Root Cause_7]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Severity_8]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Verification_19]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Problem]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Remediation]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Root Cause]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Severity_2]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Verification]] - document - docs/planning/redteam/00-information-disclosure.md
 
 ## Live Query (requires Dataview plugin)
 

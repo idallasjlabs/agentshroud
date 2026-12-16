@@ -9,7 +9,7 @@ members: 10
 
 ## Members
 - [[dot-test_clean_code_passes()]] - code - gateway/tests/test_credential_isolation.py
-- [[dot-test_clean_content_passes()]] - code - gateway/tests/test_credential_isolation.py
+- [[dot-test_clean_content_passes()_1]] - code - gateway/tests/test_credential_isolation.py
 - [[dot-test_detect_1password_token()]] - code - gateway/tests/test_credential_isolation.py
 - [[dot-test_detect_aws_key()]] - code - gateway/tests/test_credential_isolation.py
 - [[dot-test_detect_github_token()]] - code - gateway/tests/test_credential_isolation.py

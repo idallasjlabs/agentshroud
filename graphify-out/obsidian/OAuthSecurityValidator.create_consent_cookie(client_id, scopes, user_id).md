@@ -12,6 +12,6 @@ tags:
 # OAuthSecurityValidator.create_consent_cookie(client_id, scopes, user_id)
 
 ## Connections
-- [[Function Details_40]] - `contains` [EXTRACTED]
+- [[Function Details_21]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

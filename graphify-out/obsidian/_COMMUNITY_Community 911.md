@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 911
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[CONFIG_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[args_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[calendar.js_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[createEvent()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[getCredentials()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[https_3]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[listEvents()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[makeRequest()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[parseCalendarData()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[{ execSync }_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[AgentShroud Brand Guidelines]] - document - branding/README.md
+- [[Available Formats]] - document - branding/README.md
+- [[Brand Colors]] - document - branding/README.md
+- [[Color Palette]] - document - branding/README.md
+- [[Directory Structure]] - document - branding/README.md
+- [[Do's]] - document - branding/README.md
+- [[Don'ts]] - document - branding/README.md
+- [[File Formats]] - document - branding/README.md
+- [[Logo Usage]] - document - branding/README.md
+- [[Logos]] - document - branding/README.md
+- [[Need Help]] - document - branding/README.md
+- [[Primary Color]] - document - branding/README.md
+- [[Typography]] - document - branding/README.md
+- [[Usage Guidelines]] - document - branding/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +29,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_911
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1364]]
+
+## Top bridge nodes
+- [[AgentShroud Brand Guidelines]] - degree 8, connects to 1 community

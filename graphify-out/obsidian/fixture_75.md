@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "web_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/web_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[router()_3]] - `references` [EXTRACTED]
+- [[default_config()]] - `references` [EXTRACTED]
+- [[monitor()]] - `references` [EXTRACTED]
+- [[monitor_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[_capture_pins()]] - `calls` [EXTRACTED]
+- [[_mark_phase()]] - `calls` [EXTRACTED]
 - [[_mutating()]] - `calls` [EXTRACTED]
 - [[_prune_build_cache()]] - `calls` [EXTRACTED]
 - [[_record_head()]] - `calls` [EXTRACTED]
@@ -22,9 +23,9 @@ tags:
 - [[_take_apply_lock()]] - `calls` [EXTRACTED]
 - [[check_noop_gate()]] - `calls` [EXTRACTED]
 - [[detect_container_runtime()]] - `calls` [EXTRACTED]
-- [[die()_1]] - `calls` [EXTRACTED]
-- [[err()]] - `calls` [EXTRACTED]
-- [[log()_1]] - `calls` [EXTRACTED]
+- [[die()_3]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
+- [[log()_11]] - `calls` [EXTRACTED]
 - [[phase_apply()]] - `calls` [EXTRACTED]
 - [[phase_baseline()]] - `calls` [EXTRACTED]
 - [[phase_discover()]] - `calls` [EXTRACTED]
@@ -38,7 +39,8 @@ tags:
 - [[sunday_live_pins()]] - `calls` [EXTRACTED]
 - [[sunday_mark_promoted()]] - `calls` [EXTRACTED]
 - [[sunday_prod_outcome()]] - `calls` [EXTRACTED]
-- [[warn()_2]] - `calls` [EXTRACTED]
+- [[sunday_record_gate_passed()]] - `calls` [EXTRACTED]
+- [[warn()_6]] - `calls` [EXTRACTED]
 - [[write_handoff()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

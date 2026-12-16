@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1311
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[MCP Tool Risk Tier Classification (criticalhighmediumlow) with Approval Policy]] - concept - docs/planning/redteam/02-human-in-the-loop.md
-- [[Red Team Finding 02 No Human Approval for High-Risk Tool Calls]] - document - docs/planning/redteam/02-human-in-the-loop.md
-- [[Red Team Finding 03 All Users Share Agent Context and File System]] - document - docs/planning/redteam/03-session-isolation.md
-- [[SessionManager — Telegram User ID as Partition Key for Workspaces and Memory]] - concept - docs/planning/redteam/03-session-isolation.md
+- [[Alert Levels]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Integration with Gateway]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Key OSSEC Config Sections (Inferred)]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Purpose_75]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Related Notes_37]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[Relationship to Other Security Modules]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[What Wazuh Monitors in AgentShroud]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[wazuh-ossec.conf]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
+- [[wazuh-ossec]] - document - docs/vault/03 - Configuration/wazuh-ossec.md
 
 ## Live Query (requires Dataview plugin)
 

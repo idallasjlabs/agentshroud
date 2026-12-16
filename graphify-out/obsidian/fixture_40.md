@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_privilege_separation.py"
+community: "test_benchmark_regression.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/test_benchmark_regressionpy
 ---
 
 # fixture
 
 ## Connections
-- [[enforce_config()]] - `references` [EXTRACTED]
-- [[middleware_manager()]] - `references` [EXTRACTED]
-- [[strict_sandbox()]] - `references` [EXTRACTED]
+- [[_write_results()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy

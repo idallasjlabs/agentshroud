@@ -12,6 +12,6 @@ tags:
 # EnvironmentGuard.monitor_environment_access(agent_id)
 
 ## Connections
-- [[Function Details_45]] - `contains` [EXTRACTED]
+- [[Function Details_10]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/env_guardpy

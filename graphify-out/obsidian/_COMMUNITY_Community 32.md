@@ -1,83 +1,116 @@
 ---
 type: community
-members: 70
+members: 103
 ---
 
 # Community 32
 
-**Members:** 70 nodes
+**Members:** 103 nodes
 
 ## Members
-- [[.__init__()_21]] - code - gateway/inbound_edge/oauth_service.py
-- [[.__init__()_167]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.__init__()_168]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[._issue()]] - code - gateway/inbound_edge/oauth_service.py
-- [[._profile()]] - code - gateway/inbound_edge/oauth_service.py
-- [[._say()]] - code - gateway/inbound_edge/oauth_service.py
-- [[._vendor_of()]] - code - gateway/inbound_edge/oauth_service.py
-- [[.authorize()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.consent_submit()]] - code - gateway/inbound_edge/oauth_service.py
-- [[.consent_view()]] - code - gateway/inbound_edge/oauth_service.py
-- [[.exchange_authorization_code()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.exchange_refresh_token()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.get_client()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.get_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.get_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.load_access_token()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.load_authorization_code()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.load_refresh_token()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.register_client()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.revoke_token()_1]] - code - gateway/inbound_edge/oauth_service.py
-- [[.run()_10]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.set_client_info()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.set_tokens()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[.test_client_secret_is_sealed_at_rest()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_code_bound_to_client()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_code_is_single_use()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_consent_view_shows_vendor_not_client_supplied_text()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_dcr_off_in_profile()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_disabled_vendor_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_foreign_resource_rejected()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_full_flow_issues_working_tokens()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_killed_vendor_cannot_refresh()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_redirect_must_be_allowlisted()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_refresh_rotates_and_reuse_kills_family()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_requires_open_enrollment_window()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_revoke_access_token()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_revoke_refresh_token()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_vendor_without_redirects_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
-- [[.test_wrong_enrollment_code_and_attempt_limit()]] - code - gateway/tests/test_edge_oauth.py
-- [[AES-256 key for sealing client secrets, derived from the gateway-only signing ke]] - rationale - gateway/inbound_edge/oauth_service.py
-- [[Any_11]] - code - gateway/inbound_edge/oauth_service.py
-- [[Any_12]] - code - gateway/inbound_edge/routes.py
-- [[EdgeOAuthService]] - code - gateway/inbound_edge/oauth_service.py
-- [[Facade_1]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[JSONResponse]] - code - gateway/inbound_edge/routes.py
-- [[Maps onto an RFC 6749  7591 error code at the HTTP layer.]] - rationale - gateway/inbound_edge/oauth_service.py
-- [[MemoryTokenStorage]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[OAuthFailure]] - code - gateway/inbound_edge/oauth_service.py
-- [[Request_1]] - code - gateway/inbound_edge/routes.py
-- [[TestAuthorizeAndConsent]] - code - gateway/tests/test_edge_oauth.py
-- [[TestRefreshAndRevoke]] - code - gateway/tests/test_edge_oauth.py
-- [[TestRegistration]] - code - gateway/tests/test_edge_oauth.py
-- [[_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[_client_info()]] - code - gateway/tests/test_edge_oauth.py
-- [[_edge()]] - code - gateway/inbound_edge/routes.py
-- [[_linked()]] - code - gateway/tests/test_edge_oauth.py
-- [[_methods()]] - code - gateway/inbound_edge/routes.py
-- [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
-- [[_profile()]] - code - gateway/tests/test_edge_oauth.py
-- [[derive_seal_key()]] - code - gateway/inbound_edge/oauth_service.py
-- [[edge_rpc()]] - code - gateway/inbound_edge/routes.py
-- [[routes.py]] - code - gateway/inbound_edge/routes.py
-- [[stack()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[svc()_1]] - code - gateway/tests/test_edge_oauth.py
-- [[test_edge_e2e_sdk.py]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_edge_guard()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_edge_oauth.py]] - code - gateway/tests/test_edge_oauth.py
-- [[test_full_oauth_and_tool_calls_with_sdk_client()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_gateway_rpc_requires_service_token()]] - code - gateway/tests/test_edge_e2e_sdk.py
-- [[test_registration_refused_without_enrollment_window()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.__init__()_211]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.__init__()_212]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.close()_17]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.close()_19]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.drain()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.get_extra_info()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.get_stats()_17]] - code - gateway/proxy/http_proxy.py
+- [[.readline()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.start()_1]] - code - gateway/proxy/http_proxy.py
+- [[.stop()_12]] - code - gateway/proxy/http_proxy.py
+- [[.write()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…]] - rationale - gateway/proxy/http_proxy.py
+- [[Bytes relayed before a connection error are still sampled for scanning.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[CONNECT tunnel establishment must race IPv4IPv6 (RFC 8305) instead of trying…]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Coverage tests for HTTPConnectProxy — server lifecycle, timeout paths, tunnel…]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Egress filter without _approval_queue attr - bypass proceeds silently.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[First open_connection attempt fails; retry (with patched sleep) succeeds.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[HTTPConnectProxy]] - code - gateway/proxy/http_proxy.py
+- [[Host-only CONNECT target defaults to port 443; blocked host - 403.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Minimal StreamWriter stand-in that records written bytes.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Port-443 tunnel bytes are TLS ciphertext — clamscan can never match a signature…]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Port-80 downloads are plaintext — malware sampling must keep working.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Real-world regression (2026-07-29) uvloop (the active event loop under uvicorn…]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Return proxy traffic statistics.]] - rationale - gateway/proxy/http_proxy.py
+- [[Start the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
+- [[Stop the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
+- [[StreamReader_3]] - code
+- [[Transport without an underlying socket (None) is skipped cleanly.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Writer exposing a .transport whose socket records setsockopt calls.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[_CloseRaisesWriter]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_MockWriter]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_SocketTransportWriter]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_TimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[__init__()_21]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_allowlist_proxy()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_always_fail()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_boom()_27]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_capture_scans()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_eof_target_connection()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_fake_clamscan()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_fake_clamscan()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_fake_clamscan()_2]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_fake_clamscan()_3]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_fake_scan()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_fake_sleep()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_fake_sleep()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_make_stream()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_ok()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_open_conn()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_open_conn()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_raise()_2]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_stall()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[asyncio.open_connection replacement returning an immediately-EOF stream.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[clamscan binary missing (sidecar down) - no exception, temp file removed.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[clamscan runs must never share the default executor with LLM upstream calls…]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[get_extra_info raising must not break the established tunnel.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[log_external_decision raising must not break the CONNECT.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[log_external_decision()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_8]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_9]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_10]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_11]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[readline() always raises TimeoutError — simulates a stalled client.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[start() binds a real loopback server; a client gets a parsed response; stop()…]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[target_writer.close() raising after relay completes must not propagate.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[test_bypass_logging_failure_does_not_block_tunnel()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_bypass_with_egress_filter_lacking_approval_queue()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_clamav_scan_clean_records_nothing()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_clamav_scan_infected_records_stats()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_clamav_scan_unavailable_degrades_silently()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_clamav_scan_unlink_failure_swallowed()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_clamav_scans_use_dedicated_single_thread_executor()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_empty_request_line_returns_nothing()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_handle_client_swallows_generic_exception()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_handle_client_swallows_timeout_and_closes_writer()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_handle_client_tolerates_writer_close_failure()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_header_read_timeout_returns_408()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_http_proxy_coverage.py]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_keepalive_set_on_both_tunnel_ends()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_keepalive_skipped_when_socket_is_none()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_keepalive_socket_lookup_failure_is_swallowed()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_non_numeric_port_returns_400()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_recent_stats_trimmed_to_100_entries()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_and_scan_idle_timeout_no_data_no_scan()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_and_scan_limit_reached_scans_once()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_and_scan_plain_http_port_still_scans()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_and_scan_small_download_scanned_at_eof()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_and_scan_swallows_writer_close_failure()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_and_scan_tls_tunnel_skips_ciphertext_scan()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_copies_bytes_until_eof()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_idle_timeout_closes_writer()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_swallows_read_errors()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_relay_swallows_writer_close_failure()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_request_line_timeout_returns_408()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_start_serves_and_stop_closes_loopback()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_stop_without_start_is_noop()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_target_without_port_defaults_to_443()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_tunnel_all_attempts_fail_returns_502()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_tunnel_connect_falls_back_when_happy_eyeballs_unsupported()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_tunnel_connect_uses_happy_eyeballs()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_tunnel_retries_then_succeeds()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[test_tunnel_target_writer_close_failure_swallowed()]] - code - gateway/tests/test_http_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,21 +120,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 2048]]
-- 16 edges to [[_COMMUNITY_Community 84]]
-- 12 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 80]]
-- 9 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 254]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 75]]
+- 25 edges to [[_COMMUNITY_Community 69]]
+- 11 edges to [[_COMMUNITY_Community 94]]
+- 10 edges to [[_COMMUNITY_Community 939]]
+- 7 edges to [[_COMMUNITY_Community 1168]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 1872]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[test_edge_e2e_sdk.py]] - degree 32, connects to 11 communities
-- [[stack()]] - degree 29, connects to 11 communities
-- [[MemoryTokenStorage]] - degree 26, connects to 9 communities
-- [[Facade_1]] - degree 23, connects to 9 communities
-- [[test_edge_oauth.py]] - degree 15, connects to 4 communities
+- [[HTTPConnectProxy]] - degree 84, connects to 8 communities
+- [[test_http_proxy_coverage.py]] - degree 55, connects to 4 communities
+- [[test_tunnel_retries_then_succeeds()]] - degree 7, connects to 1 community
+- [[test_tunnel_target_writer_close_failure_swallowed()]] - degree 7, connects to 1 community
+- [[_allowlist_proxy()]] - degree 6, connects to 1 community

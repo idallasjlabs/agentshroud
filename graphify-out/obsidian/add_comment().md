@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Add a comment to an existing Jira issue.]] - `rationale_for` [EXTRACTED]
 - [[_auth_headers()]] - `calls` [EXTRACTED]
-- [[build_basic_auth_header()_1]] - `calls` [EXTRACTED]
-- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
-- [[build_comment_url()_1]] - `calls` [EXTRACTED]
+- [[build_basic_auth_header()]] - `calls` [EXTRACTED]
+- [[build_comment_payload()]] - `calls` [EXTRACTED]
+- [[build_comment_url()]] - `calls` [EXTRACTED]
 - [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy

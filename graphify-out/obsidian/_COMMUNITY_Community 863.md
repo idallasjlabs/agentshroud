@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 863
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_8]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Input Requirements_63]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Output Format_88]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Persona_50]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Quality Checklist_57]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[Role_228]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[SKILL_91]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[System Prompt_50]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[architecture.puml (PlantUML)_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[diagramsREADME_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
-- [[flow.mmd (Mermaid)_6]] - document - docker/config/hermes/skills/i-daedalus/SKILL.md
+- [[Configuration  Environment Variables_9]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Function Details_17]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Injection Pattern Weights]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Key Classes  Functions_19]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Purpose_20]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Related_19]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Responsibilities_19]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[WebContentScanner._scan_encoded_payloads(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[WebContentScanner._scan_hidden_content(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[WebContentScanner._scan_pii(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[WebContentScanner._scan_prompt_injection(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[WebContentScanner._scan_zero_width(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[WebContentScanner.scan(content, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[web_content_scanner.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[web_content_scanner.py]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
 
 ## Live Query (requires Dataview plugin)
 

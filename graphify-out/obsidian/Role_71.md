@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-data.agent.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
-location: "L13"
+community: "Oracle — Feedback Analyst"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_2]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

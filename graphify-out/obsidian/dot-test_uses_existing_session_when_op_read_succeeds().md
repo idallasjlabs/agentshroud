@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestGetGmailAppPasswordWithSession]] - `method` [EXTRACTED]
 - [[_get_gmail_app_password()]] - `calls` [EXTRACTED]
-- [[fake_run()_7]] - `contains` [EXTRACTED]
-- [[fake_run()_5]] - `indirect_call` [INFERRED]
+- [[fake_run()_6]] - `contains` [EXTRACTED]
+- [[fake_run()_4]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_get_gmail_app_password

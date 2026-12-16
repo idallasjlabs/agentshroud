@@ -12,6 +12,6 @@ tags:
 # Step 1: Create the Outbound Information Filter module
 
 ## Connections
-- [[Remediation_1]] - `contains` [EXTRACTED]
+- [[Remediation_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module

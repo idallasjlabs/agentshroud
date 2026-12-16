@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "Severity"
+community: "test_soc_realtime_coverage.py"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/test_soc_realtime_coveragepy
 ---
 
 # collect_recent_events()
 
 ## Connections
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_63]] - `references` [EXTRACTED]
 - [[Collect recent SecurityEvents from AuditStore (async-safe read).]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `uses` [INFERRED]
-- [[Severity]] - `uses` [INFERRED]
+- [[Severity_1]] - `uses` [INFERRED]
 - [[_map_severity()]] - `calls` [EXTRACTED]
 - [[event_adapter.py]] - `contains` [EXTRACTED]
 - [[from_audit_chain_entry()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[get_security_events()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

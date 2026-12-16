@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sec-offense.md"
+source_file: ".cursor/agents/sec-offense.md"
 type: "document"
-community: "Community 1083"
-location: "L22"
+community: "Community 689"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1083
+  - community/Community_689
 ---
 
 # Attack Phases
@@ -20,4 +20,4 @@ tags:
 - [[Phase 5 Exploitation Chains_4]] - `contains` [EXTRACTED]
 - [[Phase 6 Detection Validation_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1083
+#graphify/document #graphify/EXTRACTED #community/Community_689

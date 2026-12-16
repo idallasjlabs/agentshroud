@@ -1,33 +1,38 @@
 ---
 type: community
-members: 20
+members: 25
 ---
 
 # Community 466
 
-**Members:** 20 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[04-security]] - document - docs/diagrams/04-security.md
-- [[07-team-planning]] - document - docs/diagrams/07-team-planning.md
-- [[11. Trust Boundary Diagram]] - document - docs/diagrams/04-security.md
-- [[12. Credential Flow Diagram]] - document - docs/diagrams/04-security.md
-- [[13. Network Security Diagram — Egress Controls]] - document - docs/diagrams/04-security.md
-- [[21. Agile Team Diagram — Structure & Roles]] - document - docs/diagrams/07-team-planning.md
-- [[22. Dependency Graph — Component Dependencies]] - document - docs/diagrams/07-team-planning.md
-- [[23. Roadmap  Timeline — Development Phases]] - document - docs/diagrams/07-team-planning.md
-- [[AgentShroud — Diagram Library]] - document - docs/diagrams/README.md
-- [[AgentShroud — Security & Access Diagrams]] - document - docs/diagrams/04-security.md
-- [[AgentShroud — Team, Planning & Dependency Diagrams]] - document - docs/diagrams/07-team-planning.md
-- [[Agile Team Diagram — Structure & Roles]] - concept - docs/diagrams/07-team-planning.md
-- [[Credential Flow Diagram (op-proxy)]] - concept - docs/diagrams/04-security.md
-- [[Dependency Graph — Component Deployment Order]] - concept - docs/diagrams/07-team-planning.md
-- [[Diagrams Not Yet Implemented]] - document - docs/diagrams/README.md
-- [[Index]] - document - docs/diagrams/README.md
-- [[Network Security Diagram — Egress Controls]] - concept - docs/diagrams/04-security.md
-- [[Priority Reading Order]] - document - docs/diagrams/README.md
-- [[README_120]] - document - docs/diagrams/README.md
-- [[Roadmap  Timeline — Development Phases]] - concept - docs/diagrams/07-team-planning.md
+- [[.ompagentseightd-root-cause-analysis]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Agent Interaction Protocol_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Architecture Context_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Critical Rules_17]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D0 — Planning & Scoping_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D1 — Team & Expertise Identification_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D2 — Problem Description (Data Collection & Characterization)_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D3 — Interim Containment Assessment_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D5 — Permanent Corrective Action Definition_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D6 — Implementation Verification_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D7 — Systemic Prevention_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[D8 — Documentation & Recognition_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[How to Collaborate with the AWS Agent_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[How to Interact with the Human Investigator_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Input Requirements_60]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Learning System and XML Configuration Parsing_4]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Overview_24]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Step 1 Collect the Error Event Data_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Step 2 Collect ALL Data in the Time Window_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Step 3 Collect Alarms and Events_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Step 4 Build the IS  IS NOT Matrix_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Step 5 Establish Baseline_6]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[The 8D Investigation Process_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +40,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_466
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 493]]
-- 1 edge to [[_COMMUNITY_Community 393]]
-- 1 edge to [[_COMMUNITY_Community 903]]
-- 1 edge to [[_COMMUNITY_Community 589]]
-- 1 edge to [[_COMMUNITY_Community 421]]
-- 1 edge to [[_COMMUNITY_Community 904]]
-- 1 edge to [[_COMMUNITY_Community 1989]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-
-## Top bridge nodes
-- [[README_120]] - degree 8, connects to 5 communities
-- [[04-security]] - degree 5, connects to 1 community
-- [[Credential Flow Diagram (op-proxy)]] - degree 2, connects to 1 community
-- [[Network Security Diagram — Egress Controls]] - degree 2, connects to 1 community
-- [[Dependency Graph — Component Deployment Order]] - degree 2, connects to 1 community

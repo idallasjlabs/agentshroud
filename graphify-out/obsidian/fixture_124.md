@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()_1]] - `references` [EXTRACTED]
-- [[manager()_3]] - `references` [EXTRACTED]
+- [[queue()]] - `references` [EXTRACTED]
+- [[store()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

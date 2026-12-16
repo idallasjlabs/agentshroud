@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1186
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_6]] - document - .opencode/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition_5]] - document - .opencode/agents/atlas.md
-- [[Coverage Types_5]] - document - .opencode/agents/atlas.md
-- [[Episode Closing_5]] - document - .opencode/agents/atlas.md
-- [[Exam Weight Integration_5]] - document - .opencode/agents/atlas.md
-- [[Gleim Unit Mapping_5]] - document - .opencode/agents/atlas.md
-- [[Input Requirements_52]] - document - .opencode/agents/atlas.md
-- [[Mandatory Acronym Expansion_5]] - document - .opencode/agents/atlas.md
-- [[OKE Channel — CPA Exam Context_5]] - document - .opencode/agents/atlas.md
-- [[Output Format_72]] - document - .opencode/agents/atlas.md
-- [[Persona_41]] - document - .opencode/agents/atlas.md
-- [[Quality Checklist_47]] - document - .opencode/agents/atlas.md
-- [[Role_186]] - document - .opencode/agents/atlas.md
-- [[System Prompt_41]] - document - .opencode/agents/atlas.md
-- [[User Prompt Template_21]] - document - .opencode/agents/atlas.md
-- [[User Prompt Template — OKE Channel_5]] - document - .opencode/agents/atlas.md
-- [[atlas_3]] - document - .opencode/agents/atlas.md
+- [[Export dated competitive-report .md files (the source content actually emailed…]] - rationale - scripts/export-email-reports.py
+- [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…]] - rationale - scripts/export-email-reports.py
+- [[Path_13]] - code
+- [[Why report .md source files stand in for a missing sent-mail ledger]] - rationale - scripts/export-email-reports.py
+- [[_list_report_files()]] - code - scripts/export-email-reports.py
+- [[_parse_since()]] - code - scripts/export-email-reports.py
+- [[_report_date()]] - code - scripts/export-email-reports.py
+- [[datetime_1]] - code
+- [[export-email-reports.py]] - code - scripts/export-email-reports.py
+- [[export_bot()]] - code - scripts/export-email-reports.py
+- [[main()_5]] - code - scripts/export-email-reports.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +26,9 @@ members: 17
 TABLE source_file, type FROM #community/Community_1186
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 502]]
+
+## Top bridge nodes
+- [[_parse_since()]] - degree 6, connects to 1 community

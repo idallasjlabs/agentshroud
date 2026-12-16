@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2125
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_9]] - document - .cursor/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_9]] - document - .cursor/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_1]] - document - .cursor/agents/i-data-ai-ot.md
-- [[i-data-ai-ot_1]] - document - .cursor/agents/i-data-ai-ot.md
+- [[Skill chaos-engineering_1]] - document - docker/config/hermes/skills/i-chaos-engineering/SKILL.md
+- [[hermesskillsi-chaos-engineeringSKILL]] - document - docker/config/hermes/skills/i-chaos-engineering/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

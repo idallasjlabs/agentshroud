@@ -15,6 +15,6 @@ tags:
 - [[dot-verify_network_isolation()]] - `calls` [EXTRACTED]
 - [[dot-verify_shared_nothing()]] - `calls` [EXTRACTED]
 - [[dot-verify_volume_isolation()]] - `calls` [EXTRACTED]
-- [[agent_isolation.py_2]] - `contains` [EXTRACTED]
+- [[agent_isolation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/verify_shared_nothing

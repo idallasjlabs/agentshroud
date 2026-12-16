@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1155
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Agent Trust Levels (UNTRUSTED, BASIC, STANDARD, TRUSTED, ADMIN)]] - concept - docs/flows/state-diagrams.md
-- [[AgentShroud State Diagrams (doc)]] - document - docs/flows/state-diagrams.md
-- [[Approval Queue States (PENDING, APPROVED, DENIED, TIMED_OUT, EXECUTED, ARCHIVED)]] - concept - docs/flows/state-diagrams.md
-- [[Diagram 16 State — Approval Queue]] - image - docs/diagrams/images/diagram-16-state-approval-queue.svg
-- [[Gateway Operational Modes (MONITOR, ENFORCE, LOCKDOWN, EMERGENCY, RECOVERY)]] - concept - docs/flows/state-diagrams.md
-- [[Kill Switch States (ACTIVE, SOFT_KILL, HARD_KILL, PANIC, RECOVERY)]] - concept - docs/flows/state-diagrams.md
+- [[Configuration  Environment Variables_25]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Function Details_38]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Key Classes  Functions_41]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Purpose_63]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Related_42]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Responsibilities_42]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Security Limitation Warning]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[SidecarScanner.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[SidecarScanner.scan(request)]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[sidecar.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[sidecar.py]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 
 ## Live Query (requires Dataview plugin)
 

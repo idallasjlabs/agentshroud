@@ -1,170 +1,75 @@
 ---
 type: community
-members: 157
+members: 62
 ---
 
 # Community 78
 
-**Members:** 157 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[.content_not_empty()]] - code - gateway/ingest_api/models.py
-- [[.test_chat_console_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
-- [[.test_compose_sets_nemotron_local_model_overrides()]] - code - gateway/tests/test_config_validation.py
-- [[.test_empty_content_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_gateway_yaml_ssh_hosts_cover_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_dashboard_insecure_optin_is_loopback_bounded()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_dockerfile_installs_xxd()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_openai_api_key_wired_via_secret()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_soul_documents_ssh_hosts()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_soul_has_no_refuse_directive()]] - code - gateway/tests/test_config_validation.py
-- [[.test_hermes_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
-- [[.test_init_config_skips_anthropic_auth_seed_for_local_model()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_router_url_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_source_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_invalid_target_url_rejected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_lifespan_op_prewarm_guarded_against_pytest()]] - code - gateway/tests/test_config_validation.py
-- [[.test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - code - gateway/tests/test_config_validation.py
-- [[.test_main_compose_sets_openclaw_bind_lan_default()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_defaults_to_qwen_local_model()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_emits_per_chat_group_agents()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_recovers_corrupt_json()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_removes_legacy_gateway_model_key()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_seeds_group_allowlist()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_sets_control_ui_allowed_origins()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_patch_script_uses_multi_group_allowlist_var()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_soul_has_no_refuse_directive()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_ssh_config_allows_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
-- [[.test_openclaw_version_pin_is_consistent_across_bot_images()]] - code - gateway/tests/test_config_validation.py
-- [[.test_patch_slack_sdk_pong_patch_is_idempotent()]] - code - gateway/tests/test_config_validation.py
-- [[.test_proxy_allowed_network_default_includes_current_subnets()]] - code - gateway/tests/test_config_validation.py
-- [[.test_router_url_must_be_localhost_or_openclaw()]] - code - gateway/tests/test_config_validation.py
-- [[.test_start_control_center_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_notifications_use_minimal_message_format()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_notifications_wait_for_runtime_readiness()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_online_notice_sent_only_after_readiness_gate()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_script_skips_anthropic_when_local_model_selected()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
-- [[.test_startup_wrapper_defaults_openclaw_bind_to_loopback()]] - code - gateway/tests/test_config_validation.py
-- [[.test_switch_model_script_exists_with_supported_targets()]] - code - gateway/tests/test_config_validation.py
-- [[.test_switch_model_script_uses_current_target_syntax()]] - code - gateway/tests/test_config_validation.py
-- [[.test_valid_forward_request()]] - code - gateway/tests/test_config_validation.py
-- [[.test_valid_router_url_accepted()]] - code - gateway/tests/test_config_validation.py
-- [[.validate_source()]] - code - gateway/ingest_api/models.py
-- [[An empty share-sheet payload is rejected before it reaches the pipeline.]] - rationale - gateway/tests/test_security.py
-- [[Bot startup should not load Anthropic secrets when Ollama local model is configu]] - rationale - gateway/tests/test_config_validation.py
-- [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
-- [[Build a fake httpx.Response whose .json() returns body.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Chat console launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
-- [[Control center launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
-- [[Empty choices list raises ForwardError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Every content_type an iOS Shortcut can emit is accepted with source=shortcut.]] - rationale - gateway/tests/test_security.py
-- [[ForwardError]] - code - gateway/ingest_api/router.py
-- [[ForwardRequest]] - code - gateway/ingest_api/models.py
-- [[GatewayConfig validation behavior.]] - rationale - gateway/tests/test_config_validation.py
-- [[HERMES_DASHBOARD_INSECURE may only be enabled with a loopback-only host publish.]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes Dockerfile must install xxd — terminal_tool hex dumps fail without it.]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes SOUL.md must document all three lab hosts and the gateway sshexec recip]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes SOUL.md must instruct the agent never to issue a blanket 'cannot connect']] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes must receive OPENAI_API_KEY from the shared openai_api_key Docker secret.]] - rationale - gateway/tests/test_config_validation.py
-- [[Hermes startup notifications must use X-AgentShroud-System 1 (bypasses content]] - rationale - gateway/tests/test_config_validation.py
-- [[Init config should seed auth profiles for cloud providers and Ollama in local mo]] - rationale - gateway/tests/test_config_validation.py
-- [[Lifespan filter should suppress repeated malformed HTTP warning noise.]] - rationale - gateway/tests/test_config_validation.py
-- [[Main compose stack should expose a single model-mode switch with localcloud ref]] - rationale - gateway/tests/test_config_validation.py
-- [[Malformed OpenAI response (missing choices) raises ForwardError, not KeyError.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[Model switch helper should support local and major cloud providers.]] - rationale - gateway/tests/test_config_validation.py
-- [[Online notice must appear after readiness probes to avoid premature status signa]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw SOUL.md must carry the same 'never blanket-refuse cannot connect' direc]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw patch script should default to local Ollama but keep API adapter config]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw's SSH client config must have Host blocks for all three lab hosts.]] - rationale - gateway/tests/test_config_validation.py
-- [[OpenClaw's bot Dockerfile must pin via the shared ARG OPENCLAW_VERSION         (]] - rationale - gateway/tests/test_config_validation.py
-- [[Operator guidance should use valid switch_model target syntax (no legacy cloud p]] - rationale - gateway/tests/test_config_validation.py
-- [[Primary compose stack should bind OpenClaw gateway to lan by default for host Co]] - rationale - gateway/tests/test_config_validation.py
-- [[Proxy CIDR fallback should include current 10.254 ranges plus legacy compatibili]] - rationale - gateway/tests/test_config_validation.py
-- [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
-- [[Raised when no valid routing target found]] - rationale - gateway/ingest_api/router.py
-- [[Request to forward content through the gateway      Received from iOS Shortcuts,]] - rationale - gateway/ingest_api/models.py
-- [[RouterError]] - code - gateway/ingest_api/router.py
-- [[Startup notification Telegram calls should be marked as system-originated.]] - rationale - gateway/tests/test_config_validation.py
-- [[Startup script should verify Telegrammodel readiness before sending online noti]] - rationale - gateway/tests/test_config_validation.py
-- [[Startup wrapper should default OpenClaw bind to loopback unless explicitly overr]] - rationale - gateway/tests/test_config_validation.py
-- [[Startupshutdown notifications should use minimal, non-identifying text.]] - rationale - gateway/tests/test_config_validation.py
-- [[Test ForwardRequest rejects empty content]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest rejects invalid source]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
-- [[Test PII detection with special characters nearby]] - rationale - gateway/tests/test_security.py
-- [[Test all valid sources are accepted]] - rationale - gateway/tests/test_security.py
-- [[Test content with Unicode characters]] - rationale - gateway/tests/test_security.py
-- [[Test content with multiple instances of same PII type]] - rationale - gateway/tests/test_security.py
-- [[Test handling of extremely long content (10MB)]] - rationale - gateway/tests/test_security.py
-- [[Test handling of malformed metadata]] - rationale - gateway/tests/test_security.py
-- [[Test handling of null bytes (potential injection attack)]] - rationale - gateway/tests/test_security.py
-- [[Test handling of very large content (1MB+)]] - rationale - gateway/tests/test_security.py
-- [[Test overlapping or nested PII patterns]] - rationale - gateway/tests/test_security.py
-- [[Test rate limiting behavior]] - rationale - gateway/tests/test_security.py
-- [[Test routing to default target]] - rationale - gateway/tests/test_router.py
-- [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
-- [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
-- [[Test that SQL injection is prevented]] - rationale - gateway/tests/test_security.py
-- [[Test that XSS payloads are safely stored]] - rationale - gateway/tests/test_security.py
-- [[Test that common false positives are handled]] - rationale - gateway/tests/test_security.py
-- [[Test that empty content is rejected]] - rationale - gateway/tests/test_security.py
-- [[Test that invalid source is rejected]] - rationale - gateway/tests/test_security.py
-- [[TestConfigValidation]] - code - gateway/tests/test_config_validation.py
-- [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
-- [[The OpenAI payload must include a non-empty model field.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
-- [[_mock_response()]] - code - gateway/tests/test_router_openai_translation.py
-- [[agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-bot]] - rationale - gateway/tests/test_config_validation.py
-- [[apply-patches.js must create per-chat group-{chatId} agents for the approval rou]] - rationale - gateway/tests/test_config_validation.py
-- [[apply-patches.js must reference AGENTSHROUD_GROUP_CHAT_IDS (multi-group).]] - rationale - gateway/tests/test_config_validation.py
-- [[content_type is a closed Literal set; a shortcut cannot invent new types.]] - rationale - gateway/tests/test_security.py
-- [[forward_to_agent extracts choices0.message.content and returns a string.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent passes response.json() through unchanged for chat targets.]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends the generic {content, ledger_id, ...} body for chat targ]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[forward_to_agent sends {model, messages} when chat_path ends v1chatcompleti]] - rationale - gateway/tests/test_router_openai_translation.py
-- [[gatewayingest_apiauth.py (RateLimiter, verify_token)]] - code - gateway/ingest_api/auth.py
-- [[openclaw init patch script must quarantine malformed JSON instead of exiting.]] - rationale - gateway/tests/test_config_validation.py
-- [[openclaw init patch script must remove unsupported gateway.model key.]] - rationale - gateway/tests/test_config_validation.py
-- [[openclaw init patch script must seed Telegram group allowlist when policy is all]] - rationale - gateway/tests/test_config_validation.py
-- [[openclaw init patch script must seed control UI origins for non-loopback bind.]] - rationale - gateway/tests/test_config_validation.py
-- [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied.]] - rationale - gateway/tests/test_config_validation.py
-- [[router.py]] - code - gateway/ingest_api/router.py
-- [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
-- [[test_extremely_long_content()]] - code - gateway/tests/test_security.py
-- [[test_false_positive_patterns()]] - code - gateway/tests/test_security.py
-- [[test_forward_request_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_empty_content()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_invalid_source()]] - code - gateway/tests/test_main_simple.py
-- [[test_generic_target_returns_json_as_is()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_generic_target_sends_content_body()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
-- [[test_invalid_source_rejection()]] - code - gateway/tests/test_security.py
-- [[test_malformed_json_metadata()]] - code - gateway/tests/test_security.py
-- [[test_multiple_same_type_pii()]] - code - gateway/tests/test_security.py
-- [[test_nested_pii_patterns()]] - code - gateway/tests/test_security.py
-- [[test_null_bytes_in_content()]] - code - gateway/tests/test_security.py
-- [[test_openai_empty_choices_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_malformed_response_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_payload_includes_model()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_target_returns_content_string()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_openai_target_sends_messages_body()]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_rate_limiter()]] - code - gateway/tests/test_security.py
-- [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
-- [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
-- [[test_router_openai_translation.py]] - code - gateway/tests/test_router_openai_translation.py
-- [[test_security.py]] - code - gateway/tests/test_security.py
-- [[test_shortcut_content_types_accepted()]] - code - gateway/tests/test_security.py
-- [[test_shortcut_empty_content_rejected()]] - code - gateway/tests/test_security.py
-- [[test_shortcut_rejects_unknown_content_type()]] - code - gateway/tests/test_security.py
-- [[test_shortcut_source_accepted()]] - code - gateway/tests/test_security.py
-- [[test_special_characters_in_pii()]] - code - gateway/tests/test_security.py
-- [[test_sql_injection_attempt()]] - code - gateway/tests/test_security.py
-- [[test_unicode_content()]] - code - gateway/tests/test_security.py
-- [[test_valid_sources()]] - code - gateway/tests/test_security.py
-- [[test_very_large_content()]] - code - gateway/tests/test_security.py
-- [[test_xss_attempt()]] - code - gateway/tests/test_security.py
+- [[.__init__()_199]] - code - gateway/security/log_sanitizer.py
+- [[._compile_patterns()_1]] - code - gateway/security/log_sanitizer.py
+- [[._filter_msg()]] - code - gateway/tests/test_log_sanitizer.py
+- [[._sanitize_text()]] - code - gateway/security/log_sanitizer.py
+- [[.filter()_1]] - code - gateway/security/log_sanitizer.py
+- [[.get_log_sanitizer()]] - code - gateway/ingest_api/middleware.py
+- [[.setup_method()_36]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_aws_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_clean_message_unchanged()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_credit_card_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_filter_always_returns_true()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_install_log_sanitizer_no_error()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_openai_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_password_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_secret_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_ssn_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_telegram_bot_token_in_url_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_telegram_bot_token_shorter_id_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_token_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_user_path_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[Compile regex patterns for sensitive data detection.]] - rationale - gateway/security/log_sanitizer.py
+- [[Comprehensive security integration test — tests every module with real payloads.]] - rationale - gateway/ingest_api/main.py
+- [[Custom logging filter that sanitizes sensitive data from log records.]] - rationale - gateway/security/log_sanitizer.py
+- [[Filter log record, sanitizing sensitive content.]] - rationale - gateway/security/log_sanitizer.py
+- [[Get the log sanitizer for integration with logging system.]] - rationale - gateway/ingest_api/middleware.py
+- [[Install the log sanitizer on all existing loggers.]] - rationale - gateway/security/log_sanitizer.py
+- [[Log Sanitizer - Security Hardening Module Scrubs PII, credentials, and…]] - rationale - gateway/security/log_sanitizer.py
+- [[LogRecord_1]] - code
+- [[LogSanitizer]] - code - gateway/security/log_sanitizer.py
+- [[Pattern_1]] - code
+- [[Sanitize sensitive data in text.]] - rationale - gateway/security/log_sanitizer.py
+- [[Test Log Sanitizer - verify PII and credential scrubbing from log output.]] - rationale - gateway/tests/test_log_sanitizer.py
+- [[Test Log Sanitizer PII Scrubbing]] - code - gateway/tests/test_log_sanitizer.py
+- [[TestLogSanitizer]] - code - gateway/tests/test_log_sanitizer.py
+- [[_check_mod()]] - code - gateway/ingest_api/main.py
+- [[_pii()]] - code - gateway/ingest_api/main.py
+- [[atest()]] - code - gateway/ingest_api/main.py
+- [[deep_security_test()]] - code - gateway/ingest_api/main.py
+- [[install_log_sanitizer()]] - code - gateway/security/log_sanitizer.py
+- [[log_sanitizer.py_2]] - code - gateway/security/log_sanitizer.py
+- [[sanitized_getLogger()]] - code - gateway/security/log_sanitizer.py
+- [[t_alert()]] - code - gateway/ingest_api/main.py
+- [[t_audit()]] - code - gateway/ingest_api/main.py
+- [[t_auth()]] - code - gateway/ingest_api/main.py
+- [[t_canary()]] - code - gateway/ingest_api/main.py
+- [[t_clamav()]] - code - gateway/ingest_api/main.py
+- [[t_context()]] - code - gateway/ingest_api/main.py
+- [[t_dns()]] - code - gateway/ingest_api/main.py
+- [[t_drift()]] - code - gateway/ingest_api/main.py
+- [[t_egress()]] - code - gateway/ingest_api/main.py
+- [[t_encrypt()]] - code - gateway/ingest_api/main.py
+- [[t_git()]] - code - gateway/ingest_api/main.py
+- [[t_hardening()]] - code - gateway/ingest_api/main.py
+- [[t_keyvault()]] - code - gateway/ingest_api/main.py
+- [[t_log()]] - code - gateway/ingest_api/main.py
+- [[t_op()]] - code - gateway/ingest_api/main.py
+- [[t_prompt()]] - code - gateway/ingest_api/main.py
+- [[t_token()]] - code - gateway/ingest_api/main.py
+- [[t_trivy()]] - code - gateway/ingest_api/main.py
+- [[t_trust()]] - code - gateway/ingest_api/main.py
+- [[test()]] - code - gateway/ingest_api/main.py
+- [[test_log_sanitizer.py]] - code - gateway/tests/test_log_sanitizer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -174,24 +79,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 325]]
-- 16 edges to [[_COMMUNITY_Community 7]]
-- 8 edges to [[_COMMUNITY_Community 47]]
-- 7 edges to [[_COMMUNITY_Community 861]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 2154]]
-- 4 edges to [[_COMMUNITY_Community 143]]
-- 3 edges to [[_COMMUNITY_Community 707]]
-- 3 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 2048]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 890]]
-- 1 edge to [[_COMMUNITY_Community 396]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 485]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 276]]
 
 ## Top bridge nodes
-- [[ForwardRequest]] - degree 57, connects to 9 communities
-- [[ForwardError]] - degree 16, connects to 6 communities
-- [[router.py]] - degree 14, connects to 6 communities
-- [[test_router_openai_translation.py]] - degree 16, connects to 4 communities
-- [[RouterError]] - degree 7, connects to 4 communities
+- [[deep_security_test()]] - degree 47, connects to 12 communities
+- [[LogSanitizer]] - degree 24, connects to 8 communities
+- [[log_sanitizer.py_2]] - degree 5, connects to 1 community
+- [[.get_log_sanitizer()]] - degree 3, connects to 1 community
+- [[t_context()]] - degree 2, connects to 1 community

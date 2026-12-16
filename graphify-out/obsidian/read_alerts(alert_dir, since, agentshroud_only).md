@@ -12,6 +12,6 @@ tags:
 # read_alerts(alert_dir, since, agentshroud_only)
 
 ## Connections
-- [[Function Details_22]] - `contains` [EXTRACTED]
+- [[Function Details_41]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/falco_monitorpy

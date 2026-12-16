@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_version_routes.py"
+source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "fixture"
-location: "L28"
+community: "_is_op_reference_allowed"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/_is_op_reference_allowed
 ---
 
 # client()
 
 ## Connections
-- [[fixture_55]] - `references` [EXTRACTED]
-- [[test_version_routes.py]] - `contains` [EXTRACTED]
+- [[auth_dep()_2]] - `indirect_call` [INFERRED]
+- [[fixture_89]] - `references` [EXTRACTED]
+- [[test_op_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

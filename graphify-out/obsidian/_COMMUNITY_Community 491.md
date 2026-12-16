@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[AgentShroud Data Dictionary]] - document - docs/data/data-dictionary.md
-- [[Approval Decision Criteria]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Approval Request Format]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[Approval Workflows]] - document - skills/custom/securebrowser/references/security-policies.md
-- [[ApprovalRequest_5]] - document - docs/data/data-dictionary.md
-- [[AuditEntry]] - document - docs/data/data-dictionary.md
-- [[Configuration Entities]] - document - docs/data/data-dictionary.md
-- [[Configuration Setup]] - document - skills/openclaw/himalaya/SKILL.md
-- [[ConfigurationSetting]] - document - docs/data/data-dictionary.md
-- [[Core Audit Entities]] - document - docs/data/data-dictionary.md
-- [[DNSQuery_1]] - document - docs/data/data-dictionary.md
-- [[Data Classification]] - document - docs/data/data-dictionary.md
-- [[Data Retention Policies]] - document - docs/data/data-dictionary.md
-- [[InspectionResult_1]] - document - docs/data/data-dictionary.md
-- [[MCPAuditEntry_1]] - document - docs/data/data-dictionary.md
-- [[Network Security Entities]] - document - docs/data/data-dictionary.md
-- [[RateLimitBucket]] - document - docs/data/data-dictionary.md
-- [[Relationship Diagram]] - document - docs/data/data-dictionary.md
-- [[Runtime State Entities]] - document - docs/data/data-dictionary.md
-- [[Security Management Entities]] - document - docs/data/data-dictionary.md
-- [[SessionState]] - document - docs/data/data-dictionary.md
-- [[TrustLevel_3]] - document - docs/data/data-dictionary.md
-- [[URLAnalysisResult_1]] - document - docs/data/data-dictionary.md
-- [[data-dictionary]] - document - docs/data/data-dictionary.md
+- [[CompletedProcess_7]] - code
+- [[Deployment mode (AGENTSHROUD_DEPLOYMENT) local agents, hosted (cloud) agents,…]] - rationale - gateway/tests/test_deployment_mode.py
+- [[Run scriptsasb's real _deployment_setup and report the variables it leaves.]] - rationale - gateway/tests/test_deployment_mode.py
+- [[The dedicated Funnel node is public exposure, so it never starts by mode alone…]] - rationale - gateway/tests/test_deployment_mode.py
+- [[_asb_setup()]] - code - gateway/tests/test_deployment_mode.py
+- [[_bash()]] - code - gateway/tests/test_deployment_mode.py
+- [[parametrize_34]] - code
+- [[test_asb_and_post_deploy_check_use_the_library()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_asb_build_and_up_carry_the_deployment_flags()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_asb_cloud_mode_drops_local_agents_even_for_full()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_asb_hybrid_mode_adds_edge_to_full_stack()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_asb_hybrid_mode_with_funnel_switch_adds_the_funnel_node()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_asb_local_mode_keeps_full_stack_and_leaves_edge_alone()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_compose_flags_per_mode()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_default_is_local_so_existing_hosts_are_unchanged()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_deployment_mode.py]] - code - gateway/tests/test_deployment_mode.py
+- [[test_edge_funnel_profile_is_opt_in_and_needs_an_edge_mode()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_edge_funnel_switch_read_from_env_file_without_sourcing()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_environment_overrides_env_file()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_environment_value_wins()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_gateway_is_told_the_mode_for_the_command_center()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_reads_env_file_without_sourcing_it()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_unknown_mode_fails_closed()]] - code - gateway/tests/test_deployment_mode.py
+- [[test_what_each_mode_runs()]] - code - gateway/tests/test_deployment_mode.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,13 +39,3 @@ members: 24
 TABLE source_file, type FROM #community/Community_491
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 862]]
-- 1 edge to [[_COMMUNITY_Community 453]]
-- 1 edge to [[_COMMUNITY_Community 874]]
-
-## Top bridge nodes
-- [[Network Security Entities]] - degree 5, connects to 1 community
-- [[Approval Workflows]] - degree 4, connects to 1 community
-- [[Configuration Setup]] - degree 2, connects to 1 community

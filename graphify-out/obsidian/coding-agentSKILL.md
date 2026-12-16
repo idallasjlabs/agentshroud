@@ -12,8 +12,8 @@ tags:
 # coding-agent/SKILL.md
 
 ## Connections
-- [[Claude Code]] - `implements` [EXTRACTED]
-- [[Codex CLI]] - `implements` [EXTRACTED]
+- [[Claude Code_3]] - `implements` [EXTRACTED]
+- [[Codex CLI_2]] - `implements` [EXTRACTED]
 - [[Coding Agent (bash-first)]] - `contains` [EXTRACTED]
 - [[OpenCode]] - `implements` [EXTRACTED]
 - [[PTY Mode Required for Interactive Coding Agents]] - `rationale_for` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "EdgeStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/EdgeStore
 ---
 
 # test_e2e.py
@@ -16,8 +16,8 @@ tags:
 - [[EventBus]] - `imports` [EXTRACTED]
 - [[Role]] - `imports` [EXTRACTED]
 - [[TrustLevel_1]] - `imports` [EXTRACTED]
-- [[client()_3]] - `contains` [EXTRACTED]
-- [[event_bus.py_2]] - `imports_from` [EXTRACTED]
+- [[client()_8]] - `contains` [EXTRACTED]
+- [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[httpx_1]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[test_dashboard_requires_auth()_1]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[test_ssh_submit_queues_approval()]] - `contains` [EXTRACTED]
 - [[test_status_endpoint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

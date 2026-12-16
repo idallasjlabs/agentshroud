@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "lifespan.py"
 location: "L67"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PIISanitizer
+  - community/lifespanpy
 ---
 
 # pipeline()
@@ -17,7 +17,7 @@ tags:
 - [[EncodingDetector]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
-- [[fixture_23]] - `references` [EXTRACTED]
+- [[fixture_1]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PIISanitizer
+#graphify/code #graphify/INFERRED #community/lifespanpy

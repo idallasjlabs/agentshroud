@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
 type: "document"
-community: "canary.py"
-location: "L66"
+community: "clamav_scanner.py"
+location: "L94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/canarypy
+  - community/clamav_scannerpy
 ---
 
 # Environment Variables
 
 ## Connections
-- [[canary.py_1]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/canarypy
+#graphify/document #graphify/EXTRACTED #community/clamav_scannerpy

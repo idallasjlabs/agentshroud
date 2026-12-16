@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2143
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[6. Working Style Contract]] - document - .github/copilot-instructions.md
-- [[Avoid]] - document - .github/copilot-instructions.md
-- [[Expectations]] - document - .github/copilot-instructions.md
-- [[Optimize For]] - document - .github/copilot-instructions.md
+- [[Skill agile_4]] - document - docker/config/openclaw/skills/i-agile/SKILL.md
+- [[openclawskillsi-agileSKILL]] - document - docker/config/openclaw/skills/i-agile/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2143
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
-
-## Top bridge nodes
-- [[6. Working Style Contract]] - degree 4, connects to 1 community

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_auth.py"
+source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "issue_session_token"
-location: "L56"
+community: "patch"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/issue_session_token
+  - community/patch
 ---
 
 # .setup_method()
 
 ## Connections
-- [[TestSessionTokens]] - `method` [EXTRACTED]
+- [[AppleContainerEngine]] - `calls` [EXTRACTED]
+- [[TestAppleContainerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/issue_session_token
+#graphify/code #graphify/EXTRACTED #community/patch

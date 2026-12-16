@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "test_dashboard_fallback_when_template_missing"
-location: "L2385"
+community: "GatewayEmailService"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_fallback_when_template_missing
+  - community/GatewayEmailService
 ---
 
 # __init__()
 
 ## Connections
-- [[test_dashboard_fallback_when_template_missing()]] - `contains` [EXTRACTED]
+- [[dot-test_default_transport_is_smtp_ssl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_fallback_when_template_missing
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService

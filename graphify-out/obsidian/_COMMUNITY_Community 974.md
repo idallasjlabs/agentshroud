@@ -1,33 +1,26 @@
 ---
 type: community
-members: 20
+members: 13
 ---
 
 # Community 974
 
-**Members:** 20 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[A. AWS Glue Jobs]] - document - .agents/agents/i-qa.md
-- [[B. AWS Step Functions]] - document - .agents/agents/i-qa.md
-- [[C. AWS Athena]] - document - .agents/agents/i-qa.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)]] - document - .agents/agents/i-qa.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)]] - document - .agents/agents/i-qa.md
-- [[F. IAM Policies]] - document - .agents/agents/i-qa.md
-- [[G. Tailscale  Network]] - document - .agents/agents/i-qa.md
-- [[General Rules]] - document - .agents/agents/i-qa.md
-- [[H. Service Control for Production Testing]] - document - .agents/agents/i-qa.md
-- [[H.1 Pause Glue Jobs Before Testing]] - document - .agents/agents/i-qa.md
-- [[H.2 Pause Step Functions Before Testing]] - document - .agents/agents/i-qa.md
-- [[H.3 Database Tables for Test Data]] - document - .agents/agents/i-qa.md
-- [[H.4 Cleanup Verification Checklist]] - document - .agents/agents/i-qa.md
-- [[Objective_1]] - document - .agents/agents/i-qa.md
-- [[Output Format_6]] - document - .agents/agents/i-qa.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT]] - document - .agents/agents/i-qa.md
-- [[Role_27]] - document - .agents/agents/i-qa.md
-- [[Skill Quality Assurance (QA)]] - document - .agents/agents/i-qa.md
-- [[Testing Hierarchy]] - document - .agents/agents/i-qa.md
-- [[i-qa]] - document - .agents/agents/i-qa.md
+- [[.agentsagentsi-tdd]] - document - .agents/agents/i-tdd.md
+- [[Anti-Patterns to Flag_1]] - document - .agents/agents/i-tdd.md
+- [[Core Discipline Red → Green → Refactor]] - document - .agents/agents/i-tdd.md
+- [[Glue Job Logic  →  test transformations outside Spark]] - document - .agents/agents/i-tdd.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`]] - document - .agents/agents/i-tdd.md
+- [[Python  Boto3  AWS  →  `moto`]] - document - .agents/agents/i-tdd.md
+- [[Role_36]] - document - .agents/agents/i-tdd.md
+- [[Rules_1]] - document - .agents/agents/i-tdd.md
+- [[Skill Test-Driven Development (TDD)]] - document - .agents/agents/i-tdd.md
+- [[Stack-Specific Testing Patterns]] - document - .agents/agents/i-tdd.md
+- [[Step Function Input Validation]] - document - .agents/agents/i-tdd.md
+- [[Test Structure]] - document - .agents/agents/i-tdd.md
+- [[Zabbix API  →  `unittest.mock`]] - document - .agents/agents/i-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,8 +12,8 @@ tags:
 # _is_benign_skip()
 
 ## Connections
-- [[Any_45]] - `references` [EXTRACTED]
-- [[classify()_1]] - `calls` [EXTRACTED]
+- [[Any_13]] - `references` [EXTRACTED]
+- [[classify()]] - `calls` [EXTRACTED]
 - [[soak_status.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/classify

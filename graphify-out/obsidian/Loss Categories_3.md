@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-sec-defense.agent.md"
+source_file: ".agents/skills/sec-defense/SKILL.md"
 type: "document"
 community: "AgentShroud Blue Team Security Auditor"
-location: "L19"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Loss Categories
 
 ## Connections
-- [[Methodology_3]] - `contains` [EXTRACTED]
+- [[Methodology_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

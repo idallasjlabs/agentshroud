@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/sf.md
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_5]] - `contains` [EXTRACTED]
+- [[Salesforce CLI (`sf`) Agent_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent

@@ -1,44 +1,45 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 266
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Folder Structure_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[Linking_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[OBSIDIAN VAULT RULES (Follow These Exactly)_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[OUTPUT FORMAT_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[SKILL_121]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[System Audit Vault (Obsidian)_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[Tags_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[YAML Frontmatter_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`00 - START HEREHome.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`00 - START HEREQuick Reference.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`00 - START HERESystem Overview.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`01 - ArchitectureArchitecture Overview.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`01 - ArchitectureData Flow.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`01 - ArchitectureShutdown & Recovery.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`01 - ArchitectureStartup Sequence.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`05 - DependenciesAll Dependencies.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`07 - Errors & TroubleshootingError Index.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`08 - RunbooksCrash Recovery.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`08 - RunbooksFirst Time Setup.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`08 - RunbooksRestart Procedure.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`09 - DiagramsFull System Flowchart.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
-- [[`09 - DiagramsStartup Flow Diagram.md`_6]] - document - docker/config/hermes/skills/i-sav/SKILL.md
+- [[1. GitHub MCP Authentication Reset_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[2. Atlassian MCP Authentication Reset_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[3. AWS API MCP Authentication Reset_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[AWS Credentials_6]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[AWS Token expired (SSO)_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[AWS Unable to locate credentials_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Atlassian OAuth_6]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Atlassian OAuth flow failed_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Authentication Reset Procedures_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[GitHub PAT_6]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[GitHub Bad credentials_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[GitHub Docker image not found_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[If Using SSO_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Manual Re-authentication_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Option A Default AWS Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Option B Named Profile_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Related Skills_106]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Role_176]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Security Best Practices_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_6]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 1 Generate New Personal Access Token_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 2 Update .env File_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 3 Verify Authentication_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 4 Restart Claude Code_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Troubleshooting_45]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Usage_119]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Verification Checklist_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Verify Authentication_14]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Verify Authentication_15]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[When Authentication Expires_7]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[When to Invoke_16]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[openclawskillsi-mcpm-auth-resetSKILL]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,9 +47,3 @@ members: 31
 TABLE source_file, type FROM #community/Community_266
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[System Audit Vault (Obsidian)_6]] - degree 6, connects to 1 community

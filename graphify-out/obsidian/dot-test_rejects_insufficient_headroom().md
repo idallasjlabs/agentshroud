@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_limits.py"
 type: "code"
-community: "VRAMHeadroomError"
+community: "ResourceGuard"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VRAMHeadroomError
+  - community/ResourceGuard
 ---
 
 # .test_rejects_insufficient_headroom()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestVramHeadroom]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VRAMHeadroomError
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

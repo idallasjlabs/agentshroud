@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/references/transcribe.md"
+source_file: "docker/config/hermes/skills/graphify/references/transcribe.md"
 type: "document"
 community: "graphify reference: extra exports and benchmark"
 location: "L5"

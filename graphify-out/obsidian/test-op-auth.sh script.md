@@ -12,8 +12,8 @@ tags:
 # test-op-auth.sh script
 
 ## Connections
-- [[fail()_5]] - `calls` [EXTRACTED]
-- [[pass()_4]] - `calls` [EXTRACTED]
+- [[fail()_4]] - `calls` [EXTRACTED]
+- [[pass()_3]] - `calls` [EXTRACTED]
 - [[test-op-auth.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test-op-authsh

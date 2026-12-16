@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 10"
+community: "Community 8"
 location: "L2047"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_8
 ---
 
 # _edge_snapshot()
 
 ## Connections
-- [[Any_73]] - `references` [EXTRACTED]
+- [[Any_1]] - `references` [EXTRACTED]
 - [[Per-vendor view of profiles, process counters, clients and kills.]] - `rationale_for` [EXTRACTED]
 - [[VendorStats]] - `calls` [EXTRACTED]
 - [[_app_state()]] - `calls` [EXTRACTED]
@@ -20,6 +20,6 @@ tags:
 - [[_profile_catalog()]] - `calls` [EXTRACTED]
 - [[_worst_lockdown()]] - `calls` [EXTRACTED]
 - [[get_edge_status()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1632
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[PWA Icon 192x192 (AgentShroud logo mark)]] - image - branding/favicons/icon-192x192.png
+- [[Daedalus — Concept Illustrator_8]] - document - .agents/skills/daedalus/README.md
+- [[Purpose_99]] - document - .agents/skills/daedalus/README.md
+- [[Related Skills_29]] - document - .agents/skills/daedalus/README.md
+- [[Usage_39]] - document - .agents/skills/daedalus/README.md
+- [[daedalusREADME]] - document - .agents/skills/daedalus/README.md
 
 ## Live Query (requires Dataview plugin)
 

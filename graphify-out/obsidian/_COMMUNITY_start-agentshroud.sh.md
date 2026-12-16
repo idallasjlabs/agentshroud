@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # start-agentshroud.sh
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[_container_age_seconds()]] - code - docker/scripts/start-agentshroud.sh
@@ -13,6 +13,7 @@ members: 19
 - [[_enforce_sandbox_cap()]] - code - docker/scripts/start-agentshroud.sh
 - [[_model_runtime_ready()]] - code - docker/scripts/start-agentshroud.sh
 - [[_poll_openclaw_ready()]] - code - docker/scripts/start-agentshroud.sh
+- [[_ps_select()]] - code - docker/scripts/start-agentshroud.sh
 - [[_read_hc_secret()]] - code - docker/scripts/start-agentshroud.sh
 - [[_read_secret_file()]] - code - docker/scripts/start-agentshroud.sh
 - [[_reap_exited_sandboxes()]] - code - docker/scripts/start-agentshroud.sh

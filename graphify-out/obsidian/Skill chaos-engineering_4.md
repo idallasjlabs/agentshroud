@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-chaos-engineering.md"
+source_file: ".cursor/agents/i-chaos-engineering.md"
 type: "document"
-community: "Community 2273"
-location: "L7"
+community: "Community 2103"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2273
+  - community/Community_2103
 ---
 
 # Skill: chaos-engineering
 
 ## Connections
-- [[i-chaos-engineering_2]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-chaos-engineering]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2273
+#graphify/document #graphify/EXTRACTED #community/Community_2103

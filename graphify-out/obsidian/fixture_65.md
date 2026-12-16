@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "SharedMemoryManager"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_3]] - `references` [EXTRACTED]
-- [[session_mgr()]] - `references` [EXTRACTED]
-- [[smm()_1]] - `references` [EXTRACTED]
-- [[tmp_workspace()_2]] - `references` [EXTRACTED]
+- [[Clock]] - `references` [EXTRACTED]
+- [[store()_1]] - `references` [EXTRACTED]
+- [[svc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

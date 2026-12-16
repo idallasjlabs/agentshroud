@@ -1,43 +1,37 @@
 ---
 type: community
-members: 30
+members: 24
 ---
 
 # Community 473
 
-**Members:** 30 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Action requires approval but none granted_2]] - document - .cursor/agents/browser.md
-- [[Browser timeout_2]] - document - .cursor/agents/browser.md
-- [[CAPTCHA detected_2]] - document - .cursor/agents/browser.md
-- [[Rate limit exceeded_2]] - document - .cursor/agents/browser.md
-- [[URL not in allowlist_2]] - document - .cursor/agents/browser.md
-- [[1. Always Specify Risk Level_2]] - document - .cursor/agents/browser.md
-- [[2. Use Allowlisting Liberally_2]] - document - .cursor/agents/browser.md
-- [[3. Take Screenshots for Audit Trail_2]] - document - .cursor/agents/browser.md
-- [[4. Handle CAPTCHAs Gracefully_2]] - document - .cursor/agents/browser.md
-- [[5. Never Extract Credentials_2]] - document - .cursor/agents/browser.md
-- [[Approval Integration_2]] - document - .cursor/agents/browser.md
-- [[Audit Logging_2]] - document - .cursor/agents/browser.md
-- [[Best Practices_4]] - document - .cursor/agents/browser.md
-- [[Browser — Secure Browser Automation_3]] - document - .cursor/agents/browser.md
-- [[Click Element_2]] - document - .cursor/agents/browser.md
-- [[Core Security Principles_2]] - document - .cursor/agents/browser.md
-- [[Example Apple ID Creation (Semi-Automated)_2]] - document - .cursor/agents/browser.md
-- [[Extract Data_2]] - document - .cursor/agents/browser.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_2]] - document - .cursor/agents/browser.md
-- [[Fill Form_2]] - document - .cursor/agents/browser.md
-- [[Limitations_2]] - document - .cursor/agents/browser.md
-- [[Navigate to URL_2]] - document - .cursor/agents/browser.md
-- [[Risk Levels_2]] - document - .cursor/agents/browser.md
-- [[Security Architecture_2]] - document - .cursor/agents/browser.md
-- [[Security Configuration_2]] - document - .cursor/agents/browser.md
-- [[Security Guarantees_2]] - document - .cursor/agents/browser.md
-- [[Take Screenshot_2]] - document - .cursor/agents/browser.md
-- [[Troubleshooting_8]] - document - .cursor/agents/browser.md
-- [[Usage_43]] - document - .cursor/agents/browser.md
-- [[browser_1]] - document - .cursor/agents/browser.md
+- [[.agentsagentsi-odev]] - document - .agents/agents/i-odev.md
+- [[Guardrails_31]] - document - .agents/agents/i-odev.md
+- [[Invocation_15]] - document - .agents/agents/i-odev.md
+- [[Jira ticket — every development batch gets one_7]] - document - .agents/agents/i-odev.md
+- [[Mode A — Single task_7]] - document - .agents/agents/i-odev.md
+- [[Mode B — Comprehensive review sweep_9]] - document - .agents/agents/i-odev.md
+- [[Reviewers and fixer available to you_7]] - document - .agents/agents/i-odev.md
+- [[Role_210]] - document - .agents/agents/i-odev.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - document - .agents/agents/i-odev.md
+- [[Step 1 — Sync and confirm clean state_7]] - document - .agents/agents/i-odev.md
+- [[Step 10 — Notify the owner_7]] - document - .agents/agents/i-odev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_7]] - document - .agents/agents/i-odev.md
+- [[Step 12 — Clean up_7]] - document - .agents/agents/i-odev.md
+- [[Step 2 — Create a branch + worktree_7]] - document - .agents/agents/i-odev.md
+- [[Step 2b — Create the Jira ticket_7]] - document - .agents/agents/i-odev.md
+- [[Step 3 — Write and edit code_7]] - document - .agents/agents/i-odev.md
+- [[Step 4 — Test and lint_7]] - document - .agents/agents/i-odev.md
+- [[Step 5 — Multi-LLM review_7]] - document - .agents/agents/i-odev.md
+- [[Step 6 — Build and validate containers_7]] - document - .agents/agents/i-odev.md
+- [[Step 7 — Update documentation and website_7]] - document - .agents/agents/i-odev.md
+- [[Step 8 — Update the knowledge graph_7]] - document - .agents/agents/i-odev.md
+- [[Step 9 — Push and open the PR_7]] - document - .agents/agents/i-odev.md
+- [[Step 9b — Update the Jira ticket with the PR link_7]] - document - .agents/agents/i-odev.md
+- [[Tools you have for this workflow_7]] - document - .agents/agents/i-odev.md
 
 ## Live Query (requires Dataview plugin)
 

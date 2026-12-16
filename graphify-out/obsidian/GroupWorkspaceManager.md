@@ -12,9 +12,9 @@ tags:
 # GroupWorkspaceManager
 
 ## Connections
-- [[dot-__init__()_25]] - `method` [EXTRACTED]
+- [[dot-__init__()_203]] - `method` [EXTRACTED]
 - [[dot-_group_workspace_manager()]] - `calls` [EXTRACTED]
-- [[dot-_is_owner()_1]] - `method` [EXTRACTED]
+- [[dot-_is_owner()]] - `method` [EXTRACTED]
 - [[dot-_require_memory()]] - `method` [EXTRACTED]
 - [[dot-append_dm_memory()]] - `method` [EXTRACTED]
 - [[dot-append_group_memory()]] - `method` [EXTRACTED]
@@ -39,8 +39,8 @@ tags:
 - [[TestMembersShareGroupWorkspace]] - `uses` [INFERRED]
 - [[TestNonMemberDenied]] - `uses` [INFERRED]
 - [[group_workspace.py]] - `contains` [EXTRACTED]
-- [[manager()_1]] - `uses` [INFERRED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[manager()_4]] - `uses` [INFERRED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

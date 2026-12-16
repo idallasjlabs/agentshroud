@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2145
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[8. Automation Doctrine]] - document - .github/copilot-instructions.md
-- [[Deployment Pattern]] - document - .github/copilot-instructions.md
-- [[Provisioning Philosophy]] - document - .github/copilot-instructions.md
-- [[Tool Compatibility]] - document - .github/copilot-instructions.md
+- [[curriculum.md (input requirement)]] - concept - docker/config/openclaw/skills/i-athena/SKILL.md
+- [[curriculum.md output]] - concept - docker/config/openclaw/skills/i-atlas/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2145
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
-
-## Top bridge nodes
-- [[8. Automation Doctrine]] - degree 4, connects to 1 community

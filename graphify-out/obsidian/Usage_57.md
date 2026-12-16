@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/socrates/README.md"
+source_file: "docker/config/hermes/skills/i-socrates/README.md"
 type: "document"
 community: "Socrates — Dialogue Architect"
 location: "L10"

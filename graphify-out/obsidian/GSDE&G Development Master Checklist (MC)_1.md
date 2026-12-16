@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/hermes/skills/i-mc/README.md"
+source_file: ".agents/skills/i-mc/README.md"
 type: "document"
 community: "GSDE&G Development Master Checklist (MC)"
 location: "L1"
@@ -12,9 +12,9 @@ tags:
 # GSDE&G Development Master Checklist (MC)
 
 ## Connections
-- [[Purpose_121]] - `contains` [EXTRACTED]
-- [[Related Skills_51]] - `contains` [EXTRACTED]
-- [[Usage_62]] - `contains` [EXTRACTED]
-- [[hermesskillsi-mcREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-mcREADME]] - `contains` [EXTRACTED]
+- [[Purpose_57]] - `contains` [EXTRACTED]
+- [[Related Skills_19]] - `contains` [EXTRACTED]
+- [[Usage_25]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_MC

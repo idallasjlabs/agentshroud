@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[Custom Skills]] - `contains` [EXTRACTED]
-- [[Directory Structure_2]] - `contains` [EXTRACTED]
+- [[Directory Structure_1]] - `contains` [EXTRACTED]
 - [[OpenClaw Built-in Skills]] - `contains` [EXTRACTED]
-- [[Usage_110]] - `contains` [EXTRACTED]
+- [[Usage_108]] - `contains` [EXTRACTED]
 - [[skillsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

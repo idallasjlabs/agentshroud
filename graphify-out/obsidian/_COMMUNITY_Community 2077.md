@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2077
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Agent Not Found]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Authentication Issues_3]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Configuration Not Loading]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Path Permission Denied]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Troubleshooting_12]] - document - .github/COPILOT_CLI_SETUP.md
+- [[.agentsskillsi-cdSKILL]] - document - .agents/skills/i-cd/SKILL.md
+- [[Skill cd_2]] - document - .agents/skills/i-cd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2077
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1992]]
-
-## Top bridge nodes
-- [[Troubleshooting_12]] - degree 5, connects to 1 community

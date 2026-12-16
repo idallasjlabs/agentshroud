@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/manifest.json"
+source_file: "browser-extension/manifest.json"
 type: "code"
-community: "openclaw/manifest.json"
-location: "L2"
+community: "browser-extension/manifest.json"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/openclaw/manifestjson
+  - community/browser-extension/manifestjson
 ---
 
 # version
 
 ## Connections
-- [[openclawmanifest.json]] - `contains` [EXTRACTED]
+- [[browser-extensionmanifest.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/openclaw/manifestjson
+#graphify/code #graphify/EXTRACTED #community/browser-extension/manifestjson

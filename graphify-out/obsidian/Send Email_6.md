@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: ".omp/agents/icloud.md"
 type: "document"
-community: "Community 316"
-location: "L88"
+community: "Community 409"
+location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/Community_409
 ---
 
 # Send Email
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mail Operations_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_316
+#graphify/document #graphify/EXTRACTED #community/Community_409

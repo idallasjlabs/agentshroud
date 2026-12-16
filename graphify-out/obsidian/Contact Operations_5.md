@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: ".github/agents/i-icloud.agent.md"
 type: "document"
-community: "Community 706"
-location: "L50"
+community: "Community 404"
+location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_706
+  - community/Community_404
 ---
 
 # Contact Operations
@@ -16,6 +16,6 @@ tags:
 - [[List Contacts_5]] - `contains` [EXTRACTED]
 - [[Search Contacts_5]] - `contains` [EXTRACTED]
 - [[Update Contact_5]] - `contains` [EXTRACTED]
-- [[iCloud Services_5]] - `contains` [EXTRACTED]
+- [[iCloud Services_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_706
+#graphify/document #graphify/EXTRACTED #community/Community_404

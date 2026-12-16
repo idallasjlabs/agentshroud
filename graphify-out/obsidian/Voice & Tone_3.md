@@ -1,17 +1,17 @@
 ---
-source_file: "BRAND.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: "AgentShroud™ Brand Guidelines"
-location: "L52"
+community: ".agents/skills/i-tw/SKILL.md"
+location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/agents/skills/i-tw/SKILLmd
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd

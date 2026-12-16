@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Auto-Notify on Completion]] - `contains` [EXTRACTED]
-- [[Claude Code]] - `contains` [EXTRACTED]
-- [[Codex CLI]] - `contains` [EXTRACTED]
+- [[Claude Code_3]] - `contains` [EXTRACTED]
+- [[Codex CLI_2]] - `contains` [EXTRACTED]
 - [[Learnings (Jan 2026)]] - `contains` [EXTRACTED]
 - [[OpenCode]] - `contains` [EXTRACTED]
 - [[Parallel Issue Fixing with git worktrees]] - `contains` [EXTRACTED]

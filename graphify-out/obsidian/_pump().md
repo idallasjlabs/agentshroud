@@ -12,9 +12,9 @@ tags:
 # _pump()
 
 ## Connections
-- [[StreamReader]] - `references` [EXTRACTED]
-- [[StreamWriter]] - `references` [EXTRACTED]
-- [[_handle()]] - `calls` [EXTRACTED]
+- [[StreamReader_1]] - `references` [EXTRACTED]
+- [[StreamWriter_1]] - `references` [EXTRACTED]
+- [[_handle()_1]] - `calls` [EXTRACTED]
 - [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

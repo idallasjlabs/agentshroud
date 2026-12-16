@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "test_privilege_separation.py"
+community: "TestSecurityPolicyProtection"
 location: "L110"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/TestSecurityPolicyProtection
 ---
 
 # Agent cannot modify SOUL.md even in workspace path.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_soul_md_in_workspace_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestSecurityPolicyProtection

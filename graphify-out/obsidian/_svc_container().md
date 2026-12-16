@@ -2,7 +2,7 @@
 source_file: "scripts/post-deploy-check.sh"
 type: "code"
 community: "deployment-mode.sh"
-location: "L388"
+location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "context_guard.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_74]] - `references` [EXTRACTED]
+- [[args_sha256()]] - `references` [EXTRACTED]
+- [[render_card()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

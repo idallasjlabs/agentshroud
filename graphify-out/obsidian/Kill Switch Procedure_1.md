@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Kill Switch Procedure]] - `contains` [EXTRACTED]
-- [[Quick Reference]] - `references` [EXTRACTED]
-- [[Shutdown & Recovery_1]] - `references` [EXTRACTED]
+- [[Quick Reference_14]] - `references` [EXTRACTED]
+- [[Shutdown & Recovery]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

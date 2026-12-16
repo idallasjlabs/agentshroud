@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 681
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Advanced Telegram Commands]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Bot doesn't respond]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Cannot find bot]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[How Messages Flow]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Important Notes_2]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Messages delayed]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Multi-Device Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Next Steps_9]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Optional Restrict Bot Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Security Considerations_1]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 1 Create a Telegram Bot]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 2 Configure OpenClaw to Use Telegram]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 3 Start Chatting]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Telegram Bot Setup for OpenClaw]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Troubleshooting_53]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[AgentShroud Weekly Upgrade — 2026-09-06]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Application CVE registry (OpenClaw  Hermes agents, per `docssecuritycve-mitigation-matrix.md`)]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Breaking changes  manual follow-ups_1]] - document - reports/upgrade-2026-09-06-prod.md
+- [[CRITICAL Docker storage exhausted (live fault, found this run)]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Environment Mapping]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Fresh Trivy scans (run today, CRITICAL+HIGH only, `--scanners vuln`)]] - document - reports/upgrade-2026-09-06-prod.md
+- [[GitHub-hosted findings]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Language dependencies]] - document - reports/upgrade-2026-09-06-prod.md
+- [[PROD OUTAGE 2026-09-06 2020 → 2026-09-07 0727 (~11 hours)]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Pipeline remediation (the actual work of this run)]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Preflight  Baseline]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Rollback Instructions]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Security Findings]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Summary_37]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Time spent_3]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Upgrade Table]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Verification evidence_1]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Wazuh  SOC]] - document - reports/upgrade-2026-09-06-prod.md
+- [[upgrade-2026-09-06-prod]] - document - reports/upgrade-2026-09-06-prod.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 696]]
+- 1 edge to [[_COMMUNITY_Community 413]]
 
 ## Top bridge nodes
-- [[Telegram Bot Setup for OpenClaw]] - degree 10, connects to 1 community
+- [[AgentShroud Weekly Upgrade — 2026-09-06]] - degree 14, connects to 1 community

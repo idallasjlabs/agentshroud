@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY-ANALYSIS.md"
+source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "AgentShroud Security Analysis & Hardening"
-location: "L476"
+community: "Distributed OpenClaw Node Architecture — Raspberry Pi 4"
+location: "L652"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Analysis__Hardening
+  - community/Distributed_OpenClaw_Node_Architecture__Raspberry_Pi_4
 ---
 
 # Conclusion
 
 ## Connections
-- [[AgentShroud Security Analysis & Hardening]] - `contains` [EXTRACTED]
+- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Analysis__Hardening
+#graphify/document #graphify/EXTRACTED #community/Distributed_OpenClaw_Node_Architecture__Raspberry_Pi_4

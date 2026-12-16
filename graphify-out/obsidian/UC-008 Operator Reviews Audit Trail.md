@@ -12,6 +12,6 @@ tags:
 # UC-008: Operator Reviews Audit Trail
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

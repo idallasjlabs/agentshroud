@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 934
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_against_the_real_registry()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
-- [[.test_empty_registries_print_nothing()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
-- [[.test_prints_every_ghsa_id_one_per_line()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
-- [[.test_skips_none_ghsa_id_entries()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
-- [[Smoke test against the actual committed registry — every real         ghsa_id cu]] - rationale - gateway/tests/test_list_registry_ghsa_ids.py
-- [[TestListRegistryGhsaIds]] - code - gateway/tests/test_list_registry_ghsa_ids.py
-- [[_script()]] - code - gateway/tests/test_list_registry_ghsa_ids.py
-- [[list_registry_ghsa_ids.py]] - code - scripts/list_registry_ghsa_ids.py
-- [[main()_26]] - code - scripts/list_registry_ghsa_ids.py
-- [[test_list_registry_ghsa_ids.py]] - code - gateway/tests/test_list_registry_ghsa_ids.py
+- [[Canary Checks]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[CanaryResult.to_dict()]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Environment Variables_9]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Function Details_28]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Key Classes  Functions_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Mode Enforce vs Monitor_6]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Purpose_38]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Related_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Responsibilities_30]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[canary.py_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[canary.py]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[run_canary(pipeline, forwarder)]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +29,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_934
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[canary.py]] - degree 2, connects to 1 community

@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-sre/SKILL.md
 
 ## Connections
-- [[Skill sre_4]] - `contains` [EXTRACTED]
+- [[Skill sre_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-sre/SKILLmd

@@ -13,17 +13,17 @@ tags:
 
 ## Connections
 - [[Domain-only web intent should queue owner approval and pending notice.]] - `rationale_for` [EXTRACTED]
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_fake_approval()_8]] - `contains` [EXTRACTED]
 - [[_fake_approval()_6]] - `indirect_call` [INFERRED]
 - [[_fake_notify()_2]] - `contains` [EXTRACTED]
 - [[_fake_notify()_1]] - `indirect_call` [INFERRED]
-- [[_fake_send()_21]] - `contains` [EXTRACTED]
-- [[_fake_send()_20]] - `indirect_call` [INFERRED]
+- [[_fake_send()_2]] - `contains` [EXTRACTED]
+- [[_fake_send()_1]] - `indirect_call` [INFERRED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

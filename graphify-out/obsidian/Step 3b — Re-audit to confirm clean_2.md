@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-crpr.agent.md"
+source_file: ".cursor/agents/i-crpr.md"
 type: "document"
 community: "Skill: Create PR with Pre-Flight Audit (CRPR)"
-location: "L159"
+location: "L156"
 tags:
   - graphify/document
   - graphify/EXTRACTED

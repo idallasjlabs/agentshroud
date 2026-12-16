@@ -1,23 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-mnemosyne/SKILL.md"
+source_file: "docker/config/hermes/skills/i-mnemosyne/README.md"
 type: "document"
-community: "Community 754"
-location: "L6"
+community: "Community 1675"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_754
+  - community/Community_1675
 ---
 
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[Input Requirements_66]] - `contains` [EXTRACTED]
-- [[Output Format_91]] - `contains` [EXTRACTED]
-- [[Persona_52]] - `contains` [EXTRACTED]
-- [[Quality Checklist_59]] - `contains` [EXTRACTED]
-- [[Role_238]] - `contains` [EXTRACTED]
-- [[SKILL_110]] - `contains` [EXTRACTED]
-- [[System Prompt_52]] - `contains` [EXTRACTED]
+- [[Purpose_125]] - `contains` [EXTRACTED]
+- [[Related Skills_55]] - `contains` [EXTRACTED]
+- [[Usage_65]] - `contains` [EXTRACTED]
+- [[hermesskillsi-mnemosyneREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_754
+#graphify/document #graphify/EXTRACTED #community/Community_1675

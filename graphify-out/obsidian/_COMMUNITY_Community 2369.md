@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2369
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_collaborator_name_filtering()]] - code - gateway/tests/test_outbound_filter.py
-- [[Known collaborator names should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Upstream A2A Gap 83701 — TaskContextId Collision Hijack]] - concept - gateway/tests/test_a2a_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2369
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 98]]
-
-## Top bridge nodes
-- [[.test_collaborator_name_filtering()]] - degree 2, connects to 1 community

@@ -1,35 +1,40 @@
 ---
 type: community
-members: 22
+members: 27
 ---
 
 # Community 394
 
-**Members:** 22 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[._make_report()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.store()_2]] - code - gateway/tests/test_intel_pipeline.py
-- [[.store_dir()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_chain_hash_links_reports()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_integrity_check_fails_for_tampered_file()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_integrity_check_passes_for_saved_report()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_load_all_returns_all_reports()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_load_all_skips_malformed_files()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_load_latest_returns_none_when_empty()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_multiple_saves_latest_is_newest()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_report_with_whitespace_only_id_rejected()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_report_with_whitespace_only_source_rejected()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_save_and_load_latest()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_save_with_corrupt_previous_file_falls_back_to_genesis()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_store_creates_directory()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_chain_empty_store_is_valid()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_chain_fails_for_tampered_entry()]] - code - gateway/tests/test_intel_pipeline.py
-- [[.test_verify_chain_passes_for_intact_store()]] - code - gateway/tests/test_intel_pipeline.py
-- [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
-- [[IntelReportStore_1]] - code - gateway/tests/test_intel_pipeline.py
-- [[Path_34]] - code - gateway/tests/test_intel_pipeline.py
-- [[TestIntelReportStore]] - code - gateway/tests/test_intel_pipeline.py
+- [[.test_allows_env_in_name()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_natural_language_mixed_quotes()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_natural_language_question()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_natural_language_social_phrasing()]] - code - gateway/tests/test_env_guard.py
+- [[.test_allows_safe_command()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_dollar_env()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_env_pipe()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_printenv()_1]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_proc_environ()]] - code - gateway/tests/test_env_guard.py
+- [[.test_blocks_proc_star_environ()]] - code - gateway/tests/test_env_guard.py
+- [[.test_clean_text_unchanged()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_aws_key()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_github_token()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_multiple_keys()]] - code - gateway/tests/test_env_guard.py
+- [[.test_scrubs_openai_key()]] - code - gateway/tests/test_env_guard.py
+- [[Check if command execution should be allowed. Args cmd Command to check…]] - rationale - gateway/security/env_guard.py
+- [[Environment Leakage Guard - Security Hardening Module Block agent access to…]] - rationale - gateway/security/env_guard.py
+- [[Get the global environment guard instance.]] - rationale - gateway/security/env_guard.py
+- [[Scrub API keys and sensitive patterns from text output. Args text Text to…]] - rationale - gateway/security/env_guard.py
+- [[Test Environment Leakage Guard.]] - rationale - gateway/tests/test_env_guard.py
+- [[TestCheckCommand]] - code - gateway/tests/test_env_guard.py
+- [[TestScrubOutput]] - code - gateway/tests/test_env_guard.py
+- [[check_command()]] - code - gateway/security/env_guard.py
+- [[env_guard.py]] - code - gateway/security/env_guard.py
+- [[get_env_guard()]] - code - gateway/security/env_guard.py
+- [[scrub_output()]] - code - gateway/security/env_guard.py
+- [[test_env_guard.py]] - code - gateway/tests/test_env_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,11 +44,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 
 ## Top bridge nodes
-- [[TestIntelReportStore]] - degree 23, connects to 1 community
-- [[IntelReportStore_1]] - degree 18, connects to 1 community
-- [[._make_report()]] - degree 13, connects to 1 community
-- [[Path_34]] - degree 11, connects to 1 community
-- [[.test_report_with_whitespace_only_id_rejected()]] - degree 2, connects to 1 community
+- [[env_guard.py]] - degree 9, connects to 3 communities
+- [[get_env_guard()]] - degree 4, connects to 1 community

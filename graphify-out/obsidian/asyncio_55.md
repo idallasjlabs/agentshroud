@@ -1,24 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_key_rotation.py"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/A2APolicyConfig
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_check_and_rotate_due_credentials()]] - `references` [EXTRACTED]
-- [[dot-test_emergency_rotation()]] - `references` [EXTRACTED]
-- [[dot-test_grace_period_cleanup()]] - `references` [EXTRACTED]
-- [[dot-test_rotation_with_validation_failure()]] - `references` [EXTRACTED]
-- [[dot-test_successful_rotation_workflow()]] - `references` [EXTRACTED]
-- [[test_credentials_health_endpoint()]] - `references` [EXTRACTED]
-- [[test_credentials_status_endpoint()]] - `references` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
-- [[test_rotate_credential_endpoint()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
+- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `references` [EXTRACTED]
+- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `references` [EXTRACTED]
+- [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - `references` [EXTRACTED]
+- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

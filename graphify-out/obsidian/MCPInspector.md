@@ -12,8 +12,8 @@ tags:
 # MCPInspector
 
 ## Connections
-- [[dot-__init__()_53]] - `references` [EXTRACTED]
-- [[dot-__init__()_51]] - `method` [EXTRACTED]
+- [[dot-__init__()_87]] - `references` [EXTRACTED]
+- [[dot-__init__()_218]] - `method` [EXTRACTED]
 - [[dot-_redact_pii()]] - `method` [EXTRACTED]
 - [[dot-_scan_text()]] - `method` [EXTRACTED]
 - [[dot-_scan_value()]] - `method` [EXTRACTED]
@@ -27,9 +27,9 @@ tags:
 - [[TestProxyInterception]] - `uses` [INFERRED]
 - [[inspector()]] - `uses` [INFERRED]
 - [[make_proxy()]] - `calls` [EXTRACTED]
-- [[mcp_inspector.py_2]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports` [EXTRACTED]
-- [[proxy()]] - `uses` [INFERRED]
+- [[mcp_inspector.py]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports` [EXTRACTED]
+- [[proxy()_1]] - `uses` [INFERRED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[strict_inspector()]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]

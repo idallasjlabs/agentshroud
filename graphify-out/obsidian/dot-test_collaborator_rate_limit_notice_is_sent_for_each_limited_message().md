@@ -12,14 +12,14 @@ tags:
 # .test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[Repeated rate-limited messages should each receive a deterministic notice.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_59]] - `references` [EXTRACTED]
 - [[fake_rate_notice()]] - `contains` [EXTRACTED]
 - [[fake_rate_notice()_2]] - `indirect_call` [INFERRED]
 

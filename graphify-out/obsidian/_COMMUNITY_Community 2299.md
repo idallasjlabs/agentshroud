@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill Production Safety (PROD-SAFETY)_5]] - document - .opencode/agents/i-prod-safety.md
-- [[i-prod-safety_3]] - document - .opencode/agents/i-prod-safety.md
+- [[Daedalus Concept Illustrator README (OpenClaw)]] - document - docker/config/openclaw/skills/i-daedalus/README.md
+- [[Daedalus Concept Illustrator SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

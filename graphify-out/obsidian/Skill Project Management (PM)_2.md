@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-pm.md"
+source_file: ".cursor/agents/i-pm.md"
 type: "document"
 community: "Skill: Project Management (PM)"
 location: "L8"
@@ -12,11 +12,11 @@ tags:
 # Skill: Project Management (PM)
 
 ## Connections
-- [[dot-agentsagentsi-pm]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-pm]] - `contains` [EXTRACTED]
 - [[Continuity Files_2]] - `contains` [EXTRACTED]
 - [[Project Roadmap_2]] - `contains` [EXTRACTED]
 - [[Risk Management_2]] - `contains` [EXTRACTED]
-- [[Role_253]] - `contains` [EXTRACTED]
+- [[Role_203]] - `contains` [EXTRACTED]
 - [[Status Reporting_2]] - `contains` [EXTRACTED]
 - [[Task Coordination_2]] - `contains` [EXTRACTED]
 

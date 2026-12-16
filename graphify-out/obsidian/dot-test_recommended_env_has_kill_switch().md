@@ -12,6 +12,6 @@ tags:
 # .test_recommended_env_has_kill_switch()
 
 ## Connections
-- [[TestKillSwitchConfig]] - `method` [EXTRACTED]
+- [[TestKillSwitchConfig_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

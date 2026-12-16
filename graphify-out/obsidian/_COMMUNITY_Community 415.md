@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 415
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AgentShroud Security Hardening Plan]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Architecture_6]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Current State (2026-02-24)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Current State (v0.7.0 → All Phases Complete)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Endpoints]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Execution Order]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[FINAL Network Lockdown Activation ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[GitHub Workflow]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Injection vectors explicitly covered]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Key points the Cisco finding implies]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Module Status Summary]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P0 Fix Pre-Existing Test Failures ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P1 HTTP CONNECT Proxy + Domain Allowlist ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P2 Credential Isolation via op-proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P3 Channel Ownership — Telegram + Email ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P4 Wire MCP Proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P5 Wire SecurityPipeline to forward ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[PII Detection]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Roadmap_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[SECURITY_PLAN]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Threat Coverage Matrix]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[What Security Experts Will See]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Why This Matters_3]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[401 Unauthorized_9]] - document - skills/custom/icloud/SKILL.md
+- [[CalendarContacts not found_8]] - document - skills/custom/icloud/SKILL.md
+- [[Connection timeout_9]] - document - skills/custom/icloud/SKILL.md
+- [[Add Contact_8]] - document - skills/custom/icloud/SKILL.md
+- [[Calendar Operations_8]] - document - skills/custom/icloud/SKILL.md
+- [[Configuration_21]] - document - skills/custom/icloud/SKILL.md
+- [[Contact Operations_8]] - document - skills/custom/icloud/SKILL.md
+- [[Create Event_8]] - document - skills/custom/icloud/SKILL.md
+- [[Create Note_8]] - document - skills/custom/icloud/SKILL.md
+- [[Delete Event_8]] - document - skills/custom/icloud/SKILL.md
+- [[List Contacts_8]] - document - skills/custom/icloud/SKILL.md
+- [[List Events_8]] - document - skills/custom/icloud/SKILL.md
+- [[List Messages_8]] - document - skills/custom/icloud/SKILL.md
+- [[List Notes_8]] - document - skills/custom/icloud/SKILL.md
+- [[Mail Operations_8]] - document - skills/custom/icloud/SKILL.md
+- [[Notes Operations_8]] - document - skills/custom/icloud/SKILL.md
+- [[Search Contacts_8]] - document - skills/custom/icloud/SKILL.md
+- [[Search Mail_8]] - document - skills/custom/icloud/SKILL.md
+- [[Search Notes_8]] - document - skills/custom/icloud/SKILL.md
+- [[Security_27]] - document - skills/custom/icloud/SKILL.md
+- [[Send Email_8]] - document - skills/custom/icloud/SKILL.md
+- [[Setup_12]] - document - skills/custom/icloud/SKILL.md
+- [[Troubleshooting_53]] - document - skills/custom/icloud/SKILL.md
+- [[Update Contact_8]] - document - skills/custom/icloud/SKILL.md
+- [[Update Event_8]] - document - skills/custom/icloud/SKILL.md
+- [[customicloudSKILL]] - document - skills/custom/icloud/SKILL.md
+- [[iCloud Services_9]] - document - skills/custom/icloud/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

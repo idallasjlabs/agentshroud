@@ -1,25 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "TestApprovalHardening"
+community: "AuditChain"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/AuditChain
 ---
 
 # Any
 
 ## Connections
-- [[dot-_check_description_parameter_mismatch()]] - `references` [EXTRACTED]
-- [[dot-_check_parameter_obfuscation()]] - `references` [EXTRACTED]
-- [[dot-_check_repeat_request_patterns()]] - `references` [EXTRACTED]
-- [[dot-_create_parameter_fingerprint()]] - `references` [EXTRACTED]
-- [[dot-_format_parameters_with_highlighting()]] - `references` [EXTRACTED]
-- [[dot-analyze_request()]] - `references` [EXTRACTED]
-- [[dot-format_hardened_message()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_9]] - `references` [EXTRACTED]
-- [[dot-is_request_in_cooldown()]] - `references` [EXTRACTED]
-- [[dot-record_denied_request()]] - `references` [EXTRACTED]
+- [[dot-_process_inbound_core()]] - `references` [EXTRACTED]
+- [[dot-_process_outbound_core()]] - `references` [EXTRACTED]
+- [[dot-append()_1]] - `references` [EXTRACTED]
+- [[dot-append_block()]] - `references` [EXTRACTED]
+- [[dot-append_owner_bypass()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_12]] - `references` [EXTRACTED]
+- [[dot-process_inbound()_2]] - `references` [EXTRACTED]
+- [[dot-process_outbound()_2]] - `references` [EXTRACTED]
+- [[dot-to_dict()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/AuditChain

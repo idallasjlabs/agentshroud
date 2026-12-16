@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pm.agent.md"
+source_file: "docker/config/hermes/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 1019"
-location: "L13"
+community: "Community 377"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1019
+  - community/Community_377
 ---
 
 # Role
 
 ## Connections
-- [[Skill Project Management (PM)_3]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1019
+#graphify/document #graphify/EXTRACTED #community/Community_377

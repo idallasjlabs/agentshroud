@@ -1,17 +1,21 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L44"
+community: "MemoryIntegrityMonitor"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/MemoryIntegrityMonitor
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeCaller_1]] - `method` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[dot-_load_write_windows()]] - `calls` [EXTRACTED]
+- [[MemoryIntegrityConfig]] - `references` [EXTRACTED]
+- [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
+- [[Path_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/MemoryIntegrityMonitor

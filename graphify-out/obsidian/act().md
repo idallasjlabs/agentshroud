@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[install_agent()]] - `calls` [EXTRACTED]
 - [[launchdinstall.sh]] - `defines` [EXTRACTED]
-- [[say()]] - `calls` [EXTRACTED]
+- [[say()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/launchd/installsh

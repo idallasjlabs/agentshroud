@@ -13,6 +13,5 @@ tags:
 
 ## Connections
 - [[AgentShroud™ CVE Mitigation Matrix]] - `contains` [EXTRACTED]
-- [[Test-Fixture Gitleaks False Positives]] - `conceptually_related_to` [INFERRED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_CVE_Mitigation_Matrix

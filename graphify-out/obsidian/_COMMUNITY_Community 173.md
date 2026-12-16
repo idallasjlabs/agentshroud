@@ -1,55 +1,53 @@
 ---
 type: community
-members: 42
+members: 40
 ---
 
 # Community 173
 
-**Members:** 42 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[1. Executive Summary_1]] - document - docs/testing/test-plan.md
-- [[10. Test Reporting]] - document - docs/testing/test-plan.md
-- [[10.1 Test Metrics Dashboard]] - document - docs/testing/test-plan.md
-- [[10.2 Release Readiness Criteria]] - document - docs/testing/test-plan.md
-- [[11. Test Environment Maintenance]] - document - docs/testing/test-plan.md
-- [[11.1 Environment Health Monitoring]] - document - docs/testing/test-plan.md
-- [[2. Test Strategy]] - document - docs/testing/test-plan.md
-- [[2.1 Testing Philosophy]] - document - docs/testing/test-plan.md
-- [[2.2 Test Levels]] - document - docs/testing/test-plan.md
-- [[3. Test Environments]] - document - docs/testing/test-plan.md
-- [[3.1 Development Environment]] - document - docs/testing/test-plan.md
-- [[3.2 Staging Environment (Pi)]] - document - docs/testing/test-plan.md
-- [[3.3 CICD Environment]] - document - docs/testing/test-plan.md
-- [[4. Test Categories]] - document - docs/testing/test-plan.md
-- [[4.1 Security Modules Testing]] - document - docs/testing/test-plan.md
-- [[4.2 Core System Testing]] - document - docs/testing/test-plan.md
-- [[4.3 Infrastructure Testing]] - document - docs/testing/test-plan.md
-- [[5. Test Execution]] - document - docs/testing/test-plan.md
-- [[5.1 Test Automation Framework]] - document - docs/testing/test-plan.md
-- [[5.2 Test Execution Schedule]] - document - docs/testing/test-plan.md
-- [[6. Test Coverage]] - document - docs/testing/test-plan.md
-- [[6.1 Coverage Targets]] - document - docs/testing/test-plan.md
-- [[6.2 Current Test Metrics (v0.9.0)]] - document - docs/testing/test-plan.md
-- [[6.3 Critical Path Coverage]] - document - docs/testing/test-plan.md
-- [[7. Security Testing]] - document - docs/testing/test-plan.md
-- [[7.1 Vulnerability Assessment]] - document - docs/testing/test-plan.md
-- [[7.2 Threat Model Validation]] - document - docs/testing/test-plan.md
-- [[8. Performance Benchmarks]] - document - docs/testing/test-plan.md
-- [[8.1 Latency Requirements]] - document - docs/testing/test-plan.md
-- [[8.2 Resource Utilization]] - document - docs/testing/test-plan.md
-- [[9. Regression Testing]] - document - docs/testing/test-plan.md
-- [[9.1 Regression Strategy]] - document - docs/testing/test-plan.md
-- [[9.2 Regression Triggers]] - document - docs/testing/test-plan.md
-- [[Adversarial Red-Team  Blue-Team Assessment]] - document - docs/testing/test-coverage-report.md
-- [[AgentShroud v0.9.0_2]] - document - docs/testing/test-plan.md
-- [[AgentShroud v1.3.0_1]] - document - docs/testing/test-coverage-report.md
-- [[Executive Summary_14]] - document - docs/testing/test-coverage-report.md
-- [[How to regenerate this report accurately]] - document - docs/testing/test-coverage-report.md
-- [[Test Coverage Report]] - document - docs/testing/test-coverage-report.md
-- [[Test Plan]] - document - docs/testing/test-plan.md
-- [[test-coverage-report]] - document - docs/testing/test-coverage-report.md
-- [[test-plan]] - document - docs/testing/test-plan.md
+- [[_agent_btn_pressed()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[_btn_pressed()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[_btn_released()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[_ptt_end()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[_ptt_start()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[_send_status_beacon()]] - code - firmware/voice-terminal/main/app_main.c
+- [[_touch_pressed()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[_touch_start_only()]] - code - firmware/voice-terminal/main/ui_face.c
+- [[do_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[lv_event_t]] - code
+- [[main()_20]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[test_clear_allows_fresh_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[test_ptt_finish_ends_listening()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[test_ptt_finish_noop_when_idle()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[test_ptt_state.c]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[test_push_frame_suppressed_while_triggered()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[test_tap_in_idle_starts_listen()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[test_vad_timeout_fires_without_audio()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[voice_task()]] - code - firmware/voice-terminal/main/app_main.c
+- [[vt_agent_count()]] - code - firmware/voice-terminal/main/app_main.c
+- [[vt_agent_count()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[vt_remote_log()]] - code - firmware/voice-terminal/main/app_main.c
+- [[vt_remote_log()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[wakeword.c]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_agent_index()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_agent_switch_ack()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_agent_switch_pending()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_clear()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_deinit()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_ended()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_feed_bytes()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_next_agent()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_ptt_finish()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_ptt_press()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_ptt_release()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_push_frame()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tick()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_triggered()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tts_stop_request()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[ws_client_handle_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,3 +55,17 @@ members: 42
 TABLE source_file, type FROM #community/Community_173
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 17 edges to [[_COMMUNITY_Community 164]]
+- 12 edges to [[_COMMUNITY_Community 320]]
+- 9 edges to [[_COMMUNITY_Community 618]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+
+## Top bridge nodes
+- [[wakeword.c]] - degree 30, connects to 4 communities
+- [[voice_task()]] - degree 25, connects to 3 communities
+- [[vt_remote_log()]] - degree 14, connects to 2 communities
+- [[_send_status_beacon()]] - degree 5, connects to 2 communities
+- [[wakeword_triggered()]] - degree 15, connects to 1 community

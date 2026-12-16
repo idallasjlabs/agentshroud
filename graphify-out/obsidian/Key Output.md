@@ -12,6 +12,6 @@ tags:
 # Key Output
 
 ## Connections
-- [[proxy_status.py_1]] - `contains` [EXTRACTED]
+- [[proxy_status.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/proxy_statuspy

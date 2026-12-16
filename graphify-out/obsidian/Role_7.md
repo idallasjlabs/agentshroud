@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-production.md"
+source_file: ".omp/agents/i-tdd.md"
 type: "document"
-community: "Phase 3: MITIGATE (Rollback First!)"
-location: "L9"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_3_MITIGATE_Rollback_First
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_2]] - `contains` [EXTRACTED]
+- [[Skill Test-Driven Development (TDD)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

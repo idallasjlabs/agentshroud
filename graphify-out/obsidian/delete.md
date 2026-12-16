@@ -1,21 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/ingest_api/mainpy
 ---
 
 # delete
 
 ## Connections
-- [[clear_group_memory()]] - `references` [EXTRACTED]
-- [[delete_group()]] - `references` [EXTRACTED]
-- [[remove_egress_rule()]] - `references` [EXTRACTED]
-- [[remove_group_member()]] - `references` [EXTRACTED]
-- [[revoke_collaborator()]] - `references` [EXTRACTED]
-- [[revoke_delegation()]] - `references` [EXTRACTED]
+- [[delete_ledger_entry()]] - `references` [EXTRACTED]
+- [[egress_remove_rule()]] - `references` [EXTRACTED]
+- [[remove_blocked_domain()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

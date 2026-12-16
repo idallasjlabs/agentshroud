@@ -1,35 +1,23 @@
 ---
 type: community
-members: 22
+members: 10
 ---
 
 # Community 1260
 
-**Members:** 22 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[7-Layer Security Architecture]] - concept - SECURITY.md
-- [[AgentShroud™ Security Policy]] - document - SECURITY.md
-- [[CI Security Scanning Toolchain]] - concept - SECURITY.md
-- [[Compliance Alignment]] - document - SECURITY.md
-- [[Daily CVE Sync + Page Update Workflow]] - document - .github/workflows/update-cve-page.yml
-- [[Emergency Response]] - document - SECURITY.md
-- [[Kill Switch Operations]] - concept - CHEATSHEET.md
-- [[Layer 1 — Core Pipeline (P0)]] - document - SECURITY.md
-- [[Layer 2 — Middleware (P1)]] - document - SECURITY.md
-- [[Layer 3 — Output Protection]] - document - SECURITY.md
-- [[Layer 4 — Tool & Agent Control]] - document - SECURITY.md
-- [[Layer 5 — Network & Egress]] - document - SECURITY.md
-- [[Layer 6 — File & Memory Integrity]] - document - SECURITY.md
-- [[Layer 7 — Infrastructure & Supply Chain]] - document - SECURITY.md
-- [[Monitor Mode Warning]] - document - SECURITY.md
-- [[Pinned Vendor Versions Single Source of Truth (dockerversions.env)]] - rationale - .github/workflows/update-cve-page.yml
-- [[Reporting a Vulnerability]] - document - SECURITY.md
-- [[Response Timeline]] - document - SECURITY.md
-- [[Security Architecture_6]] - document - SECURITY.md
-- [[Security Scanning]] - document - SECURITY.md
-- [[Supported Versions]] - document - SECURITY.md
-- [[Upstream Agent CVE Tracking]] - document - SECURITY.md
+- [[4. Function Call Exposure (XML Leak)]] - document - docs/project/REPORTED_ISSUES.md
+- [[5. ContextGuard False Positives (Collaborator Block)]] - document - docs/project/TELEGRAM_ISSUES.md
+- [[5. `main.py` Async Bug in Email Module]] - document - docs/project/REPORTED_ISSUES.md
+- [[6. SSH Bypass in `is_auto_approved`]] - document - docs/project/REPORTED_ISSUES.md
+- [[6. iMessage Integration Permissions]] - document - docs/project/TELEGRAM_ISSUES.md
+- [[7. CI Safety Issue Pytest Exit Codes Swallowed]] - document - docs/project/REPORTED_ISSUES.md
+- [[7. SMTP Port Blocks (Email Failures)]] - document - docs/project/TELEGRAM_ISSUES.md
+- [[8. ForwardResponse Type Mismatch]] - document - docs/project/REPORTED_ISSUES.md
+- [[🟠 HIGH Security & Core Logic Issues]] - document - docs/project/REPORTED_ISSUES.md
+- [[🟠 HIGH Security & Logic Issues]] - document - docs/project/TELEGRAM_ISSUES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,12 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 195]]
-- 1 edge to [[_COMMUNITY_Community 192]]
-- 1 edge to [[_COMMUNITY_Community 441]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 614]]
+- 1 edge to [[_COMMUNITY_Community 960]]
 
 ## Top bridge nodes
-- [[AgentShroud™ Security Policy]] - degree 14, connects to 3 communities
-- [[Kill Switch Operations]] - degree 2, connects to 1 community
-- [[7-Layer Security Architecture]] - degree 2, connects to 1 community
+- [[🟠 HIGH Security & Logic Issues]] - degree 10, connects to 2 communities
+- [[🟠 HIGH Security & Core Logic Issues]] - degree 6, connects to 1 community

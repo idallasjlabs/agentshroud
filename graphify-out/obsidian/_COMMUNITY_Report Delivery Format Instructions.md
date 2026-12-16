@@ -23,7 +23,7 @@ members: 22
 - [[Markdown version (for Telegram + archival)]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
 - [[Quick checklist]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
 - [[Report Delivery Format Instructions]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
-- [[Rules_12]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
+- [[Rules_42]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
 - [[Sending via email]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
 - [[Source Verification Policy]] - rationale - docker/config/openclaw/cron/templates/html-report-instructions.md
 - [[Source Verification Policy (MANDATORY)]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md

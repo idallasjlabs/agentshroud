@@ -12,7 +12,7 @@ tags:
 # Brand Colors
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
 - [[Color Palette]] - `contains` [EXTRACTED]
 - [[Primary Color]] - `contains` [EXTRACTED]
 

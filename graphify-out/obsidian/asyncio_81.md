@@ -1,28 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/ApprovalRequest
 ---
 
 # asyncio
 
 ## Connections
-- [[test_alerts_summary_empty()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_requires_auth()]] - `references` [EXTRACTED]
-- [[test_alerts_summary_with_alerts()]] - `references` [EXTRACTED]
-- [[test_logs_recent_requires_auth()]] - `references` [EXTRACTED]
-- [[test_logs_recent_returns_entries()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_clamped()]] - `references` [EXTRACTED]
-- [[test_logs_recent_tail_param()]] - `references` [EXTRACTED]
-- [[test_proxy_status_includes_pipeline_stats()]] - `references` [EXTRACTED]
-- [[test_proxy_status_requires_auth()]] - `references` [EXTRACTED]
-- [[test_proxy_status_returns_stats()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_online()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_requires_auth()]] - `references` [EXTRACTED]
-- [[test_ssh_hosts_returns_hosts()]] - `references` [EXTRACTED]
+- [[dot-test_both_owner_dm_and_group_notified()]] - `references` [EXTRACTED]
+- [[dot-test_default_send_stub_returns_ok()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_no_group_side_effect()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_routes_only_to_owner()]] - `references` [EXTRACTED]
+- [[dot-test_group_chat_receives_thread_reply()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_contains_action_type()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_references_group_chat_id()]] - `references` [EXTRACTED]
+- [[dot-test_owner_receives_dm_for_group_approval()]] - `references` [EXTRACTED]
+- [[dot-test_route_approval_auto_detects_group_context()]] - `references` [EXTRACTED]
+- [[dot-test_router_works_without_send_fn()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

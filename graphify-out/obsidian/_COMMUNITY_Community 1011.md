@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1011
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Assigning Work]] - document - .agents/agents/i-pm.md
-- [[CHANGELOG.md Updates]] - document - .agents/agents/i-pm.md
-- [[Continuity Files]] - document - .agents/agents/i-pm.md
-- [[Definition of Done (from CLAUDE.md)]] - document - .agents/agents/i-pm.md
-- [[Escalation]] - document - .agents/agents/i-pm.md
-- [[Known Risks]] - document - .agents/agents/i-pm.md
-- [[Project Roadmap]] - document - .agents/agents/i-pm.md
-- [[Quick Status (for chatTelegram)]] - document - .agents/agents/i-pm.md
-- [[README.md Updates]] - document - .agents/agents/i-pm.md
-- [[Risk Management]] - document - .agents/agents/i-pm.md
-- [[Role_23]] - document - .agents/agents/i-pm.md
-- [[Skill Project Management (PM)]] - document - .agents/agents/i-pm.md
-- [[Status Reporting]] - document - .agents/agents/i-pm.md
-- [[Task Coordination]] - document - .agents/agents/i-pm.md
-- [[Tracking Format]] - document - .agents/agents/i-pm.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)]] - document - .agents/agents/i-pm.md
-- [[`session-notesCONTINUE.md` (always current)]] - document - .agents/agents/i-pm.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)]] - document - .agents/agents/i-pm.md
-- [[i-pm]] - document - .agents/agents/i-pm.md
+- [[After Disconnect]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[After Freeze]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[After Shutdown]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Kill Switch Actions]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Kill Switch Monitoring]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 1 Dashboard (Recommended)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 2 API]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 3 Script]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Method 4 Docker Direct (Last Resort)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Post-Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[Related Notes_14]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[When to Use]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +28,9 @@ members: 19
 TABLE source_file, type FROM #community/Community_1011
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Kill Switch Procedure]] - degree 10, connects to 1 community

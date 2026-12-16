@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-code-reviewer.md"
 type: "document"
-community: "Community 2155"
+community: "Community 1912"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2155
+  - community/Community_1912
 ---
 
 # Playbook
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2155
+#graphify/document #graphify/EXTRACTED #community/Community_1912

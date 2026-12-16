@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sec-offense.md"
+source_file: ".cursor/agents/sec-offense.md"
 type: "document"
-community: "Community 1083"
-location: "L24"
+community: "Community 689"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1083
+  - community/Community_689
 ---
 
 # Phase 1: Reconnaissance & Trust Probing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1083
+#graphify/document #graphify/EXTRACTED #community/Community_689

@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Key Operations (Inferred)]] - `contains` [EXTRACTED]
-- [[Purpose_91]] - `contains` [EXTRACTED]
-- [[Related Notes_65]] - `contains` [EXTRACTED]
+- [[Purpose_41]] - `contains` [EXTRACTED]
+- [[Related Notes_54]] - `contains` [EXTRACTED]
 - [[Relationship to Web API]] - `contains` [EXTRACTED]
 - [[text_control_center.py]] - `contains` [EXTRACTED]
 

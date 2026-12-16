@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[2026.7.1-2' is AgentShroud's own rebuild counter, not upstream semver. An…]] - `rationale_for` [EXTRACTED]
 - [[TestPlanRemediation]] - `method` [EXTRACTED]
-- [[_entry()_1]] - `calls` [EXTRACTED]
+- [[_entry()]] - `calls` [EXTRACTED]
 - [[plan_remediation()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/plan_remediation

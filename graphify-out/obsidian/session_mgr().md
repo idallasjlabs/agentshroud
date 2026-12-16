@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[UserSessionManager]] - `uses` [INFERRED]
-- [[fixture_65]] - `references` [EXTRACTED]
+- [[fixture_86]] - `references` [EXTRACTED]
 - [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

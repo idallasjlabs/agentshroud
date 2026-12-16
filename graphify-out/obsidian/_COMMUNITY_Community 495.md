@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 495
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_48]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Brand Audit Checklist_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Brand System Components_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Color Token Definition_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Core Discipline Audit → Define → Apply → Enforce_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Deck  Slide Master Rules_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Dependencies_36]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Diagram Theme Block (Mermaid)_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[File & Directory Conventions_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[HTML  CSS Brand Variables_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Patterns by Output Type_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Role_224]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Rules_50]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[SKILL_84]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Skill Branding Specialist (BS)_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Typography Scale_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Validate contrast ratio_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
-- [[Voice & Tone Guide_6]] - document - docker/config/hermes/skills/i-bs/SKILL.md
+- [[Guardrails_35]] - document - .github/agents/i-odev.agent.md
+- [[Invocation_19]] - document - .github/agents/i-odev.agent.md
+- [[Jira ticket — every development batch gets one_11]] - document - .github/agents/i-odev.agent.md
+- [[Mode A — Single task_11]] - document - .github/agents/i-odev.agent.md
+- [[Mode B — Comprehensive review sweep_13]] - document - .github/agents/i-odev.agent.md
+- [[Reviewers and fixer available to you_11]] - document - .github/agents/i-odev.agent.md
+- [[Role_216]] - document - .github/agents/i-odev.agent.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - document - .github/agents/i-odev.agent.md
+- [[Step 1 — Sync and confirm clean state_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 10 — Notify the owner_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 11 — Merge (only on explicit owner instruction)_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 12 — Clean up_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 2 — Create a branch + worktree_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 2b — Create the Jira ticket_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 3 — Write and edit code_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 4 — Test and lint_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 5 — Multi-LLM review_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 6 — Build and validate containers_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 7 — Update documentation and website_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 8 — Update the knowledge graph_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 9 — Push and open the PR_11]] - document - .github/agents/i-odev.agent.md
+- [[Step 9b — Update the Jira ticket with the PR link_11]] - document - .github/agents/i-odev.agent.md
+- [[Tools you have for this workflow_11]] - document - .github/agents/i-odev.agent.md
+- [[i-odev.agent]] - document - .github/agents/i-odev.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +39,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_495
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 174]]
-
-## Top bridge nodes
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_6]] - degree 10, connects to 1 community
-- [[Skill Branding Specialist (BS)_6]] - degree 8, connects to 1 community
-- [[Validate contrast ratio_6]] - degree 2, connects to 1 community

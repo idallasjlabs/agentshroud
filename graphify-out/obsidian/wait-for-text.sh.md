@@ -12,7 +12,7 @@ tags:
 # wait-for-text.sh
 
 ## Connections
-- [[usage()_6]] - `defines` [EXTRACTED]
+- [[usage()_7]] - `defines` [EXTRACTED]
 - [[wait-for-text.sh script]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/wait-for-textsh

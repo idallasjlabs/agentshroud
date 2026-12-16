@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 1105
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_real_world_agent_responses()]] - code - gateway/tests/test_outbound_filter.py
-- [[.test_with_pii_sanitizer_compatibility()]] - code - gateway/tests/test_outbound_filter.py
-- [[Categories of information that may need filtering.]] - rationale - gateway/security/outbound_filter.py
-- [[InfoCategory]] - code - gateway/security/outbound_filter.py
-- [[Integration tests with other security components.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Test that outbound filter works alongside PII sanitizer.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Test with realistic agent response patterns.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[TestIntegration]] - code - gateway/tests/test_outbound_filter.py
-- [[test_outbound_filter.py]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_default_revert_minutes_is_30()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_invalid_mode_returns_400()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_response_includes_previous_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_response_includes_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_revert_minutes_clamped_max()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_revert_minutes_clamped_min()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_enforce_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_monitor_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_observatory_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[TestSetMode]] - code - gateway/tests/test_observatory_mode.py
+- [[revert_after_minutes above 480 is clamped to 480.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[revert_after_minutes below 1 is clamped to 1.]] - rationale - gateway/tests/test_observatory_mode.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[InfoCategory]] - degree 9, connects to 5 communities
-- [[test_outbound_filter.py]] - degree 5, connects to 3 communities
-- [[TestIntegration]] - degree 6, connects to 1 community
-- [[.test_with_pii_sanitizer_compatibility()]] - degree 3, connects to 1 community
-- [[.test_real_world_agent_responses()]] - degree 3, connects to 1 community
+- [[TestSetMode]] - degree 10, connects to 1 community

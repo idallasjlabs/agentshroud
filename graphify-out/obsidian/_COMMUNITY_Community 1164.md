@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1164
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[SubagentMonitor._log_event]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.check_tool_usage]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.deregister]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.kill_agent]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.kill_all]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.register_spawn]] - code - gateway/security/subagent_monitor.py
+- [[(method, path) for every non-destructive route declaring a requestBody.]] - rationale - gateway/tests/test_api_contract_fuzz.py
+- [[Schema-driven contract fuzzing for the ingestdata-plane API (SCRUM-76).…]] - rationale - gateway/tests/test_api_contract_fuzz.py
+- [[_deep_nest()]] - code - gateway/tests/test_api_contract_fuzz.py
+- [[_fuzzable_endpoints()]] - code - gateway/tests/test_api_contract_fuzz.py
+- [[client()_4]] - code - gateway/tests/test_api_contract_fuzz.py
+- [[fixture_27]] - code
+- [[parametrize_4]] - code
+- [[test_api_contract_fuzz.py]] - code - gateway/tests/test_api_contract_fuzz.py
+- [[test_destructive_routes_are_excluded()]] - code - gateway/tests/test_api_contract_fuzz.py
+- [[test_endpoint_survives_adversarial_body()]] - code - gateway/tests/test_api_contract_fuzz.py
+- [[test_fuzz_surface_is_nonempty()]] - code - gateway/tests/test_api_contract_fuzz.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +26,9 @@ members: 6
 TABLE source_file, type FROM #community/Community_1164
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 18]]
+
+## Top bridge nodes
+- [[client()_4]] - degree 3, connects to 1 community

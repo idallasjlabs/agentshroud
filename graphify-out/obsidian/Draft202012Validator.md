@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/profiles.py"
+source_file: ""
 type: "code"
-community: "Community 80"
-location: "L83"
+community: "Community 3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_3
 ---
 
 # Draft202012Validator
 
 ## Connections
-- [[PIIConfig]] - `uses` [INFERRED]
 - [[_parse()]] - `references` [EXTRACTED]
 - [[_schema_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/ingest_api/routes/approval.py"
+source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
 community: "fastapi.md"
-location: "L34"
+location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Auth dependency that uses the app state config.
 
 ## Connections
-- [[auth_dep()_1]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/fastapimd

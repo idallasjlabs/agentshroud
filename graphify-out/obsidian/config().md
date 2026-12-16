@@ -1,19 +1,22 @@
 ---
-source_file: "gateway/tests/test_key_vault.py"
+source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "KeyVault"
-location: "L20"
+community: "MCPPermissionManager"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/KeyVault
+  - graphify/INFERRED
+  - community/MCPPermissionManager
 ---
 
 # config()
 
 ## Connections
-- [[KeyVaultConfig]] - `uses` [INFERRED]
-- [[fixture_30]] - `references` [EXTRACTED]
-- [[test_key_vault.py]] - `contains` [EXTRACTED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[MCPToolConfig]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[fixture_62]] - `references` [EXTRACTED]
+- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/INFERRED #community/MCPPermissionManager

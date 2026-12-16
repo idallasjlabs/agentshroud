@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "rationale"
-community: "fastapi.md"
+community: "RateLimiter"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/RateLimiter
 ---
 
 # Test rate limiter cleans up old requests
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_rate_limiter_window_cleanup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/fastapimd
+#graphify/rationale #graphify/EXTRACTED #community/RateLimiter

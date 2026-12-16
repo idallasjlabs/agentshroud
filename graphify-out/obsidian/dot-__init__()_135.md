@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/citation_verifier.py"
+source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "make_httpx_fetcher"
-location: "L126"
+community: "FileSandbox"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_httpx_fetcher
+  - community/FileSandbox
 ---
 
 # .__init__()
 
 ## Connections
-- [[CitationVerifier]] - `method` [EXTRACTED]
-- [[Fetcher]] - `references` [EXTRACTED]
+- [[FileSandbox]] - `method` [EXTRACTED]
+- [[FileSandboxConfig]] - `references` [EXTRACTED]
+- [[PIIScanner]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

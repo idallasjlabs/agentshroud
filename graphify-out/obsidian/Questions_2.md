@@ -1,17 +1,17 @@
 ---
-source_file: "CONTRIBUTING.md"
+source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Contributing to AgentShroud™"
-location: "L98"
+community: "GitHub Copilot CLI Setup Guide"
+location: "L440"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Contributing_to_AgentShroud
+  - community/GitHub_Copilot_CLI_Setup_Guide
 ---
 
 # Questions?
 
 ## Connections
-- [[Contributing to AgentShroud™]] - `contains` [EXTRACTED]
+- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Contributing_to_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/GitHub_Copilot_CLI_Setup_Guide

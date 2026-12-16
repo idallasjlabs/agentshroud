@@ -17,16 +17,16 @@ members: 32
 - [[Architecture Diagram_1]] - document - docker/QUICKSTART.md
 - [[Check File Permissions]] - document - docker/QUICKSTART.md
 - [[Check Status_1]] - document - docker/QUICKSTART.md
-- [[Container Won't Start_1]] - document - docker/QUICKSTART.md
+- [[Container Won't Start_2]] - document - docker/QUICKSTART.md
 - [[Firmware setup (ESP32-S3-BOX-3)]] - document - docker/QUICKSTART.md
 - [[Gateway Returns 401 Unauthorized]] - document - docker/QUICKSTART.md
 - [[Graceful Shutdown_1]] - document - docker/QUICKSTART.md
 - [[Hermes Setup (full profile only)]] - document - docker/QUICKSTART.md
 - [[Launch the Stack]] - document - docker/QUICKSTART.md
-- [[Next Steps_6]] - document - docker/QUICKSTART.md
+- [[Next Steps_12]] - document - docker/QUICKSTART.md
 - [[Nuclear Option (Reset Everything)]] - document - docker/QUICKSTART.md
 - [[OpenClaw Not Responding]] - document - docker/QUICKSTART.md
-- [[Prerequisites_6]] - document - docker/QUICKSTART.md
+- [[Prerequisites_18]] - document - docker/QUICKSTART.md
 - [[QUICKSTART_1]] - document - docker/QUICKSTART.md
 - [[Security Validation_1]] - document - docker/QUICKSTART.md
 - [[Server-side setup]] - document - docker/QUICKSTART.md
@@ -34,10 +34,10 @@ members: 32
 - [[Start Everything]] - document - docker/QUICKSTART.md
 - [[Step 1 Add Your API Key]] - document - docker/QUICKSTART.md
 - [[Stop the Stack_1]] - document - docker/QUICKSTART.md
-- [[Success Criteria]] - document - docker/QUICKSTART.md
+- [[Success Criteria_2]] - document - docker/QUICKSTART.md
 - [[Test the System]] - document - docker/QUICKSTART.md
-- [[Troubleshooting_13]] - document - docker/QUICKSTART.md
-- [[Verify]] - document - docker/QUICKSTART.md
+- [[Troubleshooting_63]] - document - docker/QUICKSTART.md
+- [[Verify_1]] - document - docker/QUICKSTART.md
 - [[Verify Isolation]] - document - docker/QUICKSTART.md
 - [[Voice Terminal (optional — ESP32-S3-BOX-3 + Hermes)]] - document - docker/QUICKSTART.md
 

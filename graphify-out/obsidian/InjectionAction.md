@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "ToolResultInjectionScanner"
+community: "tool_result_injection.py"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/tool_result_injectionpy
 ---
 
 # InjectionAction
 
 ## Connections
-- [[Enum_17]] - `inherits` [EXTRACTED]
+- [[Enum_32]] - `inherits` [EXTRACTED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[TestContextGuardInPipeline]] - `uses` [INFERRED]
 - [[TestHighSeverity]] - `uses` [INFERRED]
 - [[TestSanitization]] - `uses` [INFERRED]
 - [[TestToolResultInjectionScanner]] - `uses` [INFERRED]
-- [[pipeline.py_1]] - `imports` [EXTRACTED]
-- [[str_8]] - `inherits` [EXTRACTED]
+- [[pipeline.py]] - `imports` [EXTRACTED]
+- [[str_18]] - `inherits` [EXTRACTED]
 - [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 - [[test_tool_injection_scan.py]] - `imports` [EXTRACTED]
 - [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy

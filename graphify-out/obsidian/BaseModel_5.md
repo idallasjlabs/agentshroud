@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/EdgeStore
 ---
 
 # BaseModel
@@ -18,9 +18,9 @@ tags:
 - [[LedgerConfig]] - `inherits` [EXTRACTED]
 - [[PIIConfig]] - `inherits` [EXTRACTED]
 - [[RouterConfig]] - `inherits` [EXTRACTED]
-- [[SecurityConfig_1]] - `inherits` [EXTRACTED]
+- [[SecurityConfig_4]] - `inherits` [EXTRACTED]
 - [[SecurityModuleConfig]] - `inherits` [EXTRACTED]
 - [[ToolRiskConfig]] - `inherits` [EXTRACTED]
 - [[ToolRiskPolicy]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

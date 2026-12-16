@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-code-reviewer.md"
 type: "document"
-community: "Community 2103"
+community: "Community 1793"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2103
+  - community/Community_1793
 ---
 
 # Testing types owned (priority order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2103
+#graphify/document #graphify/EXTRACTED #community/Community_1793

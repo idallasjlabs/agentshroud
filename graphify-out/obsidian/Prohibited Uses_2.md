@@ -1,17 +1,17 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 231"
-location: "L244"
+community: "Community 1813"
+location: "L171"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_231
+  - community/Community_1813
 ---
 
 # Prohibited Uses
 
 ## Connections
-- [[Co-Branding Guidelines]] - `contains` [EXTRACTED]
+- [[Brand Approval Process]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_231
+#graphify/document #graphify/EXTRACTED #community/Community_1813

@@ -12,7 +12,7 @@ tags:
 # _adf_paragraph()
 
 ## Connections
-- [[build_comment_payload()]] - `calls` [EXTRACTED]
+- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
 - [[jira_weekly_review.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-security-reviewer.agent.md"
+source_file: ".agents/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 2243"
-location: "L11"
+community: "Community 2071"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2243
+  - community/Community_2071
 ---
 
 # security-reviewer
 
 ## Connections
-- [[i-security-reviewer.agent]] - `contains` [EXTRACTED]
+- [[.agentsagentsi-security-reviewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2243
+#graphify/document #graphify/EXTRACTED #community/Community_2071

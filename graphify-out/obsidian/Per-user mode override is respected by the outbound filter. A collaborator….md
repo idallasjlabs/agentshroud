@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
 community: "MiddlewareResult"
-location: "L9646"
+location: "L9762"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ci.md"
+source_file: ".github/agents/i-ci.agent.md"
 type: "document"
-community: "Community 2274"
-location: "L7"
+community: "Community 2265"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2274
+  - community/Community_2265
 ---
 
 # Skill: ci
 
 ## Connections
-- [[i-ci_2]] - `contains` [EXTRACTED]
+- [[i-ci.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2274
+#graphify/document #graphify/EXTRACTED #community/Community_2265

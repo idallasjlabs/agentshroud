@@ -10,7 +10,7 @@ members: 37
 ## Members
 - [[dot-age_days()]] - code - gateway/security/key_rotation.py
 - [[dot-is_in_grace_period()]] - code - gateway/security/key_rotation.py
-- [[dot-manager()_2]] - code - gateway/tests/test_key_rotation.py
+- [[dot-manager()]] - code - gateway/tests/test_key_rotation.py
 - [[dot-sample_credential()]] - code - gateway/tests/test_key_rotation.py
 - [[dot-setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
 - [[dot-should_rotate()]] - code - gateway/security/key_rotation.py
@@ -44,7 +44,7 @@ members: 37
 - [[Whether credential age warrants a warning.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential needs rotation based on age.]] - rationale - gateway/security/key_rotation.py
-- [[fixture_143]] - code
+- [[fixture_17]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,11 +57,11 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_KeyRotationConfig]]
 - 8 edges to [[_COMMUNITY_test_key_rotation.py]]
 - 4 edges to [[_COMMUNITY_KeyRotationManager]]
-- 3 edges to [[_COMMUNITY_asyncio_4]]
+- 3 edges to [[_COMMUNITY_asyncio_2]]
 
 ## Top bridge nodes
 - [[CredentialInfo]] - degree 25, connects to 4 communities
 - [[TestKeyRotationManager]] - degree 13, connects to 3 communities
 - [[dot-setup_manager_with_credential()]] - degree 7, connects to 3 communities
 - [[TestCredentialInfo]] - degree 8, connects to 2 communities
-- [[dot-manager()_2]] - degree 5, connects to 2 communities
+- [[dot-manager()]] - degree 5, connects to 2 communities

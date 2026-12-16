@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "TestAtomicRegistryWrites"
+community: "middleware.py"
 location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAtomicRegistryWrites
+  - community/middlewarepy
 ---
 
 # .test_atomic_save_never_leaves_partial_registry_on_crash()
@@ -16,4 +16,4 @@ tags:
 - [[TestAtomicRegistryWrites]] - `method` [EXTRACTED]
 - [[boom()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAtomicRegistryWrites
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

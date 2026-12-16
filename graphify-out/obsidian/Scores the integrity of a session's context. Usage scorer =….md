@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "rationale"
-community: "context_guard.py"
+community: "test_context_integrity.py"
 location: "L50"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/test_context_integritypy
 ---
 
 # Scores the integrity of a session's context. Usage:: scorer =…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ContextIntegrityScorer]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/context_guardpy
+#graphify/rationale #graphify/EXTRACTED #community/test_context_integritypy

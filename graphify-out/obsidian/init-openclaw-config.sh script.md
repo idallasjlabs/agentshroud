@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_oc_config_set()]] - `calls` [EXTRACTED]
-- [[_sha256()_1]] - `calls` [EXTRACTED]
+- [[_sha256()_2]] - `calls` [EXTRACTED]
 - [[init-openclaw-config.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/init-openclaw-configsh

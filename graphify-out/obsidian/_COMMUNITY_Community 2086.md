@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2086
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Mnemosyne — Retention Engineer_1]] - document - .agents/skills/mnemosyne/README.md
-- [[Purpose_29]] - document - .agents/skills/mnemosyne/README.md
-- [[README_29]] - document - .agents/skills/mnemosyne/README.md
-- [[Related Skills_35]] - document - .agents/skills/mnemosyne/README.md
-- [[Usage_35]] - document - .agents/skills/mnemosyne/README.md
+- [[.agentsskillsi-observabilitySKILL]] - document - .agents/skills/i-observability/SKILL.md
+- [[Skill observability]] - document - .agents/skills/i-observability/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

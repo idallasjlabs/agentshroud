@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/playwright.md"
+source_file: "docker/config/hermes/skills/i-sad/README.md"
 type: "document"
-community: "Playwright"
-location: "L15"
+community: "System Audit Documentation"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Playwright
+  - community/System_Audit_Documentation
 ---
 
 # Purpose
 
 ## Connections
-- [[Playwright_3]] - `contains` [EXTRACTED]
+- [[System Audit Documentation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Playwright
+#graphify/document #graphify/EXTRACTED #community/System_Audit_Documentation

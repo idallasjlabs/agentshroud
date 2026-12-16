@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
 type: "document"
-community: "auth.py"
+community: "forwarder.py"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/authpy
+  - community/forwarderpy
 ---
 
 # Responsibilities
 
 ## Connections
-- [[auth.py_1]] - `contains` [EXTRACTED]
+- [[forwarder.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/authpy
+#graphify/document #graphify/EXTRACTED #community/forwarderpy

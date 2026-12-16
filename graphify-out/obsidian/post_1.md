@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "fastapi.md"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/managementpy
 ---
 
 # post
 
 ## Connections
-- [[decide_approval()]] - `references` [EXTRACTED]
-- [[submit_approval_request()]] - `references` [EXTRACTED]
+- [[rotate_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/managementpy

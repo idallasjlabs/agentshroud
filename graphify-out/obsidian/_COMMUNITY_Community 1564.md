@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Community 1564
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[description of what this does_3]] - document - .github/agents/i-athena.agent.md
-- [[Athena — Knowledge Distiller_4]] - document - .github/agents/i-athena.agent.md
-- [[Input Requirements_31]] - document - .github/agents/i-athena.agent.md
-- [[Output Format_43]] - document - .github/agents/i-athena.agent.md
-- [[Persona_24]] - document - .github/agents/i-athena.agent.md
-- [[Quality Checklist_28]] - document - .github/agents/i-athena.agent.md
-- [[Role_114]] - document - .github/agents/i-athena.agent.md
-- [[System Prompt_24]] - document - .github/agents/i-athena.agent.md
-- [[User Prompt Template_12]] - document - .github/agents/i-athena.agent.md
-- [[cheatsheet_3]] - document - .github/agents/i-athena.agent.md
-- [[i-athena.agent]] - document - .github/agents/i-athena.agent.md
-- [[show_notes_3]] - document - .github/agents/i-athena.agent.md
+- [[AGENTSHROUD standard character mark]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Class 42 — Software as a Service (SaaS)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Class 9 — Computer Software]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Class 9 — Downloadable Computer Software]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Filing Basis (Section 1(a) Use in Commerce  1(b) Intent to Use)]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 3 GOODS AND SERVICES]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +21,9 @@ members: 12
 TABLE source_file, type FROM #community/Community_1564
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 928]]
+
+## Top bridge nodes
+- [[SECTION 3 GOODS AND SERVICES]] - degree 3, connects to 1 community

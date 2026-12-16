@@ -15,6 +15,6 @@ tags:
 - [[dot-_detector_with_fake()]] - `calls` [EXTRACTED]
 - [[DifferentialPIIDetector]] - `references` [EXTRACTED]
 - [[TestPresidioPathContract]] - `method` [EXTRACTED]
-- [[_FakeRecognizerResult_1]] - `calls` [EXTRACTED]
+- [[_FakeRecognizerResult]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract

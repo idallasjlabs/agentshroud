@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "EdgeStore"
-location: "L115"
+community: "AgentRegistry"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/AgentRegistry
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
-- [[Path_55]] - `references` [EXTRACTED]
+- [[AgentRegistry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1775
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[esp_err.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/esp_err.h
+- [[_cr_plugin_works()]] - code - scripts/lib/container-runtime.sh
+- [[container-runtime.sh]] - code - scripts/lib/container-runtime.sh
+- [[container-runtime.sh script]] - code - scripts/lib/container-runtime.sh
+- [[container_runtime_engine()]] - code - scripts/lib/container-runtime.sh
+- [[detect_container_runtime()]] - code - scripts/lib/container-runtime.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,10 @@ members: 1
 TABLE source_file, type FROM #community/Community_1775
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 77]]
+
+## Top bridge nodes
+- [[container-runtime.sh]] - degree 5, connects to 1 community
+- [[detect_container_runtime()]] - degree 3, connects to 1 community

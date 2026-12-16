@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
+community: ".test_logging"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/test_logging
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
+- [[dot-test_logging()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/test_logging

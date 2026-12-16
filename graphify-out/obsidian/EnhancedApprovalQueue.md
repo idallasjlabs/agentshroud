@@ -1,33 +1,33 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "test_mfa_guard.py"
+community: "EdgeStore"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # EnhancedApprovalQueue
 
 ## Connections
-- [[dot-__init__()_53]] - `references` [EXTRACTED]
-- [[dot-__init__()_152]] - `references` [EXTRACTED]
-- [[dot-__init__()_108]] - `method` [EXTRACTED]
+- [[dot-__init__()_87]] - `references` [EXTRACTED]
+- [[dot-__init__()_93]] - `references` [EXTRACTED]
+- [[dot-__init__()_91]] - `method` [EXTRACTED]
 - [[dot-_notify_telegram()]] - `method` [EXTRACTED]
 - [[dot-_schedule_timeout()]] - `method` [EXTRACTED]
 - [[dot-_timeout_request()]] - `method` [EXTRACTED]
 - [[dot-broadcast()]] - `method` [EXTRACTED]
-- [[dot-close()_8]] - `method` [EXTRACTED]
+- [[dot-close()_7]] - `method` [EXTRACTED]
 - [[dot-connect()_1]] - `method` [EXTRACTED]
 - [[dot-decide()]] - `method` [EXTRACTED]
-- [[dot-disconnect()_1]] - `method` [EXTRACTED]
+- [[dot-disconnect()]] - `method` [EXTRACTED]
 - [[dot-get_item()_1]] - `method` [EXTRACTED]
-- [[dot-get_pending()_1]] - `method` [EXTRACTED]
+- [[dot-get_pending()]] - `method` [EXTRACTED]
 - [[dot-get_policy_for_tier()]] - `method` [EXTRACTED]
 - [[dot-get_tool_risk_tier()]] - `method` [EXTRACTED]
-- [[dot-initialize()_1]] - `method` [EXTRACTED]
+- [[dot-initialize()]] - `method` [EXTRACTED]
 - [[dot-requires_approval()]] - `method` [EXTRACTED]
 - [[dot-submit()]] - `method` [EXTRACTED]
 - [[dot-submit_tool_request()_2]] - `method` [EXTRACTED]
@@ -59,17 +59,17 @@ tags:
 - [[env()]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
-- [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `uses` [INFERRED]
+- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - `uses` [INFERRED]
 - [[test_edge_approvals.py]] - `imports` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
 - [[test_mcp_policy.py]] - `imports` [EXTRACTED]
 - [[test_mfa_guard.py]] - `imports` [EXTRACTED]
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `uses` [INFERRED]
+- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

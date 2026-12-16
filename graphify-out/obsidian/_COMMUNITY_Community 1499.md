@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Community 1499
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Auth Preflight (run FIRST, before any other `sf` command)_2]] - document - .cursor/agents/sf.md
-- [[Command Map_3]] - document - .cursor/agents/sf.md
-- [[Data investigation_3]] - document - .cursor/agents/sf.md
-- [[Failed deploy triage_3]] - document - .cursor/agents/sf.md
-- [[Identity_6]] - document - .cursor/agents/sf.md
-- [[Operating Rules (non-negotiable)_3]] - document - .cursor/agents/sf.md
-- [[Output Format_40]] - document - .cursor/agents/sf.md
-- [[Risks_3]] - document - .cursor/agents/sf.md
-- [[Safe deploy_3]] - document - .cursor/agents/sf.md
-- [[Salesforce CLI (`sf`) Agent_3]] - document - .cursor/agents/sf.md
-- [[Verify the Environment_3]] - document - .cursor/agents/sf.md
-- [[Workflows_3]] - document - .cursor/agents/sf.md
-- [[sf_1]] - document - .cursor/agents/sf.md
+- [[._gen()]] - code - gateway/tests/test_main_endpoints.py
+- [[._patches()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_upstream_200_streams_sse_as_before()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_upstream_400_returns_400_with_body()]] - code - gateway/tests/test_main_endpoints.py
+- [[2026-10-16 a streaming request whose upstream answers 4xx must get that status…]] - rationale - gateway/tests/test_main_endpoints.py
+- [[TestStreamingProxyStatusPropagation]] - code - gateway/tests/test_main_endpoints.py
+- [[_g()]] - code - gateway/tests/test_main_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +22,14 @@ members: 13
 TABLE source_file, type FROM #community/Community_1499
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[.test_upstream_200_streams_sse_as_before()]] - degree 6, connects to 3 communities
+- [[.test_upstream_400_returns_400_with_body()]] - degree 6, connects to 3 communities
+- [[TestStreamingProxyStatusPropagation]] - degree 7, connects to 2 communities

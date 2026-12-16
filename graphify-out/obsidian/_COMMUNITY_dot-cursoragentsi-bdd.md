@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-bdd]] - document - .cursor/agents/i-bdd.md
-- [[Skill bdd_3]] - document - .cursor/agents/i-bdd.md
+- [[Skill bdd_2]] - document - .cursor/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

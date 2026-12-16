@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 613
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Configuration  Environment Variables_18]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Function Details_24]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Key Classes  Functions_27]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Key Differences from DockerEngine]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.__init__(cli)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine._detect_compose()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.compose_up(file, detach)  compose_down(file)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.generate_systemd(name)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.health_check()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.ps(all)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.run(image, name, , volumes, ...)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Purpose_145]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Related_31]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Responsibilities_29]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[podman_engine.py_2]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[podman_engine.py_1]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[1. Accomplishments This Phase_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[2. Security Value Audit_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[3. Remaining Work — Prioritized by Value_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[4. Risks & Gaps_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[AgentShroud Phase Review — 2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Critical]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Design Decisions to Reconsider]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[High]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Medium]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Summary_49]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[featureterminal-control-center (1 commit)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[featureweb-control-center (2 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p0pipeline-wiring (4 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p1middleware-modules (3 commits, builds on p0)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p2network-modules (3 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p3infra-modules (0 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[phase-review-2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[⚠️ Partial Value  Needs Hardening]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[✅ Genuine Security Value_1]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[🚫 Security Theater]] - document - docs/planning/reviews/phase-review-2026-02-23.md
 
 ## Live Query (requires Dataview plugin)
 

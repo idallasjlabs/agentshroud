@@ -12,11 +12,11 @@ tags:
 # MCPPolicyEngine
 
 ## Connections
-- [[dot-__init__()_129]] - `method` [EXTRACTED]
-- [[dot-_decide()]] - `method` [EXTRACTED]
-- [[dot-_tier_for()]] - `method` [EXTRACTED]
-- [[dot-enforce()]] - `method` [EXTRACTED]
-- [[dot-evaluate()]] - `method` [EXTRACTED]
+- [[dot-__init__()_131]] - `method` [EXTRACTED]
+- [[dot-_decide()_1]] - `method` [EXTRACTED]
+- [[dot-_tier_for()_1]] - `method` [EXTRACTED]
+- [[dot-enforce()_1]] - `method` [EXTRACTED]
+- [[dot-evaluate()_1]] - `method` [EXTRACTED]
 - [[dot-test_engine_allows_known_server_under_default()]] - `calls` [EXTRACTED]
 - [[dot-test_engine_denies_unknown_server_under_default()]] - `calls` [EXTRACTED]
 - [[dot-test_engine_requires_approval_for_destructive_tool_on_known_server()]] - `calls` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[Decides allow  deny  require-approval for MCP tool calls. Usage engine =…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `uses` [INFERRED]
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
-- [[engine()]] - `uses` [INFERRED]
+- [[engine()_1]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]

@@ -12,6 +12,6 @@ tags:
 # SessionManager.validate_event(session_id, source, event)
 
 ## Connections
-- [[Function Details_41]] - `contains` [EXTRACTED]
+- [[Function Details_22]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

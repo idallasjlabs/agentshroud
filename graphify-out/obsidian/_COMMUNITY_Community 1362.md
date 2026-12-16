@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 1362
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_five_all_pillars()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_baseline()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_with_wazuh()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreLoggingMonitoring_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Input Requirements_34]] - document - .agents/skills/oracle/SKILL.md
+- [[Oracle — Feedback Analyst_2]] - document - .agents/skills/oracle/SKILL.md
+- [[Output Format_49]] - document - .agents/skills/oracle/SKILL.md
+- [[Persona_28]] - document - .agents/skills/oracle/SKILL.md
+- [[Quality Checklist_34]] - document - .agents/skills/oracle/SKILL.md
+- [[Role_99]] - document - .agents/skills/oracle/SKILL.md
+- [[System Prompt_28]] - document - .agents/skills/oracle/SKILL.md
+- [[skillsoracleSKILL]] - document - .agents/skills/oracle/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +23,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1362
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 686]]
-
-## Top bridge nodes
-- [[TestScoreLoggingMonitoring_1]] - degree 4, connects to 1 community

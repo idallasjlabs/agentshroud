@@ -12,6 +12,6 @@ tags:
 # Container Architecture
 
 ## Connections
-- [[Development Environment]] - `contains` [EXTRACTED]
+- [[Development Environment_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Development_Team__Agile_Structure

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "asyncio"
-location: "L935"
+community: ".test_collaborator_web_access_imperative_with_url_queues_owner_approval"
+location: "L2004"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_collaborator_web_access_imperative_with_url_queues_owner_approval
 ---
 
 # _fake_send()
 
 ## Connections
-- [[dot-test_hermes_zero_stays_silent_via_all_agents()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

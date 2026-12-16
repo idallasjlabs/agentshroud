@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1435
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[SKILL_23]] - document - .agents/skills/i-devsecops/SKILL.md
-- [[Skill devsecops_1]] - document - .agents/skills/i-devsecops/SKILL.md
+- [[TABLE I Security Module Inventory (52 Modules)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[V-A. PII Sanitizer]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[V-B. Prompt Injection Defense]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[V-C. Credential Isolation]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[V-D. Encrypted Container Communication]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[V-E. DNS-Layer Enforcement]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[V-F. Tamper-Evident Audit]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[V. Security Modules]] - document - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +23,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1435
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 222]]
+
+## Top bridge nodes
+- [[V. Security Modules]] - degree 8, connects to 1 community

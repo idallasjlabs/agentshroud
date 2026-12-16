@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[All Dependencies_1]] - `contains` [EXTRACTED]
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Gateway_Python_Dependencies_gateway/requirementstxt

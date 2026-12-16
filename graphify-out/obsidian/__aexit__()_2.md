@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L119"
+community: "._fake_aiohttp"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/_fake_aiohttp
 ---
 
 # __aexit__()
 
 ## Connections
-- [[dot-test_get_wss_url_returns_url_on_success()]] - `contains` [EXTRACTED]
+- [[dot-_fake_aiohttp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/_fake_aiohttp

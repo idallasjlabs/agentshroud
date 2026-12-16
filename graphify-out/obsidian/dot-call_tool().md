@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "EdgeStore"
 location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/EdgeStore
 ---
 
 # .call_tool()
@@ -16,11 +16,11 @@ tags:
 - [[dot-_check_limits()]] - `calls` [EXTRACTED]
 - [[dot-_count_denial()]] - `calls` [EXTRACTED]
 - [[dot-_p0()]] - `calls` [EXTRACTED]
-- [[dot-_record()_1]] - `calls` [EXTRACTED]
+- [[dot-_record()_2]] - `calls` [EXTRACTED]
 - [[dot-_scrub()]] - `calls` [EXTRACTED]
 - [[dot-_strike()]] - `calls` [EXTRACTED]
 - [[dot-_visible_tools()]] - `calls` [EXTRACTED]
-- [[Any_50]] - `references` [EXTRACTED]
+- [[Any_31]] - `references` [EXTRACTED]
 - [[ApprovalContext]] - `calls` [EXTRACTED]
 - [[CallContext]] - `calls` [EXTRACTED]
 - [[EdgeCallPipeline]] - `method` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[_result()]] - `calls` [EXTRACTED]
 - [[canonical_bytes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

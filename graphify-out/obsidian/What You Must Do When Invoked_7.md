@@ -1,18 +1,18 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
+source_file: ".opencode/agents/graphify.md"
 type: "document"
-community: "Community 375"
-location: "L47"
+community: "Community 595"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_375
+  - community/Community_595
 ---
 
 # What You Must Do When Invoked
 
 ## Connections
-- [[graphify_11]] - `contains` [EXTRACTED]
+- [[graphify_7]] - `contains` [EXTRACTED]
 - [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_7]] - `contains` [EXTRACTED]
 - [[Step 1 - Ensure graphify is installed_7]] - `contains` [EXTRACTED]
 - [[Step 2 - Detect files_7]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Step 9 - Save manifest, update cost tracker, clean up, and report_7]] - `contains` [EXTRACTED]
 - [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_375
+#graphify/document #graphify/EXTRACTED #community/Community_595

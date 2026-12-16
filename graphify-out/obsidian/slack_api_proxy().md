@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Proxy bot Slack Web API calls through SecurityPipeline. Restricted to the…]] - `rationale_for` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
-- [[api_route_1]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
+- [[api_route]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

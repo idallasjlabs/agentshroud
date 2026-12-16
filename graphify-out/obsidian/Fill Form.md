@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/SKILL.md"
+source_file: ".agents/agents/browser.md"
 type: "document"
 community: "Browser — Secure Browser Automation"
-location: "L62"
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED

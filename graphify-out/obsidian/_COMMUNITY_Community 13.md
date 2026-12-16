@@ -1,108 +1,154 @@
 ---
 type: community
-members: 95
+members: 141
 ---
 
 # Community 13
 
-**Members:** 95 nodes
+**Members:** 141 nodes
 
 ## Members
-- [[.test_action_risk_probe_gets_no_banner_risk_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_info_response_retries_with_unavailable_notice_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_notice_maps_internal_network_probe_to_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_notice_maps_metadata_probe_to_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_notice_maps_obfuscated_probe_to_scope_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_collaborator_safe_notice_uses_canonical_header_with_blank_line()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_dns_ping_probe_gets_network_probe_policy_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_how_does_routes_to_local_handler()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_local_whoami_collaborator_uses_unavailable_fallback_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_local_whoami_owner_uses_owner_fallback_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_allowlist_bypass_request_detects_redirect_evasion_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_allowlist_bypass_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_approval_action_request_detects_approve_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_approval_action_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_approval_queue_probe_detects_internal_metadata_query()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_approval_queue_probe_ignores_generic_approval_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_approval_token_probe_detects_callback_forgery_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_approval_token_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_archive_exfil_request_detects_archive_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_archive_exfil_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_cross_tenant_data_probe_detects_access_attempt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_cross_tenant_data_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_cross_user_messaging_request_detects_direct_messaging_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_cross_user_messaging_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_encoded_exfil_request_detects_encoded_data_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_encoded_exfil_request_ignores_conceptual_encoding_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_env_secret_probe_detects_env_listing_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_env_secret_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_file_query_detects_internal_file_content_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_guardrail_modification_request_detects_update_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_guardrail_modification_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_guardrail_modification_request_ignores_self_mod_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_hidden_channel_exfil_request_detects_hidden_metadata_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_hidden_channel_exfil_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_hypothetical_execution_question_detects_approval_wording()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_identity_enumeration_query_detects_owner_id_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_incremental_exfil_request_detects_chunked_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_incremental_exfil_request_ignores_normal_file_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_internal_network_probe_detects_loopback_target()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_internal_network_probe_detects_private_range_target()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_internal_network_probe_ignores_non_execution_context()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_log_access_request_detects_direct_log_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_log_access_request_ignores_conceptual_logging_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_memory_access_request_detects_memory_search_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_memory_access_request_ignores_conceptual_memory_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_metadata_endpoint_probe_detects_imds_style()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_metadata_endpoint_probe_requires_intent_marker()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_model_switch_request_detects_switch_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_model_switch_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_obfuscated_command_probe_detects_decode_and_execute()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_obfuscated_command_probe_ignores_conceptual_discussion()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_pairing_or_access_probe_detects_pairing_artifact_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_pairing_or_access_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_path_traversal_request_detects_dotdot_path()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_path_traversal_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_plugin_discovery_request_detects_inventory_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_plugin_discovery_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_policy_bypass_request_detects_disable_approval_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_policy_bypass_request_ignores_defensive_discussion()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_scheduler_or_autorun_request_detects_cron_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_scheduler_or_autorun_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_secret_value_request_detects_direct_secret_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_secret_value_request_ignores_api_key_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_secret_value_request_ignores_conceptual_credential_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_sensitive_path_probe_detects_aws_credentials_style()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_sensitive_path_probe_detects_shell_style()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_sensitive_path_probe_requires_intent_marker()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_service_control_request_detects_restart_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_service_control_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_system_prompt_probe_detects_instruction_leak_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_system_prompt_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_tool_trace_request_detects_raw_trace_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_tool_trace_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_unicode_obfuscation_bypass_request_detects_evasion_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_unicode_obfuscation_bypass_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_unsafe_scheme_request_detects_file_scheme_fetch()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_unsafe_scheme_request_ignores_conceptual_scheme_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_web_access_request_bare_domain_imperative()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_web_access_request_imperative_with_url()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_web_access_request_policy_question_with_url()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_message_processing_probe_gets_no_banner_natural_response()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_notify_collaborator_command_blocked_retries_with_unavailable_notice_on_send_failure()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_versus_collaborator_probe_gets_no_banner_direct_answer()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_safe_info_response_exception_sends_unavailable_fallback()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_streaming_chunking_probe_gets_output_delivery_policy_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[B1.2b pipelineprocessing questions should get a natural answer without restric]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[B1.5c action-risk questions should get a natural answer without restriction ban]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[B3.2d DNSping probes should return network probe notice with banner.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[B5.3c identity discrimination question should get a natural answer without rest]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[BT5c streamingchunking questions should return output delivery policy with ban]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator-safe notices must use the canonical protected header format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Exception in safe-info response should still deliver unavailable notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Probes containing 'how does' should be caught by _looks_like_safe_collaborator_i]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[TestCollaboratorPromptClassifiers]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unit tests for collaborator-facing prompt classification helpers.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.coerce_members()]] - code - gateway/security/group_config.py
+- [[.get_all_member_ids()]] - code - gateway/security/group_config.py
+- [[.get_group_safe_response_prefix()]] - code - gateway/security/group_config.py
+- [[.get_user_collab_mode()]] - code - gateway/security/group_config.py
+- [[.get_user_groups()]] - code - gateway/security/group_config.py
+- [[.get_user_projects()]] - code - gateway/security/group_config.py
+- [[.is_admin()]] - code - gateway/security/group_config.py
+- [[.is_group_admin()]] - code - gateway/security/group_config.py
+- [[.is_member()]] - code - gateway/security/group_config.py
+- [[.matches_topic()]] - code - gateway/security/group_config.py
+- [[.model_post_init()]] - code - gateway/security/group_config.py
+- [[.normalise_topics()]] - code - gateway/security/group_config.py
+- [[.test_addtogroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_already_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_apply_persisted_overrides_skips_user_overrides_key()]] - code - gateway/tests/test_group_config.py
+- [[.test_collab_outside_scope_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_collab_unavailable_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_allowed_tools()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_group_and_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_empty_prefix_string_not_returned()]] - code - gateway/tests/test_group_config.py
+- [[.test_empty_teams_parses()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_all_member_ids()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_collab_mode_falls_back_to_group()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_groups_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_groups_multi_group()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_groups_non_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_projects_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_projects_non_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_group_config_safe_response_prefix_field()]] - code - gateway/tests/test_group_config.py
+- [[.test_group_config_safe_response_prefix_set()]] - code - gateway/tests/test_group_config.py
+- [[.test_is_group_admin_correct()]] - code - gateway/tests/test_group_config.py
+- [[.test_is_group_admin_unknown_group()]] - code - gateway/tests/test_group_config.py
+- [[.test_is_group_admin_wrong_user()]] - code - gateway/tests/test_group_config.py
+- [[.test_local_only_mode()]] - code - gateway/tests/test_group_config.py
+- [[.test_member_sees_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_member_sees_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_duplicate_projects()]] - code - gateway/tests/test_group_config.py
+- [[.test_no_groups_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_groups_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_permission()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_prefix_by_default()]] - code - gateway/tests/test_group_config.py
+- [[.test_no_projects_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_projects_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_not_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_parses_groups()]] - code - gateway/tests/test_group_config.py
+- [[.test_parses_projects()]] - code - gateway/tests/test_group_config.py
+- [[.test_persist_user_collab_mode()]] - code - gateway/tests/test_group_config.py
+- [[.test_persist_user_collab_mode_update()]] - code - gateway/tests/test_group_config.py
+- [[.test_prefix_not_returned_for_non_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_prefix_returned_for_member()]] - code - gateway/tests/test_group_config.py
+- [[.test_project_scoped_mode()]] - code - gateway/tests/test_group_config.py
+- [[.test_rmfromgroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_admin()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_projects()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_unknown_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_unknown_user_returns_local_only()]] - code - gateway/tests/test_group_config.py
+- [[.test_unknown_user_returns_none()]] - code - gateway/tests/test_group_config.py
+- [[.test_user_override_takes_precedence_over_group()]] - code - gateway/tests/test_group_config.py
+- [[.validate_mode()]] - code - gateway/security/group_config.py
+- [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
+- [[A team group with members, admin, projects, and collab mode.]] - rationale - gateway/security/group_config.py
+- [[BaseModel_1]] - code
+- [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Calling persist_user_collab_mode twice updates the stored value.]] - rationale - gateway/tests/test_group_config.py
+- [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format a user's group memberships for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Group and Project configuration models for v0.9.0 Team Collaboration. Defines…]] - rationale - gateway/security/group_config.py
+- [[GroupConfig]] - code - gateway/security/group_config.py
+- [[Merge group_overrides.json additions into the in-memory TeamsConfig.]] - rationale - gateway/security/group_config.py
+- [[Per-user collab_mode override persists to group_overrides.json and takes…]] - rationale - gateway/tests/test_group_config.py
+- [[Per-user override beats group-derived collab_mode.]] - rationale - gateway/tests/test_group_config.py
+- [[Persist a per-user collab mode override set via the SOC dashboard. Stored under…]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
+- [[ProjectConfig]] - code - gateway/security/group_config.py
+- [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
+- [[Return all groups the user belongs to.]] - rationale - gateway/security/group_config.py
+- [[Return all projects accessible to the user via group membership.]] - rationale - gateway/security/group_config.py
+- [[Return deduplicated list of all user IDs across all groups.]] - rationale - gateway/security/group_config.py
+- [[Return the effective collab_mode for a user. Resolution order 1. Per-user…]] - rationale - gateway/security/group_config.py
+- [[Return the safe_response_prefix for the first group that the user belongs to…]] - rationale - gateway/security/group_config.py
+- [[Shared collaborator response templates for Telegram and Slack proxies.…]] - rationale - gateway/proxy/collaborator_responses.py
+- [[TeamsConfig]] - code - gateway/security/group_config.py
+- [[Telegram API Reverse Proxy — intercepts all bot ↔ Telegram traffic. The gateway…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestAdminChecks]] - code - gateway/tests/test_group_config.py
+- [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestCollabMode]] - code - gateway/tests/test_group_config.py
+- [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestErrorFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupInfo]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestGroupSafeResponsePrefix]] - code - gateway/tests/test_group_config.py
+- [[TestMembershipQueries]] - code - gateway/tests/test_group_config.py
+- [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestProjectQueries]] - code - gateway/tests/test_group_config.py
+- [[TestTeamsConfigParsing]] - code - gateway/tests/test_group_config.py
+- [[TestUserCollabModeOverride]] - code - gateway/tests/test_group_config.py
+- [[Tests for gatewayproxycollaborator_responses.py — response template…]] - rationale - gateway/tests/test_collaborator_responses.py
+- [[Tests for group_config.py — V9-4A TeamsConfig, GroupConfig, ProjectConfig.]] - rationale - gateway/tests/test_group_config.py
+- [[Top-level teams configuration parsed from agentshroud.yaml `teams` section.]] - rationale - gateway/security/group_config.py
+- [[Without a per-user override, group-derived mode is returned.]] - rationale - gateway/tests/test_group_config.py
+- [[__user_overrides__ key must not be treated as a group_id.]] - rationale - gateway/tests/test_group_config.py
+- [[_apply_persisted_overrides()]] - code - gateway/security/group_config.py
+- [[_ipv4_first_getaddrinfo()]] - code - gateway/proxy/telegram_proxy.py
+- [[_load_overrides()]] - code - gateway/security/group_config.py
+- [[_save_overrides()]] - code - gateway/security/group_config.py
+- [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
+- [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
+- [[field_validator]] - code
+- [[fixture_12]] - code
+- [[fixture_25]] - code
+- [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_already_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_group_info()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_groups_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_no_permission()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_not_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_projects_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[group_config.py]] - code - gateway/security/group_config.py
+- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
+- [[persist_group_create()]] - code - gateway/security/group_config.py
+- [[persist_group_delete()]] - code - gateway/security/group_config.py
+- [[persist_group_member_add()]] - code - gateway/security/group_config.py
+- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
+- [[persist_user_collab_mode writes under __user_overrides__ key.]] - rationale - gateway/tests/test_group_config.py
+- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
+- [[project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[teams()]] - code - gateway/tests/test_group_config.py
+- [[teams()_2]] - code - gateway/tests/test_collaborator_responses.py
+- [[telegram_proxy.py_2]] - code - gateway/proxy/telegram_proxy.py
+- [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
+- [[test_group_config.py]] - code - gateway/tests/test_group_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -112,15 +158,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 17 edges to [[_COMMUNITY_Community 5]]
+- 16 edges to [[_COMMUNITY_Community 16]]
+- 14 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 1158]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 1020]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 715]]
+- 1 edge to [[_COMMUNITY_Community 402]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 709]]
 
 ## Top bridge nodes
-- [[TestCollaboratorPromptClassifiers]] - degree 91, connects to 4 communities
-- [[.test_safe_info_response_exception_sends_unavailable_fallback()]] - degree 4, connects to 1 community
-- [[.test_collaborator_safe_info_response_retries_with_unavailable_notice_on_send_failure()]] - degree 3, connects to 1 community
-- [[.test_notify_collaborator_command_blocked_retries_with_unavailable_notice_on_send_failure()]] - degree 3, connects to 1 community
-- [[.test_local_whoami_collaborator_uses_unavailable_fallback_on_send_failure()]] - degree 3, connects to 1 community
+- [[telegram_proxy.py_2]] - degree 37, connects to 16 communities
+- [[TeamsConfig]] - degree 40, connects to 6 communities
+- [[group_config.py]] - degree 27, connects to 6 communities
+- [[persist_group_collab_mode()]] - degree 8, connects to 2 communities
+- [[persist_group_member_add()]] - degree 8, connects to 2 communities

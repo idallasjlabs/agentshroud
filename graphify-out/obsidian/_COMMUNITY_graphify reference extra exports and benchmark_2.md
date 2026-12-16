@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # graphify reference: extra exports and benchmark
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-agentsskillsgraphifyreferencesadd-watch]] - document - .agents/skills/graphify/references/add-watch.md
-- [[dot-agentsskillsgraphifyreferencesexports]] - document - .agents/skills/graphify/references/exports.md
-- [[dot-agentsskillsgraphifyreferenceshooks]] - document - .agents/skills/graphify/references/hooks.md
-- [[dot-agentsskillsgraphifyreferencesquery]] - document - .agents/skills/graphify/references/query.md
-- [[dot-agentsskillsgraphifyreferencesupdate]] - document - .agents/skills/graphify/references/update.md
-- [[For --cluster-only_2]] - document - .agents/skills/graphify/references/update.md
-- [[For --update (incremental re-extraction)_2]] - document - .agents/skills/graphify/references/update.md
-- [[For --watch_2]] - document - .agents/skills/graphify/references/add-watch.md
-- [[For graphify add_2]] - document - .agents/skills/graphify/references/add-watch.md
-- [[For graphify explain_2]] - document - .agents/skills/graphify/references/query.md
-- [[For graphify path_2]] - document - .agents/skills/graphify/references/query.md
-- [[For git commit hook_2]] - document - .agents/skills/graphify/references/hooks.md
-- [[For native CLAUDE.md integration_2]] - document - .agents/skills/graphify/references/hooks.md
-- [[Step 0 — Constrained query expansion (REQUIRED before traversal)_2]] - document - .agents/skills/graphify/references/query.md
-- [[Step 1 — Traversal_2]] - document - .agents/skills/graphify/references/query.md
-- [[Step 6b - Wiki (only if --wiki flag)_2]] - document - .agents/skills/graphify/references/exports.md
-- [[Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag)_2]] - document - .agents/skills/graphify/references/exports.md
-- [[Step 7b - SVG export (only if --svg flag)_2]] - document - .agents/skills/graphify/references/exports.md
-- [[Step 7c - GraphML export (only if --graphml flag)_2]] - document - .agents/skills/graphify/references/exports.md
-- [[Step 7d - MCP server (only if --mcp flag)_2]] - document - .agents/skills/graphify/references/exports.md
-- [[Step 8 - Token reduction benchmark (only if total_words  5000)_2]] - document - .agents/skills/graphify/references/exports.md
-- [[graphify reference add a URL and watch a folder_2]] - document - .agents/skills/graphify/references/add-watch.md
-- [[graphify reference commit hook and native CLAUDE.md integration_2]] - document - .agents/skills/graphify/references/hooks.md
-- [[graphify reference extra exports and benchmark_2]] - document - .agents/skills/graphify/references/exports.md
-- [[graphify reference incremental update and cluster-only_2]] - document - .agents/skills/graphify/references/update.md
-- [[graphify reference query, path, explain_2]] - document - .agents/skills/graphify/references/query.md
+- [[For --cluster-only_2]] - document - docker/config/hermes/skills/graphify/references/update.md
+- [[For --update (incremental re-extraction)_2]] - document - docker/config/hermes/skills/graphify/references/update.md
+- [[For --watch_2]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
+- [[For graphify add_2]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
+- [[For graphify explain_2]] - document - docker/config/hermes/skills/graphify/references/query.md
+- [[For graphify path_2]] - document - docker/config/hermes/skills/graphify/references/query.md
+- [[Step 0 — Constrained query expansion (REQUIRED before traversal)_2]] - document - docker/config/hermes/skills/graphify/references/query.md
+- [[Step 1 — Traversal_2]] - document - docker/config/hermes/skills/graphify/references/query.md
+- [[Step 2.5 - Transcribe video  audio files (only if video files detected)_2]] - document - docker/config/hermes/skills/graphify/references/transcribe.md
+- [[Step 6b - Wiki (only if --wiki flag)_2]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag)_2]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[Step 7b - SVG export (only if --svg flag)_2]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[Step 7c - GraphML export (only if --graphml flag)_2]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[Step 7d - MCP server (only if --mcp flag)_2]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[Step 8 - Token reduction benchmark (only if total_words  5000)_2]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[graphify reference add a URL and watch a folder_2]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
+- [[graphify reference extra exports and benchmark_2]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[graphify reference incremental update and cluster-only_2]] - document - docker/config/hermes/skills/graphify/references/update.md
+- [[graphify reference query, path, explain_2]] - document - docker/config/hermes/skills/graphify/references/query.md
+- [[graphify reference transcribe video and audio_2]] - document - docker/config/hermes/skills/graphify/references/transcribe.md
+- [[hermesskillsgraphifyreferencesadd-watch]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
+- [[hermesskillsgraphifyreferencesexports]] - document - docker/config/hermes/skills/graphify/references/exports.md
+- [[hermesskillsgraphifyreferencesquery]] - document - docker/config/hermes/skills/graphify/references/query.md
+- [[hermesskillsgraphifyreferencestranscribe]] - document - docker/config/hermes/skills/graphify/references/transcribe.md
+- [[hermesskillsgraphifyreferencesupdate]] - document - docker/config/hermes/skills/graphify/references/update.md
 
 ## Live Query (requires Dataview plugin)
 

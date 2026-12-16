@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Current model logic]] - `contains` [EXTRACTED]
 - [[Inputs]] - `contains` [EXTRACTED]
-- [[Output_6]] - `contains` [EXTRACTED]
-- [[Overview_6]] - `contains` [EXTRACTED]
-- [[Quick start_1]] - `contains` [EXTRACTED]
+- [[Output]] - `contains` [EXTRACTED]
+- [[Overview_8]] - `contains` [EXTRACTED]
+- [[Quick start_2]] - `contains` [EXTRACTED]
 - [[References_2]] - `contains` [EXTRACTED]
 - [[model-usageSKILL]] - `contains` [EXTRACTED]
 

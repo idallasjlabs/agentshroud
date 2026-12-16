@@ -12,6 +12,6 @@ tags:
 # BrowserSecurityGuard.check_url_reputation(url)
 
 ## Connections
-- [[Function Details_42]] - `contains` [EXTRACTED]
+- [[Function Details_43]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/browser_securitypy

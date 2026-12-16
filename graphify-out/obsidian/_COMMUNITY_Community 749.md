@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 749
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Architecture_3]] - document - docs/architecture/per-agent-isolation.md
-- [[Container Configuration]] - document - docs/architecture/per-agent-isolation.md
-- [[Design Principles]] - document - docs/architecture/per-agent-isolation.md
-- [[Docker Compose Template]] - document - docs/architecture/per-agent-isolation.md
-- [[Future Enhancements]] - document - docs/architecture/per-agent-isolation.md
-- [[IsolationVerifier Class]] - concept - docs/architecture/per-agent-isolation.md
-- [[Overview_12]] - document - docs/architecture/per-agent-isolation.md
-- [[Per-Agent Audit Trails]] - document - docs/architecture/per-agent-isolation.md
-- [[Per-Agent Container Isolation Architecture]] - document - docs/architecture/per-agent-isolation.md
-- [[Request Routing]] - document - docs/architecture/per-agent-isolation.md
-- [[Security Verification]] - document - docs/architecture/per-agent-isolation.md
-- [[Shared-Nothing Isolation Design Principle]] - rationale - docs/architecture/per-agent-isolation.md
-- [[per-agent-isolation]] - document - docs/architecture/per-agent-isolation.md
+- [[Configuration  Environment Variables_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Function Details_3]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Key Classes  Functions_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Purpose_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Related_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Responsibilities_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.deregister(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_active(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_audit_log(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.get_flagged_events(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.kill_agent(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.kill_all(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[SubagentMonitor.register_spawn(session_id, agent_id, parent_id, parent_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Threat Model_3]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[subagent_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[subagent_monitor.py]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +32,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_749
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 393]]
-- 1 edge to [[_COMMUNITY_Community 421]]
-
-## Top bridge nodes
-- [[Shared-Nothing Isolation Design Principle]] - degree 3, connects to 2 communities

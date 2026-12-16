@@ -12,8 +12,8 @@ tags:
 # test_trivy_summary()
 
 ## Connections
-- [[_boom()_14]] - `contains` [EXTRACTED]
-- [[_boom()_7]] - `indirect_call` [INFERRED]
+- [[_boom()_28]] - `contains` [EXTRACTED]
+- [[_boom()_21]] - `indirect_call` [INFERRED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

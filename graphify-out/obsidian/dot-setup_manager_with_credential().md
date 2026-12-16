@@ -18,6 +18,6 @@ tags:
 - [[MockValidator]] - `calls` [EXTRACTED]
 - [[Set up manager with a credential that needs rotation.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `method` [EXTRACTED]
-- [[fixture_143]] - `references` [EXTRACTED]
+- [[fixture_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CredentialInfo

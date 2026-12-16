@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-scrum.agent.md"
+source_file: ".cursor/agents/i-scrum.md"
 type: "document"
-community: "Community 2241"
-location: "L11"
+community: "Community 2112"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2241
+  - community/Community_2112
 ---
 
 # Skill: scrum
 
 ## Connections
-- [[i-scrum.agent]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-scrum]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2241
+#graphify/document #graphify/EXTRACTED #community/Community_2112

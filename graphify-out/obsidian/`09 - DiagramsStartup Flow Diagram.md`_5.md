@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/sav.md"
+source_file: ".github/agents/i-sav.agent.md"
 type: "document"
-community: "Community 412"
-location: "L387"
+community: "Community 326"
+location: "L391"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_412
+  - community/Community_326
 ---
 
 # `09 - Diagrams/Startup Flow Diagram.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_412
+#graphify/document #graphify/EXTRACTED #community/Community_326

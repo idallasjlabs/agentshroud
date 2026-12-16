@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "_make_sanitizer"
-location: "L3304"
+community: "test_http_proxy.py"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/test_http_proxypy
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_userinfo_url_does_not_queue_approval()]] - `contains` [EXTRACTED]
+- [[test_connect_denied_by_egress_filter_returns_403()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/test_http_proxypy

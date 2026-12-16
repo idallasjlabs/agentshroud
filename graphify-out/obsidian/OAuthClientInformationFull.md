@@ -1,27 +1,22 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: ""
 type: "code"
-community: "Community 41"
-location: "L147"
+community: "Community 355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_355
 ---
 
 # OAuthClientInformationFull
 
 ## Connections
-- [[.authorize()]] - `references` [EXTRACTED]
-- [[.exchange_authorization_code()]] - `references` [EXTRACTED]
-- [[.exchange_refresh_token()]] - `references` [EXTRACTED]
-- [[.get_client()]] - `references` [EXTRACTED]
-- [[.load_authorization_code()]] - `references` [EXTRACTED]
-- [[.load_refresh_token()]] - `references` [EXTRACTED]
-- [[.register_client()]] - `references` [EXTRACTED]
-- [[TokenRejected]] - `uses` [INFERRED]
-- [[test_loaders_return_none_and_revoke_passes_token()]] - `calls` [INFERRED]
-- [[test_register_and_authorize_errors_map_to_oauth_codes()]] - `calls` [INFERRED]
-- [[test_token_errors_and_foreign_resource()]] - `calls` [INFERRED]
+- [[.authorize()_1]] - `references` [EXTRACTED]
+- [[.exchange_authorization_code()_1]] - `references` [EXTRACTED]
+- [[.exchange_refresh_token()_1]] - `references` [EXTRACTED]
+- [[.get_client()_1]] - `references` [EXTRACTED]
+- [[.load_authorization_code()_1]] - `references` [EXTRACTED]
+- [[.load_refresh_token()_1]] - `references` [EXTRACTED]
+- [[.register_client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_355

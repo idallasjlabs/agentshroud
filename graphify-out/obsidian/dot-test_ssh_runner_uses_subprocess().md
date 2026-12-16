@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestSshRunner]] - `method` [EXTRACTED]
-- [[fake_run()]] - `indirect_call` [INFERRED]
+- [[fake_run()_7]] - `indirect_call` [INFERRED]
 - [[ssh_runner()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/main

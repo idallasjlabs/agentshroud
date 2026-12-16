@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_log_sanitizer.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "deep_security_test"
-location: "L28"
+community: "test_mcp_proxy.py"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/test_mcp_proxypy
 ---
 
 # .test_credit_card_redacted()
 
 ## Connections
-- [[dot-_filter_msg()]] - `calls` [EXTRACTED]
-- [[TestLogSanitizer]] - `method` [EXTRACTED]
+- [[TestPIIDetection_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

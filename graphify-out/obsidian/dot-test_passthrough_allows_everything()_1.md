@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_web_proxy.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "lifespan.py"
-location: "L409"
+community: "MCPToolCall"
+location: "L647"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/MCPToolCall
 ---
 
 # .test_passthrough_allows_everything()
 
 ## Connections
+- [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestPassthroughMode_1]] - `method` [EXTRACTED]
+- [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

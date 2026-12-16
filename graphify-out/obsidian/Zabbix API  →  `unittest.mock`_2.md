@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-tdd.agent.md"
+source_file: ".opencode/agents/i-tdd.md"
 type: "document"
 community: "Skill: Test-Driven Development (TDD)"
-location: "L103"
+location: "L99"
 tags:
   - graphify/document
   - graphify/EXTRACTED

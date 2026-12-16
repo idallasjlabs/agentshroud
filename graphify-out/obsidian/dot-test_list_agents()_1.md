@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_security_hardening.py"
+source_file: "gateway/tests/test_agent_isolation.py"
 type: "code"
 community: "AgentRegistry"
-location: "L671"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # .test_list_agents()
 
 ## Connections
-- [[TestAgentIsolation]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `calls` [EXTRACTED]
+- [[TestAgentRegistry]] - `method` [EXTRACTED]
+- [[_make_config()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentRegistry

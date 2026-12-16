@@ -18,7 +18,7 @@ tags:
 - [[Update a user's display name (CC-35).]] - `rationale_for` [EXTRACTED]
 - [[UpdateDisplayNameRequest]] - `references` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[put]] - `references` [EXTRACTED]
+- [[put_3]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

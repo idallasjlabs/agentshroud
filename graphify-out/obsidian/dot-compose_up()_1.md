@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/runtime/engine.py"
+source_file: "gateway/runtime/docker_engine.py"
 type: "code"
 community: "DockerEngine"
-location: "L147"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .compose_up()
 
 ## Connections
-- [[Bring up services from a compose file.]] - `rationale_for` [EXTRACTED]
-- [[ContainerEngine]] - `method` [EXTRACTED]
+- [[DockerEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DockerEngine

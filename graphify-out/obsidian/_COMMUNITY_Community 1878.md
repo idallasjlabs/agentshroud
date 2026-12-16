@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1878
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[__init__.py_7]] - code - gateway/ingest_api/routes/__init__.py
+- [[.test_full_compose()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_no_compose_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_unreadable_first_path_falls_through()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestResourceAvailability]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,12 @@ members: 1
 TABLE source_file, type FROM #community/Community_1878
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 220]]
+
+## Top bridge nodes
+- [[TestResourceAvailability]] - degree 4, connects to 1 community
+- [[.test_full_compose()]] - degree 2, connects to 1 community
+- [[.test_unreadable_first_path_falls_through()]] - degree 2, connects to 1 community

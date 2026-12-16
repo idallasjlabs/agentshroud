@@ -12,6 +12,6 @@ tags:
 # Restart Verification
 
 ## Connections
-- [[Restart Procedure_1]] - `contains` [EXTRACTED]
+- [[Restart Procedure]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Restart_Procedure

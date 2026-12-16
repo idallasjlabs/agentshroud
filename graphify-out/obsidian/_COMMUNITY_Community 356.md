@@ -1,38 +1,41 @@
 ---
 type: community
-members: 25
+members: 28
 ---
 
 # Community 356
 
-**Members:** 25 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[node not connected error]] - document - skills/openclaw/canvas/SKILL.md
-- [[node required error]] - document - skills/openclaw/canvas/SKILL.md
-- [[1. Create HTML content]] - document - skills/openclaw/canvas/SKILL.md
-- [[2. Find your canvas host URL]] - document - skills/openclaw/canvas/SKILL.md
-- [[3. Find connected nodes]] - document - skills/openclaw/canvas/SKILL.md
-- [[4. Present content]] - document - skills/openclaw/canvas/SKILL.md
-- [[5. Navigate, snapshot, or hide]] - document - skills/openclaw/canvas/SKILL.md
-- [[Actions]] - document - skills/openclaw/canvas/SKILL.md
-- [[Architecture_13]] - document - skills/openclaw/canvas/SKILL.md
-- [[Canvas Host Server (port 18793)]] - concept - skills/openclaw/canvas/SKILL.md
-- [[Canvas Skill]] - document - skills/openclaw/canvas/SKILL.md
-- [[Configuration_27]] - document - skills/openclaw/canvas/SKILL.md
-- [[Content not updating]] - document - skills/openclaw/canvas/SKILL.md
-- [[Debugging]] - document - skills/openclaw/canvas/SKILL.md
-- [[How It Works_3]] - document - skills/openclaw/canvas/SKILL.md
-- [[Live Reload]] - document - skills/openclaw/canvas/SKILL.md
-- [[Node App (MaciOSAndroid WebView)]] - concept - skills/openclaw/canvas/SKILL.md
-- [[Node Bridge (port 18790)]] - concept - skills/openclaw/canvas/SKILL.md
-- [[Overview_31]] - document - skills/openclaw/canvas/SKILL.md
-- [[SKILL_211]] - document - skills/openclaw/canvas/SKILL.md
-- [[Tailscale Integration]] - document - skills/openclaw/canvas/SKILL.md
-- [[Tips_1]] - document - skills/openclaw/canvas/SKILL.md
-- [[URL Path Structure]] - document - skills/openclaw/canvas/SKILL.md
-- [[White screen  content not loading]] - document - skills/openclaw/canvas/SKILL.md
-- [[Workflow_10]] - document - skills/openclaw/canvas/SKILL.md
+- [[04-runbook]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[1. First-time enablement (dev first, then prod on the owner's word)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[1. Sign the tool descriptors (owner only, interactive terminal)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[1a. Claude Duet pilot (prod, owner's Claude account)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[2. Create the edge secrets]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[2. Killswitch]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[3. Rotating keys]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[3. Turn the edge on]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[4. Enable one vendor]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[4. Reading the audit trail]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[5. Backout]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[5. Expose publicly]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[6. Link the vendor]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[6. Troubleshooting]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Claude Duet]] - document - docs/inbound-mcp-edge/vendors.md
+- [[Descriptor signing key]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Enabling a vendor]] - document - docs/inbound-mcp-edge/vendors.md
+- [[Gemini Spark]] - document - docs/inbound-mcp-edge/vendors.md
+- [[How each personal agent is covered]] - document - docs/inbound-mcp-edge/vendors.md
+- [[Inbound MCP Edge — Agent Coverage and Vendor Onboarding]] - document - docs/inbound-mcp-edge/vendors.md
+- [[Inbound MCP Edge — Runbook]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Meta Muse]] - document - docs/inbound-mcp-edge/vendors.md
+- [[OpenAI Dots]] - document - docs/inbound-mcp-edge/vendors.md
+- [[Poke]] - document - docs/inbound-mcp-edge/vendors.md
+- [[Service token (`edge_gateway_token`)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Token signing key (`edge_signing_key`)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[vendors]] - document - docs/inbound-mcp-edge/vendors.md
+- [[xAI Grok Bot]] - document - docs/inbound-mcp-edge/vendors.md
 
 ## Live Query (requires Dataview plugin)
 

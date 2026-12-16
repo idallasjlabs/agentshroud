@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[CompetitiveIntelReport]] - `method` [EXTRACTED]
-- [[field_validator_4]] - `references` [EXTRACTED]
+- [[field_validator_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport

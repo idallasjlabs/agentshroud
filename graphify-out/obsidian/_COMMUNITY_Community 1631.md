@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1631
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Favicon 96x96 (AgentShroud logo mark)]] - image - branding/favicons/favicon-96x96.png
+- [[Browser — Secure Browser Automation_1]] - document - .agents/skills/browser/README.md
+- [[Purpose_98]] - document - .agents/skills/browser/README.md
+- [[Related Skills_28]] - document - .agents/skills/browser/README.md
+- [[Usage_38]] - document - .agents/skills/browser/README.md
+- [[browserREADME]] - document - .agents/skills/browser/README.md
 
 ## Live Query (requires Dataview plugin)
 

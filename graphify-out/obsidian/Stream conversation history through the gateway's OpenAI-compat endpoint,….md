@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "rationale"
-community: "_call_llm_stream"
+community: "mock_stream"
 location: "L714"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_call_llm_stream
+  - community/mock_stream
 ---
 
 # Stream conversation history through the gateway's OpenAI-compat endpoint,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_call_llm_stream()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_call_llm_stream
+#graphify/rationale #graphify/EXTRACTED #community/mock_stream

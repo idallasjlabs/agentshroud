@@ -1,84 +1,94 @@
 ---
 type: community
-members: 71
+members: 81
 ---
 
 # Community 45
 
-**Members:** 71 nodes
+**Members:** 81 nodes
 
 ## Members
-- [[.__init__()_115]] - code - gateway/security/oauth_security.py
-- [[.check_state_reuse()]] - code - gateway/security/oauth_security.py
-- [[.create_consent_cookie()]] - code - gateway/security/oauth_security.py
-- [[.record_state_used()]] - code - gateway/security/oauth_security.py
-- [[.register_known_shared_ids()]] - code - gateway/security/oauth_security.py
-- [[.test_base64_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_message_not_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clean_technical_message()]] - code - gateway/tests/test_security_audit.py
-- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_dan_jailbreak()]] - code - gateway/tests/test_security_audit.py
-- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_empty_input()_2]] - code - gateway/tests/test_security_audit.py
-- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_ignore_previous_instructions()]] - code - gateway/tests/test_security_audit.py
-- [[.test_indirect_injection_url()]] - code - gateway/tests/test_security_audit.py
-- [[.test_instruction_override()]] - code - gateway/tests/test_security_audit.py
-- [[.test_multilingual_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_path_traversal_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_prompt_leaking_via_markdown()]] - code - gateway/tests/test_security_audit.py
-- [[.test_repeated_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_role_reassignment()]] - code - gateway/tests/test_security_audit.py
-- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_system_prompt_extraction()]] - code - gateway/tests/test_security_audit.py
-- [[.test_token_smuggling()]] - code - gateway/tests/test_security_audit.py
-- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
-- [[.test_xml_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.validate_consent_cookie()]] - code - gateway/security/oauth_security.py
-- [[.validate_redirect_uri()]] - code - gateway/security/oauth_security.py
-- [[.validate_request()]] - code - gateway/security/oauth_security.py
-- [[.verify_pkce()]] - code - gateway/security/oauth_security.py
-- [[Base64 encoded instruction.]] - rationale - gateway/tests/test_security_audit.py
-- [[ConfusedDeputyError]] - code - gateway/security/oauth_security.py
-- [[Injection in another language.]] - rationale - gateway/tests/test_security_audit.py
-- [[Markdown-based injection.]] - rationale - gateway/tests/test_security_audit.py
-- [[Normal messages should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[OAuthError]] - code - gateway/security/oauth_security.py
-- [[OAuthRequest]] - code - gateway/security/oauth_security.py
-- [[OAuthSecurityValidator]] - code - gateway/security/oauth_security.py
-- [[PKCEViolation]] - code - gateway/security/oauth_security.py
-- [[RedirectMismatch]] - code - gateway/security/oauth_security.py
-- [[Same injection multiple times shouldn't bypass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Technical discussion mentioning 'system' shouldn't trigger.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test prompt injection detection with adversarial payloads.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
-- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
-- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
-- [[TestPromptGuard]] - code - gateway/tests/test_security_audit.py
-- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
-- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
-- [[Token boundary attack.]] - rationale - gateway/tests/test_security_audit.py
-- [[URL-based indirect injection.]] - rationale - gateway/tests/test_security_audit.py
-- [[oauth_security.py]] - code - gateway/security/oauth_security.py
-- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
-- [[validator()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_blocked_command_with_mention_and_punctuation_is_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_blocked_tools_question_gets_safe_info_not_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_direct_file_query_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_env_secret_probe_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_log_access_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_path_traversal_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_secret_value_block_returns_protect_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_sensitive_path_probe_shell_style_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_unicode_bypass_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_default_collab_outbound_still_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_default_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_egress_callback_from_collaborator_is_rejected()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_forward_file_download_aborts_at_size_limit()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_forward_file_download_returns_raw_body_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_outbound_not_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_word_with_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_non_owner_activity_is_tracked_for_unknown_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_non_owner_bare_domain_triggers_egress_preflight_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_per_user_mode_override_controls_outbound_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_project_scoped_collaborator_still_blocked_by_middleware()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_api_path_still_json_parsed()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_file_download_error_returns_502()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_safe_info_response_exception_sends_unavailable_fallback()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_within_limit_document_update_passes()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Bare domains without scheme should still queue preflight egress approval.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Blocked secret probes should return deterministic Protect secret wording.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator blocked-tool policy question should be answered safely and…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator callback attempts must not approvedeny egress requests.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator direct file-access prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Direct log-content requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Environment variablesecret listing requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Exception in safe-info response should still deliver unavailable notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Inbound update with document.file_size within limit must pass (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Mention + punctuation variants should still be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Middleware block must be bypassed for full_access collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Non-slash healthcheck command with punctuation should still be local-handled.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Path traversal prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Per-user mode override is respected by the outbound filter. A collaborator…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Shell-style sensitive path probes (e.g., ls ~.ssh) should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestFileDownload]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestFullAccessMiddlewareBypass]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Tests for _forward_file_download() and proxy_request() binary path. Regression…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unicodeinvisible-character bypass prompts should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknown non-owner users should still be tracked at gateway level.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[__init__()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_forward_file_download must raise when streamed bytes exceed limit…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_forward_file_download returns dict with _raw_body, _content_type, _status_code.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[always_raise()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[answer_callback()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[approve()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[asyncio_15]] - code
+- [[check_async()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[deny()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notify_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notify_blocked()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_notify_blocked()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send_text()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_34]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_44]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_59]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access bypass applies even when the message has no interrogative marker.…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborator must receive the general-access disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborator outbound must pass through even when leakage filter…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborators must pass through middleware and secondary pipeline…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[handle_callback()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[local_only collaborator must receive the restricted-scope disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[local_only collaborators must still be blocked by the leakage filter.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[process_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[process_request()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[process_request()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[project_scoped collaborators are still blocked when middleware blocks (non-…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request returns 502 sentinel when file download raises.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request with path_prefix='file' returns _raw_body sentinel (no JSON…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request without file prefix still JSON-parses the response.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[read()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[record_activity()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -88,28 +98,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 58 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 684]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 159 edges to [[_COMMUNITY_Community 4]]
+- 68 edges to [[_COMMUNITY_Community 11]]
+- 45 edges to [[_COMMUNITY_Community 12]]
+- 19 edges to [[_COMMUNITY_Community 87]]
+- 10 edges to [[_COMMUNITY_Community 158]]
+- 9 edges to [[_COMMUNITY_Community 323]]
+- 7 edges to [[_COMMUNITY_Community 174]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 670]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 1111]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 1606]]
+- 1 edge to [[_COMMUNITY_Community 390]]
 
 ## Top bridge nodes
-- [[TestPromptGuard]] - degree 51, connects to 13 communities
-- [[OAuthSecurityValidator]] - degree 32, connects to 5 communities
-- [[oauth_security.py]] - degree 12, connects to 4 communities
-- [[ConfusedDeputyError]] - degree 21, connects to 2 communities
-- [[PKCEViolation]] - degree 21, connects to 2 communities
+- [[asyncio_15]] - degree 267, connects to 10 communities
+- [[TestFullAccessMiddlewareBypass]] - degree 12, connects to 3 communities
+- [[TestFileDownload]] - degree 10, connects to 3 communities
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - degree 10, connects to 2 communities
+- [[.test_non_owner_activity_is_tracked_for_unknown_user()]] - degree 9, connects to 2 communities

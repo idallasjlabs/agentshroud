@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Report Delivery Format Instructions]] - `contains` [EXTRACTED]
-- [[Rules_12]] - `contains` [EXTRACTED]
+- [[Rules_42]] - `contains` [EXTRACTED]
 - [[Verification checklist (run before saving any report)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Report_Delivery_Format_Instructions

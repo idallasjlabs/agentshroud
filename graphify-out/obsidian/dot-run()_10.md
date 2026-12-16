@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "service.py"
-location: "L56"
+community: "test_soc_realtime_coverage.py"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # .run()
 
 ## Connections
-- [[Any_80]] - `references` [EXTRACTED]
-- [[LabSearch]] - `method` [EXTRACTED]
+- [[dot-_event_fan_out()]] - `calls` [EXTRACTED]
+- [[dot-_keepalive_loop()]] - `calls` [EXTRACTED]
+- [[Main connection loop.]] - `rationale_for` [EXTRACTED]
+- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "TestManifest"
-location: "L172"
+community: "FakeKeychain"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestManifest
+  - community/FakeKeychain
 ---
 
 # .test_sign_refuses_a_key_that_does_not_match_the_committed_public_key()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSigningCli]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestManifest
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

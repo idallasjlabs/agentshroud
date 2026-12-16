@@ -11,9 +11,9 @@ members: 8
 - [[Current model logic]] - document - skills/openclaw/model-usage/SKILL.md
 - [[Inputs]] - document - skills/openclaw/model-usage/SKILL.md
 - [[Model usage]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Output_6]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Overview_6]] - document - skills/openclaw/model-usage/SKILL.md
-- [[Quick start_1]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Output]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Overview_8]] - document - skills/openclaw/model-usage/SKILL.md
+- [[Quick start_2]] - document - skills/openclaw/model-usage/SKILL.md
 - [[References_2]] - document - skills/openclaw/model-usage/SKILL.md
 - [[model-usageSKILL]] - document - skills/openclaw/model-usage/SKILL.md
 

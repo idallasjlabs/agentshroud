@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SESSION-SUMMARY.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Session Summary - February 14, 2026"
-location: "L545"
+community: "Security Verification Report"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Session_Summary_-_February_14_2026
+  - community/Security_Verification_Report
 ---
 
 # Conclusion
 
 ## Connections
-- [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026
+#graphify/document #graphify/EXTRACTED #community/Security_Verification_Report

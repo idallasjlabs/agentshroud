@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Output Sections (ALL required)
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[1. Scope of Change_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[2. What Changes and Why_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[3. Scalability Gate_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[4. Blast Radius_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[5. Known Limits and Assumptions_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[6. Alternatives Considered_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[7. Open Questions_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[8. Verification Plan_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Closing Gate_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Output Format Rules_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Output Sections (ALL required)_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Role_29]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[Skill Pre-Change Analysis (PCA)_5]] - document - docker/config/hermes/skills/i-pca/SKILL.md
-- [[hermesskillsi-pcaSKILL]] - document - docker/config/hermes/skills/i-pca/SKILL.md
+- [[dot-opencodeagentsi-pca]] - document - .opencode/agents/i-pca.md
+- [[1. Scope of Change_5]] - document - .opencode/agents/i-pca.md
+- [[2. What Changes and Why_5]] - document - .opencode/agents/i-pca.md
+- [[3. Scalability Gate_5]] - document - .opencode/agents/i-pca.md
+- [[4. Blast Radius_13]] - document - .opencode/agents/i-pca.md
+- [[5. Known Limits and Assumptions_5]] - document - .opencode/agents/i-pca.md
+- [[6. Alternatives Considered_5]] - document - .opencode/agents/i-pca.md
+- [[7. Open Questions_5]] - document - .opencode/agents/i-pca.md
+- [[8. Verification Plan_5]] - document - .opencode/agents/i-pca.md
+- [[9. Current Production Status Reviewed_5]] - document - .opencode/agents/i-pca.md
+- [[Closing Gate_5]] - document - .opencode/agents/i-pca.md
+- [[Output Format Rules_5]] - document - .opencode/agents/i-pca.md
+- [[Output Sections (ALL required)_5]] - document - .opencode/agents/i-pca.md
+- [[Persisted Artifact Mode (opt-in repos only)_5]] - document - .opencode/agents/i-pca.md
+- [[Role_247]] - document - .opencode/agents/i-pca.md
+- [[Skill Pre-Change Analysis (PCA)_5]] - document - .opencode/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)
 

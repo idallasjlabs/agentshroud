@@ -15,7 +15,7 @@ tags:
 - [[dot-_failover_request()]] - `calls` [EXTRACTED]
 - [[Translate an Ollama OpenAI-compat response to Gemini candidates format. The…]] - `rationale_for` [EXTRACTED]
 - [[gemini_openai_translator.py]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports` [EXTRACTED]
 - [[test_gemini_openai_translator.py]] - `imports` [EXTRACTED]
 - [[test_gemini_to_openai_roundtrip_with_openai_to_gemini_response()]] - `calls` [EXTRACTED]
 - [[test_openai_response_empty_choices_yields_empty_text()]] - `calls` [EXTRACTED]

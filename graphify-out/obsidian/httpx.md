@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Key Features Used]] - `contains` [EXTRACTED]
-- [[Purpose_77]] - `contains` [EXTRACTED]
-- [[Related Notes_43]] - `contains` [EXTRACTED]
+- [[Purpose_44]] - `contains` [EXTRACTED]
+- [[Related Notes_57]] - `contains` [EXTRACTED]
 - [[Security Note_1]] - `contains` [EXTRACTED]
-- [[Where Used_3]] - `contains` [EXTRACTED]
+- [[Where Used_5]] - `contains` [EXTRACTED]
 - [[httpx_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/httpx

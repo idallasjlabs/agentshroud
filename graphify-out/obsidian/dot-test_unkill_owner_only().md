@@ -12,7 +12,7 @@ tags:
 # .test_unkill_owner_only()
 
 ## Connections
-- [[FakeCaller_1]] - `calls` [EXTRACTED]
+- [[FakeCaller]] - `calls` [EXTRACTED]
 - [[TestEdgeKill]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

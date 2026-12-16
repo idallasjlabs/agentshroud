@@ -1,23 +1,17 @@
 ---
-source_file: "gateway/ingest_api/sanitizer.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "PIIConfig"
-location: "L195"
+community: "test_llm_proxy.py"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/test_llm_proxypy
 ---
 
 # .sanitize()
 
 ## Connections
-- [[dot-_apply_enforcement()]] - `calls` [EXTRACTED]
-- [[dot-_resolve_threshold()]] - `calls` [EXTRACTED]
-- [[dot-_sanitize_presidio()]] - `calls` [EXTRACTED]
-- [[dot-_sanitize_regex()]] - `calls` [EXTRACTED]
-- [[Detect PII in content and apply the enforcement action Args content Text to…]] - `rationale_for` [EXTRACTED]
-- [[PIISanitizer]] - `method` [EXTRACTED]
-- [[RedactionResult_1]] - `references` [EXTRACTED]
+- [[_FakeSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

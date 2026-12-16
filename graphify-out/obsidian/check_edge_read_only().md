@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 108"
-location: "L179"
+community: "Community 76"
+location: "L204"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_108
+  - graphify/INFERRED
+  - community/Community_76
 ---
 
 # check_edge_read_only()
 
 ## Connections
-- [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
+- [[test_edge_network_isolation.py]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/INFERRED #community/Community_76

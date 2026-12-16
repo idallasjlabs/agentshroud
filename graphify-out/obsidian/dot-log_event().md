@@ -12,6 +12,6 @@ tags:
 # .log_event()
 
 ## Connections
-- [[FakeAuditStore_1]] - `method` [EXTRACTED]
+- [[FakeAuditStore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressAction

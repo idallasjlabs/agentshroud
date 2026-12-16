@@ -1,26 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "PIISanitizer"
+community: "test_clamav_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/test_clamav_pipelinepy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_1000_entries_under_5s()]] - `references` [EXTRACTED]
-- [[dot-test_1000_messages_under_10s()]] - `references` [EXTRACTED]
-- [[dot-test_100_inbound_messages_under_5s()]] - `references` [EXTRACTED]
-- [[dot-test_100_outbound_messages_under_5s()]] - `references` [EXTRACTED]
-- [[dot-test_pii_detection_accuracy_at_scale()]] - `references` [EXTRACTED]
-- [[dot-test_pii_inbound_latency()]] - `references` [EXTRACTED]
-- [[dot-test_query_after_1000_entries()]] - `references` [EXTRACTED]
-- [[dot-test_single_inbound_under_200ms()]] - `references` [EXTRACTED]
-- [[dot-test_single_message_pipeline_under_100ms()]] - `references` [EXTRACTED]
-- [[dot-test_single_outbound_under_200ms()]] - `references` [EXTRACTED]
-- [[dot-test_write_baseline_json()]] - `references` [EXTRACTED]
+- [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_clamav_clean_payload()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_error_fail_open()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_malware_blocked()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_not_configured()]] - `references` [EXTRACTED]
+- [[test_pipeline_short_base64_not_scanned()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_binary_not_found()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_clean()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_empty_input()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_infected()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_timeout()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

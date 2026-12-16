@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_fuzz.py"
+source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "test_edge_fuzz.py"
-location: "L125"
+community: "_guarded_fetch"
+location: "L221"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_edge_fuzzpy
+  - community/_guarded_fetch
 ---
 
 # boom()
 
 ## Connections
-- [[no_exec()]] - `indirect_call` [INFERRED]
+- [[dot-test_propagates_fn_exception()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_fuzzpy
+#graphify/code #graphify/INFERRED #community/_guarded_fetch

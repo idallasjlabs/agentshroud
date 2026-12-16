@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1897
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[PythonBoto3AWS moto test pattern]] - concept - docker/config/openclaw/skills/i-tdd/SKILL.md
+- [[Playbook_21]] - document - .github/agents/i-system-nfr.agent.md
+- [[Testing types owned (priority order)_21]] - document - .github/agents/i-system-nfr.agent.md
+- [[i-system-nfr — System and non-functional tester (pre-release)_2]] - document - .github/agents/i-system-nfr.agent.md
+- [[i-system-nfr.agent]] - document - .github/agents/i-system-nfr.agent.md
 
 ## Live Query (requires Dataview plugin)
 

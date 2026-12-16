@@ -12,8 +12,8 @@ tags:
 # OPENCLAW_SETUP.md
 
 ## Connections
-- [[AgentShroud™ README]] - `references` [EXTRACTED]
 - [[OpenClaw Setup Guide - agentshroud.ai Bot]] - `contains` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 - [[TELEGRAM_SETUP]] - `references` [EXTRACTED]
 - [[docsREADME]] - `references` [EXTRACTED]
 

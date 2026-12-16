@@ -1,18 +1,17 @@
 ---
-source_file: "docker/wazuh/services.d/wazuh-watchdog/run"
+source_file: "tests/startup_smoke/test_sunday_upgrade_head_guard.sh"
 type: "code"
-community: "run"
-location: "L22"
+community: "test_sunday_upgrade_head_guard.sh"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/test_sunday_upgrade_head_guardsh
 ---
 
 # log()
 
 ## Connections
-- [[run_1]] - `defines` [EXTRACTED]
-- [[run script]] - `calls` [EXTRACTED]
+- [[test_sunday_upgrade_head_guard.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/test_sunday_upgrade_head_guardsh

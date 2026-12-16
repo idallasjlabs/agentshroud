@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Proxy Anthropic API calls through security pipeline.]] - `rationale_for` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
-- [[api_route_1]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
+- [[api_route]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[llm_api_v1_prefix_alias()]] - `calls` [EXTRACTED]
 - [[llm_openai_chat_alias()]] - `calls` [EXTRACTED]

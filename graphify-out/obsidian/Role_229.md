@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-data/SKILL.md"
+source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Community 906"
-location: "L7"
+community: "Community 530"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_906
+  - community/Community_530
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_6]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_906
+#graphify/document #graphify/EXTRACTED #community/Community_530

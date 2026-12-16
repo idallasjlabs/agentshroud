@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/skill.json"
+source_file: ".agents/skills/browser/package.json"
 type: "code"
-community: "skill.json"
-location: "L5"
+community: "browser/package.json"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/skilljson
+  - community/browser/packagejson
 ---
 
 # author
 
 ## Connections
-- [[skill.json]] - `contains` [EXTRACTED]
+- [[browserpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/skilljson
+#graphify/code #graphify/EXTRACTED #community/browser/packagejson

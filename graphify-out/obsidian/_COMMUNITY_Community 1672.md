@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Community 1672
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Emergency Hotfix_11]] - document - .opencode/agents/i-mc.md
-- [[GSDE&G Development Master Checklist_5]] - document - .opencode/agents/i-mc.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_5]] - document - .opencode/agents/i-mc.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_5]] - document - .opencode/agents/i-mc.md
-- [[Phase 3 · QA  → `qaSKILL.md`_5]] - document - .opencode/agents/i-mc.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_5]] - document - .opencode/agents/i-mc.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_5]] - document - .opencode/agents/i-mc.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_5]] - document - .opencode/agents/i-mc.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_5]] - document - .opencode/agents/i-mc.md
-- [[Quick Commands_5]] - document - .opencode/agents/i-mc.md
-- [[Skill Index_5]] - document - .opencode/agents/i-mc.md
-- [[i-mc_3]] - document - .opencode/agents/i-mc.md
+- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[Purpose_122]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[Related Skills_52]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[Usage_62]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[hermesskillsi-mcpm-aws-profileREADME]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -2,7 +2,7 @@
 source_file: "opencode.json"
 type: "code"
 community: "mcp"
-location: "L72"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # devonthink
 
 ## Connections
-- [[command_2]] - `contains` [EXTRACTED]
-- [[enabled_3]] - `contains` [EXTRACTED]
+- [[command_1]] - `contains` [EXTRACTED]
+- [[enabled_1]] - `contains` [EXTRACTED]
 - [[mcp]] - `contains` [EXTRACTED]
-- [[type_20]] - `contains` [EXTRACTED]
+- [[type_6]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp

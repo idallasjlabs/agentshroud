@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-icloud/scripts/calendar.js"
+source_file: "skills/custom/icloud/scripts/calendar.js"
 type: "code"
-community: "openclaw/skills/i-icloud/scripts/calendar.js"
+community: "custom/icloud/scripts/calendar.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-icloud/scripts/calendarjs
+  - community/custom/icloud/scripts/calendarjs
 ---
 
 # https
 
 ## Connections
-- [[openclawskillsi-icloudscriptscalendar.js]] - `contains` [EXTRACTED]
+- [[customicloudscriptscalendar.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-icloud/scripts/calendarjs
+#graphify/code #graphify/EXTRACTED #community/custom/icloud/scripts/calendarjs

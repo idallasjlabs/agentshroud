@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "KillSwitchConfig"
+community: "load_config"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/load_config
 ---
 
 # fixture
 
 ## Connections
-- [[config()_4]] - `references` [EXTRACTED]
-- [[dispatcher()_1]] - `references` [EXTRACTED]
+- [[auth_headers()_4]] - `references` [EXTRACTED]
+- [[client()_19]] - `references` [EXTRACTED]
+- [[ssh_config()_2]] - `references` [EXTRACTED]
+- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/load_config

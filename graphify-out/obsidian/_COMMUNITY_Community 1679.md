@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1679
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[docker-compose.sidecar.yml — Sidecar Mode Deployment]] - document - docker-compose.sidecar.yml
+- [[Incident Response (INCIDENT)]] - document - docker/config/hermes/skills/i-production/README.md
+- [[Purpose_44]] - document - docker/config/hermes/skills/i-production/README.md
+- [[Related Skills_10]] - document - docker/config/hermes/skills/i-production/README.md
+- [[Usage_11]] - document - docker/config/hermes/skills/i-production/README.md
+- [[hermesskillsi-productionREADME]] - document - docker/config/hermes/skills/i-production/README.md
 
 ## Live Query (requires Dataview plugin)
 

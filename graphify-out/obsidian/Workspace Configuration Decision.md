@@ -12,7 +12,7 @@ tags:
 # Workspace Configuration Decision
 
 ## Connections
-- [[Configuration_8]] - `contains` [EXTRACTED]
+- [[Configuration_6]] - `contains` [EXTRACTED]
 - [[Decision Summary]] - `contains` [EXTRACTED]
 - [[Files Created]] - `contains` [EXTRACTED]
 - [[Helper Script]] - `contains` [EXTRACTED]

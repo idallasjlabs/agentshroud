@@ -12,6 +12,6 @@ tags:
 # query(page, page_size, source, since, until, forwarded_to)
 
 ## Connections
-- [[Function Details_5]] - `contains` [EXTRACTED]
+- [[Function Details_24]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ledgerpy

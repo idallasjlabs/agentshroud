@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1033
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Guardrails_40]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[Invocation_24]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[Jira ticket — every development batch gets one_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[Reviewers and fixer available to you_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[Role_275]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[SKILL_175]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[Skill OpenClaw Dev Workflow (ODEV)_7]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
-- [[Tools you have for this workflow_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[.test_both_bots_registered_distinct_ids()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_hermes_token_resolves_to_hermes()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_no_token_collision()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_openclaw_token_resolves_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_case_variant()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_empty_string()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_partial_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_unknown_token_resolves_to_none()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Registry maps two distinct tokens to two distinct bot_ids.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramTokenRegistry]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Token matching must be exact — case-sensitive.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Tokens are the registry keys — no two bots share a token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Validate the token → bot_id registry logic extracted from the route handler.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1030]]
-- 1 edge to [[_COMMUNITY_Community 651]]
-- 1 edge to [[_COMMUNITY_Community 1307]]
+- 1 edge to [[_COMMUNITY_Community 709]]
 
 ## Top bridge nodes
-- [[Skill OpenClaw Dev Workflow (ODEV)_7]] - degree 10, connects to 3 communities
+- [[TestTelegramTokenRegistry]] - degree 10, connects to 1 community

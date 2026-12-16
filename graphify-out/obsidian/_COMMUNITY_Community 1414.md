@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1414
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Quick start_1]] - document - skills/openclaw/nano-pdf/SKILL.md
-- [[SKILL_227]] - document - skills/openclaw/nano-pdf/SKILL.md
-- [[nano-pdf]] - document - skills/openclaw/nano-pdf/SKILL.md
+- [[Redirect every Path(...) constructed inside the module into a sandbox. Absolute…]] - rationale - gateway/tests/test_scanner_integration_coverage.py
+- [[Replace _app_state_has with a controllable membership set.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
+- [[Replace shutil.which with a controllable name → path mapping.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
+- [[fake_path()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[fixture_47]] - code
+- [[flags()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[fs()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[tools()]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +23,11 @@ members: 3
 TABLE source_file, type FROM #community/Community_1414
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 220]]
+
+## Top bridge nodes
+- [[fs()]] - degree 4, connects to 1 community
+- [[flags()]] - degree 3, connects to 1 community
+- [[tools()]] - degree 3, connects to 1 community

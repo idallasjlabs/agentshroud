@@ -8,48 +8,48 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[.__init__()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._classify_risk()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._domain_matches()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._init_browser()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._load_config()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._log_action()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._log_security_event()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._requires_approval()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._take_screenshot()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[._validate_url()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[.click()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[.close()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[.extract()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[.fill_field()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[.get_audit_log()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[.navigate()_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[CLI interface for SecureBrowser_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Check if action requires approval          Security Approval queue integration_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Check if domain matches pattern (supports wildcards)_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Classify action risk level          Security Determines if approval is needed_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Clean up browser resources_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Click an element          Security Risk classification for destructive actions_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Extract data from page          Security No credential extraction allowed_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Fill a single form field          Security Risk classification, approval for se_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Initialize browser with security settings_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Load security configuration_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Log browser action to audit trail_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Log security-related events_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Navigate to URL          Security URL validation, audit logging_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Raised when security policy is violated_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Return complete audit log_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Risk classification for browser actions_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[RiskLevel_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Secure browser automation with enterprise controls      Security guarantees_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[SecureBrowser_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Security configuration for browser automation_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[SecurityConfig_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[SecurityError_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Take screenshot and save to audit directory_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[Validate URL against allowlistblocklist          Security This is the primary_1]] - rationale - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[browse.py_1]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
-- [[main()_6]] - code - docker/config/hermes/skills/i-browser/scripts/browse.py
+- [[.test_1000_entries_all_recorded()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_50_concurrent_writes()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_concurrent_write_and_read()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_content_hashes_are_unique()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_delete_entry_removes_it()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_delete_nonexistent_returns_false()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_enforce_retention_deletes_expired()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_entry_retrieval_by_id()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_hash_is_sha256()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_hash_matches_content()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_nonexistent_entry_returns_none()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_query_filter_by_source()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_query_pagination()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_stats_correct()]] - code - gateway/tests/test_audit_chain.py
+- [[50 concurrent write operations should all succeed.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Can retrieve specific entry by ID for verification.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Chain with many entries — verify integrity.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Concurrent writes and reads don't conflict.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Concurrent writes to chain.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Content hash should be a valid SHA-256 hex digest.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Deleted entry is gone (right to erasure).]] - rationale - gateway/tests/test_audit_chain.py
+- [[Deleting nonexistent entry returns False.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Different content should produce different hashes.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Export chain and re-verify.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Filter entries by source.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Looking up nonexistent entry returns None.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Paginated queries return correct subsets.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Retention enforcement removes expired entries.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Retention enforcement.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Stats reflect actual data.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Tamper detection at various chain positions.]] - rationale - gateway/tests/test_audit_chain.py
+- [[TestAuditChainIntegrity]] - code - gateway/tests/test_audit_chain.py
+- [[TestChainExportAndVerification]] - code - gateway/tests/test_audit_chain.py
+- [[TestConcurrentWrites]] - code - gateway/tests/test_audit_chain.py
+- [[TestRetention]] - code - gateway/tests/test_audit_chain.py
+- [[TestTamperDetection]] - code - gateway/tests/test_audit_chain.py
+- [[Verify hash matches SHA-256 of the content.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Write 1000 entries and verify they're all there.]] - rationale - gateway/tests/test_audit_chain.py
+- [[asyncio_36]] - code
+- [[read()_5]] - code - gateway/tests/test_audit_chain.py
+- [[write()]] - code - gateway/tests/test_audit_chain.py
+- [[write_entry()]] - code - gateway/tests/test_audit_chain.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,13 +59,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
+- 6 edges to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[.fill_field()_1]] - degree 9, connects to 1 community
-- [[.click()_1]] - degree 9, connects to 1 community
-- [[.extract()_1]] - degree 7, connects to 1 community
-- [[SecurityError_1]] - degree 7, connects to 1 community
-- [[browse.py_1]] - degree 6, connects to 1 community
+- [[asyncio_36]] - degree 15, connects to 1 community
+- [[TestAuditChainIntegrity]] - degree 6, connects to 1 community
+- [[TestTamperDetection]] - degree 6, connects to 1 community
+- [[TestChainExportAndVerification]] - degree 5, connects to 1 community
+- [[TestConcurrentWrites]] - degree 4, connects to 1 community

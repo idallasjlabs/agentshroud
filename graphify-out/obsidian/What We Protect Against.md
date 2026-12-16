@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "Security Architecture"
-location: "L271"
+community: "SecureBrowser Security Policies"
+location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/SecureBrowser_Security_Policies
 ---
 
 # What We Protect Against
 
 ## Connections
-- [[Threat Model_16]] - `contains` [EXTRACTED]
+- [[Threat Model_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Security_Policies

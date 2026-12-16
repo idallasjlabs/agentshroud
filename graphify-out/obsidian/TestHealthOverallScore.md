@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "generate_report"
+community: "test_security_toolchain.py"
 location: "L770"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_report
+  - community/test_security_toolchainpy
 ---
 
 # TestHealthOverallScore
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_partial_tools()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_report
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

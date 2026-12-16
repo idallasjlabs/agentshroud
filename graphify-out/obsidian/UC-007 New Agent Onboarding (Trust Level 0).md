@@ -12,6 +12,6 @@ tags:
 # UC-007: New Agent Onboarding (Trust Level 0)
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

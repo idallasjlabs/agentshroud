@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-ux/SKILL.md"
+source_file: ".agents/agents/i-ux.md"
 type: "document"
 community: "Skill: UX Expert (UX)"
-location: "L225"
+location: "L227"
 tags:
   - graphify/document
   - graphify/EXTRACTED

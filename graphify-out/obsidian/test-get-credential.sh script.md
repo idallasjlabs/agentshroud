@@ -12,8 +12,8 @@ tags:
 # test-get-credential.sh script
 
 ## Connections
-- [[fail()_4]] - `calls` [EXTRACTED]
-- [[pass()_3]] - `calls` [EXTRACTED]
+- [[fail()_5]] - `calls` [EXTRACTED]
+- [[pass()_4]] - `calls` [EXTRACTED]
 - [[test-get-credential.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test-get-credentialsh

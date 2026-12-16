@@ -1,24 +1,24 @@
 ---
 source_file: ".omp/agents/vulcan.md"
 type: "document"
-community: "Community 1961"
+community: "Community 1340"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1961
+  - community/Community_1340
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Input Requirements_49]] - `contains` [EXTRACTED]
-- [[Output Format_70]] - `contains` [EXTRACTED]
-- [[Persona_39]] - `contains` [EXTRACTED]
-- [[Quality Checklist_44]] - `contains` [EXTRACTED]
-- [[Role_183]] - `contains` [EXTRACTED]
-- [[System Prompt_39]] - `contains` [EXTRACTED]
-- [[User Prompt Template_19]] - `contains` [EXTRACTED]
-- [[vulcan_2]] - `contains` [EXTRACTED]
+- [[.ompagentsvulcan]] - `contains` [EXTRACTED]
+- [[Input Requirements_27]] - `contains` [EXTRACTED]
+- [[Output Format_42]] - `contains` [EXTRACTED]
+- [[Persona_21]] - `contains` [EXTRACTED]
+- [[Quality Checklist_27]] - `contains` [EXTRACTED]
+- [[Role_90]] - `contains` [EXTRACTED]
+- [[System Prompt_21]] - `contains` [EXTRACTED]
+- [[User Prompt Template_14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1961
+#graphify/document #graphify/EXTRACTED #community/Community_1340

@@ -1,40 +1,34 @@
 ---
 type: community
-members: 27
+members: 21
 ---
 
 # Community 558
 
-**Members:** 27 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_25]] - document - .github/agents/i-mm.agent.md
-- [[Brainstorming Session Map_3]] - document - .github/agents/i-mm.agent.md
-- [[Core Discipline Frame → Structure → Generate → Validate_3]] - document - .github/agents/i-mm.agent.md
-- [[Curriculum Design (with `i-atlas`)_3]] - document - .github/agents/i-mm.agent.md
-- [[Decision Tree Map_3]] - document - .github/agents/i-mm.agent.md
-- [[Dependencies_19]] - document - .github/agents/i-mm.agent.md
-- [[Example FODL Pipeline Overview_3]] - document - .github/agents/i-mm.agent.md
-- [[Export and Sharing Conventions_3]] - document - .github/agents/i-mm.agent.md
-- [[Hierarchy Design — Outline First_3]] - document - .github/agents/i-mm.agent.md
-- [[Invocation Pattern_3]] - document - .github/agents/i-mm.agent.md
-- [[Knowledge Map (PKE  OKE integration)_3]] - document - .github/agents/i-mm.agent.md
-- [[MCP Tool markmap-mcp-server_3]] - document - .github/agents/i-mm.agent.md
-- [[MCP Tool xmind-generator-mcp_3]] - document - .github/agents/i-mm.agent.md
-- [[Markdown-to-Mindmap Conversion_3]] - document - .github/agents/i-mm.agent.md
-- [[Markmap Generation via MCP_3]] - document - .github/agents/i-mm.agent.md
-- [[Markmap Invocation Pattern_3]] - document - .github/agents/i-mm.agent.md
-- [[Markmap Source Format_3]] - document - .github/agents/i-mm.agent.md
-- [[Outline Template_3]] - document - .github/agents/i-mm.agent.md
-- [[Project Planning Map_3]] - document - .github/agents/i-mm.agent.md
-- [[Role_129]] - document - .github/agents/i-mm.agent.md
-- [[Rules_25]] - document - .github/agents/i-mm.agent.md
-- [[Skill Mindmap Architect (MM)_3]] - document - .github/agents/i-mm.agent.md
-- [[Use Case Patterns_3]] - document - .github/agents/i-mm.agent.md
-- [[Validation Checklist_9]] - document - .github/agents/i-mm.agent.md
-- [[When to Use Mindmaps vs Other Formats_3]] - document - .github/agents/i-mm.agent.md
-- [[XMind Generation via MCP_3]] - document - .github/agents/i-mm.agent.md
-- [[i-mm.agent]] - document - .github/agents/i-mm.agent.md
+- [[.agentsskillsgraphifySKILL]] - document - .agents/skills/graphify/SKILL.md
+- [[graphify]] - document - .agents/skills/graphify/SKILL.md
+- [[For --update and --cluster-only]] - document - .agents/skills/graphify/SKILL.md
+- [[For graphify add and --watch]] - document - .agents/skills/graphify/SKILL.md
+- [[For graphify query]] - document - .agents/skills/graphify/SKILL.md
+- [[For the commit hook and native CLAUDE.md integration]] - document - .agents/skills/graphify/SKILL.md
+- [[Honesty Rules]] - document - .agents/skills/graphify/SKILL.md
+- [[Interpreter guard for subcommands]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 1 - Ensure graphify is installed]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 2 - Detect files]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 2.5 - Video and audio (only if video files detected)]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 3 - Extract entities and relationships]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 5 - Label communities]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML]] - document - .agents/skills/graphify/SKILL.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report]] - document - .agents/skills/graphify/SKILL.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)]] - document - .agents/skills/graphify/SKILL.md
+- [[Usage_99]] - document - .agents/skills/graphify/SKILL.md
+- [[What You Must Do When Invoked]] - document - .agents/skills/graphify/SKILL.md
+- [[What graphify is for]] - document - .agents/skills/graphify/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

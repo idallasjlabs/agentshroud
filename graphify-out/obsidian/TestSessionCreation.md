@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_security.py"
 type: "code"
-community: "TestSessionCreation"
+community: "SessionManager"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSessionCreation
+  - community/SessionManager
 ---
 
 # TestSessionCreation
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_session_id_is_cryptographically_random()]] - `method` [EXTRACTED]
 - [[test_session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSessionCreation
+#graphify/code #graphify/EXTRACTED #community/SessionManager

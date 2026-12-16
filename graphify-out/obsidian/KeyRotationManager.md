@@ -12,8 +12,8 @@ tags:
 # KeyRotationManager
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_41]] - `method` [EXTRACTED]
+- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_175]] - `method` [EXTRACTED]
 - [[dot-_generate_new_credential()]] - `method` [EXTRACTED]
 - [[dot-_read_credential_from_1password()]] - `method` [EXTRACTED]
 - [[dot-_retire_old_credential_after_grace_period()]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-get_all_credentials_status()]] - `method` [EXTRACTED]
 - [[dot-get_credential_status()]] - `method` [EXTRACTED]
 - [[dot-get_health_score()]] - `method` [EXTRACTED]
-- [[dot-manager()_2]] - `calls` [EXTRACTED]
+- [[dot-manager()]] - `calls` [EXTRACTED]
 - [[dot-register_credential()]] - `method` [EXTRACTED]
 - [[dot-register_validator()]] - `method` [EXTRACTED]
 - [[dot-rotate_credential()]] - `method` [EXTRACTED]
@@ -40,8 +40,8 @@ tags:
 - [[credentials_status()]] - `uses` [INFERRED]
 - [[key_rotation.py]] - `contains` [EXTRACTED]
 - [[management.py]] - `imports` [EXTRACTED]
-- [[manager()]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[manager()_1]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[rotate_credential()]] - `uses` [INFERRED]
 - [[test_key_rotation.py]] - `imports` [EXTRACTED]
 - [[test_key_rotation_internals.py]] - `imports` [EXTRACTED]

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2167
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_36]] - document - .opencode/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_36]] - document - .opencode/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)_4]] - document - .opencode/agents/i-security-scanner.md
-- [[i-security-scanner_3]] - document - .opencode/agents/i-security-scanner.md
+- [[restart.sh]] - code - docker/scripts/restart.sh
+- [[restart.sh script]] - code - docker/scripts/restart.sh
 
 ## Live Query (requires Dataview plugin)
 

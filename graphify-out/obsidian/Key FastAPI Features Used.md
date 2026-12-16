@@ -12,6 +12,6 @@ tags:
 # Key FastAPI Features Used
 
 ## Connections
-- [[FastAPI_2]] - `contains` [EXTRACTED]
+- [[FastAPI_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/fastapimd

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2059
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Mode B — Comprehensive review sweep_3]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 1 — One branch + worktree for the whole sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 2 — Work through directories one at a time]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 3 — After the last directory (or a natural stopping point)]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[mode-b-sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
+- [[.agentsagentsi-cd]] - document - .agents/agents/i-cd.md
+- [[Skill cd_1]] - document - .agents/agents/i-cd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_hermes_forwarder_drops_non_http"
+community: "CronStateMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_forwarder_drops_non_http
+  - community/CronStateMonitor
 ---
 
 # asyncio
 
 ## Connections
-- [[test_hermes_forwarder_drops_non_http()]] - `references` [EXTRACTED]
-- [[test_telegram_executor.py]] - `imports` [EXTRACTED]
+- [[dot-test_start_is_idempotent()]] - `references` [EXTRACTED]
+- [[test_poll_loop_runs_and_stops()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

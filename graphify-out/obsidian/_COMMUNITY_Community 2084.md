@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2084
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Purpose_27]] - document - .agents/skills/icloud/README.md
-- [[README_27]] - document - .agents/skills/icloud/README.md
-- [[Related Skills_33]] - document - .agents/skills/icloud/README.md
-- [[Usage_33]] - document - .agents/skills/icloud/README.md
-- [[iCloud Data Manager (ICLOUD)]] - document - .agents/skills/icloud/README.md
+- [[MCP Doctor README]] - document - .agents/skills/i-mcpm-doctor/README.md
+- [[MCP Doctor Skill]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

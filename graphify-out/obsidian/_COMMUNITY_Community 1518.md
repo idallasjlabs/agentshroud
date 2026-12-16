@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1518
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[activate-lockdown.sh]] - code - scripts/activate-lockdown.sh
-- [[activate-lockdown.sh script]] - code - scripts/activate-lockdown.sh
+- [[AgentShroud Hermes — System Identity_2]] - document - docker/config/hermes/SOUL.md
+- [[Capabilities_2]] - document - docker/config/hermes/SOUL.md
+- [[Core Behaviors_2]] - document - docker/config/hermes/SOUL.md
+- [[Owner_2]] - document - docker/config/hermes/SOUL.md
+- [[Remote Hosts (SSH via gateway)_2]] - document - docker/config/hermes/SOUL.md
+- [[Trademark Notice_3]] - document - docker/config/hermes/SOUL.md
+- [[Your Role_2]] - document - docker/config/hermes/SOUL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1518
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 647]]
+
+## Top bridge nodes
+- [[AgentShroud Hermes — System Identity_2]] - degree 7, connects to 1 community

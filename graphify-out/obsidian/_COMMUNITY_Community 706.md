@@ -1,40 +1,31 @@
 ---
 type: community
-members: 27
+members: 18
 ---
 
 # Community 706
 
-**Members:** 27 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[401 Unauthorized_5]] - document - .opencode/agents/icloud.md
-- [[CalendarContacts not found_5]] - document - .opencode/agents/icloud.md
-- [[Connection timeout_5]] - document - .opencode/agents/icloud.md
-- [[Add Contact_5]] - document - .opencode/agents/icloud.md
-- [[Calendar Operations_5]] - document - .opencode/agents/icloud.md
-- [[Configuration_5]] - document - .opencode/agents/icloud.md
-- [[Contact Operations_5]] - document - .opencode/agents/icloud.md
-- [[Create Event_5]] - document - .opencode/agents/icloud.md
-- [[Create Note_5]] - document - .opencode/agents/icloud.md
-- [[Delete Event_5]] - document - .opencode/agents/icloud.md
-- [[List Contacts_5]] - document - .opencode/agents/icloud.md
-- [[List Events_5]] - document - .opencode/agents/icloud.md
-- [[List Messages_5]] - document - .opencode/agents/icloud.md
-- [[List Notes_5]] - document - .opencode/agents/icloud.md
-- [[Mail Operations_5]] - document - .opencode/agents/icloud.md
-- [[Notes Operations_5]] - document - .opencode/agents/icloud.md
-- [[Search Contacts_5]] - document - .opencode/agents/icloud.md
-- [[Search Mail_5]] - document - .opencode/agents/icloud.md
-- [[Search Notes_5]] - document - .opencode/agents/icloud.md
-- [[Security_11]] - document - .opencode/agents/icloud.md
-- [[Send Email_5]] - document - .opencode/agents/icloud.md
-- [[Setup_5]] - document - .opencode/agents/icloud.md
-- [[Troubleshooting_24]] - document - .opencode/agents/icloud.md
-- [[Update Contact_5]] - document - .opencode/agents/icloud.md
-- [[Update Event_5]] - document - .opencode/agents/icloud.md
-- [[iCloud Services_5]] - document - .opencode/agents/icloud.md
-- [[icloud_3]] - document - .opencode/agents/icloud.md
+- [[Configuration  Environment Variables_30]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Function Details_49]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Generic Key Patterns Detected]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Key Classes  Functions_52]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyLeakDetector.scan_outbound(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.check_value_match(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.get_audit_log()]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.get_key(name, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.redact(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.rotate_key(name, new_value)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[KeyVault.store_key(name, value, scopes)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Purpose_193]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Related_56]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Responsibilities_56]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Threat Model_25]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[key_vault.py_2]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[key_vault.py_1]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
 
 ## Live Query (requires Dataview plugin)
 

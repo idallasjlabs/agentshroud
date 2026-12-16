@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[cleanup()]] - `defines` [EXTRACTED]
-- [[err()_1]] - `defines` [EXTRACTED]
-- [[log()_7]] - `defines` [EXTRACTED]
+- [[err()]] - `defines` [EXTRACTED]
+- [[log()_6]] - `defines` [EXTRACTED]
 - [[test_sunday_upgrade_head_guard.sh script]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_sunday_upgrade_head_guardsh

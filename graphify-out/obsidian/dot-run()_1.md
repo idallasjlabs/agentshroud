@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/soc/websocket.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "SOCWebSocketHandler"
-location: "L85"
+community: "EnvelopeSigner"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/EnvelopeSigner
 ---
 
 # .run()
 
 ## Connections
-- [[dot-_event_fan_out()]] - `calls` [EXTRACTED]
-- [[dot-_keepalive_loop()]] - `calls` [EXTRACTED]
-- [[Main connection loop.]] - `rationale_for` [EXTRACTED]
-- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
+- [[Any_11]] - `references` [EXTRACTED]
+- [[LabSearch]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

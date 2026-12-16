@@ -12,14 +12,14 @@ tags:
 # trivy_report.py
 
 ## Connections
-- [[Configuration  Environment Variables_18]] - `contains` [EXTRACTED]
-- [[Function Details_30]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_32]] - `contains` [EXTRACTED]
-- [[Purpose_39]] - `contains` [EXTRACTED]
-- [[Related_32]] - `contains` [EXTRACTED]
-- [[Responsibilities_32]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_31]] - `contains` [EXTRACTED]
+- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_54]] - `contains` [EXTRACTED]
+- [[Purpose_188]] - `contains` [EXTRACTED]
+- [[Related_58]] - `contains` [EXTRACTED]
+- [[Responsibilities_58]] - `contains` [EXTRACTED]
 - [[Severity Order (for ranking)]] - `contains` [EXTRACTED]
-- [[Threat Model_14]] - `contains` [EXTRACTED]
+- [[Threat Model_29]] - `contains` [EXTRACTED]
 - [[trivy_report.py_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/trivy_reportpy

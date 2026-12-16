@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[._check_size()]] - code - gateway/security/report_store.py
-- [[._sanitize_async()]] - code - gateway/security/report_store.py
-- [[.save()_2]] - code - gateway/security/report_store.py
-- [[.save_async()]] - code - gateway/security/report_store.py
-- [[Persist a report (sync sanitizer path); return its id.          Sanitizes ALL fr]] - rationale - gateway/security/report_store.py
-- [[Persist a report awaiting an async sanitizer (presidio) if injected.          Sa]] - rationale - gateway/security/report_store.py
+- [[AgentShroud — Vault Home]] - document - docs/vault/00 - START HERE/Home.md
+- [[Configuration & Infrastructure]] - document - docs/vault/00 - START HERE/Home.md
+- [[Diagrams]] - document - docs/vault/00 - START HERE/Home.md
+- [[Module Index]] - document - docs/vault/00 - START HERE/Home.md
+- [[Navigate This Vault]] - document - docs/vault/00 - START HERE/Home.md
+- [[Operations_1]] - document - docs/vault/00 - START HERE/Home.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 943]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[.save_async()]] - degree 5, connects to 2 communities
-- [[.save()_2]] - degree 4, connects to 2 communities
-- [[._check_size()]] - degree 3, connects to 1 community
-- [[._sanitize_async()]] - degree 2, connects to 1 community
+- [[AgentShroud — Vault Home]] - degree 6, connects to 1 community

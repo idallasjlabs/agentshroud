@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 1359
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[02-design]] - document - docs/inbound-mcp-edge/02-design.md
-- [[1. Targets]] - document - docs/inbound-mcp-edge/02-design.md
-- [[2. Architecture]] - document - docs/inbound-mcp-edge/02-design.md
-- [[3. Pipeline order (gateway, every `toolscall`)]] - document - docs/inbound-mcp-edge/02-design.md
-- [[4. Sequences]] - document - docs/inbound-mcp-edge/02-design.md
-- [[5. OAuth and enrollment]] - document - docs/inbound-mcp-edge/02-design.md
-- [[6. Command Center (tailnet only)]] - document - docs/inbound-mcp-edge/02-design.md
-- [[7. Known limits]] - document - docs/inbound-mcp-edge/02-design.md
-- [[Delegation to Hermes]] - document - docs/inbound-mcp-edge/02-design.md
-- [[Inbound MCP Edge — Design]] - document - docs/inbound-mcp-edge/02-design.md
-- [[Read call]] - document - docs/inbound-mcp-edge/02-design.md
-- [[Write with approval]] - document - docs/inbound-mcp-edge/02-design.md
+- [[.agentsagentsoracle]] - document - .agents/agents/oracle.md
+- [[Input Requirements_31]] - document - .agents/agents/oracle.md
+- [[Oracle — Feedback Analyst_1]] - document - .agents/agents/oracle.md
+- [[Output Format_46]] - document - .agents/agents/oracle.md
+- [[Persona_25]] - document - .agents/agents/oracle.md
+- [[Quality Checklist_31]] - document - .agents/agents/oracle.md
+- [[Role_96]] - document - .agents/agents/oracle.md
+- [[System Prompt_25]] - document - .agents/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

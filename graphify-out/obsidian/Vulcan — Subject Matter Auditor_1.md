@@ -12,13 +12,13 @@ tags:
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Input Requirements_23]] - `contains` [EXTRACTED]
-- [[Output Format_38]] - `contains` [EXTRACTED]
+- [[Input Requirements_17]] - `contains` [EXTRACTED]
+- [[Output Format_25]] - `contains` [EXTRACTED]
 - [[Persona_17]] - `contains` [EXTRACTED]
-- [[Quality Checklist_23]] - `contains` [EXTRACTED]
-- [[Role_80]] - `contains` [EXTRACTED]
+- [[Quality Checklist_17]] - `contains` [EXTRACTED]
+- [[Role_50]] - `contains` [EXTRACTED]
 - [[System Prompt_17]] - `contains` [EXTRACTED]
-- [[User Prompt Template_10]] - `contains` [EXTRACTED]
+- [[User Prompt Template_9]] - `contains` [EXTRACTED]
 - [[vulcanSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

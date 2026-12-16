@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestValidProfile]] - `method` [EXTRACTED]
-- [[_write()_2]] - `calls` [EXTRACTED]
+- [[_write()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_write

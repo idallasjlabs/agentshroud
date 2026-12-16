@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2094
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Purpose_32]] - document - .agents/skills/sav/README.md
-- [[README_32]] - document - .agents/skills/sav/README.md
-- [[Related Skills_38]] - document - .agents/skills/sav/README.md
-- [[System Audit Vault]] - document - .agents/skills/sav/README.md
-- [[Usage_38]] - document - .agents/skills/sav/README.md
+- [[Control-Plane  Data-Plane Separation]] - rationale - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[HexStrike MCP Proxy Plan]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 

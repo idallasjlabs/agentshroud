@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L2010"
+community: "HTTPConnectProxy"
+location: "L180"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - graphify/INFERRED
+  - community/HTTPConnectProxy
 ---
 
 # _boom()
 
 ## Connections
-- [[test_trivy_summary()]] - `contains` [EXTRACTED]
+- [[test_handle_client_swallows_generic_exception()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/INFERRED #community/HTTPConnectProxy

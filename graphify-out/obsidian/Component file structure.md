@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-ui/SKILL.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
 community: "Skill: UI Expert (UI)"
-location: "L341"
+location: "L343"
 tags:
   - graphify/document
   - graphify/EXTRACTED

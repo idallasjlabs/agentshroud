@@ -1,25 +1,15 @@
 ---
 type: community
-members: 12
+members: 2
 ---
 
 # Community 2177
 
-**Members:** 12 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_default_revert_minutes_is_30()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_invalid_mode_returns_400()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_response_includes_previous_mode()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_response_includes_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_revert_minutes_clamped_max()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_revert_minutes_clamped_min()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_set_enforce_mode()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_set_monitor_mode()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_set_observatory_mode()]] - code - gateway/tests/test_observatory_mode.py
-- [[TestSetMode]] - code - gateway/tests/test_observatory_mode.py
-- [[revert_after_minutes above 480 is clamped to 480.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[revert_after_minutes below 1 is clamped to 1.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[audio.c (ES7210 mic  ES8311 speaker driver)]] - code - firmware/voice-terminal/main/audio.c
+- [[audio.h (audio public API)]] - code - firmware/voice-terminal/main/audio.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +17,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_2177
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-
-## Top bridge nodes
-- [[TestSetMode]] - degree 14, connects to 4 communities

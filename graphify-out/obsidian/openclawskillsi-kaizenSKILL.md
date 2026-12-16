@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-kaizen/SKILL.md
 
 ## Connections
-- [[Skill kaizen_7]] - `contains` [EXTRACTED]
+- [[Skill kaizen]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

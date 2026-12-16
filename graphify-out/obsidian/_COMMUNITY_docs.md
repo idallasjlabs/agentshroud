@@ -12,13 +12,13 @@ members: 11
 - [[items]] - code - config/inbound-edge/schema.json
 - [[items_1]] - code - config/inbound-edge/schema.json
 - [[items_2]] - code - config/inbound-edge/schema.json
+- [[maxItems]] - code - config/inbound-edge/schema.json
 - [[maxItems_1]] - code - config/inbound-edge/schema.json
-- [[maxItems_2]] - code - config/inbound-edge/schema.json
-- [[maxLength_2]] - code - config/inbound-edge/schema.json
+- [[maxLength]] - code - config/inbound-edge/schema.json
 - [[source_cidrs]] - code - config/inbound-edge/schema.json
-- [[type_13]] - code - config/inbound-edge/schema.json
-- [[type_14]] - code - config/inbound-edge/schema.json
-- [[type_15]] - code - config/inbound-edge/schema.json
+- [[type]] - code - config/inbound-edge/schema.json
+- [[type_1]] - code - config/inbound-edge/schema.json
+- [[type_2]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_properties]]
-- 1 edge to [[_COMMUNITY_properties_1]]
+- 2 edges to [[_COMMUNITY_properties_1]]
+- 1 edge to [[_COMMUNITY_properties_2]]
 
 ## Top bridge nodes
 - [[docs]] - degree 4, connects to 1 community

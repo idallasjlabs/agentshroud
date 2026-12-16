@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_drive()_2]] - `contains` [EXTRACTED]
 - [[_load()_1]] - `calls` [EXTRACTED]
-- [[_write()]] - `calls` [EXTRACTED]
+- [[_write()_3]] - `calls` [EXTRACTED]
 - [[config_watcher()]] - `calls` [EXTRACTED]
 - [[test_config_hot_reload.py]] - `contains` [EXTRACTED]
 

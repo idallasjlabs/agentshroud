@@ -1,12 +1,12 @@
 ---
 source_file: "reports/upgrade-2026-09-23-20260923-1400.md"
 type: "document"
-community: "Community 902"
+community: "Community 554"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_902
+  - community/Community_554
 ---
 
 # AgentShroud Sunday Upgrade — 2026-09-23 14:00 ET (DEV run, afternoon continuation)
@@ -35,4 +35,4 @@ tags:
 - [[Summary line PARTIAL (1 of 3 rebuilt images failed openclaw — root cause VM data disk 100% full; remediation handed off in-session to the persistent `agentshroud-dev` session, in progress a_22b7ea11]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-23-20260923-1400]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_902
+#graphify/document #graphify/EXTRACTED #community/Community_554

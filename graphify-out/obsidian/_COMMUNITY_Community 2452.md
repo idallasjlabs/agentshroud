@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AgentShroud Daily Check-in (Hermes Prompt)]] - document - docker/config/hermes/cron/prompts/agentshroud-daily-check-in.txt
+- [[Falco (runtime security monitoring)]] - concept - gateway/security/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

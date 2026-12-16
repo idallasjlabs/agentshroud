@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/graphify/references/add-watch.md"
+source_file: "docker/config/hermes/skills/graphify/references/add-watch.md"
 type: "document"
 community: "graphify reference: extra exports and benchmark"
 location: "L39"

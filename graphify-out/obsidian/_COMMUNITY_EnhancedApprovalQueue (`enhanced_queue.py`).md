@@ -9,12 +9,12 @@ members: 11
 
 ## Members
 - [[EnhancedApprovalQueue (`enhanced_queue.py`)]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
-- [[Environment Variables Used_9]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Environment Variables Used_2]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
 - [[Key Class `EnhancedApprovalQueue`]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
 - [[Persistence]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
-- [[Purpose_62]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
-- [[Related Notes_22]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
-- [[Responsibilities_41]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Purpose_11]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Related Notes_11]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Responsibilities_8]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
 - [[Timeout Behavior]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
 - [[Tool Risk Tiers]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
 - [[WebSocket Notifications]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md

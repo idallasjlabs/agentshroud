@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[Owned testing types]] - document - .agents/skills/i-code-reviewer/SKILL.md
 - [[Skill Code review and impact analysis (Pre-commit)]] - document - .agents/skills/i-code-reviewer/SKILL.md
-- [[Steps]] - document - .agents/skills/i-code-reviewer/SKILL.md
+- [[Steps_1]] - document - .agents/skills/i-code-reviewer/SKILL.md
 - [[i-code-reviewerSKILL]] - document - .agents/skills/i-code-reviewer/SKILL.md
 
 ## Live Query (requires Dataview plugin)

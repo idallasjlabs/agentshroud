@@ -1,17 +1,17 @@
 ---
-source_file: "reports/upgrade-2026-09-25.md"
+source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
 type: "document"
-community: "Community 1923"
-location: "L386"
+community: "Community 506"
+location: "L156"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1923
+  - community/Community_506
 ---
 
 # Breaking changes / manual follow-ups
 
 ## Connections
-- [[Final report]] - `contains` [EXTRACTED]
+- [[AgentShroud Weekly Upgrade — 2026-09-06_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1923
+#graphify/document #graphify/EXTRACTED #community/Community_506

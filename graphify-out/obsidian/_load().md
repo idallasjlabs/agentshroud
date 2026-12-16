@@ -12,8 +12,8 @@ tags:
 # _load()
 
 ## Connections
-- [[Any_6]] - `references` [EXTRACTED]
-- [[Path_3]] - `references` [EXTRACTED]
+- [[Any_85]] - `references` [EXTRACTED]
+- [[Path_68]] - `references` [EXTRACTED]
 - [[_compose()]] - `calls` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 

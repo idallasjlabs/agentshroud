@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 457
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Audit & Compliance (4)]] - document - docs/security/security-inventory.md
-- [[Collaborator Testing]] - document - docs/security/security-inventory.md
-- [[Encryption & Key Management (3)]] - document - docs/security/security-inventory.md
-- [[External Integrations (4)]] - document - docs/security/security-inventory.md
-- [[Inbound Defense (6)]] - document - docs/security/security-inventory.md
-- [[Infrastructure Protection (8)]] - document - docs/security/security-inventory.md
-- [[MCPTool Security (6)]] - document - docs/security/security-inventory.md
-- [[Network & Egress (6)]] - document - docs/security/security-inventory.md
-- [[Orchestration (3)]] - document - docs/security/security-inventory.md
-- [[Outbound Defense (6)]] - document - docs/security/security-inventory.md
-- [[Owner Testing]] - document - docs/security/security-inventory.md
-- [[PII & Data Protection (3)]] - document - docs/security/security-inventory.md
-- [[Security Architecture Documents (24)]] - document - docs/security/security-inventory.md
-- [[Security Configuration Files (9)]] - document - docs/security/security-inventory.md
-- [[Security Modules (58)]] - document - docs/security/security-inventory.md
-- [[Security Test Files (38)]] - document - docs/security/security-inventory.md
-- [[Summary_42]] - document - docs/security/security-inventory.md
-- [[Supply Chain & Browser (2)]] - document - docs/security/security-inventory.md
-- [[Testing Checklist_1]] - document - docs/security/security-inventory.md
-- [[security-inventory]] - document - docs/security/security-inventory.md
-- [[🛡️ AgentShroud Security Inventory (v0.8.0)]] - document - docs/security/security-inventory.md
+- [[._generate_new_credential()]] - code - gateway/security/key_rotation.py
+- [[._retire_old_credential_after_grace_period()]] - code - gateway/security/key_rotation.py
+- [[._store_credential_in_1password()]] - code - gateway/security/key_rotation.py
+- [[._validate_credential()]] - code - gateway/security/key_rotation.py
+- [[.check_and_rotate_due_credentials()]] - code - gateway/security/key_rotation.py
+- [[.cleanup_retired_credentials()]] - code - gateway/security/key_rotation.py
+- [[.emergency_rotate_credential()]] - code - gateway/security/key_rotation.py
+- [[.get_all_credentials_status()]] - code - gateway/security/key_rotation.py
+- [[.get_credential_status()]] - code - gateway/security/key_rotation.py
+- [[.get_health_score()]] - code - gateway/security/key_rotation.py
+- [[.rotate_credential()]] - code - gateway/security/key_rotation.py
+- [[.validate()]] - code - gateway/security/key_rotation.py
+- [[Any_17]] - code
+- [[Calculate overall credential health score.]] - rationale - gateway/security/key_rotation.py
+- [[Check all credentials and rotate those that are due.]] - rationale - gateway/security/key_rotation.py
+- [[Clean up any credentials past their grace period.]] - rationale - gateway/security/key_rotation.py
+- [[Get detailed status for a credential.]] - rationale - gateway/security/key_rotation.py
+- [[Get status for all managed credentials.]] - rationale - gateway/security/key_rotation.py
+- [[Perform emergency rotation of a credential.]] - rationale - gateway/security/key_rotation.py
+- [[Retire old credential after grace period ends.]] - rationale - gateway/security/key_rotation.py
+- [[Rotate a single credential with zero downtime. Workflow generate new →…]] - rationale - gateway/security/key_rotation.py
+- [[Store a new credential in 1Password.]] - rationale - gateway/security/key_rotation.py
+- [[Validate a credential using registered validator.]] - rationale - gateway/security/key_rotation.py
+- [[Validate a credential. Returns tuple (is_valid, message)]] - rationale - gateway/security/key_rotation.py
+- [[EXPERIMENTAL Generate a new credential value. WARNING This method generates…]] - rationale - gateway/security/key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 396]]
+- 13 edges to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Security Modules (58)]] - degree 13, connects to 1 community
+- [[Any_17]] - degree 11, connects to 1 community
+- [[.rotate_credential()]] - degree 9, connects to 1 community
+- [[.check_and_rotate_due_credentials()]] - degree 4, connects to 1 community
+- [[.emergency_rotate_credential()]] - degree 4, connects to 1 community
+- [[._generate_new_credential()]] - degree 4, connects to 1 community

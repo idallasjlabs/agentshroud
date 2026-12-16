@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_natural_language_question_is_allowed()]] - `method` [EXTRACTED]
-- [[dot-test_unparseable_text_is_allowed()]] - `method` [EXTRACTED]
+- [[dot-test_unparseable_text_is_allowed()_1]] - `method` [EXTRACTED]
 - [[EnvironmentGuard]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 

@@ -1,19 +1,19 @@
 ---
 source_file: ".opencode/agents/i-release-gate.md"
 type: "document"
-community: "Community 2166"
+community: "Community 1925"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2166
+  - community/Community_1925
 ---
 
 # i-release-gate — Release gate and operational readiness (release / post-deploy)
 
 ## Connections
+- [[.opencodeagentsi-release-gate]] - `contains` [EXTRACTED]
 - [[Playbook_35]] - `contains` [EXTRACTED]
 - [[Testing types owned (priority order)_35]] - `contains` [EXTRACTED]
-- [[i-release-gate_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2166
+#graphify/document #graphify/EXTRACTED #community/Community_1925

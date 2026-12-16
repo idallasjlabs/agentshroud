@@ -1,64 +1,76 @@
 ---
 type: community
-members: 51
+members: 63
 ---
 
 # Community 77
 
-**Members:** 51 nodes
+**Members:** 63 nodes
 
 ## Members
-- [[A connection-level error (not a statustimeout) also falls back to the     troub]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A non-400 HTTP error (e.g. 500) is a real failure, not the OpenClaw     no-strea]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A read-timeout (worst-case latency) is still recorded, then falls back.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[A single corrupted SSE line logs a warning and is skipped — it must not     abor]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A stream that goes straight to 'done' with no sentence events (e.g.     everythi]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A turn exceeding the soft threshold is flagged as an outlier.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[A turn under the soft threshold is recorded as a non-outlier.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[Agents with no streaming-compatible chat_path (OpenClaw) get a 400 from     the]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Build the ``metadata`` dict attached to a voice ``forward`` request.      Defau]] - rationale - voice_gateway/server.py
-- [[DEFAULT OFF forwardstream body carries NO metadata key — byte-for-byte legacy]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[DEFAULT OFF no_memory=False → empty metadata (request unchanged).]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[Emit a structured per-turn latency record for a voice ``forward`` call.      Re]] - rationale - voice_gateway/server.py
-- [[Exactly at the threshold is NOT an outlier (strict , not =).]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[Mock httpx.Response usable as the yield value of a mocked     AsyncClient.stream]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[Normal (sub-threshold) turns log at INFO, not WARNING.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[ON forwardstream body carries metadata={no_memory True}.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[ON no_memory=True → {no_memory True} ephemeral tag.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[Outliers log at WARNING; normal turns do not.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[Route a voice utterance to a proxied agent via the AgentShroud gateway's     POS]] - rationale - voice_gateway/server.py
-- [[SSE keepalive comments (' ...') and blank lines are ignored, not     treated as]] - rationale - gateway/tests/test_voice_gateway.py
-- [[The module-level default flag is OFF unless VG_VOICE_NO_MEMORY is set.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[When soft_threshold_s is omitted it is read from the module config at call time.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[_call_agent_stream POSTs to forwardstream and yields each sentence     event a]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_agent_stream emits a latency record on the success path.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[_call_agent_stream()]] - code - voice_gateway/server.py
-- [[_mock_stream_resp()_1]] - code - gateway/tests/test_voice_latency_guard.py
-- [[_record_turn_latency()]] - code - voice_gateway/server.py
-- [[_sse_body()]] - code - gateway/tests/test_voice_gateway.py
-- [[_sse_body()_1]] - code - gateway/tests/test_voice_latency_guard.py
-- [[_voice_forward_metadata()]] - code - voice_gateway/server.py
-- [[test_call_agent_default_body_has_no_metadata()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_call_agent_no_memory_on_adds_ephemeral_tag()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_call_agent_records_latency_on_read_timeout()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_call_agent_records_latency_on_success()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_call_agent_stream_empty_stream_yields_nothing()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_generic_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_non_400_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_non_streaming_agent_returns_telegram_notice()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_yields_sentences_in_order()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_record_turn_latency_boundary_is_not_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_record_turn_latency_default_threshold_from_module()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_record_turn_latency_normal_logs_info()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_record_turn_latency_normal_not_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_record_turn_latency_outlier_logs_warning()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_record_turn_latency_over_threshold_is_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_voice_forward_metadata_default_off_is_empty()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_voice_forward_metadata_module_default_is_off()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_voice_forward_metadata_on_sets_no_memory_tag()]] - code - gateway/tests/test_voice_latency_guard.py
-- [[test_voice_latency_guard.py]] - code - gateway/tests/test_voice_latency_guard.py
+- [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - code - scripts/sunday-upgrade-apply.sh
+- [[Build one service at a time]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[COMPOSE (asb compose command string)]] - code - scripts/asb
+- [[COMPOSE_CMD]] - code - scripts/sunday-upgrade-apply.sh
+- [[Compose profile gating (voicehermesfull)]] - rationale - scripts/asb
+- [[HEAD_AT_START]] - code - scripts/sunday-upgrade-apply.sh
+- [[PATH_1]] - code - scripts/sunday-upgrade-apply.sh
+- [[PROJECT (compose project name)]] - code - scripts/asb
+- [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[S15 asb _preserve_nonempty_secrets restores emptymissing values and keeps new non-empty ones]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[S16 asb rebuildclean-rebuild build with $_PROFILE_FLAG]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[Shared working-tree stability guard]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[Sunday apply exit-code contract]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[UPGRADE_LOCK]] - code - scripts/sunday-upgrade-apply.sh
+- [[_PROFILE_FLAG]] - code - scripts/asb
+- [[_agent_selfcheck()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_assert_head_unchanged()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_attempt_rollback()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_build_context_paths()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_build_one_service()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_buildable_services()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_capture_pins()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_container_is_up()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_dirty_build_files()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_docker_free_gb()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_ensure_build_space()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_hermes_container()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_mutating()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_openclaw_container()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_prune_build_cache()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_record_head captures real HEAD]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[_record_head()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_release_apply_lock()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_rollback_target_predates_config()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_scan_json_field()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_selfcheck_fail()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_should_run()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_start_lock_heartbeat()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_take_apply_lock()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_ts()_1]] - code - scripts/sunday-upgrade-apply.sh
+- [[_wait_for_docker()]] - code - scripts/sunday-upgrade-apply.sh
+- [[asb clean-rebuild fullhermes]] - code - scripts/asb
+- [[asb rebuild fullhermes]] - code - scripts/asb
+- [[asb up fullhermes]] - code - scripts/asb
+- [[check_noop_gate()]] - code - scripts/sunday-upgrade-apply.sh
+- [[detects HEAD moving mid-run]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[die()_1]] - code - scripts/sunday-upgrade-apply.sh
+- [[err()]] - code - scripts/sunday-upgrade-apply.sh
+- [[head-guard function extraction (line-number sed)]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[log()_1]] - code - scripts/sunday-upgrade-apply.sh
+- [[no-baseline case returns success]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[phase_apply build loop calls the guard every iteration]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[phase_apply()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_baseline()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_discover()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_preflight()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_scan()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_verify()]] - code - scripts/sunday-upgrade-apply.sh
+- [[sunday-upgrade-apply main sequence]] - code - scripts/sunday-upgrade-apply.sh
+- [[sunday-upgrade-apply.sh]] - code - scripts/sunday-upgrade-apply.sh
+- [[sunday-upgrade-apply.sh script]] - code - scripts/sunday-upgrade-apply.sh
+- [[warn()_2]] - code - scripts/sunday-upgrade-apply.sh
+- [[write_handoff()]] - code - scripts/sunday-upgrade-apply.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,12 +80,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 1006]]
+- 11 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 1286]]
+- 2 edges to [[_COMMUNITY_Community 1775]]
 
 ## Top bridge nodes
-- [[_call_agent_stream()]] - degree 18, connects to 2 communities
-- [[test_voice_latency_guard.py]] - degree 19, connects to 1 community
-- [[_record_turn_latency()]] - degree 10, connects to 1 community
-- [[_voice_forward_metadata()]] - degree 7, connects to 1 community
-- [[_sse_body()]] - degree 5, connects to 1 community
+- [[sunday-upgrade-apply.sh]] - degree 53, connects to 6 communities
+- [[check_noop_gate()]] - degree 12, connects to 2 communities
+- [[sunday-upgrade-apply.sh script]] - degree 22, connects to 1 community
+- [[phase_baseline()]] - degree 12, connects to 1 community
+- [[phase_preflight()]] - degree 11, connects to 1 community

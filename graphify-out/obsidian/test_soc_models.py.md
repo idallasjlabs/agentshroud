@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "soc/models.py"
+community: "test_soc_realtime_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/modelspy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # test_soc_models.py
@@ -24,7 +24,7 @@ tags:
 - [[SecurityEvent]] - `imports` [EXTRACTED]
 - [[ServiceDescriptor]] - `imports` [EXTRACTED]
 - [[ServiceStatus]] - `imports` [EXTRACTED]
-- [[Severity]] - `imports` [EXTRACTED]
+- [[Severity_1]] - `imports` [EXTRACTED]
 - [[TestContributorRecord]] - `contains` [EXTRACTED]
 - [[TestEgressRequest]] - `contains` [EXTRACTED]
 - [[TestSCLError]] - `contains` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[WSEventType]] - `imports` [EXTRACTED]
 - [[socmodels.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

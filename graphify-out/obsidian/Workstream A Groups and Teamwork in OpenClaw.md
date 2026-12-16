@@ -16,7 +16,7 @@ tags:
 - [[AgentShroud v1.2.0 Master Plan]] - `references` [EXTRACTED]
 - [[Intent_2]] - `contains` [EXTRACTED]
 - [[Module surface to extend]] - `contains` [EXTRACTED]
-- [[Out of scope]] - `contains` [EXTRACTED]
+- [[Out of scope_1]] - `contains` [EXTRACTED]
 - [[SharedMemoryManager Per-User Per-Bot Memory Isolation]] - `references` [EXTRACTED]
 - [[Tests to add_3]] - `contains` [EXTRACTED]
 

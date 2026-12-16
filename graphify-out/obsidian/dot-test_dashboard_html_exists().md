@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestHTTPSecurity"
+community: "TestWebSecurity"
 location: "L709"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHTTPSecurity
+  - community/TestWebSecurity
 ---
 
 # .test_dashboard_html_exists()
@@ -15,4 +15,4 @@ tags:
 - [[Dashboard should have an HTML file.]] - `rationale_for` [EXTRACTED]
 - [[TestWebSecurity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHTTPSecurity
+#graphify/code #graphify/EXTRACTED #community/TestWebSecurity

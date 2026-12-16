@@ -1,49 +1,50 @@
 ---
 type: community
-members: 36
+members: 37
 ---
 
 # Community 198
 
-**Members:** 36 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[._generate_new_credential()]] - code - gateway/security/key_rotation.py
-- [[._read_credential_from_1password()]] - code - gateway/security/key_rotation.py
-- [[._retire_old_credential_after_grace_period()]] - code - gateway/security/key_rotation.py
-- [[._store_credential_in_1password()]] - code - gateway/security/key_rotation.py
-- [[._validate_credential()]] - code - gateway/security/key_rotation.py
-- [[.check_and_rotate_due_credentials()]] - code - gateway/security/key_rotation.py
-- [[.cleanup_retired_credentials()]] - code - gateway/security/key_rotation.py
-- [[.emergency_rotate_credential()]] - code - gateway/security/key_rotation.py
-- [[.get_all_credentials_status()]] - code - gateway/security/key_rotation.py
-- [[.get_credential_status()]] - code - gateway/security/key_rotation.py
-- [[.get_health_score()]] - code - gateway/security/key_rotation.py
-- [[.register_credential()]] - code - gateway/security/key_rotation.py
-- [[.rotate_credential()]] - code - gateway/security/key_rotation.py
-- [[.should_rotate()]] - code - gateway/security/key_rotation.py
-- [[.should_warn()]] - code - gateway/security/key_rotation.py
-- [[.validate()]] - code - gateway/security/key_rotation.py
-- [[Any_50]] - code - gateway/security/key_rotation.py
-- [[Calculate overall credential health score.]] - rationale - gateway/security/key_rotation.py
-- [[Check all credentials and rotate those that are due.]] - rationale - gateway/security/key_rotation.py
-- [[Clean up any credentials past their grace period.]] - rationale - gateway/security/key_rotation.py
-- [[CredentialRotationPolicy]] - code - gateway/security/key_rotation.py
-- [[Get detailed status for a credential.]] - rationale - gateway/security/key_rotation.py
-- [[Get status for all managed credentials.]] - rationale - gateway/security/key_rotation.py
-- [[KeyRotationManager]] - code - gateway/security/key_rotation.py
-- [[Manages automated rotation of credentials with zero downtime.]] - rationale - gateway/security/key_rotation.py
-- [[Perform emergency rotation of a credential.]] - rationale - gateway/security/key_rotation.py
-- [[Register a credential for rotation management.]] - rationale - gateway/security/key_rotation.py
-- [[Retire old credential after grace period ends.]] - rationale - gateway/security/key_rotation.py
-- [[Rotate a single credential with zero downtime.          Workflow generate new →]] - rationale - gateway/security/key_rotation.py
-- [[Safely read a credential from 1Password using op CLI.]] - rationale - gateway/security/key_rotation.py
-- [[Store a new credential in 1Password.]] - rationale - gateway/security/key_rotation.py
-- [[Validate a credential using registered validator.]] - rationale - gateway/security/key_rotation.py
-- [[Validate a credential.          Returns             tuple (is_valid, message)]] - rationale - gateway/security/key_rotation.py
-- [[Whether credential age warrants a warning.]] - rationale - gateway/security/key_rotation.py
-- [[Whether credential needs rotation based on age.]] - rationale - gateway/security/key_rotation.py
-- [[EXPERIMENTAL Generate a new credential value.          WARNING This method ge]] - rationale - gateway/security/key_rotation.py
+- [[.compose()]] - code - gateway/tests/test_docker_compose.py
+- [[.compose()_1]] - code - gateway/tests/test_docker_compose.py
+- [[.compose()_2]] - code - gateway/tests/test_docker_compose.py
+- [[.test_file_exists_and_parses()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_healthcheck()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_logging_config()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_pids_limit()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_ports()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_resource_limits()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_has_tmpfs()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_no_new_privileges()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_ports_bound_to_localhost()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_gateway_read_only()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_at_least_one_service()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_gateway_service()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_gateway_service()_1]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_services_key()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_volume_definitions()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_has_volumes()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_healthcheck_has_interval()]] - code - gateway/tests/test_docker_compose.py
+- [[.test_valid_yaml()]] - code - gateway/tests/test_docker_compose.py
+- [[All compose files should be valid YAML.]] - rationale - gateway/tests/test_docker_compose.py
+- [[Docker Compose Validation Tests — parse and validate compose files.]] - rationale - gateway/tests/test_docker_compose.py
+- [[Load a docker-compose YAML file.]] - rationale - gateway/tests/test_docker_compose.py
+- [[Load raw text of a compose file.]] - rationale - gateway/tests/test_docker_compose.py
+- [[TestAllComposeFilesValid]] - code - gateway/tests/test_docker_compose.py
+- [[TestDockerComposeMain]] - code - gateway/tests/test_docker_compose.py
+- [[TestMinimalCompose]] - code - gateway/tests/test_docker_compose.py
+- [[TestProductionCompose]] - code - gateway/tests/test_docker_compose.py
+- [[Validate dockerdocker-compose.yml (main compose).]] - rationale - gateway/tests/test_docker_compose.py
+- [[Validate examplesdocker-compose.minimal.yml.]] - rationale - gateway/tests/test_docker_compose.py
+- [[Validate examplesdocker-compose.production.yml.]] - rationale - gateway/tests/test_docker_compose.py
+- [[_load_compose()]] - code - gateway/tests/test_docker_compose.py
+- [[_load_compose_raw()]] - code - gateway/tests/test_docker_compose.py
+- [[fixture_90]] - code
+- [[parametrize_15]] - code
+- [[test_docker_compose.py]] - code - gateway/tests/test_docker_compose.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,21 +52,3 @@ members: 36
 TABLE source_file, type FROM #community/Community_198
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 122]]
-- 10 edges to [[_COMMUNITY_Community 261]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 271]]
-- 6 edges to [[_COMMUNITY_Community 166]]
-- 4 edges to [[_COMMUNITY_Community 479]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 1991]]
-- 1 edge to [[_COMMUNITY_Community 2017]]
-
-## Top bridge nodes
-- [[KeyRotationManager]] - degree 55, connects to 9 communities
-- [[.register_credential()]] - degree 5, connects to 2 communities
-- [[Any_50]] - degree 13, connects to 1 community
-- [[.should_rotate()]] - degree 7, connects to 1 community
-- [[.should_warn()]] - degree 6, connects to 1 community

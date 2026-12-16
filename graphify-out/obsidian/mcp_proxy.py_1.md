@@ -12,8 +12,8 @@ tags:
 # mcp_proxy.py.md
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 - [[Data Flow]] - `references` [EXTRACTED]
-- [[mcp_proxy.py]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd

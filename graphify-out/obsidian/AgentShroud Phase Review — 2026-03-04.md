@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-04.md"
 type: "document"
-community: "Community 153"
+community: "Community 144"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_144
 ---
 
 # AgentShroud Phase Review — 2026-03-04
@@ -20,4 +20,4 @@ tags:
 - [[6. Verdict]] - `contains` [EXTRACTED]
 - [[phase-review-2026-03-04]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_153
+#graphify/document #graphify/EXTRACTED #community/Community_144

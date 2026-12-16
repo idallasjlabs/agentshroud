@@ -12,7 +12,7 @@ tags:
 # _already_sent_today()
 
 ## Connections
-- [[dot-test_returns_false_when_file_missing()_2]] - `calls` [EXTRACTED]
+- [[dot-test_returns_false_when_file_missing()]] - `calls` [EXTRACTED]
 - [[Check if a Trivy report was already sent today (disk-based, secondary to…]] - `rationale_for` [EXTRACTED]
 - [[cve_report_scheduler()]] - `calls` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]

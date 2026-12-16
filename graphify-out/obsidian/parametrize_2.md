@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "test_clamav_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/test_clamav_pipelinepy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_check_fails_when_control_removed()]] - `references` [EXTRACTED]
-- [[test_gateway_mounts_edge_config_read_only()]] - `references` [EXTRACTED]
-- [[test_gateway_receives_pke_feed_list()]] - `references` [EXTRACTED]
-- [[test_isolation_control_holds()]] - `references` [EXTRACTED]
+- [[test_apt_repo_signatures_are_verified()]] - `references` [EXTRACTED]
+- [[test_clamav_comes_from_forky_and_nothing_else_does()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

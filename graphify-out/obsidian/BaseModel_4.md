@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "BotConfig"
+community: "chat"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BotConfig
+  - community/chat
 ---
 
 # BaseModel
 
 ## Connections
-- [[BotConfig]] - `inherits` [EXTRACTED]
+- [[ChatRequest]] - `inherits` [EXTRACTED]
+- [[ChatResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BotConfig
+#graphify/code #graphify/EXTRACTED #community/chat

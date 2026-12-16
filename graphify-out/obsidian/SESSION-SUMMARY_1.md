@@ -1,18 +1,17 @@
 ---
-source_file: "docs/archive/SESSION-SUMMARY.md"
+source_file: "docs/archive/README.md"
 type: "document"
-community: "Session Summary - February 14, 2026"
-location: "L1"
+community: "AgentShroud Documentation"
+location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Session_Summary_-_February_14_2026
+  - community/AgentShroud_Documentation
 ---
 
 # SESSION-SUMMARY.md
 
 ## Connections
-- [[Session Summary - February 14, 2026]] - `contains` [EXTRACTED]
-- [[archiveREADME]] - `references` [EXTRACTED]
+- [[Document Summaries]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Documentation

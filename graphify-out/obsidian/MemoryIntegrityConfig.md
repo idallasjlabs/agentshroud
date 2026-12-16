@@ -12,8 +12,8 @@ tags:
 # MemoryIntegrityConfig
 
 ## Connections
-- [[dot-__init__()_154]] - `references` [EXTRACTED]
-- [[dot-setup_method()_38]] - `calls` [EXTRACTED]
+- [[dot-__init__()_204]] - `references` [EXTRACTED]
+- [[dot-setup_method()_3]] - `calls` [EXTRACTED]
 - [[dot-test_default_config()_5]] - `calls` [EXTRACTED]
 - [[Configuration for memory file integrity monitoring.]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `uses` [INFERRED]

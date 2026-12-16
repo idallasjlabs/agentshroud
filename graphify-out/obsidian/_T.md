@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "discover_upstream_versions.py"
+community: "_guarded_fetch"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/_guarded_fetch
 ---
 
 # _T
@@ -15,4 +15,4 @@ tags:
 - [[_guarded_fetch()]] - `references` [EXTRACTED]
 - [[_retry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/_guarded_fetch

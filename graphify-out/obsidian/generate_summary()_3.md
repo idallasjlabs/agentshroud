@@ -1,21 +1,24 @@
 ---
-source_file: "gateway/security/clamav_scanner.py"
+source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "clamav_scanner.py"
-location: "L259"
+community: "FalcoAlertWatcher"
+location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/clamav_scannerpy
+  - community/FalcoAlertWatcher
 ---
 
 # generate_summary()
 
 ## Connections
-- [[Any_89]] - `references` [EXTRACTED]
-- [[Generate a summary dict suitable for the health report. Args report Parsed…_1]] - `rationale_for` [EXTRACTED]
-- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
+- [[Generate a summary dict suitable for the health report. Args alerts List of…_1]] - `rationale_for` [EXTRACTED]
+- [[categorize_alerts()]] - `calls` [EXTRACTED]
+- [[falco_alerts()]] - `calls` [EXTRACTED]
+- [[falco_monitor.py]] - `contains` [EXTRACTED]
+- [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/clamav_scannerpy
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

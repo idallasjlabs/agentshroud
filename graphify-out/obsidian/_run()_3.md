@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_multi_host_test.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "run_multi_host"
-location: "L102"
+community: "MCPPolicyEngine"
+location: "L478"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/run_multi_host
+  - graphify/EXTRACTED
+  - community/MCPPolicyEngine
 ---
 
 # _run()
 
 ## Connections
-- [[_fake_runner()]] - `indirect_call` [INFERRED]
+- [[_base_config()_1]] - `calls` [EXTRACTED]
+- [[_real_queue()]] - `calls` [EXTRACTED]
+- [[test_enforce_real_queue_high_risk_not_downgraded_to_allow()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/run_multi_host
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

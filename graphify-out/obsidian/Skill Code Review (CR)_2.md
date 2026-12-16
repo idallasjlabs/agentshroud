@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-cr.md"
+source_file: ".cursor/agents/i-cr.md"
 type: "document"
 community: "Skill: Code Review (CR)"
 location: "L10"
@@ -12,11 +12,11 @@ tags:
 # Skill: Code Review (CR)
 
 ## Connections
-- [[dot-agentsagentsi-cr]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-cr]] - `contains` [EXTRACTED]
 - [[Feedback Guidelines_2]] - `contains` [EXTRACTED]
-- [[Output Format_65]] - `contains` [EXTRACTED]
+- [[Output Format_56]] - `contains` [EXTRACTED]
 - [[Production-Specific Review Checks_2]] - `contains` [EXTRACTED]
 - [[Review Principles_2]] - `contains` [EXTRACTED]
-- [[Role_118]] - `contains` [EXTRACTED]
+- [[Role_96]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR

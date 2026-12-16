@@ -15,7 +15,7 @@ tags:
 - [[dot-test_highest_threat_high()]] - `method` [EXTRACTED]
 - [[dot-test_highest_threat_none()]] - `method` [EXTRACTED]
 - [[dot-test_inspection_result_threat_level()]] - `method` [EXTRACTED]
-- [[ThreatLevel]] - `uses` [INFERRED]
+- [[ThreatLevel_2]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

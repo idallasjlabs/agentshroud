@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan"
+community: "Community 63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/Community_63
 ---
 
 # FastAPI
 
 ## Connections
-- [[lifespan()]] - `references` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[chatbotmain.py]] - `imports_from` [EXTRACTED]
+- [[lifespan()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/Community_63

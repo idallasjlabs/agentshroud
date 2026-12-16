@@ -1,37 +1,40 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Community 370
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Core Identity (from IDENTITY.md, SOUL.md, USER.md)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Critical Constraint]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[DEFERRED TO PHASE 4+ (Advanced Features)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Deferred Security Controls (Phase 5+)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Files to Mount in Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[MUST HAVE (Phase 3 - Minimum Viable Chat)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Must-Implement Security Controls (from 10_skills_to_harden_openclaw.txt)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Notes]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[PHASE3_REQUIREMENTS]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Part 1 Isaiah's Persona Package]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Part 2 Phase 3 Feature Scope]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Part 3 Security Requirements for Base Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Part 4 Implementation Checklist]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Personality Traits to Embed]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Phase 3 Requirements Working Chat Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Professional Context (for relevant responses)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[References_1]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Step 1 Container Configuration (Day 1)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Step 2 Persona Integration (Day 1)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Step 3 Security Hardening (Day 2)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Step 4 Integration Testing (Day 2)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Step 5 Documentation (Day 3)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Success Criteria_1]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
-- [[Timeline_1]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[401 Unauthorized_4]] - document - .agents/skills/icloud/SKILL.md
+- [[CalendarContacts not found_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Connection timeout_4]] - document - .agents/skills/icloud/SKILL.md
+- [[Add Contact_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Calendar Operations_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Configuration_15]] - document - .agents/skills/icloud/SKILL.md
+- [[Contact Operations_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Create Event_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Create Note_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Delete Event_3]] - document - .agents/skills/icloud/SKILL.md
+- [[List Contacts_3]] - document - .agents/skills/icloud/SKILL.md
+- [[List Events_3]] - document - .agents/skills/icloud/SKILL.md
+- [[List Messages_3]] - document - .agents/skills/icloud/SKILL.md
+- [[List Notes_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Mail Operations_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Notes Operations_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Search Contacts_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Search Mail_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Search Notes_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Security_22]] - document - .agents/skills/icloud/SKILL.md
+- [[Send Email_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Setup_5]] - document - .agents/skills/icloud/SKILL.md
+- [[Troubleshooting_47]] - document - .agents/skills/icloud/SKILL.md
+- [[Update Contact_3]] - document - .agents/skills/icloud/SKILL.md
+- [[Update Event_3]] - document - .agents/skills/icloud/SKILL.md
+- [[iCloud Services_3]] - document - .agents/skills/icloud/SKILL.md
+- [[skillsicloudSKILL]] - document - .agents/skills/icloud/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

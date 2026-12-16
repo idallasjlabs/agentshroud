@@ -12,10 +12,10 @@ tags:
 # Trello Skill
 
 ## Connections
-- [[Examples_1]] - `contains` [EXTRACTED]
+- [[Examples]] - `contains` [EXTRACTED]
 - [[Notes]] - `contains` [EXTRACTED]
 - [[Setup]] - `contains` [EXTRACTED]
-- [[Usage_19]] - `contains` [EXTRACTED]
+- [[Usage]] - `contains` [EXTRACTED]
 - [[trelloSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Usage

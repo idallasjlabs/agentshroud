@@ -12,6 +12,6 @@ tags:
 # Step 2: Partition conversation context at the gateway
 
 ## Connections
-- [[Remediation_3]] - `contains` [EXTRACTED]
+- [[Remediation_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Implement_per-user_session_isolation_using_Telegram_user_ID

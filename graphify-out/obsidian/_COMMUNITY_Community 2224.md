@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill sdlc]] - document - .agents/agents/i-sdlc.md
-- [[i-sdlc]] - document - .agents/agents/i-sdlc.md
+- [[Output Canary System Tests]] - code - gateway/tests/test_output_canary.py
+- [[System Prompt Protection Tests]] - code - gateway/tests/test_prompt_protection.py
 
 ## Live Query (requires Dataview plugin)
 

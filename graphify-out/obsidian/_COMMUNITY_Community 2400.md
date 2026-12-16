@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2400
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_credential_redaction()]] - code - gateway/tests/test_prompt_protection.py
-- [[Test redaction of credential patterns.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Kaizen Fix AlertDispatcher now retries 3x with exponential backoff instead of failing on a single 10s timeout, which had been the top gateway error category (14week) at ERROR level]] - rationale - gateway/tests/test_alert_dispatcher_retry.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2400
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 351]]
-
-## Top bridge nodes
-- [[.test_credential_redaction()]] - degree 2, connects to 1 community

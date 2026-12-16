@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_privacy_policy.py"
+source_file: "gateway/tests/test_output_schema.py"
 type: "code"
-community: "PrivacyPolicyEnforcer"
-location: "L56"
+community: "OutputSchemaEnforcer"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/OutputSchemaEnforcer
 ---
 
 # enforcer()
 
 ## Connections
-- [[PrivacyPolicyEnforcer]] - `uses` [INFERRED]
-- [[fixture_18]] - `references` [EXTRACTED]
-- [[test_privacy_policy.py]] - `contains` [EXTRACTED]
+- [[OutputSchemaEnforcer]] - `uses` [INFERRED]
+- [[fixture_73]] - `references` [EXTRACTED]
+- [[test_output_schema.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

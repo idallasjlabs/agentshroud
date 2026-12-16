@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Gemini-model-via-OpenAI-path translation. Mirrors…]] - `rationale_for` [EXTRACTED]
 - [[LLMProxy]] - `imports` [EXTRACTED]
-- [[llm_proxy.py]] - `imports_from` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports_from` [EXTRACTED]
 - [[test_proxy_gemini_translation_failure_falls_through_gracefully()]] - `contains` [EXTRACTED]
 - [[test_proxy_rewrites_gemini_via_openai_path()]] - `contains` [EXTRACTED]
 

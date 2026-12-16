@@ -1,43 +1,45 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Community 277
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Action requires approval but none granted_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Browser timeout_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[CAPTCHA detected_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Rate limit exceeded_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[URL not in allowlist_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[1. Always Specify Risk Level_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[2. Use Allowlisting Liberally_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[3. Take Screenshots for Audit Trail_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[4. Handle CAPTCHAs Gracefully_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[5. Never Extract Credentials_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Approval Integration_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Audit Logging_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Best Practices_14]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Browser — Secure Browser Automation_10]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Click Element_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Core Security Principles_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Example Apple ID Creation (Semi-Automated)_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Extract Data_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Fill Form_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Limitations_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Navigate to URL_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Risk Levels_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[SKILL_146]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Security Architecture_8]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Security Configuration_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Security Guarantees_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Take Screenshot_7]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Troubleshooting_32]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[Usage_103]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
+- [[.test_custom_prefix()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_default_prefix()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_log_dir_created_if_missing()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_affected_packages()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_counts_by_severity()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_empty_output()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_has_timestamp()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_no_results_key()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_scanner_name()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_top_cves_limited()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_top_cves_ordered_by_severity()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_total_vulnerabilities()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_unknown_severity()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_report_content_persisted()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_clean()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_critical()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_error()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_top_cves_ids()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_warning_high_only()]] - code - gateway/tests/test_security_toolchain.py
+- [[Any_13]] - code
+- [[Custom report_prefix is used verbatim.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[Default report_prefix produces a 'trivy-' filename.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[Parse raw Trivy JSON output into a structured summary. Args raw Raw JSON…]] - rationale - gateway/security/trivy_report.py
+- [[Path_6]] - code
+- [[Save a Trivy report to the log directory. Args report Parsed report dict.…]] - rationale - gateway/security/trivy_report.py
+- [[Saved file is valid JSON containing the report keys.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[TestTrivyParser]] - code - gateway/tests/test_security_toolchain.py
+- [[TestTrivySaveReport]] - code - gateway/tests/test_security_toolchain.py
+- [[TestTrivySummary]] - code - gateway/tests/test_security_toolchain.py
+- [[parse_trivy_output()]] - code - gateway/security/trivy_report.py
+- [[save_report creates the log directory if it does not exist.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[save_report()]] - code - gateway/security/trivy_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,7 +49,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 8 edges to [[_COMMUNITY_Community 177]]
+- 2 edges to [[_COMMUNITY_Community 875]]
+- 1 edge to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[Browser — Secure Browser Automation_10]] - degree 14, connects to 1 community
+- [[save_report()]] - degree 11, connects to 3 communities
+- [[parse_trivy_output()]] - degree 23, connects to 2 communities
+- [[Any_13]] - degree 4, connects to 2 communities
+- [[TestTrivyParser]] - degree 11, connects to 1 community
+- [[TestTrivySummary]] - degree 6, connects to 1 community

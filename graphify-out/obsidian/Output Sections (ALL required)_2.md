@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-pca.agent.md"
+source_file: ".cursor/agents/i-pca.md"
 type: "document"
 community: "Output Sections (ALL required)"
-location: "L51"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[1. Scope of Change_2]] - `contains` [EXTRACTED]
 - [[2. What Changes and Why_2]] - `contains` [EXTRACTED]
 - [[3. Scalability Gate_2]] - `contains` [EXTRACTED]
-- [[4. Blast Radius_2]] - `contains` [EXTRACTED]
+- [[4. Blast Radius_10]] - `contains` [EXTRACTED]
 - [[5. Known Limits and Assumptions_2]] - `contains` [EXTRACTED]
 - [[6. Alternatives Considered_2]] - `contains` [EXTRACTED]
 - [[7. Open Questions_2]] - `contains` [EXTRACTED]

@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-mc/SKILL.md
 
 ## Connections
-- [[GSDE&G Development Master Checklist]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

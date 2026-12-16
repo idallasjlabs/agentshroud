@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-qa.md
 
 ## Connections
-- [[Skill Quality Assurance (QA)_3]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT

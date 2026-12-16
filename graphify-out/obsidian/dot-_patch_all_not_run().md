@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "aggregate_results"
+community: "Any"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aggregate_results
+  - community/Any
 ---
 
 # ._patch_all_not_run()
@@ -23,4 +23,4 @@ tags:
 - [[_trivy_not_run()]] - `calls` [EXTRACTED]
 - [[_wazuh_not_run()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aggregate_results
+#graphify/code #graphify/EXTRACTED #community/Any

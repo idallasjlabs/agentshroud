@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-bdd]] - document - .agents/agents/i-bdd.md
-- [[Skill bdd_2]] - document - .agents/agents/i-bdd.md
+- [[Skill bdd_1]] - document - .agents/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

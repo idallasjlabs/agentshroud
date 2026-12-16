@@ -25,7 +25,7 @@ tags:
 - [[8. Gotchas (incl. AgentShroud-specific)]] - `contains` [EXTRACTED]
 - [[9. hey buddy wake word — honest status]] - `contains` [EXTRACTED]
 - [[9. Bring-up order — one cause per failure]] - `contains` [EXTRACTED]
-- [[Sources]] - `contains` [EXTRACTED]
+- [[Sources_3]] - `contains` [EXTRACTED]
 - [[esp32-s3-hermes-voice-terminal]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ESP32-S3-BOX-3_Voice_Terminal_for_Hermes_behind_AgentShroud

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_group_workspace_manager.py"
+source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "GroupWorkspaceManager"
-location: "L197"
+community: "TestGroupMemoryNamespaceIsolation"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/TestGroupMemoryNamespaceIsolation
 ---
 
 # .test_group_a_write_invisible_from_group_b()
 
 ## Connections
-- [[TestCrossGroupIsolation]] - `method` [EXTRACTED]
+- [[Content appended to group-A memory must not appear in group-B memory.]] - `rationale_for` [EXTRACTED]
+- [[TestGroupMemoryNamespaceIsolation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/TestGroupMemoryNamespaceIsolation

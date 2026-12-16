@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "._relay"
+community: "HTTPConnectProxy"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_relay
+  - community/HTTPConnectProxy
 ---
 
 # Resolve source IP to a bot_id; lazily extends registry via DNS. The startup…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_agent_id_for_peer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_relay
+#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy

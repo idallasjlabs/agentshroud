@@ -12,7 +12,7 @@ tags:
 # test_set_user_role_owner_success()
 
 ## Connections
-- [[FakeCaller]] - `calls` [EXTRACTED]
+- [[FakeCaller_1]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

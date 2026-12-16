@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SSHProxy"
+community: "MCPPermissionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/MCPPermissionManager
 ---
 
 # fixture
 
 ## Connections
-- [[proxy()_1]] - `references` [EXTRACTED]
-- [[ssh_config()]] - `references` [EXTRACTED]
+- [[config()]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager

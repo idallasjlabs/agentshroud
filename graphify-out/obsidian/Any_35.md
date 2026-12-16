@@ -1,22 +1,29 @@
 ---
 source_file: ""
 type: "code"
-community: "Severity"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[_map_severity()]] - `references` [EXTRACTED]
-- [[collect_recent_events()]] - `references` [EXTRACTED]
-- [[from_anomaly_alert()]] - `references` [EXTRACTED]
-- [[from_audit_chain_entry()]] - `references` [EXTRACTED]
-- [[from_dict()]] - `references` [EXTRACTED]
-- [[from_egress_attempt()]] - `references` [EXTRACTED]
-- [[from_pipeline_result()]] - `references` [EXTRACTED]
+- [[dot-add_client()]] - `references` [EXTRACTED]
+- [[dot-approval_for_ticket()]] - `references` [EXTRACTED]
+- [[dot-get_client()_1]] - `references` [EXTRACTED]
+- [[dot-list_clients()]] - `references` [EXTRACTED]
+- [[dot-list_kills()]] - `references` [EXTRACTED]
+- [[dot-peek_code()]] - `references` [EXTRACTED]
+- [[dot-peek_pending()]] - `references` [EXTRACTED]
+- [[dot-peek_refresh()]] - `references` [EXTRACTED]
+- [[dot-put_code()]] - `references` [EXTRACTED]
+- [[dot-put_pending()]] - `references` [EXTRACTED]
+- [[dot-put_refresh()]] - `references` [EXTRACTED]
+- [[dot-rotate_refresh()]] - `references` [EXTRACTED]
+- [[dot-take_code()]] - `references` [EXTRACTED]
+- [[dot-take_pending()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

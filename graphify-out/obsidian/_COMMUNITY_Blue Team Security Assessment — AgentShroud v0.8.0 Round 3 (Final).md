@@ -10,7 +10,7 @@ members: 21
 ## Members
 - [[Final Assessment Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 3 (Final)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Executive Summary_13]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Executive Summary_11]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Fixes Applied_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[LOW Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[MEDIUM Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
@@ -26,7 +26,7 @@ members: 21
 - [[Round 1 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Round 2 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Round 3 New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Summary_47]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Summary_29]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Verification of ALL Prior Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[blue-team-assessment-v0.8.0-r3]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 

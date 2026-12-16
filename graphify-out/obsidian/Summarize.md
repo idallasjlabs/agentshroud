@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Config_4]] - `contains` [EXTRACTED]
 - [[Model + keys]] - `contains` [EXTRACTED]
-- [[Quick start_2]] - `contains` [EXTRACTED]
+- [[Quick start_3]] - `contains` [EXTRACTED]
 - [[Useful flags]] - `contains` [EXTRACTED]
 - [[When to use (trigger phrases)]] - `contains` [EXTRACTED]
 - [[YouTube summary vs transcript]] - `contains` [EXTRACTED]

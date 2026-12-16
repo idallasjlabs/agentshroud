@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-append_to_group_memory()]] - `calls` [EXTRACTED]
 - [[dot-get_user_groups_by_id()]] - `indirect_call` [INFERRED]
-- [[dot-is_owner()_3]] - `indirect_call` [INFERRED]
+- [[dot-is_owner()_1]] - `indirect_call` [INFERRED]
 - [[dot-test_empty_author_is_denied()]] - `calls` [EXTRACTED]
 - [[dot-test_member_authorized()]] - `calls` [EXTRACTED]
 - [[dot-test_missing_rbac_is_denied()]] - `calls` [EXTRACTED]

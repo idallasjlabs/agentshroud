@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-edge-isolation.sh"
 type: "code"
-community: "Community 1975"
+community: "Community 1438"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1975
+  - community/Community_1438
 ---
 
 # test-edge-isolation.sh
@@ -17,7 +17,7 @@ tags:
 - [[_container_ips()]] - `defines` [EXTRACTED]
 - [[_http_probe()]] - `defines` [EXTRACTED]
 - [[_tcp_probe()]] - `defines` [EXTRACTED]
-- [[check()_4]] - `defines` [EXTRACTED]
+- [[check()_2]] - `defines` [EXTRACTED]
 - [[test-edge-isolation.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1975
+#graphify/code #graphify/EXTRACTED #community/Community_1438

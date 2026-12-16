@@ -12,7 +12,7 @@ members: 25
 - [[8D Root Cause Analysis — Data-Driven Control System Investigation_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[Agent Interaction Protocol_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[Architecture Context_6]] - document - .omp/agents/eightd-root-cause-analysis.md
-- [[Critical Rules_17]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Critical Rules_7]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[D0 — Planning & Scoping_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[D1 — Team & Expertise Identification_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[D2 — Problem Description (Data Collection & Characterization)_6]] - document - .omp/agents/eightd-root-cause-analysis.md
@@ -24,9 +24,9 @@ members: 25
 - [[D8 — Documentation & Recognition_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[How to Collaborate with the AWS Agent_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[How to Interact with the Human Investigator_6]] - document - .omp/agents/eightd-root-cause-analysis.md
-- [[Input Requirements_60]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Input Requirements_55]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[Learning System and XML Configuration Parsing_4]] - document - .omp/agents/eightd-root-cause-analysis.md
-- [[Overview_25]] - document - .omp/agents/eightd-root-cause-analysis.md
+- [[Overview_35]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[Step 1 Collect the Error Event Data_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[Step 2 Collect ALL Data in the Time Window_6]] - document - .omp/agents/eightd-root-cause-analysis.md
 - [[Step 3 Collect Alarms and Events_6]] - document - .omp/agents/eightd-root-cause-analysis.md

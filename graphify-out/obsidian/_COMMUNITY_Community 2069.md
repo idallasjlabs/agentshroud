@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2069
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_1]] - document - .agents/skills/daedalus/README.md
-- [[Purpose_5]] - document - .agents/skills/daedalus/README.md
-- [[README_5]] - document - .agents/skills/daedalus/README.md
-- [[Related Skills_8]] - document - .agents/skills/daedalus/README.md
-- [[Usage_9]] - document - .agents/skills/daedalus/README.md
+- [[.agentsagentsi-scrum]] - document - .agents/agents/i-scrum.md
+- [[Skill scrum_2]] - document - .agents/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "api.py"
-location: "L964"
+community: "test_llm_proxy.py"
+location: "L391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/test_llm_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_149]] - `calls` [EXTRACTED]
-- [[dot-__init__()_150]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[_TrackingInjector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

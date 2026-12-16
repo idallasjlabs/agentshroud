@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestParanoidConfig"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/test_edge_service_routespy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_file_exists()]] - `references` [EXTRACTED]
+- [[test_rpc_error_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

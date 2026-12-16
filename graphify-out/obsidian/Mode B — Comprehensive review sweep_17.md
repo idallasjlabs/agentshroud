@@ -1,20 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
+source_file: ".opencode/agents/i-odev.md"
 type: "document"
-community: "Community 1307"
-location: "L354"
+community: "Community 500"
+location: "L355"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1307
+  - community/Community_500
 ---
 
 # Mode B — Comprehensive review sweep
 
 ## Connections
 - [[Skill OpenClaw Dev Workflow (ODEV)_7]] - `contains` [EXTRACTED]
-- [[Step 1 — One branch + worktree for the whole sweep_5]] - `contains` [EXTRACTED]
-- [[Step 2 — Work through directories one at a time_5]] - `contains` [EXTRACTED]
-- [[Step 3 — After the last directory (or a natural stopping point)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1307
+#graphify/document #graphify/EXTRACTED #community/Community_500

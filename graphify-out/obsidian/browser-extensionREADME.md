@@ -12,7 +12,7 @@ tags:
 # browser-extension/README.md
 
 ## Connections
-- [[Browser Extension]] - `contains` [EXTRACTED]
+- [[Browser Extension_1]] - `contains` [EXTRACTED]
 - [[ForwardRequest handler (forward endpoint)]] - `references` [EXTRACTED]
 - [[background.js]] - `references` [EXTRACTED]
 - [[browser-extension package.json (Jest test harness)]] - `conceptually_related_to` [INFERRED]

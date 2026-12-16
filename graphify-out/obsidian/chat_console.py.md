@@ -15,7 +15,7 @@ tags:
 - [[AgentShroud Text Chat Console - Chat with OpenClaw as Admin Usage python3…]] - `rationale_for` [EXTRACTED]
 - [[_read_auth_token()]] - `contains` [EXTRACTED]
 - [[check_status()]] - `contains` [EXTRACTED]
-- [[main()_4]] - `contains` [EXTRACTED]
+- [[main()_2]] - `contains` [EXTRACTED]
 - [[print_banner()]] - `contains` [EXTRACTED]
 - [[print_help()]] - `contains` [EXTRACTED]
 - [[send_message()]] - `contains` [EXTRACTED]

@@ -1,20 +1,24 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "Community 1969"
+community: "Community 51"
 location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1969
+  - community/Community_51
 ---
 
 # test_local_oom_triggers_secondary_failover()
 
 ## Connections
-- [[OOM (503 backend_unavailable from primary local) triggers secondary local failov]] - `rationale_for` [EXTRACTED]
-- [[_make_proxy()]] - `calls` [EXTRACTED]
+- [[LLMProxy._local_secondary_failover_request]] - `references` [INFERRED]
+- [[OOM (503 backend_unavailable from primary local) triggers secondary local…]] - `rationale_for` [EXTRACTED]
+- [[_fake_forward()_16]] - `contains` [EXTRACTED]
+- [[_fake_forward()_24]] - `indirect_call` [INFERRED]
+- [[_make_proxy()_4]] - `calls` [EXTRACTED]
 - [[_openai_ok()]] - `calls` [EXTRACTED]
+- [[asyncio_83]] - `references` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1969
+#graphify/code #graphify/EXTRACTED #community/Community_51

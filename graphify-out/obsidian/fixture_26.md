@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "TestReportAPI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/TestReportAPI
 ---
 
 # fixture
 
 ## Connections
-- [[mock_send_message()]] - `references` [EXTRACTED]
-- [[router()]] - `references` [EXTRACTED]
-- [[router_with_sent()]] - `references` [EXTRACTED]
+- [[dot-client()]] - `references` [EXTRACTED]
+- [[store()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/TestReportAPI

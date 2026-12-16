@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/workspace/IDENTITY.md"
+source_file: "docker/config/hermes/agents/openclaw-identity.md"
 type: "document"
 community: "IDENTITY.md - Who I Am"
 location: "L20"

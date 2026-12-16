@@ -12,6 +12,6 @@ tags:
 # Optional: Automated Security Updates
 
 ## Connections
-- [[Important Notes_2]] - `contains` [EXTRACTED]
+- [[Important Notes_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Important_Notes

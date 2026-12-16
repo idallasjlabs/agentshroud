@@ -1,22 +1,20 @@
 ---
 source_file: "docker/config/openclaw/skills/i-crpr/SKILL.md"
 type: "document"
-community: "Community 649"
+community: "Community 851"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_649
+  - community/Community_851
 ---
 
 # Skill: Create PR with Pre-Flight Audit (CRPR)
 
 ## Connections
-- [[Guardrails_38]] - `contains` [EXTRACTED]
-- [[Invocation_22]] - `contains` [EXTRACTED]
-- [[Role_263]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[SKILL_153]] - `contains` [EXTRACTED]
+- [[Guardrails_29]] - `contains` [EXTRACTED]
+- [[Invocation_13]] - `contains` [EXTRACTED]
+- [[Role_205]] - `contains` [EXTRACTED]
 - [[Step 0 — Pre-flight checks_7]] - `contains` [EXTRACTED]
 - [[Step 1 — Check for an in-progress merge_7]] - `contains` [EXTRACTED]
 - [[Step 2 — Merge without committing_7]] - `contains` [EXTRACTED]
@@ -27,5 +25,7 @@ tags:
 - [[Step 4 — Push the branch_7]] - `contains` [EXTRACTED]
 - [[Step 5 — Generate the PR description_7]] - `contains` [EXTRACTED]
 - [[Step 6 — Create the PR_7]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crprSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_649
+#graphify/document #graphify/EXTRACTED #community/Community_851

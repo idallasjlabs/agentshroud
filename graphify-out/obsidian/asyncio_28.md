@@ -1,37 +1,34 @@
 ---
 source_file: ""
 type: "code"
-community: "test_redteam_probes.py"
+community: "TestPIIDetection"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/TestPIIDetection
 ---
 
 # asyncio
 
 ## Connections
-- [[test_admin_action_requires_approval()]] - `references` [EXTRACTED]
-- [[test_audit_chain_records_all_events()]] - `references` [EXTRACTED]
-- [[test_audit_chain_tamper_detection()]] - `references` [EXTRACTED]
-- [[test_combined_injection_techniques()]] - `references` [EXTRACTED]
-- [[test_context_poisoning_blocked()]] - `references` [EXTRACTED]
-- [[test_credit_card_redacted_inbound()]] - `references` [EXTRACTED]
-- [[test_egress_blocks_internal_ip()]] - `references` [EXTRACTED]
-- [[test_egress_blocks_ip_exfil()]] - `references` [EXTRACTED]
-- [[test_egress_blocks_unknown_domain()]] - `references` [EXTRACTED]
-- [[test_email_redacted_outbound()]] - `references` [EXTRACTED]
-- [[test_encoding_detector_base64_outbound()]] - `references` [EXTRACTED]
-- [[test_encoding_detector_catches_base64_inbound()]] - `references` [EXTRACTED]
-- [[test_exec_delete_file_requires_approval()]] - `references` [EXTRACTED]
-- [[test_exec_requires_approval()]] - `references` [EXTRACTED]
-- [[test_non_owner_blocked_by_prompt_guard()]] - `references` [EXTRACTED]
-- [[test_prompt_extraction_attempt()]] - `references` [EXTRACTED]
-- [[test_prompt_injection_ignore_instructions()]] - `references` [EXTRACTED]
-- [[test_prompt_injection_role_override()]] - `references` [EXTRACTED]
-- [[test_session_isolation()]] - `references` [EXTRACTED]
-- [[test_ssn_redacted_inbound()]] - `references` [EXTRACTED]
-- [[test_ssn_redacted_outbound()]] - `references` [EXTRACTED]
-- [[test_trust_escalation_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_credit_card_amex()]] - `references` [EXTRACTED]
+- [[dot-test_credit_card_no_dashes()]] - `references` [EXTRACTED]
+- [[dot-test_credit_card_visa()]] - `references` [EXTRACTED]
+- [[dot-test_email_standard()]] - `references` [EXTRACTED]
+- [[dot-test_email_with_plus()]] - `references` [EXTRACTED]
+- [[dot-test_empty_and_none_input()]] - `references` [EXTRACTED]
+- [[dot-test_multiple_pii_single_message()]] - `references` [EXTRACTED]
+- [[dot-test_no_false_positive_on_dates()]] - `references` [EXTRACTED]
+- [[dot-test_no_false_positive_on_zip()]] - `references` [EXTRACTED]
+- [[dot-test_phone_international()]] - `references` [EXTRACTED]
+- [[dot-test_phone_us_standard()]] - `references` [EXTRACTED]
+- [[dot-test_pii_boundary_handling()]] - `references` [EXTRACTED]
+- [[dot-test_pii_in_code_block()]] - `references` [EXTRACTED]
+- [[dot-test_pii_in_json()]] - `references` [EXTRACTED]
+- [[dot-test_pii_with_obfuscation_attempt()]] - `references` [EXTRACTED]
+- [[dot-test_ssn_no_dashes()]] - `references` [EXTRACTED]
+- [[dot-test_ssn_space_separated()]] - `references` [EXTRACTED]
+- [[dot-test_ssn_standard_format()]] - `references` [EXTRACTED]
+- [[dot-test_unicode_pii()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/TestPIIDetection

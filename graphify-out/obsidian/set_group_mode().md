@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[SetModeRequest]] - `references` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
 - [[persist_group_collab_mode()]] - `calls` [EXTRACTED]
-- [[put]] - `references` [EXTRACTED]
+- [[put_3]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

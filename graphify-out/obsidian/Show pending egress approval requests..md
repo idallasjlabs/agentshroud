@@ -12,6 +12,6 @@ tags:
 # Show pending egress approval requests.
 
 ## Connections
-- [[get_egress_pending()_1]] - `rationale_for` [EXTRACTED]
+- [[get_egress_pending()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/cli/mainpy

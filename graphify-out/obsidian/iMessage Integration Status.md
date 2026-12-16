@@ -16,9 +16,9 @@ tags:
 - [[Current State Partially Working]] - `contains` [EXTRACTED]
 - [[Current Status Summary]] - `contains` [EXTRACTED]
 - [[IMESSAGE_STATUS]] - `contains` [EXTRACTED]
-- [[Next Steps_11]] - `contains` [EXTRACTED]
+- [[Next Steps_1]] - `contains` [EXTRACTED]
 - [[Solutions]] - `contains` [EXTRACTED]
 - [[The Error]] - `contains` [EXTRACTED]
-- [[What This Means_2]] - `contains` [EXTRACTED]
+- [[What This Means]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iMessage_Integration_Status

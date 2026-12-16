@@ -10,7 +10,7 @@ members: 20
 ## Members
 - [[AgentShroud Security Analysis & Hardening]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Comparison Traditional Setup vs. Our Approach]] - document - docs/archive/SECURITY-ANALYSIS.md
-- [[Conclusion_3]] - document - docs/archive/SECURITY-ANALYSIS.md
+- [[Conclusion]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Daily Monitoring]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Docker Hardening Measures]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Future Security Enhancements]] - document - docs/archive/SECURITY-ANALYSIS.md
@@ -18,12 +18,12 @@ members: 20
 - [[Monitoring & Incident Response]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Network Isolation (Internet-Only Access)]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Our Security Architecture]] - document - docs/archive/SECURITY-ANALYSIS.md
-- [[Overview_32]] - document - docs/archive/SECURITY-ANALYSIS.md
-- [[References_6]] - document - docs/archive/SECURITY-ANALYSIS.md
+- [[Overview]] - document - docs/archive/SECURITY-ANALYSIS.md
+- [[References]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Residual Risks & Limitations]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Risks We Accept (With Mitigations)]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Risks We Eliminate]] - document - docs/archive/SECURITY-ANALYSIS.md
-- [[Security Checklist_2]] - document - docs/archive/SECURITY-ANALYSIS.md
+- [[Security Checklist]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[The Separate Digital Environment Philosophy]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Threat Model & Attack Surface]] - document - docs/archive/SECURITY-ANALYSIS.md
 - [[Weekly Security Audit]] - document - docs/archive/SECURITY-ANALYSIS.md
@@ -37,8 +37,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Critical Vulnerabilities Identified in OpenClaw (2026)]]
 - 1 edge to [[_COMMUNITY_archiveREADME]]
+- 1 edge to [[_COMMUNITY_Critical Vulnerabilities Identified in OpenClaw (2026)]]
 
 ## Top bridge nodes
 - [[AgentShroud Security Analysis & Hardening]] - degree 12, connects to 2 communities

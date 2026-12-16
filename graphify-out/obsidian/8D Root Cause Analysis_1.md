@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/eightd-root-cause-analysis/README.md"
+source_file: "docker/config/openclaw/skills/i-eightd/README.md"
 type: "document"
 community: "8D Root Cause Analysis"
 location: "L1"
@@ -12,9 +12,9 @@ tags:
 # 8D Root Cause Analysis
 
 ## Connections
-- [[Purpose_99]] - `contains` [EXTRACTED]
-- [[Related Skills_29]] - `contains` [EXTRACTED]
-- [[Usage_40]] - `contains` [EXTRACTED]
-- [[eightd-root-cause-analysisREADME]] - `contains` [EXTRACTED]
+- [[Purpose_100]] - `contains` [EXTRACTED]
+- [[Related Skills_62]] - `contains` [EXTRACTED]
+- [[Usage_68]] - `contains` [EXTRACTED]
+- [[openclawskillsi-eightdREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/8D_Root_Cause_Analysis

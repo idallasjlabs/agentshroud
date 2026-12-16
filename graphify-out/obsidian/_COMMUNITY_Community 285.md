@@ -1,40 +1,45 @@
 ---
 type: community
-members: 27
+members: 32
 ---
 
 # Community 285
 
-**Members:** 27 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Alternative Google People API]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[CLI Tool gcalcli]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[For Immediate Use CalDAVCardDAV]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[For Production OAuth2 + Google APIs]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Google Services Setup - Calendar, Contacts, Keep]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Option A Quick CalDAV Setup (Recommended)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Option B Full OAuth Setup]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Option C Alternative Notes Solution]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Problem No Public API]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Python Integration]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Python Integration_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Server Settings]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Server Settings_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 1 Enable App Password (Gmail)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 2 Enable CalDAVCardDAV Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 3 Test Calendar Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 4 Test Contacts Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Workarounds]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[✅ Quick Start Command]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[🎯 Next Steps_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📅 Google Calendar (CalDAV)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📊 Comparison CalDAV vs OAuth2]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📝 Google Keep (Notes)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📞 Google Contacts (CardDAV)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📧 Gmail Already Working]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[🔐 Setup Steps]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[🚀 Recommended Approach]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[.opencodeagentsi-mcpm-auth-reset]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[1. GitHub MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[2. Atlassian MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[3. AWS API MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[AWS Credentials_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[AWS Token expired (SSO)_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[AWS Unable to locate credentials_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth flow failed_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Authentication Reset Procedures_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[GitHub PAT_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[GitHub Bad credentials_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[GitHub Docker image not found_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[If Using SSO_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Manual Re-authentication_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Option A Default AWS Profile_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Option B Named Profile_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Related Skills_99]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Role_153]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Security Best Practices_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Step 1 Generate New Personal Access Token_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Step 2 Update .env File_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Step 3 Verify Authentication_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Step 4 Restart Claude Code_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Troubleshooting_35]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Usage_108]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Verification Checklist_6]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_10]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_11]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[When Authentication Expires_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[When to Invoke_13]] - document - .opencode/agents/i-mcpm-auth-reset.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,10 +47,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_285
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 502]]
-- 1 edge to [[_COMMUNITY_Community 2010]]
-
-## Top bridge nodes
-- [[Google Services Setup - Calendar, Contacts, Keep]] - degree 11, connects to 2 communities

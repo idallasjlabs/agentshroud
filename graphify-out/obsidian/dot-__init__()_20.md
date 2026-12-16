@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/env_guard.py"
+source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "EnvironmentGuard"
-location: "L36"
+community: "ReportIntegrityError"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/ReportIntegrityError
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvironmentGuard]] - `method` [EXTRACTED]
+- [[IntelReportStore]] - `method` [EXTRACTED]
+- [[Path_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError

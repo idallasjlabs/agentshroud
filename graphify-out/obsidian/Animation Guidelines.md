@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Accessibility]] - `contains` [EXTRACTED]
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[CSS Reference]] - `contains` [EXTRACTED]
 - [[Logo Animation Constraints]] - `contains` [EXTRACTED]
 - [[Motion Principles]] - `contains` [EXTRACTED]

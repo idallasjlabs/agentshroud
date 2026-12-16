@@ -1,26 +1,19 @@
 ---
-source_file: "scripts/triage-cve-mitigations.py"
+source_file: "docker/bots/hermes/resolve_model.py"
 type: "code"
-community: "triage-cve-mitigations.py"
-location: "L1254"
+community: "test_hermes_model_resolver.py"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/test_hermes_model_resolverpy
 ---
 
 # main()
 
 ## Connections
-- [[CLI entry point. Args argv Optional argv override (for tests). Returns…]] - `rationale_for` [EXTRACTED]
-- [[_rel()]] - `calls` [EXTRACTED]
-- [[gap_report_path()]] - `calls` [EXTRACTED]
-- [[render_gap_report()]] - `calls` [EXTRACTED]
-- [[rewrite_registry_text()]] - `calls` [EXTRACTED]
-- [[summarize()]] - `calls` [EXTRACTED]
-- [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
-- [[triage_agent()]] - `calls` [EXTRACTED]
-- [[triage_agent_full()]] - `calls` [EXTRACTED]
-- [[untriageable_reason()]] - `calls` [EXTRACTED]
+- [[CLI `resolve_model.py modelprovider`. Defaults to 'model'.]] - `rationale_for` [EXTRACTED]
+- [[_resolve_from_env()]] - `calls` [EXTRACTED]
+- [[resolve_model.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy

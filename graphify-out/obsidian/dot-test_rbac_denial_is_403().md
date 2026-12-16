@@ -12,7 +12,7 @@ tags:
 # .test_rbac_denial_is_403()
 
 ## Connections
-- [[FakeCaller_1]] - `calls` [EXTRACTED]
+- [[FakeCaller]] - `calls` [EXTRACTED]
 - [[TestAgentsRegistry]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

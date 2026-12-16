@@ -12,7 +12,7 @@ tags:
 # .test_unknown_agent_errors()
 
 ## Connections
-- [[TestMain_1]] - `method` [EXTRACTED]
+- [[TestMain]] - `method` [EXTRACTED]
 - [[_t()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_t

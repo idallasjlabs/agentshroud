@@ -8,7 +8,7 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[MCP AWS Profile Configuration Skill]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
+- [[MCP AWS Profile Configuration Skill_1]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
 - [[MCP Auth Reset Skill]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[MCP Tools Usage Skill]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
 - [[i-mcpm README (MCP Tools Usage)]] - document - docker/config/openclaw/skills/i-mcpm/README.md

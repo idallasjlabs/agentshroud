@@ -1,19 +1,19 @@
 ---
-source_file: "scripts/export-email-reports.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "export-email-reports.py"
-location: "L136"
+community: "SecureBrowser"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-email-reportspy
+  - community/SecureBrowser
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()]] - `calls` [EXTRACTED]
-- [[export-email-reports.py]] - `contains` [EXTRACTED]
-- [[export_bot()]] - `calls` [EXTRACTED]
+- [[CLI interface for SecureBrowser]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser]] - `calls` [EXTRACTED]
+- [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-email-reportspy
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

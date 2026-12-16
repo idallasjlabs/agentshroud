@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[entries]] - `contains` [EXTRACTED]
 - [[generated_at]] - `contains` [EXTRACTED]
-- [[version_5]] - `contains` [EXTRACTED]
+- [[version_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hermes/manifestjson

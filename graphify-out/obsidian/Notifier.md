@@ -1,21 +1,16 @@
 ---
-source_file: "gateway/inbound_edge/approvals.py"
+source_file: ""
 type: "code"
-community: "Community 30"
-location: "L129"
+community: "Community 0"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_30
+  - graphify/EXTRACTED
+  - community/Community_0
 ---
 
 # Notifier
 
 ## Connections
-- [[.__init__()_9]] - `references` [EXTRACTED]
-- [[ApprovalRequest_3]] - `uses` [INFERRED]
-- [[EdgePrincipal_1]] - `uses` [INFERRED]
-- [[EnhancedApprovalQueue]] - `uses` [INFERRED]
-- [[ToolRiskPolicy_1]] - `uses` [INFERRED]
+- [[.__init__()_148]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_0

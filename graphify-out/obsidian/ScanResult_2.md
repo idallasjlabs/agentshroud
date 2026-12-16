@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "WebContentScanner"
+community: "ScanResult"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/ScanResult
 ---
 
 # ScanResult
@@ -21,6 +21,6 @@ tags:
 - [[dot-flagged()_2]] - `method` [EXTRACTED]
 - [[dot-scan()_4]] - `calls` [EXTRACTED]
 - [[Result of scanning web content.]] - `rationale_for` [EXTRACTED]
-- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
+- [[web_content_scanner.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/ScanResult

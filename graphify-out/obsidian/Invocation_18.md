@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-odev.md"
+source_file: ".github/agents/i-hdev.agent.md"
 type: "document"
-community: "Community 880"
-location: "L26"
+community: "Community 493"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_880
+  - community/Community_493
 ---
 
 # Invocation
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_880
+#graphify/document #graphify/EXTRACTED #community/Community_493

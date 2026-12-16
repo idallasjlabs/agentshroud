@@ -1,40 +1,25 @@
 ---
 type: community
-members: 27
+members: 12
 ---
 
 # Community 1111
 
-**Members:** 27 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[check()_7]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[deadline()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[dev_gate()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[handoff_status()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[hermes_name()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[lbl32()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[lib30()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[lib_call()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[make_apply_bin()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[make_fake_repo()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[notify()_2]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[outcome30()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[restore()_1]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[revs30()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[run_apply()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[run_gate()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[summary()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[t17_run()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[t19_run()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[t20_run()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[tc31()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[test-sunday-upgrade-scan.sh]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[test-sunday-upgrade-scan.sh script]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[tg_flag()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[waitf()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[write_dev_result()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
-- [[write_fake()]] - code - scripts/smoke.d/test-sunday-upgrade-scan.sh
+- [[.test_collaborator_always_gets_response_for_generic_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_blocked_command_always_gets_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[A blocked slash command must always produce a protected notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Even a generic message triggers _send_collaborator_safe_info_response…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Every collaborator message must produce a response — never a silent drop.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestNoResponseGuarantee]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknown users must always receive either a pending notice or a rate-limit…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_22]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_23]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +27,17 @@ members: 27
 TABLE source_file, type FROM #community/Community_1111
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 12 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+
+## Top bridge nodes
+- [[.test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - degree 11, connects to 4 communities
+- [[.test_collaborator_always_gets_response_for_generic_message()]] - degree 9, connects to 3 communities
+- [[.test_collaborator_blocked_command_always_gets_notice()]] - degree 9, connects to 3 communities
+- [[TestNoResponseGuarantee]] - degree 6, connects to 2 communities

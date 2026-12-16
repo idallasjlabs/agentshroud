@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1285
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Common Issues_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Configuration Files_9]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Environment Variables (required)]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Health Checks]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Key Ports]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Kill Switch_1]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Logs_1]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Quick Reference — AgentShroud]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Related Notes]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Security Mode Toggle]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Start  Stop]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Current Focus (AgentShroud v1.7.x)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[Decision-Making Style]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[How to Represent Isaiah]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[Identity_7]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[Long-Term Goals]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[SOUL]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[Thinking Style]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[Values_2]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[collaborator-workspaceSOUL]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +24,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1285
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 94]]
-
-## Top bridge nodes
-- [[Quick Reference — AgentShroud]] - degree 11, connects to 1 community

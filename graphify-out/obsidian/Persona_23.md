@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/vulcan.md"
+source_file: ".agents/agents/hermes.md"
 type: "document"
-community: "Community 1958"
+community: "Community 1356"
 location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1958
+  - community/Community_1356
 ---
 
 # Persona
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_3]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1958
+#graphify/document #graphify/EXTRACTED #community/Community_1356

@@ -1,21 +1,21 @@
 ---
 type: community
-members: 81
+members: 79
 ---
 
 # A2AProxy
 
-**Members:** 81 nodes
+**Members:** 79 nodes
 
 ## Members
-- [[dot-__init__()_225]] - code - gateway/proxy/a2a_proxy.py
-- [[dot-__init__()_226]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_227]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_228]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_161]] - code - gateway/proxy/a2a_proxy.py
+- [[dot-__init__()_162]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_163]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_164]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-_audit()_1]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-_record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
-- [[dot-forward()_4]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-forward()_2]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-log_event()_2]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-parse_jsonrpc_request()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-process_agent_card_request()]] - code - gateway/proxy/a2a_proxy.py
@@ -28,12 +28,11 @@ members: 81
 - [[A2AProxy]] - code - gateway/proxy/a2a_proxy.py
 - [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
 - [[An unparseable request must be rejected through the same…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Any_90]] - code
+- [[Any_58]] - code
 - [[Flatten an A2A Message's `parts` array to plain text for PII scanning. Returns…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[GET .well-knownagent-card.json must pass through with NO authpeer…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[GET .well-knownagent-card.json — never policy-gated (the A2A spec requires…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[Parse a JSON-RPC 2.0 A2A request body into methodtask_id callback_url. Raises…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[ParsedA2ARequest]] - code - gateway/proxy/a2a_proxy.py
 - [[Pre-1.0 peers send lowercasepath-style method names — Hermes accepts both for…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Record a typed violation against the peer's trust score for the two…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[Records what it was asked to forward; returns a canned response.]] - rationale - gateway/tests/test_a2a_proxy.py
@@ -45,15 +44,14 @@ members: 81
 - [[Token comparison must not leak timing information — same guarantee as Hermes's…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[_Event]] - code - gateway/tests/test_a2a_proxy.py
 - [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
-- [[_StubForwarder_2]] - code - gateway/tests/test_a2a_proxy.py
+- [[_StubForwarder_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
-- [[_jsonrpc()_2]] - code - gateway/tests/test_a2a_proxy.py
+- [[_jsonrpc()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
-- [[a2a_proxy.py]] - code - gateway/proxy/a2a_proxy.py
-- [[asyncio_87]] - code
-- [[fixture_139]] - code
+- [[asyncio_54]] - code
+- [[fixture_94]] - code
 - [[forwarder()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[proxy()_3]] - code - gateway/tests/test_a2a_proxy.py
+- [[proxy()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_agent_card_discovery_is_never_policy_gated()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_agent_card_discovery_is_still_audited()]] - code - gateway/tests/test_a2a_proxy.py
@@ -98,15 +96,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 4 edges to [[_COMMUNITY_TrustLevel]]
-- 3 edges to [[_COMMUNITY_test_differential_pii_detector.py]]
+- 17 edges to [[_COMMUNITY_A2APolicyConfig]]
+- 14 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 7 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
 - 3 edges to [[_COMMUNITY_DifferentialPIIDetector]]
-- 2 edges to [[_COMMUNITY_test_module_stats.py]]
+- 3 edges to [[_COMMUNITY_test_differential_pii_detector.py]]
+- 1 edge to [[_COMMUNITY_test_module_stats.py]]
 
 ## Top bridge nodes
-- [[test_a2a_proxy.py]] - degree 51, connects to 3 communities
-- [[a2a_proxy.py]] - degree 13, connects to 3 communities
-- [[A2AProxy]] - degree 58, connects to 2 communities
+- [[test_a2a_proxy.py]] - degree 51, connects to 5 communities
+- [[A2AProxy]] - degree 58, connects to 3 communities
+- [[dot-parse_jsonrpc_request()]] - degree 14, connects to 2 communities
+- [[_base_policy_engine()]] - degree 10, connects to 2 communities
 - [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - degree 9, connects to 2 communities
-- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - degree 8, connects to 2 communities

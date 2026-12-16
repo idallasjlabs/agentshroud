@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 445
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[1Password CLI Skill]] - document - skills/openclaw/1password/SKILL.md
-- [[1Password Desktop App Integration Flow]] - document - skills/openclaw/1password/references/get-started.md
-- [[1Password Item ID Vault-Structure Disclosure]] - rationale - docs/security/secret-scan-results.md
-- [[Archive Directory Exposure Risk]] - concept - docs/security/secret-scan-results.md
-- [[Credential Rotation Checklist]] - concept - docs/security/secrets-inventory.md
-- [[Deploy-Time dockersecrets Provisioning]] - concept - docs/security/secrets-inventory.md
-- [[Gateway Auth Token Reference Exposure]] - concept - docs/security/secret-scan-results.md
-- [[Git History Expungement via filter-repo]] - rationale - docs/security/secrets-inventory.md
-- [[GitHub 90-Day Unreferenced-Commit Cache Warning]] - rationale - docs/security/secrets-inventory.md
-- [[Gitignored wifi_credentials.h Pattern]] - rationale - firmware/voice-terminal/SETUP.md
-- [[Post-Purge Gitleaks Verification]] - concept - docs/security/secret-scan-results.md
-- [[Pre-Purge Secret Rotation Checklist]] - document - docs/security/secret-scan-results.md
-- [[Pre-Release Secrets Inventory]] - document - docs/security/secrets-inventory.md
-- [[Real Credentials Present in Git History]] - concept - docs/security/secrets-inventory.md
-- [[Required Dedicated tmux Session For op]] - rationale - skills/openclaw/1password/SKILL.md
-- [[Secret-Adjacent Template Files (.example)]] - concept - docs/security/secrets-inventory.md
-- [[Telegram Bot Token Reference Exposure]] - concept - docs/security/secret-scan-results.md
-- [[Telegram Chat History Artifact Risk]] - concept - docs/security/secret-scan-results.md
-- [[iCloud App-Specific Password Reference Exposure]] - concept - docs/security/secret-scan-results.md
-- [[op Secret-Handling Guardrails]] - rationale - skills/openclaw/1password/SKILL.md
-- [[op read  run  inject Command Examples]] - document - skills/openclaw/1password/references/cli-examples.md
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Agent Interaction Protocol_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Architecture Context_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Critical Rules_14]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D0 — Planning & Scoping_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D1 — Team & Expertise Identification_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D2 — Problem Description (Data Collection & Characterization)_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D3 — Interim Containment Assessment_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D5 — Permanent Corrective Action Definition_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D6 — Implementation Verification_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D7 — Systemic Prevention_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[D8 — Documentation & Recognition_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[How to Collaborate with the AWS Agent_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[How to Interact with the Human Investigator_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Input Requirements_57]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Learning System and XML Configuration Parsing_1]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Overview_21]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 1 Collect the Error Event Data_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 2 Collect ALL Data in the Time Window_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 3 Collect Alarms and Events_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 4 Build the IS  IS NOT Matrix_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[Step 5 Establish Baseline_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[The 8D Investigation Process_3]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
+- [[eightd-root-cause-analysisSKILL]] - document - .agents/skills/eightd-root-cause-analysis/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +40,3 @@ members: 21
 TABLE source_file, type FROM #community/Community_445
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 555]]
-- 1 edge to [[_COMMUNITY_Community 901]]
-
-## Top bridge nodes
-- [[1Password Desktop App Integration Flow]] - degree 2, connects to 1 community
-- [[Gitignored wifi_credentials.h Pattern]] - degree 2, connects to 1 community

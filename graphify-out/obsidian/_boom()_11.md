@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L1925"
+community: "MCPPolicyEngine"
+location: "L524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/MCPPolicyEngine
 ---
 
 # _boom()
 
 ## Connections
-- [[test_scanners_aggregate_error()]] - `contains` [EXTRACTED]
+- [[_run()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

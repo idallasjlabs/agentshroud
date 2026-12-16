@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1029
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Daily CVE Triage & Remediation Scan]] - document - docker/config/openclaw/cron/jobs.json
-- [[_fmt()]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
-- [[_json_escape()]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[_read_token_file()]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[agentshroud-ssh-exec.sh]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[agentshroud-ssh-exec.sh script]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[daily-checkin.sh]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
-- [[daily-checkin.sh script]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
+- [[.setup_method()_11]] - code - gateway/tests/test_security_hardening.py
+- [[.test_double_base64_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_fullwidth_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_homoglyph_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_mixed_case_still_caught()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rtl_override_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_zero_width_evasion()]] - code - gateway/tests/test_security_hardening.py
+- [[Double-encoded base64 injection should be caught.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Fullwidth chars NFKC-normalized — injection defeated.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Mix of Latin and Cyrillic should trigger homoglyph detection.]] - rationale - gateway/tests/test_security_hardening.py
+- [[TestPromptGuardEvasion]] - code - gateway/tests/test_security_hardening.py
+- [[Tests for prompt guard evasion techniques.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Zero-width chars between letters should not bypass detection.]] - rationale - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +28,10 @@ members: 8
 TABLE source_file, type FROM #community/Community_1029
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 6]]
+
+## Top bridge nodes
+- [[TestPromptGuardEvasion]] - degree 10, connects to 1 community
+- [[.setup_method()_11]] - degree 2, connects to 1 community

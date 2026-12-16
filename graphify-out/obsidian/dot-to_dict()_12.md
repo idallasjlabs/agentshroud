@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/skills/manifest.py"
+source_file: "gateway/security/soc_correlation.py"
 type: "code"
-community: ".from_source"
-location: "L68"
+community: "soc/router.py"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/from_source
+  - community/soc/routerpy
 ---
 
 # .to_dict()
 
 ## Connections
-- [[ManifestEntry]] - `method` [EXTRACTED]
+- [[Any_86]] - `references` [EXTRACTED]
+- [[CorrelationSummary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/from_source
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

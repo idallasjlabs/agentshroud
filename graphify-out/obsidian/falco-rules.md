@@ -12,7 +12,7 @@ tags:
 # falco-rules.md
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 - [[falco-rules.yaml]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/falco-rulesyaml

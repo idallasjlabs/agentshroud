@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "test_daily_cve_report.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/test_daily_cve_reportpy
 ---
 
 # fixture
 
 ## Connections
-- [[Clock_1]] - `references` [EXTRACTED]
-- [[store()_3]] - `references` [EXTRACTED]
-- [[svc()]] - `references` [EXTRACTED]
+- [[dot-_no_docker()_1]] - `references` [EXTRACTED]
+- [[dot-_no_docker()]] - `references` [EXTRACTED]
+- [[_isolated_alert_state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy

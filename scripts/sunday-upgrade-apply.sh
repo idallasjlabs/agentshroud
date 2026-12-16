@@ -60,6 +60,11 @@
 #       live images were built from after verify (NOT_LIVE), or the live labels
 #       could not be resolved (UNPROVEN). Not marked promoted.
 #   30  apply failed (build/compose error) — rollback attempted
+#   35  post-build scan gate failed: a freshly built image (scanned by IMAGE
+#       ID, after the builds and before `compose up`) has an unaccepted
+#       CRITICAL above --max-critical (default 0), or its scan errored or
+#       could not run. Nothing was deployed; rollback run to restore the
+#       anchored images onto their tags. Dev and prod alike.
 #   40  verify failed (unhealthy/restart loop/errors) — rollback attempted
 #   50  rollback itself failed — STACK MAY BE DEGRADED, human required
 #   127 required binary missing
@@ -425,6 +430,18 @@ _buildable_services() {
   # partially-failing pipeline take down the caller via a failed assignment.
 }
 
+# "<service>=<image>" for every service with a build context: the tag its build
+# writes (compose names an image-less build "<project>-<service>").
+_buildable_service_images() {
+  $COMPOSE_CMD config 2>/dev/null | awk -v proj="$PROJECT" '
+    /^[^ ]/ { insvc = ($0 == "services:"); next }
+    insvc && /^  [a-zA-Z0-9_.-]+:$/ { svc=$1; sub(/:$/,"",svc); order[++n]=svc; next }
+    insvc && /^    image:/ { img[svc]=$2; next }
+    insvc && /^    build:/ { built[svc]=1 }
+    END { for (i=1; i<=n; i++) { s=order[i]; if (built[s]) print s "=" (s in img ? img[s] : proj "-" s) } }
+  ' || true
+}
+
 # Free GiB on the volume backing the Docker daemon's storage — which on
 # macOS/Colima is inside the VM and unrelated to the host's own free space.
 # Prints an integer, or nothing if it cannot be determined.
@@ -446,10 +463,48 @@ mkdir -p "$ARTIFACT_DIR"
 BASELINE_JSON="$ARTIFACT_DIR/baseline.json"
 ROLLBACK_SH="$ARTIFACT_DIR/rollback.sh"
 SCAN_JSON="$ARTIFACT_DIR/scan.json"
+SCAN_BEFORE_JSON="$ARTIFACT_DIR/scan-before.json"
+# "<container> <image_id>" for images that passed every gate today; written
+# only by a passing full run, read by baseline before re-anchoring.
+GATE_PASSED_FILE="$ARTIFACT_DIR/gate-passed-images.txt"
 
 # ═════════════════════════════════════════════════════════════════════════════
 # PHASE: preflight
 # ═════════════════════════════════════════════════════════════════════════════
+# BEGIN docker-connection-guard
+# _guard_docker_connections <when>
+#   Closes this account's leaking lazydocker and alerts the owner, once per run,
+#   when Docker still holds too many connections. Never fails the run: a slow
+#   build can still finish, and the launcher's time budget bounds it.
+_DOCKER_CONN_ALERTED=0
+_guard_docker_connections() {
+  local when="$1" mode=close line conns max="${SUNDAY_DOCKER_CONN_MAX:-200}"
+  _mutating || mode=report
+  while read -r line; do
+    [ -n "$line" ] && warn "docker connections ($when): lazydocker $line (status, pid, open sockets)"
+  done <<< "$(sunday_close_leaking_lazydocker "${SUNDAY_LAZYDOCKER_MAX_SOCKETS:-50}" "$mode")"
+
+  conns="$(sunday_docker_conns)"
+  # Closed connections take a few seconds to drain, so recount before alerting.
+  if [ "${conns:-0}" -gt "$max" ]; then sleep 15; conns="$(sunday_docker_conns)"; fi
+  if [ -z "$conns" ]; then
+    log "docker connections ($when): could not count them"
+  elif [ "$conns" -le "$max" ]; then
+    log "docker connections ($when): $conns"
+  else
+    warn "docker connections ($when): $conns, above $max — builds will be slow and the run may time out"
+    if _mutating && [ "$_DOCKER_CONN_ALERTED" = 0 ]; then
+      _DOCKER_CONN_ALERTED=1
+      log "docker connections: owner notice $(sunday_notify_direct \
+        "${SUNDAY_NOTIFY_TOKEN_FILE:-$REPO/docker/secrets/telegram_bot_token_production.txt}" \
+        "${SUNDAY_NOTIFY_CHAT_ID:-8096968754}" \
+        "AgentShroud upgrade on $(whoami)@$(hostname -s): Docker has $conns open connections (normal is under $max). The run continues but may time out. Close any program using Docker." || true)"
+    fi
+  fi
+  return 0
+}
+# END docker-connection-guard
+
 phase_preflight() {
   log "preflight: environment=$ENVIRONMENT dry_run=$DRY_RUN repo=$REPO"
 
@@ -459,6 +514,8 @@ phase_preflight() {
   done
   [ -z "$missing" ] || die 127 "required binaries not on PATH:${missing} (PATH=$PATH)"
 
+  # First: a leak is one reason Docker stops answering the check below.
+  _guard_docker_connections preflight
   _wait_for_docker || die 10 "docker daemon unreachable after ${SUNDAY_DOCKER_WAIT}s (DOCKER_HOST=${DOCKER_HOST:-<unset>}) — is Colima running?"
   log "preflight: docker daemon reachable"
 
@@ -466,22 +523,6 @@ phase_preflight() {
   $COMPOSE_CMD config -q 2>/dev/null \
     || die 10 "compose config is invalid: $COMPOSE_CMD config"
   log "preflight: compose config valid ($COMPOSE_CMD)"
-
-  # The gateway lists edge_signing_key/edge_gateway_token in every deployment
-  # mode; a missing file fails `compose up` AND the rollback (2026-11-15 prod,
-  # exit 50). Fix it here, before anything changes. edge-ensure never prompts,
-  # never writes a backend and never prints a value. Dry runs only check.
-  local edge_dir
-  edge_dir="$(dirname "$COMPOSE_FILE")/secrets"
-  if _mutating; then
-    AGENTSHROUD_SECRETS_DIR="$edge_dir" "$REPO/docker/setup-secrets.sh" edge-ensure \
-      || die 10 "preflight: edge secrets missing and edge-ensure could not create them (docker/setup-secrets.sh edge-ensure)"
-    log "preflight: edge secrets present"
-  else
-    for s in edge_signing_key edge_gateway_token; do
-      [ -s "$edge_dir/$s.txt" ] || warn "preflight: [dry-run] $edge_dir/$s.txt missing — a real run creates it (edge-ensure)"
-    done
-  fi
 
   # Disk: a rebuild of three images plus pulls needs real headroom. Refuse to
   # start an upgrade we cannot finish rather than filling the disk mid-build.
@@ -512,6 +553,48 @@ phase_preflight() {
     log "preflight: docker storage OK (${docker_gb}GiB free)"
   else
     warn "preflight: could not determine Docker storage free space — continuing, but a build may fail with ENOSPC"
+  fi
+
+  # Headroom for THIS run's builds, estimated before anything mutates. The
+  # flat 25GiB floor above (and the per-build guard in phase_apply) cannot see
+  # that four multi-GiB images need more than one: on 2026-12-01 attempt 4 died
+  # on the per-build guard 105 minutes in, before the openclaw build. Estimate:
+  # each buildable service's current image size (or SUNDAY_BUILD_ESTIMATE_GB_<SVC>,
+  # or SUNDAY_BUILD_DEFAULT_GB when it has no image yet) plus
+  # SUNDAY_BUILD_MARGIN_GB. Dry runs only report.
+  if printf '%s' "$docker_gb" | grep -Eq '^[0-9]+$'; then
+    local svc_imgs need_gb
+    svc_imgs="$(_buildable_service_images)"
+    if [ -n "$svc_imgs" ]; then
+      # shellcheck disable=SC2086  # one "svc=image" word per buildable service
+      need_gb="$(sunday_build_space_needed_gb "${SUNDAY_BUILD_MARGIN_GB:-10}" "${SUNDAY_BUILD_DEFAULT_GB:-8}" $svc_imgs)"
+      log "preflight: build headroom estimate ${need_gb}GiB for: $(printf '%s ' $svc_imgs)(free ${docker_gb}GiB)"
+      if [ "$docker_gb" -lt "$need_gb" ]; then
+        if _mutating; then
+          err "preflight: reclaim space (see the suggestions above), or set SUNDAY_BUILD_ESTIMATE_GB_<SVC> if an estimate is wrong."
+          die 10 "insufficient build headroom: ${docker_gb}GiB free, these builds need an estimated ${need_gb}GiB — refusing before anything is changed"
+        fi
+        warn "preflight: [dry-run] ${docker_gb}GiB free < estimated ${need_gb}GiB — a real run would refuse here"
+      fi
+    else
+      warn "preflight: could not list the buildable services — build headroom NOT estimated"
+    fi
+  fi
+
+  # The gateway lists edge_signing_key/edge_gateway_token in every deployment
+  # mode; a missing file fails `compose up` AND the rollback (2026-11-15 prod,
+  # exit 50). Fix it here, before anything changes. edge-ensure never prompts,
+  # never writes a backend and never prints a value. Dry runs only check.
+  local edge_dir
+  edge_dir="$(dirname "$COMPOSE_FILE")/secrets"
+  if _mutating; then
+    AGENTSHROUD_SECRETS_DIR="$edge_dir" "$REPO/docker/setup-secrets.sh" edge-ensure \
+      || die 10 "preflight: edge secrets missing and edge-ensure could not create them (docker/setup-secrets.sh edge-ensure)"
+    log "preflight: edge secrets present"
+  else
+    for s in edge_signing_key edge_gateway_token; do
+      [ -s "$edge_dir/$s.txt" ] || warn "preflight: [dry-run] $edge_dir/$s.txt missing — a real run creates it (edge-ensure)"
+    done
   fi
 
   # Dirty tree is expected here and is NOT fatal: this script never commits.
@@ -565,7 +648,7 @@ phase_baseline() {
   # Retag every current image so a rollback has something concrete to point at.
   # Without this, `docker compose build` overwrites :latest and the old image
   # becomes unreferenced and prunable — the rollback path evaporates.
-  local tagged=0 skipped=0 failed=0 c id
+  local tagged=0 skipped=0 failed=0 kept=0 c id anchor_id action
   for c in $CONTAINERS; do
     id="$(docker inspect --format '{{.Image}}' "$c" 2>/dev/null || true)"
     if [ -z "$id" ]; then
@@ -574,6 +657,20 @@ phase_baseline() {
       # that was down for a BAD reason left no anchor and no trace of it.
       skipped=$((skipped + 1))
       log "baseline: $c is not running — no rollback anchor captured for it"
+      continue
+    fi
+    # Never overwrite today's anchor with images that have not passed the gate.
+    # 2026-12-01: attempt 3 deployed and was cut off before verify; attempt 4's
+    # baseline then re-anchored those unverified images as "pre-upgrade".
+    anchor_id="$(docker image inspect --format '{{.Id}}' "agentshroud-rollback/${c}:${TODAY}" 2>/dev/null || true)"
+    action="$(sunday_anchor_action "$anchor_id" "$id" "$GATE_PASSED_FILE" "$c")"
+    if [ "$action" = same ]; then
+      tagged=$((tagged + 1))
+      continue
+    fi
+    if [ "$action" = keep ]; then
+      kept=$((kept + 1))
+      warn "baseline: $c runs ${id}, which has not passed the gate today — KEEPING the existing anchor agentshroud-rollback/${c}:${TODAY} (${anchor_id}) instead of overwriting it"
       continue
     fi
     if _mutating; then
@@ -588,9 +685,12 @@ phase_baseline() {
     fi
   done
   if _mutating; then
-    log "baseline: retagged ${tagged} image(s) as agentshroud-rollback/<container>:${TODAY} (skipped ${skipped} not running, ${failed} FAILED)"
+    log "baseline: anchored ${tagged} image(s) as agentshroud-rollback/<container>:${TODAY} (kept ${kept} existing anchor(s) over unverified images, skipped ${skipped} not running, ${failed} FAILED)"
+    # Exactly two anchor sets survive: today's and the last promoted one.
+    # Every run used to add a set and none were ever removed.
+    sunday_prune_rollback_anchors "$TODAY" "$(sunday_rollback_keep_date "$ENVIRONMENT" "$HANDOFF_DIR")"
   else
-    log "baseline: [dry-run] would retag ${tagged} image(s) for rollback"
+    log "baseline: [dry-run] would anchor ${tagged} image(s) for rollback (keeping ${kept} existing), then keep only ${TODAY} and the last promoted set ($(sunday_rollback_keep_date "$ENVIRONMENT" "$HANDOFF_DIR"))"
   fi
 
   # A running container we could see but could NOT anchor has no rollback path.
@@ -801,6 +901,18 @@ check_noop_gate() {
 # ═════════════════════════════════════════════════════════════════════════════
 phase_scan() {
   log "scan: CRITICAL/HIGH counts for: $SCAN_IMAGES"
+  # A full mutating run builds new images after this phase, so what this scans
+  # is the "before" baseline, not what gets deployed: it never gates and never
+  # writes scan.json. The deploy is gated by the post-build scan in phase_apply
+  # (2026-12-01: this phase scanned :1.7.0 and the run deployed images nothing
+  # had scanned). A standalone --phase scan or a dry run builds nothing, so
+  # there it is still the gate on what runs.
+  if [ "$PHASE" = all ] && _mutating; then
+    log "scan: pre-build 'before' baseline only -> $SCAN_BEFORE_JSON (the deploy is gated by the post-build scan)"
+    # shellcheck disable=SC2086  # word-splitting SCAN_IMAGES into args is intentional
+    SUNDAY_SCAN_ENFORCE=0 sunday_run_scan_gate "$SCAN_BEFORE_JSON" "" $SCAN_IMAGES
+    return 0
+  fi
   # shellcheck disable=SC2086  # word-splitting SCAN_IMAGES into args is intentional
   sunday_run_scan_gate "$SCAN_JSON" "$MAX_CRITICAL" $SCAN_IMAGES
 }
@@ -1066,6 +1178,7 @@ phase_apply() {
       _attempt_rollback
       exit 10
     fi
+    _guard_docker_connections "$svc"
     if ! _ensure_build_space "$svc"; then
       _attempt_rollback
       exit 30
@@ -1091,6 +1204,33 @@ phase_apply() {
   # this point (up, health, rollback) needs it, so wait rather than fail on an
   # outage that repairs itself.
   _wait_for_docker || { err "apply: docker socket did not return after the build"; _attempt_rollback; exit 30; }
+
+  # ── Post-build scan gate (2026-12-01) ──────────────────────────────────────
+  # Scan exactly what `compose up` is about to deploy: each image just built,
+  # by IMAGE ID, against the accepted-risk register. phase_scan ran before the
+  # builds and saw only the previous images. An unaccepted CRITICAL (above
+  # --max-critical, default 0) or any scan that errored stops the deploy here,
+  # in dev and prod: nothing new starts, and the rollback puts the anchored
+  # images back on their tags so no restart picks up an unscanned image.
+  local built_images pair
+  built_images=""
+  for pair in $(_buildable_service_images); do
+    built_images="${built_images} ${pair#*=}"
+  done
+  if [ -z "$built_images" ]; then
+    built_images="$SCAN_IMAGES"
+    warn "apply: could not map built services to images — post-build scan covers SCAN_IMAGES: $built_images"
+  fi
+  log "apply: post-build scan of what will be deployed:${built_images}"
+  # shellcheck disable=SC2086  # one word per image
+  # The baseline lets the gate tell a CRITICAL this build adds from one the
+  # running image already has (owner decision 2026-12-15).
+  # shellcheck disable=SC2086  # one word per image
+  if ! SUNDAY_SCAN_BASELINE="$SCAN_BEFORE_JSON" sunday_run_built_image_gate "$SCAN_JSON" "$MAX_CRITICAL" $built_images; then
+    err "apply: post-build scan gate FAILED — NOT deploying the new images (see $SCAN_JSON)"
+    _attempt_rollback
+    exit 35
+  fi
 
   # `hermes` is profile-gated [hermes, full] so `docker compose build` above
   # builds it correctly, but its CONTAINER is deliberately NOT managed by
@@ -1126,6 +1266,9 @@ phase_apply() {
     _attempt_rollback
     exit 30
   fi
+  # From here the new stack is serving: tell the launcher not to cut this run
+  # off before verify (2026-12-01 attempt 3).
+  _mark_phase deployed
   if printf '%s\n' "$build_list" | grep -qx 'hermes'; then
     if [ -x "$REPO/scripts/asb" ]; then
       log "apply: hermes was rebuilt — deploying via scripts/asb up hermes (handles secrets correctly)"
@@ -1204,12 +1347,30 @@ process.exit(bad ? 1 : 0);
 
 _selfcheck_fail() { _AGENT_SELFCHECK_FAILURES="${_AGENT_SELFCHECK_FAILURES}\n  - $1"; }
 
+# A healthy container is not an upgraded one (2026-12-06: PASS on "Hermes 0.23.6"
+# while 0.23.5 was still running). Compare what runs with what is pinned.
+_assert_agent_version() {  # <container> <cli> <pinned-version>
+  local c="$1" cli="$2" want="$3" got
+  if [ -z "$want" ]; then
+    _selfcheck_fail "${c}: no pinned ${cli} version to compare against"; return 0
+  fi
+  got="$(docker exec "$c" timeout "${SUNDAY_SELFCHECK_TIMEOUT:-300}" "$cli" --version 2>&1 \
+         | grep -oE '^(Hermes Agent v|OpenClaw )[0-9]+(\.[0-9]+)+(-[0-9A-Za-z.]+)?' \
+         | head -1 | sed -E 's/^(Hermes Agent v|OpenClaw )//' || true)"
+  if [ "$got" != "$want" ]; then
+    _selfcheck_fail "${c}: running version ${got:-unreadable} != pinned ${want}"
+  else
+    log "selfcheck: $c running version ${got} matches the pin"
+  fi
+}
+
 _agent_selfcheck() {
   _AGENT_SELFCHECK_FAILURES=""
   local c out rc fails tmo="${SUNDAY_SELFCHECK_TIMEOUT:-300}"
 
   if c="$(_hermes_container)" \
      && [ "$(docker inspect --format '{{.State.Status}}' "$c" 2>/dev/null)" = running ]; then
+    _assert_agent_version "$c" hermes "${HERMES_VERSION:-}"
     rc=0; out="$(docker exec "$c" timeout "$tmo" hermes doctor 2>&1)" || rc=$?
     # `hermes doctor` exits 1 on any ✗, and 0.22.5 always reports one false ✗:
     # its config check rejects model.provider "ollama" (what resolve_model.py
@@ -1234,6 +1395,7 @@ _agent_selfcheck() {
 
   if c="$(_openclaw_container)" \
      && [ "$(docker inspect --format '{{.State.Status}}' "$c" 2>/dev/null)" = running ]; then
+    _assert_agent_version "$c" openclaw "${OPENCLAW_VERSION:-}"
     rc=0; out="$(docker exec "$c" timeout "$tmo" openclaw config validate 2>&1)" || rc=$?
     if [ "$rc" -ne 0 ]; then
       _selfcheck_fail "${c}: openclaw config validate rc=${rc}: $(printf '%s\n' "$out" | tail -1 | cut -c1-200)"
@@ -1573,7 +1735,15 @@ write_handoff() {
 # ═════════════════════════════════════════════════════════════════════════════
 # Main
 # ═════════════════════════════════════════════════════════════════════════════
-log "=== sunday-upgrade-apply start: env=$ENVIRONMENT phase=$PHASE dry_run=$DRY_RUN ==="
+# The apply keeps its own log, appended, whatever the caller redirects to. On
+# 2026-12-01 a duplicate run started with `> ...attempt4.log` truncated the live
+# run's log before this script's lock refused it; the shell's `>` happens before
+# any line here runs, so only a log the script owns survives that.
+APPLY_SELF_LOG="${SUNDAY_APPLY_SELF_LOG:-$REPO/reports/sunday/${TODAY}/apply-${ENVIRONMENT}.log}"
+if [ "$APPLY_SELF_LOG" != off ] && mkdir -p "$(dirname "$APPLY_SELF_LOG")" 2>/dev/null; then
+  exec > >(tee -a "$APPLY_SELF_LOG") 2>&1
+fi
+log "=== sunday-upgrade-apply start: env=$ENVIRONMENT phase=$PHASE dry_run=$DRY_RUN pid=$$ ==="
 
 # On any unexpected failure, record a FAIL handoff so prod stays blocked rather
 # than reading a stale PASS from a previous week.
@@ -1592,6 +1762,12 @@ _start_lock_heartbeat
 # Exclusive: refuse to run alongside another apply. Exit 10 = preconditions are
 # wrong, nothing has been mutated yet.
 _take_apply_lock || exit 10
+# Phase marker in the run lock, read by the launcher at its cutoff
+# (sunday_cutoff_action): a deployed run gets a grace period to verify.
+_mark_phase() {
+  [ "$APPLY_LOCK_HELD" = 1 ] || return 0
+  sunday_apply_phase_mark "$APPLY_LOCK_DIR" "$1" || true
+}
 _record_head
 
 PINS_BEFORE="$(_capture_pins)"
@@ -1632,12 +1808,14 @@ if [ "$ENVIRONMENT" = "prod" ]; then
   fi
 fi
 
-_should_run preflight && phase_preflight
-_should_run discover  && phase_discover
-_should_run baseline  && phase_baseline
-_should_run scan      && phase_scan
-_should_run apply     && phase_apply
-_should_run verify    && phase_verify
+_should_run preflight && { _mark_phase preflight; phase_preflight; }
+_should_run discover  && { _mark_phase discover; phase_discover; }
+_should_run baseline  && { _mark_phase baseline; phase_baseline; }
+_should_run scan      && { _mark_phase scan; phase_scan; }
+_should_run apply     && { _mark_phase apply; phase_apply; }
+_should_run verify    && { _mark_phase verify; phase_verify; }
+
+_mark_phase finalize
 
 # The no-op gate only judges a FULL run. A partial --phase invocation was never
 # trying to upgrade anything, so "no pin changed" says nothing about it.
@@ -1697,6 +1875,14 @@ if [ "$ENVIRONMENT" = "prod" ] && [ "$PHASE" = "all" ] && [ -n "${PROD_OUTCOME:-
   else
     warn "promoted: could not write ${HANDOFF_DIR}/prod-promoted-${PROMOTING_HANDOFF}.json — the daily catch-up may re-run this promotion (harmless, but noisy)"
   fi
+fi
+# What runs now passed every gate (post-build scan, verify, and on prod the
+# prod gate): a later attempt today may re-anchor these images. Nothing else
+# writes this file, so an unverified deploy is never re-anchored (phase_baseline).
+if [ "$PHASE" = "all" ] && _mutating; then
+  # shellcheck disable=SC2086  # CONTAINERS is a space-separated list
+  sunday_record_gate_passed "$GATE_PASSED_FILE" $CONTAINERS \
+    || warn "could not record gate-passed images in $GATE_PASSED_FILE — a later attempt today keeps the current anchors"
 fi
 log "=== sunday-upgrade-apply COMPLETE: all requested phases passed ==="
 log "artifacts: $ARTIFACT_DIR"

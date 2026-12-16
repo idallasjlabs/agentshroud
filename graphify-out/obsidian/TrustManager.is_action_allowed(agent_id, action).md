@@ -12,6 +12,6 @@ tags:
 # TrustManager.is_action_allowed(agent_id, action)
 
 ## Connections
-- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Function Details_16]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/trust_managerpy

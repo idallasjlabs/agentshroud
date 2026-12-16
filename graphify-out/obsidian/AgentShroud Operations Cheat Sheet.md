@@ -12,7 +12,7 @@ tags:
 # AgentShroud Operations Cheat Sheet
 
 ## Connections
-- [[CHEATSHEET_6]] - `contains` [EXTRACTED]
+- [[CHEATSHEET_8]] - `contains` [EXTRACTED]
 - [[Colima VM]] - `references` [EXTRACTED]
 - [[Container Basics]] - `contains` [EXTRACTED]
 - [[Hermes Agent Management]] - `contains` [EXTRACTED]
@@ -25,10 +25,10 @@ tags:
 - [[OpenClaw (Bot) Management]] - `contains` [EXTRACTED]
 - [[SOC API]] - `references` [EXTRACTED]
 - [[SOC API — Common Queries]] - `contains` [EXTRACTED]
-- [[Secrets_3]] - `contains` [EXTRACTED]
+- [[Secrets]] - `contains` [EXTRACTED]
 - [[Security Scanners]] - `references` [EXTRACTED]
 - [[Telegram Bot Commands (Owner)]] - `contains` [EXTRACTED]
-- [[Tests_5]] - `contains` [EXTRACTED]
+- [[Tests_4]] - `contains` [EXTRACTED]
 - [[Upgrades & Rollbacks]] - `contains` [EXTRACTED]
 - [[Web Management UI]] - `contains` [EXTRACTED]
 - [[asb Wrapper Script]] - `references` [EXTRACTED]

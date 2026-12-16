@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-observability.md"
+source_file: ".github/agents/i-observability.agent.md"
 type: "document"
-community: "Community 2298"
-location: "L7"
+community: "Community 2271"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2298
+  - community/Community_2271
 ---
 
 # Skill: observability
 
 ## Connections
-- [[i-observability_3]] - `contains` [EXTRACTED]
+- [[i-observability.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2298
+#graphify/document #graphify/EXTRACTED #community/Community_2271

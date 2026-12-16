@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill gitops_4]] - document - .omp/agents/i-gitops.md
-- [[i-gitops_2]] - document - .omp/agents/i-gitops.md
+- [[Skill sre_5]] - document - .github/agents/i-sre.agent.md
+- [[i-sre.agent]] - document - .github/agents/i-sre.agent.md
 
 ## Live Query (requires Dataview plugin)
 

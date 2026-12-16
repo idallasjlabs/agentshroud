@@ -12,7 +12,7 @@ tags:
 # .sanitize_links()
 
 ## Connections
-- [[dot-sanitize()_2]] - `calls` [EXTRACTED]
+- [[dot-sanitize()_4]] - `calls` [EXTRACTED]
 - [[Remove or warn about markdown links pointing to non-allowlisted domains.]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizer_1]] - `method` [EXTRACTED]
 - [[replace_link()]] - `indirect_call` [INFERRED]

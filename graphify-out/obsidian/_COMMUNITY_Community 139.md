@@ -1,41 +1,57 @@
 ---
 type: community
-members: 28
+members: 44
 ---
 
 # Community 139
 
-**Members:** 28 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[1. Summary line_6]] - document - reports/upgrade-2026-10-12.md
-- [[2. Environment mapping_6]] - document - reports/upgrade-2026-10-12.md
-- [[3. Upgrade table_4]] - document - reports/upgrade-2026-10-12.md
-- [[4. Security findings_6]] - document - reports/upgrade-2026-10-12.md
-- [[5. Verification evidence_7]] - document - reports/upgrade-2026-10-12.md
-- [[6. Breaking changes  needs human]] - document - reports/upgrade-2026-10-12.md
-- [[7. Rollback instructions_5]] - document - reports/upgrade-2026-10-12.md
-- [[8. Time spent_5]] - document - reports/upgrade-2026-10-12.md
-- [[Base docker-compose stack]] - code - docker/docker-compose.yml
-- [[Compose network version-label mismatch forces network recreate]] - concept - reports/upgrade-2026-10-12.md
-- [[Coverage gateway-side mitigation (owner directive — vendor patch is not the finish line)]] - document - reports/upgrade-2026-10-12.md
-- [[GitHub Actions version inventory (first time in scope)]] - concept - reports/upgrade-2026-10-12.md
-- [[Hermes v0.22.2 held back (A2A 9900 unreachable)]] - concept - reports/upgrade-2026-10-18.md
-- [[Host trivy cannot reach registries (scans_failed=3 root cause)]] - concept - reports/upgrade-2026-10-18.md
-- [[Marvin dev compose override (agentshroud-bot)]] - code - docker/docker-compose.agentshroud-bot.marvin.yml
-- [[Non-agent components not inventoried]] - concept - reports/upgrade-2026-10-18.md
-- [[OpenClaw 2026.10.2 - 2026.10.4 upgrade (dev)]] - concept - reports/upgrade-2026-10-18.md
-- [[Prod promotion BLOCKED (0800 window)]] - concept - reports/upgrade-2026-10-18.md
-- [[S5 docker-compose.yml does not bind port 8080 to 0.0.0.0]] - concept - tests/startup_smoke/test_bot_boot_static.sh
-- [[Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)]] - document - reports/upgrade-2026-10-12.md
-- [[Tap-approval pipeline (PR 502)]] - concept - reports/upgrade-2026-10-12.md
-- [[Two-pass pip-audit (bump, re-audit, bump again)]] - rationale - reports/upgrade-2026-10-12.md
-- [[sunday-rollback.sh]] - code - scripts/sunday-rollback.sh
-- [[sunday-rollback.sh script]] - code - scripts/sunday-rollback.sh
-- [[sunday-upgrade-approve.sh]] - code - scripts/sunday-upgrade-approve.sh
-- [[sunday-upgrade-approve.sh script]] - code - scripts/sunday-upgrade-approve.sh
-- [[upgrade-2026-10-12]] - document - reports/upgrade-2026-10-12.md
-- [[upgrade-2026-10-18]] - document - reports/upgrade-2026-10-18.md
+- [[._call()]] - code - gateway/tests/test_generate_cve_page.py
+- [[._call()_1]] - code - gateway/tests/test_generate_cve_page.py
+- [[._run_generate()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_all_four_sentinel_pairs_present()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_all_mitigated_only_when_no_under_review()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_cve_row_contains_id_and_title()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_generate_returns_false_when_no_change()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_generate_returns_true_when_changed()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_hermes_all_mitigated()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_hermes_h2_correct()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_hermes_markers_and_tbody_id()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_legacy_fallback_openclaw_only()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_no_stale_hermes_markers()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_no_stale_openclaw_markers()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_open_status_phrase()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_openclaw_all_mitigated()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_openclaw_h2_correct()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_openclaw_markers_and_tbody_id()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_pagination_js_uses_unique_prefix()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_partial_status_phrase()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_under_review_badge_rendered()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_under_review_in_heading_not_all_mitigated()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_under_review_none_cvss_renders_dash()]] - code - gateway/tests/test_generate_cve_page.py
+- [[.test_zero_cves()]] - code - gateway/tests/test_generate_cve_page.py
+- [[Path_19]] - code
+- [[Return the generate-cve-page module (already loaded above).]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[TestBuildHeading]] - code - gateway/tests/test_generate_cve_page.py
+- [[TestBuildTable]] - code - gateway/tests/test_generate_cve_page.py
+- [[TestGenerate]] - code - gateway/tests/test_generate_cve_page.py
+- [[Tests for scriptsgenerate-cve-page.py — M7 Hermes CVE section. Covers -…]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[When list_cve_agents is not available, OpenClaw section is still generated.]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[When some advisories are under_review the heading is honest, NOT 'all…]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[Write a fake index.html, invoke generate(), return updated HTML.]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[_build_heading returns correct H2 text and sentinel markers.]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[_build_table returns correct sentinel markers and unique element ids.]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[_get_mod()]] - code - gateway/tests/test_generate_cve_page.py
+- [[_make_cve()]] - code - gateway/tests/test_generate_cve_page.py
+- [[fake_get_summary()]] - code - gateway/tests/test_generate_cve_page.py
+- [[fake_list_cve_agents()]] - code - gateway/tests/test_generate_cve_page.py
+- [[fake_resolve()]] - code - gateway/tests/test_generate_cve_page.py
+- [[fake_resolve()_1]] - code - gateway/tests/test_generate_cve_page.py
+- [[fake_resolve_registries()]] - code - gateway/tests/test_generate_cve_page.py
+- [[generate() rewrites index.html with correct sections for both agents.]] - rationale - gateway/tests/test_generate_cve_page.py
+- [[test_generate_cve_page.py]] - code - gateway/tests/test_generate_cve_page.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,18 +59,3 @@ members: 28
 TABLE source_file, type FROM #community/Community_139
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1196]]
-- 2 edges to [[_COMMUNITY_Community 1924]]
-- 2 edges to [[_COMMUNITY_Community 227]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 1265]]
-
-## Top bridge nodes
-- [[upgrade-2026-10-18]] - degree 12, connects to 4 communities
-- [[upgrade-2026-10-12]] - degree 11, connects to 2 communities
-- [[Base docker-compose stack]] - degree 7, connects to 2 communities
-- [[Tap-approval pipeline (PR 502)]] - degree 5, connects to 1 community
-- [[OpenClaw 2026.10.2 - 2026.10.4 upgrade (dev)]] - degree 2, connects to 1 community

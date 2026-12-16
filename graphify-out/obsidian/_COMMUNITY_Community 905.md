@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 905
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[author_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[description_3]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[keywords_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[license_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[main_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[name_3]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[package.json_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[scripts_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[test_2]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[version_4]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[HERMES_INIT]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[OC_INIT]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[REPO]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[assert()]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[fs]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[os]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[path]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[read()]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[readHermesMcpServers()]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[runHermesInit()]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[runOpenClawInit()]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[stageDefaults()]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[test_wire_llm_settings.js]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[writeStub()]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[{ spawnSync }]] - code - tests/startup_smoke/test_wire_llm_settings.js
 
 ## Live Query (requires Dataview plugin)
 

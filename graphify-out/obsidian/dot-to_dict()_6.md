@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/canary.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
-location: "L75"
+community: "lifespan"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/lifespan
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_41]] - `references` [EXTRACTED]
-- [[WebProxyResult]] - `method` [EXTRACTED]
+- [[Any_26]] - `references` [EXTRACTED]
+- [[CanaryResult_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/lifespan

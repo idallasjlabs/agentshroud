@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ti/SKILL.md"
+source_file: ".cursor/agents/i-ti.md"
 type: "document"
 community: "Skill: Technical Illustrator (TI)"
-location: "L236"
+location: "L239"
 tags:
   - graphify/document
   - graphify/EXTRACTED

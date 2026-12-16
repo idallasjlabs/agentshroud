@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-effective_rootless()]] - `method` [EXTRACTED]
-- [[dot-from_dict()_9]] - `method` [EXTRACTED]
+- [[dot-from_dict()_5]] - `method` [EXTRACTED]
 - [[dot-from_env()_1]] - `method` [EXTRACTED]
 - [[dot-test_effective_rootless_docker()]] - `calls` [EXTRACTED]
 - [[dot-test_effective_rootless_override()]] - `calls` [EXTRACTED]
@@ -25,12 +25,12 @@ tags:
 - [[execute_killswitch()]] - `uses` [INFERRED]
 - [[get_status()]] - `uses` [INFERRED]
 - [[rebuild()]] - `uses` [INFERRED]
-- [[restart_service()_2]] - `uses` [INFERRED]
+- [[restart_service()]] - `uses` [INFERRED]
 - [[rollback_agentshroud()]] - `uses` [INFERRED]
 - [[runtimeconfig.py]] - `contains` [EXTRACTED]
-- [[start_service()_2]] - `uses` [INFERRED]
+- [[start_service()]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 - [[upgrade_agentshroud()]] - `uses` [INFERRED]
-- [[upgrade_bot()_1]] - `uses` [INFERRED]
+- [[upgrade_bot()]] - `uses` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/apipy

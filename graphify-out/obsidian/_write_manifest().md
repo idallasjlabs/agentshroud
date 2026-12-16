@@ -12,7 +12,7 @@ tags:
 # _write_manifest()
 
 ## Connections
-- [[_sha256()_3]] - `calls` [EXTRACTED]
+- [[_sha256()_1]] - `calls` [EXTRACTED]
 - [[sync-llm-settings.sh]] - `defines` [EXTRACTED]
 - [[sync-llm-settings.sh script]] - `calls` [EXTRACTED]
 

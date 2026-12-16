@@ -16,7 +16,7 @@ tags:
 - [[Tests for SCRUM-89 config hot-reload (config.py). Covers the validated, fail-…]] - `rationale_for` [EXTRACTED]
 - [[_default_mtime()]] - `imports` [EXTRACTED]
 - [[_load()_1]] - `contains` [EXTRACTED]
-- [[_write()]] - `contains` [EXTRACTED]
+- [[_write()_3]] - `contains` [EXTRACTED]
 - [[apply_reloadable_config()]] - `imports` [EXTRACTED]
 - [[config_watcher()]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]

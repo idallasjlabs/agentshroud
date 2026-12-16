@@ -1,26 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "HTTPConnectProxy"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/ApprovalRequest
 ---
 
 # asyncio
 
 ## Connections
-- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
-- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports` [EXTRACTED]
-- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
-- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
-- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
-- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
-- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
+- [[dot-test_email_content_scanning()]] - `references` [EXTRACTED]
+- [[dot-test_empty_content_handling()]] - `references` [EXTRACTED]
+- [[dot-test_icloud_contact_scanning()]] - `references` [EXTRACTED]
+- [[dot-test_process_tool_result_no_sanitizer()]] - `references` [EXTRACTED]
+- [[dot-test_process_tool_result_sanitizer_error()]] - `references` [EXTRACTED]
+- [[dot-test_process_tool_result_success()]] - `references` [EXTRACTED]
+- [[dot-test_sanitize_dict_with_pii()]] - `references` [EXTRACTED]
+- [[dot-test_sanitize_disabled()]] - `references` [EXTRACTED]
+- [[dot-test_sanitize_string_with_pii()]] - `references` [EXTRACTED]
+- [[dot-test_tool_specific_configuration()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

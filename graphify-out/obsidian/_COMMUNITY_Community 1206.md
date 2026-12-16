@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1206
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Secret Backend Cascade (macOS Keychain → 1Password CLI → homedir file)]] - concept - docker/tests/test-op-auth.sh
-- [[fail()_1]] - code - docker/tests/test-op-auth.sh
-- [[pass()_1]] - code - docker/tests/test-op-auth.sh
-- [[test-op-auth.sh]] - code - docker/tests/test-op-auth.sh
-- [[test-op-auth.sh script]] - code - docker/tests/test-op-auth.sh
+- [[author_2]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[description_2]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[hermesskillsi-browserpackage.json]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[keywords_2]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[license_1]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[main_1]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[name_2]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[scripts_1]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[test_1]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[version_2]] - code - docker/config/hermes/skills/i-browser/package.json
 
 ## Live Query (requires Dataview plugin)
 

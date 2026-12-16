@@ -26,7 +26,7 @@ tags:
 - [[TestStandardPIIAlwaysCaught]] - `contains` [EXTRACTED]
 - [[TestToolResultPIIReport]] - `contains` [EXTRACTED]
 - [[Tests for Module 28 — Differential PII Detector for Tool Results. IEC 62443 FR3…]] - `rationale_for` [EXTRACTED]
-- [[default_config()]] - `contains` [EXTRACTED]
+- [[default_config()_4]] - `contains` [EXTRACTED]
 - [[detector()]] - `contains` [EXTRACTED]
 - [[differential_pii_detector.py]] - `imports_from` [EXTRACTED]
 

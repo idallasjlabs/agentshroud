@@ -12,7 +12,7 @@ tags:
 # _BlockNone
 
 ## Connections
-- [[dot-is_blocked()_2]] - `method` [EXTRACTED]
+- [[dot-is_blocked()_1]] - `method` [EXTRACTED]
 - [[dot-test_forwarded_query_relays_upstream_response()]] - `calls` [EXTRACTED]
 - [[Blocklist stub that blocks nothing.]] - `rationale_for` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]

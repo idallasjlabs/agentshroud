@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_make_sanitizer"
-location: "L3564"
+community: "asyncio"
+location: "L6564"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/asyncio
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_scheme_relative_url_queues_https_approval()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_ip_url_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/asyncio

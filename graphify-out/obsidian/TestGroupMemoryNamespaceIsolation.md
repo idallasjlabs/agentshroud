@@ -12,7 +12,7 @@ tags:
 # TestGroupMemoryNamespaceIsolation
 
 ## Connections
-- [[dot-test_group_a_write_invisible_from_group_b()_1]] - `method` [EXTRACTED]
+- [[dot-test_group_a_write_invisible_from_group_b()]] - `method` [EXTRACTED]
 - [[dot-test_group_b_write_invisible_from_group_a()]] - `method` [EXTRACTED]
 - [[dot-test_group_id_uses_group_prefix_namespace()]] - `method` [EXTRACTED]
 - [[dot-test_group_memory_physically_isolated()]] - `method` [EXTRACTED]

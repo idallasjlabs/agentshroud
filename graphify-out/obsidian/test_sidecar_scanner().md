@@ -12,10 +12,10 @@ tags:
 # test_sidecar_scanner()
 
 ## Connections
-- [[ScanRequest_1]] - `uses` [INFERRED]
+- [[ScanRequest]] - `uses` [INFERRED]
 - [[SidecarScanner]] - `uses` [INFERRED]
 - [[Verify sidecar scanner works.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[asyncio_29]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

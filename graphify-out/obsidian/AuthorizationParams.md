@@ -1,18 +1,16 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: ""
 type: "code"
-community: "Community 41"
-location: "L165"
+community: "Community 355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_355
 ---
 
 # AuthorizationParams
 
 ## Connections
-- [[.authorize()]] - `references` [EXTRACTED]
-- [[TokenRejected]] - `uses` [INFERRED]
+- [[.authorize()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_355

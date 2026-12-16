@@ -16,7 +16,7 @@ tags:
 - [[dot-validate_event()]] - `calls` [EXTRACTED]
 - [[dot-validate_session()]] - `calls` [EXTRACTED]
 - [[EventInjectionError]] - `inherits` [EXTRACTED]
-- [[Exception_19]] - `inherits` [EXTRACTED]
+- [[Exception_18]] - `inherits` [EXTRACTED]
 - [[RateLimitExceeded]] - `inherits` [EXTRACTED]
 - [[SessionBindingError]] - `inherits` [EXTRACTED]
 - [[SessionExpired]] - `inherits` [EXTRACTED]
@@ -24,6 +24,6 @@ tags:
 - [[TestSessionCleanup]] - `uses` [INFERRED]
 - [[TestSessionRotation]] - `uses` [INFERRED]
 - [[TestSessionValidation]] - `uses` [INFERRED]
-- [[session_security.py_2]] - `contains` [EXTRACTED]
+- [[session_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

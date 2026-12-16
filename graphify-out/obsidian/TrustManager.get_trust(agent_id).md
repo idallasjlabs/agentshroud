@@ -12,6 +12,6 @@ tags:
 # TrustManager.get_trust(agent_id)
 
 ## Connections
-- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Function Details_16]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/trust_managerpy

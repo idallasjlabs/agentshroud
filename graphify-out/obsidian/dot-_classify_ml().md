@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "code"
-community: "TestHeuristicClassifier"
+community: "HeuristicClassifier"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHeuristicClassifier
+  - community/HeuristicClassifier
 ---
 
 # ._classify_ml()
@@ -18,4 +18,4 @@ tags:
 - [[HeuristicClassifier]] - `method` [EXTRACTED]
 - [[EXPERIMENTAL ML model classification placeholder.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

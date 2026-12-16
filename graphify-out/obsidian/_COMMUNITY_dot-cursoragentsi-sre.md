@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-cursoragentsi-sre]] - document - .cursor/agents/i-sre.md
-- [[Skill sre_3]] - document - .cursor/agents/i-sre.md
+- [[Skill sre_2]] - document - .cursor/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 

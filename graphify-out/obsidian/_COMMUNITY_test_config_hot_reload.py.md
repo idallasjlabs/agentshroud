@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 34
 ---
 
 # test_config_hot_reload.py
 
-**Members:** 37 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - rationale - gateway/tests/test_config_hot_reload.py
@@ -14,20 +14,17 @@ members: 37
 - [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.…]] - rationale - gateway/ingest_api/config.py
 - [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[File mtime changes but no reloadable field differs — reload still succeeds.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[Path_15]] - code
-- [[Path_16]] - code
+- [[Path_36]] - code
 - [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.…]] - rationale - gateway/ingest_api/config.py
-- [[Return the file mtime, or -1.0 if the file is missing (treated as no-op).]] - rationale - gateway/ingest_api/config.py
 - [[Tests for SCRUM-89 config hot-reload (config.py). Covers the validated, fail-…]] - rationale - gateway/tests/test_config_hot_reload.py
 - [[_default_mtime returns the file mtime, and -1.0 when the file is absent.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[_default_mtime()]] - code - gateway/ingest_api/config.py
 - [[_drive()]] - code - gateway/tests/test_config_hot_reload.py
 - [[_drive()_1]] - code - gateway/tests/test_config_hot_reload.py
 - [[_drive()_2]] - code - gateway/tests/test_config_hot_reload.py
 - [[_fake_mtime()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_load()_1]] - code - gateway/tests/test_config_hot_reload.py
+- [[_load()]] - code - gateway/tests/test_config_hot_reload.py
 - [[_on_reload()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_write()]] - code - gateway/tests/test_config_hot_reload.py
+- [[_write()_1]] - code - gateway/tests/test_config_hot_reload.py
 - [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
 - [[config_watcher()]] - code - gateway/ingest_api/config.py
 - [[reload_config()]] - code - gateway/ingest_api/config.py
@@ -54,13 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 20 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[config_watcher()]] - degree 14, connects to 3 communities
+- [[config_watcher()]] - degree 14, connects to 2 communities
 - [[test_config_hot_reload.py]] - degree 23, connects to 1 community
 - [[reload_config()]] - degree 13, connects to 1 community
-- [[_load()_1]] - degree 13, connects to 1 community
+- [[_load()]] - degree 13, connects to 1 community
 - [[apply_reloadable_config()]] - degree 6, connects to 1 community

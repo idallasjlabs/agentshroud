@@ -1,18 +1,17 @@
 ---
-source_file: "scripts/cve-registry-manual-review.md"
+source_file: "reports/upgrade-2026-09-06-20260906-0808.md"
 type: "document"
-community: "Community 1346"
-location: "L14"
+community: "Community 506"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1346
+  - community/Community_506
 ---
 
 # Summary
 
 ## Connections
-- [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
-- [[cve-registry-manual-review]] - `contains` [EXTRACTED]
+- [[AgentShroud Weekly Upgrade — 2026-09-06_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1346
+#graphify/document #graphify/EXTRACTED #community/Community_506

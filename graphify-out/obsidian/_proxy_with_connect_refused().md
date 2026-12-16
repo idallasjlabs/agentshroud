@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[LLMProxy]] - `calls` [EXTRACTED]
-- [[mock_forward()_19]] - `indirect_call` [INFERRED]
+- [[mock_forward()_2]] - `indirect_call` [INFERRED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 - [[test_lmstudio_connect_failure_returns_structured_503()]] - `calls` [EXTRACTED]
 - [[test_mlxlm_connect_failure_returns_structured_503()]] - `calls` [EXTRACTED]

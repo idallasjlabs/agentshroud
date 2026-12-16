@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "TestAuth"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[validator()_1]] - `references` [EXTRACTED]
+- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
+- [[dot-default_config()]] - `references` [EXTRACTED]
+- [[dot-mock_config()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
+- [[dot-tool_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

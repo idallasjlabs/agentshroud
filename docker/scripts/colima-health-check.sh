@@ -41,6 +41,30 @@ resolve_docker_host() {
 }
 resolve_docker_host || true
 
+# BEGIN bounded-docker
+# Every docker and `colima ssh` call below has a time limit. An overloaded
+# Docker accepts a connection and never answers; on 2026-12-11 this check hung
+# on `docker info` for hours. Override one call: DOCKER_CALL_TIMEOUT=600 docker ...
+_bounded() {
+  local secs="$1"
+  shift
+  if command -v timeout >/dev/null 2>&1; then
+    timeout -k 5 "$secs" "$@"
+  else
+    perl -e 'alarm shift; exec @ARGV or exit 127' "$secs" "$@"
+  fi
+}
+# 124 = timeout, 137 = timeout had to use KILL, 142 = the perl fallback's alarm.
+_timed_out() { case "$1" in 124 | 137 | 142) return 0 ;; *) return 1 ;; esac; }
+docker() { _bounded "${DOCKER_CALL_TIMEOUT:-60}" docker "$@"; }
+colima() {
+  case "${1:-}" in
+    ssh | status) _bounded 60 colima "$@" ;;
+    *) command colima "$@" ;;
+  esac
+}
+# END bounded-docker
+
 # ── Configuration ────────────────────────────────────────────────────────────
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 REPO_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
@@ -133,20 +157,33 @@ WAZUH_AGENT_CONTAINER="${AGENTSHROUD_WAZUH_AGENT_CONTAINER:-agentshroud-dev-wazu
 
 # ── Prevent overlapping runs ─────────────────────────────────────────────────
 # container-net-diag can take >5 min; skip if a previous run is still active.
-LOCK_DIR="/tmp/agentshroud-health-check.lock"
+# The lock records its owner's pid. It used to be cleared after 15 minutes even
+# when the owner was still running, so hung copies piled up every 5 minutes.
+# BEGIN run-lock
+LOCK_DIR="${AGENTSHROUD_HEALTH_LOCK_DIR:-/tmp/agentshroud-health-check.lock}"
+_lock_owner() { head -1 "$LOCK_DIR/pid" 2>/dev/null | tr -cd '0-9'; }
 if ! mkdir "$LOCK_DIR" 2>/dev/null; then
-  # stat -f %m is macOS; stat -c %Y is Linux — try both
-  LOCK_AGE=$(( $(date +%s) - $(stat -f %m "$LOCK_DIR" 2>/dev/null || stat -c %Y "$LOCK_DIR" 2>/dev/null || echo 0) ))
-  if [ "$LOCK_AGE" -gt 900 ]; then
-    # Stale lock (>15 min) — previous run must have crashed; clear and proceed
-    rm -rf "$LOCK_DIR"
-    mkdir "$LOCK_DIR" 2>/dev/null || exit 0
-  else
-    echo "[$(date -u '+%Y-%m-%d %H:%M:%S UTC')] SKIPPED: previous health check still running (${LOCK_AGE}s)" >> "$LOG_FILE"
+  # stat -c %Y is Linux; stat -f %m is macOS — try both
+  LOCK_AGE=$(( $(date +%s) - $(stat -c %Y "$LOCK_DIR" 2>/dev/null || stat -f %m "$LOCK_DIR" 2>/dev/null || echo 0) ))
+  LOCK_PID="$(_lock_owner)"
+  LOCK_HELD=true
+  if [ -n "$LOCK_PID" ]; then
+    # Compare the command too: a pid can be reused by something unrelated.
+    case "$(ps -o command= -p "$LOCK_PID" 2>/dev/null)" in *colima-health-check*) ;; *) LOCK_HELD=false ;; esac
+  elif [ "$LOCK_AGE" -gt 900 ]; then
+    LOCK_HELD=false  # no pid recorded (an older version, or it died at once): go by age
+  fi
+  if $LOCK_HELD; then
+    echo "[$(date -u '+%Y-%m-%d %H:%M:%S UTC')] SKIPPED: previous health check still running (pid ${LOCK_PID:-unknown}, ${LOCK_AGE}s)" >> "$LOG_FILE"
     exit 0
   fi
+  rm -rf "$LOCK_DIR"
+  mkdir "$LOCK_DIR" 2>/dev/null || exit 0
 fi
-trap 'rm -rf "$LOCK_DIR"' EXIT
+echo "$$" > "$LOCK_DIR/pid"
+# Only remove our own lock, never one a newer run has taken since.
+trap '[ "$(_lock_owner)" = "$$" ] && rm -rf "$LOCK_DIR"' EXIT
+# END run-lock
 
 # Telegram notification (reads bot token from secrets)
 TELEGRAM_TOKEN_FILE="$REPO_DIR/docker/secrets/telegram_bot_token_production.txt"
@@ -198,8 +235,14 @@ FAILURES=()
 NOW=$(date +%s)
 
 # 1. Check Colima is running
-if ! docker info >/dev/null 2>&1; then
-  log "CRITICAL: Docker is not responding (Colima may be down)"
+DOCKER_RC=0
+docker info >/dev/null 2>&1 || DOCKER_RC=$?
+if [ "$DOCKER_RC" -ne 0 ]; then
+  if _timed_out "$DOCKER_RC"; then
+    log "CRITICAL: Docker did not answer within ${DOCKER_CALL_TIMEOUT:-60}s — overloaded rather than down; check for a leaking lazydocker. Not restarting Colima."
+  else
+    log "CRITICAL: Docker is not responding (Colima may be down)"
+  fi
 
   # 1a. Auto-start a stopped Colima VM.
   #
@@ -282,8 +325,10 @@ if ! docker info >/dev/null 2>&1; then
   # threshold above. Exceeding that would let one repair be declared stale and
   # re-entered concurrently by the next cron tick, which is how you get two
   # colima starts racing on the same VM.
+  # A timeout is excluded: the socket works, Docker is just too busy, and a
+  # restart would interrupt every container without removing the cause.
   if ! $COLIMA_STARTED && [ "$(whoami)" = "agentshroud-bot" ] \
-     && colima status >/dev/null 2>&1; then
+     && ! _timed_out "$DOCKER_RC" && colima status >/dev/null 2>&1; then
     log "DETECTED: Colima VM is running but Docker is unreachable — socket forward is dead."
     if _upgrade_in_progress; then
       log "AUTO-HEAL: DEFERRED — an upgrade build is in flight (pid $(head -1 "$_UPGRADE_LOCK" 2>/dev/null | tr -cd '0-9')); bouncing Colima would kill it. A busy daemon is the expected cause here; repair resumes once the lock goes stale."
@@ -434,7 +479,7 @@ if [ "$RULE_COUNT" -lt 5 ]; then
   log "DETECTED: iptables rules missing on Colima VM ($RULE_COUNT/5 DROP rules)"
   if [ -x "$FIREWALL_SCRIPT" ]; then
     log "AUTO-HEAL: Reapplying firewall rules..."
-    "$FIREWALL_SCRIPT" >> "$LOG_FILE" 2>&1
+    _bounded 300 "$FIREWALL_SCRIPT" >> "$LOG_FILE" 2>&1
     # Verify the reapply actually restored the rules before claiming a heal.
     # Setting HEALED=true unconditionally counted a "heal" on every 5-min
     # run even when the reapply silently did nothing in cron context —
@@ -505,7 +550,7 @@ for CONTAINER in "$WAZUH_MANAGER_CONTAINER" "$WAZUH_AGENT_CONTAINER"; do
     log "✅ $CONTAINER: recovered once the manager came back (no restart)"
   elif [ "$STATUS" = "unhealthy" ] && ! $COLIMA_STARTED && ! _upgrade_in_progress; then
     log "AUTO-HEAL: $CONTAINER is unhealthy — restarting"
-    if docker restart "$CONTAINER" >/dev/null 2>&1 && _wait_healthy "$CONTAINER"; then
+    if DOCKER_CALL_TIMEOUT=180 docker restart "$CONTAINER" >/dev/null 2>&1 && _wait_healthy "$CONTAINER"; then
       HEALED=true
       [ "$CONTAINER" = "$WAZUH_MANAGER_CONTAINER" ] && WAZUH_MANAGER_HEALED=true
       log "AUTO-HEAL: ✅ $CONTAINER restarted and healthy"
@@ -562,7 +607,7 @@ if docker ps --filter name="$BOT_CONTAINER" --format '{{.Status}}' 2>/dev/null |
   log "Running network diagnostic in bot container..."
   # Capture output and exit code separately — the script exits non-zero when any test
   # fails, which would cause the '|| echo' fallback to fire and corrupt the JSON output.
-  DIAG_OUTPUT=$(docker exec "$BOT_CONTAINER" bash /app/scripts/container-net-diag.sh --json 2>/dev/null)
+  DIAG_OUTPUT=$(DOCKER_CALL_TIMEOUT=600 docker exec "$BOT_CONTAINER" bash /app/scripts/container-net-diag.sh --json 2>/dev/null)
   DIAG_RC=$?
   if [ $DIAG_RC -ne 0 ] && [ -z "$DIAG_OUTPUT" ]; then
     # docker exec itself failed (container stopped, script not found, etc.)

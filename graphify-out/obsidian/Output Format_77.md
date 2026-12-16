@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-qa.md"
+source_file: ".agents/skills/i-mcpm-doctor/SKILL.md"
 type: "document"
-community: "Community 993"
-location: "L31"
+community: "Community 639"
+location: "L155"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_993
+  - community/Community_639
 ---
 
 # Output Format
 
 ## Connections
-- [[Skill Quality Assurance (QA)_5]] - `contains` [EXTRACTED]
+- [[Skill MCP Doctor (MCPM-DOCTOR)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_993
+#graphify/document #graphify/EXTRACTED #community/Community_639

@@ -1,44 +1,45 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 269
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Alert Prioritization Display_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Anti-Patterns to Flag_63]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[CLI  TUI UX_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[CLI UX Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Confirmation Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Content Organization Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Contextual Actions_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Core Discipline Discover → Define → Design → Validate_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Dashboard UX_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Data Density Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Dependencies_47]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Drill-Down Pattern_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Error Message Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Feedback Loops (response time standards)_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Field Design Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Form UX_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Generic Task Flow Template_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Information Architecture_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Interaction Design Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Navigation Hierarchy Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Progressive Disclosure_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Progressive Form Pattern (for multi-step workflows)_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Role_290]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Rules_66]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[SKILL_197]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Site Alarm Acknowledgment Flow_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Skill UX Expert (UX)_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Usability Audit Checklist_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[User Flow Diagrams_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Wayfinding_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[.__enter__()_1]] - code - gateway/tests/test_citation_verifier.py
+- [[.__enter__()_2]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__exit__()_1]] - code - gateway/tests/test_citation_verifier.py
+- [[.__exit__()_2]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__init__()_130]] - code - gateway/security/citation_verifier.py
+- [[.__init__()_131]] - code - gateway/tests/test_citation_verifier.py
+- [[.__init__()_132]] - code - gateway/tests/test_intel_endpoint.py
+- [[._patch_stream()]] - code - gateway/tests/test_citation_verifier.py
+- [[.iter_bytes()]] - code - gateway/tests/test_citation_verifier.py
+- [[.iter_bytes()_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_2xx_with_body_hashes_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_2xx_with_body_is_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_byte_budget_caps_reads()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_empty_body_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_empty_body_yields_no_hash()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_network_error_maps_to_599()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_network_error_maps_to_599()_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_non_2xx_status_passed_through()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_oversize_body_is_capped()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_redirect_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_secure_stream_kwargs_are_pinned()]] - code - gateway/tests/test_citation_verifier.py
+- [[Fake httpx.stream context manager yielding a body in chunks.]] - rationale - gateway/tests/test_intel_endpoint.py
+- [[Fetcher]] - code
+- [[Patch httpx.stream; return a list that records the call kwargs.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[Production fetcher stream the URL and hash the body as proof-of-source.…]] - rationale - gateway/security/citation_verifier.py
+- [[Stand-in for the object httpx.stream() yields as a context manager.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[TestHttpxFetcher]] - code - gateway/tests/test_intel_endpoint.py
+- [[TestMakeHttpxFetcher]] - code - gateway/tests/test_citation_verifier.py
+- [[_FakeStreamResponse_1]] - code - gateway/tests/test_citation_verifier.py
+- [[_StreamResp]] - code - gateway/tests/test_intel_endpoint.py
+- [[_fake_stream()]] - code - gateway/tests/test_citation_verifier.py
+- [[make_httpx_fetcher()]] - code - gateway/security/citation_verifier.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,7 +49,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 246]]
+- 3 edges to [[_COMMUNITY_Community 393]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 229]]
+- 1 edge to [[_COMMUNITY_Community 1489]]
 
 ## Top bridge nodes
-- [[Skill UX Expert (UX)_7]] - degree 15, connects to 1 community
+- [[make_httpx_fetcher()]] - degree 19, connects to 5 communities
+- [[_FakeStreamResponse_1]] - degree 11, connects to 1 community
+- [[_StreamResp]] - degree 10, connects to 1 community
+- [[TestMakeHttpxFetcher]] - degree 8, connects to 1 community
+- [[TestHttpxFetcher]] - degree 6, connects to 1 community

@@ -12,6 +12,6 @@ tags:
 # WebProxyConfig.get_domain_settings(domain)
 
 ## Connections
-- [[Function Details_37]] - `contains` [EXTRACTED]
+- [[Function Details_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/web_configpy

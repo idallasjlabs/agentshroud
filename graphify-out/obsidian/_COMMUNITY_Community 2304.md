@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill value-stream-mapping_5]] - document - .opencode/agents/i-value-stream-mapping.md
-- [[i-value-stream-mapping_3]] - document - .opencode/agents/i-value-stream-mapping.md
+- [[.opencodeagentsi-cd]] - document - .opencode/agents/i-cd.md
+- [[Skill cd_6]] - document - .opencode/agents/i-cd.md
 
 ## Live Query (requires Dataview plugin)
 

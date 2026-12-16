@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 7
 ---
 
 # 75 Security Modules
 
-**Members:** 15 nodes
+**Members:** 7 nodes
 
 ## Members
 - [[75 Security Modules]] - document - README.md
@@ -15,14 +15,6 @@ members: 15
 - [[Infrastructure & Monitoring]] - document - README.md
 - [[Proxy & Network Layer]] - document - README.md
 - [[Supporting Infrastructure]] - document - README.md
-- [[TABLE I Security Module Inventory (52 Modules)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-A. PII Sanitizer]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-B. Prompt Injection Defense]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-C. Credential Isolation]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-D. Encrypted Container Communication]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-E. DNS-Layer Enforcement]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V-F. Tamper-Evident Audit]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[V. Security Modules]] - document - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,10 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]]
-- 2 edges to [[_COMMUNITY_AgentShroud™ README]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ Security Policy]]
+- 1 edge to [[_COMMUNITY_README]]
 
 ## Top bridge nodes
-- [[75 Security Modules]] - degree 17, connects to 3 communities
-- [[V. Security Modules]] - degree 8, connects to 1 community
+- [[75 Security Modules]] - degree 7, connects to 1 community

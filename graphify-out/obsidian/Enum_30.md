@@ -1,17 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_proxy.py"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # Enum
 
 ## Connections
-- [[PipelineAction]] - `inherits` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[AuditResult]] - `inherits` [EXTRACTED]
+- [[EgressStatus]] - `inherits` [EXTRACTED]
+- [[HealthStatus]] - `inherits` [EXTRACTED]
+- [[Platform]] - `inherits` [EXTRACTED]
+- [[RiskLevel_5]] - `inherits` [EXTRACTED]
+- [[SCLInterface]] - `inherits` [EXTRACTED]
+- [[ServiceStatus]] - `inherits` [EXTRACTED]
+- [[Severity_1]] - `inherits` [EXTRACTED]
+- [[UserRole]] - `inherits` [EXTRACTED]
+- [[WSEventType]] - `inherits` [EXTRACTED]
+- [[socmodels.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

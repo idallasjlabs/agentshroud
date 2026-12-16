@@ -16,9 +16,9 @@ tags:
 - [[_collect_sse()]] - `calls` [EXTRACTED]
 - [[_random_msg_id()]] - `calls` [EXTRACTED]
 - [[_sse()]] - `calls` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
 - [[anthropic_openai_sse_translator.py]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports` [EXTRACTED]
 - [[test_anthropic_openai_translator.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

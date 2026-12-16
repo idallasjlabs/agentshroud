@@ -12,6 +12,6 @@ tags:
 # Security Configuration Hardening (✅ DELIVERED)
 
 ## Connections
-- [[1. Accomplishments This Phase]] - `contains` [EXTRACTED]
+- [[1. Accomplishments This Phase_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_Review_P0_-_Core_Pipeline_Wiring

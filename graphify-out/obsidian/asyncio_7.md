@@ -1,37 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "PIISanitizer"
+community: "middleware.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/middlewarepy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_agents_process_independently()]] - `references` [EXTRACTED]
-- [[dot-test_base64_content_decoded()]] - `references` [EXTRACTED]
-- [[dot-test_benign_message_passes()]] - `references` [EXTRACTED]
-- [[dot-test_blocked_message_has_audit_entry()]] - `references` [EXTRACTED]
-- [[dot-test_canary_token_triggers_block()]] - `references` [EXTRACTED]
-- [[dot-test_classic_injection_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_clean_response_not_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_clean_response_passes_unchanged()]] - `references` [EXTRACTED]
-- [[dot-test_credit_card_stripped_from_response()]] - `references` [EXTRACTED]
-- [[dot-test_cross_context_injection_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_email_redacted()]] - `references` [EXTRACTED]
-- [[dot-test_encoding_detector_is_wired()]] - `references` [EXTRACTED]
-- [[dot-test_forwarded_message_has_audit_entry()]] - `references` [EXTRACTED]
-- [[dot-test_jailbreak_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_low_trust_cannot_delete_file()]] - `references` [EXTRACTED]
-- [[dot-test_phone_redacted()]] - `references` [EXTRACTED]
-- [[dot-test_pii_from_agent_a_not_in_agent_b_audit()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_redacted()]] - `references` [EXTRACTED]
-- [[dot-test_trusted_agent_can_send_message()]] - `references` [EXTRACTED]
-- [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - `references` [EXTRACTED]
-- [[test_pipeline_fails_closed_on_output_canary_error()]] - `references` [EXTRACTED]
-- [[test_pipeline_owner_exempt_from_fail_closed()]] - `references` [EXTRACTED]
+- [[dot-test_complete_user_isolation()]] - `references` [EXTRACTED]
+- [[dot-test_middleware_cross_session_blocking()]] - `references` [EXTRACTED]
+- [[dot-test_middleware_file_path_isolation()]] - `references` [EXTRACTED]
+- [[dot-test_middleware_normalizes_invisible_unicode()]] - `references` [EXTRACTED]
+- [[dot-test_middleware_own_workspace_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_middleware_owner_bypass()]] - `references` [EXTRACTED]
+- [[dot-test_middleware_session_context_injection()]] - `references` [EXTRACTED]
+- [[dot-test_middleware_user_identification()]] - `references` [EXTRACTED]
+- [[dot-test_multi_turn_block_reason_hides_score()]] - `references` [EXTRACTED]
+- [[dot-test_owner_admin_access()]] - `references` [EXTRACTED]
+- [[dot-test_webhook_conversation_logging()]] - `references` [EXTRACTED]
+- [[dot-test_webhook_session_context_injection()]] - `references` [EXTRACTED]
+- [[dot-test_webhook_user_id_extraction()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

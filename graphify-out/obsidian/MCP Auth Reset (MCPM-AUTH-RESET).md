@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-auth-reset/README.md"
+source_file: "docker/config/hermes/skills/i-mcpm-auth-reset/README.md"
 type: "document"
 community: "MCP Auth Reset (MCPM-AUTH-RESET)"
 location: "L1"
@@ -12,9 +12,9 @@ tags:
 # MCP Auth Reset (MCPM-AUTH-RESET)
 
 ## Connections
-- [[Purpose_51]] - `contains` [EXTRACTED]
-- [[Related Skills_16]] - `contains` [EXTRACTED]
-- [[Usage_18]] - `contains` [EXTRACTED]
-- [[openclawskillsi-mcpm-auth-resetREADME]] - `contains` [EXTRACTED]
+- [[Purpose_78]] - `contains` [EXTRACTED]
+- [[Related Skills_40]] - `contains` [EXTRACTED]
+- [[Usage_46]] - `contains` [EXTRACTED]
+- [[hermesskillsi-mcpm-auth-resetREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_Auth_Reset_MCPM-AUTH-RESET

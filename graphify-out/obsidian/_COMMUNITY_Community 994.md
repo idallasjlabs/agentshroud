@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 994
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[PATCHES_FILE]] - code - tests/startup_smoke/test_apply_patches.js
-- [[ROSTER_ENV]] - code - tests/startup_smoke/test_apply_patches.js
-- [[assert()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[baseConfig()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[fs_5]] - code - tests/startup_smoke/test_apply_patches.js
-- [[os]] - code - tests/startup_smoke/test_apply_patches.js
-- [[path_5]] - code - tests/startup_smoke/test_apply_patches.js
-- [[runPatches()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[test_apply_patches.js]] - code - tests/startup_smoke/test_apply_patches.js
-- [[{ spawnSync }]] - code - tests/startup_smoke/test_apply_patches.js
+- [[Anti-Patterns to Flag_52]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Core Discipline Red → Green → Refactor_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Glue Job Logic  →  test transformations outside Spark_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Python  Boto3  AWS  →  `moto`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Role_227]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Rules_54]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Skill Test-Driven Development (TDD)_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Stack-Specific Testing Patterns_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Step Function Input Validation_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Test Structure_8]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[Zabbix API  →  `unittest.mock`_6]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
+- [[hermesskillsi-tddSKILL]] - document - docker/config/hermes/skills/i-tdd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +28,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_994
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+
+## Top bridge nodes
+- [[Skill Test-Driven Development (TDD)_6]] - degree 8, connects to 1 community

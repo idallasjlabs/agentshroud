@@ -12,6 +12,6 @@ tags:
 # Content not updating
 
 ## Connections
-- [[Debugging_1]] - `contains` [EXTRACTED]
+- [[Debugging]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Canvas_Skill
