@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "make_event"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/make_event
 ---
 
 # _build_activity_entries_from_contributor_logs()
@@ -21,4 +21,4 @@ tags:
 - [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - `calls` [EXTRACTED]
 - [[test_dashboard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/make_event

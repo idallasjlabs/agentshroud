@@ -12,7 +12,7 @@ tags:
 # _StubAuditStore
 
 ## Connections
-- [[dot-__init__()_152]] - `method` [EXTRACTED]
+- [[dot-__init__()_153]] - `method` [EXTRACTED]
 - [[dot-log_event()_1]] - `method` [EXTRACTED]
 - [[_Event]] - `contains` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]

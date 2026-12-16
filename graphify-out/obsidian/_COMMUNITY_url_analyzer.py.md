@@ -12,7 +12,7 @@ members: 12
 - [[dot-flagged()]] - code - gateway/proxy/url_analyzer.py
 - [[A single finding from URL analysis.]] - rationale - gateway/proxy/url_analyzer.py
 - [[Check for base64-encoded data in URL path and query values.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Enum_3]] - code
+- [[Enum_2]] - code
 - [[Result of analyzing a URL.]] - rationale - gateway/proxy/url_analyzer.py
 - [[URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…]] - rationale - gateway/proxy/url_analyzer.py
 - [[URLAnalysisResult]] - code - gateway/proxy/url_analyzer.py
@@ -35,7 +35,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestDataExfiltration]]
 - 1 edge to [[_COMMUNITY_TestLegitimateURLsAllowed]]
 - 1 edge to [[_COMMUNITY_TestSSRFDetection]]
-- 1 edge to [[_COMMUNITY_web_proxy.py]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
 
 ## Top bridge nodes
 - [[url_analyzer.py]] - degree 9, connects to 4 communities

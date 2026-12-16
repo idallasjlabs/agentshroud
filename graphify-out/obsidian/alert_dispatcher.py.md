@@ -1,18 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md"
-type: "document"
-community: "alert_dispatcher.py"
+source_file: "gateway/security/alert_dispatcher.py"
+type: "code"
+community: "test_security_audit.py"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/alert_dispatcherpy
+  - community/test_security_auditpy
 ---
 
-# alert_dispatcher.py.md
+# alert_dispatcher.py
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[alert_dispatcher.py_1]] - `contains` [EXTRACTED]
+- [[AlertDispatcher]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[test_alert_dispatcher_retry.py]] - `imports_from` [EXTRACTED]
+- [[test_security_toolchain.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/alert_dispatcherpy
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

@@ -8,7 +8,7 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[__init__()_9]] - code - gateway/tests/test_soc_router_coverage.py
+- [[__init__()_6]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_upgrade_hermes_restarts_the_real_container_name()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[update_service()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[update_service() must be called with the real container name (agentshroud-…]] - rationale - gateway/tests/test_soc_router_coverage.py

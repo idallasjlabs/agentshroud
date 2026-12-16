@@ -12,7 +12,7 @@ tags:
 # _tag_pattern()
 
 ## Connections
-- [[Pattern_1]] - `references` [EXTRACTED]
+- [[Pattern]] - `references` [EXTRACTED]
 - [[_image_rows()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 

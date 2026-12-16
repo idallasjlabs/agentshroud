@@ -1,11 +1,11 @@
 ---
 type: community
-members: 202
+members: 198
 ---
 
 # test_soc_router_coverage.py
 
-**Members:** 202 nodes
+**Members:** 198 nodes
 
 ## Members
 - [[dot-__init__()_224]] - code - gateway/tests/test_soc_router_coverage.py
@@ -30,7 +30,6 @@ members: 202
 - [[Mock container engine + two configured bots for the shared kill switch.]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[Query GitHub releases API. Returns {tag_name ..., html_url ...} or…]] - rationale - gateway/soc/router.py
 - [[Run a command inside the agentshroud-openclaw container via the Docker socket.…]] - rationale - gateway/soc/router.py
-- [[Run a shell command on the Docker Compose host via SSH. Requires…]] - rationale - gateway/soc/router.py
 - [[SOC agent-cves surfaces auto-registered under_review advisories honestly.]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[Stands in for SCLCaller RBAC require() is a no-op, owner is switchable.]] - rationale - gateway/tests/test_soc_router_coverage.py
 - [[_FakeDecideQueue]] - code - gateway/tests/test_soc_router_coverage.py
@@ -60,9 +59,8 @@ members: 202
 - [[_make_service_manager()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[_no_engine()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[_pending_item()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_ssh_compose()]] - code - gateway/soc/router.py
 - [[_unix_call()]] - code - gateway/soc/router.py
-- [[client()_21]] - code - gateway/tests/test_soc_router_coverage.py
+- [[client()_20]] - code - gateway/tests/test_soc_router_coverage.py
 - [[connect()_6]] - code - gateway/soc/router.py
 - [[exists()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[fake_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
@@ -201,8 +199,6 @@ members: 202
 - [[test_set_user_role_owner_success()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_soc_router_coverage.py]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_ssh_compose_no_host()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ssh_compose_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ssh_compose_timeout_and_exception()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_tool_acl()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_trivy_summary()]] - code - gateway/tests/test_soc_router_coverage.py
 - [[test_unpause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
@@ -220,18 +216,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 25 edges to [[_COMMUNITY_AsyncMock]]
-- 17 edges to [[_COMMUNITY_socrouter.py]]
-- 5 edges to [[_COMMUNITY_RBACConfig]]
+- 14 edges to [[_COMMUNITY_socrouter.py]]
+- 3 edges to [[_COMMUNITY_RBACConfig]]
 - 3 edges to [[_COMMUNITY_test_benchmark_regression.py]]
 - 2 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 1 edge to [[_COMMUNITY_ApprovalMode]]
+- 2 edges to [[_COMMUNITY_socauth.py]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
 - 1 edge to [[_COMMUNITY_test_upgrade_hermes_restarts_the_real_container_name]]
-- 1 edge to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_soc_dashboard]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[test_soc_router_coverage.py]] - degree 175, connects to 9 communities
+- [[test_soc_router_coverage.py]] - degree 175, connects to 11 communities
 - [[FakeCaller_1]] - degree 11, connects to 1 community
 - [[_docker_exec_bot()]] - degree 7, connects to 1 community
-- [[_ssh_compose()]] - degree 7, connects to 1 community
 - [[_fetch_latest_release()]] - degree 5, connects to 1 community
+- [[_launch_scan_background()]] - degree 5, connects to 1 community

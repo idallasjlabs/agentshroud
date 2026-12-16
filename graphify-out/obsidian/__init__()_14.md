@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L148"
+community: "_patch_open"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/_patch_open
 ---
 
 # __init__()
 
 ## Connections
-- [[test_telegram_send_posts_card()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_socket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/_patch_open

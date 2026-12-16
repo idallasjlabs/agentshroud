@@ -13,14 +13,14 @@ members: 18
 - [[Actions to take on suspicious chains.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
 - [[ChainMatch]] - code - gateway/security/tool_chain_analyzer.py
-- [[Enum_5]] - code
+- [[Enum_4]] - code
 - [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[Load custom patterns from configuration.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
 - [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[ReversibilityScore]] - code - gateway/security/tool_chain_analyzer.py
 - [[Risk levels for tool call chains.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[RiskLevel_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[RiskLevel]] - code - gateway/security/tool_chain_analyzer.py
 - [[Tests for Tool Chain Analyzer module.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Tool Chain Analysis for AgentShroud Gateway Analyzes sequences of tool calls to…]] - rationale - gateway/security/tool_chain_analyzer.py
 - [[str_4]] - code
@@ -41,7 +41,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Any_1]]
 - 2 edges to [[_COMMUNITY_TestParamSanitization]]
 - 2 edges to [[_COMMUNITY_TestReversibilityScoring]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
 
 ## Top bridge nodes

@@ -26,7 +26,7 @@ members: 46
 - [[SCRUM-56 — Hermes voice-turn latency guard. Covers the two config-gated…]] - rationale - gateway/tests/test_voice_latency_guard.py
 - [[The module-level default flag is OFF unless VG_VOICE_NO_MEMORY is set.]] - rationale - gateway/tests/test_voice_latency_guard.py
 - [[When soft_threshold_s is omitted it is read from the module config at call time.]] - rationale - gateway/tests/test_voice_latency_guard.py
-- [[_aiter_lines()_1]] - code - gateway/tests/test_voice_latency_guard.py
+- [[_aiter_lines()]] - code - gateway/tests/test_voice_latency_guard.py
 - [[_call_agent_stream emits a latency record on the success path.]] - rationale - gateway/tests/test_voice_latency_guard.py
 - [[_call_agent_stream()]] - code - voice_gateway/server.py
 - [[_mock_stream_resp()]] - code - gateway/tests/test_voice_latency_guard.py
@@ -34,11 +34,11 @@ members: 46
 - [[_sse_body()]] - code - gateway/tests/test_voice_latency_guard.py
 - [[_voice_forward_metadata()]] - code - voice_gateway/server.py
 - [[asyncio_18]] - code
-- [[mock_stream()_5]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_6]] - code - gateway/tests/test_voice_latency_guard.py
-- [[mock_stream()_7]] - code - gateway/tests/test_voice_latency_guard.py
-- [[mock_stream()_8]] - code - gateway/tests/test_voice_latency_guard.py
-- [[mock_stream()_9]] - code - gateway/tests/test_voice_latency_guard.py
+- [[mock_stream()]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_1]] - code - gateway/tests/test_voice_latency_guard.py
+- [[mock_stream()_2]] - code - gateway/tests/test_voice_latency_guard.py
+- [[mock_stream()_3]] - code - gateway/tests/test_voice_latency_guard.py
+- [[mock_stream()_4]] - code - gateway/tests/test_voice_latency_guard.py
 - [[test_call_agent_default_body_has_no_metadata()]] - code - gateway/tests/test_voice_latency_guard.py
 - [[test_call_agent_no_memory_on_adds_ephemeral_tag()]] - code - gateway/tests/test_voice_latency_guard.py
 - [[test_call_agent_records_latency_on_read_timeout()]] - code - gateway/tests/test_voice_latency_guard.py
@@ -66,7 +66,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_mock_stream]]
 - 5 edges to [[_COMMUNITY_server.py]]
 - 2 edges to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_asyncio_9]]
+- 1 edge to [[_COMMUNITY_asyncio_6]]
 
 ## Top bridge nodes
 - [[_call_agent_stream()]] - degree 18, connects to 3 communities

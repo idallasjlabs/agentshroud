@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "_call_llm_stream"
+community: "mock_stream"
 location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_call_llm_stream
+  - community/mock_stream
 ---
 
 # _mock_llm_stream_resp()
 
 ## Connections
-- [[Build a mock httpx.Response usable as the yield value of a mocked…]] - `rationale_for` [EXTRACTED]
-- [[_aiter_lines()]] - `indirect_call` [INFERRED]
-- [[mock_stream()]] - `calls` [EXTRACTED]
-- [[mock_stream()_1]] - `calls` [EXTRACTED]
-- [[mock_stream()_2]] - `calls` [EXTRACTED]
-- [[mock_stream()_3]] - `calls` [EXTRACTED]
-- [[mock_stream()_18]] - `calls` [EXTRACTED]
-- [[mock_stream()_4]] - `calls` [EXTRACTED]
+- [[Build a mock httpx.Response usable as the yield value of a mocked…_1]] - `rationale_for` [EXTRACTED]
+- [[_aiter_lines()_2]] - `indirect_call` [INFERRED]
+- [[mock_stream()_20]] - `calls` [EXTRACTED]
+- [[mock_stream()_21]] - `calls` [EXTRACTED]
+- [[mock_stream()_22]] - `calls` [EXTRACTED]
+- [[mock_stream()_23]] - `calls` [EXTRACTED]
+- [[mock_stream()_24]] - `calls` [EXTRACTED]
+- [[mock_stream()_25]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_call_llm_stream
+#graphify/code #graphify/EXTRACTED #community/mock_stream

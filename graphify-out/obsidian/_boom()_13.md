@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_shared_memory_write_acl.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L245"
+community: "test_http_proxy_coverage.py"
+location: "L180"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - graphify/INFERRED
+  - community/test_http_proxy_coveragepy
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_user_write_io_failure_returns_false()]] - `contains` [EXTRACTED]
+- [[test_handle_client_swallows_generic_exception()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/INFERRED #community/test_http_proxy_coveragepy

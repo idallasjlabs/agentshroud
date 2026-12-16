@@ -12,8 +12,8 @@ tags:
 # _MockWriter
 
 ## Connections
-- [[dot-__init__()_128]] - `method` [EXTRACTED]
-- [[dot-close()_17]] - `method` [EXTRACTED]
+- [[dot-__init__()_131]] - `method` [EXTRACTED]
+- [[dot-close()_16]] - `method` [EXTRACTED]
 - [[dot-drain()_1]] - `method` [EXTRACTED]
 - [[dot-get_extra_info()]] - `method` [EXTRACTED]
 - [[dot-write()_1]] - `method` [EXTRACTED]

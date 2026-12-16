@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "AuthRequired"
 location: "L1389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/AuthRequired
 ---
 
 # _scanner_summary()
@@ -22,4 +22,4 @@ tags:
 - [[run_all_scanners()]] - `calls` [EXTRACTED]
 - [[scanner()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/AuthRequired

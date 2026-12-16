@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "ServiceManager"
-location: "L204"
+community: "test_benchmark_regression.py"
+location: "L902"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/test_benchmark_regressionpy
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
+- [[_fake_contributor_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy

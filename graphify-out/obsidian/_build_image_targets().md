@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_always_includes_every_configured_bot_image()]] - `calls` [EXTRACTED]
 - [[dot-test_always_includes_gateway_image()]] - `calls` [EXTRACTED]
-- [[dot-test_deduplication()]] - `calls` [EXTRACTED]
+- [[dot-test_deduplication()_1]] - `calls` [EXTRACTED]
 - [[dot-test_env_var_adds_extra_targets()]] - `calls` [EXTRACTED]
 - [[dot-test_env_var_empty_string_ignored()]] - `calls` [EXTRACTED]
 - [[dot-test_whitespace_stripped_from_env_var()]] - `calls` [EXTRACTED]

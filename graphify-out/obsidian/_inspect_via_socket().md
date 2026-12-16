@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_describe_service()]] - `calls` [EXTRACTED]
-- [[Any_22]] - `references` [EXTRACTED]
+- [[Any_24]] - `references` [EXTRACTED]
 - [[Query Docker daemon directly via Unix socket — no CLI needed.]] - `rationale_for` [EXTRACTED]
 - [[connect()]] - `contains` [EXTRACTED]
 - [[services.py]] - `contains` [EXTRACTED]

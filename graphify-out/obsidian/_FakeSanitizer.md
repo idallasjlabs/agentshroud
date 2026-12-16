@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "LLMProxy"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/LLMProxy
 ---
 
 # _FakeSanitizer
 
 ## Connections
-- [[dot-block_credentials()_1]] - `method` [EXTRACTED]
-- [[dot-filter_xml_blocks()_1]] - `method` [EXTRACTED]
+- [[dot-block_credentials()]] - `method` [EXTRACTED]
+- [[dot-filter_xml_blocks()]] - `method` [EXTRACTED]
 - [[dot-sanitize()_1]] - `method` [EXTRACTED]
 - [[_run_stream()]] - `calls` [EXTRACTED]
 - [[test_credential_injector_called_in_streaming_path()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_streaming_tool_acl_blocks_terminal_tool()]] - `calls` [EXTRACTED]
 - [[test_streaming_tool_acl_skips_unknown_user()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

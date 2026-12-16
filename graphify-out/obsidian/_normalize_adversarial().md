@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "differential_pii_detector.py"
+community: "DifferentialPIIDetector"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/differential_pii_detectorpy
+  - community/DifferentialPIIDetector
 ---
 
 # _normalize_adversarial()
@@ -17,4 +17,4 @@ tags:
 - [[_collapse_spaced()]] - `indirect_call` [INFERRED]
 - [[differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

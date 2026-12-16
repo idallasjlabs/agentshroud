@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[URLAnalyzer]] - `uses` [INFERRED]
-- [[fixture_39]] - `references` [EXTRACTED]
+- [[fixture_36]] - `references` [EXTRACTED]
 - [[test_url_analyzer.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy

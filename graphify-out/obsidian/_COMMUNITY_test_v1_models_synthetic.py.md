@@ -10,9 +10,9 @@ members: 9
 ## Members
 - [[Synthetic v1modelsid response so hermes v0.16.0 preflight succeeds. The…]] - rationale - gateway/tests/test_v1_models_synthetic.py
 - [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - rationale - gateway/tests/test_v1_models_synthetic.py
-- [[client()_2]] - code - gateway/tests/test_v1_models_synthetic.py
-- [[fixture_29]] - code
-- [[parametrize_8]] - code
+- [[client()_3]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[fixture_28]] - code
+- [[parametrize_10]] - code
 - [[test_v1_messages_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
 - [[test_v1_models_get_returns_synthetic_200()]] - code - gateway/tests/test_v1_models_synthetic.py
 - [[test_v1_models_post_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
@@ -31,5 +31,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[client()_2]] - degree 5, connects to 2 communities
+- [[client()_3]] - degree 5, connects to 2 communities
 - [[test_v1_models_synthetic.py]] - degree 6, connects to 1 community

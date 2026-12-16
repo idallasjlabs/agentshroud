@@ -8,37 +8,32 @@ members: 169
 **Members:** 169 nodes
 
 ## Members
-- [[dot-__init__()_169]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-__init__()_171]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-_event_fan_out()]] - code - gateway/soc/websocket.py
-- [[dot-_handler()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-_keepalive_loop()]] - code - gateway/soc/websocket.py
 - [[dot-_make_handler()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-_matches()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-_send_event()]] - code - gateway/soc/websocket.py
-- [[dot-blocked()]] - code - gateway/security/skill_guard.py
-- [[dot-run()_8]] - code - gateway/soc/websocket.py
-- [[dot-severity()]] - code - gateway/security/skill_guard.py
+- [[dot-run()_10]] - code - gateway/soc/websocket.py
 - [[dot-subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_allowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_approved_status()]] - code - gateway/tests/test_soc_egress.py
 - [[dot-test_blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_command_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_command_message_updates_subscription()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_construction()]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_construction()_1]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_construction()_2]] - code - gateway/tests/test_soc_models.py
-- [[dot-test_conversion_error_path()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_conversion_error_path()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_conversion_error_path()_3]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_conversion_error_path()_4]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_defaults()_2]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
 - [[dot-test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_dict_allowed_without_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_dict_blocked_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_dict_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
 - [[dot-test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
+- [[dot-test_engine_health_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[dot-test_engine_status_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
 - [[dot-test_error_model()]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
@@ -46,77 +41,76 @@ members: 169
 - [[dot-test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_full_dict()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_import()_1]] - code - gateway/tests/test_soc_websocket.py
-- [[dot-test_initial_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_initial_subscribe_message_sets_filter()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_initial_timeout_subscribes_to_all()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_inner_timeout_continues_loop()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_minimal_construction()]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_minimal_dict_uses_fallbacks()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_object_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_object_form_with_defaults()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_optional_fields_default_none()]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
 - [[dot-test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
 - [[dot-test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
 - [[dot-test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
+- [[dot-test_running_service()]] - code - gateway/tests/test_soc_services.py
 - [[dot-test_sanitized()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_security_event()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_send_event_serializes()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_send_event_swallows_transport_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_severity_enum_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_severity_ordering()_1]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_standby_service()]] - code - gateway/tests/test_soc_services.py
+- [[dot-test_stopped_service()]] - code - gateway/tests/test_soc_services.py
 - [[dot-test_string_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
 - [[dot-test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
 - [[dot-test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
+- [[dot-test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
 - [[dot-test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Any_61]] - code
-- [[Any_62]] - code
 - [[AuditLogEntry]] - code - gateway/soc/models.py
 - [[BaseModel_9]] - code
-- [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - rationale - gateway/soc/event_adapter.py
-- [[Collect recent SecurityEvents from AuditStore (async-safe read).]] - rationale - gateway/soc/event_adapter.py
 - [[ContributorRecord]] - code - gateway/soc/models.py
-- [[Convert AuditEvent (from AuditStore) to SecurityEvent. AuditEvent fields…]] - rationale - gateway/soc/event_adapter.py
-- [[Convert a PipelineResult to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
 - [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
+- [[Coverage tests for gatewaysocservices.py — ServiceManager, socket fallbacks,…]] - rationale - gateway/tests/test_soc_services_coverage.py
 - [[Coverage tests for gatewaysocwebsocket.py, event_adapter.py and auth.py.…]] - rationale - gateway/tests/test_soc_realtime_coverage.py
 - [[EgressRequest_1]] - code - gateway/soc/models.py
 - [[EgressStatus]] - code - gateway/soc/models.py
-- [[Enum_31]] - code
-- [[Highest severity across all findings (``NONE`` when clean).]] - rationale - gateway/security/skill_guard.py
+- [[Enum_28]] - code
+- [[FastAPI_3]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[HealthStatus]] - code - gateway/soc/models.py
+- [[Key FastAPI Features Used]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[Main connection loop.]] - rationale - gateway/soc/websocket.py
 - [[Manages a single wssoc client connection.]] - rationale - gateway/soc/websocket.py
 - [[Platform]] - code - gateway/soc/models.py
+- [[Purpose_123]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Related Notes_59]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[Remove all gateway-password env vars and clear token stores.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
 - [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
-- [[ResourceUsage]] - code - gateway/soc/models.py
+- [[ResourceUsage_1]] - code - gateway/soc/models.py
+- [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
 - [[RiskLevel_6]] - code - gateway/soc/models.py
 - [[SCLConfirmationRequired]] - code - gateway/soc/models.py
 - [[SCLError]] - code - gateway/soc/models.py
 - [[SCLInterface]] - code - gateway/soc/models.py
 - [[SOC Contributor Manager — wraps RBACConfig + TeamsConfig → ContributorRecord.]] - rationale - gateway/soc/contributors.py
-- [[SOC event adapter — normalises heterogeneous event sources into SecurityEvent.…]] - rationale - gateway/soc/event_adapter.py
+- [[SOC Service Manager — wraps container runtime engine to produce…]] - rationale - gateway/soc/services.py
 - [[SOC unified WebSocket stream — wssoc. Replaces the 5 separate ws endpoints…]] - rationale - gateway/soc/websocket.py
 - [[SOC unified data models. SecurityEvent, EgressRequest, ServiceDescriptor,…]] - rationale - gateway/soc/models.py
 - [[SOCWebSocketHandler]] - code - gateway/soc/websocket.py
-- [[SecurityEvent]] - code - gateway/soc/models.py
+- [[STANDBY = binary installed but cannot run in this environment; should be…]] - rationale - gateway/tests/test_soc_services.py
+- [[ServiceDescriptor]] - code - gateway/soc/models.py
+- [[ServiceStatus]] - code - gateway/soc/models.py
 - [[Severity_1]] - code - gateway/soc/models.py
 - [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
 - [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
@@ -130,50 +124,56 @@ members: 169
 - [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestFromAnomalyAlert]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestFromDict]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromEgressAttempt]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestFromPipelineResult]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestHandlerRun]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestListServices]] - code - gateway/tests/test_soc_services_coverage.py
 - [[TestMapSeverity]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestSCLError]] - code - gateway/tests/test_soc_models.py
 - [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
-- [[TestSecurityEvent]] - code - gateway/tests/test_soc_models.py
 - [[TestSendEventAndKeepalive]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
+- [[TestStatusMappings]] - code - gateway/tests/test_soc_services_coverage.py
 - [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
 - [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
 - [[Tests for SOC egress endpoints — model-level and confirmation model validation.]] - rationale - gateway/tests/test_soc_egress.py
 - [[Tests for gatewaysocmodels.py — SCL data models.]] - rationale - gateway/tests/test_soc_models.py
+- [[Tests for gatewaysocservices.py — ServiceManager unit tests.]] - rationale - gateway/tests/test_soc_services.py
 - [[Tests for gatewaysocwebsocket.py — SOCWebSocketHandler unit tests.]] - rationale - gateway/tests/test_soc_websocket.py
 - [[UserRole]] - code - gateway/soc/models.py
+- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
 - [[WSEvent]] - code - gateway/soc/models.py
 - [[WSEventType]] - code - gateway/soc/models.py
+- [[Where Used_5]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[_check_clamd()]] - code - gateway/soc/services.py
+- [[_check_fluent_bit()]] - code - gateway/soc/services.py
+- [[_check_openscap()]] - code - gateway/soc/services.py
+- [[_check_wazuh_agent()]] - code - gateway/soc/services.py
 - [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
-- [[_map_severity()]] - code - gateway/soc/event_adapter.py
+- [[_engine_health_to_health()]] - code - gateway/soc/services.py
+- [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
 - [[_new_uuid()]] - code - gateway/soc/models.py
 - [[_now_iso()]] - code - gateway/soc/models.py
-- [[_on_event()]] - code - gateway/soc/websocket.py
+- [[_on_event()_1]] - code - gateway/soc/websocket.py
 - [[_role_enum()]] - code - gateway/soc/contributors.py
 - [[_send()_1]] - code - gateway/tests/test_soc_edge.py
 - [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[blocked()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[clean_auth_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[collect_recent_events()]] - code - gateway/soc/event_adapter.py
 - [[contributors.py]] - code - gateway/soc/contributors.py
-- [[domain()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[event_adapter.py]] - code - gateway/soc/event_adapter.py
-- [[fixture_105]] - code
+- [[fastapi_2]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[fixture_94]] - code
 - [[fragile()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[from_anomaly_alert()]] - code - gateway/soc/event_adapter.py
-- [[from_audit_chain_entry()]] - code - gateway/soc/event_adapter.py
-- [[from_dict()]] - code - gateway/soc/event_adapter.py
-- [[from_egress_attempt()]] - code - gateway/soc/event_adapter.py
-- [[from_pipeline_result()]] - code - gateway/soc/event_adapter.py
-- [[parametrize_22]] - code
+- [[parametrize_20]] - code
+- [[parametrize_21]] - code
+- [[services.py]] - code - gateway/soc/services.py
 - [[socmodels.py]] - code - gateway/soc/models.py
-- [[str_17]] - code
+- [[str_15]] - code
 - [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
 - [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
 - [[test_soc_realtime_coverage.py]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
+- [[test_soc_services_coverage.py]] - code - gateway/tests/test_soc_services_coverage.py
 - [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
 - [[title()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[websocket.py]] - code - gateway/soc/websocket.py
@@ -186,28 +186,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_socrouter.py]]
-- 17 edges to [[_COMMUNITY_ServiceManager]]
-- 17 edges to [[_COMMUNITY_ws_soc_endpoint]]
-- 17 edges to [[_COMMUNITY_RBACConfig]]
+- 34 edges to [[_COMMUNITY_ServiceManager]]
+- 25 edges to [[_COMMUNITY_socauth.py]]
+- 18 edges to [[_COMMUNITY_SecurityEvent]]
+- 14 edges to [[_COMMUNITY_socrouter.py]]
 - 9 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 8 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 9 edges to [[_COMMUNITY_RBACConfig]]
+- 8 edges to [[_COMMUNITY_AsyncMock]]
 - 8 edges to [[_COMMUNITY_ContributorManager]]
-- 7 edges to [[_COMMUNITY__audit_entry]]
-- 7 edges to [[_COMMUNITY_AsyncMock]]
-- 6 edges to [[_COMMUNITY_test_soc_edge.py]]
-- 2 edges to [[_COMMUNITY_ScanResult]]
-- 2 edges to [[_COMMUNITY_telegram_proxy.py]]
-- 2 edges to [[_COMMUNITY_AuditChain]]
-- 2 edges to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY_Severity]]
-- 1 edge to [[_COMMUNITY_dot-_handle]]
-- 1 edge to [[_COMMUNITY_dot-verify_export_integrity]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 7 edges to [[_COMMUNITY_test_soc_edge.py]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY__patch_open]]
+- 4 edges to [[_COMMUNITY_make_event]]
+- 3 edges to [[_COMMUNITY_dot-_handler]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 3 edges to [[_COMMUNITY_create_auth_dependency]]
+- 2 edges to [[_COMMUNITY__FakeRBAC]]
+- 1 edge to [[_COMMUNITY_management.py]]
+- 1 edge to [[_COMMUNITY_app]]
+- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_test_skill_guard.py]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 1 edge to [[_COMMUNITY_EdgeOAuthService]]
+- 1 edge to [[_COMMUNITY_test_main_simple.py]]
+- 1 edge to [[_COMMUNITY_test_intel_endpoint.py]]
+- 1 edge to [[_COMMUNITY_test_dashboard_endpoints.py]]
+- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
+- 1 edge to [[_COMMUNITY_forward.py]]
+- 1 edge to [[_COMMUNITY_version_routes.py]]
+- 1 edge to [[_COMMUNITY_test_edge_fuzz.py]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_dot-from_source]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_TestVersionRoutes]]
 
 ## Top bridge nodes
-- [[test_soc_realtime_coverage.py]] - degree 54, connects to 5 communities
-- [[websocket.py]] - degree 18, connects to 5 communities
+- [[fastapi_2]] - degree 32, connects to 25 communities
+- [[test_soc_realtime_coverage.py]] - degree 54, connects to 7 communities
 - [[socmodels.py]] - degree 36, connects to 4 communities
-- [[contributors.py]] - degree 10, connects to 3 communities
-- [[dot-severity()]] - degree 6, connects to 3 communities
+- [[websocket.py]] - degree 18, connects to 4 communities
+- [[Severity_1]] - degree 25, connects to 3 communities

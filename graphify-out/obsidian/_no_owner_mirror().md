@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_telegram_proxy_inbound.py"
+community: "_no_owner_mirror"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_inboundpy
+  - community/_no_owner_mirror
 ---
 
 # _no_owner_mirror()
@@ -15,7 +15,7 @@ tags:
 - [[Stub the fire-and-forget owner activity mirror. The mirror runs via…]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[_noop()]] - `indirect_call` [INFERRED]
-- [[fixture_87]] - `references` [EXTRACTED]
+- [[fixture_47]] - `references` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy
+#graphify/code #graphify/EXTRACTED #community/_no_owner_mirror

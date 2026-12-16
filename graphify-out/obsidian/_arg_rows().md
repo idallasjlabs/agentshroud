@@ -12,8 +12,8 @@ tags:
 # _arg_rows()
 
 ## Connections
-- [[Any_52]] - `references` [EXTRACTED]
-- [[Path_47]] - `references` [EXTRACTED]
+- [[Any_51]] - `references` [EXTRACTED]
+- [[Path_45]] - `references` [EXTRACTED]
 - [[_edit()]] - `calls` [EXTRACTED]
 - [[_numeric()]] - `calls` [EXTRACTED]
 - [[_row()]] - `calls` [EXTRACTED]

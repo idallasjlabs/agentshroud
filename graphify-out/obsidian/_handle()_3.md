@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/ingest_api/lifespan.py"
+source_file: "docker/bots/hermes/docker_proxy_relay.py"
 type: "code"
-community: "lifespan.py"
-location: "L2251"
+community: "_handle"
+location: "L62"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/lifespanpy
+  - graphify/EXTRACTED
+  - community/_handle
 ---
 
 # _handle()
 
 ## Connections
-- [[_pipe()_2]] - `calls` [EXTRACTED]
-- [[_run_hermes_api_forwarder()]] - `indirect_call` [INFERRED]
-- [[_run_hermes_dashboard_forwarder()]] - `indirect_call` [INFERRED]
+- [[StreamReader_2]] - `references` [EXTRACTED]
+- [[StreamWriter_2]] - `references` [EXTRACTED]
+- [[_pump()]] - `calls` [EXTRACTED]
+- [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
+- [[main()_17]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/_handle

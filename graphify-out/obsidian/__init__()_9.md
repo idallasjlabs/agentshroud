@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "test_upgrade_hermes_restarts_the_real_container_name"
-location: "L2311"
+community: "test_http_proxy_coverage.py"
+location: "L695"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_upgrade_hermes_restarts_the_real_container_name
+  - community/test_http_proxy_coveragepy
 ---
 
 # __init__()
 
 ## Connections
-- [[test_upgrade_hermes_restarts_the_real_container_name()]] - `contains` [EXTRACTED]
+- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_upgrade_hermes_restarts_the_real_container_name
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

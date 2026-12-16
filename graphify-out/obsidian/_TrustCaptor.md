@@ -12,7 +12,7 @@ tags:
 # _TrustCaptor
 
 ## Connections
-- [[dot-__init__()_50]] - `method` [EXTRACTED]
+- [[dot-__init__()_53]] - `method` [EXTRACTED]
 - [[dot-process_inbound()_3]] - `method` [EXTRACTED]
 - [[dot-process_outbound()_2]] - `method` [EXTRACTED]
 - [[dot-test_empty_user_id_does_not_elevate_trust()]] - `calls` [EXTRACTED]

@@ -21,7 +21,7 @@ tags:
 - [[dot-test_parses_multiplexed_frames()]] - `calls` [EXTRACTED]
 - [[dot-test_tail_limit_applied()]] - `calls` [EXTRACTED]
 - [[Replace http.client.HTTPConnection so the in-function _UnixHTTP subclass…]] - `rationale_for` [EXTRACTED]
-- [[__init__()_2]] - `contains` [EXTRACTED]
+- [[__init__()_3]] - `contains` [EXTRACTED]
 - [[getresponse()]] - `contains` [EXTRACTED]
 - [[request()_1]] - `contains` [EXTRACTED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]

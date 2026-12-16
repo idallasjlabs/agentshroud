@@ -16,7 +16,7 @@ members: 10
 - [[TestPIIInURLs]] - code - gateway/tests/test_url_analyzer.py
 - [[Tests for URL Analyzer — SSRF detection, PII in URLs, data exfiltration.]] - rationale - gateway/tests/test_url_analyzer.py
 - [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
-- [[fixture_39]] - code
+- [[fixture_36]] - code
 - [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
 
 ## Live Query (requires Dataview plugin)

@@ -12,9 +12,9 @@ tags:
 # _sse_body()
 
 ## Connections
-- [[mock_stream()_6]] - `calls` [EXTRACTED]
-- [[mock_stream()_7]] - `calls` [EXTRACTED]
-- [[mock_stream()_9]] - `calls` [EXTRACTED]
+- [[mock_stream()_1]] - `calls` [EXTRACTED]
+- [[mock_stream()_2]] - `calls` [EXTRACTED]
+- [[mock_stream()_4]] - `calls` [EXTRACTED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_latency_guard.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "test_voice_latency_guard.py"
-location: "L42"
+community: "AgentTarget"
+location: "L41"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_latency_guardpy
+  - community/AgentTarget
 ---
 
 # _aiter_lines()
 
 ## Connections
-- [[_mock_stream_resp()]] - `indirect_call` [INFERRED]
+- [[_mock_stream_response()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_latency_guardpy
+#graphify/code #graphify/INFERRED #community/AgentTarget

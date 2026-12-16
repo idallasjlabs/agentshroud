@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
 community: "ServiceManager"
-location: "L180"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # __init__()
 
 ## Connections
-- [[dot-test_running_via_proc_scan()]] - `contains` [EXTRACTED]
+- [[_patch_http_connection()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

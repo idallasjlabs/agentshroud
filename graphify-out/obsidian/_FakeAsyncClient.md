@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "_FakeAsyncClient"
+community: "test_dns_canvas_coverage.py"
 location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeAsyncClient
+  - community/test_dns_canvas_coveragepy
 ---
 
 # _FakeAsyncClient
 
 ## Connections
-- [[dot-__aenter__()_4]] - `method` [EXTRACTED]
-- [[dot-__aexit__()_4]] - `method` [EXTRACTED]
-- [[dot-__init__()_93]] - `method` [EXTRACTED]
+- [[dot-__aenter__()]] - `method` [EXTRACTED]
+- [[dot-__aexit__()]] - `method` [EXTRACTED]
+- [[dot-__init__()_5]] - `method` [EXTRACTED]
 - [[dot-request()]] - `method` [EXTRACTED]
 - [[Stands in for httpx.AsyncClient; records request kwargs.]] - `rationale_for` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeAsyncClient
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

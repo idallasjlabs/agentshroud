@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[__aenter__()_7]] - `calls` [EXTRACTED]
-- [[mock_stream()_15]] - `calls` [EXTRACTED]
-- [[mock_stream()_19]] - `calls` [EXTRACTED]
-- [[mock_stream()_20]] - `calls` [EXTRACTED]
-- [[mock_stream()_21]] - `calls` [EXTRACTED]
+- [[mock_stream()_17]] - `calls` [EXTRACTED]
+- [[mock_stream()_26]] - `calls` [EXTRACTED]
+- [[mock_stream()_27]] - `calls` [EXTRACTED]
+- [[mock_stream()_28]] - `calls` [EXTRACTED]
 - [[test_call_agent_stream_empty_stream_yields_nothing()]] - `calls` [EXTRACTED]
 - [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - `calls` [EXTRACTED]
 - [[test_call_agent_stream_skips_blank_and_comment_lines()]] - `calls` [EXTRACTED]
