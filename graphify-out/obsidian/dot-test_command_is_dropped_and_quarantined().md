@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "asyncio"
+community: "._make_proxy"
 location: "L9075"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/_make_proxy
 ---
 
 # .test_command_is_dropped_and_quarantined()
@@ -15,7 +15,7 @@ tags:
 - [[dot-_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[dot-_send()]] - `calls` [EXTRACTED]
 - [[TestGroupCollaboratorCommandBlock]] - `method` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
-- [[parametrize_4]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
+- [[parametrize_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

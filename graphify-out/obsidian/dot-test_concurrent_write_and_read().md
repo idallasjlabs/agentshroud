@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Concurrent writes and reads don't conflict.]] - `rationale_for` [EXTRACTED]
 - [[TestConcurrentWrites]] - `method` [EXTRACTED]
-- [[asyncio_26]] - `references` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 - [[read()_1]] - `contains` [EXTRACTED]
 - [[write()]] - `contains` [EXTRACTED]
 

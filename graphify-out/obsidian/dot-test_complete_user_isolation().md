@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "UserSessionManager"
+community: "lifespan.py"
 location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/lifespanpy
 ---
 
 # .test_complete_user_isolation()
@@ -17,4 +17,4 @@ tags:
 - [[UserSessionManager]] - `calls` [EXTRACTED]
 - [[asyncio_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

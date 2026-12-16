@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "web_proxy.py"
+community: "test_all_modules_enforce.py"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/test_all_modules_enforcepy
 ---
 
 # .test_allowlist_permits_subdomain()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDNSAllowlist]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

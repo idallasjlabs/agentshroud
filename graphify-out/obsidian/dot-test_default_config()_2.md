@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_killswitch_monitor.py"
+source_file: "gateway/tests/test_approval_hardening.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L27"
+community: "ApprovalHardeningConfig"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/ApprovalHardeningConfig
 ---
 
 # .test_default_config()
 
 ## Connections
-- [[KillSwitchConfig]] - `calls` [EXTRACTED]
+- [[ApprovalHardeningConfig]] - `calls` [EXTRACTED]
 - [[Test default configuration values.]] - `rationale_for` [EXTRACTED]
-- [[TestKillSwitchConfig]] - `method` [EXTRACTED]
+- [[TestApprovalHardeningConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/ApprovalHardeningConfig

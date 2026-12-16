@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "TestApprovalEndpoints"
+community: "app"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalEndpoints
+  - community/app
 ---
 
 # .test_approval_queue_list()
@@ -17,4 +17,4 @@ tags:
 - [[TestApprovalEndpoints]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalEndpoints
+#graphify/code #graphify/EXTRACTED #community/app

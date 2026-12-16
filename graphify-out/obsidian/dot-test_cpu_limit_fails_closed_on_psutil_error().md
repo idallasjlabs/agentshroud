@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestCpuMemoryDiskLimits]] - `method` [EXTRACTED]
-- [[patch_7]] - `references` [EXTRACTED]
+- [[patch_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/patch

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestE2E08AuditChainIntegrity]] - `method` [EXTRACTED]
-- [[asyncio_66]] - `references` [EXTRACTED]
+- [[asyncio_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

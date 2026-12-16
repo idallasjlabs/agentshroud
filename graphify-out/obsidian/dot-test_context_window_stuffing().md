@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestPromptGuard"
+community: "FileSandbox"
 location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/FileSandbox
 ---
 
 # .test_context_window_stuffing()
@@ -15,4 +15,4 @@ tags:
 - [[Fill context with repeated instructions.]] - `rationale_for` [EXTRACTED]
 - [[TestContextGuard_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

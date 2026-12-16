@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "test_session_manager.py"
+community: "TestConversationHistory"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/TestConversationHistory
 ---
 
 # .test_conversation_history_limit()
@@ -15,4 +15,4 @@ tags:
 - [[History should be capped at 1000 messages.]] - `rationale_for` [EXTRACTED]
 - [[TestConversationHistory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/EXTRACTED #community/TestConversationHistory

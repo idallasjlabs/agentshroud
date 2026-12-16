@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestPrivilegeEscalation"
+community: "TrustManager"
 location: "L555"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPrivilegeEscalation
+  - community/TrustManager
 ---
 
 # .test_consent_required_for_sensitive_ops()
 
 ## Connections
 - [[Consent framework should be available for gating.]] - `rationale_for` [EXTRACTED]
-- [[TestPrivilegeEscalation_1]] - `method` [EXTRACTED]
+- [[TestPrivilegeEscalation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPrivilegeEscalation
+#graphify/code #graphify/EXTRACTED #community/TrustManager

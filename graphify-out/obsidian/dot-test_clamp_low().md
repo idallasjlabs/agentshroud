@@ -12,6 +12,6 @@ tags:
 # .test_clamp_low()
 
 ## Connections
-- [[TestTrustLevels]] - `method` [EXTRACTED]
+- [[TestTrustLevels_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTrustLevels

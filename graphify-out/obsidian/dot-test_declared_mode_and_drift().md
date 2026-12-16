@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestDeploymentMode]] - `method` [EXTRACTED]
 - [[_no_rows()]] - `indirect_call` [INFERRED]
-- [[parametrize_26]] - `references` [EXTRACTED]
+- [[parametrize_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

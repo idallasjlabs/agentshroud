@@ -15,6 +15,6 @@ tags:
 - [[TestUpstreamAlertDedup]] - `method` [EXTRACTED]
 - [[_fake_send()_20]] - `contains` [EXTRACTED]
 - [[_fake_send()_8]] - `indirect_call` [INFERRED]
-- [[asyncio_64]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

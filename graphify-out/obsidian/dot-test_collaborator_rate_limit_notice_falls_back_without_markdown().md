@@ -16,8 +16,8 @@ tags:
 - [[Rate-limit notice should retry without Markdown when parse-mode send fails.]] - `rationale_for` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
-- [[fake_urlopen()_52]] - `contains` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
+- [[fake_urlopen()_50]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_20]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

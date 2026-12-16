@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
+community: ".test_collaborator_legacy_block_notice_is_normalized_json"
 location: "L619"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_collaborator_legacy_block_notice_is_normalized_json
 ---
 
 # .test_collaborator_legacy_block_notice_is_normalized_json()
@@ -15,6 +15,6 @@ tags:
 - [[Legacy bracket-style block notices should normalize to Protect wording.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_legacy_block_notice_is_normalized_json

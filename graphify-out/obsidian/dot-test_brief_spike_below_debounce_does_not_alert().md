@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[A single over-threshold sample followed by an under-threshold sample is…]] - `rationale_for` [EXTRACTED]
 - [[TestResourceGuard]] - `method` [EXTRACTED]
-- [[patch_4]] - `references` [EXTRACTED]
+- [[patch_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestResourceGuard
