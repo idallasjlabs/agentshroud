@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "test_session_manager.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_session_managerpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_6]] - `references` [EXTRACTED]
-- [[sync_client()_1]] - `references` [EXTRACTED]
+- [[mgr()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

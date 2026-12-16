@@ -1,27 +1,29 @@
 ---
 source_file: ""
 type: "code"
-community: "api.py"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/managementpy
 ---
 
 # get
 
 ## Connections
-- [[check_agentshroud_updates()]] - `references` [EXTRACTED]
-- [[check_bot_updates()]] - `references` [EXTRACTED]
-- [[check_openclaw_updates()]] - `references` [EXTRACTED]
-- [[export_config()]] - `references` [EXTRACTED]
-- [[get_competitive_intel()]] - `references` [EXTRACTED]
-- [[get_competitive_intel_history()]] - `references` [EXTRACTED]
-- [[get_config()]] - `references` [EXTRACTED]
-- [[get_logs()]] - `references` [EXTRACTED]
-- [[get_mode()]] - `references` [EXTRACTED]
-- [[get_status()]] - `references` [EXTRACTED]
-- [[security_report()]] - `references` [EXTRACTED]
-- [[update_history()]] - `references` [EXTRACTED]
+- [[approvals()]] - `references` [EXTRACTED]
+- [[audit()]] - `references` [EXTRACTED]
+- [[collaborators()]] - `references` [EXTRACTED]
+- [[credentials_health()]] - `references` [EXTRACTED]
+- [[credentials_status()]] - `references` [EXTRACTED]
+- [[dashboard()]] - `references` [EXTRACTED]
+- [[dashboard_main()]] - `references` [EXTRACTED]
+- [[falco_dashboard()]] - `references` [EXTRACTED]
+- [[get_egress_allowlist()]] - `references` [EXTRACTED]
+- [[killswitch()]] - `references` [EXTRACTED]
+- [[modules()]] - `references` [EXTRACTED]
+- [[security_overview()]] - `references` [EXTRACTED]
+- [[ssh()]] - `references` [EXTRACTED]
+- [[wazuh_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/managementpy

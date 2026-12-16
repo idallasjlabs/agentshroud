@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_make_update"
-location: "L2794"
+community: "FakeRBAC"
+location: "L3500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_update
+  - community/FakeRBAC
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_collaborator_env_secret_probe_returns_protect_secret_notice()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_high_risk_approval_workflow_question_gets_safe_guidance()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_update
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

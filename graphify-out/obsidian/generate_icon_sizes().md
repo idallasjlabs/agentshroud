@@ -16,6 +16,6 @@ tags:
 - [[generate_branding_assets.py]] - `contains` [EXTRACTED]
 - [[icon_on_canvas()]] - `calls` [EXTRACTED]
 - [[main()_31]] - `calls` [EXTRACTED]
-- [[save()_1]] - `calls` [EXTRACTED]
+- [[save()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIConfig"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/MiddlewareManager
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()]] - `references` [EXTRACTED]
+- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
+- [[dot-default_config()]] - `references` [EXTRACTED]
+- [[dot-mock_config()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()]] - `references` [EXTRACTED]
+- [[dot-tool_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

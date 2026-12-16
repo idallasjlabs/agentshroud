@@ -22,7 +22,7 @@ tags:
 - [[datetime_5]] - `imports_from` [EXTRACTED]
 - [[enforcement-audit-script.py]] - `imports_from` [EXTRACTED]
 - [[key_rotation_config.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_key_rotation.py]] - `imports_from` [EXTRACTED]
 - [[test_key_rotation_internals.py]] - `imports_from` [EXTRACTED]
 

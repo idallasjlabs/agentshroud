@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ingest_api/configpy
 ---
 
 # fixture
 
 ## Connections
-- [[ledger()_2]] - `references` [EXTRACTED]
+- [[router()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

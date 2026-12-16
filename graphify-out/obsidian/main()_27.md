@@ -1,20 +1,19 @@
 ---
-source_file: "scripts/export-bot-conversations.py"
+source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "export-bot-conversations.py"
-location: "L232"
+community: "discover_upstream_versions.py"
+location: "L1348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/discover_upstream_versionspy
 ---
 
 # main()
 
 ## Connections
-- [[_parse_since()_1]] - `calls` [EXTRACTED]
-- [[export-bot-conversations.py]] - `contains` [EXTRACTED]
-- [[export_hermes()]] - `calls` [EXTRACTED]
-- [[export_openclaw()]] - `calls` [EXTRACTED]
+- [[discover()]] - `calls` [EXTRACTED]
+- [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
+- [[run_inventory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

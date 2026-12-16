@@ -1,11 +1,11 @@
 ---
 source_file: "browser-extension/icons/icon48.png"
 type: "image"
-community: "popup.js"
+community: "background.js"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/popupjs
+  - community/backgroundjs
 ---
 
 # icon48.png — solid blue (#2b6cff) placeholder icon, no logo/text
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[popup.html (toolbar popup UI)]] - `conceptually_related_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/popupjs
+#graphify/image #graphify/INFERRED #community/backgroundjs

@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "version_routes.py"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/SubagentMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_db()]] - `references` [EXTRACTED]
+- [[default_config()_2]] - `references` [EXTRACTED]
+- [[monitor()_1]] - `references` [EXTRACTED]
+- [[monitor_config()_2]] - `references` [EXTRACTED]
+- [[strict_config()_2]] - `references` [EXTRACTED]
+- [[strict_monitor()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/version_routespy
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "ToolResultInjectionScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/ToolResultInjectionScanner
 ---
 
 # fixture
 
 ## Connections
-- [[test_double_peer()]] - `references` [EXTRACTED]
-- [[trust_manager()_5]] - `references` [EXTRACTED]
+- [[scanner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

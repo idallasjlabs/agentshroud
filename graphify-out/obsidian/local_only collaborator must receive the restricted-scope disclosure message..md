@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "MiddlewareResult"
+community: "TestFullAccessMiddlewareBypass"
 location: "L9735"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/TestFullAccessMiddlewareBypass
 ---
 
 # local_only collaborator must receive the restricted-scope disclosure message.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_default_disclosure_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/rationale #graphify/EXTRACTED #community/TestFullAccessMiddlewareBypass

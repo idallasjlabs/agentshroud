@@ -12,7 +12,7 @@ tags:
 # generate_summary()
 
 ## Connections
-- [[Any_69]] - `references` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
 - [[Generate a summary dict suitable for the health report. Args alerts List of…_1]] - `rationale_for` [EXTRACTED]
 - [[get_clamav_summary()]] - `calls` [EXTRACTED]
 - [[get_falco_summary()]] - `calls` [EXTRACTED]

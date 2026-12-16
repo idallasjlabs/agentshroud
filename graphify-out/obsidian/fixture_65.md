@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "fixture"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/fixture
 ---
 
 # fixture
 
 ## Connections
-- [[flags()]] - `references` [EXTRACTED]
-- [[fs()]] - `references` [EXTRACTED]
-- [[tools()]] - `references` [EXTRACTED]
+- [[app()]] - `references` [EXTRACTED]
+- [[client()_10]] - `references` [EXTRACTED]
+- [[tmp_version_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/fixture

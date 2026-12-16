@@ -1,19 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "SharedMemoryManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/SharedMemoryManager
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_2]] - `references` [EXTRACTED]
-- [[session_mgr()]] - `references` [EXTRACTED]
-- [[smm()_1]] - `references` [EXTRACTED]
-- [[tmp_workspace()_2]] - `references` [EXTRACTED]
+- [[rbac()]] - `references` [EXTRACTED]
+- [[session_manager()_2]] - `references` [EXTRACTED]
+- [[shared_memory()]] - `references` [EXTRACTED]
+- [[teams()_2]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

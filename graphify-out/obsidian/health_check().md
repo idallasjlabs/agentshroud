@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "StatusResponse"
+community: "fastapi.md"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StatusResponse
+  - community/fastapimd
 ---
 
 # health_check()
 
 ## Connections
 - [[Minimal health check endpoint — no authentication required. Returns only basic…]] - `rationale_for` [EXTRACTED]
-- [[get_7]] - `references` [EXTRACTED]
+- [[get_3]] - `references` [EXTRACTED]
 - [[health.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StatusResponse
+#graphify/code #graphify/EXTRACTED #community/fastapimd

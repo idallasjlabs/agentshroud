@@ -1,17 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "fixture"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/fixture
 ---
 
 # fixture
 
 ## Connections
-- [[queue()]] - `references` [EXTRACTED]
-- [[store()_1]] - `references` [EXTRACTED]
+- [[bindir()]] - `references` [EXTRACTED]
+- [[checkout()]] - `references` [EXTRACTED]
+- [[handoff()]] - `references` [EXTRACTED]
+- [[lock()]] - `references` [EXTRACTED]
+- [[viewer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/fixture

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestReportAPI"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReportAPI
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()]] - `references` [EXTRACTED]
-- [[store()]] - `references` [EXTRACTED]
+- [[queue()]] - `references` [EXTRACTED]
+- [[store()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReportAPI
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

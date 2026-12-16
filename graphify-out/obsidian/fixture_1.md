@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIConfig"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/ingest_api/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[sanitizer()_1]] - `references` [EXTRACTED]
+- [[bus()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustConfig"
+community: "KeyRotationConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/KeyRotationConfig
 ---
 
 # fixture
 
 ## Connections
-- [[manager()]] - `references` [EXTRACTED]
-- [[strict_config()]] - `references` [EXTRACTED]
-- [[strict_manager()]] - `references` [EXTRACTED]
-- [[trust_db()]] - `references` [EXTRACTED]
+- [[manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustConfig
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "MetadataGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/MetadataGuard
 ---
 
 # fixture
 
 ## Connections
-- [[app()_1]] - `references` [EXTRACTED]
-- [[client()_17]] - `references` [EXTRACTED]
+- [[dot-guard()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

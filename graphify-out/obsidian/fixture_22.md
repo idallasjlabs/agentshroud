@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "telegram_proxy.py"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[project()]] - `references` [EXTRACTED]
-- [[teams()]] - `references` [EXTRACTED]
+- [[env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

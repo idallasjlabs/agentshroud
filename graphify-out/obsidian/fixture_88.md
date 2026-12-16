@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "IntelReportStore"
+community: "ToolACLEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/ToolACLEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[dot-store()]] - `references` [EXTRACTED]
-- [[dot-store_dir()]] - `references` [EXTRACTED]
+- [[dot-enforcer()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[rbac()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "telegram_proxy.py"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/TeamsConfig
 ---
 
 # field_validator
@@ -15,4 +15,4 @@ tags:
 - [[dot-normalise_topics()]] - `references` [EXTRACTED]
 - [[dot-validate_mode()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

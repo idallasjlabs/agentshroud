@@ -1,17 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ToolChainAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[proxy()_2]] - `references` [EXTRACTED]
-- [[ssh_config()_1]] - `references` [EXTRACTED]
+- [[dot-analyzer()]] - `references` [EXTRACTED]
+- [[dot-analyzer()_1]] - `references` [EXTRACTED]
+- [[dot-analyzer()_2]] - `references` [EXTRACTED]
+- [[mock_alert_callback()_1]] - `references` [EXTRACTED]
+- [[tool_chain_analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/run
 ---
 
 # fixture
 
 ## Connections
-- [[fake_httpx_client()]] - `references` [EXTRACTED]
-- [[gateway_password()]] - `references` [EXTRACTED]
+- [[prompt_protection()]] - `references` [EXTRACTED]
+- [[sample_protected_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/run

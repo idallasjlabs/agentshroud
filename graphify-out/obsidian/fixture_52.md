@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "_write"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/_write
 ---
 
 # fixture
 
 ## Connections
-- [[router()]] - `references` [EXTRACTED]
+- [[_no_enable_env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/_write

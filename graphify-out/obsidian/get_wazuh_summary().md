@@ -15,7 +15,7 @@ tags:
 - [[dot-test_clean_when_installed_not_running()_2]] - `calls` [EXTRACTED]
 - [[dot-test_not_run_when_no_alert_dir()_1]] - `calls` [EXTRACTED]
 - [[dot-test_returns_summary_for_empty_dir()_1]] - `calls` [EXTRACTED]
-- [[Any_64]] - `references` [EXTRACTED]
+- [[Any_65]] - `references` [EXTRACTED]
 - [[Return latest Wazuh alert summary from the shared alert volume. wazuh-agentd…]] - `rationale_for` [EXTRACTED]
 - [[_is_wazuh_agent_running()]] - `calls` [EXTRACTED]
 - [[aggregate_results()]] - `calls` [EXTRACTED]

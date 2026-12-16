@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPermissionManager"
+community: "test_filter_xml_blocks.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/test_filter_xml_blockspy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_2]] - `references` [EXTRACTED]
-- [[mgr()_2]] - `references` [EXTRACTED]
+- [[sanitizer()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy

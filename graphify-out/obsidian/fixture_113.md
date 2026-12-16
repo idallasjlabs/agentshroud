@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "_build_image_targets"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/_build_image_targets
 ---
 
 # fixture
 
 ## Connections
-- [[enhanced_mfa_queue()]] - `references` [EXTRACTED]
-- [[now()_11]] - `references` [EXTRACTED]
+- [[dot-_no_docker()_1]] - `references` [EXTRACTED]
+- [[dot-_no_docker()]] - `references` [EXTRACTED]
+- [[_isolated_alert_state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/_build_image_targets

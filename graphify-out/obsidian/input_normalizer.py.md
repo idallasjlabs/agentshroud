@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "code"
-community: "normalize_input"
+community: "._filter_outbound"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/normalize_input
+  - community/_filter_outbound
 ---
 
 # input_normalizer.py
@@ -16,7 +16,7 @@ tags:
 - [[call_pipeline.py]] - `imports_from` [EXTRACTED]
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
 - [[detect_base64_payloads()]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[normalize_input()]] - `contains` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[strip_markdown_exfil()]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[test_adversarial_injection.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_injection.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/normalize_input
+#graphify/code #graphify/EXTRACTED #community/_filter_outbound

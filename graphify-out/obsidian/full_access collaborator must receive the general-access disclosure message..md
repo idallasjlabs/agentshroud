@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "MiddlewareResult"
+community: "TestFullAccessMiddlewareBypass"
 location: "L9708"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/TestFullAccessMiddlewareBypass
 ---
 
 # full_access collaborator must receive the general-access disclosure message.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_full_access_disclosure_text()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/rationale #graphify/EXTRACTED #community/TestFullAccessMiddlewareBypass

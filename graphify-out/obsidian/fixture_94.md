@@ -1,18 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "HTTPForwarder"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPForwarder
+  - community/GroupRoleResolver
 ---
 
 # fixture
 
 ## Connections
-- [[canary_pipeline()]] - `references` [EXTRACTED]
-- [[healthy_forwarder()]] - `references` [EXTRACTED]
-- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
+- [[acl_config()]] - `references` [EXTRACTED]
+- [[enforcer()_2]] - `references` [EXTRACTED]
+- [[group_role_resolver()]] - `references` [EXTRACTED]
+- [[rbac()_4]] - `references` [EXTRACTED]
+- [[teams()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPForwarder
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

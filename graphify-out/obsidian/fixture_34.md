@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_benchmark_regression.py"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_benchmark_regressionpy
+  - community/ServiceManager
 ---
 
 # fixture
 
 ## Connections
-- [[_write_results()]] - `references` [EXTRACTED]
+- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "URLAnalyzer"
+community: "CredentialInfo"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/CredentialInfo
 ---
 
 # fixture
 
 ## Connections
-- [[analyzer()]] - `references` [EXTRACTED]
+- [[dot-manager()]] - `references` [EXTRACTED]
+- [[dot-sample_credential()]] - `references` [EXTRACTED]
+- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/CredentialInfo

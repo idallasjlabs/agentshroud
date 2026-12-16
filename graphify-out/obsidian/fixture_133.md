@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ingest_api/configpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-xml_filter()]] - `references` [EXTRACTED]
+- [[router()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

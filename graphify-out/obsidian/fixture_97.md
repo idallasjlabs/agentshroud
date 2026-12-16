@@ -1,23 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestPromptGuard"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/A2AProxy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()]] - `references` [EXTRACTED]
-- [[dot-guard()_1]] - `references` [EXTRACTED]
-- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
-- [[dot-sandbox()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
-- [[dot-store()_3]] - `references` [EXTRACTED]
-- [[dot-token_validator()]] - `references` [EXTRACTED]
+- [[forwarder()_1]] - `references` [EXTRACTED]
+- [[proxy()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

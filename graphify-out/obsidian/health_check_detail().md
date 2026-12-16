@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "StatusResponse"
+community: "fastapi.md"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StatusResponse
+  - community/fastapimd
 ---
 
 # health_check_detail()
@@ -15,7 +15,7 @@ tags:
 - [[AuthRequired_3]] - `references` [EXTRACTED]
 - [[Detailed health check endpoint — authentication required. Returns full system…]] - `rationale_for` [EXTRACTED]
 - [[StatusResponse]] - `uses` [INFERRED]
-- [[get_7]] - `references` [EXTRACTED]
+- [[get_3]] - `references` [EXTRACTED]
 - [[health.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StatusResponse
+#graphify/code #graphify/EXTRACTED #community/fastapimd

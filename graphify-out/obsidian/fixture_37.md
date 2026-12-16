@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "RateLimitGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/RateLimitGuard
 ---
 
 # fixture
 
 ## Connections
-- [[bypass_auth()]] - `references` [EXTRACTED]
-- [[client()_3]] - `references` [EXTRACTED]
+- [[clock()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

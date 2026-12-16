@@ -1,20 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "DataLedger"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/DataLedger
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()]] - `references` [EXTRACTED]
-- [[session_manager()_1]] - `references` [EXTRACTED]
-- [[shared_memory()]] - `references` [EXTRACTED]
-- [[teams()_2]] - `references` [EXTRACTED]
-- [[tmp_workspace()]] - `references` [EXTRACTED]
+- [[_ensure_agentshroud_config_resolvable()]] - `references` [EXTRACTED]
+- [[auth_headers()]] - `references` [EXTRACTED]
+- [[sanitizer()_3]] - `references` [EXTRACTED]
+- [[test_client()]] - `references` [EXTRACTED]
+- [[test_config()]] - `references` [EXTRACTED]
+- [[test_ledger()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/DataLedger

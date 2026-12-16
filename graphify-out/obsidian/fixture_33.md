@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "RateLimitGuard"
+community: "test_credential_injector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/test_credential_injectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[clock()]] - `references` [EXTRACTED]
+- [[injector()]] - `references` [EXTRACTED]
+- [[secrets_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/test_credential_injectorpy

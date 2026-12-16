@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIConfig"
+community: "test_dns_canvas_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/test_dns_canvas_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-_close_middleware_after()]] - `references` [EXTRACTED]
-- [[dot-default_config()]] - `references` [EXTRACTED]
-- [[dot-mock_config()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
-- [[dot-tool_config()]] - `references` [EXTRACTED]
+- [[fake_httpx_client()]] - `references` [EXTRACTED]
+- [[gateway_password()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

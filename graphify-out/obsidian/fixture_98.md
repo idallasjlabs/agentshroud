@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "test_canary.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/test_canarypy
 ---
 
 # fixture
 
 ## Connections
-- [[trust_manager()_3]] - `references` [EXTRACTED]
+- [[canary_pipeline()]] - `references` [EXTRACTED]
+- [[healthy_forwarder()]] - `references` [EXTRACTED]
+- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

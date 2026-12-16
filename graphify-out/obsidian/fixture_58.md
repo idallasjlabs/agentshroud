@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "KillSwitchConfig"
+community: "MCPProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/MCPProxy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_1]] - `references` [EXTRACTED]
-- [[dispatcher()]] - `references` [EXTRACTED]
+- [[config()_2]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

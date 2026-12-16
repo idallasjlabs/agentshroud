@@ -1,19 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustManager"
+community: "patch"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/patch
 ---
 
 # fixture
 
 ## Connections
-- [[hermes_tm()]] - `references` [EXTRACTED]
-- [[ledger()]] - `references` [EXTRACTED]
-- [[openclaw_tm()]] - `references` [EXTRACTED]
-- [[policy()]] - `references` [EXTRACTED]
+- [[dot-client()]] - `references` [EXTRACTED]
+- [[dot-client()_1]] - `references` [EXTRACTED]
+- [[dot-client()_2]] - `references` [EXTRACTED]
+- [[dot-client()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/patch

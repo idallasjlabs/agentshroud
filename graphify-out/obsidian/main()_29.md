@@ -1,21 +1,20 @@
 ---
-source_file: "gateway/skills/scan.py"
+source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "ScanResult"
-location: "L68"
+community: "export-bot-conversations.py"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/export-bot-conversationspy
 ---
 
 # main()
 
 ## Connections
-- [[Recommendation]] - `uses` [INFERRED]
-- [[SkillGuard]] - `calls` [EXTRACTED]
-- [[_build_tree()]] - `calls` [EXTRACTED]
-- [[_print_findings()]] - `calls` [EXTRACTED]
-- [[scan.py]] - `contains` [EXTRACTED]
+- [[_parse_since()_2]] - `calls` [EXTRACTED]
+- [[export-bot-conversations.py]] - `contains` [EXTRACTED]
+- [[export_hermes()]] - `calls` [EXTRACTED]
+- [[export_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

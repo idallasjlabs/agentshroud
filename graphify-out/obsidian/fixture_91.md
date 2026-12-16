@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "IntelReportStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/IntelReportStore
 ---
 
 # fixture
 
 ## Connections
-- [[acl_config()]] - `references` [EXTRACTED]
-- [[enforcer()_2]] - `references` [EXTRACTED]
-- [[group_role_resolver()]] - `references` [EXTRACTED]
-- [[rbac()_5]] - `references` [EXTRACTED]
-- [[teams()_4]] - `references` [EXTRACTED]
+- [[dot-store()]] - `references` [EXTRACTED]
+- [[dot-store_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

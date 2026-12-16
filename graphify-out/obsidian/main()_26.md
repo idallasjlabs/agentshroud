@@ -1,24 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/descriptors.py"
+source_file: "src/interfaces/text_control_center.py"
 type: "code"
-community: "descriptors.py"
-location: "L432"
+community: "ControlCenter"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/ControlCenter
 ---
 
 # main()
 
 ## Connections
-- [[_keychain_has()]] - `calls` [EXTRACTED]
-- [[_keychain_read()]] - `calls` [EXTRACTED]
-- [[_keychain_store()]] - `calls` [EXTRACTED]
-- [[build_manifest()]] - `calls` [EXTRACTED]
-- [[canonical_bytes()]] - `calls` [EXTRACTED]
-- [[descriptors.py]] - `contains` [EXTRACTED]
-- [[test_cli_verify_ok_and_bad_stdin()]] - `calls` [EXTRACTED]
-- [[verify_descriptors()]] - `calls` [EXTRACTED]
+- [[ControlCenter]] - `calls` [EXTRACTED]
+- [[text_control_center.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

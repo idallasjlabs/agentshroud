@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_get_rootkit_events()]] - `calls` [EXTRACTED]
-- [[Any_69]] - `references` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
 - [[Filter alerts to rootkit detection events only. Args alerts List of parsed…]] - `rationale_for` [EXTRACTED]
 - [[generate_summary()_3]] - `calls` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]

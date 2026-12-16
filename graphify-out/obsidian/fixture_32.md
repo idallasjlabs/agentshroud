@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ServiceManager"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/archive_old_events
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
+- [[now()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

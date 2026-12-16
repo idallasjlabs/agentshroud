@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "test_e2e_watchtower.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/test_e2e_watchtowerpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_16]] - `references` [EXTRACTED]
-- [[reset_env_and_task()]] - `references` [EXTRACTED]
+- [[pii_config()_1]] - `references` [EXTRACTED]
+- [[pipeline()_1]] - `references` [EXTRACTED]
+- [[sanitizer()_4]] - `references` [EXTRACTED]
+- [[trust_manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

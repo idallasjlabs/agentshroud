@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "MiddlewareResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/MiddlewareResult
 ---
 
 # fixture
 
 ## Connections
-- [[session_manager()_3]] - `references` [EXTRACTED]
-- [[smm()]] - `references` [EXTRACTED]
-- [[tmp_workspace()_1]] - `references` [EXTRACTED]
-- [[trust_manager()_2]] - `references` [EXTRACTED]
+- [[manager()_2]] - `references` [EXTRACTED]
+- [[session_manager()_1]] - `references` [EXTRACTED]
+- [[temp_workspace()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/MiddlewareResult

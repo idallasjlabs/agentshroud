@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_file_sandbox.py"
+community: "TestRewriteRequestHeaders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandboxpy
+  - community/TestRewriteRequestHeaders
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()_3]] - `references` [EXTRACTED]
-- [[sandbox()]] - `references` [EXTRACTED]
-- [[strict_config()_3]] - `references` [EXTRACTED]
-- [[strict_sandbox()]] - `references` [EXTRACTED]
+- [[bridge_module()]] - `references` [EXTRACTED]
+- [[relay_module()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy
+#graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders

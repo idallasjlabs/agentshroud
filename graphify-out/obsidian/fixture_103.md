@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_watchtower.py"
+community: "TestPathIsolationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/TestPathIsolationManager
 ---
 
 # fixture
 
 ## Connections
-- [[pii_config()_1]] - `references` [EXTRACTED]
-- [[pipeline()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_4]] - `references` [EXTRACTED]
-- [[trust_manager()_4]] - `references` [EXTRACTED]
+- [[dot-config()_4]] - `references` [EXTRACTED]
+- [[dot-manager()_2]] - `references` [EXTRACTED]
+- [[dot-temp_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/TestPathIsolationManager

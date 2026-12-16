@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_redteam_probes.py"
+community: "test_alert_dispatcher_retry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # fixture
 
 ## Connections
-- [[pipeline()_2]] - `references` [EXTRACTED]
+- [[dispatcher()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

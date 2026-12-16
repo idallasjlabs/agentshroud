@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_make_update"
-location: "L5041"
+community: ".test_owner_whoami_uses_local_notice"
+location: "L554"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_update
+  - community/test_owner_whoami_uses_local_notice
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_self_diagnostic_command_is_handled_locally_for_owner()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_whoami_uses_local_notice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_update
+#graphify/code #graphify/EXTRACTED #community/test_owner_whoami_uses_local_notice

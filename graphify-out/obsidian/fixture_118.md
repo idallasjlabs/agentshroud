@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestOpenAPIContract"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOpenAPIContract
+  - community/chatbot/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_3]] - `references` [EXTRACTED]
+- [[app()_1]] - `references` [EXTRACTED]
+- [[client()_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestSkillsReloadEndpoint"
+community: "TestParanoidConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSkillsReloadEndpoint
+  - community/TestParanoidConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_1]] - `references` [EXTRACTED]
+- [[dot-config()]] - `references` [EXTRACTED]
+- [[dot-config()_1]] - `references` [EXTRACTED]
+- [[dot-config()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

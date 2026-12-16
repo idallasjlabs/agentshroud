@@ -1,21 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ingest_api/configpy
 ---
 
 # fixture
 
 ## Connections
-- [[_ensure_agentshroud_config_resolvable()]] - `references` [EXTRACTED]
-- [[auth_headers()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_5]] - `references` [EXTRACTED]
-- [[test_client()]] - `references` [EXTRACTED]
-- [[test_config()]] - `references` [EXTRACTED]
-- [[test_ledger()]] - `references` [EXTRACTED]
+- [[router()_2]] - `references` [EXTRACTED]
+- [[router_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

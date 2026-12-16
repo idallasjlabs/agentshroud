@@ -1,23 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_integration.py"
+community: "TokenValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/TokenValidator
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()_1]] - `references` [EXTRACTED]
-- [[egress_filter()]] - `references` [EXTRACTED]
-- [[encrypted_store()]] - `references` [EXTRACTED]
-- [[full_pipeline_config()]] - `references` [EXTRACTED]
-- [[ledger()_1]] - `references` [EXTRACTED]
-- [[prompt_guard()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_3]] - `references` [EXTRACTED]
-- [[trust_manager()_1]] - `references` [EXTRACTED]
+- [[validator()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

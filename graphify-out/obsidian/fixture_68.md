@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationConfig"
+community: "TestApprovalHardening"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/TestApprovalHardening
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_1]] - `references` [EXTRACTED]
+- [[dot-config()_3]] - `references` [EXTRACTED]
+- [[dot-hardening()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening

@@ -12,12 +12,12 @@ tags:
 # git_guard.py
 
 ## Connections
-- [[Enum_3]] - `imports_from` [EXTRACTED]
+- [[Enum_4]] - `imports_from` [EXTRACTED]
 - [[Git Hook Guard - Security Hardening Module Scan git hooks and package…]] - `rationale_for` [EXTRACTED]
 - [[GitGuard]] - `contains` [EXTRACTED]
 - [[SecurityFinding]] - `contains` [EXTRACTED]
 - [[ThreatLevel]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[scan_repository()]] - `contains` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[test_git_guard.py]] - `imports_from` [EXTRACTED]

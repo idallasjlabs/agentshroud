@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "mgr"
+community: "app"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mgr
+  - community/app
 ---
 
 # fixture
 
 ## Connections
-- [[mgr()_1]] - `references` [EXTRACTED]
+- [[client()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mgr
+#graphify/code #graphify/EXTRACTED #community/app

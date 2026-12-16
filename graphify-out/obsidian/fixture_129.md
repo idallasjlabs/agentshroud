@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_context_integrity.py"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/test_mcp_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_4]] - `references` [EXTRACTED]
-- [[scorer()]] - `references` [EXTRACTED]
+- [[audit()_1]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[inspector()]] - `references` [EXTRACTED]
+- [[passthrough_proxy()]] - `references` [EXTRACTED]
+- [[proxy()_2]] - `references` [EXTRACTED]
+- [[strict_inspector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

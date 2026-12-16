@@ -12,8 +12,8 @@ tags:
 # hermes/skills/i-browser/scripts/browse.py
 
 ## Connections
-- [[Enum_6]] - `imports_from` [EXTRACTED]
-- [[RiskLevel_2]] - `contains` [EXTRACTED]
+- [[Enum_8]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_3]] - `contains` [EXTRACTED]
 - [[SecureBrowser_1]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_1]] - `rationale_for` [EXTRACTED]
 - [[SecurityConfig_1]] - `contains` [EXTRACTED]

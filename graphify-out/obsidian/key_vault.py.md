@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "KeyVault"
+community: "test_key_vault.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/test_key_vaultpy
 ---
 
 # key_vault.py
@@ -21,4 +21,4 @@ tags:
 - [[LeakScanResult]] - `contains` [EXTRACTED]
 - [[test_key_vault.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/EXTRACTED #community/test_key_vaultpy

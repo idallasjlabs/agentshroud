@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "MiddlewareResult"
+community: "TestFullAccessMiddlewareBypass"
 location: "L9512"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/TestFullAccessMiddlewareBypass
 ---
 
 # full_access collaborators must pass through middleware and secondary pipeline…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestFullAccessMiddlewareBypass]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/rationale #graphify/EXTRACTED #community/TestFullAccessMiddlewareBypass

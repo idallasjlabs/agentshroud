@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "test_main_endpoints.py"
+community: "hermes_dashboard_ws_proxy"
 location: "L4923"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # hermes_dashboard_ws_proxy()
@@ -25,4 +25,4 @@ tags:
 - [[upstream()]] - `indirect_call` [INFERRED]
 - [[websocket_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

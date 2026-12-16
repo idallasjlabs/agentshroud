@@ -1,21 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPToolCall"
+community: "TestKillSwitchScript"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/TestKillSwitchScript
 ---
 
 # fixture
 
 ## Connections
-- [[audit()_1]] - `references` [EXTRACTED]
-- [[config()_3]] - `references` [EXTRACTED]
-- [[inspector()]] - `references` [EXTRACTED]
-- [[passthrough_proxy()]] - `references` [EXTRACTED]
-- [[proxy()_1]] - `references` [EXTRACTED]
-- [[strict_inspector()]] - `references` [EXTRACTED]
+- [[dot-script_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

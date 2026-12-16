@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Serve the emergency kill switch page.]] - `rationale_for` [EXTRACTED]
-- [[get_2]] - `references` [EXTRACTED]
+- [[get_4]] - `references` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/managementpy

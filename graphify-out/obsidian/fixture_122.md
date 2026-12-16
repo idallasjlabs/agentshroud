@@ -1,20 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "SubagentMonitor"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/PrivacyPolicyEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()_2]] - `references` [EXTRACTED]
-- [[monitor()_1]] - `references` [EXTRACTED]
-- [[monitor_config()_2]] - `references` [EXTRACTED]
-- [[strict_config()_2]] - `references` [EXTRACTED]
-- [[strict_monitor()]] - `references` [EXTRACTED]
+- [[default_policy()]] - `references` [EXTRACTED]
+- [[enforcer()_3]] - `references` [EXTRACTED]
+- [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

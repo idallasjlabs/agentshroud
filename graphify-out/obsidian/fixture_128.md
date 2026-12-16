@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_context_integrity.py"
+community: "test_edge_network_isolation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/test_edge_network_isolationpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_6]] - `references` [EXTRACTED]
+- [[_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "test_edge_facades.py"
-location: "L162"
+community: "facades.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_facadespy
+  - community/facadespy
 ---
 
 # handler()
 
 ## Connections
-- [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `contains` [EXTRACTED]
+- [[test_pke_status_summary_and_per_feed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy
+#graphify/code #graphify/EXTRACTED #community/facadespy

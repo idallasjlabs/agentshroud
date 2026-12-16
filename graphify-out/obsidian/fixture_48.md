@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_collaborator_tracker.py"
+community: "app"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_trackerpy
+  - community/app
 ---
 
 # fixture
 
 ## Connections
-- [[log_file()]] - `references` [EXTRACTED]
-- [[tracker()_1]] - `references` [EXTRACTED]
+- [[client()_7]] - `references` [EXTRACTED]
+- [[sync_client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_trackerpy
+#graphify/code #graphify/EXTRACTED #community/app

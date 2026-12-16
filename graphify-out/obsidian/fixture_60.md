@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[_module_state_guard()]] - `references` [EXTRACTED]
-- [[client()_11]] - `references` [EXTRACTED]
+- [[client()_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_engine

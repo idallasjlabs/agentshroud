@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan"
+community: "KillSwitchConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/KillSwitchConfig
 ---
 
 # fixture
 
 ## Connections
-- [[client()_10]] - `references` [EXTRACTED]
+- [[config()_1]] - `references` [EXTRACTED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

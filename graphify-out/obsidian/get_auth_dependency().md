@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "test_security.py"
+community: "fastapi.md"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_securitypy
+  - community/fastapimd
 ---
 
 # get_auth_dependency()
@@ -18,4 +18,4 @@ tags:
 - [[dependency()]] - `calls` [EXTRACTED]
 - [[ingest_apiauth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_securitypy
+#graphify/code #graphify/EXTRACTED #community/fastapimd

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_intel_endpoint.py"
+community: "_is_op_reference_allowed"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/_is_op_reference_allowed
 ---
 
 # fixture
 
 ## Connections
-- [[client()_13]] - `references` [EXTRACTED]
+- [[client()_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

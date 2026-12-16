@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Get API key from argument first, then environment.]] - `rationale_for` [EXTRACTED]
 - [[generate_image.py]] - `contains` [EXTRACTED]
-- [[main()_19]] - `calls` [EXTRACTED]
+- [[main()_21]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/generate_imagepy

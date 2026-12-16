@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/manifest.json"
 type: "code"
-community: "browser_specific_settings"
+community: "browser-extension/manifest.json"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser_specific_settings
+  - community/browser-extension/manifestjson
 ---
 
 # id
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gecko]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser_specific_settings
+#graphify/code #graphify/EXTRACTED #community/browser-extension/manifestjson

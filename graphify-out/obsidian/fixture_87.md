@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_is_op_reference_allowed"
+community: "test_telegram_proxy_inbound.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/test_telegram_proxy_inboundpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_12]] - `references` [EXTRACTED]
+- [[_no_owner_mirror()]] - `references` [EXTRACTED]
+- [[_no_real_telegram_network()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy

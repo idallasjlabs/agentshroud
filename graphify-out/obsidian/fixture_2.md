@@ -1,21 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "PIIConfig"
+community: "TrustManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/TrustManager
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_2]] - `references` [EXTRACTED]
-- [[dot-ledger()]] - `references` [EXTRACTED]
-- [[dot-ledger()_1]] - `references` [EXTRACTED]
-- [[dot-pipeline()]] - `references` [EXTRACTED]
-- [[dot-pipeline()_1]] - `references` [EXTRACTED]
-- [[dot-sanitizer()]] - `references` [EXTRACTED]
+- [[hermes_tm()]] - `references` [EXTRACTED]
+- [[ledger()]] - `references` [EXTRACTED]
+- [[openclaw_tm()]] - `references` [EXTRACTED]
+- [[policy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/TrustManager

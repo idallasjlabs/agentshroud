@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Lightweight Gemini API reviewer — no heavy CLI, just REST calls. Usage echo…]] - `rationale_for` [EXTRACTED]
 - [[call_gemini()]] - `contains` [EXTRACTED]
-- [[main()_15]] - `contains` [EXTRACTED]
+- [[main()_16]] - `contains` [EXTRACTED]
 - [[peer-review.sh]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/gemini-reviewpy

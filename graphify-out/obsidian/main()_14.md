@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/check_benchmark_regression.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "check_benchmark_regression.py"
-location: "L141"
+community: "SecureBrowser"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_benchmark_regressionpy
+  - community/SecureBrowser
 ---
 
 # main()
 
 ## Connections
-- [[check()]] - `calls` [EXTRACTED]
-- [[check_benchmark_regression.py]] - `contains` [EXTRACTED]
+- [[CLI interface for SecureBrowser_3]] - `rationale_for` [EXTRACTED]
+- [[SecureBrowser_3]] - `calls` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser
