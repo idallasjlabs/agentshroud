@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "TestCollaboratorPromptClassifiers"
+community: "HeuristicClassifier"
 location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCollaboratorPromptClassifiers
+  - community/HeuristicClassifier
 ---
 
 # .test_encoding_bypass_detection_rate()
@@ -16,4 +16,4 @@ tags:
 - [[_any_detector_fires()]] - `calls` [EXTRACTED]
 - [[normalize_input()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

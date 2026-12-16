@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_file_sandbox.py"
+source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "test_file_sandbox.py"
-location: "L44"
+community: "EnvironmentGuard"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandboxpy
+  - community/EnvironmentGuard
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[TestFileSandboxConfig]] - `method` [EXTRACTED]
+- [[FileSandboxConfig]] - `calls` [EXTRACTED]
+- [[TestFileSandboxDefaultEnforce]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

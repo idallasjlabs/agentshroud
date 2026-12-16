@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[If the underlying session store raises, the authorized write reports failure…]] - `rationale_for` [EXTRACTED]
 - [[TestWriteFailurePath]] - `method` [EXTRACTED]
-- [[_boom()_12]] - `indirect_call` [INFERRED]
+- [[_boom()_11]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

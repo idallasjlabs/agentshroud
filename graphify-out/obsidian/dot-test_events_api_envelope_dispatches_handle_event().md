@@ -20,7 +20,7 @@ tags:
 - [[__anext__()]] - `contains` [EXTRACTED]
 - [[__init__()_17]] - `contains` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_79]] - `references` [EXTRACTED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 - [[events_api envelopes call proxy.handle_event with the payload.]] - `rationale_for` [EXTRACTED]
 - [[send()_4]] - `contains` [EXTRACTED]
 

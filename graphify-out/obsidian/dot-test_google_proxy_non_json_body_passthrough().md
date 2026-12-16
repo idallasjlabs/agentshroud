@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "TestGoogleAPIProxy"
+community: "app"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestGoogleAPIProxy
+  - community/app
 ---
 
 # .test_google_proxy_non_json_body_passthrough()
@@ -17,4 +17,4 @@ tags:
 - [[TestGoogleAPIProxy]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestGoogleAPIProxy
+#graphify/code #graphify/EXTRACTED #community/app

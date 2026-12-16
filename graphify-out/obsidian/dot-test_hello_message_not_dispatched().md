@@ -20,7 +20,7 @@ tags:
 - [[__anext__()_1]] - `contains` [EXTRACTED]
 - [[__init__()_18]] - `contains` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_79]] - `references` [EXTRACTED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 - [[hello messages are silently consumed without calling handle_event.]] - `rationale_for` [EXTRACTED]
 - [[send()_5]] - `contains` [EXTRACTED]
 

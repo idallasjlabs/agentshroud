@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_token"
 location: "L452"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_token
 ---
 
 # .test_escalation_ladder()
@@ -17,4 +17,4 @@ tags:
 - [[_token()_1]] - `calls` [EXTRACTED]
 - [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_token

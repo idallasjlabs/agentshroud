@@ -17,7 +17,7 @@ tags:
 - [[__aexit__()_4]] - `contains` [EXTRACTED]
 - [[_get_wss_url raises RuntimeError when apps.connections.open fails.]] - `rationale_for` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_79]] - `references` [EXTRACTED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 - [[post()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

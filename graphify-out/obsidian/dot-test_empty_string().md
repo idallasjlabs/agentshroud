@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "MetadataGuard"
+community: "test_all_modules_enforce.py"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/test_all_modules_enforcepy
 ---
 
 # .test_empty_string()
@@ -15,4 +15,4 @@ tags:
 - [[dot-shannon_entropy()]] - `calls` [EXTRACTED]
 - [[TestEntropyCalculator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "TestForwardEndpoint"
+community: "app"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestForwardEndpoint
+  - community/app
 ---
 
 # .test_forward_middleware_error_handling()
@@ -17,4 +17,4 @@ tags:
 - [[TestForwardEndpoint]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestForwardEndpoint
+#graphify/code #graphify/EXTRACTED #community/app

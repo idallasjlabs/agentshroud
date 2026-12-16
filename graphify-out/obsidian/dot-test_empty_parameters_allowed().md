@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
 - [[Tool call with no parameters should be accepted.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_9]] - `references` [EXTRACTED]
+- [[asyncio_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

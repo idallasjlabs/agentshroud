@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_html_parse_mode_preserved_without_redaction_placeholders"
+community: "asyncio"
 location: "L2095"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_html_parse_mode_preserved_without_redaction_placeholders
+  - community/asyncio
 ---
 
 # .test_html_parse_mode_preserved_without_redaction_placeholders()
@@ -15,6 +15,6 @@ tags:
 - [[Owner HTML formatting should preserve parse_mode.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_html_parse_mode_preserved_without_redaction_placeholders
+#graphify/code #graphify/EXTRACTED #community/asyncio

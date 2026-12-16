@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "asyncio"
+community: "EgressAction"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/EgressAction
 ---
 
 # .test_deny_is_persisted_to_audit_store()
@@ -15,6 +15,6 @@ tags:
 - [[EgressFilterConfig]] - `calls` [EXTRACTED]
 - [[FakeAuditStore]] - `calls` [EXTRACTED]
 - [[TestAuditStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_83]] - `references` [EXTRACTED]
+- [[asyncio_79]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/EgressAction

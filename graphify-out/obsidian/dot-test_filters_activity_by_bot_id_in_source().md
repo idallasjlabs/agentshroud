@@ -15,7 +15,7 @@ tags:
 - [[TestCollaboratorActivityBotFilter]] - `method` [EXTRACTED]
 - [[_make_app_state()]] - `calls` [EXTRACTED]
 - [[_make_owner_caller()]] - `calls` [EXTRACTED]
-- [[asyncio_54]] - `references` [EXTRACTED]
+- [[asyncio_51]] - `references` [EXTRACTED]
 - [[get_collaborator_activity()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_botspy

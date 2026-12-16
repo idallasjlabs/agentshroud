@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_token"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_token
 ---
 
 # .test_disabled_vendor_gets_nothing()
@@ -16,4 +16,4 @@ tags:
 - [[_profile()_2]] - `calls` [EXTRACTED]
 - [[_token()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_token

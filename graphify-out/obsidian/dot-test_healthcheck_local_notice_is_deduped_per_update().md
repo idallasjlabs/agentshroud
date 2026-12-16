@@ -12,14 +12,14 @@ tags:
 # .test_healthcheck_local_notice_is_deduped_per_update()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[Same Telegram update_id should not trigger repeated local notices.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()_1]] - `calls` [EXTRACTED]
+- [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
-- [[fake_urlopen()_69]] - `contains` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
+- [[fake_urlopen()_64]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_20]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

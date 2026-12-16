@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "test_file_sandbox.py"
+community: "TestSensitivePathBlocking"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandboxpy
+  - community/TestSensitivePathBlocking
 ---
 
 # .test_enforce_blocks_sensitive()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSensitivePathBlocking]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy
+#graphify/code #graphify/EXTRACTED #community/TestSensitivePathBlocking

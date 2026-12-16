@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "downgrade"
-location: "L151"
+community: "version_routes.py"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/downgrade
+  - community/version_routespy
 ---
 
 # .test_dry_run()
 
 ## Connections
-- [[TestDowngrade]] - `method` [EXTRACTED]
-- [[downgrade()]] - `calls` [EXTRACTED]
+- [[TestUpgrade_1]] - `method` [EXTRACTED]
+- [[list_versions()]] - `calls` [EXTRACTED]
+- [[upgrade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/downgrade
+#graphify/code #graphify/EXTRACTED #community/version_routespy

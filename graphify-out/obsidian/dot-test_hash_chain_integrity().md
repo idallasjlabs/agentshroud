@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "TestAuditStore"
+community: "AuditStore"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuditStore
+  - community/AuditStore
 ---
 
 # .test_hash_chain_integrity()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test hash chain maintains integrity.]] - `rationale_for` [EXTRACTED]
 - [[TestAuditStore]] - `method` [EXTRACTED]
-- [[asyncio_57]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuditStore
+#graphify/code #graphify/EXTRACTED #community/AuditStore

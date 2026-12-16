@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "MiddlewareResult"
+community: "MiddlewareManager"
 location: "L1016"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/MiddlewareManager
 ---
 
 # .test_denied_with_reason()
@@ -15,4 +15,4 @@ tags:
 - [[MiddlewareResult]] - `calls` [EXTRACTED]
 - [[TestMiddlewareResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

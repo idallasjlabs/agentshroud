@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "test_session_manager.py"
+community: "TestSessionIsolation"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_managerpy
+  - community/TestSessionIsolation
 ---
 
 # .test_default_trust_level_is_untrusted()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSessionIsolation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_managerpy
+#graphify/code #graphify/EXTRACTED #community/TestSessionIsolation

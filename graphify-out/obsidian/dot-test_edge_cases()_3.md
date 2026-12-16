@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test edge cases and error conditions._2]] - `rationale_for` [EXTRACTED]
-- [[TestToolChainAnalyzer]] - `method` [EXTRACTED]
+- [[TestToolChainAnalyzer_1]] - `method` [EXTRACTED]
 - [[failing_callback()]] - `indirect_call` [INFERRED]
 - [[working_callback()]] - `indirect_call` [INFERRED]
 
