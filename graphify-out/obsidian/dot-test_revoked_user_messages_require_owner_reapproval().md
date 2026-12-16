@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[Revoked users should be routed into owner re-approval workflow.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]

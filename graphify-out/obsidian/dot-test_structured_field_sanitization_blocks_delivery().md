@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "AsyncMock"
+community: "_make_proxy"
 location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/_make_proxy
 ---
 
 # .test_structured_field_sanitization_blocks_delivery()
@@ -16,8 +16,8 @@ tags:
 - [[If the pipeline wants to redact inside blocks JSON, delivery is blocked…]] - `rationale_for` [EXTRACTED]
 - [[TestMultiFieldOutboundScanning]] - `method` [EXTRACTED]
 - [[_make_proxy()_3]] - `calls` [EXTRACTED]
-- [[asyncio_57]] - `references` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
 - [[scan()_3]] - `contains` [EXTRACTED]
 - [[scan()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AsyncMock
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

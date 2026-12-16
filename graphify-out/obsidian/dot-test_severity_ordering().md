@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "SecurityEvent"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/SecurityEvent
 ---
 
 # .test_severity_ordering()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSecurityEvent]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/SecurityEvent

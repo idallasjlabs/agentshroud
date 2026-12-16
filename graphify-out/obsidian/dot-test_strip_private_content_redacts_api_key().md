@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "TeamsConfig"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/TeamsConfig
 ---
 
 # .test_strip_private_content_redacts_api_key()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_strip_private_content()]] - `calls` [EXTRACTED]
 - [[TestPrivateContentDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

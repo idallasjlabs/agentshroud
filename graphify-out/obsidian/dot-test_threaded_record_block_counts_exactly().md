@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
-- [[TestConcurrency_1]] - `method` [EXTRACTED]
+- [[TestConcurrency]] - `method` [EXTRACTED]
 - [[hammer()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

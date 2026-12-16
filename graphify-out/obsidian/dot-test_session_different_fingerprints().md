@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "deep_security_test"
+community: "Session"
 location: "L420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Session
 ---
 
 # .test_session_different_fingerprints()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Different fingerprints should create different sessions.]] - `rationale_for` [EXTRACTED]
 - [[Session]] - `calls` [EXTRACTED]
-- [[TestAuth_1]] - `method` [EXTRACTED]
+- [[TestAuth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/Session

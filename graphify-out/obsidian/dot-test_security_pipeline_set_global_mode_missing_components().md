@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "TestObservatoryMode"
+community: "test_observatory_mode.py"
 location: "L389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestObservatoryMode
+  - community/test_observatory_modepy
 ---
 
 # .test_security_pipeline_set_global_mode_missing_components()
@@ -16,4 +16,4 @@ tags:
 - [[Test set_global_mode handles missing components gracefully.]] - `rationale_for` [EXTRACTED]
 - [[TestObservatoryMode]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestObservatoryMode
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

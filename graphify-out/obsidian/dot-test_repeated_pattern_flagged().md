@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_guard.py"
 type: "code"
-community: "context_guard.py"
+community: "middleware.py"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/middlewarepy
 ---
 
 # .test_repeated_pattern_flagged()
@@ -15,4 +15,4 @@ tags:
 - [[TestCheckMessage]] - `method` [EXTRACTED]
 - [[check_message()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

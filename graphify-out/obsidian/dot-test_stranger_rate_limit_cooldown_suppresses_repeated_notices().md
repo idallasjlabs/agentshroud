@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[Repeated rate-limited messages within the cooldown window send at most one…]] - `rationale_for` [EXTRACTED]
 - [[TestStrangerRateLimit]] - `method` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]

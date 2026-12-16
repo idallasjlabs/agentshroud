@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ServiceManager]] - `calls` [EXTRACTED]
-- [[TestGetEngine_1]] - `method` [EXTRACTED]
-- [[_boom()_6]] - `indirect_call` [INFERRED]
+- [[TestGetEngine]] - `method` [EXTRACTED]
+- [[_boom()_4]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

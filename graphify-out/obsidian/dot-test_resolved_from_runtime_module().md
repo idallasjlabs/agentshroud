@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[ServiceManager]] - `calls` [EXTRACTED]
-- [[TestGetEngine_1]] - `method` [EXTRACTED]
+- [[TestGetEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

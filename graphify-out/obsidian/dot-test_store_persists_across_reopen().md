@@ -16,6 +16,6 @@ tags:
 - [[ApprovalStore]] - `calls` [EXTRACTED]
 - [[Items survive store closereopen cycle.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_80]] - `references` [EXTRACTED]
+- [[asyncio_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

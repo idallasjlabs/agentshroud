@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_run_forward"
+community: "test_telegram_proxy_outbound.py"
 location: "L5471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_forward
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # .test_second_failure_is_raised_not_retried_again()
@@ -16,4 +16,4 @@ tags:
 - [[_eof()]] - `calls` [EXTRACTED]
 - [[_run_forward()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_forward
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "load_config"
+community: "asyncio"
 location: "L361"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/asyncio
 ---
 
 # .test_status_has_security_headers()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[GET status should include security headers]] - `rationale_for` [EXTRACTED]
 - [[TestGlobalSecurityHeaders]] - `method` [EXTRACTED]
-- [[asyncio_88]] - `references` [EXTRACTED]
+- [[asyncio_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/asyncio

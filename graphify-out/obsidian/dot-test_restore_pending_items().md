@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # .test_restore_pending_items()
@@ -16,7 +16,7 @@ tags:
 - [[ApprovalStore]] - `calls` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
 - [[Test that pending items are restored after restart.]] - `rationale_for` [EXTRACTED]
-- [[TestPersistence_2]] - `method` [EXTRACTED]
-- [[asyncio_40]] - `references` [EXTRACTED]
+- [[TestPersistence_1]] - `method` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

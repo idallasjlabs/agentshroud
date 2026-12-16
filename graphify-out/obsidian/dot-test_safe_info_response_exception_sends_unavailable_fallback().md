@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Exception in safe-info response should still deliver unavailable notice.]] - `rationale_for` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `method` [EXTRACTED]
 - [[always_raise()]] - `indirect_call` [INFERRED]
 - [[asyncio_59]] - `references` [EXTRACTED]

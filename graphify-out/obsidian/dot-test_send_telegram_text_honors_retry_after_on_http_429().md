@@ -12,11 +12,11 @@ tags:
 # .test_send_telegram_text_honors_retry_after_on_http_429()
 
 ## Connections
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_send_telegram_text should honor Telegram retry_after when rate limited.]] - `rationale_for` [EXTRACTED]
 - [[asyncio_59]] - `references` [EXTRACTED]
-- [[fake_sleep()_2]] - `indirect_call` [INFERRED]
+- [[fake_sleep()]] - `indirect_call` [INFERRED]
 - [[fake_urlopen()_75]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
 

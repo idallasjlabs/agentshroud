@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
 community: "FakeKeychain"
-location: "L268"
+location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
