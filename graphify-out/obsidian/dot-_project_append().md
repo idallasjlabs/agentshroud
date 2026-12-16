@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_hub_insert()]] - `calls` [EXTRACTED]
 - [[dot-_wrap()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[ObsidianVault]] - `method` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 

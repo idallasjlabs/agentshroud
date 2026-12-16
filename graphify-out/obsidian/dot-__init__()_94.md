@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
 community: "test_mcp_proxy.py"
-location: "L230"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,12 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[ConnectionPool]] - `calls` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
-- [[MCPAuditTrail]] - `references` [EXTRACTED]
-- [[MCPInspector]] - `references` [EXTRACTED]
-- [[MCPPermissionManager]] - `references` [EXTRACTED]
-- [[MCPProxy]] - `method` [EXTRACTED]
-- [[MCPProxyConfig]] - `references` [EXTRACTED]
+- [[MCPServerConfig]] - `references` [EXTRACTED]
+- [[StdioConnection]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

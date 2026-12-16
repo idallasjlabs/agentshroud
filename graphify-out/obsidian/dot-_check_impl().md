@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "EgressFilter"
+community: "._check_impl"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/_check_impl
 ---
 
 # ._check_impl()
@@ -23,4 +23,4 @@ tags:
 - [[EgressAttempt]] - `references` [EXTRACTED]
 - [[EgressFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/_check_impl

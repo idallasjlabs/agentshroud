@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_a2a_policy.py"
+source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "_LegacyStubApprovalQueue"
-location: "L388"
+community: "test_cli_coverage.py"
+location: "L680"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_LegacyStubApprovalQueue
+  - community/test_cli_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_LegacyStubApprovalQueue]] - `method` [EXTRACTED]
+- [[_FakeConnect]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_LegacyStubApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy

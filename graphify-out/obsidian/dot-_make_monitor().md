@@ -20,7 +20,7 @@ tags:
 - [[dot-test_verification_log_written()]] - `calls` [EXTRACTED]
 - [[KillSwitchConfig]] - `calls` [EXTRACTED]
 - [[KillSwitchMonitor]] - `calls` [EXTRACTED]
-- [[Path_6]] - `references` [EXTRACTED]
+- [[Path_8]] - `references` [EXTRACTED]
 - [[TestKillSwitchVerification]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestKillSwitchVerification

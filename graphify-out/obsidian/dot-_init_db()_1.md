@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/drift_detector.py"
+source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "test_security_audit.py"
-location: "L69"
+community: "test_telegram_replay.py"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_telegram_replaypy
 ---
 
 # ._init_db()
 
 ## Connections
-- [[dot-__init__()_19]] - `calls` [EXTRACTED]
-- [[DriftDetector]] - `method` [EXTRACTED]
+- [[dot-__init__()_28]] - `calls` [EXTRACTED]
+- [[UpdateReplayBuffer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

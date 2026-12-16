@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/drift_detector.py"
+source_file: "gateway/proxy/telegram_replay.py"
 type: "code"
-community: "test_security_audit.py"
-location: "L308"
+community: "test_telegram_replay.py"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_telegram_replaypy
 ---
 
 # .close()
 
 ## Connections
-- [[DriftDetector]] - `method` [EXTRACTED]
+- [[Close the SQLite connection (idempotent).]] - `rationale_for` [EXTRACTED]
+- [[UpdateReplayBuffer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

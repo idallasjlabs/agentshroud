@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "RBACConfig"
+community: "Role"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Role
 ---
 
 # .check_tool_permission()
@@ -18,4 +18,4 @@ tags:
 - [[RBACManager]] - `method` [EXTRACTED]
 - [[ToolTier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Role

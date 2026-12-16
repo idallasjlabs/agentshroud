@@ -17,7 +17,7 @@ tags:
 - [[dot-_scan_pyproject_toml()]] - `calls` [EXTRACTED]
 - [[Analyze file content for malicious patterns.]] - `rationale_for` [EXTRACTED]
 - [[GitGuard]] - `method` [EXTRACTED]
-- [[Path_47]] - `references` [EXTRACTED]
+- [[Path_46]] - `references` [EXTRACTED]
 - [[SecurityFinding]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityFinding

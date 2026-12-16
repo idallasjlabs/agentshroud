@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-format_hardened_message()]] - `calls` [EXTRACTED]
-- [[Any_39]] - `references` [EXTRACTED]
+- [[Any_35]] - `references` [EXTRACTED]
 - [[ApprovalHardening]] - `method` [EXTRACTED]
 - [[Format parameters with risk highlighting.]] - `rationale_for` [EXTRACTED]
 

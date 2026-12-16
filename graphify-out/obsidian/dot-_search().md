@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_check()_1]] - `calls` [EXTRACTED]
 - [[dot-_client()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[ObsidianVault]] - `method` [EXTRACTED]
 - [[assert_vault_readable()]] - `calls` [EXTRACTED]
 

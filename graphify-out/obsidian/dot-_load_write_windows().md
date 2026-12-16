@@ -12,7 +12,7 @@ tags:
 # ._load_write_windows()
 
 ## Connections
-- [[dot-__init__()_134]] - `calls` [EXTRACTED]
+- [[dot-__init__()_135]] - `calls` [EXTRACTED]
 - [[Load active write windows from disk.]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
 

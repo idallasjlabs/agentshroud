@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "_secure_zero"
+community: "EncryptedStore"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_secure_zero
+  - community/EncryptedStore
 ---
 
 # .encrypt_b64()
@@ -16,4 +16,4 @@ tags:
 - [[Encrypt and return as base64-encoded string.]] - `rationale_for` [EXTRACTED]
 - [[EncryptedStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_secure_zero
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

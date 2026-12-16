@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "SOCWebSocketHandler"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/SOCWebSocketHandler
 ---
 
 # ._send_event()
@@ -17,4 +17,4 @@ tags:
 - [[SOCWebSocketHandler]] - `method` [EXTRACTED]
 - [[WSEvent]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

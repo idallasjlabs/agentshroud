@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "MemoryTokenStorage"
-location: "L68"
+community: "LLMProxy"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryTokenStorage
+  - community/LLMProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[MemoryTokenStorage]] - `method` [EXTRACTED]
+- [[LLMProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MemoryTokenStorage
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

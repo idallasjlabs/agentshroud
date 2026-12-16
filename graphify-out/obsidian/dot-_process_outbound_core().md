@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-blocked()]] - `indirect_call` [INFERRED]
-- [[dot-process_outbound()_3]] - `calls` [EXTRACTED]
-- [[Any_23]] - `references` [EXTRACTED]
+- [[dot-process_outbound()_1]] - `calls` [EXTRACTED]
+- [[Any_16]] - `references` [EXTRACTED]
 - [[PipelineResult]] - `calls` [EXTRACTED]
 - [[Process an outbound response through the security pipeline.]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "EdgeStore"
+community: "call_pipeline.py"
 location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/call_pipelinepy
 ---
 
 # .call_tool()
@@ -20,7 +20,7 @@ tags:
 - [[dot-_scrub()]] - `calls` [EXTRACTED]
 - [[dot-_strike()]] - `calls` [EXTRACTED]
 - [[dot-_visible_tools()]] - `calls` [EXTRACTED]
-- [[Any_42]] - `references` [EXTRACTED]
+- [[Any_61]] - `references` [EXTRACTED]
 - [[ApprovalContext]] - `calls` [EXTRACTED]
 - [[CallContext]] - `calls` [EXTRACTED]
 - [[EdgeCallPipeline]] - `method` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[_write_budget()]] - `calls` [EXTRACTED]
 - [[canonical_bytes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

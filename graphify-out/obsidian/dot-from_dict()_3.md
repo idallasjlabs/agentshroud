@@ -1,22 +1,21 @@
 ---
-source_file: "gateway/security/session_manager.py"
+source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "UserSession"
-location: "L85"
+community: "FileIntegrityRecord"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSession
+  - community/FileIntegrityRecord
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-_load_sessions()]] - `calls` [EXTRACTED]
-- [[dot-test_session_to_dict_and_back()]] - `calls` [EXTRACTED]
-- [[Any_14]] - `references` [EXTRACTED]
-- [[ConversationMessage]] - `calls` [EXTRACTED]
-- [[Create session from dictionary.]] - `rationale_for` [EXTRACTED]
-- [[UserSession]] - `method` [EXTRACTED]
+- [[dot-_load_integrity_database()]] - `calls` [EXTRACTED]
+- [[Any_6]] - `references` [EXTRACTED]
+- [[Create from dictionary for JSON deserialization.]] - `rationale_for` [EXTRACTED]
+- [[FileIntegrityRecord]] - `method` [EXTRACTED]
+- [[ModificationSource]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSession
+#graphify/code #graphify/EXTRACTED #community/FileIntegrityRecord

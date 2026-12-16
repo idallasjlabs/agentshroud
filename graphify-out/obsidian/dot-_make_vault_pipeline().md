@@ -21,6 +21,6 @@ tags:
 - [[KeyVault]] - `calls` [EXTRACTED]
 - [[KeyVaultConfig]] - `calls` [EXTRACTED]
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
-- [[TestKeyLeakDetection_1]] - `method` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecurityPipeline

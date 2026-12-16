@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "._filter_outbound"
 location: "L2923"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/_filter_outbound
 ---
 
 # ._resolve_text_field()
@@ -17,9 +17,9 @@ tags:
 - [[dot-_suppress_duplicate_system_notice()]] - `calls` [EXTRACTED]
 - [[dot-test_resolve_text_field_falls_back_to_first_string_when_all_empty()]] - `calls` [EXTRACTED]
 - [[dot-test_resolve_text_field_prefers_first_non_empty_field()]] - `calls` [EXTRACTED]
-- [[Any_84]] - `references` [EXTRACTED]
+- [[Any_82]] - `references` [EXTRACTED]
 - [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 - [[normalize_input()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/_filter_outbound

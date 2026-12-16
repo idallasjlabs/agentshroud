@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "._sanitize_reason"
+community: "test_round2_hardening.py"
 location: "L1063"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sanitize_reason
+  - community/test_round2_hardeningpy
 ---
 
 # ._sanitize_reason()
@@ -20,4 +20,4 @@ tags:
 - [[Strip internal paths and module names from block reasons before user display.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sanitize_reason
+#graphify/code #graphify/EXTRACTED #community/test_round2_hardeningpy

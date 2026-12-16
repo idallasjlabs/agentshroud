@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_collaborator_revoke_command_is_blocked"
+community: "asyncio"
 location: "L9032"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_revoke_command_is_blocked
+  - community/asyncio
 ---
 
 # ._make_proxy()
@@ -18,4 +18,4 @@ tags:
 - [[fake_notify()]] - `contains` [EXTRACTED]
 - [[fake_notify()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_revoke_command_is_blocked
+#graphify/code #graphify/EXTRACTED #community/asyncio

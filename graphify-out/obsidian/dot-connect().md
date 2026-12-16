@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Accept a WebSocket connection and add to connected set.]] - `rationale_for` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
-- [[WebSocket]] - `references` [EXTRACTED]
+- [[WebSocket_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "MiddlewareManager"
+community: "PIIConfig"
 location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/PIIConfig
 ---
 
 # ._close_middleware_after()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestMiddlewareIntegration]] - `method` [EXTRACTED]
 - [[Track every MiddlewareManager instantiated in this class and close its sqlite-…]] - `rationale_for` [EXTRACTED]
-- [[fixture]] - `references` [EXTRACTED]
+- [[fixture_1]] - `references` [EXTRACTED]
 - [[tracker()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

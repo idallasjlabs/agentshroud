@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "MiddlewareManager"
+community: "PIIConfig"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/PIIConfig
 ---
 
 # ._sanitize_presidio()
@@ -19,4 +19,4 @@ tags:
 - [[Sanitize using Microsoft Presidio Wraps synchronous Presidio calls in…]] - `rationale_for` [EXTRACTED]
 - [[_analyze_and_anonymize()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

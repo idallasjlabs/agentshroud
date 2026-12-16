@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "lifespan.py"
+community: "XMLLeakFilter"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/XMLLeakFilter
 ---
 
 # .filter_response()
@@ -16,4 +16,4 @@ tags:
 - [[FilterResult]] - `calls` [EXTRACTED]
 - [[XMLLeakFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/XMLLeakFilter

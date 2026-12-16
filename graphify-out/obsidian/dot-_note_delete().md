@@ -17,7 +17,7 @@ tags:
 - [[dot-_get()]] - `calls` [EXTRACTED]
 - [[dot-_note_path()]] - `calls` [EXTRACTED]
 - [[dot-_url()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[ObsidianVault]] - `method` [EXTRACTED]
 - [[assert_vault_writable()]] - `calls` [EXTRACTED]
 

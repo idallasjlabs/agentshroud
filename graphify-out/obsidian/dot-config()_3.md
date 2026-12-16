@@ -15,6 +15,6 @@ tags:
 - [[ApprovalHardeningConfig]] - `calls` [EXTRACTED]
 - [[Create test configuration.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalHardening]] - `method` [EXTRACTED]
-- [[fixture_59]] - `references` [EXTRACTED]
+- [[fixture_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/config

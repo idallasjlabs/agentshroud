@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "_h"
+community: "EdgeStore"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_h
+  - community/EdgeStore
 ---
 
 # ._one()
 
 ## Connections
 - [[dot-approval_for_ticket()]] - `calls` [EXTRACTED]
-- [[dot-get_client()_2]] - `calls` [EXTRACTED]
+- [[dot-get_client()]] - `calls` [EXTRACTED]
 - [[dot-has_jti()]] - `calls` [EXTRACTED]
 - [[dot-jti_issued()]] - `calls` [EXTRACTED]
 - [[dot-killed_reason()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[dot-rotate_refresh()]] - `calls` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_h
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

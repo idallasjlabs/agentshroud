@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: ".from_source"
+community: "ManifestEntry"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/from_source
+  - community/ManifestEntry
 ---
 
 # .from_file()
@@ -20,4 +20,4 @@ tags:
 - [[ManifestEntry]] - `method` [EXTRACTED]
 - [[Path_78]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/from_source
+#graphify/code #graphify/EXTRACTED #community/ManifestEntry

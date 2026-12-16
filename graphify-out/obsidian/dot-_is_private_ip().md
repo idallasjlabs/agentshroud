@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_is_ssrf()]] - `calls` [EXTRACTED]
-- [[dot-analyze()_1]] - `calls` [EXTRACTED]
+- [[dot-analyze()]] - `calls` [EXTRACTED]
 - [[Check if an IP address is privatereservedloopback.]] - `rationale_for` [EXTRACTED]
 - [[URLAnalyzer]] - `method` [EXTRACTED]
 

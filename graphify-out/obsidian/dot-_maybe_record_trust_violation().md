@@ -12,8 +12,8 @@ tags:
 # ._maybe_record_trust_violation()
 
 ## Connections
-- [[dot-process_inbound()_4]] - `calls` [EXTRACTED]
-- [[dot-process_outbound()_3]] - `calls` [EXTRACTED]
+- [[dot-process_inbound()_2]] - `calls` [EXTRACTED]
+- [[dot-process_outbound()_1]] - `calls` [EXTRACTED]
 - [[PipelineResult]] - `references` [EXTRACTED]
 - [[Record a trust-score violation and propagate cross-bot decay. Called once,…]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `method` [EXTRACTED]

@@ -16,7 +16,7 @@ tags:
 - [[dot-anomaly_detection()]] - `calls` [EXTRACTED]
 - [[dot-get_status()_1]] - `calls` [EXTRACTED]
 - [[dot-heartbeat_check()]] - `calls` [EXTRACTED]
-- [[Any_54]] - `references` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
 - [[Get current system statistics.]] - `rationale_for` [EXTRACTED]
 - [[KillSwitchMonitor]] - `method` [EXTRACTED]
 

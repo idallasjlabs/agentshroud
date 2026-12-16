@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/memory_lifecycle.py"
+source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "ContentThreat"
-location: "L50"
+community: "TrustLevel"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContentThreat
+  - community/TrustLevel
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[ContentThreat]] - `method` [EXTRACTED]
+- [[TrustConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContentThreat
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

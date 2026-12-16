@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
 community: "test_mcp_proxy.py"
-location: "L201"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[ConnectionPool]] - `method` [EXTRACTED]
+- [[HttpSseConnection]] - `method` [EXTRACTED]
+- [[MCPServerConfig]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

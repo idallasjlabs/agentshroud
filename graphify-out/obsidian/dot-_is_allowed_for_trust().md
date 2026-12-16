@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "outbound_filter.py"
+community: "OutboundInfoFilter"
 location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/outbound_filterpy
+  - community/OutboundInfoFilter
 ---
 
 # ._is_allowed_for_trust()
@@ -17,4 +17,4 @@ tags:
 - [[InfoCategory]] - `references` [EXTRACTED]
 - [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/outbound_filterpy
+#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/ingest_api/email_service.py"
+source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
 community: "GatewayEmailService"
-location: "L51"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[GatewayEmailService]] - `method` [EXTRACTED]
-- [[TransportFactory]] - `references` [EXTRACTED]
+- [[_FakeSmtp]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GatewayEmailService
