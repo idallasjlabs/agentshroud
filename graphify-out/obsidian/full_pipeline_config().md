@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "test_security_integration.py"
+community: "test_security_audit.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_security_integrationpy
+  - community/test_security_auditpy
 ---
 
 # full_pipeline_config()
@@ -18,7 +18,7 @@ tags:
 - [[LedgerConfig]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_75]] - `references` [EXTRACTED]
+- [[fixture_13]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_security_integrationpy
+#graphify/code #graphify/INFERRED #community/test_security_auditpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "FakeRBAC"
+community: "_make_update"
 location: "L410"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/FakeRBAC
+  - community/_make_update
 ---
 
 # fake_urlopen()
@@ -88,4 +88,4 @@ tags:
 - [[dot-test_send_telegram_text_honors_retry_after_on_http_429()]] - `indirect_call` [INFERRED]
 - [[dot-test_stranger_rate_limit_notice_includes_reset_time()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/FakeRBAC
+#graphify/code #graphify/INFERRED #community/_make_update

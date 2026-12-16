@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "_no_owner_mirror"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/_no_owner_mirror
 ---
 
 # fixture
 
 ## Connections
-- [[bypass_auth()_1]] - `references` [EXTRACTED]
-- [[client()_6]] - `references` [EXTRACTED]
+- [[_no_owner_mirror()]] - `references` [EXTRACTED]
+- [[_no_real_telegram_network()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/_no_owner_mirror

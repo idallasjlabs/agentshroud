@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "test_soc_edge.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/test_soc_edgepy
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()_1]] - `references` [EXTRACTED]
-- [[client()_14]] - `references` [EXTRACTED]
+- [[client()_11]] - `references` [EXTRACTED]
+- [[edge()_1]] - `references` [EXTRACTED]
+- [[holder()]] - `references` [EXTRACTED]
+- [[state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

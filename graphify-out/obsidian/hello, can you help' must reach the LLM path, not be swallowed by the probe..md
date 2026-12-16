@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "._make_proxy"
 location: "L9435"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/_make_proxy
 ---
 
 # hello, can you help?' must reach the LLM path, not be swallowed by the probe.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_partial_phrase_does_not_trigger_probe()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/_make_proxy

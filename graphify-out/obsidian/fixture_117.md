@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolResultInjectionScanner"
+community: "EgressPolicy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/EgressPolicy
 ---
 
 # fixture
 
 ## Connections
-- [[scanner()]] - `references` [EXTRACTED]
+- [[pipeline()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

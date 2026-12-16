@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "patch"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/patch
+  - community/DelegationPrivilege
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()]] - `references` [EXTRACTED]
-- [[dot-client()_1]] - `references` [EXTRACTED]
-- [[dot-client()_2]] - `references` [EXTRACTED]
-- [[dot-client()_3]] - `references` [EXTRACTED]
+- [[mgr()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/patch
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

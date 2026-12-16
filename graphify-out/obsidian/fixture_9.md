@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "OAuthSecurityValidator"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[validator()]] - `references` [EXTRACTED]
+- [[bus()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -12,10 +12,10 @@ tags:
 # email_send_owner()
 
 ## Connections
-- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
 - [[EmailSendRequest]] - `uses` [INFERRED]
 - [[OwnerEmailRequest]] - `references` [EXTRACTED]
-- [[Request_7]] - `references` [EXTRACTED]
+- [[Request_8]] - `references` [EXTRACTED]
 - [[Send an email to the owner without exposing the recipient address in the…]] - `rationale_for` [EXTRACTED]
 - [[email_send()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]

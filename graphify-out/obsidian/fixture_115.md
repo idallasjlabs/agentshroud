@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "test_alert_dispatcher_retry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/test_alert_dispatcher_retrypy
 ---
 
 # fixture
 
 ## Connections
-- [[enhanced_mfa_queue()]] - `references` [EXTRACTED]
-- [[now()_11]] - `references` [EXTRACTED]
+- [[dispatcher()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy

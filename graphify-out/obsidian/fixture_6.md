@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "run"
+community: "test_resource_guard_limits.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/test_resource_guard_limitspy
 ---
 
 # fixture
 
 ## Connections
-- [[prompt_protection()]] - `references` [EXTRACTED]
-- [[sample_protected_content()]] - `references` [EXTRACTED]
+- [[guard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

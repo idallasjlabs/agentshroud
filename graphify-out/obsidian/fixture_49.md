@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestParanoidConfig"
+community: "_write"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestParanoidConfig
+  - community/_write
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()]] - `references` [EXTRACTED]
-- [[dot-config()_1]] - `references` [EXTRACTED]
-- [[dot-config()_2]] - `references` [EXTRACTED]
+- [[_no_enable_env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig
+#graphify/code #graphify/EXTRACTED #community/_write

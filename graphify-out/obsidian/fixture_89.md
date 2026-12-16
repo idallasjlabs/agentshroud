@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupApprovalRouter"
+community: "ServerConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupApprovalRouter
+  - community/ServerConfig
 ---
 
 # fixture
 
 ## Connections
-- [[mock_send_message()]] - `references` [EXTRACTED]
-- [[router()]] - `references` [EXTRACTED]
-- [[router_with_sent()]] - `references` [EXTRACTED]
+- [[framework()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

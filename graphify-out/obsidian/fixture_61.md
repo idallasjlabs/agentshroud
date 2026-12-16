@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "KeyRotationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/KeyRotationManager
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()]] - `references` [EXTRACTED]
-- [[queue_config()]] - `references` [EXTRACTED]
+- [[dot-manager()]] - `references` [EXTRACTED]
+- [[dot-sample_credential()]] - `references` [EXTRACTED]
+- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

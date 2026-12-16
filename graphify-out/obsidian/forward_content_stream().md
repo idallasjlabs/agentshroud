@@ -12,10 +12,10 @@ tags:
 # forward_content_stream()
 
 ## Connections
-- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
 - [[ForwardError]] - `uses` [INFERRED]
 - [[ForwardRequest]] - `uses` [INFERRED]
-- [[Request_7]] - `references` [EXTRACTED]
+- [[Request_8]] - `references` [EXTRACTED]
 - [[Streaming variant of forward for OpenAI-compat agents (Hermes). Same inbound…]] - `rationale_for` [EXTRACTED]
 - [[_event_stream()]] - `contains` [EXTRACTED]
 - [[_process_inbound()]] - `calls` [EXTRACTED]

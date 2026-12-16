@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_is_op_reference_allowed"
+community: "KillSwitchMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/KillSwitchMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[client()_12]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

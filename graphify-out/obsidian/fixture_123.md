@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "ContextGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/ContextGuard
 ---
 
 # fixture
 
 ## Connections
-- [[dispatcher()_1]] - `references` [EXTRACTED]
+- [[guard()_4]] - `references` [EXTRACTED]
+- [[scorer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

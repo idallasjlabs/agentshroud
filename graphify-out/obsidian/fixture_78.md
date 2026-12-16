@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_voice_gateway.py"
+community: "_is_op_reference_allowed"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/_is_op_reference_allowed
 ---
 
 # fixture
 
 ## Connections
-- [[_reset_reply_resume()]] - `references` [EXTRACTED]
+- [[client()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_chat_completions_alias.py"
+community: "test_api_contract_fuzz.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_chat_completions_aliaspy
+  - community/test_api_contract_fuzzpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_1]] - `references` [EXTRACTED]
+- [[client()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_chat_completions_aliaspy
+#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy

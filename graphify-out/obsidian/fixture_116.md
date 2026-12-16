@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "MetadataGuard"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/SubagentMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_5]] - `references` [EXTRACTED]
+- [[default_config()_4]] - `references` [EXTRACTED]
+- [[monitor()_1]] - `references` [EXTRACTED]
+- [[monitor_config()_2]] - `references` [EXTRACTED]
+- [[strict_config()_3]] - `references` [EXTRACTED]
+- [[strict_monitor()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

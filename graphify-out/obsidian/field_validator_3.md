@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/ingest_api/mainpy
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-validate_default_url()]] - `references` [EXTRACTED]
-- [[dot-validate_targets()]] - `references` [EXTRACTED]
+- [[dot-body_not_empty()]] - `references` [EXTRACTED]
+- [[dot-content_not_empty()]] - `references` [EXTRACTED]
+- [[dot-path_not_empty()]] - `references` [EXTRACTED]
+- [[dot-subject_not_empty()]] - `references` [EXTRACTED]
+- [[dot-validate_base64()]] - `references` [EXTRACTED]
+- [[dot-validate_source()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

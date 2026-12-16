@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/test_soc_realtime_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[acl_config()]] - `references` [EXTRACTED]
-- [[enforcer()_2]] - `references` [EXTRACTED]
-- [[group_role_resolver()]] - `references` [EXTRACTED]
-- [[rbac()_4]] - `references` [EXTRACTED]
-- [[teams()_3]] - `references` [EXTRACTED]
+- [[clean_auth_env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

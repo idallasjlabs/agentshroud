@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_engine"
+community: "KeyRotationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_engine
+  - community/KeyRotationManager
 ---
 
 # fixture
 
 ## Connections
-- [[_module_state_guard()]] - `references` [EXTRACTED]
-- [[client()_9]] - `references` [EXTRACTED]
+- [[manager()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_engine
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

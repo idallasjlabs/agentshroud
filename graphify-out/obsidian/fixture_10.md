@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "UserSessionManager"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/lifespanpy
 ---
 
 # fixture
@@ -21,4 +21,4 @@ tags:
 - [[dot-temp_workspace()_2]] - `references` [EXTRACTED]
 - [[dot-temp_workspace()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

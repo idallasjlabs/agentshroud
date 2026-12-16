@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "test_all_modules_enforce.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/test_all_modules_enforcepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()_1]] - `references` [EXTRACTED]
-- [[manager()_4]] - `references` [EXTRACTED]
+- [[dot-guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

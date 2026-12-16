@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_token"
 location: "L566"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_edge_pipelinepy
+  - community/_token
 ---
 
 # handler()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_wire()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_pipelinepy
+#graphify/code #graphify/INFERRED #community/_token

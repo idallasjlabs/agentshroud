@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ConsentFramework]] - `uses` [INFERRED]
-- [[fixture_100]] - `references` [EXTRACTED]
+- [[fixture_89]] - `references` [EXTRACTED]
 - [[test_consent_framework.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServerConfig

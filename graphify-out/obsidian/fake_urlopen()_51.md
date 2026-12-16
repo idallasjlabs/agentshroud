@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "FakeRBAC"
-location: "L5077"
+community: "RateLimiter"
+location: "L3700"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeRBAC
+  - community/RateLimiter
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_self_diagnostic_with_punctuation_is_handled_locally_for_collaborator()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeRBAC
+#graphify/code #graphify/EXTRACTED #community/RateLimiter

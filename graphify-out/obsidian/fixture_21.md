@@ -11,7 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[queue()]] - `references` [EXTRACTED]
-- [[store()_1]] - `references` [EXTRACTED]
+- [[env()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

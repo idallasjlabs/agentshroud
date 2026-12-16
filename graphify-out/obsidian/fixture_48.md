@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "ConfigIntegrityMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/ConfigIntegrityMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[client()_7]] - `references` [EXTRACTED]
-- [[sync_client()_1]] - `references` [EXTRACTED]
+- [[dirs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/ConfigIntegrityMonitor

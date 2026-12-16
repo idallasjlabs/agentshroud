@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ServerConfig"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/test_observatory_modepy
 ---
 
 # fixture
 
 ## Connections
-- [[framework()]] - `references` [EXTRACTED]
+- [[client()_12]] - `references` [EXTRACTED]
+- [[reset_env_and_task()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

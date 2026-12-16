@@ -1,22 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "web_proxy.py"
+community: "test_mfa_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/test_mfa_guardpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-dns_filter()]] - `references` [EXTRACTED]
-- [[default_config()_1]] - `references` [EXTRACTED]
-- [[dns_filter()]] - `references` [EXTRACTED]
-- [[monitor_config()_1]] - `references` [EXTRACTED]
-- [[monitor_filter()]] - `references` [EXTRACTED]
-- [[strict_config()_1]] - `references` [EXTRACTED]
-- [[strict_filter()]] - `references` [EXTRACTED]
+- [[enhanced_mfa_queue()]] - `references` [EXTRACTED]
+- [[now()_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

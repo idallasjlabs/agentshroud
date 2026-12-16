@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[ApprovalRequest]] - `uses` [INFERRED]
-- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[AuthRequired_2]] - `references` [EXTRACTED]
 - [[Email send gateway (P3 channel ownership). The bot submits email send requests…]] - `rationale_for` [EXTRACTED]
 - [[EmailSendRequest]] - `uses` [INFERRED]
 - [[EmailSendResponse]] - `uses` [INFERRED]
-- [[Request_7]] - `references` [EXTRACTED]
+- [[Request_8]] - `references` [EXTRACTED]
 - [[_get_gmail_app_password()]] - `indirect_call` [INFERRED]
 - [[_is_email_recipient_allowed()]] - `calls` [EXTRACTED]
 - [[email_send_owner()]] - `calls` [EXTRACTED]

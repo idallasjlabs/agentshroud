@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "GroupApprovalRouter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/GroupApprovalRouter
 ---
 
 # fixture
 
 ## Connections
-- [[engine()_1]] - `references` [EXTRACTED]
+- [[mock_send_message()]] - `references` [EXTRACTED]
+- [[router()]] - `references` [EXTRACTED]
+- [[router_with_sent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

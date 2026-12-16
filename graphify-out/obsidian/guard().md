@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ResourceGuard]] - `uses` [INFERRED]
 - [[ResourceLimits]] - `uses` [INFERRED]
-- [[fixture_8]] - `references` [EXTRACTED]
+- [[fixture_6]] - `references` [EXTRACTED]
 - [[test_resource_guard_limits.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_resource_guard_limitspy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "DataLedger"
+community: "test_intel_endpoint.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataLedger
+  - community/test_intel_endpointpy
 ---
 
 # fixture
 
 ## Connections
-- [[ledger()_2]] - `references` [EXTRACTED]
+- [[client()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataLedger
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

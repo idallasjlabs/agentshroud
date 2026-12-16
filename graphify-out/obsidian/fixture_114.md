@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_fuzz.py"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_fuzzpy
+  - community/PrivacyPolicyEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[no_exec()]] - `references` [EXTRACTED]
+- [[default_policy()]] - `references` [EXTRACTED]
+- [[enforcer()_3]] - `references` [EXTRACTED]
+- [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

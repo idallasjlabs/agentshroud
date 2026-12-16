@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_req"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_req
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[mm()]] - `references` [EXTRACTED]
-- [[temp_workspace()]] - `references` [EXTRACTED]
-- [[usm()]] - `references` [EXTRACTED]
+- [[edge()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_req
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

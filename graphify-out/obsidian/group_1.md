@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[add()_1]] - `references` [EXTRACTED]
 - [[cli()]] - `references` [EXTRACTED]
-- [[edge()_1]] - `references` [EXTRACTED]
+- [[edge()_2]] - `references` [EXTRACTED]
 - [[get()]] - `references` [EXTRACTED]
 - [[restart()]] - `references` [EXTRACTED]
 - [[set()]] - `references` [EXTRACTED]

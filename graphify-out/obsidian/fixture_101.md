@@ -1,23 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "TestPromptGuard"
+community: "test_all_modules_enforce.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/test_all_modules_enforcepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_1]] - `references` [EXTRACTED]
-- [[dot-guard()_2]] - `references` [EXTRACTED]
-- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
-- [[dot-sandbox()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
-- [[dot-store()_3]] - `references` [EXTRACTED]
-- [[dot-token_validator()]] - `references` [EXTRACTED]
+- [[dot-dns_filter()]] - `references` [EXTRACTED]
+- [[default_config()_1]] - `references` [EXTRACTED]
+- [[dns_filter()]] - `references` [EXTRACTED]
+- [[monitor_config()_1]] - `references` [EXTRACTED]
+- [[monitor_filter()]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

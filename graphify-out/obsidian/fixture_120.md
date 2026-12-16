@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "TestRewriteRequestHeaders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/TestRewriteRequestHeaders
 ---
 
 # fixture
 
 ## Connections
-- [[trust_manager()_5]] - `references` [EXTRACTED]
+- [[bridge_module()]] - `references` [EXTRACTED]
+- [[relay_module()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders

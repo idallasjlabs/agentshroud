@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "GroupApprovalRouter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/GroupApprovalRouter
 ---
 
 # group_router.py
@@ -18,4 +18,4 @@ tags:
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[test_group_approval_routing.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

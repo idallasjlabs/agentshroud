@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestReportAPI"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReportAPI
+  - community/TeamsConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_4]] - `references` [EXTRACTED]
-- [[store()_2]] - `references` [EXTRACTED]
+- [[project()]] - `references` [EXTRACTED]
+- [[teams()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReportAPI
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

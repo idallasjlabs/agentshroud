@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/ingest_api/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_4]] - `references` [EXTRACTED]
-- [[scorer()]] - `references` [EXTRACTED]
+- [[dot-guard()]] - `references` [EXTRACTED]
+- [[dot-ledger()]] - `references` [EXTRACTED]
+- [[dot-ledger()_1]] - `references` [EXTRACTED]
+- [[dot-pipeline()]] - `references` [EXTRACTED]
+- [[dot-pipeline()_1]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

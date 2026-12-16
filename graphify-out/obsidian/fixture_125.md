@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_redteam_probes.py"
+community: "run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/run
 ---
 
 # fixture
 
 ## Connections
-- [[pipeline()_2]] - `references` [EXTRACTED]
+- [[prompt_protection()]] - `references` [EXTRACTED]
+- [[sample_protected_content()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/run

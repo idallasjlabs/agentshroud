@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "SharedMemoryManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/SharedMemoryManager
 ---
 
 # fixture
 
 ## Connections
-- [[engine()]] - `references` [EXTRACTED]
+- [[rbac()_1]] - `references` [EXTRACTED]
+- [[session_manager()_2]] - `references` [EXTRACTED]
+- [[shared_memory()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

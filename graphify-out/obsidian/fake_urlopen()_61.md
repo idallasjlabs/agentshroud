@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_self_diagnose_local_notice_is_deduped_per_update"
-location: "L5491"
+community: "_wrap_response"
+location: "L2987"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_self_diagnose_local_notice_is_deduped_per_update
+  - community/_wrap_response
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_self_diagnose_local_notice_is_deduped_per_update()]] - `contains` [EXTRACTED]
+- [[dot-test_collaborator_mixed_file_purpose_plus_show_question_gets_safe_info()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_self_diagnose_local_notice_is_deduped_per_update
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

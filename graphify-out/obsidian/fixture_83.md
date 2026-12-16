@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SharedMemoryManager"
+community: "descriptors.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/descriptorspy
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()]] - `references` [EXTRACTED]
-- [[session_manager()_2]] - `references` [EXTRACTED]
-- [[shared_memory()]] - `references` [EXTRACTED]
-- [[teams()_2]] - `references` [EXTRACTED]
-- [[tmp_workspace()_1]] - `references` [EXTRACTED]
+- [[secrets_dir()_1]] - `references` [EXTRACTED]
+- [[signed_descriptors()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/descriptorspy

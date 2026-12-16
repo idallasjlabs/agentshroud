@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SharedMemoryManager"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/A2AProxy
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_2]] - `references` [EXTRACTED]
-- [[session_manager()_3]] - `references` [EXTRACTED]
-- [[shared_memory()_1]] - `references` [EXTRACTED]
+- [[forwarder()_1]] - `references` [EXTRACTED]
+- [[proxy()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

@@ -1,21 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupWorkspaceManager"
+community: "test_e2e_watchtower.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/test_e2e_watchtowerpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-proxy()]] - `references` [EXTRACTED]
-- [[manager()_3]] - `references` [EXTRACTED]
-- [[rbac()_5]] - `references` [EXTRACTED]
-- [[session_manager()_4]] - `references` [EXTRACTED]
-- [[shared_memory()_2]] - `references` [EXTRACTED]
-- [[teams()_4]] - `references` [EXTRACTED]
+- [[pii_config()_1]] - `references` [EXTRACTED]
+- [[pipeline()_1]] - `references` [EXTRACTED]
+- [[sanitizer()_2]] - `references` [EXTRACTED]
+- [[trust_manager()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

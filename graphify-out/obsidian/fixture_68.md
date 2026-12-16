@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestApprovalHardening"
+community: "test_voice_gateway.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/test_voice_gatewaypy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()_3]] - `references` [EXTRACTED]
-- [[dot-hardening()]] - `references` [EXTRACTED]
+- [[_reset_reply_resume()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPProxy"
+community: "test_scanner_integration_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPProxy
+  - community/test_scanner_integration_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_2]] - `references` [EXTRACTED]
-- [[mgr()_2]] - `references` [EXTRACTED]
+- [[flags()]] - `references` [EXTRACTED]
+- [[fs()]] - `references` [EXTRACTED]
+- [[tools()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPProxy
+#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy

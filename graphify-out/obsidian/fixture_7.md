@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "run"
+community: "OAuthSecurityValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/OAuthSecurityValidator
 ---
 
 # fixture
 
 ## Connections
-- [[dot-xml_filter()]] - `references` [EXTRACTED]
+- [[validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[client()_8]] - `references` [EXTRACTED]
+- [[approval_queue()_1]] - `references` [EXTRACTED]
+- [[queue_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -1,21 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "PIISanitizer"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()]] - `references` [EXTRACTED]
-- [[dot-ledger()]] - `references` [EXTRACTED]
-- [[dot-ledger()_1]] - `references` [EXTRACTED]
-- [[dot-pipeline()]] - `references` [EXTRACTED]
-- [[dot-pipeline()_1]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
+- [[Clock]] - `references` [EXTRACTED]
+- [[store()_3]] - `references` [EXTRACTED]
+- [[svc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

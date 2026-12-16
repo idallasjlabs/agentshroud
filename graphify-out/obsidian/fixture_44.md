@@ -11,6 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[client()_3]] - `references` [EXTRACTED]
+- [[client()_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

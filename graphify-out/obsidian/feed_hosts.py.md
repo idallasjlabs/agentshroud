@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/feed_hosts.py"
 type: "code"
-community: "EgressFilterConfig"
+community: "EgressPolicy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilterConfig
+  - community/EgressPolicy
 ---
 
 # feed_hosts.py
@@ -15,4 +15,4 @@ tags:
 - [[GENERATED FILE — do not hand-edit. Feed-source hostnames derived from…]] - `rationale_for` [EXTRACTED]
 - [[egress_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

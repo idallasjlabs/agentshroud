@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "MiddlewareResult"
+community: "TestEgressApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareResult
+  - community/TestEgressApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_2]] - `references` [EXTRACTED]
-- [[session_manager()_1]] - `references` [EXTRACTED]
-- [[temp_workspace()_1]] - `references` [EXTRACTED]
+- [[dot-approval_queue()]] - `references` [EXTRACTED]
+- [[dot-mock_app_state()]] - `references` [EXTRACTED]
+- [[dot-mock_auth()]] - `references` [EXTRACTED]
+- [[dot-temp_rules_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareResult
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "WebProxyConfig"
+community: "WebProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyConfig
+  - community/WebProxy
 ---
 
 # fixture
@@ -18,4 +18,4 @@ tags:
 - [[passthrough_proxy()_1]] - `references` [EXTRACTED]
 - [[proxy()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyConfig
+#graphify/code #graphify/EXTRACTED #community/WebProxy

@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "CredentialInfo"
+community: "test_clamav_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInfo
+  - community/test_clamav_pipelinepy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()]] - `references` [EXTRACTED]
-- [[dot-sample_credential()]] - `references` [EXTRACTED]
-- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
+- [[clamd_sock_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInfo
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

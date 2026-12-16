@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_url_analyzer.py"
+community: "test_key_vault.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/test_key_vaultpy
 ---
 
 # fixture
 
 ## Connections
-- [[analyzer()]] - `references` [EXTRACTED]
+- [[config()]] - `references` [EXTRACTED]
+- [[vault()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/test_key_vaultpy

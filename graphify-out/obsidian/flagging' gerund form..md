@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "TestOutboundInfoFilter"
+community: "TestFabricatedSecurityNotice"
 location: "L551"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/TestFabricatedSecurityNotice
 ---
 
 # flagging' gerund form.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_flagging_form()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/rationale #graphify/EXTRACTED #community/TestFabricatedSecurityNotice

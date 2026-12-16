@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/make_event
 ---
 
 # fixture
 
 ## Connections
-- [[client()_16]] - `references` [EXTRACTED]
-- [[reset_env_and_task()]] - `references` [EXTRACTED]
+- [[client()_13]] - `references` [EXTRACTED]
+- [[sync_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/make_event

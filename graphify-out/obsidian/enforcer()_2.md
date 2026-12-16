@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_group_rbac.py"
+source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "GroupRoleResolver"
-location: "L99"
+community: "ToolACLEnforcer"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/ToolACLEnforcer
 ---
 
 # enforcer()
 
 ## Connections
+- [[ToolACLConfig]] - `uses` [INFERRED]
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
-- [[fixture_94]] - `references` [EXTRACTED]
-- [[test_group_rbac.py]] - `contains` [EXTRACTED]
+- [[fixture_76]] - `references` [EXTRACTED]
+- [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

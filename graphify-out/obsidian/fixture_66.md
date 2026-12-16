@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationConfig"
+community: "TestContributingMdAccuracy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/TestContributingMdAccuracy
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_1]] - `references` [EXTRACTED]
+- [[dot-contributing()]] - `references` [EXTRACTED]
+- [[dot-readme()]] - `references` [EXTRACTED]
+- [[dot-security_md()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/TestContributingMdAccuracy

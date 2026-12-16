@@ -11,7 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[project()]] - `references` [EXTRACTED]
-- [[teams()]] - `references` [EXTRACTED]
+- [[teams()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TeamsConfig

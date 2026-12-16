@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "ws_soc_endpoint"
+community: "soc/auth.py"
 location: "L72"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ws_soc_endpoint
+  - community/soc/authpy
 ---
 
 # guarded_open()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_block_run_secrets()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ws_soc_endpoint
+#graphify/code #graphify/INFERRED #community/soc/authpy

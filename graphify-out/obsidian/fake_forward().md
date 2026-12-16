@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_proxy_request_returns_ack_only_updates_when_all_dropped()]] - `contains` [EXTRACTED]
-- [[_make_update()_1]] - `calls` [EXTRACTED]
+- [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_proxy_request_returns_ack_only_updates_when_all_dropped

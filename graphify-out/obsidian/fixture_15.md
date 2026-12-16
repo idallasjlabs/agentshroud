@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ProxyResult"
+community: "SkillGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/SkillGuard
 ---
 
 # fixture
 
 ## Connections
-- [[client()]] - `references` [EXTRACTED]
+- [[dot-client()_1]] - `references` [EXTRACTED]
+- [[guard()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

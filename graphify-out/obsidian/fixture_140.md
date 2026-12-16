@@ -11,7 +11,7 @@ tags:
 # fixture
 
 ## Connections
-- [[client()_21]] - `references` [EXTRACTED]
+- [[client()_20]] - `references` [EXTRACTED]
 - [[holder()_1]] - `references` [EXTRACTED]
 - [[ks_engine()]] - `references` [EXTRACTED]
 - [[state()_1]] - `references` [EXTRACTED]
