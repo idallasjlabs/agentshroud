@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: ".analyze_message"
+community: "middleware.py"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/middlewarepy
 ---
 
 # .analyze_message()
@@ -22,4 +22,4 @@ tags:
 - [[SessionContext_1]] - `calls` [EXTRACTED]
 - [[normalize_input()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analyze_message
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

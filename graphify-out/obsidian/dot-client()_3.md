@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Create a FastAPI test client.]] - `rationale_for` [EXTRACTED]
 - [[TestOpenAPIContract]] - `method` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[fixture_115]] - `references` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_118]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

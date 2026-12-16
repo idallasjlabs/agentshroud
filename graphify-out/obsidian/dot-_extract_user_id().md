@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "middleware.py"
+community: "UserSessionManager"
 location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/UserSessionManager
 ---
 
 # ._extract_user_id()
@@ -16,8 +16,8 @@ tags:
 - [[dot-test_extract_user_id_slack()]] - `calls` [EXTRACTED]
 - [[dot-test_extract_user_id_slack_missing_event()]] - `calls` [EXTRACTED]
 - [[dot-test_extract_user_id_telegram_unchanged()]] - `calls` [EXTRACTED]
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_6]] - `references` [EXTRACTED]
 - [[Extract user ID from webhook payload based on source platform.]] - `rationale_for` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

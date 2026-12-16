@@ -12,7 +12,7 @@ tags:
 # ._scan_xml_dtd()
 
 ## Connections
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[ContentFinding]] - `calls` [EXTRACTED]
 - [[Detect DTDentity constructs that drive XML parser memory-safety bugs. Flags…]] - `rationale_for` [EXTRACTED]
 - [[ScanResult_2]] - `references` [EXTRACTED]

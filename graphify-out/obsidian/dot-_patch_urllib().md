@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "daily_cve_report.py"
+community: "test_daily_cve_report.py"
 location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/test_daily_cve_reportpy
 ---
 
 # ._patch_urllib()
@@ -20,4 +20,4 @@ tags:
 - [[Stub urllib.request.urlopen to return a list of advisories.]] - `rationale_for` [EXTRACTED]
 - [[TestCheckUpstreamCves]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy

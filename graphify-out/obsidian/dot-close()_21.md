@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/ingest_api/middleware.py"
+source_file: "gateway/security/token_validation.py"
 type: "code"
-community: "MiddlewareManager"
-location: "L1438"
+community: "deep_security_test"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/deep_security_test
 ---
 
 # .close()
 
 ## Connections
-- [[MiddlewareManager]] - `method` [EXTRACTED]
-- [[Shutdown middleware background tasks cleanly.]] - `rationale_for` [EXTRACTED]
+- [[Close the audit-log database connection.]] - `rationale_for` [EXTRACTED]
+- [[TokenValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/approval_queue/enhanced_queue.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
 community: "EdgeStore"
-location: "L106"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .close()
 
 ## Connections
-- [[Close the store and cancel timeout tasks.]] - `rationale_for` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

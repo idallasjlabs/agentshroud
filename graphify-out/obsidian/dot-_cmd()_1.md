@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-exec()_2]] - `calls` [EXTRACTED]
 - [[dot-generate_systemd()]] - `calls` [EXTRACTED]
-- [[dot-health_check()_4]] - `calls` [EXTRACTED]
+- [[dot-health_check()_3]] - `calls` [EXTRACTED]
 - [[dot-inspect()_2]] - `calls` [EXTRACTED]
 - [[dot-logs()_2]] - `calls` [EXTRACTED]
 - [[dot-network_create()_2]] - `calls` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-pull()_2]] - `calls` [EXTRACTED]
 - [[dot-push()_2]] - `calls` [EXTRACTED]
 - [[dot-rm()_2]] - `calls` [EXTRACTED]
-- [[dot-stop()_8]] - `calls` [EXTRACTED]
+- [[dot-stop()_6]] - `calls` [EXTRACTED]
 - [[dot-unpause()_2]] - `calls` [EXTRACTED]
 - [[dot-volume_create()_2]] - `calls` [EXTRACTED]
 - [[dot-volume_rm()_2]] - `calls` [EXTRACTED]

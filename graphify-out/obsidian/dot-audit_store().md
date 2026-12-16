@@ -15,6 +15,6 @@ tags:
 - [[AuditStore]] - `calls` [EXTRACTED]
 - [[Create audit store with test data.]] - `rationale_for` [EXTRACTED]
 - [[TestAuditExporter]] - `method` [EXTRACTED]
-- [[fixture_91]] - `references` [EXTRACTED]
+- [[fixture_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AuditStore

@@ -16,7 +16,7 @@ tags:
 - [[dot-check_async()]] - `calls` [EXTRACTED]
 - [[EgressAttempt]] - `references` [EXTRACTED]
 - [[EgressFilter]] - `method` [EXTRACTED]
-- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…_1]] - `rationale_for` [EXTRACTED]
+- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…]] - `rationale_for` [EXTRACTED]
 - [[record_decision()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressFilter

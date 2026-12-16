@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "EdgeStore"
-location: "L77"
+community: "test_edge_e2e_sdk.py"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_edge_e2e_sdkpy
 ---
 
 # .close()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EdgeService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

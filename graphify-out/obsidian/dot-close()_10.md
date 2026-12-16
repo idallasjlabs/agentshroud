@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/store.py"
+source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "EdgeStore"
-location: "L126"
+community: "MiddlewareManager"
+location: "L1438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/MiddlewareManager
 ---
 
 # .close()
 
 ## Connections
-- [[EdgeStore]] - `method` [EXTRACTED]
+- [[MiddlewareManager]] - `method` [EXTRACTED]
+- [[Shutdown middleware background tasks cleanly.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

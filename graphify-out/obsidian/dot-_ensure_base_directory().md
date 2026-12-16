@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "PathIsolationManager"
+community: "middleware.py"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/middlewarepy
 ---
 
 # ._ensure_base_directory()
 
 ## Connections
-- [[dot-__init__()_145]] - `calls` [EXTRACTED]
+- [[dot-__init__()_217]] - `calls` [EXTRACTED]
 - [[Create base agentshroud temp directory if it doesn't exist.]] - `rationale_for` [EXTRACTED]
 - [[PathIsolationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

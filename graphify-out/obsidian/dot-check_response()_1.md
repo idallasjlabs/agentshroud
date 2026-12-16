@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "OutputCanary"
+community: "middleware.py"
 location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/middlewarepy
 ---
 
 # .check_response()
@@ -17,4 +17,4 @@ tags:
 - [[Check if response contains the session's canary (prompt leakage detected).…]] - `rationale_for` [EXTRACTED]
 - [[OutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputCanary
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

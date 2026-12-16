@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "EdgeStore"
-location: "L126"
+community: "GatewayBackedProvider"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/GatewayBackedProvider
 ---
 
 # .aclose()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GatewayClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

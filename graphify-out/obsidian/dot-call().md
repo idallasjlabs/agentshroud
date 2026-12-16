@@ -2,7 +2,7 @@
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
 community: "GatewayBackedProvider"
-location: "L116"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .call()
 
 ## Connections
-- [[Any_70]] - `references` [EXTRACTED]
+- [[Any_67]] - `references` [EXTRACTED]
 - [[GatewayClient]] - `method` [EXTRACTED]
 - [[GatewayError]] - `calls` [EXTRACTED]
 

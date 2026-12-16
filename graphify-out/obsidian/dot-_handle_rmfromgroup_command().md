@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "TeamsConfig"
+community: "TelegramAPIProxy"
 location: "L8046"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/TelegramAPIProxy
 ---
 
 # ._handle_rmfromgroup_command()
@@ -20,4 +20,4 @@ tags:
 - [[format_unknown_group()]] - `calls` [EXTRACTED]
 - [[persist_group_member_remove()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

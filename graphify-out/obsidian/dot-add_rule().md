@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "._save_rules"
+community: "EgressScope"
 location: "L693"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_save_rules
+  - community/EgressScope
 ---
 
 # .add_rule()
@@ -19,4 +19,4 @@ tags:
 - [[EgressRule]] - `calls` [EXTRACTED]
 - [[EgressScope]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_save_rules
+#graphify/code #graphify/EXTRACTED #community/EgressScope

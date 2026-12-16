@@ -2,7 +2,7 @@
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
 community: "GatewayBackedProvider"
-location: "L273"
+location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .exchange_identity_assertion()
 
 ## Connections
-- [[Any_70]] - `references` [EXTRACTED]
+- [[Any_67]] - `references` [EXTRACTED]
 - [[GatewayBackedProvider]] - `method` [EXTRACTED]
 - [[OAuthToken]] - `references` [EXTRACTED]
 - [[TokenError]] - `calls` [INFERRED]

@@ -12,7 +12,7 @@ tags:
 # ._init_db()
 
 ## Connections
-- [[dot-__init__()_6]] - `calls` [EXTRACTED]
+- [[dot-__init__()_5]] - `calls` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "prompt_protection.py"
+community: "TestPromptProtection"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_protectionpy
+  - community/TestPromptProtection
 ---
 
 # ._redact_fuzzy_match()
@@ -17,4 +17,4 @@ tags:
 - [[ProtectedContent]] - `references` [EXTRACTED]
 - [[Redact text that fuzzy matches protected content.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_protectionpy
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "test_forward_routing.py"
+community: "app"
 location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_routingpy
+  - community/app
 ---
 
 # ._post_forward()
@@ -19,6 +19,6 @@ tags:
 - [[dot-test_owner_user_id_elevates_trust_to_full()]] - `calls` [EXTRACTED]
 - [[TestOwnerTrustElevation]] - `method` [EXTRACTED]
 - [[_make_trust_app_state()]] - `calls` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_routingpy
+#graphify/code #graphify/EXTRACTED #community/app

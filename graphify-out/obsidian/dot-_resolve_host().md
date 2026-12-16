@@ -12,7 +12,7 @@ tags:
 # ._resolve_host()
 
 ## Connections
-- [[dot-analyze()_1]] - `calls` [EXTRACTED]
+- [[dot-analyze()]] - `calls` [EXTRACTED]
 - [[Resolve hostname to IP. Returns None on failure. NOTE DNS rebinding attacks…]] - `rationale_for` [EXTRACTED]
 - [[URLAnalyzer]] - `method` [EXTRACTED]
 
