@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[EventBus]] - `uses` [INFERRED]
 - [[Regression (SCRUM-61) apialerts used to call event_bus.publish(), a method…]] - `rationale_for` [EXTRACTED]
-- [[_capture()_7]] - `indirect_call` [INFERRED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[json()_2]] - `contains` [EXTRACTED]
+- [[_capture()_5]] - `indirect_call` [INFERRED]
+- [[asyncio_57]] - `references` [EXTRACTED]
+- [[json()_1]] - `contains` [EXTRACTED]
 - [[receive_security_alert()]] - `calls` [EXTRACTED]
 - [[test_alert_telegram_relay.py]] - `contains` [EXTRACTED]
 

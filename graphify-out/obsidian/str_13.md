@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentRegistry"
+community: "GroupRoleResolver"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/GroupRoleResolver
 ---
 
 # str
 
 ## Connections
-- [[IsolationStatus]] - `inherits` [EXTRACTED]
+- [[GroupRole]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

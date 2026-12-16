@@ -1,20 +1,21 @@
 ---
-source_file: "gateway/tests/test_block_credentials.py"
+source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L19"
+community: "ingest_api/config.py"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/ingest_api/configpy
 ---
 
 # sanitizer()
 
 ## Connections
-- [[PIIConfig]] - `uses` [INFERRED]
+- [[Create a PIISanitizer instance for testing]] - `rationale_for` [EXTRACTED]
+- [[GatewayConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_128]] - `references` [EXTRACTED]
-- [[test_block_credentials.py]] - `contains` [EXTRACTED]
+- [[conftest.py]] - `contains` [EXTRACTED]
+- [[fixture_108]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

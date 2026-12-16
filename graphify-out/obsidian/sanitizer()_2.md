@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_e2e_watchtower.py"
+source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "code"
-community: "test_e2e_watchtower.py"
-location: "L49"
+community: "test_filter_xml_blocks.py"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_watchtowerpy
+  - community/test_filter_xml_blockspy
 ---
 
 # sanitizer()
 
 ## Connections
+- [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_96]] - `references` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
+- [[fixture_34]] - `references` [EXTRACTED]
+- [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy
+#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy

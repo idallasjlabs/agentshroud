@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "EgressEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/EgressEvent
 ---
 
 # str
 
 ## Connections
-- [[MCPTransport]] - `inherits` [EXTRACTED]
-- [[PermissionLevel]] - `inherits` [EXTRACTED]
+- [[EgressChannel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

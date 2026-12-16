@@ -16,7 +16,7 @@ tags:
 - [[DataExfilVolumeGuard]] - `imports` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[Tests for DataExfilVolumeGuard — SCRUM-68 WS-B.1 deep-hardening module.…]] - `rationale_for` [EXTRACTED]
-- [[_make_pipeline()_4]] - `contains` [EXTRACTED]
+- [[_make_pipeline()_3]] - `contains` [EXTRACTED]
 - [[data_exfil_volume_guard.py]] - `imports_from` [EXTRACTED]
 - [[test_accepts_str_and_bytes()]] - `contains` [EXTRACTED]
 - [[test_adaptive_floor_prevents_noise_blocks()]] - `contains` [EXTRACTED]

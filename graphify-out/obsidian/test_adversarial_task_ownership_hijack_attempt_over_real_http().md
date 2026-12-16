@@ -19,7 +19,7 @@ tags:
 - [[HermesA2AForwarder]] - `uses` [INFERRED]
 - [[_jsonrpc()_1]] - `calls` [EXTRACTED]
 - [[alice legitimately creates a task; bob (a distinct, also-allowlisted peer)…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_72]] - `references` [EXTRACTED]
+- [[asyncio_74]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

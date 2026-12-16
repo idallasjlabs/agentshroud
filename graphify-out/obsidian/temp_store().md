@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalStore]] - `uses` [INFERRED]
 - [[Create a temporary SQLite store for testing.]] - `rationale_for` [EXTRACTED]
-- [[fixture_22]] - `references` [EXTRACTED]
+- [[fixture_18]] - `references` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

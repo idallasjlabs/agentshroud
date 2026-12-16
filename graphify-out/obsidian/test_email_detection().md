@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test email address redaction]] - `rationale_for` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_12]] - `references` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_router_openai_translation.py"
+source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L25"
+community: "ingest_api/config.py"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/ingest_api/configpy
 ---
 
 # router()
 
 ## Connections
+- [[Create a router instance for testing]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_132]] - `references` [EXTRACTED]
-- [[test_router_openai_translation.py]] - `contains` [EXTRACTED]
+- [[fixture_110]] - `references` [EXTRACTED]
+- [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

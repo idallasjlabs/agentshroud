@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_group_isolation.py"
+source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "RBACConfig"
-location: "L71"
+community: "test_collaborator_responses.py"
+location: "L29"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/RBACConfig
+  - graphify/INFERRED
+  - community/test_collaborator_responsespy
 ---
 
 # teams()
 
 ## Connections
+- [[GroupConfig]] - `uses` [INFERRED]
+- [[ProjectConfig]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_95]] - `references` [EXTRACTED]
-- [[test_group_isolation.py]] - `contains` [EXTRACTED]
+- [[fixture_113]] - `references` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/INFERRED #community/test_collaborator_responsespy

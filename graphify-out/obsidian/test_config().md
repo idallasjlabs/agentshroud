@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "ingest_api/config.py"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ingest_api/mainpy
+  - community/ingest_api/configpy
 ---
 
 # test_config()
@@ -19,6 +19,6 @@ tags:
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_126]] - `references` [EXTRACTED]
+- [[fixture_108]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ingest_api/mainpy
+#graphify/code #graphify/INFERRED #community/ingest_api/configpy

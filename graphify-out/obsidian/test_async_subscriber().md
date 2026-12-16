@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "code"
-community: "asyncio"
+community: "make_event"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/make_event
 ---
 
 # test_async_subscriber()
 
 ## Connections
-- [[asyncio_71]] - `references` [EXTRACTED]
+- [[asyncio_38]] - `references` [EXTRACTED]
 - [[cb()]] - `contains` [EXTRACTED]
 - [[cb()_1]] - `indirect_call` [INFERRED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/make_event

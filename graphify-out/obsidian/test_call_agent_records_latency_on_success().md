@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_call_agent_stream emits a latency record on the success path.]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_18]] - `references` [EXTRACTED]
+- [[asyncio_16]] - `references` [EXTRACTED]
 - [[mock_stream()_4]] - `contains` [EXTRACTED]
 - [[mock_stream()_1]] - `indirect_call` [INFERRED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]

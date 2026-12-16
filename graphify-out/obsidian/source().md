@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_anthropic_openai_translator.py"
 type: "code"
-community: "EgressApprovalQueue"
+community: "test_anthropic_openai_translator.py"
 location: "L221"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressApprovalQueue
+  - community/test_anthropic_openai_translatorpy
 ---
 
 # source()
@@ -17,4 +17,4 @@ tags:
 - [[_process_inbound()]] - `indirect_call` [INFERRED]
 - [[get_egress_rules()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/EgressApprovalQueue
+#graphify/code #graphify/INFERRED #community/test_anthropic_openai_translatorpy

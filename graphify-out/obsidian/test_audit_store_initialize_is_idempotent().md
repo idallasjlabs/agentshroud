@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[AuditStore]] - `uses` [INFERRED]
 - [[AuditStore same idempotency contract as ApprovalStore.]] - `rationale_for` [EXTRACTED]
-- [[Path_13]] - `references` [EXTRACTED]
-- [[asyncio_15]] - `references` [EXTRACTED]
+- [[Path_14]] - `references` [EXTRACTED]
+- [[asyncio_13]] - `references` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "Role"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Role
 ---
 
 # str
@@ -14,4 +14,4 @@ tags:
 - [[Role]] - `inherits` [EXTRACTED]
 - [[ToolTier]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Role

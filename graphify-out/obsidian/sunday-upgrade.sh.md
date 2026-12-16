@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[PATH_25]] - `defines` [EXTRACTED]
+- [[SUNDAY_SESSION_ID]] - `defines` [EXTRACTED]
 - [[_check_dialog()]] - `defines` [EXTRACTED]
 - [[_notify_on_exit()]] - `defines` [EXTRACTED]
 - [[_other_run_live()]] - `defines` [EXTRACTED]

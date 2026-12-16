@@ -17,7 +17,7 @@ tags:
 - [[HostRunner]] - `references` [EXTRACTED]
 - [[Return a HostRunner that executes the command on the host over SSH. SSH…]] - `rationale_for` [EXTRACTED]
 - [[_run()_12]] - `indirect_call` [INFERRED]
-- [[main()_36]] - `calls` [EXTRACTED]
+- [[main()_35]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 

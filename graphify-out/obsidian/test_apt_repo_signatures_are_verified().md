@@ -12,7 +12,7 @@ tags:
 # test_apt_repo_signatures_are_verified()
 
 ## Connections
-- [[parametrize_3]] - `references` [EXTRACTED]
+- [[parametrize_2]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

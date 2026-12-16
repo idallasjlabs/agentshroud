@@ -18,7 +18,7 @@ tags:
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[HermesA2AForwarder]] - `uses` [INFERRED]
 - [[_jsonrpc()_1]] - `calls` [EXTRACTED]
-- [[asyncio_72]] - `references` [EXTRACTED]
+- [[asyncio_74]] - `references` [EXTRACTED]
 - [[parametrize_30]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[GroupApprovalRouter]] - `uses` [INFERRED]
 - [[Return (router, sent_list) tuple for assertion convenience.]] - `rationale_for` [EXTRACTED]
-- [[fixture_77]] - `references` [EXTRACTED]
+- [[fixture_78]] - `references` [EXTRACTED]
 - [[test_group_approval_routing.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

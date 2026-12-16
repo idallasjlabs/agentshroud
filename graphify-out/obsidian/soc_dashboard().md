@@ -12,7 +12,7 @@ tags:
 # soc_dashboard()
 
 ## Connections
-- [[Request_3]] - `references` [EXTRACTED]
+- [[Request_6]] - `references` [EXTRACTED]
 - [[Serve the unified SOC web dashboard.]] - `rationale_for` [EXTRACTED]
 - [[_minimal_dashboard_html()]] - `calls` [EXTRACTED]
 - [[get_10]] - `references` [EXTRACTED]

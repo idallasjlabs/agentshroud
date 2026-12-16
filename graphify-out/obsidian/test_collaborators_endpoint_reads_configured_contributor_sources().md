@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "asyncio"
+community: "test_dashboard.py"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_dashboardpy
 ---
 
 # test_collaborators_endpoint_reads_configured_contributor_sources()
@@ -15,4 +15,4 @@ tags:
 - [[asyncio_70]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

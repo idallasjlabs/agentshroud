@@ -16,7 +16,7 @@ tags:
 - [[LogBuffer]] - `imports` [EXTRACTED]
 - [[Tests for dashboard API endpoints proxystatus, alertssummary, sshhosts,…]] - `rationale_for` [EXTRACTED]
 - [[auth_headers()]] - `contains` [EXTRACTED]
-- [[client()_10]] - `contains` [EXTRACTED]
+- [[client()_11]] - `contains` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `imports_from` [EXTRACTED]
 - [[httpx_1]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]

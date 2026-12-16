@@ -16,7 +16,7 @@ tags:
 - [[dot-test_returns_summary_without_token()]] - `calls` [EXTRACTED]
 - [[dot-test_sends_telegram_on_success()]] - `calls` [EXTRACTED]
 - [[dot-test_trivy_error_still_sends_error_report()]] - `calls` [EXTRACTED]
-- [[Any_48]] - `references` [EXTRACTED]
+- [[Any_46]] - `references` [EXTRACTED]
 - [[Run a Trivy scan, format the report, and send via Telegram. Args bot_token…]] - `rationale_for` [EXTRACTED]
 - [[_build_image_targets()]] - `calls` [EXTRACTED]
 - [[_run()_7]] - `calls` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[format_cve_report()]] - `calls` [EXTRACTED]
 - [[generate_summary()]] - `calls` [EXTRACTED]
 - [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
-- [[save_report()_1]] - `calls` [EXTRACTED]
+- [[save_report()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
