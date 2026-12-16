@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "gateway/security/session_security.py"
 type: "code"
-community: "PromptGuard"
-location: "L584"
+community: "SessionManager"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/SessionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args block_threshold Score at or above which input is blocked.…]] - `rationale_for` [EXTRACTED]
-- [[PatternRule]] - `references` [EXTRACTED]
-- [[PromptGuard]] - `method` [EXTRACTED]
+- [[SessionManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/SessionManager

@@ -1,20 +1,21 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
+source_file: "gateway/tests/test_e2e.py"
 type: "code"
-community: "ProxyResult"
-location: "L21"
+community: "lifespan.py"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/lifespanpy
 ---
 
 # client()
 
 ## Connections
+- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_15]] - `references` [EXTRACTED]
+- [[fixture_8]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [INFERRED]
-- [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
+- [[test_e2e.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

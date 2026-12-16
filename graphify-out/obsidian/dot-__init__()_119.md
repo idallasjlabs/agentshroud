@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_edge_jwt.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
 community: "EdgeStore"
-location: "L31"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[Clock]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
+- [[Path_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

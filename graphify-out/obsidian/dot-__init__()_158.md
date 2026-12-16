@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/collaborator_tracker.py"
+source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "CollaboratorActivityTracker"
-location: "L54"
+community: "test_canary.py"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/test_canarypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[CollaboratorActivityTracker]] - `method` [EXTRACTED]
-- [[Path_49]] - `references` [EXTRACTED]
+- [[ForwarderConfig]] - `calls` [EXTRACTED]
+- [[HTTPForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

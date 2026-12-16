@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/proxy/a2a_proxy.py"
+source_file: "gateway/security/group_workspace.py"
 type: "code"
-community: "A2AProxy"
-location: "L148"
+community: "GroupWorkspaceManager"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/GroupWorkspaceManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APolicyEngine]] - `references` [EXTRACTED]
-- [[A2AProxy]] - `method` [EXTRACTED]
-- [[Any_56]] - `references` [EXTRACTED]
+- [[GroupWorkspaceManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

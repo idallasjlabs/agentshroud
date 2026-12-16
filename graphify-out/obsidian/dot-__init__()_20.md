@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/git_guard.py"
+source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "GitGuard"
-location: "L52"
+community: "MemoryLifecycleManager"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/MemoryLifecycleManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args mode 'monitor' (log findings) or 'enforce' (quarantine suspicious files)]] - `rationale_for` [EXTRACTED]
-- [[GitGuard]] - `method` [EXTRACTED]
+- [[MemoryLifecycleConfig]] - `references` [EXTRACTED]
+- [[MemoryLifecycleManager]] - `method` [EXTRACTED]
+- [[Path_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleManager

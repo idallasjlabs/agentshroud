@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
 community: "EdgeStore"
-location: "L68"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # .__init__()
 
 ## Connections
-- [[MemoryTokenStorage]] - `method` [EXTRACTED]
+- [[dot-__init__()_117]] - `calls` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[TokenService]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

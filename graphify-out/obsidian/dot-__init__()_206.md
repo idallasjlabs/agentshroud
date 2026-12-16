@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/env_guard.py"
+source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "EnvironmentGuard"
-location: "L36"
+community: "CanaryTripwire"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/CanaryTripwire
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvironmentGuard]] - `method` [EXTRACTED]
+- [[CanaryConfig]] - `calls` [EXTRACTED]
+- [[CanaryTripwire]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

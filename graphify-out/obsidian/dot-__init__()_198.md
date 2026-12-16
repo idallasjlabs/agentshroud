@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_key_rotation.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "test_key_rotation.py"
-location: "L30"
+community: "A2APolicyConfig"
+location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/A2APolicyConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[MockValidator]] - `method` [EXTRACTED]
+- [[HermesA2AForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L194"
+community: "_FakeRBAC"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/_FakeRBAC
 ---
 
 # .__init__()
 
 ## Connections
-- [[Raises]] - `method` [EXTRACTED]
+- [[_FakeRBAC_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/_FakeRBAC

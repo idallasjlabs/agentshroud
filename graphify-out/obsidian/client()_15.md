@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_channel_ownership.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L135"
+community: "test_channel_ownership.py"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/test_channel_ownershippy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_109]] - `references` [EXTRACTED]
-- [[test_soc_edge.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_118]] - `references` [EXTRACTED]
+- [[test_channel_ownership.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/test_channel_ownershippy

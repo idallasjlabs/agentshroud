@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L45"
+community: "deep_security_test"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/deep_security_test
 ---
 
 # .__init__()
 
 ## Connections
-- [[CanaryConfig_1]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[dot-__init__()_211]] - `calls` [EXTRACTED]
+- [[dot-_compile_patterns()_1]] - `calls` [EXTRACTED]
+- [[LogSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/tests/test_e2e.py"
+source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "lifespan.py"
-location: "L24"
+community: "_is_op_reference_allowed"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/_is_op_reference_allowed
 ---
 
 # client()
 
 ## Connections
-- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_56]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_e2e.py]] - `contains` [EXTRACTED]
+- [[auth_dep()_1]] - `indirect_call` [INFERRED]
+- [[fixture_78]] - `references` [EXTRACTED]
+- [[test_op_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

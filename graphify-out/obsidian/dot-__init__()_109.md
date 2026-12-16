@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/cli/client.py"
 type: "code"
-community: "TokenValidator"
-location: "L52"
+community: "SCLClient"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/SCLClient
 ---
 
 # .__init__()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[SCLClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/SCLClient

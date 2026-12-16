@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/metadata_guard.py"
+source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "MetadataGuard"
-location: "L39"
+community: "_patch_urlopen"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/_patch_urlopen
 ---
 
 # .__init__()
 
 ## Connections
-- [[MetadataGuard]] - `method` [EXTRACTED]
+- [[_FakeHTTPResponse]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/_patch_urlopen

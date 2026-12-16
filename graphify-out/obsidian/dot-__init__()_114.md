@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
 community: "EdgeStore"
-location: "L52"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[dot-__init__()_115]] - `calls` [EXTRACTED]
-- [[TokenRejected]] - `method` [EXTRACTED]
+- [[_Denied]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

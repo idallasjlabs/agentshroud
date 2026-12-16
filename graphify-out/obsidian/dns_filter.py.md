@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "web_proxy.py"
+community: "test_all_modules_enforce.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/test_all_modules_enforcepy
 ---
 
 # dns_filter.py
@@ -23,4 +23,4 @@ tags:
 - [[test_dns_filter.py]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

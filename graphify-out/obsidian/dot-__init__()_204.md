@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/soc/contributors.py"
+source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "ContributorManager"
-location: "L27"
+community: "HTTPConnectProxy"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/HTTPConnectProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ContributorManager]] - `method` [EXTRACTED]
+- [[_MockWriter_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

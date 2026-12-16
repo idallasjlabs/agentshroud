@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_subagent_monitor.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "SubagentMonitor"
-location: "L19"
+community: "DifferentialPIIDetector"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/DifferentialPIIDetector
 ---
 
 # default_config()
 
 ## Connections
-- [[SubagentMonitorConfig]] - `uses` [INFERRED]
-- [[fixture_124]] - `references` [EXTRACTED]
-- [[test_subagent_monitor.py]] - `contains` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `uses` [INFERRED]
+- [[fixture_105]] - `references` [EXTRACTED]
+- [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

@@ -12,9 +12,9 @@ tags:
 # build_inventory()
 
 ## Connections
-- [[Any_52]] - `references` [EXTRACTED]
+- [[Any_51]] - `references` [EXTRACTED]
 - [[One row per pinned component in ``root``. Never omits a pin.]] - `rationale_for` [EXTRACTED]
-- [[Path_47]] - `references` [EXTRACTED]
+- [[Path_45]] - `references` [EXTRACTED]
 - [[_agent_rows()]] - `calls` [EXTRACTED]
 - [[_arg_rows()]] - `calls` [EXTRACTED]
 - [[_conduit_row()]] - `calls` [EXTRACTED]

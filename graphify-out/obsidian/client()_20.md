@@ -1,25 +1,18 @@
 ---
-source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L92"
+community: "test_soc_router_coverage.py"
+location: "L135"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ingest_api/configpy
+  - graphify/EXTRACTED
+  - community/test_soc_router_coveragepy
 ---
 
 # client()
 
 ## Connections
-- [[ApprovalQueue]] - `uses` [INFERRED]
-- [[DataLedger]] - `uses` [INFERRED]
-- [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[PIISanitizer]] - `uses` [INFERRED]
-- [[SSHProxy]] - `uses` [INFERRED]
-- [[Set up app state and provide TestClient._1]] - `rationale_for` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_137]] - `references` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
+- [[fixture_140]] - `references` [EXTRACTED]
+- [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

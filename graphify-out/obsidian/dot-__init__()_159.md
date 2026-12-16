@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/consent_framework.py"
+source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "ServerConfig"
-location: "L71"
+community: "test_dashboard_endpoints.py"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/test_dashboard_endpointspy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ConsentFramework]] - `method` [EXTRACTED]
+- [[AlertStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

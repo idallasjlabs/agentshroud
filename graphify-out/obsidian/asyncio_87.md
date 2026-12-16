@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "test_forward_stream.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/test_forward_streampy
 ---
 
 # asyncio
@@ -23,4 +23,4 @@ tags:
 - [[test_sentences_from_deltas_single_delta_full_sentence()]] - `references` [EXTRACTED]
 - [[test_sentences_from_deltas_splits_on_boundaries()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

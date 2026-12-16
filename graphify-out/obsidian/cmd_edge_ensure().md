@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[edge_decode_value()]] - `calls` [EXTRACTED]
+- [[edge_ensure_optional_file()]] - `calls` [EXTRACTED]
 - [[edge_validate_file()]] - `calls` [EXTRACTED]
 - [[get_secret()_1]] - `calls` [EXTRACTED]
 - [[setup-secrets.sh]] - `defines` [EXTRACTED]

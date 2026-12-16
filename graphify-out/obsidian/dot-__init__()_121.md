@@ -1,23 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/oauth_service.py"
+source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "EdgeOAuthService"
-location: "L67"
+community: "EdgeStore"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_122]] - `calls` [EXTRACTED]
-- [[Any_43]] - `references` [EXTRACTED]
-- [[EdgeOAuthService]] - `method` [EXTRACTED]
-- [[EdgeStore]] - `references` [EXTRACTED]
-- [[Notify]] - `references` [EXTRACTED]
-- [[TokenService]] - `references` [EXTRACTED]
-- [[VendorProfile]] - `references` [EXTRACTED]
+- [[Clock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

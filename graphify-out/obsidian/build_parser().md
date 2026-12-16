@@ -15,7 +15,7 @@ tags:
 - [[dot-test_parser_defaults()]] - `calls` [EXTRACTED]
 - [[dot-test_parser_hosts_and_command()]] - `calls` [EXTRACTED]
 - [[ArgumentParser_1]] - `references` [EXTRACTED]
-- [[main()_35]] - `calls` [EXTRACTED]
+- [[main()_36]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 

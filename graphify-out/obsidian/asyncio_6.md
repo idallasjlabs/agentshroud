@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "UserSessionManager"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/lifespanpy
 ---
 
 # asyncio
@@ -25,4 +25,4 @@ tags:
 - [[dot-test_webhook_session_context_injection()]] - `references` [EXTRACTED]
 - [[dot-test_webhook_user_id_extraction()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

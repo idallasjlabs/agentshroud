@@ -17,7 +17,7 @@ tags:
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_98]] - `references` [EXTRACTED]
+- [[fixture_86]] - `references` [EXTRACTED]
 - [[test_canary.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_canarypy

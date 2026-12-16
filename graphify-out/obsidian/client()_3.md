@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_api_contract_fuzz.py"
+source_file: "gateway/tests/test_v1_models_synthetic.py"
 type: "code"
-community: "app"
-location: "L144"
+community: "test_v1_models_synthetic.py"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_v1_models_syntheticpy
 ---
 
 # client()
 
 ## Connections
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_44]] - `references` [EXTRACTED]
-- [[test_api_contract_fuzz.py]] - `contains` [EXTRACTED]
+- [[fixture_28]] - `references` [EXTRACTED]
+- [[test_v1_models_synthetic.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_v1_models_syntheticpy

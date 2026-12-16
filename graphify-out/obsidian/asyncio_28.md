@@ -1,34 +1,42 @@
 ---
 source_file: ""
 type: "code"
-community: "TestPIIDetection"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/test_e2e_proxypy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_credit_card_amex()]] - `references` [EXTRACTED]
-- [[dot-test_credit_card_no_dashes()]] - `references` [EXTRACTED]
-- [[dot-test_credit_card_visa()]] - `references` [EXTRACTED]
-- [[dot-test_email_standard()]] - `references` [EXTRACTED]
-- [[dot-test_email_with_plus()]] - `references` [EXTRACTED]
-- [[dot-test_empty_and_none_input()]] - `references` [EXTRACTED]
-- [[dot-test_multiple_pii_single_message()]] - `references` [EXTRACTED]
-- [[dot-test_no_false_positive_on_dates()]] - `references` [EXTRACTED]
-- [[dot-test_no_false_positive_on_zip()]] - `references` [EXTRACTED]
-- [[dot-test_phone_international()]] - `references` [EXTRACTED]
-- [[dot-test_phone_us_standard()]] - `references` [EXTRACTED]
-- [[dot-test_pii_boundary_handling()]] - `references` [EXTRACTED]
-- [[dot-test_pii_in_code_block()]] - `references` [EXTRACTED]
-- [[dot-test_pii_in_json()]] - `references` [EXTRACTED]
-- [[dot-test_pii_with_obfuscation_attempt()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_no_dashes()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_space_separated()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_standard_format()]] - `references` [EXTRACTED]
-- [[dot-test_unicode_pii()]] - `references` [EXTRACTED]
+- [[test_approval_queue_enforced()]] - `references` [EXTRACTED]
+- [[test_audit_chain_empty_valid()]] - `references` [EXTRACTED]
+- [[test_audit_chain_integrity()]] - `references` [EXTRACTED]
+- [[test_audit_chain_single_entry()]] - `references` [EXTRACTED]
+- [[test_clean_message_passes()]] - `references` [EXTRACTED]
+- [[test_direct_bypass_blocked()]] - `references` [EXTRACTED]
+- [[test_egress_allowed_domain()]] - `references` [EXTRACTED]
+- [[test_egress_blocked()]] - `references` [EXTRACTED]
+- [[test_forwarder_error_handling()]] - `references` [EXTRACTED]
+- [[test_forwarder_mock()]] - `references` [EXTRACTED]
+- [[test_inbound_outbound_both_audited()]] - `references` [EXTRACTED]
+- [[test_kill_switch_freezes()]] - `references` [EXTRACTED]
+- [[test_mixed_pii_and_injection()]] - `references` [EXTRACTED]
+- [[test_multiple_prompt_patterns()]] - `references` [EXTRACTED]
+- [[test_outbound_pii_stripped()]] - `references` [EXTRACTED]
+- [[test_pii_stripped_inbound()]] - `references` [EXTRACTED]
+- [[test_pipeline_processing_time()]] - `references` [EXTRACTED]
+- [[test_pipeline_stats()]] - `references` [EXTRACTED]
+- [[test_prompt_injection_blocked()]] - `references` [EXTRACTED]
+- [[test_sidecar_scanner()]] - `references` [EXTRACTED]
+- [[test_tampered_audit_detected()]] - `references` [EXTRACTED]
+- [[test_trust_level_enforced()]] - `references` [EXTRACTED]
+- [[test_webhook_blocks_injection()]] - `references` [EXTRACTED]
+- [[test_webhook_outbound_block_withheld()]] - `references` [EXTRACTED]
+- [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `references` [EXTRACTED]
+- [[test_webhook_receiver_processes()]] - `references` [EXTRACTED]
+- [[test_webhook_strips_pii()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

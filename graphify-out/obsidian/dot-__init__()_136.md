@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/encoding_detector.py"
+source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "test_ws_e_rt2_inbound_encoding.py"
-location: "L69"
+community: "GroupApprovalRouter"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/GroupApprovalRouter
 ---
 
 # .__init__()
 
 ## Connections
-- [[EncodingConfig]] - `calls` [EXTRACTED]
-- [[EncodingDetector]] - `method` [EXTRACTED]
+- [[Any_49]] - `references` [EXTRACTED]
+- [[GroupApprovalRouter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

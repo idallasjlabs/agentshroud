@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_a2a_integration.py"
+source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "A2APolicyConfig"
-location: "L55"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APeerTestDouble]] - `method` [EXTRACTED]
+- [[SlackSocketClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

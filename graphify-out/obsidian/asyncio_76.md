@@ -1,20 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "HTTPConnectProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/HTTPConnectProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
-- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `references` [EXTRACTED]
-- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `references` [EXTRACTED]
-- [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - `references` [EXTRACTED]
-- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - `references` [EXTRACTED]
+- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
+- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
+- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
+- [[test_http_proxy.py]] - `imports` [EXTRACTED]
+- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
+- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
+- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
+- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
+- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

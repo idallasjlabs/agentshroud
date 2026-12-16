@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_cron_state_monitor.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "CronStateMonitor"
-location: "L197"
+community: "test_edge_service_routes.py"
+location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/test_edge_service_routespy
 ---
 
 # .__call__()
 
 ## Connections
-- [[_DedupDispatchFake]] - `method` [EXTRACTED]
+- [[dot-_send_plain()]] - `calls` [EXTRACTED]
+- [[EdgeGuard]] - `method` [EXTRACTED]
+- [[replay()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

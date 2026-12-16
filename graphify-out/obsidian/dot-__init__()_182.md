@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
 community: "test_edge_service_routes.py"
-location: "L111"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,6 @@ tags:
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_179]] - `calls` [EXTRACTED]
-- [[Any_68]] - `references` [EXTRACTED]
-- [[GatewayError]] - `method` [EXTRACTED]
+- [[Raises]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

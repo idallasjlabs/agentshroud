@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/skill_guard.py"
+source_file: "gateway/runtime/apple_engine.py"
 type: "code"
-community: "ScanResult"
-location: "L314"
+community: "AppleContainerEngine"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/AppleContainerEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[SkillGuard]] - `method` [EXTRACTED]
-- [[_Rule]] - `references` [EXTRACTED]
+- [[AppleContainerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

@@ -1,18 +1,20 @@
 ---
-source_file: "chatbot/test_main.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "chatbot/main.py"
-location: "L33"
+community: "ingest_api/main.py"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/ingest_api/mainpy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_118]] - `references` [EXTRACTED]
-- [[test_main.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_135]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

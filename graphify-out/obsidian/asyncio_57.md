@@ -1,40 +1,48 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "_make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/_make_proxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_concurrent_log_event_single_store_keeps_linear_chain()]] - `references` [EXTRACTED]
-- [[dot-test_concurrent_log_event_two_connections_keeps_linear_chain()]] - `references` [EXTRACTED]
-- [[dot-test_event_to_dict_includes_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_export_cef()]] - `references` [EXTRACTED]
-- [[dot-test_export_filtering()]] - `references` [EXTRACTED]
-- [[dot-test_export_json()]] - `references` [EXTRACTED]
-- [[dot-test_export_json_ld()]] - `references` [EXTRACTED]
-- [[dot-test_hash_chain_integrity()]] - `references` [EXTRACTED]
-- [[dot-test_log_event()]] - `references` [EXTRACTED]
-- [[dot-test_log_event_default_bot_id_is_openclaw()]] - `references` [EXTRACTED]
-- [[dot-test_log_event_stores_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_migration_adds_bot_id_column()]] - `references` [EXTRACTED]
-- [[dot-test_query_events()]] - `references` [EXTRACTED]
-- [[dot-test_query_events_bot_filter()]] - `references` [EXTRACTED]
-- [[dot-test_query_events_bot_filter_combined_with_severity()]] - `references` [EXTRACTED]
-- [[dot-test_stats()_2]] - `references` [EXTRACTED]
-- [[dot-test_tamper_detection()]] - `references` [EXTRACTED]
-- [[dot-test_verify_after_archival_uses_explicit_anchor()]] - `references` [EXTRACTED]
-- [[dot-test_verify_after_archival_without_anchor_fails_closed()]] - `references` [EXTRACTED]
-- [[dot-test_verify_export_integrity()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_first_row_keeps_genesis_semantics()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_mid_chain_detects_relinked_first_row()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_mid_chain_detects_tampered_row()]] - `references` [EXTRACTED]
-- [[dot-test_verify_from_mid_chain_start_id_succeeds()]] - `references` [EXTRACTED]
-- [[dot-test_verify_unknown_start_id_fails_closed()]] - `references` [EXTRACTED]
+- [[dot-test_attachments_scanned()]] - `references` [EXTRACTED]
+- [[dot-test_blocks_scanned_even_when_text_present()]] - `references` [EXTRACTED]
+- [[dot-test_chat_postmessage_content_scanned()]] - `references` [EXTRACTED]
+- [[dot-test_chat_update_content_scanned()]] - `references` [EXTRACTED]
+- [[dot-test_connections_open_missing_url_passthrough()]] - `references` [EXTRACTED]
+- [[dot-test_connections_open_rewrites_url()]] - `references` [EXTRACTED]
+- [[dot-test_connections_open_skips_content_pipeline()]] - `references` [EXTRACTED]
+- [[dot-test_connections_open_slack_error_passthrough()]] - `references` [EXTRACTED]
+- [[dot-test_each_reconnect_issues_unique_token()]] - `references` [EXTRACTED]
+- [[dot-test_event_without_user_ignored()]] - `references` [EXTRACTED]
+- [[dot-test_file_upload_initial_comment_scanned()]] - `references` [EXTRACTED]
+- [[dot-test_get_stats_returns_counters()]] - `references` [EXTRACTED]
+- [[dot-test_message_event_records_activity()]] - `references` [EXTRACTED]
+- [[dot-test_message_preview_truncated_to_80_chars()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_token_returns_error()]] - `references` [EXTRACTED]
+- [[dot-test_no_tracker_does_not_raise()]] - `references` [EXTRACTED]
+- [[dot-test_non_message_event_ignored()]] - `references` [EXTRACTED]
+- [[dot-test_non_message_method_not_scanned()]] - `references` [EXTRACTED]
+- [[dot-test_non_owner_clean_message_passes()]] - `references` [EXTRACTED]
+- [[dot-test_non_owner_high_risk_leakage_blocked_before_pipeline()]] - `references` [EXTRACTED]
+- [[dot-test_non_owner_info_filter_redaction_blocks()]] - `references` [EXTRACTED]
+- [[dot-test_non_owner_pipeline_exception_fail_closed()]] - `references` [EXTRACTED]
+- [[dot-test_non_owner_tailscale_hostname_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_outbound_blocked_returns_error()]] - `references` [EXTRACTED]
+- [[dot-test_owner_channel_uses_full_trust()]] - `references` [EXTRACTED]
+- [[dot-test_owner_pipeline_exception_fail_open()]] - `references` [EXTRACTED]
+- [[dot-test_post_ephemeral_scanned()]] - `references` [EXTRACTED]
+- [[dot-test_sanitized_text_replaces_original()]] - `references` [EXTRACTED]
+- [[dot-test_structured_field_sanitization_blocks_delivery()]] - `references` [EXTRACTED]
+- [[dot-test_system_notification_skips_pipeline()]] - `references` [EXTRACTED]
+- [[dot-test_text_sanitization_still_applied()]] - `references` [EXTRACTED]
+- [[dot-test_tracker_error_does_not_propagate()]] - `references` [EXTRACTED]
+- [[dot-test_urlencoded_body_parsed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

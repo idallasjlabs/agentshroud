@@ -1,17 +1,23 @@
 ---
-source_file: "gateway/security/shared_memory.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L57"
+community: "EdgeOAuthService"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/EdgeOAuthService
 ---
 
 # .__init__()
 
 ## Connections
-- [[SharedMemoryManager]] - `method` [EXTRACTED]
+- [[dot-__init__()_126]] - `calls` [EXTRACTED]
+- [[Any_46]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[Notify]] - `references` [EXTRACTED]
+- [[TokenService]] - `references` [EXTRACTED]
+- [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

@@ -1,25 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ProxyResult"
+community: "test_progressive_lockdown.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/test_progressive_lockdownpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
-- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
-- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
-- [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
-- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
-- [[dot-test_requires_auth()]] - `references` [EXTRACTED]
-- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
+- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `references` [EXTRACTED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `references` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

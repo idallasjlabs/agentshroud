@@ -12,7 +12,7 @@ tags:
 # clean_falco()
 
 ## Connections
-- [[fixture_17]] - `references` [EXTRACTED]
+- [[fixture_16]] - `references` [EXTRACTED]
 - [[test_scorecard_scoring.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_scorecard_scoringpy

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Soak status boot-proof is not work-proof]] - `rationale_for` [EXTRACTED]
 - [[check-soak-status.sh script]] - `contains` [EXTRACTED]
-- [[main()_10]] - `references` [EXTRACTED]
+- [[main()_11]] - `references` [EXTRACTED]
 - [[post-deploy-check.sh]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-25]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-27]] - `references` [EXTRACTED]

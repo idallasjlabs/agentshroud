@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L442"
+community: "AlertTelegramRelay"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/AlertTelegramRelay
 ---
 
 # .__call__()
 
 ## Connections
-- [[dot-_send_plain()]] - `calls` [EXTRACTED]
-- [[EdgeGuard]] - `method` [EXTRACTED]
-- [[replay()]] - `indirect_call` [INFERRED]
+- [[_SendSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

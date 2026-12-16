@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L57"
+community: "CronStateMonitor"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/CronStateMonitor
 ---
 
 # .__call__()
 
 ## Connections
-- [[Clock_1]] - `method` [EXTRACTED]
+- [[_DispatchSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

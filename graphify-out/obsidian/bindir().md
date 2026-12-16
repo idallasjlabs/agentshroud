@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_start()]] - `indirect_call` [INFERRED]
-- [[fixture_62]] - `references` [EXTRACTED]
+- [[fixture_57]] - `references` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fixture

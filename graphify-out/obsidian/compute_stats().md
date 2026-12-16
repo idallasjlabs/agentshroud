@@ -12,7 +12,7 @@ tags:
 # compute_stats()
 
 ## Connections
-- [[Any_41]] - `references` [EXTRACTED]
+- [[Any_44]] - `references` [EXTRACTED]
 - [[main()_24]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 

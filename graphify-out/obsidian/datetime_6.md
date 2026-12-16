@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "facades.py"
+community: "test_edge_facades.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/test_edge_facadespy
 ---
 
 # datetime
 
 ## Connections
-- [[dot-__init__()_167]] - `references` [EXTRACTED]
+- [[dot-__init__()_170]] - `references` [EXTRACTED]
 - [[facades.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

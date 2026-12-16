@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/mfa_guard.py"
+source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L116"
+community: "tool_result_injection.py"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/tool_result_injectionpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_decode_secret()]] - `calls` [EXTRACTED]
-- [[MFAGuard]] - `method` [EXTRACTED]
+- [[Initialize the scanner with optional custom rules. Args custom_rules…]] - `rationale_for` [EXTRACTED]
+- [[InjectionRule]] - `references` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy

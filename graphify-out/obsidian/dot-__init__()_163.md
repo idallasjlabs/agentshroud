@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/session_security.py"
+source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "SessionManager"
-location: "L57"
+community: "AlertTelegramRelay"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[SessionManager]] - `method` [EXTRACTED]
+- [[AlertTelegramRelay]] - `method` [EXTRACTED]
+- [[Any_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

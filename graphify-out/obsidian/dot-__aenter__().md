@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_llm_proxy_local_parity.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "_FakeStreamClient"
-location: "L1449"
+community: "test_dns_canvas_coverage.py"
+location: "L603"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeStreamClient
+  - community/test_dns_canvas_coveragepy
 ---
 
 # .__aenter__()
 
 ## Connections
-- [[_FakeStreamClient]] - `method` [EXTRACTED]
+- [[_FakeAsyncClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeStreamClient
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

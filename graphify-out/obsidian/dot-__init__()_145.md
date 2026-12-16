@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[AuditStore]] - `method` [EXTRACTED]
-- [[Path_48]] - `references` [EXTRACTED]
+- [[Path_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AuditStore

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
-location: "L2661"
+community: "TestOutboundPipelineIntegration"
+location: "L3498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/TestOutboundPipelineIntegration
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_approval_queue_is_cooldown_deduped()]] - `contains` [EXTRACTED]
+- [[dot-test_raw_web_fetch_json_punycode_domain_does_not_queue_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
