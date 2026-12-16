@@ -23,9 +23,9 @@ Environment:
     AGENTSHROUD_EDGE_DELEGATE       "1" once the edge-delegate Hermes profile is seeded
     AGENTSHROUD_EDGE_OBSIDIAN_URL   Obsidian Local REST API (HTTP), e.g.
                                     http://host.docker.internal:27123; local hosts only
-    AGENTSHROUD_EDGE_OBSIDIAN_KEY   its API key, set per host in docker/.env (never in
-                                    the repo); a mounted obsidian_api_key secret wins.
-                                    The vault_* tools are hidden unless URL and key are set.
+                                    Its API key is the obsidian_api_key secret only (an
+                                    env value would show in `docker inspect`). The vault_*
+                                    tools are hidden unless URL and key are set.
 Secrets: edge_signing_key (EC P-256 PEM), edge_gateway_token, hermes_api_key,
 optional obsidian_api_key.
 """
@@ -225,10 +225,8 @@ async def build_edge_service(app_state: Any) -> Optional[EdgeService]:
             )
             local_agents.add("hermes")
     obsidian_raw = os.environ.get("AGENTSHROUD_EDGE_OBSIDIAN_URL", "").strip()
-    obsidian_key = (
-        _read_secret_blob("obsidian_api_key").decode().strip()
-        or os.environ.get("AGENTSHROUD_EDGE_OBSIDIAN_KEY", "").strip()
-    )
+    # Secret only: an env value would show in `docker inspect`.
+    obsidian_key = _read_secret_blob("obsidian_api_key").decode().strip()
     if obsidian_raw and obsidian_key:
         obsidian_url = _obsidian_url(obsidian_raw)
         if obsidian_url is None:

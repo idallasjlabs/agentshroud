@@ -520,38 +520,38 @@ async def test_vault_tools_hidden_unless_url_and_key(
     tmp_path, monkeypatch, secrets_dir, signed_descriptors, url, key
 ):
     monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_URL", url)
-    monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_KEY", key)
+    (secrets_dir / "obsidian_api_key").write_text(key)
     names, _ = await _edge_facades(tmp_path, monkeypatch)
     assert names == ["lab_search"]
 
 
-async def test_vault_tools_offered_with_env_key(
+async def test_vault_tools_offered_with_secret_key(
     tmp_path, monkeypatch, secrets_dir, signed_descriptors
 ):
+    (secrets_dir / "obsidian_api_key").write_text("file-key\n")
     monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_URL", "http://host.docker.internal:27123/")
-    monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_KEY", "env-key")
     monkeypatch.setenv("GATEWAY_TZ", "America/New_York")
     names, facades = await _edge_facades(tmp_path, monkeypatch)
     assert names == sorted(["lab_search", *_VAULT])
     vault = facades["vault_search"]._vault
-    assert vault._base == "http://host.docker.internal:27123" and vault._key == "env-key"
+    assert vault._base == "http://host.docker.internal:27123" and vault._key == "file-key"
 
 
-async def test_vault_secret_file_wins_over_env(
+async def test_vault_key_from_env_is_ignored(
     tmp_path, monkeypatch, secrets_dir, signed_descriptors
 ):
-    (secrets_dir / "obsidian_api_key").write_text("file-key\n")
+    # An env value shows in `docker inspect`; the key is read from the secret only.
     monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_URL", "http://host.docker.internal:27123")
     monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_KEY", "env-key")
-    _, facades = await _edge_facades(tmp_path, monkeypatch)
-    assert facades["vault_read"]._vault._key == "file-key"
+    names, _ = await _edge_facades(tmp_path, monkeypatch)
+    assert names == ["lab_search"]
 
 
 async def test_vault_public_url_refused(
     tmp_path, monkeypatch, secrets_dir, signed_descriptors, caplog
 ):
     monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_URL", "http://vault.example.com:27123")
-    monkeypatch.setenv("AGENTSHROUD_EDGE_OBSIDIAN_KEY", "k")
+    (secrets_dir / "obsidian_api_key").write_text("k")
     with caplog.at_level(logging.CRITICAL):
         names, _ = await _edge_facades(tmp_path, monkeypatch)
     assert names == ["lab_search"] and "vault tools NOT offered" in caplog.text
