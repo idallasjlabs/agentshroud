@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_make_update"
+community: "FakeRBAC"
 location: "L5401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_update
+  - community/FakeRBAC
 ---
 
 # .test_self_diagnostic_dedupe_handles_missing_update_id_same_message()
 
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[When update_id is missing, same message_id should dedupe self-diagnostic…]] - `rationale_for` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[fake_urlopen()_62]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
+- [[asyncio_55]] - `references` [EXTRACTED]
+- [[fake_urlopen()_71]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_14]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_update
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

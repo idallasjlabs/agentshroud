@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "DelegationPrivilege"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DelegationPrivilege
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_1]] - `references` [EXTRACTED]
-- [[dot-guard()_2]] - `references` [EXTRACTED]
-- [[dot-pg()]] - `references` [EXTRACTED]
-- [[dot-pg()_1]] - `references` [EXTRACTED]
-- [[prompt_guard()]] - `references` [EXTRACTED]
+- [[mgr()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

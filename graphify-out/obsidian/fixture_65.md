@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "test_runtime_engines.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_runtime_enginespy
 ---
 
 # fixture
 
 ## Connections
-- [[Clock]] - `references` [EXTRACTED]
-- [[store()_1]] - `references` [EXTRACTED]
-- [[svc()]] - `references` [EXTRACTED]
+- [[dot-client()_3]] - `references` [EXTRACTED]
+- [[dot-client()_4]] - `references` [EXTRACTED]
+- [[dot-client()_5]] - `references` [EXTRACTED]
+- [[dot-client()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_runtime_enginespy

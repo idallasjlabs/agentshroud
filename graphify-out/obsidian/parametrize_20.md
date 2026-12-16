@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "facades.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/facadespy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
+- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/facadespy

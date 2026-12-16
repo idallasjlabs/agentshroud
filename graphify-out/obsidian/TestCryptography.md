@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestCryptography"
+community: "lifespan.py"
 location: "L689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCryptography
+  - community/lifespanpy
 ---
 
 # TestCryptography
@@ -27,4 +27,4 @@ tags:
 - [[Test encryption, key management, and secret handling.]] - `rationale_for` [EXTRACTED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCryptography
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

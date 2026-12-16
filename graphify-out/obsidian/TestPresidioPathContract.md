@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "TestPresidioPathContract"
+community: "DifferentialPIIDetector"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPresidioPathContract
+  - community/DifferentialPIIDetector
 ---
 
 # TestPresidioPathContract
@@ -20,7 +20,7 @@ tags:
 - [[dot-test_presidio_result_becomes_pii_hit()]] - `method` [EXTRACTED]
 - [[DifferentialPIIDetector]] - `uses` [INFERRED]
 - [[Exercise the Presidio detection path with an injected fake analyzer. The real…]] - `rationale_for` [EXTRACTED]
-- [[_FakeRecognizerResult]] - `contains` [EXTRACTED]
+- [[_FakeRecognizerResult_1]] - `contains` [EXTRACTED]
 - [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

@@ -15,7 +15,7 @@ tags:
 - [[dot-_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[dot-_send()]] - `calls` [EXTRACTED]
 - [[TestGroupCollaboratorCommandBlock]] - `method` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[parametrize_21]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
+- [[parametrize_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

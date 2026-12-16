@@ -13,15 +13,15 @@ tags:
 
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[Web access intent without explicit URL should remain restricted and not queue…]] - `rationale_for` [EXTRACTED]
 - [[_fake_approval()_9]] - `contains` [EXTRACTED]
 - [[_fake_approval()_6]] - `indirect_call` [INFERRED]
 - [[_fake_notify()_3]] - `contains` [EXTRACTED]
 - [[_fake_notify()_1]] - `indirect_call` [INFERRED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

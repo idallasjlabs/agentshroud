@@ -16,7 +16,7 @@ tags:
 - [[dot-_check_rbac_permissions()]] - `calls` [EXTRACTED]
 - [[dot-_enforce_session_isolation()]] - `calls` [EXTRACTED]
 - [[dot-process_request()]] - `calls` [EXTRACTED]
-- [[dot-test_defaults()_1]] - `calls` [EXTRACTED]
+- [[dot-test_defaults()_2]] - `calls` [EXTRACTED]
 - [[dot-test_denied_with_reason()]] - `calls` [EXTRACTED]
 - [[dot-test_forward_middleware_blocking()]] - `calls` [EXTRACTED]
 - [[Result from middleware processing.]] - `rationale_for` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # TestFromAuditChainEntry
 
 ## Connections
-- [[dot-test_conversion_error_path()]] - `method` [EXTRACTED]
+- [[dot-test_conversion_error_path()_1]] - `method` [EXTRACTED]
 - [[dot-test_full_context_summary_from_details()]] - `method` [EXTRACTED]
 - [[dot-test_missing_timestamp_uses_now()]] - `method` [EXTRACTED]
 - [[dot-test_summary_falls_back_to_block_reason()]] - `method` [EXTRACTED]

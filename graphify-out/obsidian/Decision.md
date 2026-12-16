@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-record()]] - `calls` [EXTRACTED]
-- [[Enum_18]] - `inherits` [EXTRACTED]
+- [[Enum_15]] - `inherits` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
 - [[str_7]] - `inherits` [EXTRACTED]
 - [[test_block_rate_computed()]] - `uses` [INFERRED]

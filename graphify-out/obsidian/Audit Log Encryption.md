@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Encryption and Cryptographic Controls"
+community: "AgentShroud Security Architecture"
 location: "L338"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Encryption_and_Cryptographic_Controls
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Audit Log Encryption
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Encryption and Cryptographic Controls]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Encryption_and_Cryptographic_Controls
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

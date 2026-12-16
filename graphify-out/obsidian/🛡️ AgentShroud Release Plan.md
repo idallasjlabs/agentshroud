@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Current Execution Tracker (2026-03-14)]] - `contains` [EXTRACTED]
 - [[Dependencies_9]] - `contains` [EXTRACTED]
-- [[Features_3]] - `contains` [EXTRACTED]
 - [[Features_2]] - `contains` [EXTRACTED]
+- [[Features_1]] - `contains` [EXTRACTED]
 - [[Milestones]] - `contains` [EXTRACTED]
 - [[RELEASE-PLAN]] - `contains` [EXTRACTED]
 - [[Risk Register]] - `contains` [EXTRACTED]

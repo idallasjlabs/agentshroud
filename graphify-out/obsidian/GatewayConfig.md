@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "load_config"
+community: "ingest_api/config.py"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/ingest_api/configpy
 ---
 
 # GatewayConfig
@@ -19,7 +19,7 @@ tags:
 - [[dot-test_get_module_mode_no_env_override()]] - `calls` [EXTRACTED]
 - [[dot-test_global_monitor_override_downgrades_all()]] - `calls` [EXTRACTED]
 - [[AppState]] - `uses` [INFERRED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_1]] - `inherits` [EXTRACTED]
 - [[BotConfig]] - `uses` [INFERRED]
 - [[Complete gateway configuration]] - `rationale_for` [EXTRACTED]
 - [[SSHConfig]] - `uses` [INFERRED]
@@ -29,7 +29,7 @@ tags:
 - [[TestGetModuleModeEnforceDefault]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
-- [[_load()_1]] - `uses` [INFERRED]
+- [[_load()]] - `uses` [INFERRED]
 - [[apply_reloadable_config()]] - `references` [EXTRACTED]
 - [[config_watcher()]] - `references` [EXTRACTED]
 - [[conftest.py]] - `imports` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[reload_config()]] - `references` [EXTRACTED]
-- [[sanitizer()_5]] - `uses` [INFERRED]
+- [[sanitizer()_4]] - `uses` [INFERRED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_client()]] - `uses` [INFERRED]
@@ -61,4 +61,4 @@ tags:
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

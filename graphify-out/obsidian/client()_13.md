@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_dashboard_endpoints.py"
+source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "test_dashboard_endpoints.py"
-location: "L25"
+community: "test_observatory_mode.py"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/test_observatory_modepy
 ---
 
 # client()
 
 ## Connections
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[fixture_96]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
+- [[_make_app()]] - `calls` [EXTRACTED]
+- [[fixture_98]] - `references` [EXTRACTED]
+- [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

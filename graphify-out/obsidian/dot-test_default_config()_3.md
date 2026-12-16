@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[KillSwitchConfig]] - `calls` [EXTRACTED]
-- [[Test default configuration values._2]] - `rationale_for` [EXTRACTED]
+- [[Test default configuration values._1]] - `rationale_for` [EXTRACTED]
 - [[TestKillSwitchConfig]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

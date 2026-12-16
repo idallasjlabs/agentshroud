@@ -11,6 +11,6 @@ tags:
 # Exception
 
 ## Connections
-- [[OAuthFailure]] - `inherits` [EXTRACTED]
+- [[TokenRejected]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

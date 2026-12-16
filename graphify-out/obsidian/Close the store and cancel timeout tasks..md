@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "rationale"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # Close the store and cancel timeout tasks.
 
 ## Connections
-- [[dot-close()_7]] - `rationale_for` [EXTRACTED]
+- [[dot-close()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EdgeStore
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

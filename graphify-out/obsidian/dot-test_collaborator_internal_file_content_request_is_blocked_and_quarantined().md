@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[Pronoun-style internal file content requests should still be blocked.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

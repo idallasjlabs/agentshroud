@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_multi_turn_tracker.py"
+source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "TestResponseConsistency"
-location: "L38"
+community: "tool_chain_analyzer.py"
+location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestResponseConsistency
+  - community/tool_chain_analyzerpy
 ---
 
 # Create a mock alert callback for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mock_alert_callback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestResponseConsistency
+#graphify/rationale #graphify/EXTRACTED #community/tool_chain_analyzerpy

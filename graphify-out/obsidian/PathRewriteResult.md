@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "PathRewriteResult"
+community: "run"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathRewriteResult
+  - community/run
 ---
 
 # PathRewriteResult
@@ -20,4 +20,4 @@ tags:
 - [[path_isolation.py]] - `contains` [EXTRACTED]
 - [[test_path_isolation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathRewriteResult
+#graphify/code #graphify/EXTRACTED #community/run

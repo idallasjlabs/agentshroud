@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # .test_restart_recovery_preserves_timeout_action()
@@ -16,9 +16,9 @@ tags:
 - [[ApprovalStore]] - `calls` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `calls` [EXTRACTED]
 - [[SCRUM-110 restart recovery must reschedule the timeout with the item's…]] - `rationale_for` [EXTRACTED]
-- [[TestPersistence_2]] - `method` [EXTRACTED]
+- [[TestPersistence_1]] - `method` [EXTRACTED]
 - [[ToolRiskConfig]] - `calls` [EXTRACTED]
 - [[ToolRiskPolicy]] - `calls` [EXTRACTED]
-- [[asyncio_40]] - `references` [EXTRACTED]
+- [[asyncio_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

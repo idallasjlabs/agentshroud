@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "rationale"
-community: "test_adversarial_injection.py"
+community: "HeuristicClassifier"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_adversarial_injectionpy
+  - community/HeuristicClassifier
 ---
 
 # Context / document retrieval poisoning payloads.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestContextInjection]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_adversarial_injectionpy
+#graphify/rationale #graphify/EXTRACTED #community/HeuristicClassifier

@@ -30,7 +30,7 @@ tags:
 - [[dot-test_summary_critical()]] - `calls` [EXTRACTED]
 - [[dot-test_summary_top_cves_ids()]] - `calls` [EXTRACTED]
 - [[dot-test_summary_warning_high_only()]] - `calls` [EXTRACTED]
-- [[Any_43]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Parse raw Trivy JSON output into a structured summary. Args raw Raw JSON…]] - `rationale_for` [EXTRACTED]
 - [[run_trivy_scan()_2]] - `calls` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]

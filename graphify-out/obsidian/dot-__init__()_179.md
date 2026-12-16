@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/proxy/telegram_proxy.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "RBACConfig"
-location: "L419"
+community: "test_edge_service_routes.py"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ProgressiveLockdown]] - `calls` [EXTRACTED]
-- [[RBACConfig]] - `calls` [EXTRACTED]
-- [[RateLimiter]] - `calls` [EXTRACTED]
-- [[TelegramAPIProxy]] - `method` [EXTRACTED]
-- [[load_paused_collaborator_ids()]] - `calls` [EXTRACTED]
+- [[EdgeSettings]] - `references` [EXTRACTED]
+- [[GatewayBackedProvider]] - `method` [EXTRACTED]
+- [[GatewayClient]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

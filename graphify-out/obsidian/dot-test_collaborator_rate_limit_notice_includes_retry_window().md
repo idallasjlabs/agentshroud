@@ -13,14 +13,14 @@ tags:
 
 ## Connections
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[Rate-limited collaborators should receive a deterministic retry-window notice.]] - `rationale_for` [EXTRACTED]
 - [[RateLimiter]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[fake_urlopen()_67]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
+- [[asyncio_55]] - `references` [EXTRACTED]
+- [[fake_urlopen()_39]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_14]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

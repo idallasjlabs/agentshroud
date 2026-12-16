@@ -1,23 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_integration.py"
+community: "fixture"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/fixture
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()]] - `references` [EXTRACTED]
-- [[egress_filter()_1]] - `references` [EXTRACTED]
-- [[encrypted_store()]] - `references` [EXTRACTED]
-- [[full_pipeline_config()]] - `references` [EXTRACTED]
-- [[ledger()_1]] - `references` [EXTRACTED]
-- [[prompt_guard()_1]] - `references` [EXTRACTED]
-- [[sanitizer()_3]] - `references` [EXTRACTED]
-- [[trust_manager()_2]] - `references` [EXTRACTED]
+- [[dot-approval_queue()]] - `references` [EXTRACTED]
+- [[dot-mock_app_state()]] - `references` [EXTRACTED]
+- [[dot-mock_auth()]] - `references` [EXTRACTED]
+- [[dot-temp_rules_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/fixture

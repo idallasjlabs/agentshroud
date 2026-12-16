@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: ".__init__"
+community: "deep_security_test"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/deep_security_test
 ---
 
 # test_dns_filter.py
@@ -24,12 +24,12 @@ tags:
 - [[TestNormalDNSResolution]] - `contains` [EXTRACTED]
 - [[TestRateLimiting_2]] - `contains` [EXTRACTED]
 - [[Tests for DNS exfiltration prevention.]] - `rationale_for` [EXTRACTED]
-- [[default_config()_2]] - `contains` [EXTRACTED]
+- [[default_config()_1]] - `contains` [EXTRACTED]
 - [[dns_filter()]] - `contains` [EXTRACTED]
 - [[dns_filter.py]] - `imports_from` [EXTRACTED]
 - [[monitor_config()_1]] - `contains` [EXTRACTED]
 - [[monitor_filter()]] - `contains` [EXTRACTED]
-- [[strict_config()_2]] - `contains` [EXTRACTED]
+- [[strict_config()_1]] - `contains` [EXTRACTED]
 - [[strict_filter()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

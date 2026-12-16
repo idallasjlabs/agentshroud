@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Troubleshooting
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Docker Permission Denied]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[High Temperature]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Out of Memory]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[SSH Connection Refused]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Slow Builds]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Troubleshooting_6]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Agent Not Found]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Authentication Issues_6]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Configuration Not Loading]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Path Permission Denied]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Troubleshooting_9]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]]
+- 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
 
 ## Top bridge nodes
-- [[Troubleshooting_6]] - degree 6, connects to 1 community
+- [[Troubleshooting_9]] - degree 5, connects to 1 community

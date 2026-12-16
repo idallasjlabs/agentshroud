@@ -12,7 +12,7 @@ tags:
 # .test_planned_action_is_immutable()
 
 ## Connections
-- [[Path_78]] - `references` [EXTRACTED]
+- [[Path_79]] - `references` [EXTRACTED]
 - [[PlannedAction]] - `calls` [EXTRACTED]
 - [[TestDeployDryRun]] - `method` [EXTRACTED]
 

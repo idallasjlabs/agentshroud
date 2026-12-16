@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/context_guard.py"
+source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "lifespan.py"
-location: "L70"
+community: "PIIConfig"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[ContextGuard]] - `method` [EXTRACTED]
+- [[ToolResultPIIConfig]] - `references` [EXTRACTED]
+- [[ToolResultSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

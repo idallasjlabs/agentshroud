@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_tier_for()_1]] - `calls` [EXTRACTED]
-- [[dot-evaluate()_1]] - `calls` [EXTRACTED]
+- [[dot-evaluate()]] - `calls` [EXTRACTED]
 - [[MCPPolicyDecision]] - `calls` [EXTRACTED]
 - [[MCPPolicyEngine]] - `method` [EXTRACTED]
 

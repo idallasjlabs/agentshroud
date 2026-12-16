@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MetadataGuard"
+community: "test_collaborator_responses.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/test_collaborator_responsespy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_6]] - `references` [EXTRACTED]
+- [[project()]] - `references` [EXTRACTED]
+- [[teams()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_responsespy

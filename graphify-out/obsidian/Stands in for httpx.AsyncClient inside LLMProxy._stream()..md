@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
 community: "_FakeStreamClient"
-location: "L1432"
+location: "L1441"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

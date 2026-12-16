@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_key_rotation_internals.py"
+source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "KeyRotationConfig"
-location: "L31"
+community: "TrustLevel"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/TrustLevel
 ---
 
 # manager()
 
 ## Connections
-- [[KeyRotationConfig]] - `uses` [INFERRED]
-- [[KeyRotationManager]] - `uses` [INFERRED]
-- [[fixture_71]] - `references` [EXTRACTED]
-- [[test_key_rotation_internals.py]] - `contains` [EXTRACTED]
+- [[Create a trust manager with temp DB.]] - `rationale_for` [EXTRACTED]
+- [[TrustManager]] - `uses` [INFERRED]
+- [[fixture_60]] - `references` [EXTRACTED]
+- [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

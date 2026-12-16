@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "middleware.py"
+community: "TestHermesDashboardBridgeReachability"
 location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TestHermesDashboardBridgeReachability
 ---
 
 # TestHermesDashboardBridgeReachability
@@ -17,4 +17,4 @@ tags:
 - [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor hermes-…]] - `rationale_for` [EXTRACTED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TestHermesDashboardBridgeReachability

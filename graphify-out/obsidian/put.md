@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/managementpy
 ---
 
 # put
 
 ## Connections
-- [[set_user_role()]] - `references` [EXTRACTED]
+- [[update_egress_allowlist()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/managementpy

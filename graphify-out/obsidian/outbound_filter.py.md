@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "lifespan.py"
+community: "OutboundInfoFilter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/OutboundInfoFilter
 ---
 
 # outbound_filter.py
 
 ## Connections
-- [[Enum]] - `imports_from` [EXTRACTED]
+- [[Enum_39]] - `imports_from` [EXTRACTED]
 - [[FilterMatch]] - `contains` [EXTRACTED]
-- [[FilterResult]] - `contains` [EXTRACTED]
+- [[FilterResult_1]] - `contains` [EXTRACTED]
 - [[InfoCategory]] - `contains` [EXTRACTED]
 - [[Outbound Information Filter for AgentShroud Gateway Prevents disclosure of…]] - `rationale_for` [EXTRACTED]
 - [[OutboundInfoFilter]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[test_outbound_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter

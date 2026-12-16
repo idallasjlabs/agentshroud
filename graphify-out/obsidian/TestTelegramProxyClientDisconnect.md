@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "load_config"
+community: "ingest_api/main.py"
 location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/ingest_api/mainpy
 ---
 
 # TestTelegramProxyClientDisconnect
@@ -16,4 +16,4 @@ tags:
 - [[ClientDisconnect mid-body-read must not crash the gateway process.]] - `rationale_for` [EXTRACTED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

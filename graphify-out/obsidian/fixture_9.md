@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustManager"
+community: "test_clamav_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_clamav_pipelinepy
 ---
 
 # fixture
 
 ## Connections
-- [[manager()]] - `references` [EXTRACTED]
-- [[strict_config()]] - `references` [EXTRACTED]
-- [[strict_manager()]] - `references` [EXTRACTED]
-- [[trust_db()]] - `references` [EXTRACTED]
+- [[clamd_sock_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

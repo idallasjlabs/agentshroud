@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_run_4b"
+community: "parse_clamscan_output"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_4b
+  - community/parse_clamscan_output
 ---
 
 # Path
 
 ## Connections
-- [[_run()_5]] - `references` [EXTRACTED]
-- [[_run_4b()]] - `references` [EXTRACTED]
+- [[save_report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_4b
+#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "MCPPermissionManager"
+community: "PermissionLevel"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/PermissionLevel
 ---
 
 # PermissionLevel
@@ -16,24 +16,24 @@ tags:
 - [[dot-__gt__()]] - `method` [EXTRACTED]
 - [[dot-__le__()]] - `method` [EXTRACTED]
 - [[dot-__lt__()]] - `method` [EXTRACTED]
-- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_5]] - `calls` [EXTRACTED]
 - [[dot-infer_permission_level()]] - `references` [EXTRACTED]
 - [[dot-level_value()]] - `method` [EXTRACTED]
-- [[Enum_19]] - `inherits` [EXTRACTED]
+- [[Enum_16]] - `inherits` [EXTRACTED]
 - [[MCPPermissionManager]] - `uses` [INFERRED]
 - [[PermissionCheck]] - `uses` [INFERRED]
 - [[TestInferPermission]] - `uses` [INFERRED]
 - [[TestPermissionLevel]] - `uses` [INFERRED]
 - [[TestTrustMapping]] - `uses` [INFERRED]
-- [[config()]] - `uses` [INFERRED]
+- [[config()_3]] - `uses` [INFERRED]
 - [[config()_1]] - `uses` [INFERRED]
 - [[make_config()]] - `uses` [INFERRED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
 - [[mcp_permissions.py]] - `imports` [EXTRACTED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
-- [[str_8]] - `inherits` [EXTRACTED]
+- [[str_17]] - `inherits` [EXTRACTED]
 - [[test_mcp_permissions.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

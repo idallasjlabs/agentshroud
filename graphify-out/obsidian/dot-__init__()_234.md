@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/security/credential_injector.py"
+source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "CredentialInjector"
-location: "L105"
+community: "OutputCanary"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CredentialInjector
+  - community/OutputCanary
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_credentials()]] - `calls` [EXTRACTED]
-- [[dot-_load_default_mappings()]] - `calls` [EXTRACTED]
-- [[CredentialInjector]] - `method` [EXTRACTED]
-- [[CredentialInjectorConfig]] - `calls` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
+- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - `rationale_for` [EXTRACTED]
+- [[OutputCanary]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CredentialInjector
+#graphify/code #graphify/EXTRACTED #community/OutputCanary

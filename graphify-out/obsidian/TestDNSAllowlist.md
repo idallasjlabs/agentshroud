@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: ".__init__"
+community: "deep_security_test"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/deep_security_test
 ---
 
 # TestDNSAllowlist
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_no_allowlist_allows_all()]] - `method` [EXTRACTED]
 - [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

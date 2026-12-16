@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "TestKeyLeakDetection"
+community: "SecurityPipeline"
 location: "L579"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyLeakDetection
+  - community/SecurityPipeline
 ---
 
 # ._passthrough_pii()
 
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
-- [[TestKeyLeakDetection_1]] - `method` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyLeakDetection
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

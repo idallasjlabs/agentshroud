@@ -12,8 +12,8 @@ tags:
 # test_dashboard_serves_html()
 
 ## Connections
-- [[GET dashboard with valid cookie serves HTML]] - `rationale_for` [EXTRACTED]
-- [[asyncio_30]] - `references` [EXTRACTED]
+- [[GET dashboard with valid cookie serves HTML_1]] - `rationale_for` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboardpy

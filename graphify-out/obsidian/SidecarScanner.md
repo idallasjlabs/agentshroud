@@ -12,9 +12,9 @@ tags:
 # SidecarScanner
 
 ## Connections
-- [[dot-__init__()_67]] - `method` [EXTRACTED]
-- [[dot-get_stats()_9]] - `method` [EXTRACTED]
-- [[dot-scan()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_74]] - `method` [EXTRACTED]
+- [[dot-get_stats()_5]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `method` [EXTRACTED]
 - [[Sidecar security scanner — reduced security, traffic can bypass. This is for…]] - `rationale_for` [EXTRACTED]
 - [[sidecar.py_2]] - `contains` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `imports` [EXTRACTED]

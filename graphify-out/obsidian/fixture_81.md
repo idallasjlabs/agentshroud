@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "AuditStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/AuditStore
 ---
 
 # fixture
 
 ## Connections
-- [[engine()_1]] - `references` [EXTRACTED]
+- [[dot-audit_store()]] - `references` [EXTRACTED]
+- [[dot-audit_store()_1]] - `references` [EXTRACTED]
+- [[dot-export_config()]] - `references` [EXTRACTED]
+- [[dot-store()_1]] - `references` [EXTRACTED]
+- [[dot-store()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/AuditStore

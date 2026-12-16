@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/MCPPolicyEngine
 ---
 
 # Any
 
 ## Connections
-- [[build_manifest()]] - `references` [EXTRACTED]
-- [[canonical_bytes()]] - `references` [EXTRACTED]
-- [[descriptor_hash()]] - `references` [EXTRACTED]
-- [[verify_descriptors()]] - `references` [EXTRACTED]
+- [[dot-enforce()]] - `references` [EXTRACTED]
+- [[dot-evaluate()]] - `references` [EXTRACTED]
+- [[dot-from_dict()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

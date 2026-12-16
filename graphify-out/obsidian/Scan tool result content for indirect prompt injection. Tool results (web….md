@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "rationale"
-community: "lifespan.py"
+community: "PromptGuard"
 location: "L787"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PromptGuard
 ---
 
 # Scan tool result content for indirect prompt injection. Tool results (web…
 
 ## Connections
-- [[dot-scan_tool_result()]] - `rationale_for` [EXTRACTED]
+- [[dot-scan_tool_result()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

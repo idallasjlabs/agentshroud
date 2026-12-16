@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressAction"
+community: "EgressFilter"
 location: "L656"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/EgressFilter
 ---
 
 # TestOpenClawResearchDomainsAllowlisted
@@ -21,4 +21,4 @@ tags:
 - [[Verify that OpenClaw's web_searchresearch destinations are pre-approved. These…]] - `rationale_for` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

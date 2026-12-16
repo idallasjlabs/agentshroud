@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/dns_forwarder.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "DNSForwarderProtocol"
-location: "L163"
+community: "test_edge_service_routes.py"
+location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSForwarderProtocol
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[DNSForwarderProtocol]] - `method` [EXTRACTED]
+- [[dot-__init__()_181]] - `calls` [EXTRACTED]
+- [[EdgeGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSForwarderProtocol
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

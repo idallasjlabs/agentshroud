@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestPromptGuardEvasion"
-location: "L800"
+community: "EgressPolicy"
+location: "L845"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuardEvasion
+  - community/EgressPolicy
 ---
 
 # .setup_method()
 
 ## Connections
-- [[PromptGuard]] - `calls` [EXTRACTED]
-- [[TestPromptGuardEvasion]] - `method` [EXTRACTED]
+- [[EgressFilter]] - `calls` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[TestEgressSSRF]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuardEvasion
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

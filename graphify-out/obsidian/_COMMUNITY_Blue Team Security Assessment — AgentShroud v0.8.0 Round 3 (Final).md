@@ -26,7 +26,7 @@ members: 21
 - [[Round 1 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Round 2 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Round 3 New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
-- [[Summary_29]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Summary_24]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[Verification of ALL Prior Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 - [[blue-team-assessment-v0.8.0-r3]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 

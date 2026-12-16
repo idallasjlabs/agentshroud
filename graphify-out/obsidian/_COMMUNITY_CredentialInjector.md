@@ -8,7 +8,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_234]] - code - gateway/security/credential_injector.py
+- [[dot-__init__()_236]] - code - gateway/security/credential_injector.py
 - [[dot-_load_credentials()]] - code - gateway/security/credential_injector.py
 - [[dot-_load_default_mappings()]] - code - gateway/security/credential_injector.py
 - [[dot-get_all_loaded_values()]] - code - gateway/security/credential_injector.py
@@ -46,8 +46,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestLeakDetection]]
 - 1 edge to [[_COMMUNITY_load_all_secret_file_values]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_dot-__init__]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 - 1 edge to [[_COMMUNITY_test_credential_isolation.py]]
 
 ## Top bridge nodes
@@ -55,4 +55,4 @@ SORT file.name ASC
 - [[dot-injector()]] - degree 4, connects to 2 communities
 - [[dot-injector_with_secrets()]] - degree 4, connects to 2 communities
 - [[dot-injector()_1]] - degree 4, connects to 2 communities
-- [[dot-__init__()_234]] - degree 4, connects to 1 community
+- [[dot-__init__()_236]] - degree 4, connects to 1 community

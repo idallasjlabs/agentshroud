@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[clamd_available()]] - `contains` [EXTRACTED]
-- [[generate_summary()]] - `contains` [EXTRACTED]
+- [[generate_summary()_1]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[parse_clamscan_output()]] - `contains` [EXTRACTED]
 - [[preferred_scan_binary()]] - `contains` [EXTRACTED]
-- [[run_clamscan()]] - `contains` [EXTRACTED]
-- [[save_report()]] - `contains` [EXTRACTED]
+- [[run_clamscan()_1]] - `contains` [EXTRACTED]
+- [[save_report()_1]] - `contains` [EXTRACTED]
 - [[scan_bytes()]] - `contains` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `imports_from` [EXTRACTED]
 - [[test_security_audit.py]] - `imports_from` [EXTRACTED]

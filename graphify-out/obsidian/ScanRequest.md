@@ -12,7 +12,7 @@ tags:
 # ScanRequest
 
 ## Connections
-- [[dot-scan()_1]] - `references` [EXTRACTED]
+- [[dot-scan()]] - `references` [EXTRACTED]
 - [[Request to scan a message.]] - `rationale_for` [EXTRACTED]
 - [[sidecar.py_2]] - `contains` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `imports` [EXTRACTED]

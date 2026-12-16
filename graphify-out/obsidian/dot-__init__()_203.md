@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/group_workspace.py"
+source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "GroupWorkspaceManager"
-location: "L95"
+community: "EnvironmentGuard"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/EnvironmentGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[GroupWorkspaceManager]] - `method` [EXTRACTED]
+- [[EnvironmentGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard

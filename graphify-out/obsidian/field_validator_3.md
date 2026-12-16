@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "load_config"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/ingest_api/configpy
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-expand_key_path()]] - `references` [EXTRACTED]
-- [[dot-expand_known_hosts()]] - `references` [EXTRACTED]
+- [[dot-validate_default_url()]] - `references` [EXTRACTED]
+- [[dot-validate_targets()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

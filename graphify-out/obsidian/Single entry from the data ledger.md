@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "load_config"
+community: "BaseModel"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/load_config
+  - community/BaseModel
 ---
 
 # Single entry from the data ledger
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LedgerEntry]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/load_config
+#graphify/rationale #graphify/EXTRACTED #community/BaseModel

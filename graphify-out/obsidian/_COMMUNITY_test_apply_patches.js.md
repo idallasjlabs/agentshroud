@@ -14,7 +14,7 @@ members: 10
 - [[baseConfig()]] - code - tests/startup_smoke/test_apply_patches.js
 - [[fs]] - code - tests/startup_smoke/test_apply_patches.js
 - [[os]] - code - tests/startup_smoke/test_apply_patches.js
-- [[path_14]] - code - tests/startup_smoke/test_apply_patches.js
+- [[path_16]] - code - tests/startup_smoke/test_apply_patches.js
 - [[runPatches()]] - code - tests/startup_smoke/test_apply_patches.js
 - [[test_apply_patches.js]] - code - tests/startup_smoke/test_apply_patches.js
 - [[{ spawnSync }]] - code - tests/startup_smoke/test_apply_patches.js

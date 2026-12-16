@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "middleware.py"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PIIConfig
 ---
 
 # middleware.py
@@ -64,14 +64,14 @@ tags:
 - [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[XMLLeakFilter]] - `imports` [EXTRACTED]
 - [[agent_isolation.py]] - `imports_from` [EXTRACTED]
-- [[alert_dispatcher.py]] - `imports_from` [EXTRACTED]
+- [[alert_dispatcher.py_2]] - `imports_from` [EXTRACTED]
 - [[approval_hardening.py]] - `imports_from` [EXTRACTED]
 - [[browser_security.py]] - `imports_from` [EXTRACTED]
 - [[consent_framework.py]] - `imports_from` [EXTRACTED]
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
 - [[credential_injector.py]] - `imports_from` [EXTRACTED]
 - [[dns_filter.py]] - `imports_from` [EXTRACTED]
-- [[drift_detector.py_2]] - `imports_from` [EXTRACTED]
+- [[drift_detector.py]] - `imports_from` [EXTRACTED]
 - [[egress_monitor.py]] - `imports_from` [EXTRACTED]
 - [[env_guard.py]] - `imports_from` [EXTRACTED]
 - [[file_sandbox.py]] - `imports_from` [EXTRACTED]
@@ -111,4 +111,4 @@ tags:
 - [[tool_result_sanitizer_enhanced.py]] - `imports_from` [EXTRACTED]
 - [[xml_leak_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

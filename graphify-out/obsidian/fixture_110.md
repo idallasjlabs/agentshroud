@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_fuzz.py"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_fuzzpy
+  - community/ingest_api/configpy
 ---
 
 # fixture
 
 ## Connections
-- [[no_exec()]] - `references` [EXTRACTED]
+- [[router()_1]] - `references` [EXTRACTED]
+- [[router_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

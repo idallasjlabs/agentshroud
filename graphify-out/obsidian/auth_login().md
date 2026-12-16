@@ -17,7 +17,7 @@ tags:
 - [[LoginRequest]] - `references` [EXTRACTED]
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[issue_session_token()]] - `calls` [EXTRACTED]
-- [[post_8]] - `references` [EXTRACTED]
+- [[post_9]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

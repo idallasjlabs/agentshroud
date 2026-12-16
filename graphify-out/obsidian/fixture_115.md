@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestOpenAPIContract"
+community: "test_ws_e_rt2_inbound_encoding.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOpenAPIContract
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_3]] - `references` [EXTRACTED]
+- [[scanner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

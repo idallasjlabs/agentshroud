@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test sanitizing a realistic web scraping result.]] - `rationale_for` [EXTRACTED]
-- [[TestIntegration_1]] - `method` [EXTRACTED]
+- [[TestIntegration]] - `method` [EXTRACTED]
 - [[ToolResultSanitizer_1]] - `calls` [EXTRACTED]
 - [[ToolResultSanitizerConfig]] - `calls` [EXTRACTED]
 

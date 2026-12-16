@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "FileIntegrityRecord"
+community: "test_telegram_replay.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileIntegrityRecord
+  - community/test_telegram_replaypy
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_1]] - `references` [EXTRACTED]
-- [[dot-get_integrity_status()]] - `references` [EXTRACTED]
-- [[dot-get_recent_alerts()]] - `references` [EXTRACTED]
-- [[dot-to_dict()_3]] - `references` [EXTRACTED]
+- [[dot-pull_undelivered()]] - `references` [EXTRACTED]
+- [[dot-record_inbound()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileIntegrityRecord
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

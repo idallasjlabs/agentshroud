@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_router_openai_translation.py"
+source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "AgentTarget"
-location: "L25"
+community: "GroupApprovalRouter"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/GroupApprovalRouter
 ---
 
 # router()
 
 ## Connections
-- [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[RouterConfig]] - `uses` [INFERRED]
-- [[fixture_59]] - `references` [EXTRACTED]
-- [[test_router_openai_translation.py]] - `contains` [EXTRACTED]
+- [[GroupApprovalRouter]] - `uses` [INFERRED]
+- [[GroupApprovalRouter wired with a mock Telegram send function.]] - `rationale_for` [EXTRACTED]
+- [[fixture_78]] - `references` [EXTRACTED]
+- [[test_group_approval_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

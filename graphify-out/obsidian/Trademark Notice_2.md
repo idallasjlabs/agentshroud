@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/agents/hermes-soul.md"
+source_file: "docker/config/hermes/SOUL.md"
 type: "document"
 community: "AgentShroud Hermes — System Identity"
 location: "L81"
@@ -12,6 +12,6 @@ tags:
 # Trademark Notice
 
 ## Connections
-- [[AgentShroud Hermes — System Identity_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Hermes — System Identity_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Hermes__System_Identity

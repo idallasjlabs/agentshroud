@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressApprovalQueue"
+community: "ApprovalMode"
 location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/ApprovalMode
 ---
 
 # ._assess_risk()
@@ -15,6 +15,6 @@ tags:
 - [[dot-assess_risk()]] - `calls` [EXTRACTED]
 - [[dot-request_approval()]] - `calls` [EXTRACTED]
 - [[EgressApprovalQueue]] - `method` [EXTRACTED]
-- [[RiskLevel]] - `references` [EXTRACTED]
+- [[RiskLevel_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/ApprovalMode

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
-location: "L75"
+community: "ManifestEntry"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/ManifestEntry
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_15]] - `references` [EXTRACTED]
-- [[WebProxyResult]] - `method` [EXTRACTED]
+- [[ManifestEntry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/ManifestEntry

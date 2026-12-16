@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "RBACConfig"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/RBACConfig
 ---
 
 # .model_post_init()
@@ -15,4 +15,4 @@ tags:
 - [[TeamsConfig]] - `method` [EXTRACTED]
 - [[_apply_persisted_overrides()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

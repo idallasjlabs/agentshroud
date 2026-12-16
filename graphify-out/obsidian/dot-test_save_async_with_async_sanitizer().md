@@ -15,6 +15,6 @@ tags:
 - [[ReportStore]] - `calls` [EXTRACTED]
 - [[TestAsyncSave]] - `method` [EXTRACTED]
 - [[_san()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAsyncSave

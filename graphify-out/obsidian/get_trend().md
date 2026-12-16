@@ -16,7 +16,7 @@ tags:
 - [[dot-test_trend_empty_db()]] - `calls` [EXTRACTED]
 - [[Any_23]] - `references` [EXTRACTED]
 - [[Get score trend for the last N days. Args days Number of days to look back.…]] - `rationale_for` [EXTRACTED]
-- [[Path_27]] - `references` [EXTRACTED]
+- [[Path_29]] - `references` [EXTRACTED]
 - [[generate_report()]] - `calls` [EXTRACTED]
 - [[health_report.py]] - `contains` [EXTRACTED]
 - [[init_db()]] - `calls` [EXTRACTED]

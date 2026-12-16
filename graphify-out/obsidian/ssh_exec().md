@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "BaseModel"
 location: "L980"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/BaseModel
 ---
 
 # ssh_exec()
@@ -23,4 +23,4 @@ tags:
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[post]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/BaseModel

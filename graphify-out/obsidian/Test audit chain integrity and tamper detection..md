@@ -12,6 +12,6 @@ tags:
 # Test audit chain integrity and tamper detection.
 
 ## Connections
-- [[TestAuditTrail_2]] - `rationale_for` [EXTRACTED]
+- [[TestAuditTrail]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot

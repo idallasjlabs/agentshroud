@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "daily_cve_report.py"
+community: "test_daily_cve_report.py"
 location: "L278"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/daily_cve_reportpy
+  - community/test_daily_cve_reportpy
 ---
 
 # Stub urllib.request.urlopen to return a list of advisories.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_patch_urllib()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/daily_cve_reportpy
+#graphify/rationale #graphify/EXTRACTED #community/test_daily_cve_reportpy

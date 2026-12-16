@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "._save_rules"
+community: "EgressApprovalQueue"
 location: "L308"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_save_rules
+  - community/EgressApprovalQueue
 ---
 
 # Save rules to persistent storage.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_save_rules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_save_rules
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

@@ -12,15 +12,15 @@ members: 14
 - [[allowed_hours]] - code - config/inbound-edge/schema.json
 - [[end]] - code - config/inbound-edge/schema.json
 - [[maxLength_2]] - code - config/inbound-edge/schema.json
+- [[pattern_4]] - code - config/inbound-edge/schema.json
 - [[pattern_5]] - code - config/inbound-edge/schema.json
-- [[pattern_6]] - code - config/inbound-edge/schema.json
 - [[properties_3]] - code - config/inbound-edge/schema.json
 - [[required_4]] - code - config/inbound-edge/schema.json
 - [[start]] - code - config/inbound-edge/schema.json
-- [[type_24]] - code - config/inbound-edge/schema.json
 - [[type_25]] - code - config/inbound-edge/schema.json
 - [[type_26]] - code - config/inbound-edge/schema.json
 - [[type_27]] - code - config/inbound-edge/schema.json
+- [[type_28]] - code - config/inbound-edge/schema.json
 - [[tz]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)

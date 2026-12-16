@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L148"
+community: "MCPToolCall"
+location: "L529"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/MCPToolCall
 ---
 
 # __init__()
 
 ## Connections
-- [[test_telegram_send_posts_card()]] - `contains` [EXTRACTED]
+- [[dot-test_egress_allows_non_url_tool_call()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

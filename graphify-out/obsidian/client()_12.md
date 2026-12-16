@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_intel_endpoint.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_intel_endpoint.py"
-location: "L38"
+community: "test_soc_edge.py"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/test_soc_edgepy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_92]] - `references` [EXTRACTED]
-- [[test_intel_endpoint.py]] - `contains` [EXTRACTED]
+- [[fixture_97]] - `references` [EXTRACTED]
+- [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

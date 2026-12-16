@@ -15,7 +15,7 @@ tags:
 - [[Any outbound info-filter redaction should be blocked for collaborators.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
-- [[process_outbound()_7]] - `contains` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[process_outbound()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_info_filter_redaction_escalates_to_block_for_non_owner

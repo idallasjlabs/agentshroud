@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "code"
-community: "KeyRotationConfig"
+community: "KeyRotationManager"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/KeyRotationManager
 ---
 
 # KeyRotationConfig
 
 ## Connections
-- [[dot-__init__()_175]] - `references` [EXTRACTED]
+- [[dot-__init__()_98]] - `references` [EXTRACTED]
 - [[dot-add_custom_policy()]] - `method` [EXTRACTED]
 - [[dot-get_op_reference()]] - `method` [EXTRACTED]
 - [[dot-get_policy()_1]] - `method` [EXTRACTED]
@@ -34,9 +34,9 @@ tags:
 - [[key_rotation.py]] - `imports` [EXTRACTED]
 - [[key_rotation_config.py]] - `contains` [EXTRACTED]
 - [[management.py]] - `imports` [EXTRACTED]
-- [[manager()_1]] - `uses` [INFERRED]
+- [[manager()]] - `uses` [INFERRED]
 - [[rotate_credential()]] - `uses` [INFERRED]
 - [[test_key_rotation.py]] - `imports` [EXTRACTED]
 - [[test_key_rotation_internals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

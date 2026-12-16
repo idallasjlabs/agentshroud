@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestAuditStoreBotId]] - `method` [EXTRACTED]
-- [[asyncio_68]] - `references` [EXTRACTED]
+- [[asyncio_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

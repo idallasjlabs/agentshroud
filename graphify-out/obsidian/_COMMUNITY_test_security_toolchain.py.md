@@ -36,7 +36,7 @@ members: 45
 - [[Generate a full health report. Args summaries Dict mapping tool name to…]] - rationale - gateway/security/health_report.py
 - [[Get score trend for the last N days. Args days Number of days to look back.…]] - rationale - gateway/security/health_report.py
 - [[Initialize the SQLite database for history tracking. Args db_path Path to…]] - rationale - gateway/security/health_report.py
-- [[Path_27]] - code
+- [[Path_29]] - code
 - [[Save a health report to history. Args score Overall score. grade Letter…]] - rationale - gateway/security/health_report.py
 - [[TestHealthOverallScore]] - code - gateway/tests/test_security_toolchain.py
 - [[TestHealthReport]] - code - gateway/tests/test_security_toolchain.py
@@ -62,16 +62,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_parse_trivy_output]]
 - 9 edges to [[_COMMUNITY_FalcoAlertWatcher]]
 - 7 edges to [[_COMMUNITY_get_wazuh_summary]]
-- 5 edges to [[_COMMUNITY_test_clamav_pipeline.py]]
-- 3 edges to [[_COMMUNITY_AlertDispatcher]]
-- 3 edges to [[_COMMUNITY_parse_clamscan_output]]
+- 6 edges to [[_COMMUNITY_parse_trivy_output]]
+- 5 edges to [[_COMMUNITY_parse_clamscan_output]]
+- 4 edges to [[_COMMUNITY_run_trivy_scan]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_ContainerSnapshot]]
 - 1 edge to [[_COMMUNITY_TestStartupScannerKeying]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_TestAlertDispatcher]]
+- 1 edge to [[_COMMUNITY_test_clamav_pipeline.py]]
+- 1 edge to [[_COMMUNITY_test_alert_dispatcher_retry.py]]
 
 ## Top bridge nodes
-- [[test_security_toolchain.py]] - degree 49, connects to 7 communities
-- [[health_report.py]] - degree 11, connects to 2 communities
+- [[test_security_toolchain.py]] - degree 49, connects to 11 communities
+- [[health_report.py]] - degree 11, connects to 1 community

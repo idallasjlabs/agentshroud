@@ -12,6 +12,6 @@ tags:
 # Filter log record, sanitizing sensitive content.
 
 ## Connections
-- [[dot-filter()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-filter()_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/LogSanitizer

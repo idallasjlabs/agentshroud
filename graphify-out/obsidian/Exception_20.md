@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_patch_urlopen"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/test_edge_service_routespy
 ---
 
 # Exception
 
 ## Connections
-- [[_patch_urlopen()]] - `references` [EXTRACTED]
+- [[GatewayError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

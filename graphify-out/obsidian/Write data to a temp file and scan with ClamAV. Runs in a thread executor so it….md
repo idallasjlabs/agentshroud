@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "HTTPConnectProxy"
+community: "._relay"
 location: "L589"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/_relay
 ---
 
 # Write data to a temp file and scan with ClamAV. Runs in a thread executor so it…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_clamav_scan_bytes()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/rationale #graphify/EXTRACTED #community/_relay

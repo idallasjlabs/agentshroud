@@ -1,26 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "test_http_proxy.py"
+community: "TestMCPProxyEndpoint"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - community/TestMCPProxyEndpoint
 ---
 
 # asyncio
 
 ## Connections
-- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
-- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports` [EXTRACTED]
-- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
-- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
-- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
-- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
-- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
+- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
+- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()_1]] - `references` [EXTRACTED]
+- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()_1]] - `references` [EXTRACTED]
+- [[dot-test_missing_required_fields_returns_422()_1]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()_1]] - `references` [EXTRACTED]
+- [[dot-test_requires_auth()_4]] - `references` [EXTRACTED]
+- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/EXTRACTED #community/TestMCPProxyEndpoint

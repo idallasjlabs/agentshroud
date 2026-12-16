@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressFilter"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/test_observatory_modepy
 ---
 
 # put
 
 ## Connections
-- [[update_egress_allowlist()]] - `references` [EXTRACTED]
+- [[set_mode()]] - `references` [EXTRACTED]
+- [[update_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

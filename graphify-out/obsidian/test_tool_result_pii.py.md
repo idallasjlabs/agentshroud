@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "ApprovalRequest"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/PIIConfig
 ---
 
 # test_tool_result_pii.py
@@ -16,13 +16,13 @@ tags:
 - [[MiddlewareManager]] - `imports` [EXTRACTED]
 - [[PIIConfig]] - `imports` [EXTRACTED]
 - [[RedactionDetail]] - `imports` [EXTRACTED]
-- [[RedactionResult_1]] - `imports` [EXTRACTED]
+- [[RedactionResult]] - `imports` [EXTRACTED]
 - [[TestConfidenceFloor]] - `contains` [EXTRACTED]
 - [[TestConfigurationLoading]] - `contains` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `contains` [EXTRACTED]
 - [[TestRealWorldScenarios]] - `contains` [EXTRACTED]
 - [[TestToolResultPIIConfig]] - `contains` [EXTRACTED]
-- [[TestToolResultSanitizer_1]] - `contains` [EXTRACTED]
+- [[TestToolResultSanitizer]] - `contains` [EXTRACTED]
 - [[Tests for Tool Result PII Sanitization Comprehensive tests for the tool result…]] - `rationale_for` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `imports` [EXTRACTED]
 - [[ToolResultSanitizer]] - `imports` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

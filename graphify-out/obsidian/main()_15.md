@@ -1,18 +1,18 @@
 ---
-source_file: "docker/bots/hermes/docker_proxy_relay.py"
+source_file: "scripts/gemini-review.py"
 type: "code"
-community: "_handle"
-location: "L82"
+community: "gemini-review.py"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/gemini-reviewpy
 ---
 
 # main()
 
 ## Connections
-- [[_handle()_1]] - `indirect_call` [INFERRED]
-- [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
+- [[call_gemini()]] - `calls` [EXTRACTED]
+- [[gemini-review.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/gemini-reviewpy

@@ -12,7 +12,7 @@ tags:
 # .from_env()
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
 - [[dot-test_config_from_env()]] - `calls` [EXTRACTED]
 - [[Create configuration from environment variables.]] - `rationale_for` [EXTRACTED]
 - [[MemorySecurityConfig]] - `method` [EXTRACTED]

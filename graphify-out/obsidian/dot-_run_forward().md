@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "_PipelineCaptor"
+community: "AgentTarget"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_PipelineCaptor
+  - community/AgentTarget
 ---
 
 # ._run_forward()
@@ -15,6 +15,6 @@ tags:
 - [[TestAgentIdPropagatedFromTarget]] - `method` [EXTRACTED]
 - [[_PipelineCaptor]] - `references` [EXTRACTED]
 - [[_make_mock_app_state()]] - `calls` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_PipelineCaptor
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

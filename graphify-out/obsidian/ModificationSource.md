@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-_detect_modification_source()]] - `references` [EXTRACTED]
-- [[dot-from_dict()_1]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_3]] - `calls` [EXTRACTED]
 - [[dot-register_expected_write()]] - `references` [EXTRACTED]
-- [[Enum_26]] - `inherits` [EXTRACTED]
+- [[Enum_22]] - `inherits` [EXTRACTED]
 - [[Source of a file modification.]] - `rationale_for` [EXTRACTED]
 - [[TestMemoryIntegrityMonitor]] - `uses` [INFERRED]
 - [[memory_integrity.py]] - `contains` [EXTRACTED]

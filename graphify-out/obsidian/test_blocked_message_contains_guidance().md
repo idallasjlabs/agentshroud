@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # test_blocked_message_contains_guidance()
@@ -16,4 +16,4 @@ tags:
 - [[asyncio]] - `references` [EXTRACTED]
 - [[test_block_credentials.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

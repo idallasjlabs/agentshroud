@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_security_module_config_default_mode()]] - `calls` [EXTRACTED]
 - [[dot-test_security_module_config_defaults()]] - `calls` [EXTRACTED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_1]] - `inherits` [EXTRACTED]
 - [[Security module configuration]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `uses` [INFERRED]
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]

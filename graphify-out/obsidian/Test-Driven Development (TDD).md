@@ -12,7 +12,7 @@ tags:
 # Test-Driven Development (TDD)
 
 ## Connections
-- [[Purpose_119]] - `contains` [EXTRACTED]
+- [[Purpose_117]] - `contains` [EXTRACTED]
 - [[Related Skills_81]] - `contains` [EXTRACTED]
 - [[Usage_87]] - `contains` [EXTRACTED]
 - [[openclawskillsi-tddREADME]] - `contains` [EXTRACTED]

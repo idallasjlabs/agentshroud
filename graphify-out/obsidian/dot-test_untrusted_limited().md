@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "TestActionGating"
+community: "TrustLevel"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestActionGating
+  - community/TrustLevel
 ---
 
 # .test_untrusted_limited()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestActionGating]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestActionGating
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

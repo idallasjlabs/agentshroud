@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "EgressFilter"
-location: "L91"
+community: "_TrustCaptor"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/_TrustCaptor
 ---
 
 # .__init__()
 
 ## Connections
-- [[EgressFilter]] - `method` [EXTRACTED]
-- [[EgressFilterConfig]] - `references` [EXTRACTED]
-- [[EgressPolicy]] - `calls` [EXTRACTED]
-- [[get_egress_config()]] - `calls` [EXTRACTED]
+- [[_TrustCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/_TrustCaptor

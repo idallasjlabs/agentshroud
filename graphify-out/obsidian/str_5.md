@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressAction"
+community: "test_e2e_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/test_e2e_proxypy
 ---
 
 # str
 
 ## Connections
-- [[EgressAction]] - `inherits` [EXTRACTED]
+- [[PipelineAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

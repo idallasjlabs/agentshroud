@@ -1,21 +1,22 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "A2AProxy"
-location: "L53"
+community: "test_mcp_proxy.py"
+location: "L80"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/A2AProxy
+  - graphify/INFERRED
+  - community/test_mcp_proxypy
 ---
 
 # proxy()
 
 ## Connections
-- [[A2AProxy]] - `uses` [INFERRED]
-- [[_StubForwarder_1]] - `references` [EXTRACTED]
-- [[_base_policy_engine()]] - `calls` [EXTRACTED]
-- [[fixture_94]] - `references` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[MCPInspector]] - `uses` [INFERRED]
+- [[MCPPermissionManager]] - `uses` [INFERRED]
+- [[MCPProxy]] - `uses` [INFERRED]
+- [[fixture_51]] - `references` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/INFERRED #community/test_mcp_proxypy

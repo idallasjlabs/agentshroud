@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/webhook_receiver.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "middleware.py"
-location: "L363"
+community: "SecurityPipeline"
+location: "L1689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/SecurityPipeline
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_4]] - `references` [EXTRACTED]
-- [[WebhookReceiver]] - `method` [EXTRACTED]
+- [[Any_16]] - `references` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

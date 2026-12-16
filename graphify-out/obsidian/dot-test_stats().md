@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test audit store statistics.]] - `rationale_for` [EXTRACTED]
 - [[TestAuditStore]] - `method` [EXTRACTED]
-- [[asyncio_68]] - `references` [EXTRACTED]
+- [[asyncio_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAuditStore

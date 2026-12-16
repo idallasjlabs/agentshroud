@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "code"
-community: "RateLimiter"
+community: "ForwardRequest"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/ForwardRequest
 ---
 
 # test_rate_limiter()
@@ -16,4 +16,4 @@ tags:
 - [[Test rate limiting behavior]] - `rationale_for` [EXTRACTED]
 - [[test_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

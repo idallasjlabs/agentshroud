@@ -1,24 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressAction"
+community: "DataExfilVolumeGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/DataExfilVolumeGuard
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_allow_is_not_persisted_to_audit_store()]] - `references` [EXTRACTED]
-- [[dot-test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `references` [EXTRACTED]
-- [[dot-test_deny_is_persisted_to_audit_store()]] - `references` [EXTRACTED]
-- [[dot-test_emits_egress_event_to_event_bus()]] - `references` [EXTRACTED]
-- [[dot-test_unknown_domain_allowed_when_approved()]] - `references` [EXTRACTED]
-- [[dot-test_unknown_domain_denied_when_denied()]] - `references` [EXTRACTED]
-- [[test_egress_filter_flush_without_notifier()]] - `references` [EXTRACTED]
-- [[test_egress_filter_no_notification_on_allow()]] - `references` [EXTRACTED]
-- [[test_egress_filter_notifies_on_deny()]] - `references` [EXTRACTED]
+- [[test_pipeline_allows_small_response()]] - `references` [EXTRACTED]
+- [[test_pipeline_blocks_and_downstream_not_reached()_1]] - `references` [EXTRACTED]
+- [[test_pipeline_fail_closed_for_non_owner_on_error()]] - `references` [EXTRACTED]
+- [[test_pipeline_no_guard_is_unchanged()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard

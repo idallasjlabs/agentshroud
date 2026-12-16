@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "EdgeStore"
-location: "L104"
+community: "KeyRotationManager"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/KeyRotationManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[AsyncBaseTransport]] - `references` [EXTRACTED]
-- [[EdgeSettings]] - `references` [EXTRACTED]
-- [[GatewayClient]] - `method` [EXTRACTED]
+- [[Initialize the key rotation manager.]] - `rationale_for` [EXTRACTED]
+- [[KeyRotationConfig]] - `references` [EXTRACTED]
+- [[KeyRotationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

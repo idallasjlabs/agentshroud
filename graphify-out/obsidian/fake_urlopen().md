@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_run_forward"
+community: "test_telegram_proxy_outbound.py"
 location: "L5431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_forward
+  - community/test_telegram_proxy_outboundpy
 ---
 
 # fake_urlopen()
@@ -15,4 +15,4 @@ tags:
 - [[_FakeResp]] - `calls` [EXTRACTED]
 - [[_run_forward()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_forward
+#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/dns_blocklist.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "DNSBlocklist"
-location: "L64"
+community: "asyncio"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/asyncio
 ---
 
 # .__init__()
 
 ## Connections
-- [[DNSBlocklist]] - `method` [EXTRACTED]
-- [[Path_64]] - `references` [EXTRACTED]
+- [[FakeAuditStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/asyncio

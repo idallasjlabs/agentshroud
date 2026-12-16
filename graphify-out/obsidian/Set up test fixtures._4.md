@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_xml_leak_filter.py"
+source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "MiddlewareManager"
-location: "L20"
+community: "test_ws_e_rt2_inbound_encoding.py"
+location: "L24"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_31]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_25]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

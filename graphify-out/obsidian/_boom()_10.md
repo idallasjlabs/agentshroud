@@ -2,17 +2,16 @@
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
 community: "MCPPolicyEngine"
-location: "L376"
+location: "L524"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/MCPPolicyEngine
 ---
 
 # _boom()
 
 ## Connections
-- [[_run()_4]] - `indirect_call` [INFERRED]
-- [[test_mcp_proxy_blocks_policy_denied_call()]] - `indirect_call` [INFERRED]
+- [[_run()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

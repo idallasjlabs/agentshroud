@@ -25,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
 - 1 edge to [[_COMMUNITY_TrustLevel]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: ".analyze_message"
+community: "ContextGuard"
 location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/ContextGuard
 ---
 
 # ._detect_instruction_injection()
@@ -17,4 +17,4 @@ tags:
 - [[ContextGuard]] - `method` [EXTRACTED]
 - [[Detect instruction injection attempts.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analyze_message
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

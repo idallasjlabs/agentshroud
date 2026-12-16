@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_make_update"
-location: "L732"
+community: ".test_owner_collabs_command_shows_named_roster"
+location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_update
+  - community/test_owner_collabs_command_shows_named_roster
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_owner_revoke_command_requires_target_user_id()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_collabs_command_shows_named_roster()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_update
+#graphify/code #graphify/EXTRACTED #community/test_owner_collabs_command_shows_named_roster

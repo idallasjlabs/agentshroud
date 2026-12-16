@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_jwt.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "EdgeStore"
-location: "L34"
+community: "DraftEntry"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/DraftEntry
 ---
 
 # .__call__()
 
 ## Connections
-- [[Clock]] - `method` [EXTRACTED]
+- [[FetchOutcome]] - `references` [EXTRACTED]
+- [[_FakeFetcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

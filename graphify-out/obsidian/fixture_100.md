@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "deep_security_test"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/deep_security_test
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()_2]] - `references` [EXTRACTED]
-- [[manager()_3]] - `references` [EXTRACTED]
+- [[dot-guard()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

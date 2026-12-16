@@ -12,7 +12,7 @@ members: 6
 - [[browser-fetch.js_2]] - code - skills/custom/browser-fetch/browser-fetch.js
 - [[browserFetch()_3]] - code - skills/custom/browser-fetch/browser-fetch.js
 - [[fs_4]] - code - skills/custom/browser-fetch/browser-fetch.js
-- [[path_24]] - code - skills/custom/browser-fetch/browser-fetch.js
+- [[path_27]] - code - skills/custom/browser-fetch/browser-fetch.js
 - [[{ chromium }_3]] - code - skills/custom/browser-fetch/browser-fetch.js
 
 ## Live Query (requires Dataview plugin)

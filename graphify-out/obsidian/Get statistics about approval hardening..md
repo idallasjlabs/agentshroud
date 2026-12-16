@@ -12,6 +12,6 @@ tags:
 # Get statistics about approval hardening.
 
 ## Connections
-- [[dot-get_stats()_18]] - `rationale_for` [EXTRACTED]
+- [[dot-get_stats()_9]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ApprovalHardening

@@ -1,29 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "ApprovalHardening"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/ApprovalHardening
 ---
 
 # Any
 
 ## Connections
-- [[dot-add_client()]] - `references` [EXTRACTED]
-- [[dot-approval_for_ticket()]] - `references` [EXTRACTED]
-- [[dot-get_client()_1]] - `references` [EXTRACTED]
-- [[dot-list_clients()]] - `references` [EXTRACTED]
-- [[dot-list_kills()]] - `references` [EXTRACTED]
-- [[dot-peek_code()]] - `references` [EXTRACTED]
-- [[dot-peek_pending()]] - `references` [EXTRACTED]
-- [[dot-peek_refresh()]] - `references` [EXTRACTED]
-- [[dot-put_code()]] - `references` [EXTRACTED]
-- [[dot-put_pending()]] - `references` [EXTRACTED]
-- [[dot-put_refresh()]] - `references` [EXTRACTED]
-- [[dot-rotate_refresh()]] - `references` [EXTRACTED]
-- [[dot-take_code()]] - `references` [EXTRACTED]
-- [[dot-take_pending()]] - `references` [EXTRACTED]
+- [[dot-_check_description_parameter_mismatch()]] - `references` [EXTRACTED]
+- [[dot-_check_parameter_obfuscation()]] - `references` [EXTRACTED]
+- [[dot-_check_repeat_request_patterns()]] - `references` [EXTRACTED]
+- [[dot-_create_parameter_fingerprint()]] - `references` [EXTRACTED]
+- [[dot-_format_parameters_with_highlighting()]] - `references` [EXTRACTED]
+- [[dot-analyze_request()]] - `references` [EXTRACTED]
+- [[dot-format_hardened_message()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_9]] - `references` [EXTRACTED]
+- [[dot-is_request_in_cooldown()]] - `references` [EXTRACTED]
+- [[dot-record_denied_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/ApprovalHardening

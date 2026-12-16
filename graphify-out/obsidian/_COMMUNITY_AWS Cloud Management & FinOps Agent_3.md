@@ -38,7 +38,7 @@ members: 32
 - [[Tag Audit Process_3]] - document - docker/config/hermes/skills/i-aws/SKILL.md
 - [[Tagging Standard_3]] - document - docker/config/hermes/skills/i-aws/SKILL.md
 - [[Target 40% Full-Year Reduction on Global Services Resources_3]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Workflow_5]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Workflow_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
 - [[hermesskillsi-awsSKILL]] - document - docker/config/hermes/skills/i-aws/SKILL.md
 
 ## Live Query (requires Dataview plugin)

@@ -12,7 +12,7 @@ tags:
 # test_prepare_with_failed_discovery_still_gives_the_session_its_branch()
 
 ## Connections
-- [[_g()]] - `calls` [EXTRACTED]
+- [[_g()_1]] - `calls` [EXTRACTED]
 - [[_prepare()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 

@@ -15,6 +15,6 @@ tags:
 - [[dot-scan_file()_1]] - `calls` [EXTRACTED]
 - [[Compute SHA-256 hash of a file.]] - `rationale_for` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `method` [EXTRACTED]
-- [[Path_60]] - `references` [EXTRACTED]
+- [[Path_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MemoryIntegrityMonitor

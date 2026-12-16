@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "_make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/_make_proxy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_engine_health_mapping()]] - `references` [EXTRACTED]
-- [[dot-test_engine_status_mapping()]] - `references` [EXTRACTED]
+- [[test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone()]] - `references` [EXTRACTED]
+- [[test_model_ref_round_trip()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

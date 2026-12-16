@@ -1,17 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "SubagentMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/SubagentMonitor
 ---
 
 # fixture
 
 ## Connections
-- [[approval_queue()_1]] - `references` [EXTRACTED]
-- [[queue_config()]] - `references` [EXTRACTED]
+- [[default_config()_4]] - `references` [EXTRACTED]
+- [[monitor()_1]] - `references` [EXTRACTED]
+- [[monitor_config()_2]] - `references` [EXTRACTED]
+- [[strict_config()_3]] - `references` [EXTRACTED]
+- [[strict_monitor()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

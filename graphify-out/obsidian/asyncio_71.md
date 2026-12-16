@@ -1,22 +1,30 @@
 ---
 source_file: ""
 type: "code"
-community: "FalcoAlertWatcher"
+community: "test_mfa_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/test_mfa_guardpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_critical_alert_triggers_lockdown()]] - `references` [EXTRACTED]
-- [[test_deduplication_same_alert_twice()]] - `references` [EXTRACTED]
-- [[test_missing_alert_dir_noop()]] - `references` [EXTRACTED]
-- [[test_multiple_critical_alerts()]] - `references` [EXTRACTED]
-- [[test_no_progressive_lockdown_configured()]] - `references` [EXTRACTED]
-- [[test_stop_halts_run_loop()]] - `references` [EXTRACTED]
-- [[test_warning_alert_not_blocked()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_disabled_approves_without_code()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_invalid_code_denied()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_missing_code_denied()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_replayed_code_denied()]] - `references` [EXTRACTED]
+- [[test_decide_mfa_enabled_valid_code_approves()]] - `references` [EXTRACTED]
+- [[test_decide_reject_never_requires_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_missing_code_denied()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_missing_item_fail_closed()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_reject_no_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_decide_valid_code_approves()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - `references` [EXTRACTED]
+- [[test_enhanced_tool_call_medium_not_gated()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

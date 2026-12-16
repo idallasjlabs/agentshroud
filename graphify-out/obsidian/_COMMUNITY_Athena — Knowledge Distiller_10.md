@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Athena — Knowledge Distiller_10]] - document - docker/config/openclaw/skills/i-athena/README.md
-- [[Purpose_91]] - document - docker/config/openclaw/skills/i-athena/README.md
+- [[Purpose_89]] - document - docker/config/openclaw/skills/i-athena/README.md
 - [[Related Skills_53]] - document - docker/config/openclaw/skills/i-athena/README.md
 - [[Usage_59]] - document - docker/config/openclaw/skills/i-athena/README.md
 - [[openclawskillsi-athenaREADME]] - document - docker/config/openclaw/skills/i-athena/README.md

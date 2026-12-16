@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: ".__init__"
+community: "deep_security_test"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/deep_security_test
 ---
 
 # .shannon_entropy()
@@ -21,4 +21,4 @@ tags:
 - [[dot-test_low_entropy_string()]] - `calls` [EXTRACTED]
 - [[EntropyCalculator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

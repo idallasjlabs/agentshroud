@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "ApprovalRequest"
+community: "EnhancedApprovalQueue"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/EnhancedApprovalQueue
 ---
 
 # .test_store_save_and_load()
@@ -15,6 +15,6 @@ tags:
 - [[ApprovalQueueItem]] - `calls` [EXTRACTED]
 - [[Items saved to store can be reloaded.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_80]] - `references` [EXTRACTED]
+- [[asyncio_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

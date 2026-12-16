@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_api_contract_fuzz.py"
+community: "GroupConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_api_contract_fuzzpy
+  - community/GroupConfig
 ---
 
 # fixture
 
 ## Connections
-- [[client()_1]] - `references` [EXTRACTED]
+- [[teams()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/GroupConfig

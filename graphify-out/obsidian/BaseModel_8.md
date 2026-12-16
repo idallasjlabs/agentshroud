@@ -1,17 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "detect_runtime"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detect_runtime
+  - community/soc/modelspy
 ---
 
 # BaseModel
 
 ## Connections
-- [[InstallConfig]] - `inherits` [EXTRACTED]
-- [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
+- [[AuditLogEntry]] - `inherits` [EXTRACTED]
+- [[ContributorRecord]] - `inherits` [EXTRACTED]
+- [[EgressRequest]] - `inherits` [EXTRACTED]
+- [[ResourceUsage_1]] - `inherits` [EXTRACTED]
+- [[SCLConfirmationRequired]] - `inherits` [EXTRACTED]
+- [[SCLError]] - `inherits` [EXTRACTED]
+- [[SecurityEvent]] - `inherits` [EXTRACTED]
+- [[ServiceDescriptor]] - `inherits` [EXTRACTED]
+- [[WSEvent]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detect_runtime
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

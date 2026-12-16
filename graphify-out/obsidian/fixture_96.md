@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dashboard_endpoints.py"
+community: "PermissionLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/PermissionLevel
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()]] - `references` [EXTRACTED]
-- [[client()_13]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

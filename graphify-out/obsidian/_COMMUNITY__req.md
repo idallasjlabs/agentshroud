@@ -50,7 +50,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY__FakeRBAC]]
+- 12 edges to [[_COMMUNITY__FakeRBAC_1]]
 - 7 edges to [[_COMMUNITY_test_middleware_coverage.py]]
 - 3 edges to [[_COMMUNITY_TestMultiTurnTracker_1]]
 - 2 edges to [[_COMMUNITY_TestCrossSessionAccess]]

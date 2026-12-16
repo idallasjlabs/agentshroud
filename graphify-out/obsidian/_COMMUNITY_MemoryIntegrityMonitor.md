@@ -8,7 +8,7 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[dot-__init__()_204]] - code - gateway/security/memory_integrity.py
+- [[dot-__init__()_135]] - code - gateway/security/memory_integrity.py
 - [[dot-_compute_file_hash()]] - code - gateway/security/memory_integrity.py
 - [[dot-_detect_modification_source()]] - code - gateway/security/memory_integrity.py
 - [[dot-_is_in_write_window()]] - code - gateway/security/memory_integrity.py
@@ -26,7 +26,7 @@ members: 24
 - [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
 - [[MemoryIntegrityMonitor]] - code - gateway/security/memory_integrity.py
 - [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
-- [[Path_60]] - code
+- [[Path_41]] - code
 - [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
 - [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
 - [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
@@ -45,15 +45,14 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_FileIntegrityRecord]]
 - 3 edges to [[_COMMUNITY_TestMemoryIntegrityMonitor]]
 - 2 edges to [[_COMMUNITY_MemoryLifecycleManager]]
-- 1 edge to [[_COMMUNITY_dot-__init__]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 
 ## Top bridge nodes
-- [[MemoryIntegrityMonitor]] - degree 29, connects to 9 communities
+- [[MemoryIntegrityMonitor]] - degree 29, connects to 8 communities
 - [[dot-scan_file()_1]] - degree 9, connects to 1 community
 - [[dot-_detect_modification_source()]] - degree 6, connects to 1 community
-- [[dot-__init__()_204]] - degree 5, connects to 1 community
+- [[dot-__init__()_135]] - degree 5, connects to 1 community
 - [[dot-_load_integrity_database()]] - degree 4, connects to 1 community

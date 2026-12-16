@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "TokenValidator"
-location: "L151"
+community: "EdgeStore"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/EdgeStore
 ---
 
 # .close()
 
 ## Connections
-- [[Close the audit-log database connection.]] - `rationale_for` [EXTRACTED]
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[EdgeService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "TestKeyLeakDetection"
+community: "SecurityPipeline"
 location: "L574"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestKeyLeakDetection
+  - community/SecurityPipeline
 ---
 
 # KeyLeakDetector wiring — stored credential values must never leave the gateway.
 
 ## Connections
-- [[TestKeyLeakDetection_1]] - `rationale_for` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestKeyLeakDetection
+#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline

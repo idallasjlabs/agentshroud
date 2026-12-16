@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/proxy/slack_proxy.py"
+source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "SlackAPIProxy"
-location: "L435"
+community: "run"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SlackAPIProxy
+  - community/run
 ---
 
 # .get_stats()
 
 ## Connections
-- [[SlackAPIProxy]] - `method` [EXTRACTED]
+- [[Get statistics about path isolation manager.]] - `rationale_for` [EXTRACTED]
+- [[PathIsolationManager]] - `method` [EXTRACTED]
+- [[any_84]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SlackAPIProxy
+#graphify/code #graphify/EXTRACTED #community/run

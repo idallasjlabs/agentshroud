@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/runtime/docker_engine.py"
+source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "DockerEngine"
-location: "L175"
+community: "AgentTarget"
+location: "L389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/AgentTarget
 ---
 
 # .health_check()
 
 ## Connections
-- [[dot-_cmd()]] - `calls` [EXTRACTED]
-- [[DockerEngine]] - `method` [EXTRACTED]
+- [[AgentTarget]] - `references` [EXTRACTED]
+- [[Any_24]] - `references` [EXTRACTED]
+- [[Check health of one or all agent targets Args target Specific target to…]] - `rationale_for` [EXTRACTED]
+- [[MultiAgentRouter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

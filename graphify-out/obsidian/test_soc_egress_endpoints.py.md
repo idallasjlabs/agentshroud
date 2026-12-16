@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "test_soc_egress_endpoints.py"
+community: "make_event"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_egress_endpointspy
+  - community/make_event
 ---
 
 # test_soc_egress_endpoints.py
 
 ## Connections
-- [[client()_10]] - `contains` [EXTRACTED]
+- [[client()_6]] - `contains` [EXTRACTED]
 - [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[httpx_1]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[test_soc_scanners_recent_returns_history()]] - `contains` [EXTRACTED]
 - [[test_soc_scanners_recent_status_filter()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
+#graphify/code #graphify/EXTRACTED #community/make_event

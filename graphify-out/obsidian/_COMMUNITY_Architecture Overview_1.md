@@ -92,7 +92,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_auth.py]]
 - 1 edge to [[_COMMUNITY_event_bus.py]]
 - 1 edge to [[_COMMUNITY_ledger.py]]
-- 1 edge to [[_COMMUNITY_middleware.py_1]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_sanitizer.py]]
 - 1 edge to [[_COMMUNITY_version_routes.py_1]]
 - 1 edge to [[_COMMUNITY_Gateway Python Dependencies (`gatewayrequirements.txt`)]]

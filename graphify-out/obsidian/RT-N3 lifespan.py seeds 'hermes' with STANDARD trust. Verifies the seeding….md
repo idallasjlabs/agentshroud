@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "TestHermesTrustSeeding"
+community: "RBACConfig"
 location: "L268"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestHermesTrustSeeding
+  - community/RBACConfig
 ---
 
 # RT-N3: lifespan.py seeds 'hermes' with STANDARD trust. Verifies the seeding…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestHermesTrustSeeding]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestHermesTrustSeeding
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

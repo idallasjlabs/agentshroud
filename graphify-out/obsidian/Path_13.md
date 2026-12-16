@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "gen.py"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/EnhancedApprovalQueue
 ---
 
 # Path
 
 ## Connections
-- [[default_out_dir()]] - `references` [EXTRACTED]
-- [[write_gallery()]] - `references` [EXTRACTED]
+- [[dot-__init__()_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

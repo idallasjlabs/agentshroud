@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "_make_proxy"
 location: "L330"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_progressive_lockdownpy
+  - community/_make_proxy
 ---
 
 # capture_notice()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_run_owner_cmd()]] - `indirect_call` [INFERRED]
 - [[dot-_run_owner_cmd()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_progressive_lockdownpy
+#graphify/code #graphify/INFERRED #community/_make_proxy

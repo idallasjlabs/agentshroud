@@ -32,9 +32,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY__make_sanitizer]]
-- 5 edges to [[_COMMUNITY_asyncio_6]]
+- 5 edges to [[_COMMUNITY_asyncio_9]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 
 ## Top bridge nodes
 - [[TestWebSearchLog]] - degree 8, connects to 2 communities

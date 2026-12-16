@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "RateLimitGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/RateLimitGuard
 ---
 
 # fixture
 
 ## Connections
-- [[project()]] - `references` [EXTRACTED]
-- [[teams()_1]] - `references` [EXTRACTED]
+- [[clock()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

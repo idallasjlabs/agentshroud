@@ -12,8 +12,8 @@ tags:
 # ResourceLimits
 
 ## Connections
-- [[dot-__init__()_49]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_12]] - `calls` [EXTRACTED]
+- [[dot-__init__()_51]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_19]] - `calls` [EXTRACTED]
 - [[dot-test_cpu_limit_check()]] - `calls` [EXTRACTED]
 - [[dot-test_disk_write_limit()]] - `calls` [EXTRACTED]
 - [[dot-test_memory_limit_check()]] - `calls` [EXTRACTED]

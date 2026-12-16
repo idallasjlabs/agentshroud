@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "middleware.py"
+community: "RBACConfig"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/RBACConfig
 ---
 
 # Isolated temporary workspace for session manager.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tmp_workspace()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

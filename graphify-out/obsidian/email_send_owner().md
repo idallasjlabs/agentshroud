@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "forward.py"
+community: "ForwardRequest"
 location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/forwardpy
+  - community/ForwardRequest
 ---
 
 # email_send_owner()
 
 ## Connections
-- [[AuthRequired_4]] - `references` [EXTRACTED]
+- [[AuthRequired_3]] - `references` [EXTRACTED]
 - [[EmailSendRequest]] - `uses` [INFERRED]
 - [[OwnerEmailRequest]] - `references` [EXTRACTED]
-- [[Request_10]] - `references` [EXTRACTED]
+- [[Request_3]] - `references` [EXTRACTED]
 - [[Send an email to the owner without exposing the recipient address in the…]] - `rationale_for` [EXTRACTED]
 - [[email_send()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
+- [[post_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/forwardpy
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

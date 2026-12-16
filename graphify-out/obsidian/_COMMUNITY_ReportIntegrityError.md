@@ -8,13 +8,13 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-__init__()_20]] - code - gateway/security/intel_report.py
+- [[dot-__init__()_23]] - code - gateway/security/intel_report.py
 - [[dot-_load_latest_file()]] - code - gateway/security/intel_report.py
 - [[dot-load_latest()]] - code - gateway/security/intel_report.py
 - [[dot-save()]] - code - gateway/security/intel_report.py
-- [[Exception_2]] - code
+- [[Exception_3]] - code
 - [[Load the most recently saved report. Args verify If True, raise…]] - rationale - gateway/security/intel_report.py
-- [[Path_9]] - code
+- [[Path_10]] - code
 - [[Persist report to the store, linking it to the previous report. Sets…]] - rationale - gateway/security/intel_report.py
 - [[Raised when a loaded report fails its hash integrity check.]] - rationale - gateway/security/intel_report.py
 - [[ReportIntegrityError]] - code - gateway/security/intel_report.py
@@ -36,4 +36,4 @@ SORT file.name ASC
 - [[dot-load_latest()]] - degree 5, connects to 2 communities
 - [[dot-save()]] - degree 5, connects to 2 communities
 - [[dot-_load_latest_file()]] - degree 5, connects to 1 community
-- [[dot-__init__()_20]] - degree 2, connects to 1 community
+- [[dot-__init__()_23]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "EnhancedApprovalQueue"
 location: "L182"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/EnhancedApprovalQueue
 ---
 
 # A pending approval request in the queue
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalQueueItem]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[A single corrupted SSE line logs a warning and is skipped — it must not abort…]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
-- [[_sse_body()]] - `calls` [EXTRACTED]
-- [[asyncio_48]] - `references` [EXTRACTED]
-- [[mock_stream()_2]] - `contains` [EXTRACTED]
-- [[mock_stream()_12]] - `indirect_call` [INFERRED]
+- [[_sse_body()_1]] - `calls` [EXTRACTED]
+- [[asyncio_45]] - `references` [EXTRACTED]
+- [[mock_stream()_19]] - `contains` [EXTRACTED]
+- [[mock_stream()_25]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

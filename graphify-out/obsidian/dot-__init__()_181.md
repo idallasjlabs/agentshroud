@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/tool_acl.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "RBACConfig"
-location: "L214"
+community: "test_edge_service_routes.py"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/test_edge_service_routespy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ToolACLConfig]] - `calls` [EXTRACTED]
-- [[ToolACLEnforcer]] - `method` [EXTRACTED]
+- [[dot-__init__()_178]] - `calls` [EXTRACTED]
+- [[Any_64]] - `references` [EXTRACTED]
+- [[GatewayError]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

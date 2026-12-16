@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "URLAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/URLAnalyzer
 ---
 
 # Enum
 
 ## Connections
-- [[ThreatAction]] - `inherits` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[URLVerdict]] - `inherits` [EXTRACTED]
+- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

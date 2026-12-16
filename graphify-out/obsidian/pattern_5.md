@@ -12,6 +12,6 @@ tags:
 # pattern
 
 ## Connections
-- [[end]] - `contains` [EXTRACTED]
+- [[start]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/allowed_hours

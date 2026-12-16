@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "rationale"
-community: "parse_trivy_output"
+community: "run_trivy_scan"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/run_trivy_scan
 ---
 
 # Run a Trivy scan and return parsed results. Args: target: Scan target…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_trivy_scan()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/rationale #graphify/EXTRACTED #community/run_trivy_scan

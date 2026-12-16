@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
-location: "L136"
+community: "ContributorManager"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/ContributorManager
 ---
 
 # .test_construction()
 
 ## Connections
-- [[TestWSEvent]] - `method` [EXTRACTED]
-- [[WSEvent]] - `calls` [EXTRACTED]
+- [[ContributorRecord]] - `calls` [EXTRACTED]
+- [[TestContributorRecord]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ContributorManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: "ContainerConfig"
+community: "AgentRegistry"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerConfig
+  - community/AgentRegistry
 ---
 
 # Remove an agent from the registry.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-unregister()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerConfig
+#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry

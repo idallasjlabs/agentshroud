@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
 community: "EdgeStore"
-location: "L77"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .run()
 
 ## Connections
-- [[Any_31]] - `references` [EXTRACTED]
-- [[Facade]] - `method` [EXTRACTED]
+- [[FakeFacade]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

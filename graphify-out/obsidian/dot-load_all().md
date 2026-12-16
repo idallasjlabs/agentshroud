@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "IntelReportStore"
-location: "L261"
+community: "EnhancedApprovalQueue"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/EnhancedApprovalQueue
 ---
 
 # .load_all()
 
 ## Connections
-- [[dot-verify_chain()_2]] - `calls` [EXTRACTED]
-- [[CompetitiveIntelReport]] - `references` [EXTRACTED]
-- [[IntelReportStore]] - `method` [EXTRACTED]
-- [[Load all reports in chronological order (oldest first).]] - `rationale_for` [EXTRACTED]
+- [[ApprovalQueueItem]] - `references` [EXTRACTED]
+- [[ApprovalStore]] - `method` [EXTRACTED]
+- [[Load all items (for auditdebugging).]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

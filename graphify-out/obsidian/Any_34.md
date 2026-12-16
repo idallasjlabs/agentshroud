@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "_make_token"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_make_token
 ---
 
 # Any
 
 ## Connections
-- [[build_edge_service()]] - `references` [EXTRACTED]
+- [[dot-_decode_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_make_token

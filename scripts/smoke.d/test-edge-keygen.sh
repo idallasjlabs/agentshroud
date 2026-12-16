@@ -175,6 +175,27 @@ run_sourced keychain 'SECRETS_DIR="$TMPROOT/ensure"; cmd_edge_ensure' >/dev/null
 check "T11: missing file is restored from the backend, not regenerated" \
     "$([[ "$(cat "$EK" 2>/dev/null)" == "$(cat "$KEY")" ]] && echo true || echo false)"
 
+# ── T11b: obsidian_api_key file always exists after edge-ensure ──────────────
+# 2026-12-16 (#659 regression): compose mounts obsidian_api_key from
+# ./secrets/obsidian_api_key.txt, so a missing file fails a plain `compose up`
+# (Sunday apply, rollback) exactly like the 11-15 exit 50. Empty = vault tools off.
+OK="$TMPROOT/ensure/obsidian_api_key.txt"
+rm -f "$OK" "$TMPROOT/store/obsidian_api_key"
+run_sourced keychain 'SECRETS_DIR="$TMPROOT/ensure"; cmd_edge_ensure' >/dev/null 2>&1
+check "T11b: nothing anywhere → empty obsidian_api_key file, mode 600" \
+    "$([[ -f "$OK" && ! -s "$OK" && "$(_mode "$OK")" == 600 ]] && echo true || echo false)"
+printf 'vault-key-from-backend' > "$TMPROOT/store/obsidian_api_key"
+OUT11c="$(run_sourced keychain 'SECRETS_DIR="$TMPROOT/ensure"; cmd_edge_ensure' 2>&1)"
+check "T11c: empty file is filled from the backend, mode 600" \
+    "$([[ "$(cat "$OK")" == vault-key-from-backend && "$(_mode "$OK")" == 600 ]] && echo true || echo false)"
+check "T11c: the key is not printed" \
+    "$([[ "$OUT11c" == *vault-key-from-backend* ]] && echo false || echo true)" "$OUT11c"
+printf 'hand-placed-key' > "$OK"; chmod 600 "$OK"
+run_sourced keychain 'SECRETS_DIR="$TMPROOT/ensure"; cmd_edge_ensure' >/dev/null 2>&1
+check "T11d: a non-empty file is left unchanged" \
+    "$([[ "$(cat "$OK")" == hand-placed-key ]] && echo true || echo false)"
+rm -f "$TMPROOT/store/obsidian_api_key"
+
 # ── T12-T13: every compose path runs edge-ensure first ───────────────────────
 asb_ensure="$(grep -n 'setup-secrets.sh" edge-ensure' "$REPO/scripts/asb" | head -1 | cut -d: -f1)"
 asb_seed="$(grep -n 'for _edge_secret in edge_signing_key' "$REPO/scripts/asb" | head -1 | cut -d: -f1)"

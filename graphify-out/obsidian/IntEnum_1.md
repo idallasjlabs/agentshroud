@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "web_proxy.py"
+community: "ScanResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/ScanResult
 ---
 
 # IntEnum
 
 ## Connections
-- [[AlertSeverity]] - `inherits` [EXTRACTED]
+- [[Recommendation]] - `inherits` [EXTRACTED]
+- [[Severity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/ScanResult

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "WebContentScanner"
+community: "AgentRegistry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebContentScanner
+  - community/AgentRegistry
 ---
 
 # Enum
 
 ## Connections
-- [[FindingSeverity]] - `inherits` [EXTRACTED]
-- [[web_content_scanner.py]] - `imports_from` [EXTRACTED]
+- [[IsolationStatus]] - `inherits` [EXTRACTED]
+- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebContentScanner
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

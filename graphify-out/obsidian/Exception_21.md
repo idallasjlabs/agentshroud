@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "_patch_urlopen"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/_patch_urlopen
 ---
 
 # Exception
 
 ## Connections
-- [[global_exception_handler()]] - `references` [EXTRACTED]
+- [[_patch_urlopen()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/_patch_urlopen

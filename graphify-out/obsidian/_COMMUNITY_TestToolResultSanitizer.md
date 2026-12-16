@@ -11,7 +11,7 @@ members: 30
 - [[dot-test_blocked_pattern_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_code_blocks_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_domain_matching_patterns()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[dot-test_edge_cases()_4]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[dot-test_edge_cases()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_empty_alt_text_handling()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_empty_or_none_input()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[dot-test_external_domain_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
@@ -37,7 +37,7 @@ members: 30
 - [[Test that code blocks with URLs are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test that internalrelative links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
 - [[Test that legitimate links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[TestToolResultSanitizer]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestToolResultSanitizer_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,7 +50,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
 - 2 edges to [[_COMMUNITY_ToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_dot-test_logging]]
-- 1 edge to [[_COMMUNITY_dot-setup_method_1]]
+- 1 edge to [[_COMMUNITY_dot-setup_method]]
 
 ## Top bridge nodes
-- [[TestToolResultSanitizer]] - degree 22, connects to 4 communities
+- [[TestToolResultSanitizer_1]] - degree 22, connects to 4 communities

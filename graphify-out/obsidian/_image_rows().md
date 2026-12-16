@@ -12,8 +12,8 @@ tags:
 # _image_rows()
 
 ## Connections
-- [[Any_54]] - `references` [EXTRACTED]
-- [[Path_42]] - `references` [EXTRACTED]
+- [[Any_49]] - `references` [EXTRACTED]
+- [[Path_44]] - `references` [EXTRACTED]
 - [[_edit()]] - `calls` [EXTRACTED]
 - [[_row()]] - `calls` [EXTRACTED]
 - [[_tag_pattern()]] - `calls` [EXTRACTED]

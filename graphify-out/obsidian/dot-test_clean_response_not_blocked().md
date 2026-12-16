@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "asyncio"
+community: "test_e2e_watchtower.py"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_e2e_watchtowerpy
 ---
 
 # .test_clean_response_not_blocked()
 
 ## Connections
 - [[TestE2E05CanaryTripwire]] - `method` [EXTRACTED]
-- [[asyncio_64]] - `references` [EXTRACTED]
+- [[asyncio_63]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

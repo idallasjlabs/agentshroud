@@ -12,6 +12,6 @@ tags:
 # Authentication dependency for protected endpoints
 
 ## Connections
-- [[auth_dep()_2]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()_4]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/app

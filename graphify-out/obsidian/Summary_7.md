@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_README.md"
+source_file: "docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md"
 type: "document"
-community: "MCP / OAuth Environment Configuration Guide"
-location: "L559"
+community: "Development Workflow: Read-Only Filesystem Strategy"
+location: "L604"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MCP_/_OAuth_Environment_Configuration_Guide
+  - community/Development_Workflow_Read-Only_Filesystem_Strategy
 ---
 
 # Summary
 
 ## Connections
-- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
+- [[Development Workflow Read-Only Filesystem Strategy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide
+#graphify/document #graphify/EXTRACTED #community/Development_Workflow_Read-Only_Filesystem_Strategy

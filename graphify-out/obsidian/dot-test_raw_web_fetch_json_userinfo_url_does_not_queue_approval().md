@@ -15,7 +15,7 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[URLs with credentials should not be queued for web-fetch approvals.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
-- [[check_async()_22]] - `contains` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
+- [[check_async()_26]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_userinfo_url_does_not_queue_approval

@@ -17,7 +17,7 @@ tags:
 - [[Full System Diagram]] - `contains` [EXTRACTED]
 - [[Gateway Internal Layer Order]] - `contains` [EXTRACTED]
 - [[Network Topology]] - `contains` [EXTRACTED]
-- [[Related Notes_19]] - `contains` [EXTRACTED]
-- [[Summary_6]] - `contains` [EXTRACTED]
+- [[Related Notes_18]] - `contains` [EXTRACTED]
+- [[Summary_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Architecture_Overview

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "75 Security Modules"
+community: "README.md"
 location: "L204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/75_Security_Modules
+  - community/READMEmd
 ---
 
 # Proxy & Network Layer
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[75 Security Modules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/75_Security_Modules
+#graphify/document #graphify/EXTRACTED #community/READMEmd

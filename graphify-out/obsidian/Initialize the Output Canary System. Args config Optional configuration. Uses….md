@@ -12,6 +12,6 @@ tags:
 # Initialize the Output Canary System. Args: config: Optional configuration. Uses…
 
 ## Connections
-- [[dot-__init__()_147]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_234]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/OutputCanary

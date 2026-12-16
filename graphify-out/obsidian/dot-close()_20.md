@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "test_http_proxy.py"
-location: "L101"
+community: "A2APolicyConfig"
+location: "L466"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - community/A2APolicyConfig
 ---
 
 # .close()
 
 ## Connections
-- [[_MockWriter_1]] - `method` [EXTRACTED]
+- [[HermesA2AForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

@@ -12,7 +12,7 @@ tags:
 # _is_benign_skip()
 
 ## Connections
-- [[Any_13]] - `references` [EXTRACTED]
+- [[Any_12]] - `references` [EXTRACTED]
 - [[classify()]] - `calls` [EXTRACTED]
 - [[soak_status.py]] - `contains` [EXTRACTED]
 

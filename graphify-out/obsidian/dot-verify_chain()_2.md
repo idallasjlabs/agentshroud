@@ -12,7 +12,7 @@ tags:
 # .verify_chain()
 
 ## Connections
-- [[dot-load_all()]] - `calls` [EXTRACTED]
+- [[dot-load_all()_1]] - `calls` [EXTRACTED]
 - [[IntelReportStore]] - `method` [EXTRACTED]
 - [[Walk the entire report chain and verify hash linkage. Returns (True, Chain…]] - `rationale_for` [EXTRACTED]
 

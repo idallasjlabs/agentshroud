@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-peek_pending()]] - `calls` [EXTRACTED]
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_40]] - `references` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 - [[_h()]] - `calls` [EXTRACTED]
 

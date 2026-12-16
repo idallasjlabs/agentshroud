@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[MCPPolicyConfig]] - `method` [EXTRACTED]
 - [[RBACConfig]] - `calls` [EXTRACTED]
-- [[_norm()_1]] - `calls` [EXTRACTED]
+- [[_norm()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

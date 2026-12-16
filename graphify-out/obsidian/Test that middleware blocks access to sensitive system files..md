@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "middleware.py"
+community: "UserSessionManager"
 location: "L440"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/UserSessionManager
 ---
 
 # Test that middleware blocks access to sensitive system files.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_middleware_file_path_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager

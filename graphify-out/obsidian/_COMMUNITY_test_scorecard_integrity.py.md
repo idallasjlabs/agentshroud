@@ -56,14 +56,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 11 edges to [[_COMMUNITY_test_scanner_integration.py]]
 - 5 edges to [[_COMMUNITY_scanner_integration.py]]
 - 2 edges to [[_COMMUNITY_get_trivy_summary]]
-- 2 edges to [[_COMMUNITY_Any]]
 
 ## Top bridge nodes
-- [[_score_vulnerability_management()]] - degree 17, connects to 4 communities
-- [[_score_malware_defense()]] - degree 15, connects to 4 communities
+- [[_score_vulnerability_management()]] - degree 17, connects to 3 communities
+- [[_score_malware_defense()]] - degree 15, connects to 3 communities
 - [[test_scorecard_integrity.py]] - degree 23, connects to 1 community
 - [[TestScoreVulnerabilityManagement]] - degree 6, connects to 1 community
 - [[TestScoreMalwareDefense]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "PIIHit"
+community: "DifferentialPIIDetector"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIHit
+  - community/DifferentialPIIDetector
 ---
 
 # A single PII detection result.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PIIHit]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIHit
+#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector

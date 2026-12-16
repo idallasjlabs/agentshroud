@@ -12,6 +12,6 @@ tags:
 # Pipeline-compatible bridge: scan response text and return TripwireResponse.
 
 ## Connections
-- [[dot-scan_response()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-scan_response()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/CanaryTripwire

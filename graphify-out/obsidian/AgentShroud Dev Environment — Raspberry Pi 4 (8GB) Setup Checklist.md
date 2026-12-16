@@ -41,6 +41,6 @@ tags:
 - [[Phase 8 Monitoring & Observability]] - `contains` [EXTRACTED]
 - [[Phase 9 OpenClaw Agent Configuration_1]] - `contains` [EXTRACTED]
 - [[Phase 9 OpenClaw Agent Configuration]] - `contains` [EXTRACTED]
-- [[Troubleshooting_6]] - `contains` [EXTRACTED]
+- [[Troubleshooting_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Dev_Environment__Raspberry_Pi_4_8GB_Setup_Checklist

@@ -1,20 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "DifferentialPIIDetector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/DifferentialPIIDetector
 ---
 
 # fixture
 
 ## Connections
-- [[acl_config()]] - `references` [EXTRACTED]
-- [[enforcer()_1]] - `references` [EXTRACTED]
-- [[group_role_resolver()]] - `references` [EXTRACTED]
-- [[rbac()_3]] - `references` [EXTRACTED]
-- [[teams()_3]] - `references` [EXTRACTED]
+- [[default_config()_2]] - `references` [EXTRACTED]
+- [[detector()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

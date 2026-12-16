@@ -12,10 +12,10 @@ tags:
 # .register_credential()
 
 ## Connections
-- [[Any_61]] - `references` [EXTRACTED]
+- [[Any_55]] - `references` [EXTRACTED]
 - [[CredentialInfo]] - `calls` [EXTRACTED]
 - [[KeyRotationManager]] - `method` [EXTRACTED]
 - [[Register a credential for rotation management.]] - `rationale_for` [EXTRACTED]
-- [[datetime_5]] - `references` [EXTRACTED]
+- [[datetime_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KeyRotationManager

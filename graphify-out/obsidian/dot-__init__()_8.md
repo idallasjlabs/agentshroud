@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "_run_forward"
-location: "L5409"
+community: "OAuthSecurityValidator"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_forward
+  - community/OAuthSecurityValidator
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeResp]] - `method` [EXTRACTED]
+- [[OAuthSecurityValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_forward
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

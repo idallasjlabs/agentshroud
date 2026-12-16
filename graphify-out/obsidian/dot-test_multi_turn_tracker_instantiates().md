@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "FileSandbox"
+community: "MultiTurnTracker"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/MultiTurnTracker
 ---
 
 # .test_multi_turn_tracker_instantiates()
@@ -15,4 +15,4 @@ tags:
 - [[MultiTurnTracker]] - `calls` [EXTRACTED]
 - [[TestModuleInstantiationInEnforceMode]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestResourceGuardAlertBridge"
+community: ".get"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuardAlertBridge
+  - community/get
 ---
 
 # Any
 
 ## Connections
-- [[dot-_build_bridge()]] - `references` [EXTRACTED]
+- [[dot-get()]] - `references` [EXTRACTED]
+- [[dot-list()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuardAlertBridge
+#graphify/code #graphify/EXTRACTED #community/get

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "EdgeStore"
+community: "AgentTarget"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/AgentTarget
 ---
 
 # httpx.md
@@ -29,6 +29,7 @@ tags:
 - [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 - [[test_edge_facades.py]] - `imports` [EXTRACTED]
 - [[test_edge_fuzz.py]] - `imports` [EXTRACTED]
+- [[test_edge_obsidian_vault.py]] - `imports` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 - [[test_egress_approval.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_endpoint.py]] - `imports_from` [EXTRACTED]
@@ -40,4 +41,4 @@ tags:
 - [[test_soc_egress_endpoints.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/EdgeStore
+#graphify/document #graphify/EXTRACTED #community/AgentTarget

@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/security/agent_isolation.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "ContainerConfig"
-location: "L79"
+community: "EgressScope"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerConfig
+  - community/EgressScope
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_serialization()]] - `calls` [EXTRACTED]
-- [[dot-test_serialization_roundtrip()]] - `calls` [EXTRACTED]
-- [[AgentRegistry]] - `method` [EXTRACTED]
-- [[ContainerConfig]] - `calls` [EXTRACTED]
-- [[Deserialize registry from dict.]] - `rationale_for` [EXTRACTED]
+- [[dot-_load_rules()]] - `calls` [EXTRACTED]
+- [[EgressScope]] - `method` [EXTRACTED]
+- [[override_egress_rule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerConfig
+#graphify/code #graphify/EXTRACTED #community/EgressScope

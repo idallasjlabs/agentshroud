@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/1password/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md"
 type: "document"
-community: "1Password CLI"
-location: "L34"
+community: "Skills by Category"
+location: "L183"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1Password_CLI
+  - community/Skills_by_Category
 ---
 
 # Workflow
 
 ## Connections
-- [[1Password CLI]] - `contains` [EXTRACTED]
+- [[Skills by Category_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1Password_CLI
+#graphify/document #graphify/EXTRACTED #community/Skills_by_Category

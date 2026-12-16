@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "soc/models.py"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/soc/modelspy
 ---
 
 # RiskLevel
 
 ## Connections
-- [[Enum_30]] - `inherits` [EXTRACTED]
+- [[Enum_28]] - `inherits` [EXTRACTED]
 - [[TestEgressRequest]] - `uses` [INFERRED]
 - [[TestEgressRequestModel]] - `uses` [INFERRED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_16]] - `inherits` [EXTRACTED]
+- [[str_15]] - `inherits` [EXTRACTED]
 - [[test_soc_egress.py]] - `imports` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

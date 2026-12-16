@@ -18,8 +18,8 @@ tags:
 - [[dot-_scan_prompt_injection()]] - `references` [EXTRACTED]
 - [[dot-_scan_xml_dtd()]] - `references` [EXTRACTED]
 - [[dot-_scan_zero_width()]] - `references` [EXTRACTED]
-- [[dot-flagged()_2]] - `method` [EXTRACTED]
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-flagged()_1]] - `method` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
 - [[Result of scanning web content.]] - `rationale_for` [EXTRACTED]
 - [[web_content_scanner.py]] - `contains` [EXTRACTED]
 

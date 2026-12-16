@@ -1,24 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "test_key_rotation.py"
+community: "test_dashboard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/test_dashboardpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_check_and_rotate_due_credentials()]] - `references` [EXTRACTED]
-- [[dot-test_emergency_rotation()]] - `references` [EXTRACTED]
-- [[dot-test_grace_period_cleanup()]] - `references` [EXTRACTED]
-- [[dot-test_rotation_with_validation_failure()]] - `references` [EXTRACTED]
-- [[dot-test_successful_rotation_workflow()]] - `references` [EXTRACTED]
-- [[test_credentials_health_endpoint()]] - `references` [EXTRACTED]
-- [[test_credentials_status_endpoint()]] - `references` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
-- [[test_rotate_credential_endpoint()]] - `references` [EXTRACTED]
+- [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - `references` [EXTRACTED]
+- [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - `references` [EXTRACTED]
+- [[test_dashboard.py]] - `imports` [EXTRACTED]
+- [[test_dashboard_has_csp_header()]] - `references` [EXTRACTED]
+- [[test_dashboard_requires_auth()]] - `references` [EXTRACTED]
+- [[test_dashboard_serves_html()]] - `references` [EXTRACTED]
+- [[test_dashboard_stats_endpoint()]] - `references` [EXTRACTED]
+- [[test_dashboard_stats_requires_auth()]] - `references` [EXTRACTED]
+- [[test_dashboard_xss_prevention()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

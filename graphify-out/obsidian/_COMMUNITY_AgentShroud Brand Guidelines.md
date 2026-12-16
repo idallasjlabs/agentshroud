@@ -11,7 +11,7 @@ members: 9
 - [[AgentShroud Brand Guidelines]] - document - branding/guidelines/brand-guidelines.md
 - [[Brand Personality]] - document - branding/guidelines/brand-guidelines.md
 - [[Color Profiles]] - document - branding/guidelines/brand-guidelines.md
-- [[Contact_1]] - document - branding/guidelines/brand-guidelines.md
+- [[Contact]] - document - branding/guidelines/brand-guidelines.md
 - [[File Formats & Deliverables]] - document - branding/guidelines/brand-guidelines.md
 - [[Logo Files]] - document - branding/guidelines/brand-guidelines.md
 - [[Voice & Tone_1]] - document - branding/guidelines/brand-guidelines.md

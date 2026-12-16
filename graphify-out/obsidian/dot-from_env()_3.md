@@ -12,8 +12,8 @@ tags:
 # .from_env()
 
 ## Connections
-- [[dot-__init__()_91]] - `calls` [EXTRACTED]
-- [[dot-__init__()_195]] - `calls` [EXTRACTED]
+- [[dot-__init__()_33]] - `calls` [EXTRACTED]
+- [[dot-__init__()_193]] - `calls` [EXTRACTED]
 - [[Build an MFAGuard from environment variables  Docker secret file. Recognized…]] - `rationale_for` [EXTRACTED]
 - [[MFAGuard]] - `method` [EXTRACTED]
 - [[_truthy()]] - `calls` [EXTRACTED]

@@ -15,6 +15,6 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Test that middleware errors cause requests to be blocked.]] - `rationale_for` [EXTRACTED]
 - [[TestForwardEndpoint]] - `method` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/app

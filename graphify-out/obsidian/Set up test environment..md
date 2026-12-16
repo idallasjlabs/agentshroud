@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "TestMemoryIntegrityMonitor"
-location: "L71"
+community: "Role"
+location: "L129"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMemoryIntegrityMonitor
+  - community/Role
 ---
 
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_22]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor
+#graphify/rationale #graphify/EXTRACTED #community/Role

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "load_config"
+community: "decide_approval"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/decide_approval
 ---
 
 # TestVersionConsistency
@@ -16,4 +16,4 @@ tags:
 - [[Version strings should be consistent across the codebase.]] - `rationale_for` [EXTRACTED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/decide_approval

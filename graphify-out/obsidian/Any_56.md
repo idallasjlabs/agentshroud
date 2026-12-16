@@ -1,18 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "MultiTurnTracker"
+community: "AlertTelegramRelay"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/AlertTelegramRelay
 ---
 
 # Any
 
 ## Connections
+- [[dot-__call__()_11]] - `references` [EXTRACTED]
 - [[dot-__init__()_160]] - `references` [EXTRACTED]
-- [[dot-get_global_stats()_1]] - `references` [EXTRACTED]
-- [[dot-get_session_stats()_1]] - `references` [EXTRACTED]
+- [[dot-_clean_tool()]] - `references` [EXTRACTED]
+- [[dot-_coerce()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

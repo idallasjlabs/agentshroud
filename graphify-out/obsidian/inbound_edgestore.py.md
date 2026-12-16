@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EdgeStore]] - `contains` [EXTRACTED]
 - [[_h()]] - `contains` [EXTRACTED]
-- [[aiosqlite_1]] - `imports` [EXTRACTED]
+- [[aiosqlite]] - `imports` [EXTRACTED]
 - [[approvals.py]] - `imports_from` [EXTRACTED]
 - [[call_pipeline.py]] - `imports_from` [EXTRACTED]
 - [[edge_jwt.py]] - `imports_from` [EXTRACTED]

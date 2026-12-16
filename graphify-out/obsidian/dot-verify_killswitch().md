@@ -19,7 +19,7 @@ tags:
 - [[dot-_test_script_exists()]] - `calls` [EXTRACTED]
 - [[dot-_test_script_permissions()]] - `calls` [EXTRACTED]
 - [[dot-_test_script_syntax()]] - `calls` [EXTRACTED]
-- [[Any_57]] - `references` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
 - [[KillSwitchMonitor]] - `method` [EXTRACTED]
 - [[Verify that the kill switch mechanism works without actually killing. Args…]] - `rationale_for` [EXTRACTED]
 

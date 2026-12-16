@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/llm_proxy.py"
+source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "code"
-community: "LLMProxy"
-location: "L251"
+community: "DataExfilVolumeGuard"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLMProxy
+  - community/DataExfilVolumeGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[LLMProxy]] - `method` [EXTRACTED]
+- [[DataExfilVolumeConfig]] - `calls` [EXTRACTED]
+- [[DataExfilVolumeGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LLMProxy
+#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard

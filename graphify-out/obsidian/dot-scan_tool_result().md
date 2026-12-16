@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/prompt_guard.py"
+source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "lifespan.py"
-location: "L786"
+community: "MiddlewareManager"
+location: "L1263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/MiddlewareManager
 ---
 
 # .scan_tool_result()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[PromptGuard]] - `method` [EXTRACTED]
-- [[Scan tool result content for indirect prompt injection. Tool results (web…]] - `rationale_for` [EXTRACTED]
-- [[ScanResult]] - `calls` [EXTRACTED]
+- [[MiddlewareManager]] - `method` [EXTRACTED]
+- [[Scan tool result for injection attempts and return sanitized content. Args…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -8,7 +8,7 @@ members: 41
 **Members:** 41 nodes
 
 ## Members
-- [[dot-__init__()_64]] - code - gateway/proxy/collaborator_greeter.py
+- [[dot-__init__()_69]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-_get_client()]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-_load_state()]] - code - gateway/proxy/collaborator_greeter.py
 - [[dot-_load_taglines()]] - code - gateway/proxy/collaborator_greeter.py
@@ -29,7 +29,7 @@ members: 41
 - [[_make_greeter()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[_ok_response()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[_persist_state failure must not raise.]] - rationale - gateway/tests/test_collaborator_greeter.py
-- [[asyncio_26]] - code
+- [[asyncio_23]] - code
 - [[test_bot_isolation()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[test_caption_length_clamped()]] - code - gateway/tests/test_collaborator_greeter.py
 - [[test_collaborator_greeter.py]] - code - gateway/tests/test_collaborator_greeter.py
@@ -58,9 +58,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 3 edges to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[test_collaborator_greeter.py]] - degree 25, connects to 2 communities
-- [[CollaboratorGreeter]] - degree 21, connects to 1 community
+- [[CollaboratorGreeter]] - degree 21, connects to 2 communities
+- [[test_collaborator_greeter.py]] - degree 25, connects to 1 community

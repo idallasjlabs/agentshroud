@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[MCP Auth Reset (MCPM-AUTH-RESET)]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_78]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Purpose_76]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
 - [[Related Skills_40]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
 - [[Usage_46]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
 - [[hermesskillsi-mcpm-auth-resetREADME]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md

@@ -46,7 +46,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_PromptGuard]]
 
 ## Top bridge nodes
 - [[TestNewPatternsV080]] - degree 30, connects to 1 community

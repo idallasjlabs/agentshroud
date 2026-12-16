@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_shared_memory.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L65"
+community: "RBACConfig"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/RBACConfig
 ---
 
 # rbac()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_86]] - `references` [EXTRACTED]
-- [[test_shared_memory.py]] - `contains` [EXTRACTED]
+- [[fixture_75]] - `references` [EXTRACTED]
+- [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

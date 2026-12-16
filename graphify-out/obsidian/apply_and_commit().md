@@ -12,9 +12,9 @@ tags:
 # apply_and_commit()
 
 ## Connections
-- [[Any_54]] - `references` [EXTRACTED]
+- [[Any_49]] - `references` [EXTRACTED]
 - [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a bump…]] - `rationale_for` [EXTRACTED]
-- [[Path_42]] - `references` [EXTRACTED]
+- [[Path_44]] - `references` [EXTRACTED]
 - [[_apply_row()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[run_inventory()]] - `calls` [EXTRACTED]

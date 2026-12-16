@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "soc/models.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_soc_realtime_coveragepy
+  - community/soc/modelspy
 ---
 
 # Severity
 
 ## Connections
-- [[Enum_30]] - `inherits` [EXTRACTED]
+- [[Enum_28]] - `inherits` [EXTRACTED]
 - [[TestCoerceToWSEvent]] - `uses` [INFERRED]
 - [[TestCoerceToWSEventExtra]] - `uses` [INFERRED]
 - [[TestCollectRecentEvents]] - `uses` [INFERRED]
@@ -31,11 +31,11 @@ tags:
 - [[from_egress_attempt()]] - `uses` [INFERRED]
 - [[from_pipeline_result()]] - `uses` [INFERRED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_16]] - `inherits` [EXTRACTED]
+- [[str_15]] - `inherits` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 - [[test_soc_websocket.py]] - `imports` [EXTRACTED]
 - [[websocket.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/INFERRED #community/soc/modelspy

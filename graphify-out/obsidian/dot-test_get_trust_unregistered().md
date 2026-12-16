@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "TestAgentRegistration"
+community: "TrustLevel"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAgentRegistration
+  - community/TrustLevel
 ---
 
 # .test_get_trust_unregistered()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAgentRegistration]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAgentRegistration
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

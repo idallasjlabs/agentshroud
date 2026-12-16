@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_soc_contributors.py"
+source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "ContributorManager"
-location: "L25"
+community: "._get_disk_io_stats"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/_get_disk_io_stats
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeRBAC]] - `method` [EXTRACTED]
+- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
+- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
+- [[ResourceGuard]] - `method` [EXTRACTED]
+- [[ResourceLimits]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats

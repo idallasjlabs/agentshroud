@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-request_approval()]] - `references` [EXTRACTED]
-- [[Enum_2]] - `inherits` [EXTRACTED]
+- [[Enum_42]] - `inherits` [EXTRACTED]
 - [[Result of an approval request.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]

@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/proxy/a2a_proxy.py"
+source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "A2AProxy"
-location: "L148"
+community: "AlertTelegramRelay"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APolicyEngine]] - `references` [EXTRACTED]
-- [[A2AProxy]] - `method` [EXTRACTED]
-- [[Any_58]] - `references` [EXTRACTED]
+- [[_SendSpy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

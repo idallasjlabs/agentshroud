@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: ".test_egress_callback_applies_queue_decision"
+community: "FakeRBAC"
 location: "L5667"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_egress_callback_applies_queue_decision
+  - community/FakeRBAC
 ---
 
 # Telegram egress inline callback should update egress approval queue.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_egress_callback_applies_queue_decision()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_egress_callback_applies_queue_decision
+#graphify/rationale #graphify/EXTRACTED #community/FakeRBAC

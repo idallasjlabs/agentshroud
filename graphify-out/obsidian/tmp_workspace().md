@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "middleware.py"
+community: "RBACConfig"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/RBACConfig
 ---
 
 # tmp_workspace()
 
 ## Connections
-- [[fixture_11]] - `references` [EXTRACTED]
+- [[fixture_72]] - `references` [EXTRACTED]
 - [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -12,6 +12,6 @@ tags:
 # Scan content for security issues. Args: content: The web content to scan.…
 
 ## Connections
-- [[dot-scan()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-scan()_3]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ScanResult

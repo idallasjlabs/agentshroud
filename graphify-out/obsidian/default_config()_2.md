@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_dns_filter.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: ".__init__"
-location: "L19"
+community: "DifferentialPIIDetector"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/DifferentialPIIDetector
 ---
 
 # default_config()
 
 ## Connections
-- [[DNSFilterConfig]] - `uses` [INFERRED]
-- [[fixture_108]] - `references` [EXTRACTED]
-- [[test_dns_filter.py]] - `contains` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `uses` [INFERRED]
+- [[fixture_103]] - `references` [EXTRACTED]
+- [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

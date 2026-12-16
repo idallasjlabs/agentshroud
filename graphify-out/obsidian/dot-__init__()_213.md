@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/approval_queue/group_router.py"
+source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L49"
+community: "ContextGuard"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/ContextGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_80]] - `references` [EXTRACTED]
-- [[GroupApprovalRouter]] - `method` [EXTRACTED]
+- [[ContextGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

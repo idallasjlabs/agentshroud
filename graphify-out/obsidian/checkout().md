@@ -12,8 +12,8 @@ tags:
 # checkout()
 
 ## Connections
-- [[_g()]] - `calls` [EXTRACTED]
-- [[fixture_68]] - `references` [EXTRACTED]
+- [[_g()_1]] - `calls` [EXTRACTED]
+- [[fixture_53]] - `references` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fixture

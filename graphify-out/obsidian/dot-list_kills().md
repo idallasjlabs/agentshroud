@@ -12,7 +12,7 @@ tags:
 # .list_kills()
 
 ## Connections
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_40]] - `references` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

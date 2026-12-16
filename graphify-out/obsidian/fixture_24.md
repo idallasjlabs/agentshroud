@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_telegram_replay.py"
+community: "TestResponseConsistency"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/TestResponseConsistency
 ---
 
 # fixture
 
 ## Connections
-- [[buf()]] - `references` [EXTRACTED]
+- [[dot-tracker()]] - `references` [EXTRACTED]
+- [[mock_alert_callback()_1]] - `references` [EXTRACTED]
+- [[multi_turn_tracker()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/code #graphify/EXTRACTED #community/TestResponseConsistency

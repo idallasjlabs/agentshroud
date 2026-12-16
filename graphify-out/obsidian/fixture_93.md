@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_privilege_separation.py"
+community: "test_e2e_watchtower.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/test_e2e_watchtowerpy
 ---
 
 # fixture
 
 ## Connections
-- [[enforce_config()]] - `references` [EXTRACTED]
-- [[middleware_manager()]] - `references` [EXTRACTED]
-- [[strict_sandbox()_1]] - `references` [EXTRACTED]
+- [[pii_config()_1]] - `references` [EXTRACTED]
+- [[pipeline()_1]] - `references` [EXTRACTED]
+- [[sanitizer()_3]] - `references` [EXTRACTED]
+- [[trust_manager()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

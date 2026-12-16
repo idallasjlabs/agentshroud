@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
 community: "LLMProxy"
-location: "L970"
+location: "L973"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,7 +16,7 @@ tags:
 - [[dot-_emit_failover_notice()]] - `calls` [EXTRACTED]
 - [[dot-_enforce_tool_acl()]] - `calls` [EXTRACTED]
 - [[dot-_failover_request()]] - `calls` [EXTRACTED]
-- [[dot-_filter_outbound()_1]] - `calls` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `calls` [EXTRACTED]
 - [[dot-_filter_outbound_streaming()]] - `calls` [EXTRACTED]
 - [[dot-_forward_request()]] - `calls` [EXTRACTED]
 - [[dot-_get_local_model()]] - `calls` [EXTRACTED]

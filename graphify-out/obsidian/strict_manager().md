@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "TrustManager"
+community: "TrustLevel"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/TrustLevel
 ---
 
 # strict_manager()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Trust manager starting at untrusted.]] - `rationale_for` [EXTRACTED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_9]] - `references` [EXTRACTED]
+- [[fixture_60]] - `references` [EXTRACTED]
 - [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

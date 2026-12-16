@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-_log_event()]] - `references` [EXTRACTED]
-- [[Enum_35]] - `inherits` [EXTRACTED]
-- [[TestAuditTrail_1]] - `uses` [INFERRED]
+- [[Enum_32]] - `inherits` [EXTRACTED]
+- [[TestAuditTrail_2]] - `uses` [INFERRED]
 - [[TestConcurrentLimits]] - `uses` [INFERRED]
 - [[TestKillSwitch_1]] - `uses` [INFERRED]
 - [[TestPermissionMonitoring]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
-- [[str_21]] - `inherits` [EXTRACTED]
+- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
+- [[str_20]] - `inherits` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 

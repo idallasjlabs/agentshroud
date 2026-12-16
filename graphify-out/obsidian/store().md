@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_report_store.py"
+source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "TestReportAPI"
-location: "L12"
+community: "EnhancedApprovalQueue"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReportAPI
+  - community/EnhancedApprovalQueue
 ---
 
 # store()
 
 ## Connections
-- [[ReportStore]] - `uses` [INFERRED]
-- [[fixture_26]] - `references` [EXTRACTED]
-- [[test_report_store.py]] - `contains` [EXTRACTED]
+- [[ApprovalStore]] - `uses` [INFERRED]
+- [[Path_14]] - `references` [EXTRACTED]
+- [[fixture_15]] - `references` [EXTRACTED]
+- [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReportAPI
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

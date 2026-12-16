@@ -1,29 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_router.py"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_routerpy
+  - community/A2APolicyConfig
 ---
 
 # asyncio
 
 ## Connections
-- [[test_forward_to_agent_http_error()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_offline()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_timeout()]] - `references` [EXTRACTED]
-- [[test_forward_to_agent_unexpected_error()]] - `references` [EXTRACTED]
-- [[test_forward_uses_chat_path()]] - `references` [EXTRACTED]
-- [[test_health_check_healthy_agent()]] - `references` [EXTRACTED]
-- [[test_health_check_offline_agent()]] - `references` [EXTRACTED]
-- [[test_health_check_single_target()]] - `references` [EXTRACTED]
-- [[test_health_check_uses_health_path()]] - `references` [EXTRACTED]
-- [[test_hermes_and_openclaw_coexist()]] - `references` [EXTRACTED]
-- [[test_resolve_target_default()]] - `references` [EXTRACTED]
-- [[test_resolve_target_explicit()]] - `references` [EXTRACTED]
-- [[test_resolve_target_invalid_explicit()]] - `references` [EXTRACTED]
-- [[test_resolves_hermes_target()]] - `references` [EXTRACTED]
+- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `references` [EXTRACTED]
+- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `references` [EXTRACTED]
+- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `references` [EXTRACTED]
+- [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - `references` [EXTRACTED]
+- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_routerpy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

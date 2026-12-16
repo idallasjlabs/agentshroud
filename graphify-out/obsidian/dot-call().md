@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "GatewayBackedProvider"
-location: "L116"
+community: "test_edge_service_routes.py"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/test_edge_service_routespy
 ---
 
 # .call()
 
 ## Connections
-- [[Any_70]] - `references` [EXTRACTED]
+- [[Any_64]] - `references` [EXTRACTED]
 - [[GatewayClient]] - `method` [EXTRACTED]
 - [[GatewayError]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[Conceptual policy questions that mention a URL should not be treated as fetch…]] - `rationale_for` [EXTRACTED]
 - [[FakeRBAC_1]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `calls` [EXTRACTED]
+- [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[_fake_approval()_4]] - `contains` [EXTRACTED]
 - [[_fake_approval()_6]] - `indirect_call` [INFERRED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
-- [[fake_urlopen()_70]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_24]] - `indirect_call` [INFERRED]
+- [[asyncio_55]] - `references` [EXTRACTED]
+- [[fake_urlopen()_42]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_14]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/test_collaborator_web_access_imperative_with_url_queues_owner_approval

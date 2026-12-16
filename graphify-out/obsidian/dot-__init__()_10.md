@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/security/egress_approval.py"
+source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "._load_rules"
-location: "L155"
+community: "UserSessionManager"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_load_rules
+  - community/UserSessionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_rules()]] - `calls` [EXTRACTED]
-- [[EgressApprovalQueue]] - `method` [EXTRACTED]
-- [[Initialize the approval queue. Args rules_file Path to persistent rules…]] - `rationale_for` [EXTRACTED]
+- [[dot-_can_create_directory()]] - `calls` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[UserSessionManager]] - `calls` [EXTRACTED]
+- [[WebhookReceiver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_load_rules
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

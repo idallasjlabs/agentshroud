@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/cli/client.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "SCLClient"
-location: "L17"
+community: "EdgeOAuthService"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/EdgeOAuthService
 ---
 
 # .__init__()
 
 ## Connections
-- [[SCLClient]] - `method` [EXTRACTED]
+- [[dot-__init__()_125]] - `calls` [EXTRACTED]
+- [[OAuthFailure]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

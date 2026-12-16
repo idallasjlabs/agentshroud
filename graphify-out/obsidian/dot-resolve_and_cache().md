@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: ".__init__"
+community: "deep_security_test"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/deep_security_test
 ---
 
 # .resolve_and_cache()
@@ -15,4 +15,4 @@ tags:
 - [[DNSFilter]] - `method` [EXTRACTED]
 - [[Resolve domain to an IP and cache it for 5 minutes.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

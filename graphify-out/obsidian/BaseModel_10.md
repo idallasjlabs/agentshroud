@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "BaseModel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/BaseModel
 ---
 
 # BaseModel
@@ -22,11 +22,11 @@ tags:
 - [[LedgerEntry]] - `inherits` [EXTRACTED]
 - [[LedgerQueryResponse]] - `inherits` [EXTRACTED]
 - [[RedactionDetail]] - `inherits` [EXTRACTED]
-- [[RedactionResult_1]] - `inherits` [EXTRACTED]
+- [[RedactionResult]] - `inherits` [EXTRACTED]
 - [[SSHExecRequest]] - `inherits` [EXTRACTED]
 - [[SSHExecResponse]] - `inherits` [EXTRACTED]
 - [[SSHWriteFileRequest]] - `inherits` [EXTRACTED]
 - [[SSHWriteFileResponse]] - `inherits` [EXTRACTED]
 - [[StatusResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/BaseModel

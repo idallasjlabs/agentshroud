@@ -1,24 +1,21 @@
 ---
-source_file: "gateway/security/trivy_report.py"
+source_file: "gateway/security/clamav_scanner.py"
 type: "code"
-community: "parse_trivy_output"
-location: "L188"
+community: "parse_clamscan_output"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/parse_clamscan_output
 ---
 
 # generate_summary()
 
 ## Connections
-- [[Any_43]] - `references` [EXTRACTED]
+- [[Any_45]] - `references` [EXTRACTED]
 - [[Generate a summary dict suitable for the health report. Args report Parsed…_1]] - `rationale_for` [EXTRACTED]
-- [[daily_cve_report.py]] - `imports` [EXTRACTED]
-- [[format_cve_report()]] - `calls` [EXTRACTED]
-- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
+- [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
-- [[trivy_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output

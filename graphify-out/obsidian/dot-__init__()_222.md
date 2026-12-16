@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/ingest_api/ledger.py"
+source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "load_config"
+community: "OutboundInfoFilter"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/OutboundInfoFilter
 ---
 
 # .__init__()
 
 ## Connections
-- [[DataLedger]] - `method` [EXTRACTED]
-- [[LedgerConfig]] - `references` [EXTRACTED]
-- [[Store configuration Actual database connection created in initialize(). Args…]] - `rationale_for` [EXTRACTED]
+- [[dot-_compile_patterns()_1]] - `calls` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
+- [[InfoCategory]] - `calls` [EXTRACTED]
+- [[Initialize the outbound information filter. Args config Configuration…]] - `rationale_for` [EXTRACTED]
+- [[OutboundInfoFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/OutboundInfoFilter

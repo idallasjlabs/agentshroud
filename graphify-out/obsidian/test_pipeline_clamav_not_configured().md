@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[No clamav_scanner configured → step skipped, no error.]] - `rationale_for` [EXTRACTED]
 - [[PipelineAction]] - `uses` [INFERRED]
-- [[_make_pipeline()_1]] - `calls` [EXTRACTED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[_make_pipeline()]] - `calls` [EXTRACTED]
+- [[asyncio_6]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

@@ -12,7 +12,7 @@ tags:
 # RateLimiter
 
 ## Connections
-- [[dot-__init__()_119]] - `calls` [EXTRACTED]
+- [[dot-__init__()_232]] - `calls` [EXTRACTED]
 - [[dot-__init__()_231]] - `method` [EXTRACTED]
 - [[dot-check()_6]] - `method` [EXTRACTED]
 - [[dot-reset()_2]] - `method` [EXTRACTED]

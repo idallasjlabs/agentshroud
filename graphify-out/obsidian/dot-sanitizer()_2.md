@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestFileSandbox"
+community: "FileSandbox"
 location: "L955"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/FileSandbox
 ---
 
 # .sanitizer()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[LogSanitizer]] - `calls` [EXTRACTED]
 - [[TestLoggingSecurity]] - `method` [EXTRACTED]
-- [[fixture_80]] - `references` [EXTRACTED]
+- [[fixture_107]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

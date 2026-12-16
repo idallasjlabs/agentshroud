@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/soc/modelspy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_command_is_dropped_and_quarantined()]] - `references` [EXTRACTED]
-- [[dot-test_ordinary_message_is_still_forwarded()]] - `references` [EXTRACTED]
+- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_url_analyzer.py"
+source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "test_url_analyzer.py"
-location: "L160"
+community: "TestPIIDetection"
+location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/TestPIIDetection
 ---
 
 # .test_ssn_in_url_flagged()
 
 ## Connections
-- [[TestPIIInURLs]] - `method` [EXTRACTED]
+- [[TestPIIDetection_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/TestPIIDetection

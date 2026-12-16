@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_delegation.py"
+community: "EnhancedApprovalQueue"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_delegationpy
+  - community/EnhancedApprovalQueue
 ---
 
 # fixture
 
 ## Connections
-- [[mgr()_1]] - `references` [EXTRACTED]
+- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
+- [[enhanced_queue()]] - `references` [EXTRACTED]
+- [[temp_store()]] - `references` [EXTRACTED]
+- [[tool_risk_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_delegationpy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

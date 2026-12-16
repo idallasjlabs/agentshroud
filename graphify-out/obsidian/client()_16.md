@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_result_endpoint.py"
+source_file: "chatbot/test_main.py"
 type: "code"
-community: "load_config"
-location: "L51"
+community: "chatbot/main.py"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/chatbot/mainpy
 ---
 
 # client()
 
 ## Connections
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[fixture_134]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
+- [[fixture_116]] - `references` [EXTRACTED]
+- [[test_main.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

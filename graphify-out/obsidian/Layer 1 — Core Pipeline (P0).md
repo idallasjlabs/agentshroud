@@ -1,12 +1,12 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "AgentShroud™ Security Policy"
+community: "Security Architecture"
 location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Policy
+  - community/Security_Architecture
 ---
 
 # Layer 1 — Core Pipeline (P0)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Security Architecture_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Policy
+#graphify/document #graphify/EXTRACTED #community/Security_Architecture

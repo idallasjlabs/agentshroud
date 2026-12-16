@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_memory_lifecycle.py"
+community: "ToolACLEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/ToolACLEnforcer
 ---
 
 # Enum
 
 ## Connections
-- [[ModificationSource]] - `inherits` [EXTRACTED]
-- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
+- [[TrustLevel_1]] - `inherits` [EXTRACTED]
+- [[ViolationType]] - `inherits` [EXTRACTED]
+- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

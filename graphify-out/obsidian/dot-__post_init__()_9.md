@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "test_differential_pii_detector.py"
+community: "DifferentialPIIDetector"
 location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/DifferentialPIIDetector
 ---
 
 # .__post_init__()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DifferentialPIIConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

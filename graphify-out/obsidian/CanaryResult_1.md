@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/security/canary.py"
+source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "lifespan"
-location: "L41"
+community: "CanaryTripwire"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/CanaryTripwire
 ---
 
 # CanaryResult
 
 ## Connections
-- [[dot-to_dict()_6]] - `method` [EXTRACTED]
-- [[Result of running the canary system.]] - `rationale_for` [EXTRACTED]
-- [[canary.py]] - `contains` [EXTRACTED]
-- [[run_canary()]] - `calls` [EXTRACTED]
+- [[dot-_check_encoded()]] - `calls` [EXTRACTED]
+- [[dot-_check_plain()]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[canary_tripwire.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

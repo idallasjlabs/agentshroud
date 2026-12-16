@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/report_store.py"
+source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "ReportStore"
-location: "L66"
+community: "SOCWebSocketHandler"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportStore
+  - community/SOCWebSocketHandler
 ---
 
 # .__init__()
 
 ## Connections
-- [[ReportStore]] - `method` [EXTRACTED]
+- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
+- [[WebSocket_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportStore
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

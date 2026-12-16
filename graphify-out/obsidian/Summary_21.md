@@ -2,7 +2,7 @@
 source_file: "CHANGELOG.md"
 type: "document"
 community: "Added"
-location: "L1096"
+location: "L946"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Summary
 
 ## Connections
-- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

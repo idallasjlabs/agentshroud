@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "TestClassicOverride"
+community: "HeuristicClassifier"
 location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestClassicOverride
+  - community/HeuristicClassifier
 ---
 
 # .test_classifier_flags_payloads()
 
 ## Connections
 - [[TestHeuristicClassifierDirectly]] - `method` [EXTRACTED]
-- [[parametrize_8]] - `references` [EXTRACTED]
+- [[parametrize_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestClassicOverride
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

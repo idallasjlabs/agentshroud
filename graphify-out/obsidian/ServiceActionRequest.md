@@ -12,7 +12,7 @@ tags:
 # ServiceActionRequest
 
 ## Connections
-- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[BaseModel_13]] - `inherits` [EXTRACTED]
 - [[killswitch_freeze()]] - `references` [EXTRACTED]
 - [[killswitch_shutdown()]] - `references` [EXTRACTED]
 - [[rebuild_all_services()]] - `references` [EXTRACTED]

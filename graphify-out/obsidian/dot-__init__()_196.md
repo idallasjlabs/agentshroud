@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/mfa_guard.py"
+source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L116"
+community: "test_ws_e_rt2_inbound_encoding.py"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_decode_secret()]] - `calls` [EXTRACTED]
-- [[MFAGuard]] - `method` [EXTRACTED]
+- [[EncodingConfig]] - `calls` [EXTRACTED]
+- [[EncodingDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

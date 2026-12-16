@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-from_env()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_23]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_15]] - `calls` [EXTRACTED]
 - [[Combined memory security configuration.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestMemoryIntegrityConfig]] - `uses` [INFERRED]

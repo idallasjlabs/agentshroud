@@ -24,7 +24,7 @@ tags:
 - [[Security Guarantees]] - `contains` [EXTRACTED]
 - [[Security Model]] - `contains` [EXTRACTED]
 - [[Support]] - `contains` [EXTRACTED]
-- [[Troubleshooting_5]] - `contains` [EXTRACTED]
+- [[Troubleshooting_6]] - `contains` [EXTRACTED]
 - [[Usage Examples_2]] - `contains` [EXTRACTED]
 - [[securebrowserREADME]] - `contains` [EXTRACTED]
 

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[dot-test_pipeline_not_called_without_text()]] - `contains` [EXTRACTED]
-- [[FakePipelineResult]] - `calls` [EXTRACTED]
+- [[FakePipelineResult_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockingPipeline

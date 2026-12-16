@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "BlockingPipeline"
-location: "L147"
+community: "AgentTarget"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockingPipeline
+  - community/AgentTarget
 ---
 
 # .process_inbound()
 
 ## Connections
-- [[FakePipelineResult]] - `calls` [EXTRACTED]
-- [[PassthroughPipeline]] - `method` [EXTRACTED]
+- [[_PipelineCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockingPipeline
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

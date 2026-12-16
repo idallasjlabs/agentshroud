@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "web_proxy.py"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()]] - `references` [EXTRACTED]
-- [[monitor()]] - `references` [EXTRACTED]
-- [[monitor_config()]] - `references` [EXTRACTED]
+- [[rbac()_2]] - `references` [EXTRACTED]
+- [[session_manager()_3]] - `references` [EXTRACTED]
+- [[shared_memory()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

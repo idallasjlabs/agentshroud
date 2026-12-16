@@ -17,7 +17,7 @@ tags:
 - [[Tests for PII sanitizer]] - `rationale_for` [EXTRACTED]
 - [[_FakeAnalyzer]] - `contains` [EXTRACTED]
 - [[_FakeAnonymizer]] - `contains` [EXTRACTED]
-- [[_FakeRecognizerResult_1]] - `contains` [EXTRACTED]
+- [[_FakeRecognizerResult]] - `contains` [EXTRACTED]
 - [[_presidio_sanitizer()]] - `contains` [EXTRACTED]
 - [[_regex_sanitizer()]] - `contains` [EXTRACTED]
 - [[test_block_action_blocks_and_withholds_pii()]] - `contains` [EXTRACTED]

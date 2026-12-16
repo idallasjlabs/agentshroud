@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_intel_pipeline.py"
+source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "TestIntelReportHashIntegrity"
-location: "L185"
+community: "SecurityPipeline"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestIntelReportHashIntegrity
+  - community/SecurityPipeline
 ---
 
 # .test_different_content_different_hash()
 
 ## Connections
-- [[TestIntelReportHashIntegrity]] - `method` [EXTRACTED]
+- [[AuditChain]] - `calls` [EXTRACTED]
+- [[TestAuditChain]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestIntelReportHashIntegrity
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

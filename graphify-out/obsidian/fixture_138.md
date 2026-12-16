@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "load_config"
+community: "test_security_integration.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/test_security_integrationpy
 ---
 
 # fixture
@@ -16,4 +16,4 @@ tags:
 - [[ssh_config()_2]] - `references` [EXTRACTED]
 - [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/EnvelopeSigner
 ---
 
 # fixture
 
 ## Connections
-- [[mgr()]] - `references` [EXTRACTED]
+- [[signer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "EnvironmentGuard"
+community: "._record_leakage"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvironmentGuard
+  - community/_record_leakage
 ---
 
 # ._looks_like_credential()
@@ -16,4 +16,4 @@ tags:
 - [[Check if a value looks like a credential.]] - `rationale_for` [EXTRACTED]
 - [[EnvironmentGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvironmentGuard
+#graphify/code #graphify/EXTRACTED #community/_record_leakage

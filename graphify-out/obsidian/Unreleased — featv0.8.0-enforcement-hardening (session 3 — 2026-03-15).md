@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[Added_2]] - `contains` [EXTRACTED]
-- [[Changed_2]] - `contains` [EXTRACTED]
+- [[Changed_3]] - `contains` [EXTRACTED]
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
+- [[Fixed_4]] - `contains` [EXTRACTED]
 - [[Fixed_5]] - `contains` [EXTRACTED]
-- [[Fixed_6]] - `contains` [EXTRACTED]
-- [[Summary_42]] - `contains` [EXTRACTED]
-- [[Summary_35]] - `contains` [EXTRACTED]
+- [[Summary_37]] - `contains` [EXTRACTED]
+- [[Summary_30]] - `contains` [EXTRACTED]
 - [[Tests_7]] - `contains` [EXTRACTED]
 - [[Tests_5]] - `contains` [EXTRACTED]
 - [[Tranche Status]] - `contains` [EXTRACTED]

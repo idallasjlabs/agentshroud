@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "_ctx"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/_ctx
 ---
 
 # Exception
 
 ## Connections
-- [[ForwardError]] - `inherits` [EXTRACTED]
-- [[RouterError]] - `inherits` [EXTRACTED]
+- [[ApprovalDenied]] - `inherits` [EXTRACTED]
+- [[ApprovalPending]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/_ctx

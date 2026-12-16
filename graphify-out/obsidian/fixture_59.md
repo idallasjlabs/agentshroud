@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "OutputSchemaEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/OutputSchemaEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[router()]] - `references` [EXTRACTED]
+- [[enforcer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer

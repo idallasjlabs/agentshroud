@@ -15,6 +15,6 @@ tags:
 - [[AuditExportConfig]] - `calls` [EXTRACTED]
 - [[Create test export configuration.]] - `rationale_for` [EXTRACTED]
 - [[TestAuditExporter]] - `method` [EXTRACTED]
-- [[fixture_91]] - `references` [EXTRACTED]
+- [[fixture_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AuditExportConfig

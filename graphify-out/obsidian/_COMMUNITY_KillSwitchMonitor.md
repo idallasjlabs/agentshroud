@@ -32,9 +32,9 @@ members: 28
 - [[TestStatusAndStats]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[TestVerifyKillswitch]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[_fake_stats()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[config()_3]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[config()_2]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 - [[dispatcher()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[fixture_98]] - code
+- [[fixture_89]] - code
 - [[test_killswitch_monitor_behavior.py]] - code - gateway/tests/test_killswitch_monitor_behavior.py
 
 ## Live Query (requires Dataview plugin)
@@ -45,17 +45,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Any_2]]
+- 21 edges to [[_COMMUNITY_Any_1]]
 - 15 edges to [[_COMMUNITY_KillSwitchConfig]]
 - 2 edges to [[_COMMUNITY_TestKillSwitchVerification]]
-- 1 edge to [[_COMMUNITY_dot-__init__]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
 
 ## Top bridge nodes
-- [[KillSwitchMonitor]] - degree 62, connects to 9 communities
+- [[KillSwitchMonitor]] - degree 62, connects to 8 communities
 - [[test_killswitch_monitor_behavior.py]] - degree 12, connects to 1 community
-- [[config()_3]] - degree 3, connects to 1 community
+- [[config()_2]] - degree 3, connects to 1 community

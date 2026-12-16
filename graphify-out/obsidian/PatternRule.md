@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "TestPromptGuard"
+community: "PromptGuard"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/PromptGuard
 ---
 
 # PatternRule
 
 ## Connections
-- [[dot-__init__()_194]] - `references` [EXTRACTED]
+- [[dot-__init__()_165]] - `references` [EXTRACTED]
 - [[dot-test_custom_pattern()]] - `calls` [EXTRACTED]
 - [[TestPromptGuard_1]] - `uses` [INFERRED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

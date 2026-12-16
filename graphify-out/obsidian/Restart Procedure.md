@@ -17,7 +17,7 @@ tags:
 - [[Bot Only Restart]] - `contains` [EXTRACTED]
 - [[Full Stack Restart]] - `contains` [EXTRACTED]
 - [[Gateway Only Restart]] - `contains` [EXTRACTED]
-- [[Related Notes_18]] - `contains` [EXTRACTED]
+- [[Related Notes_17]] - `contains` [EXTRACTED]
 - [[Restart Procedure_2]] - `contains` [EXTRACTED]
 - [[Restart Verification]] - `contains` [EXTRACTED]
 - [[When to Restart]] - `contains` [EXTRACTED]

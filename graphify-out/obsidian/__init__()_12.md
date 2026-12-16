@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_gateway_email_service.py"
+source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "GatewayEmailService"
-location: "L121"
+community: "test_edge_service_routes.py"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/test_edge_service_routespy
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_default_transport_is_smtp_ssl()]] - `contains` [EXTRACTED]
+- [[test_telegram_send_posts_card()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

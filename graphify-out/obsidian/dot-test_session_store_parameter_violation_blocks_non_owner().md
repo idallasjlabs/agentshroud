@@ -15,6 +15,6 @@ tags:
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestPrivacyPolicyEvents]] - `method` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
-- [[emit()_7]] - `contains` [EXTRACTED]
+- [[emit()_6]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

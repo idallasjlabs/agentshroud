@@ -1,22 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "test_image_verifier.py"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_image_verifierpy
+  - community/test_observatory_modepy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_cosign_fails_bad_signature()]] - `references` [EXTRACTED]
-- [[test_cosign_not_found()]] - `references` [EXTRACTED]
-- [[test_cosign_success()]] - `references` [EXTRACTED]
-- [[test_cosign_timeout()]] - `references` [EXTRACTED]
-- [[test_image_verifier.py]] - `imports` [EXTRACTED]
-- [[test_verify_images_exception_handled()]] - `references` [EXTRACTED]
-- [[test_verify_images_mixed()]] - `references` [EXTRACTED]
+- [[dot-test_auto_revert_restores_enforce()]] - `references` [EXTRACTED]
+- [[dot-test_auto_revert_timer_logic()]] - `references` [EXTRACTED]
+- [[dot-test_get_observatory_mode_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_observatory_mode_state_initialization()]] - `references` [EXTRACTED]
+- [[dot-test_revert_task_created_on_put()]] - `references` [EXTRACTED]
+- [[dot-test_second_put_cancels_previous_task()]] - `references` [EXTRACTED]
+- [[dot-test_set_observatory_mode_endpoint()]] - `references` [EXTRACTED]
+- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

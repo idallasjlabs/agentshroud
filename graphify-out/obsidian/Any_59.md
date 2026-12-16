@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "Role"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/Role
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_7]] - `references` [EXTRACTED]
+- [[dot-check_permission()_1]] - `references` [EXTRACTED]
+- [[dot-get_user_permissions_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/Role

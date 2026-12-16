@@ -12,7 +12,7 @@ tags:
 # ForwarderConfig
 
 ## Connections
-- [[dot-__init__()_66]] - `calls` [EXTRACTED]
+- [[dot-__init__()_73]] - `calls` [EXTRACTED]
 - [[Configuration for the HTTP forwarder.]] - `rationale_for` [EXTRACTED]
 - [[forwarder()]] - `uses` [INFERRED]
 - [[forwarder.py_2]] - `contains` [EXTRACTED]

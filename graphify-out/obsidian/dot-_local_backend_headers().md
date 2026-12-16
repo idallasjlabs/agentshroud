@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
 community: "LLMProxy"
-location: "L714"
+location: "L717"
 tags:
   - graphify/code
   - graphify/EXTRACTED

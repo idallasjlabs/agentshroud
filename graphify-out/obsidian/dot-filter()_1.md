@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "LogSanitizer"
-location: "L63"
+community: "test_edge_service_routes.py"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/test_edge_service_routespy
 ---
 
 # .filter()
 
 ## Connections
-- [[dot-_sanitize_text()]] - `calls` [EXTRACTED]
-- [[Filter log record, sanitizing sensitive content.]] - `rationale_for` [EXTRACTED]
+- [[ExpectedDenialFilter]] - `method` [EXTRACTED]
 - [[LogRecord_2]] - `references` [EXTRACTED]
-- [[LogSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

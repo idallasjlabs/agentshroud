@@ -15,6 +15,6 @@ tags:
 - [[Contributing to AgentShroud™]] - `contains` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
 - [[SECURITY]] - `references` [EXTRACTED]
-- [[TRADEMARK]] - `references` [EXTRACTED]
+- [[TRADEMARK_1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/READMEmd

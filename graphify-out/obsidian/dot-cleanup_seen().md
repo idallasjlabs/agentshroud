@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "AlertDispatcher"
+community: "ContainerSnapshot"
 location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/ContainerSnapshot
 ---
 
 # .cleanup_seen()
@@ -15,4 +15,4 @@ tags:
 - [[AlertDispatcher]] - `method` [EXTRACTED]
 - [[Remove expired entries from seen IDs cache. Returns Number of entries removed.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

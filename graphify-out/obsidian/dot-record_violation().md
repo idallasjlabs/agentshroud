@@ -15,7 +15,7 @@ tags:
 - [[dot-_force_demotion()]] - `calls` [EXTRACTED]
 - [[dot-_update_score()]] - `calls` [EXTRACTED]
 - [[Record a security violation, significantly decreasing trust. With a progressive…]] - `rationale_for` [EXTRACTED]
-- [[TrustLevel_1]] - `references` [EXTRACTED]
+- [[TrustLevel]] - `references` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 - [[ViolationType]] - `references` [EXTRACTED]
 

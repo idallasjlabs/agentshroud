@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "test_edge_fuzz.py"
-location: "L51"
+community: "FileSandbox"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_fuzzpy
+  - community/FileSandbox
 ---
 
 # .__init__()
 
 ## Connections
-- [[LabSearch]] - `method` [EXTRACTED]
+- [[FileSandbox]] - `method` [EXTRACTED]
+- [[FileSandboxConfig]] - `references` [EXTRACTED]
+- [[PIIScanner]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

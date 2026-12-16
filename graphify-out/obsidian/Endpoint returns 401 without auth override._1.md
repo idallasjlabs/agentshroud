@@ -12,6 +12,6 @@ tags:
 # Endpoint returns 401 without auth override.
 
 ## Connections
-- [[dot-test_requires_auth()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-test_requires_auth()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/_is_op_reference_allowed

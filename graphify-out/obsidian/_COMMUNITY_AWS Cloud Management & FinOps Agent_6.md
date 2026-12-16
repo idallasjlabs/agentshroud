@@ -39,7 +39,7 @@ members: 32
 - [[Tag Audit Process_6]] - document - .omp/agents/aws.md
 - [[Tagging Standard_6]] - document - .omp/agents/aws.md
 - [[Target 40% Full-Year Reduction on Global Services Resources_6]] - document - .omp/agents/aws.md
-- [[Workflow_8]] - document - .omp/agents/aws.md
+- [[Workflow_10]] - document - .omp/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 

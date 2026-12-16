@@ -1,18 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/test_dashboard_endpointspy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - `references` [EXTRACTED]
-- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `references` [EXTRACTED]
-- [[test_task_ownership_violation_records_a2a_violation_type()]] - `references` [EXTRACTED]
+- [[test_alerts_summary_empty()]] - `references` [EXTRACTED]
+- [[test_alerts_summary_requires_auth()]] - `references` [EXTRACTED]
+- [[test_alerts_summary_with_alerts()]] - `references` [EXTRACTED]
+- [[test_logs_recent_requires_auth()]] - `references` [EXTRACTED]
+- [[test_logs_recent_returns_entries()]] - `references` [EXTRACTED]
+- [[test_logs_recent_tail_clamped()]] - `references` [EXTRACTED]
+- [[test_logs_recent_tail_param()]] - `references` [EXTRACTED]
+- [[test_proxy_status_includes_pipeline_stats()]] - `references` [EXTRACTED]
+- [[test_proxy_status_requires_auth()]] - `references` [EXTRACTED]
+- [[test_proxy_status_returns_stats()]] - `references` [EXTRACTED]
+- [[test_ssh_hosts_online()]] - `references` [EXTRACTED]
+- [[test_ssh_hosts_requires_auth()]] - `references` [EXTRACTED]
+- [[test_ssh_hosts_returns_hosts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

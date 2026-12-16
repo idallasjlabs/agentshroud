@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[popup.js]] - `contains` [EXTRACTED]
-- [[send()_5]] - `calls` [EXTRACTED]
+- [[send()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/backgroundjs

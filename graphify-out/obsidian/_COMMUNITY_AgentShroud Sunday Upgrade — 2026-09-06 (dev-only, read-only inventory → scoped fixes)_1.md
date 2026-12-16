@@ -29,7 +29,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_AgentShroud Weekly Upgrade Report — 2026-08-30]]
-- 2 edges to [[_COMMUNITY_SecurityFinding]]
+- 2 edges to [[_COMMUNITY_SecurityFinding_1]]
 - 1 edge to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)]]
 
 ## Top bridge nodes

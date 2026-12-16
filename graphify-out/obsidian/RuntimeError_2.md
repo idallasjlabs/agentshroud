@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "sync-cve-registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/sync-cve-registrypy
 ---
 
 # RuntimeError
 
 ## Connections
-- [[KillSwitchError]] - `inherits` [EXTRACTED]
+- [[SyncError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

@@ -19,7 +19,7 @@ members: 16
 - [[Resource Limits_2]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
 - [[Secrets_3]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
 - [[Security Hardening_3]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Summary_39]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Summary_34]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
 - [[Volumes_3]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
 - [[agentshroud-gateway_2]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
 - [[agentshroud-gateway_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md

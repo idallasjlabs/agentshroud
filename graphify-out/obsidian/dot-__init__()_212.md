@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/subagent_monitor.py"
+source_file: "gateway/security/log_sanitizer.py"
 type: "code"
-community: "SubagentMonitor"
-location: "L67"
+community: "LogSanitizer"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/LogSanitizer
 ---
 
 # .__init__()
 
 ## Connections
-- [[SubagentMonitor]] - `method` [EXTRACTED]
-- [[SubagentMonitorConfig]] - `references` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-_compile_patterns()]] - `calls` [EXTRACTED]
+- [[LogSanitizer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/LogSanitizer

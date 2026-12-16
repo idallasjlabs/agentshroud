@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "TestOutputCanary"
+community: "OutputCanary"
 location: "L141"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutputCanary
+  - community/OutputCanary
 ---
 
 # Test canary status reporting for dashboard.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_status_reporting()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/OutputCanary

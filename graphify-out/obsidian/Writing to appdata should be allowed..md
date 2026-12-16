@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestFileSandbox"
+community: "FileSandbox"
 location: "L558"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/FileSandbox
 ---
 
 # Writing to /app/data should be allowed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_write_to_app_data_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

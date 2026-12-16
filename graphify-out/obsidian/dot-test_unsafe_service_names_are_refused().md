@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
 community: "FakeKeychain"
-location: "L299"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,6 +15,6 @@ tags:
 - [[dot-_paths()]] - `calls` [EXTRACTED]
 - [[FakeKeychain]] - `calls` [EXTRACTED]
 - [[TestKeychainSigning]] - `method` [EXTRACTED]
-- [[parametrize_7]] - `references` [EXTRACTED]
+- [[parametrize_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FakeKeychain

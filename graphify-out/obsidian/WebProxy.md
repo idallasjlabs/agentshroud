@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-__init__()_230]] - `references` [EXTRACTED]
-- [[dot-__init__()_119]] - `method` [EXTRACTED]
-- [[dot-_audit()]] - `method` [EXTRACTED]
+- [[dot-__init__()_232]] - `method` [EXTRACTED]
+- [[dot-_audit()_1]] - `method` [EXTRACTED]
 - [[dot-allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[dot-check_request()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_4]] - `method` [EXTRACTED]
+- [[dot-get_stats()_15]] - `method` [EXTRACTED]
 - [[dot-scan_response()_1]] - `method` [EXTRACTED]
 - [[dot-setUp()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_denylist()_1]] - `calls` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[_allowlist_proxy()]] - `calls` [EXTRACTED]
-- [[http_proxy.py]] - `imports` [EXTRACTED]
+- [[http_proxy.py_2]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `uses` [INFERRED]

@@ -16,6 +16,6 @@ tags:
 - [[AlertDispatcher.cleanup_seen()]] - `contains` [EXTRACTED]
 - [[AlertDispatcher.dispatch(alert)]] - `contains` [EXTRACTED]
 - [[AlertDispatcher.get_digest(clear)]] - `contains` [EXTRACTED]
-- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
+- [[alert_dispatcher.py_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/alert_dispatcherpy

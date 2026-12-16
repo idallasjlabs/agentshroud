@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Connection_1]] - `references` [EXTRACTED]
 - [[Initialize the SQLite database for history tracking. Args db_path Path to…]] - `rationale_for` [EXTRACTED]
-- [[Path_27]] - `references` [EXTRACTED]
+- [[Path_29]] - `references` [EXTRACTED]
 - [[get_trend()]] - `calls` [EXTRACTED]
 - [[health_report.py]] - `contains` [EXTRACTED]
 - [[save_to_history()]] - `calls` [EXTRACTED]

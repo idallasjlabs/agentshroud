@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "._make_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/_make_proxy
 ---
 
 # fixture
 
 ## Connections
-- [[session_manager()_1]] - `references` [EXTRACTED]
-- [[smm()]] - `references` [EXTRACTED]
-- [[tmp_workspace()_1]] - `references` [EXTRACTED]
-- [[trust_manager()_1]] - `references` [EXTRACTED]
+- [[_no_owner_mirror()]] - `references` [EXTRACTED]
+- [[_no_real_telegram_network()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

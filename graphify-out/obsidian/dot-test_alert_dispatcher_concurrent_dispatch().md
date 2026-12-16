@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "AlertDispatcher"
+community: "ContainerSnapshot"
 location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/ContainerSnapshot
 ---
 
 # .test_alert_dispatcher_concurrent_dispatch()
@@ -17,4 +17,4 @@ tags:
 - [[TestConcurrency]] - `method` [EXTRACTED]
 - [[dispatch()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

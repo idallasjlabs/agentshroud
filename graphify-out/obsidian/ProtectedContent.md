@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "prompt_protection.py"
+community: "run"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/prompt_protectionpy
+  - community/run
 ---
 
 # ProtectedContent
@@ -18,4 +18,4 @@ tags:
 - [[A piece of content that should be protected from disclosure.]] - `rationale_for` [EXTRACTED]
 - [[prompt_protection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/prompt_protectionpy
+#graphify/code #graphify/EXTRACTED #community/run

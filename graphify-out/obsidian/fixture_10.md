@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_audit.py"
+community: "URLAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/URLAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[validator()]] - `references` [EXTRACTED]
+- [[analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

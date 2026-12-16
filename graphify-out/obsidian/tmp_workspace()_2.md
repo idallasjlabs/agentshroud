@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "RBACConfig"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/RBACConfig
 ---
 
 # tmp_workspace()
 
 ## Connections
-- [[fixture_86]] - `references` [EXTRACTED]
+- [[fixture_74]] - `references` [EXTRACTED]
 - [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

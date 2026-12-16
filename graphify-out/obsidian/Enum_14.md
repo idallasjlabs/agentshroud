@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressAction"
+community: "EgressFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/EgressFilter
 ---
 
 # Enum
@@ -14,4 +14,4 @@ tags:
 - [[EgressAction]] - `inherits` [EXTRACTED]
 - [[egress_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

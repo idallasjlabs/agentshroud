@@ -14,7 +14,7 @@ members: 7
 - [[Test cleanup of old denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
 - [[Test cooldown period enforcement for denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
 - [[Test that different requests are not affected by cooldown.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[patch_2]] - code
+- [[patch_1]] - code
 
 ## Live Query (requires Dataview plugin)
 

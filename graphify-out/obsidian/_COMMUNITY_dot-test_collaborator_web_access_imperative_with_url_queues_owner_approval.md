@@ -45,11 +45,11 @@ members: 42
 - [[_fake_send()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[_fake_send()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[_fake_send()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_68]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_69]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_70]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_71]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_72]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_40]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_41]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_42]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_43]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_44]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,13 +59,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY__wrap_response]]
-- 25 edges to [[_COMMUNITY__make_update]]
-- 10 edges to [[_COMMUNITY_asyncio_3]]
+- 40 edges to [[_COMMUNITY_FakeRBAC]]
+- 10 edges to [[_COMMUNITY__wrap_response]]
+- 10 edges to [[_COMMUNITY_asyncio_4]]
+- 5 edges to [[_COMMUNITY_fake_urlopen]]
 
 ## Top bridge nodes
-- [[dot-test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - degree 13, connects to 3 communities
-- [[dot-test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - degree 13, connects to 3 communities
-- [[dot-test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - degree 11, connects to 3 communities
-- [[dot-test_collaborator_web_access_policy_question_with_bare_domain_is_safe()]] - degree 11, connects to 3 communities
-- [[dot-test_collaborator_web_access_policy_question_with_url_does_not_queue_preflight()]] - degree 11, connects to 3 communities
+- [[dot-test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - degree 11, connects to 4 communities
+- [[dot-test_collaborator_web_access_policy_question_with_bare_domain_is_safe()]] - degree 11, connects to 4 communities
+- [[dot-test_collaborator_web_access_policy_question_with_url_does_not_queue_preflight()]] - degree 11, connects to 4 communities
+- [[dot-test_collaborator_web_access_policy_question_with_url_no_collaborator_keyword_is_safe()]] - degree 11, connects to 4 communities
+- [[dot-test_collaborator_web_access_request_returns_pending_egress_notice()]] - degree 11, connects to 4 communities

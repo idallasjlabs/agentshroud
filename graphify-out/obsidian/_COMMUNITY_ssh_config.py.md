@@ -13,7 +13,7 @@ members: 12
 - [[Imports From  Exports To_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[Key Classes  Functions_5]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[Known Issues  Notes_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Purpose_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Purpose_6]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[Related_6]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[Responsibilities_5]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 - [[SSHConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md

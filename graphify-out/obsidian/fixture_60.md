@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "TrustLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/TrustLevel
 ---
 
 # fixture
 
 ## Connections
-- [[router()_1]] - `references` [EXTRACTED]
+- [[manager()_1]] - `references` [EXTRACTED]
+- [[strict_config()]] - `references` [EXTRACTED]
+- [[strict_manager()]] - `references` [EXTRACTED]
+- [[trust_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "rationale"
 community: "_write"
-location: "L187"
+location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

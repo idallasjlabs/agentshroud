@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Security Pipeline Flow.md"
+source_file: "docs/vault/03 - Configuration/ci-workflows.md"
 type: "document"
-community: "Security Pipeline Flow"
-location: "L117"
+community: "CI Workflows"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Pipeline_Flow
+  - community/CI_Workflows
 ---
 
 # Related Notes
 
 ## Connections
-- [[Security Pipeline Flow_1]] - `contains` [EXTRACTED]
+- [[CI Workflows]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Pipeline_Flow
+#graphify/document #graphify/EXTRACTED #community/CI_Workflows

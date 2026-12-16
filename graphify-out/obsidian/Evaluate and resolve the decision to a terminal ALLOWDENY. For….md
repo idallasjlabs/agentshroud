@@ -12,6 +12,6 @@ tags:
 # Evaluate and resolve the decision to a terminal ALLOW/DENY. For…
 
 ## Connections
-- [[dot-enforce()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-enforce()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/MCPPolicyEngine

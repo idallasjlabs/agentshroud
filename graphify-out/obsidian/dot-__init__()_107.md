@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "EdgeStore"
-location: "L54"
+community: "make_httpx_fetcher"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/make_httpx_fetcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[Clock_1]] - `method` [EXTRACTED]
+- [[CitationVerifier]] - `method` [EXTRACTED]
+- [[Fetcher]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

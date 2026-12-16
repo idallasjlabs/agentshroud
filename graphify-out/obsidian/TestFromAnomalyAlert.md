@@ -12,7 +12,7 @@ tags:
 # TestFromAnomalyAlert
 
 ## Connections
-- [[dot-test_conversion_error_path()_1]] - `method` [EXTRACTED]
+- [[dot-test_conversion_error_path()_3]] - `method` [EXTRACTED]
 - [[dot-test_dict_form()]] - `method` [EXTRACTED]
 - [[dot-test_object_form_with_defaults()]] - `method` [EXTRACTED]
 - [[Severity_1]] - `uses` [INFERRED]

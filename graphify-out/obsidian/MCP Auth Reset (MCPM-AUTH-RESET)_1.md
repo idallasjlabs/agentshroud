@@ -12,7 +12,7 @@ tags:
 # MCP Auth Reset (MCPM-AUTH-RESET)
 
 ## Connections
-- [[Purpose_104]] - `contains` [EXTRACTED]
+- [[Purpose_102]] - `contains` [EXTRACTED]
 - [[Related Skills_66]] - `contains` [EXTRACTED]
 - [[Usage_72]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcpm-auth-resetREADME]] - `contains` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # _lock_script()
 
 ## Connections
-- [[Path_35]] - `references` [EXTRACTED]
+- [[Path_33]] - `references` [EXTRACTED]
 - [[_block()]] - `calls` [EXTRACTED]
 - [[_run_lock()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]

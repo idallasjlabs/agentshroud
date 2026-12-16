@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "EdgeStore"
-location: "L164"
+community: "test_mcp_proxy.py"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_mcp_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_94]] - `calls` [EXTRACTED]
-- [[EdgeCallPipeline]] - `method` [EXTRACTED]
-- [[EdgeDeps]] - `references` [EXTRACTED]
-- [[_Window]] - `calls` [EXTRACTED]
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[FakeProcess]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

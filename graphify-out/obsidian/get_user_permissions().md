@@ -15,7 +15,7 @@ tags:
 - [[Action]] - `uses` [INFERRED]
 - [[AuthRequired]] - `references` [EXTRACTED]
 - [[Get permissions summary for a user (admin+ only).]] - `rationale_for` [EXTRACTED]
-- [[Request]] - `references` [EXTRACTED]
+- [[Request_9]] - `references` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
 - [[get]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]

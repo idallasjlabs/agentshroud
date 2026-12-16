@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "rationale"
-community: "test_context_integrity.py"
+community: "ContextGuard"
 location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/ContextGuard
 ---
 
 # Compute a 0.0–1.0 integrity score for the given context segments. Args:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-score_context()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

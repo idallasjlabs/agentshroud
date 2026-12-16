@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "TestActionGating"
+community: "TrustLevel"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestActionGating
+  - community/TrustLevel
 ---
 
 # Test that actions are gated by trust level.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestActionGating]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestActionGating
+#graphify/rationale #graphify/EXTRACTED #community/TrustLevel

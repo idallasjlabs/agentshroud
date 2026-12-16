@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "test_benchmark_regression.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/test_benchmark_regressionpy
 ---
 
 # fixture
 
 ## Connections
-- [[teams()_2]] - `references` [EXTRACTED]
+- [[_write_results()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy

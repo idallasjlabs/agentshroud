@@ -18,7 +18,7 @@ tags:
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[TestProxyInterception]] - `method` [EXTRACTED]
-- [[__init__()_18]] - `contains` [EXTRACTED]
+- [[__init__()_13]] - `contains` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 - [[check_async()_61]] - `contains` [EXTRACTED]
 

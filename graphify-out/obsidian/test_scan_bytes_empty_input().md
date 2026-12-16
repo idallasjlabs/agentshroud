@@ -12,7 +12,7 @@ tags:
 # test_scan_bytes_empty_input()
 
 ## Connections
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_6]] - `references` [EXTRACTED]
 - [[scan_bytes()]] - `calls` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 

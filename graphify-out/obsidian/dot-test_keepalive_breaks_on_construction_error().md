@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "AsyncMock"
+community: "soc/models.py"
 location: "L652"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AsyncMock
+  - community/soc/modelspy
 ---
 
 # .test_keepalive_breaks_on_construction_error()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[TestSendEventAndKeepalive]] - `method` [EXTRACTED]
-- [[boom()_14]] - `indirect_call` [INFERRED]
+- [[boom()_15]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/AsyncMock
+#graphify/code #graphify/INFERRED #community/soc/modelspy

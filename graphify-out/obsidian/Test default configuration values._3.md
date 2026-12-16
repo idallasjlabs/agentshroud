@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
 type: "rationale"
-community: "test_memory_lifecycle.py"
-location: "L36"
+community: "ToolResultSanitizerConfig"
+location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_memory_lifecyclepy
+  - community/ToolResultSanitizerConfig
 ---
 
 # Test default configuration values.
 
 ## Connections
-- [[dot-test_default_config()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-test_default_config()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_memory_lifecyclepy
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizerConfig

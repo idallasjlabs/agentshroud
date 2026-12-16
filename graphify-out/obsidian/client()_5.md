@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_channel_ownership.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
 community: "app"
-location: "L37"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # client()
 
 ## Connections
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[fixture_47]] - `references` [EXTRACTED]
-- [[test_channel_ownership.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_41]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

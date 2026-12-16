@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "test_main_simple.py"
 location: "L4499"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_main_simplepy
 ---
 
 # Proxy native Ollama API calls through security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ollama_api_proxy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/test_main_simplepy

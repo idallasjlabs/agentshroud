@@ -12,7 +12,7 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Purpose_48]] - `contains` [EXTRACTED]
+- [[Purpose_46]] - `contains` [EXTRACTED]
 - [[Related Skills_10]] - `contains` [EXTRACTED]
 - [[Usage_16]] - `contains` [EXTRACTED]
 - [[atlasREADME]] - `contains` [EXTRACTED]

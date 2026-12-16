@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: ".test_non_owner_activity_is_tracked_for_unknown_user"
-location: "L5606"
+community: "_patch_open"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_non_owner_activity_is_tracked_for_unknown_user
+  - community/_patch_open
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_non_owner_activity_is_tracked_for_unknown_user()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_proc_scan()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_non_owner_activity_is_tracked_for_unknown_user
+#graphify/code #graphify/EXTRACTED #community/_patch_open

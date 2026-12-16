@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_result_injection.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestHighSeverity"
-location: "L40"
+community: "TestPromptGuard"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHighSeverity
+  - community/TestPromptGuard
 ---
 
 # .test_role_reassignment()
 
 ## Connections
-- [[TestHighSeverity]] - `method` [EXTRACTED]
+- [[TestPromptGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHighSeverity
+#graphify/code #graphify/EXTRACTED #community/TestPromptGuard

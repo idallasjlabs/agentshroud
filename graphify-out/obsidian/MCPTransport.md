@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "MCPPermissionManager"
+community: "test_mcp_proxy.py"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/test_mcp_proxypy
 ---
 
 # MCPTransport
 
 ## Connections
-- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_5]] - `calls` [EXTRACTED]
 - [[ConnectionPool]] - `uses` [INFERRED]
-- [[Enum_19]] - `inherits` [EXTRACTED]
+- [[Enum_16]] - `inherits` [EXTRACTED]
 - [[TestConfigParsing]] - `uses` [INFERRED]
 - [[TestConnectionPool]] - `uses` [INFERRED]
 - [[TestHttpSseConnection]] - `uses` [INFERRED]
@@ -24,8 +24,8 @@ tags:
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
-- [[str_8]] - `inherits` [EXTRACTED]
+- [[str_17]] - `inherits` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

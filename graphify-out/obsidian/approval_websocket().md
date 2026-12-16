@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "test_dashboard.py"
+community: "ingest_api/main.py"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/ingest_api/mainpy
 ---
 
 # approval_websocket()
@@ -16,6 +16,6 @@ tags:
 - [[_validate_ws_token()]] - `calls` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
-- [[websocket_1]] - `references` [EXTRACTED]
+- [[websocket]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

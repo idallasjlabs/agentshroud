@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ScanResult_1]] - `uses` [INFERRED]
-- [[main()_30]] - `calls` [EXTRACTED]
+- [[main()_21]] - `calls` [EXTRACTED]
 - [[scan.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

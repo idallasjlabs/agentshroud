@@ -12,6 +12,6 @@ tags:
 # Return canary status for dashboard. Args: session_id: Session identifier…
 
 ## Connections
-- [[dot-get_status()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-get_status()_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/OutputCanary

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/EdgeStore
 ---
 
 # Path
 
 ## Connections
-- [[_write()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_118]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

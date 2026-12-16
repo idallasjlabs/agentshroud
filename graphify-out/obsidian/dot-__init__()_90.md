@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/ssh_proxy/proxy.py"
+source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "SSHProxy"
-location: "L138"
+community: "test_mcp_proxy.py"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/test_mcp_proxypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[SSHConfig]] - `references` [EXTRACTED]
-- [[SSHProxy]] - `method` [EXTRACTED]
+- [[dot-_load_privacy_policy()]] - `calls` [EXTRACTED]
+- [[dot-_recompile_private_data_patterns()]] - `calls` [EXTRACTED]
+- [[MCPPermissionManager]] - `method` [EXTRACTED]
+- [[MCPProxyConfig]] - `references` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

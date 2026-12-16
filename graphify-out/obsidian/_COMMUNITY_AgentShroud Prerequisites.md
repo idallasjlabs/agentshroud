@@ -21,7 +21,7 @@ members: 26
 - [[Quarterly]] - document - docs/reference/PREREQUISITES.md
 - [[Secrets Management_1]] - document - docs/reference/PREREQUISITES.md
 - [[Software]] - document - docs/reference/PREREQUISITES.md
-- [[Verification_11]] - document - docs/reference/PREREQUISITES.md
+- [[Verification_12]] - document - docs/reference/PREREQUISITES.md
 - [[✅ Setup Checklist_1]] - document - docs/reference/PREREQUISITES.md
 - [[✅ Your Current Setup Status]] - document - docs/reference/PREREQUISITES.md
 - [[🆘 Troubleshooting_1]] - document - docs/reference/PREREQUISITES.md

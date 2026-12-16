@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "url_analyzer.py"
+community: "tool_chain_analyzer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/url_analyzerpy
+  - community/tool_chain_analyzerpy
 ---
 
 # Enum
 
 ## Connections
-- [[URLVerdict]] - `inherits` [EXTRACTED]
-- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
+- [[ChainAction]] - `inherits` [EXTRACTED]
+- [[RiskLevel]] - `inherits` [EXTRACTED]
+- [[tool_chain_analyzer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

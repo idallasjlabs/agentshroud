@@ -1,17 +1,23 @@
 ---
-source_file: "gateway/tests/test_slack_proxy_coverage.py"
+source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "_make_proxy"
-location: "L78"
+community: "EdgeOAuthService"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/EdgeOAuthService
 ---
 
 # .__init__()
 
 ## Connections
-- [[_RaisingRedactionResult]] - `method` [EXTRACTED]
+- [[dot-__init__()_126]] - `calls` [EXTRACTED]
+- [[Any_43]] - `references` [EXTRACTED]
+- [[EdgeOAuthService]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[Notify]] - `references` [EXTRACTED]
+- [[TokenService]] - `references` [EXTRACTED]
+- [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan"
+community: "EgressEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/EgressEvent
 ---
 
 # fixture
 
 ## Connections
-- [[client()_8]] - `references` [EXTRACTED]
+- [[default_config()]] - `references` [EXTRACTED]
+- [[monitor()]] - `references` [EXTRACTED]
+- [[monitor_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/EgressEvent

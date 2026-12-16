@@ -12,7 +12,7 @@ tags:
 # parse_date()
 
 ## Connections
-- [[date]] - `references` [EXTRACTED]
+- [[date_1]] - `references` [EXTRACTED]
 - [[filter_by_days()]] - `calls` [EXTRACTED]
 - [[model_usage.py]] - `contains` [EXTRACTED]
 

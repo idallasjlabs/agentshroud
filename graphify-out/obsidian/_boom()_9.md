@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_daily_cve_report.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "_sleep"
-location: "L1598"
+community: "MCPPolicyEngine"
+location: "L376"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_sleep
+  - community/MCPPolicyEngine
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_per_agent_check_error_is_isolated_not_fatal()]] - `indirect_call` [INFERRED]
+- [[_run()_4]] - `indirect_call` [INFERRED]
+- [[test_mcp_proxy_blocks_policy_denied_call()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/_sleep
+#graphify/code #graphify/INFERRED #community/MCPPolicyEngine

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "PIIHit"
+community: "DifferentialPIIDetector"
 location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIHit
+  - community/DifferentialPIIDetector
 ---
 
 # ._detect_regex()
@@ -20,4 +20,4 @@ tags:
 - [[PIIHit]] - `calls` [EXTRACTED]
 - [[Regex-based PII detection (Presidio fallback).]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIHit
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_runtime_engines.py"
+source_file: "gateway/tests/test_api_contract.py"
 type: "code"
-community: "test_runtime_engines.py"
-location: "L664"
+community: "TestOpenAPIContract"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_runtime_enginespy
+  - community/TestOpenAPIContract
 ---
 
 # .client()
 
 ## Connections
-- [[TestWebAPI]] - `method` [EXTRACTED]
-- [[fixture_131]] - `references` [EXTRACTED]
+- [[Create a FastAPI test client.]] - `rationale_for` [EXTRACTED]
+- [[TestOpenAPIContract]] - `method` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_119]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_runtime_enginespy
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

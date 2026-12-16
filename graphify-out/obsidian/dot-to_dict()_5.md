@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/delegation.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "Delegation"
-location: "L73"
+community: "SecurityPipeline"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Delegation
+  - community/SecurityPipeline
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Delegation]] - `method` [EXTRACTED]
+- [[Any_16]] - `references` [EXTRACTED]
+- [[PipelineResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Delegation
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

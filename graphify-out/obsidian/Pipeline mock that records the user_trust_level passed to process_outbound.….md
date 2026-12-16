@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "rationale"
-community: "test_forward_routing.py"
+community: "_TrustCaptor"
 location: "L395"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_forward_routingpy
+  - community/_TrustCaptor
 ---
 
 # Pipeline mock that records the user_trust_level passed to process_outbound.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_TrustCaptor]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_forward_routingpy
+#graphify/rationale #graphify/EXTRACTED #community/_TrustCaptor

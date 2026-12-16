@@ -1,20 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolChainAnalyzer"
+community: "_build_image_targets"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolChainAnalyzer
+  - community/_build_image_targets
 ---
 
 # fixture
 
 ## Connections
-- [[dot-analyzer()]] - `references` [EXTRACTED]
-- [[dot-analyzer()_1]] - `references` [EXTRACTED]
-- [[dot-analyzer()_2]] - `references` [EXTRACTED]
-- [[mock_alert_callback()_1]] - `references` [EXTRACTED]
-- [[tool_chain_analyzer()]] - `references` [EXTRACTED]
+- [[dot-_no_docker()_1]] - `references` [EXTRACTED]
+- [[dot-_no_docker()]] - `references` [EXTRACTED]
+- [[_isolated_alert_state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer
+#graphify/code #graphify/EXTRACTED #community/_build_image_targets

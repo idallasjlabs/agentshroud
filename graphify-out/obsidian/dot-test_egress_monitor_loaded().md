@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_security_audit_advanced.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "FileSandbox"
-location: "L597"
+community: "deep_security_test"
+location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/deep_security_test
 ---
 
 # .test_egress_monitor_loaded()
 
 ## Connections
-- [[Egress monitoring should be available.]] - `rationale_for` [EXTRACTED]
-- [[TestExfiltrationDetection]] - `method` [EXTRACTED]
+- [[TestNetworkSecurity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

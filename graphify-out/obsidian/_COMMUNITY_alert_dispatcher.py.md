@@ -24,8 +24,8 @@ members: 18
 - [[Related_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Responsibilities_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py_2]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[alert_dispatcher.py_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[alert_dispatcher.py]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,4 +38,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[alert_dispatcher.py_1]] - degree 2, connects to 1 community
+- [[alert_dispatcher.py]] - degree 2, connects to 1 community

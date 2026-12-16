@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "load_config"
+community: "test_security_integration.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/test_security_integrationpy
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()_2]] - `references` [EXTRACTED]
-- [[client()_16]] - `references` [EXTRACTED]
-- [[test_config()_1]] - `references` [EXTRACTED]
+- [[router()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

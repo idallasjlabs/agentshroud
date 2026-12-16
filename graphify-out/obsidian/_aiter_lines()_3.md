@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_router_streaming.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "AgentTarget"
-location: "L41"
+community: "mock_stream"
+location: "L1125"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/AgentTarget
+  - graphify/EXTRACTED
+  - community/mock_stream
 ---
 
 # _aiter_lines()
 
 ## Connections
-- [[_mock_stream_response()]] - `indirect_call` [INFERRED]
+- [[_mock_stream_resp()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/mock_stream

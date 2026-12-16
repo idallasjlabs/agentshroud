@@ -12,7 +12,7 @@ tags:
 # Technical Illustrator (TI)
 
 ## Connections
-- [[Purpose_120]] - `contains` [EXTRACTED]
+- [[Purpose_118]] - `contains` [EXTRACTED]
 - [[Related Skills_82]] - `contains` [EXTRACTED]
 - [[Usage_88]] - `contains` [EXTRACTED]
 - [[openclawskillsi-tiREADME]] - `contains` [EXTRACTED]

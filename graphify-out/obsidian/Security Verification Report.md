@@ -17,7 +17,7 @@ tags:
 - [[Gitignore Protection (Multi-Layer)]] - `contains` [EXTRACTED]
 - [[SECURITY_VERIFICATION]] - `contains` [EXTRACTED]
 - [[Security Guarantees_10]] - `contains` [EXTRACTED]
-- [[Summary_41]] - `contains` [EXTRACTED]
+- [[Summary_36]] - `contains` [EXTRACTED]
 - [[Verification Tests]] - `contains` [EXTRACTED]
 - [[What Is Protected (Never Committed)]] - `contains` [EXTRACTED]
 - [[What Users Need to Do]] - `contains` [EXTRACTED]

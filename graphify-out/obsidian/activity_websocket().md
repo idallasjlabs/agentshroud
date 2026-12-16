@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "test_dashboard.py"
+community: "ingest_api/main.py"
 location: "L561"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboardpy
+  - community/ingest_api/mainpy
 ---
 
 # activity_websocket()
@@ -18,6 +18,6 @@ tags:
 - [[dashboard.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[on_event()]] - `indirect_call` [INFERRED]
-- [[websocket_2]] - `references` [EXTRACTED]
+- [[websocket_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboardpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

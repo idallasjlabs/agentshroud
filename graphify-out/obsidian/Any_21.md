@@ -11,6 +11,6 @@ tags:
 # Any
 
 ## Connections
-- [[dot-get_stats()_8]] - `references` [EXTRACTED]
+- [[dot-get_stats()_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

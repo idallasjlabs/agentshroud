@@ -15,8 +15,8 @@ members: 9
 - [[Gateway Container (`agentshroud-gateway`)]] - document - docs/vault/01 - Architecture/Architecture Overview.md
 - [[Gateway Internal Layer Order]] - document - docs/vault/01 - Architecture/Architecture Overview.md
 - [[Network Topology]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Related Notes_19]] - document - docs/vault/01 - Architecture/Architecture Overview.md
-- [[Summary_6]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Related Notes_18]] - document - docs/vault/01 - Architecture/Architecture Overview.md
+- [[Summary_5]] - document - docs/vault/01 - Architecture/Architecture Overview.md
 
 ## Live Query (requires Dataview plugin)
 

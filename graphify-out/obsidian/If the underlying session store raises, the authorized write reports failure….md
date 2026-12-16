@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "middleware.py"
+community: "TestWriteFailurePath"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TestWriteFailurePath
 ---
 
 # If the underlying session store raises, the authorized write reports failure…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_group_write_io_failure_returns_false()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/TestWriteFailurePath

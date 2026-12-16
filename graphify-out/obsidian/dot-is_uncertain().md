@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "code"
-community: "ClassificationResult"
+community: "HeuristicClassifier"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ClassificationResult
+  - community/HeuristicClassifier
 ---
 
 # .is_uncertain()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ClassificationResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ClassificationResult
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

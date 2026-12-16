@@ -18,7 +18,7 @@ members: 33
 - [[_is_anthropic_quota()]] - code - gateway/proxy/llm_quota_detector.py
 - [[_is_google_quota()]] - code - gateway/proxy/llm_quota_detector.py
 - [[_is_openai_quota()]] - code - gateway/proxy/llm_quota_detector.py
-- [[asyncio_50]] - code
+- [[asyncio_69]] - code
 - [[is_quota_exhausted()]] - code - gateway/proxy/llm_quota_detector.py
 - [[is_rate_limited_post_retry()]] - code - gateway/proxy/llm_quota_detector.py
 - [[llm_quota_detector.py]] - code - gateway/proxy/llm_quota_detector.py

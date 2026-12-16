@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "TestContributingMdAccuracy"
+community: "MiddlewareManager"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestContributingMdAccuracy
+  - community/MiddlewareManager
 ---
 
 # TestReadmeAccuracy
@@ -22,4 +22,4 @@ tags:
 - [[Verify README.md claims match actual implementation.]] - `rationale_for` [EXTRACTED]
 - [[test_docs_accuracy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestContributingMdAccuracy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

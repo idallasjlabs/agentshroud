@@ -1,23 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "KeyRotationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/KeyRotationManager
 ---
 
 # asyncio
 
 ## Connections
-- [[test_stream_ignores_lines_without_data_prefix()]] - `references` [EXTRACTED]
-- [[test_stream_payload_sets_stream_true()]] - `references` [EXTRACTED]
-- [[test_stream_raises_forward_error_on_connect_failure()]] - `references` [EXTRACTED]
-- [[test_stream_raises_forward_error_on_http_status_error()]] - `references` [EXTRACTED]
-- [[test_stream_raises_forward_error_on_malformed_json()]] - `references` [EXTRACTED]
-- [[test_stream_rejects_non_openai_compat_target()]] - `references` [EXTRACTED]
-- [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `references` [EXTRACTED]
-- [[test_stream_yields_content_deltas_in_order()]] - `references` [EXTRACTED]
+- [[dot-test_check_and_rotate_due_credentials()]] - `references` [EXTRACTED]
+- [[dot-test_emergency_rotation()]] - `references` [EXTRACTED]
+- [[dot-test_grace_period_cleanup()]] - `references` [EXTRACTED]
+- [[dot-test_rotation_with_validation_failure()]] - `references` [EXTRACTED]
+- [[dot-test_successful_rotation_workflow()]] - `references` [EXTRACTED]
+- [[test_credentials_health_endpoint()]] - `references` [EXTRACTED]
+- [[test_credentials_status_endpoint()]] - `references` [EXTRACTED]
+- [[test_key_rotation.py]] - `imports` [EXTRACTED]
+- [[test_rotate_credential_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

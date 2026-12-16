@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "get_trivy_image_summaries"
+community: "ingest_api/config.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_trivy_image_summaries
+  - community/ingest_api/configpy
 ---
 
 # Path
 
 ## Connections
-- [[_write_image_report()]] - `references` [EXTRACTED]
+- [[_load()]] - `references` [EXTRACTED]
+- [[_write()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_trivy_image_summaries
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

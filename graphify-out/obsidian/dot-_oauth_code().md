@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "GatewayBackedProvider"
-location: "L146"
+community: "test_edge_service_routes.py"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/test_edge_service_routespy
 ---
 
 # ._oauth_code()
@@ -18,4 +18,4 @@ tags:
 - [[GatewayBackedProvider]] - `method` [EXTRACTED]
 - [[GatewayError]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

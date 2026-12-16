@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_approval_store.py"
+source_file: "gateway/tests/test_report_store.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L38"
+community: "TestReportAPI"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/TestReportAPI
 ---
 
 # store()
 
 ## Connections
-- [[ApprovalStore]] - `uses` [INFERRED]
-- [[Path_65]] - `references` [EXTRACTED]
-- [[fixture_123]] - `references` [EXTRACTED]
-- [[test_approval_store.py]] - `contains` [EXTRACTED]
+- [[ReportStore]] - `uses` [INFERRED]
+- [[fixture_19]] - `references` [EXTRACTED]
+- [[test_report_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/TestReportAPI

@@ -12,7 +12,7 @@ tags:
 # PrerequisiteCheck
 
 ## Connections
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[BaseModel_7]] - `inherits` [EXTRACTED]
 - [[check_prerequisites()]] - `calls` [EXTRACTED]
 - [[installer.py_2]] - `contains` [EXTRACTED]
 

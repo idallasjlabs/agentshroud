@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "parse_trivy_output"
+community: "run_trivy_scan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/run_trivy_scan
 ---
 
 # patch
@@ -22,4 +22,4 @@ tags:
 - [[dot-test_run_whitespace_only_stdout_is_error()]] - `references` [EXTRACTED]
 - [[dot-test_update_db_not_found()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/EXTRACTED #community/run_trivy_scan

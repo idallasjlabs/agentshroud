@@ -33,7 +33,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Common Workflows]]
 - 1 edge to [[_COMMUNITY_Authentication]]
 - 1 edge to [[_COMMUNITY_Context Management]]
-- 1 edge to [[_COMMUNITY_Troubleshooting_2]]
+- 1 edge to [[_COMMUNITY_Troubleshooting_1]]
 - 1 edge to [[_COMMUNITY_Configuration Files]]
 - 1 edge to [[_COMMUNITY_Custom Agents]]
 

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "model_usage.py"
+community: "EnvelopeSigner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/model_usagepy
+  - community/EnvelopeSigner
 ---
 
 # date
 
 ## Connections
-- [[parse_date()]] - `references` [EXTRACTED]
+- [[dot-__init__()_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/model_usagepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

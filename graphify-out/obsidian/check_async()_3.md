@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_raw_web_fetch_json_approval_queue_is_cooldown_deduped"
-location: "L2661"
+community: "_wrap_response"
+location: "L6038"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_raw_web_fetch_json_approval_queue_is_cooldown_deduped
+  - community/_wrap_response
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_approval_queue_is_cooldown_deduped()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_non_http_scheme_does_not_queue_egress_preflight()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_approval_queue_is_cooldown_deduped
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

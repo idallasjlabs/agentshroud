@@ -1,24 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditChain"
+community: "._extract_egress_targets"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/_extract_egress_targets
 ---
 
 # Any
 
 ## Connections
-- [[dot-_process_inbound_core()]] - `references` [EXTRACTED]
-- [[dot-_process_outbound_core()]] - `references` [EXTRACTED]
-- [[dot-append()_1]] - `references` [EXTRACTED]
-- [[dot-append_block()]] - `references` [EXTRACTED]
-- [[dot-append_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_12]] - `references` [EXTRACTED]
-- [[dot-process_inbound()_2]] - `references` [EXTRACTED]
-- [[dot-process_outbound()_2]] - `references` [EXTRACTED]
-- [[dot-to_dict()_8]] - `references` [EXTRACTED]
+- [[dot-_execute_tool_call()]] - `references` [EXTRACTED]
+- [[dot-_extract_egress_targets()]] - `references` [EXTRACTED]
+- [[dot-_sanitize_admin_private_data()]] - `references` [EXTRACTED]
+- [[dot-get_stats()_10]] - `references` [EXTRACTED]
+- [[dot-send_request()_1]] - `references` [EXTRACTED]
+- [[dot-send_request()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets

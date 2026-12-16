@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_hello_message_not_dispatched"
-location: "L212"
+community: "FakeRBAC"
+location: "L5638"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hello_message_not_dispatched
+  - community/FakeRBAC
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_activity_is_tracked_with_flag()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hello_message_not_dispatched
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

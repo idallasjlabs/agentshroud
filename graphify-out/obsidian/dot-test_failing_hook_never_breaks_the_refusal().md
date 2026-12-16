@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
 community: "_linked"
-location: "L346"
+location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestKilledAuthIsAuditedAndRecoverable]] - `method` [EXTRACTED]
 - [[_linked()]] - `calls` [EXTRACTED]
-- [[boom()_13]] - `indirect_call` [INFERRED]
+- [[boom()_3]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_linked

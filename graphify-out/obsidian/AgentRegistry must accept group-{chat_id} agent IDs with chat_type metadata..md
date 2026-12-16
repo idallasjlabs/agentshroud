@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "ContainerConfig"
+community: "AgentRegistry"
 location: "L192"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerConfig
+  - community/AgentRegistry
 ---
 
 # AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAgentRegistryGroupIdentity]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerConfig
+#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry

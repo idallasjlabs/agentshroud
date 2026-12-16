@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "test_key_rotation.py"
+community: "KeyRotationManager"
 location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/KeyRotationManager
 ---
 
 # .test_emergency_rotation()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test emergency rotation workflow.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `method` [EXTRACTED]
-- [[asyncio_70]] - `references` [EXTRACTED]
+- [[asyncio_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

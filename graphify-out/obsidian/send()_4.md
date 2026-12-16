@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_dns_canvas_coverage.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "_run_asgi"
-location: "L874"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_asgi
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # send()
 
 ## Connections
-- [[dot-test_generic_exception_and_failing_close_swallowed()]] - `contains` [EXTRACTED]
+- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_asgi
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationManager"
+community: "facades.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/facadespy
 ---
 
 # datetime
 
 ## Connections
-- [[dot-register_credential()]] - `references` [EXTRACTED]
-- [[key_rotation.py]] - `imports_from` [EXTRACTED]
+- [[dot-__init__()_167]] - `references` [EXTRACTED]
+- [[facades.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/facadespy

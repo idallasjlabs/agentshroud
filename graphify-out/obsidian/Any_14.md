@@ -1,20 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "._handle"
+community: "._get_disk_io_stats"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_handle
+  - community/_get_disk_io_stats
 ---
 
 # Any
 
 ## Connections
-- [[dot-__call__()_2]] - `references` [EXTRACTED]
-- [[dot-__init__()_37]] - `references` [EXTRACTED]
-- [[dot-_clean_tool()]] - `references` [EXTRACTED]
-- [[dot-_coerce()]] - `references` [EXTRACTED]
-- [[dot-_handle()]] - `references` [EXTRACTED]
+- [[dot-_alert_high_usage()]] - `references` [EXTRACTED]
+- [[dot-_get_disk_io_stats()]] - `references` [EXTRACTED]
+- [[dot-add_alert_callback()_1]] - `references` [EXTRACTED]
+- [[dot-get_usage_stats()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_handle
+#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats

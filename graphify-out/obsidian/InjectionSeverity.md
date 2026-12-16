@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "tool_result_injection.py"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_result_injectionpy
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # InjectionSeverity
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_detect_encoded_injection()]] - `references` [EXTRACTED]
 - [[dot-_detect_unicode_obfuscation()]] - `references` [EXTRACTED]
-- [[Enum_32]] - `inherits` [EXTRACTED]
+- [[Enum_30]] - `inherits` [EXTRACTED]
 - [[TestCleanContent]] - `uses` [INFERRED]
 - [[TestHighSeverity]] - `uses` [INFERRED]
 - [[TestMediumSeverity]] - `uses` [INFERRED]
@@ -26,4 +26,4 @@ tags:
 - [[test_tool_result_injection.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

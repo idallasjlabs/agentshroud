@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/browser_security.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "BrowserSecurityGuard"
-location: "L96"
+community: "AgentRegistry"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/AgentRegistry
 ---
 
 # .__init__()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

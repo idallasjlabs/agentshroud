@@ -12,9 +12,9 @@ tags:
 # BrowserSecurityGuard
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_119]] - `calls` [EXTRACTED]
-- [[dot-__init__()_142]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_232]] - `calls` [EXTRACTED]
+- [[dot-__init__()_133]] - `method` [EXTRACTED]
 - [[dot-analyze_content()]] - `method` [EXTRACTED]
 - [[dot-analyze_screenshot()]] - `method` [EXTRACTED]
 - [[dot-can_enter_credentials()]] - `method` [EXTRACTED]

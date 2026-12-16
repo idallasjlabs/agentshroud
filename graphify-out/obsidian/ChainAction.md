@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-_load_custom_patterns()]] - `calls` [EXTRACTED]
 - [[Actions to take on suspicious chains.]] - `rationale_for` [EXTRACTED]
-- [[Enum_34]] - `inherits` [EXTRACTED]
-- [[TestToolChainAnalyzer]] - `uses` [INFERRED]
-- [[str_20]] - `inherits` [EXTRACTED]
+- [[Enum_3]] - `inherits` [EXTRACTED]
+- [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
+- [[str_3]] - `inherits` [EXTRACTED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 

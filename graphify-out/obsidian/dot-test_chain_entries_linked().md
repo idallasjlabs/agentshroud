@@ -12,6 +12,6 @@ tags:
 # .test_chain_entries_linked()
 
 ## Connections
-- [[TestAuditTrail]] - `method` [EXTRACTED]
+- [[TestAuditTrail_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAuditTrail

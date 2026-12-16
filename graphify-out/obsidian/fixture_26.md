@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestReportAPI"
+community: "test_credential_injector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestReportAPI
+  - community/test_credential_injectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()]] - `references` [EXTRACTED]
-- [[store()]] - `references` [EXTRACTED]
+- [[injector()]] - `references` [EXTRACTED]
+- [[secrets_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestReportAPI
+#graphify/code #graphify/EXTRACTED #community/test_credential_injectorpy

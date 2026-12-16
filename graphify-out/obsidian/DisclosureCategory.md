@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_add_disclosure_event()]] - `references` [EXTRACTED]
 - [[Categories of information that contribute to disclosure scoring.]] - `rationale_for` [EXTRACTED]
-- [[Enum_13]] - `inherits` [EXTRACTED]
+- [[Enum_10]] - `inherits` [EXTRACTED]
 - [[TestMultiTurnTracker]] - `uses` [INFERRED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
 - [[str_4]] - `inherits` [EXTRACTED]

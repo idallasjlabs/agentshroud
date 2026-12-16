@@ -1,0 +1,251 @@
+---
+type: community
+members: 151
+---
+
+# PIIConfig
+
+**Members:** 151 nodes
+
+## Members
+- [[dot-__init__()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-__init__()_1]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_apply_enforcement()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-_close_middleware_after()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-_extract_dict_content()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_extract_scannable_content()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_get_sanitizer_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_log_redaction_audit()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_reconstruct_result()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_sanitize_presidio()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-_sanitize_regex()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-default_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-get_config_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-mock_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-sanitize()]] - code - gateway/ingest_api/sanitizer.py
+- [[dot-sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-sanitizer()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-set_config()]] - code - gateway/ingest_api/middleware.py
+- [[dot-test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_default_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_email_content_scanning()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_empty_content_handling()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_extract_scannable_content_dict()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_extract_scannable_content_list()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_extract_scannable_content_string()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_icloud_contact_scanning()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_initialization()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_middleware_set_config_disabled()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_middleware_set_config_missing()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_pii_sanitizer_default_enforcement()]] - code - gateway/tests/test_enforce_defaults.py
+- [[dot-test_pii_sanitizer_mode_param()]] - code - gateway/tests/test_enforce_defaults.py
+- [[dot-test_process_tool_result_no_sanitizer()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_process_tool_result_sanitizer_error()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_process_tool_result_success()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_sanitize_dict_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_sanitize_disabled()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_sanitize_string_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_tool_result_config_default_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_tool_specific_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_tool_specific_configuration()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-tool_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[API is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Any]] - code
+- [[Apply monitorenforce + redactblock semantics to a redaction result.]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Blocked responses should contain helpful guidance.]] - rationale - gateway/tests/test_block_credentials.py
+- [[CLAUDE.md §7.8 mandates a 0.9 minimum PII confidence — guard the floor. The…]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Console is a trusted source — credentials should pass through.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Control UI is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Detect PII in content and apply the enforcement action Args content Text to…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[External API source should also block.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Extract text content from various tool result formats for PII scanning]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Get PII config for a specific tool, applying overrides if configured]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Get or create a PIISanitizer instance for the specified tool]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Individual redaction record]] - rationale - gateway/ingest_api/models.py
+- [[Localhost is a trusted source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Log PII redaction for audit trail without logging actual PII]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Middleware Manager - P1 Security Hardening Orchestrates security modules for…]] - rationale - gateway/ingest_api/middleware.py
+- [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Normal text should not be blocked on any source.]] - rationale - gateway/tests/test_block_credentials.py
+- [[PII Sanitization Engine for AgentShroud Gateway Detects and redacts personally…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[PII configuration with per-tool overrides]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
+- [[PIIConfig]] - code - gateway/ingest_api/config.py
+- [[Reconstruct the tool result with sanitized content]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Recursively extract string content from dictionary]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[RedactionDetail]] - code - gateway/ingest_api/models.py
+- [[RedactionResult]] - code - gateway/ingest_api/models.py
+- [[Regular 6-digit numbers (zip codes, IDs) should NOT be blocked.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Result of PII sanitization]] - rationale - gateway/ingest_api/models.py
+- [[Sanitize a tool result for PII before it reaches the agent Args tool_name…]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Sanitize using Microsoft Presidio Wraps synchronous Presidio calls in…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Sanitize using regex patterns (fallback mode) Detects - US_SSN XXX-XX-XXXX -…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
+- [[Short values after 'password' should not trigger ( 8 chars).]] - rationale - gateway/tests/test_block_credentials.py
+- [[Technical content without actual credentials should pass.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block AWS access keys.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block GitHub tokens.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block JSON-formatted passwords (from op item get).]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block OpenAI API keys.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block SSH private keys.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Telegram should block password display.]] - rationale - gateway/tests/test_block_credentials.py
+- [[Test PIISanitizer accepts and stores mode parameter.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test PIISanitizer defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test content extraction from dictionary results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from list results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test content extraction from string results]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test default configuration]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test handling of empty or whitespace-only content]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test integration with MiddlewareManager]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test middleware configuration with disabled tool result PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test middleware configuration with missing tool_result_pii config]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test realistic tool result scenarios]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test sanitizer initialization]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test sanitizer when disabled]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test sanitizing dictionary content with PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test sanitizing string content with PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test scanning email content for sensitive data]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test scanning iCloud contact data for PII]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test successful tool result processing]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that different tools get different PII configurations]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that individual modules respect the enforcemonitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test the ToolResultPIIConfig configuration class]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test the ToolResultSanitizer class]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test tool result processing when sanitizer not configured]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test tool result processing when sanitizer raises an exception]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test tool-specific configuration overrides]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[TestConfidenceFloor]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestMiddlewareIntegration]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestModuleEnforcement]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestRealWorldScenarios]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestToolResultPIIConfig]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestToolResultSanitizer]] - code - gateway/tests/test_tool_result_pii.py
+- [[Tests for Tool Result PII Sanitization Comprehensive tests for the tool result…]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Tests for block_credentials method in PIISanitizer. TDD approach Tests written…]] - rationale - gateway/tests/test_block_credentials.py
+- [[Tool Result PII Sanitizer Wraps the existing PIISanitizer for tool-result-…]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Tool result PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Tool result PII sanitizer with per-tool configuration]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Tool result sanitizer instance for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[ToolResultPIIConfig]] - code - gateway/security/tool_result_sanitizer.py
+- [[ToolResultSanitizer]] - code - gateway/security/tool_result_sanitizer.py
+- [[Track every MiddlewareManager instantiated in this class and close its sqlite-…]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[_analyze_and_anonymize()]] - code - gateway/ingest_api/sanitizer.py
+- [[asyncio]] - code
+- [[asyncio_1]] - code
+- [[fixture]] - code
+- [[fixture_1]] - code
+- [[middleware.py]] - code - gateway/ingest_api/middleware.py
+- [[sanitizer()]] - code - gateway/tests/test_block_credentials.py
+- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[test_api_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_block_credentials.py]] - code - gateway/tests/test_block_credentials.py
+- [[test_blocked_message_contains_guidance()]] - code - gateway/tests/test_block_credentials.py
+- [[test_console_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_control_ui_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_external_api_blocks_credentials()]] - code - gateway/tests/test_block_credentials.py
+- [[test_localhost_source_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_normal_technical_content_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_normal_text_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_short_password_field_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_six_digit_number_not_blocked()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_aws_key()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_github_token()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_json_password()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_openai_api_key()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_password()]] - code - gateway/tests/test_block_credentials.py
+- [[test_telegram_blocks_ssh_private_key()]] - code - gateway/tests/test_block_credentials.py
+- [[test_tool_result_pii.py]] - code - gateway/tests/test_tool_result_pii.py
+- [[tool_result_sanitizer.py]] - code - gateway/security/tool_result_sanitizer.py
+- [[tracker()]] - code - gateway/tests/test_tool_result_pii.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/PIIConfig
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 34 edges to [[_COMMUNITY_PromptGuard]]
+- 16 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 13 edges to [[_COMMUNITY_test_security_integration.py]]
+- 13 edges to [[_COMMUNITY_MiddlewareManager]]
+- 6 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 6 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 6 edges to [[_COMMUNITY_EdgeStore]]
+- 6 edges to [[_COMMUNITY_deep_security_test]]
+- 5 edges to [[_COMMUNITY_FileSandbox]]
+- 5 edges to [[_COMMUNITY_AgentTarget]]
+- 5 edges to [[_COMMUNITY_AsyncMock]]
+- 4 edges to [[_COMMUNITY_test_middleware_coverage.py]]
+- 4 edges to [[_COMMUNITY_test_sanitizer.py]]
+- 4 edges to [[_COMMUNITY_run]]
+- 4 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
+- 3 edges to [[_COMMUNITY__write]]
+- 3 edges to [[_COMMUNITY_SecurityPipeline]]
+- 3 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 3 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 3 edges to [[_COMMUNITY_test_filter_xml_blocks.py]]
+- 3 edges to [[_COMMUNITY_UserSessionManager]]
+- 3 edges to [[_COMMUNITY_ContainerSnapshot]]
+- 3 edges to [[_COMMUNITY_EgressEvent]]
+- 3 edges to [[_COMMUNITY_Role]]
+- 3 edges to [[_COMMUNITY_SubagentMonitor]]
+- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
+- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 2 edges to [[_COMMUNITY_BaseModel]]
+- 2 edges to [[_COMMUNITY_OAuthSecurityValidator]]
+- 2 edges to [[_COMMUNITY_GitGuard]]
+- 2 edges to [[_COMMUNITY_KeyRotationManager]]
+- 2 edges to [[_COMMUNITY_BrowserSecurityGuard]]
+- 2 edges to [[_COMMUNITY_AgentRegistry]]
+- 2 edges to [[_COMMUNITY_ServerConfig]]
+- 2 edges to [[_COMMUNITY_SessionManager]]
+- 2 edges to [[_COMMUNITY_NetworkValidator]]
+- 2 edges to [[_COMMUNITY_XMLLeakFilter]]
+- 2 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
+- 2 edges to [[_COMMUNITY_LogSanitizer]]
+- 2 edges to [[_COMMUNITY_socrouter.py]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
+- 2 edges to [[_COMMUNITY_OutputCanary]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY__make_sanitizer]]
+- 1 edge to [[_COMMUNITY_call_pipeline.py]]
+- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 1 edge to [[_COMMUNITY_ApprovalHardeningConfig]]
+- 1 edge to [[_COMMUNITY_MultiTurnTracker]]
+- 1 edge to [[_COMMUNITY_MemoryLifecycleManager]]
+- 1 edge to [[_COMMUNITY_ApprovalHardening]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_MiddlewareResult]]
+- 1 edge to [[_COMMUNITY_EnvironmentGuard]]
+- 1 edge to [[_COMMUNITY_ToolChainAnalyzer]]
+- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
+- 1 edge to [[_COMMUNITY_CredentialInjector]]
+- 1 edge to [[_COMMUNITY_load_all_secret_file_values]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 1 edge to [[_COMMUNITY_test_alert_dispatcher_retry.py]]
+- 1 edge to [[_COMMUNITY_test_approval_hardening.py]]
+- 1 edge to [[_COMMUNITY_CredentialInjectorConfig]]
+- 1 edge to [[_COMMUNITY_check_command]]
+- 1 edge to [[_COMMUNITY_KillSwitchConfig]]
+- 1 edge to [[_COMMUNITY_multi_turn_tracker.py]]
+- 1 edge to [[_COMMUNITY_test_resource_guard_limits.py]]
+- 1 edge to [[_COMMUNITY__make_token]]
+- 1 edge to [[_COMMUNITY_tool_chain_analyzer.py]]
+- 1 edge to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
+- 1 edge to [[_COMMUNITY_app]]
+
+## Top bridge nodes
+- [[middleware.py]] - degree 98, connects to 53 communities
+- [[PIIConfig]] - degree 100, connects to 22 communities
+- [[sanitizer.py]] - degree 26, connects to 14 communities
+- [[RedactionResult]] - degree 22, connects to 3 communities
+- [[test_tool_result_pii.py]] - degree 18, connects to 3 communities

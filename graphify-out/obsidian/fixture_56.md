@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestSkillsReloadEndpoint"
+community: "test_skill_guard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSkillsReloadEndpoint
+  - community/test_skill_guardpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-client()_1]] - `references` [EXTRACTED]
+- [[dot-client()_2]] - `references` [EXTRACTED]
+- [[guard()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

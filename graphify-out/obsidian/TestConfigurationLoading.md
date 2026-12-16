@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "load_config"
+community: "ingest_api/config.py"
 location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/ingest_api/configpy
 ---
 
 # TestConfigurationLoading
@@ -17,4 +17,4 @@ tags:
 - [[Test configuration loading and validation]] - `rationale_for` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

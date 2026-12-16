@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "CompetitiveIntelReport"
+community: "detect_runtime"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/detect_runtime
 ---
 
 # BaseModel
 
 ## Connections
-- [[Citation]] - `inherits` [EXTRACTED]
-- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
-- [[CompetitorEntry]] - `inherits` [EXTRACTED]
+- [[InstallConfig]] - `inherits` [EXTRACTED]
+- [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/detect_runtime

@@ -12,7 +12,7 @@ tags:
 # Step 2: Add Command Restrictions
 
 ## Connections
-- [[Implementation Status_2]] - `contains` [EXTRACTED]
+- [[Implementation Status_1]] - `contains` [EXTRACTED]
 - [[Implementation Steps]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

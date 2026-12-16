@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ProxyResult"
+community: "TestReportAPI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/TestReportAPI
 ---
 
 # fixture
 
 ## Connections
-- [[client()]] - `references` [EXTRACTED]
+- [[dot-client()]] - `references` [EXTRACTED]
+- [[store()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/TestReportAPI

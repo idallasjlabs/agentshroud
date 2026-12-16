@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_router.py"
+source_file: "gateway/tests/test_router_openai_translation.py"
 type: "code"
-community: "test_router.py"
-location: "L27"
+community: "test_security_integration.py"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_routerpy
+  - community/test_security_integrationpy
 ---
 
 # router()
 
 ## Connections
-- [[Create a router instance for testing]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
-- [[fixture_116]] - `references` [EXTRACTED]
-- [[test_router.py]] - `contains` [EXTRACTED]
+- [[RouterConfig]] - `uses` [INFERRED]
+- [[fixture_133]] - `references` [EXTRACTED]
+- [[test_router_openai_translation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_routerpy
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

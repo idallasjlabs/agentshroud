@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "SubagentMonitor"
+community: "soc/router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - community/soc/routerpy
 ---
 
 # Enum
 
 ## Connections
-- [[SubagentEventType]] - `inherits` [EXTRACTED]
-- [[subagent_monitor.py]] - `imports_from` [EXTRACTED]
+- [[Action]] - `inherits` [EXTRACTED]
+- [[Resource]] - `inherits` [EXTRACTED]
+- [[rbac.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

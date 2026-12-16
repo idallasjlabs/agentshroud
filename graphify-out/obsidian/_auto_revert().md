@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "ModeRequest"
+community: "test_observatory_mode.py"
 location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ModeRequest
+  - community/test_observatory_modepy
 ---
 
 # _auto_revert()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[set_mode()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ModeRequest
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

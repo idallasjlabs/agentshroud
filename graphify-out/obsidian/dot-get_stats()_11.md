@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/proxy/llm_proxy.py"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "LLMProxy"
-location: "L287"
+community: "AuditStore"
+location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LLMProxy
+  - community/AuditStore
 ---
 
 # .get_stats()
 
 ## Connections
-- [[LLMProxy]] - `method` [EXTRACTED]
+- [[AuditStore]] - `method` [EXTRACTED]
+- [[Get audit store statistics.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LLMProxy
+#graphify/code #graphify/EXTRACTED #community/AuditStore

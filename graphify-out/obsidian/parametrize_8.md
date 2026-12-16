@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestClassicOverride"
+community: "TestComplianceMaths"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestClassicOverride
+  - community/TestComplianceMaths
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
-- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
-- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
+- [[dot-test_compliance_levels()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestClassicOverride
+#graphify/code #graphify/EXTRACTED #community/TestComplianceMaths

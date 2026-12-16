@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator.py"
 type: "rationale"
-community: "NetworkSecurityFinding"
+community: "NetworkValidator"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/NetworkSecurityFinding
+  - community/NetworkValidator
 ---
 
 # Tests for Network Isolation Validator
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_network_validator.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/NetworkSecurityFinding
+#graphify/rationale #graphify/EXTRACTED #community/NetworkValidator

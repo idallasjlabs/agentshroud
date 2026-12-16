@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[flags()]] - `references` [EXTRACTED]
-- [[fs()]] - `references` [EXTRACTED]
-- [[tools()]] - `references` [EXTRACTED]
+- [[Clock]] - `references` [EXTRACTED]
+- [[store()_3]] - `references` [EXTRACTED]
+- [[svc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

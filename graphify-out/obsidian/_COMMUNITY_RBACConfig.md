@@ -1,227 +1,111 @@
 ---
 type: community
-members: 214
+members: 98
 ---
 
 # RBACConfig
 
-**Members:** 214 nodes
+**Members:** 98 nodes
 
 ## Members
-- [[dot-__init__()_179]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-__init__()_180]] - code - gateway/security/rbac.py
-- [[dot-__init__()_181]] - code - gateway/security/tool_acl.py
-- [[dot-__init__()_182]] - code - gateway/soc/auth.py
-- [[dot-__post_init__()_5]] - code - gateway/security/rbac_config.py
-- [[dot-_build_permission_matrix()]] - code - gateway/security/rbac.py
-- [[dot-_build_tool_permissions()]] - code - gateway/security/rbac.py
-- [[dot-audit_privilege_change()]] - code - gateway/security/rbac.py
-- [[dot-can_user_manage_user()]] - code - gateway/security/rbac.py
-- [[dot-check_permission()]] - code - gateway/security/rbac.py
-- [[dot-check_tool_permission()_1]] - code - gateway/security/rbac.py
-- [[dot-effective_admin()]] - code - gateway/security/tool_acl.py
-- [[dot-effective_collaborator_allowed()]] - code - gateway/security/tool_acl.py
-- [[dot-effective_private()]] - code - gateway/security/tool_acl.py
-- [[dot-enforcer()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-get_role_hierarchy()]] - code - gateway/security/rbac.py
-- [[dot-get_user_permissions_summary()]] - code - gateway/security/rbac.py
-- [[dot-get_user_role()_1]] - code - gateway/security/rbac_config.py
-- [[dot-get_user_role()_2]] - code - gateway/security/rbac.py
+- [[dot-__init__()_128]] - code - gateway/security/shared_memory.py
+- [[dot-_is_authorized_group_writer()]] - code - gateway/security/shared_memory.py
+- [[dot-append_to_group_memory()]] - code - gateway/security/shared_memory.py
+- [[dot-get_all_member_ids()]] - code - gateway/security/group_config.py
+- [[dot-get_group_safe_response_prefix()]] - code - gateway/security/group_config.py
+- [[dot-get_user_collab_mode()]] - code - gateway/security/group_config.py
+- [[dot-get_user_groups()]] - code - gateway/security/group_config.py
+- [[dot-get_user_groups_by_id()]] - code - gateway/security/rbac_config.py
+- [[dot-get_user_projects()]] - code - gateway/security/group_config.py
+- [[dot-get_user_role()]] - code - gateway/security/rbac_config.py
 - [[dot-get_users_by_role()]] - code - gateway/security/rbac_config.py
 - [[dot-is_admin_or_higher()]] - code - gateway/security/rbac_config.py
 - [[dot-is_collaborator_or_higher()]] - code - gateway/security/rbac_config.py
-- [[dot-is_privilege_escalation()]] - code - gateway/security/rbac.py
-- [[dot-list_users_and_roles()]] - code - gateway/security/rbac.py
+- [[dot-is_group_admin()_1]] - code - gateway/security/group_config.py
+- [[dot-model_post_init()]] - code - gateway/security/group_config.py
 - [[dot-set_user_role()]] - code - gateway/security/rbac_config.py
-- [[dot-set_user_role()_1]] - code - gateway/security/rbac.py
-- [[dot-setup_method()_26]] - code - gateway/tests/test_rbac.py
-- [[dot-teardown_method()_5]] - code - gateway/tests/test_rbac.py
-- [[dot-test_admin_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_admin_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_admin_can_use_collaborator_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_admin_denied_tools_contains_private()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_collaborator_allowed_tools_does_not_include_private()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_collaborator_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_collaborator_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_collaborator_can_use_allowed_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_collaborator_can_use_unknown_tool_when_not_denied()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_collaborator_denied_tools_includes_admin_and_private()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_collaborator_denied_unknown_by_default()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_default_config_initialization()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_get_users_by_role()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_group_allowlist_grants_extra_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_invalid_action_resource_combinations()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_invalid_user_id()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_list_users_and_roles()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_owner_allowed_all_tools_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_owner_and_collaborators_can_be_overridden_from_env()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_owner_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_owner_can_use_any_unknown_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_owner_can_use_private_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_owner_denied_tools_is_empty()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_owner_unrestricted_matches_dm_behavior()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_per_minute_limit_exceeded_blocks()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_per_user_isolation()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_permission_check_with_context()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_permission_matrix_admin()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_permission_matrix_collaborator()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_permission_matrix_owner()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_permission_matrix_viewer()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_private_and_admin_do_not_overlap()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_private_and_admin_do_not_overlap_with_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_private_tool_still_blocked_even_when_deny_unknown_false()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_project_allowed_tools_grant_access()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_rbac_allows_authorized_access()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_rbac_blocks_unauthorized_access()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_rbac_handles_missing_user_id()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_rbac_initialization_in_middleware()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_rbac_manager_without_config()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_role_assignment()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_role_hierarchy_checks()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_role_hierarchy_levels()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_set_user_role()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_tool_tier_permissions()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_under_threshold_passes()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_unlisted_tool_always_passes()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_user_management_hierarchy()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_user_permissions_summary()]] - code - gateway/tests/test_rbac.py
-- [[dot-test_viewer_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_viewer_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[dot-test_append_to_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_append_to_user_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_empty_author_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_get_group_memory_empty_initially()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_get_user_memory_returns_string()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_hermes_dashboard_forwarder_bind_address_is_documented()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_hermes_registered_with_standard_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_member_authorized()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_missing_rbac_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_multiple_appends_accumulate()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_topic_scoped_excludes_non_matching_project_scoped_group()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_topic_scoped_includes_local_only_group()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_topic_scoped_returns_matching_group()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_user_memory_isolated_between_users()]] - code - gateway/tests/test_shared_memory.py
 - [[dot-wire_teams_config()]] - code - gateway/security/rbac_config.py
-- [[Any_65]] - code
-- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
-- [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
-- [[Build tool tier permissions for each role.]] - rationale - gateway/security/rbac.py
-- [[Calls within limits should pass.]] - rationale - gateway/tests/test_tool_acl.py
-- [[Check if a user can use tools of a specific tier.]] - rationale - gateway/security/rbac.py
-- [[Check if a user has permission to perform an action on a resource.]] - rationale - gateway/security/rbac.py
-- [[Check if one user can manage another user.]] - rationale - gateway/security/rbac.py
+- [[An emptyNone author is never authorized.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[Append a timestamped entry to the group shared memory file. Authorization…]] - rationale - gateway/security/shared_memory.py
+- [[BT-M1 The Hermes TCP dashboard forwarder (port 9119) binds on 0.0.0.0. This is…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-M1 Verify the forwarder bind address — currently 0.0.0.0 (accepted risk).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Check if user has admin privileges or higher.]] - rationale - gateway/security/rbac_config.py
 - [[Check if user has collaborator privileges or higher.]] - rationale - gateway/security/rbac_config.py
-- [[Close sqlite-holding sub-modules so Python 3.13's GC does not finalize them…]] - rationale - gateway/tests/test_rbac.py
 - [[Configuration for Role-Based Access Control.]] - rationale - gateway/security/rbac_config.py
-- [[Ensure the persistence store's parent directory exists. Returns False on…]] - rationale - gateway/security/rbac_config.py
-- [[Enum_31]] - code
-- [[Env overrides should drive runtime ownercollaborator identity.]] - rationale - gateway/tests/test_rbac.py
-- [[Exceeding per-minute limit should return False.]] - rationale - gateway/tests/test_tool_acl.py
-- [[Get a summary of permissions for a user.]] - rationale - gateway/security/rbac.py
 - [[Get all users with a specific role.]] - rationale - gateway/security/rbac_config.py
 - [[Get role for a user ID.]] - rationale - gateway/security/rbac_config.py
-- [[Get role hierarchy levels (higher number = more privileges).]] - rationale - gateway/security/rbac.py
-- [[Get the role for a user.]] - rationale - gateway/security/rbac.py
+- [[Group Shared Memory Manager (v0.9.0 Tranche 1) Provides a high-level API for…]] - rationale - gateway/security/shared_memory.py
 - [[Group workspace manager — SCRUM-67 WS-A. Turns a Telegram GROUP into a shared…]] - rationale - gateway/security/group_workspace.py
-- [[Initialize RBAC manager with configuration.]] - rationale - gateway/security/rbac.py
-- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
-- [[List all users and their roles (admin+ only)._1]] - rationale - gateway/security/rbac.py
-- [[Log privilege changes; emit WARNING for escalations (unusual patterns).]] - rationale - gateway/security/rbac.py
+- [[High-level shared-memory API wrapping UserSessionManager storage.]] - rationale - gateway/security/shared_memory.py
+- [[Isolated temporary workspace for session manager.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Merge group membership and admin IDs from TeamsConfig into RBAC. Called from…]] - rationale - gateway/security/rbac_config.py
-- [[Owner group-context check must match standard can_use_tool result.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Owner is allowed ALL tools in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Owner must have unrestricted access even in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Pause a collaborator's bot access without removing their record (file-locked).…]] - rationale - gateway/security/rbac_config.py
-- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
-- [[PermissionResult]] - code - gateway/security/rbac.py
-- [[Policy configuration for tool ACL enforcement. Loaded from agentshroud.yaml…]] - rationale - gateway/security/tool_acl.py
-- [[RBAC Configuration - Role-Based Access Control Configuration Defines user roles…]] - rationale - gateway/security/rbac_config.py
-- [[RBAC Manager - Role-Based Access Control Core Implements role-based access…]] - rationale - gateway/security/rbac.py
-- [[RBAC Tests - Role-Based Access Control Tests Tests for the AgentShroud RBAC…]] - rationale - gateway/tests/test_rbac.py
+- [[Merge group_overrides.json additions into the in-memory TeamsConfig.]] - rationale - gateway/security/group_config.py
+- [[No RBAC principal → cannot authorize → deny (fail-closed).]] - rationale - gateway/tests/test_shared_memory_write_acl.py
 - [[RBACConfig]] - code - gateway/security/rbac_config.py
-- [[RBACManager]] - code - gateway/security/rbac.py
-- [[Rate limits are tracked independently per user.]] - rationale - gateway/tests/test_tool_acl.py
-- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix). Applies…]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted paused-collaborator IDs from disk. Owner-initiated manual pause…]] - rationale - gateway/security/rbac_config.py
-- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
-- [[Result of permission check.]] - rationale - gateway/security/rbac.py
-- [[Resume a paused collaborator's bot access (file-locked). Removes the UID from…]] - rationale - gateway/security/rbac_config.py
-- [[Return True if changing from_role → to_role represents an escalation.]] - rationale - gateway/security/rbac.py
-- [[Role]] - code - gateway/security/rbac_config.py
-- [[Role-Based Access Control Manager.]] - rationale - gateway/security/rbac.py
-- [[SCL authentication and authorization helpers. Supports three auth methods for…]] - rationale - gateway/soc/auth.py
-- [[Set a user's role (owner-only operation).]] - rationale - gateway/security/rbac.py
+- [[RT-N3 After seeding, hermes trust level is STANDARD (matching lifespan.py).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N3 lifespan.py seeds 'hermes' with STANDARD trust. Verifies the seeding…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Return True if ``author_id`` may WRITE to ``group_id`` shared memory. RT-5…]] - rationale - gateway/security/shared_memory.py
+- [[Return all groups the user belongs to.]] - rationale - gateway/security/group_config.py
+- [[Return all projects accessible to the user via group membership.]] - rationale - gateway/security/group_config.py
+- [[Return deduplicated list of all user IDs across all groups.]] - rationale - gateway/security/group_config.py
+- [[Return member IDs of a group, or empty list if no teams config.]] - rationale - gateway/security/rbac_config.py
+- [[Return the effective collab_mode for a user. Resolution order 1. Per-user…]] - rationale - gateway/security/group_config.py
+- [[Return the safe_response_prefix for the first group that the user belongs to…]] - rationale - gateway/security/group_config.py
 - [[Set role for a user ID (owner-only operation).]] - rationale - gateway/security/rbac_config.py
-- [[Set up test environment._2]] - rationale - gateway/tests/test_rbac.py
-- [[TDD — Workstream A (v1.2.0) Per-member RBAC in group context. Tests that -…]] - rationale - gateway/tests/test_group_rbac.py
-- [[Test RBAC configuration.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC error handling and edge cases.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC handling when user ID is missing.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC integration with middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager functionality.]] - rationale - gateway/tests/test_rbac.py
-- [[Test RBAC manager initialization without explicit config.]] - rationale - gateway/tests/test_rbac.py
-- [[Test admin role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test collaborator role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test default RBAC configuration initialization.]] - rationale - gateway/tests/test_rbac.py
-- [[Test dynamic role assignment.]] - rationale - gateway/tests/test_rbac.py
-- [[Test getting user permissions summary.]] - rationale - gateway/tests/test_rbac.py
-- [[Test getting users by role.]] - rationale - gateway/tests/test_rbac.py
-- [[Test handling of invalid actionresource combinations.]] - rationale - gateway/tests/test_rbac.py
-- [[Test handling of invalid user IDs.]] - rationale - gateway/tests/test_rbac.py
-- [[Test listing users and roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test owner role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test permission checks with additional context.]] - rationale - gateway/tests/test_rbac.py
-- [[Test role hierarchy helper methods.]] - rationale - gateway/tests/test_rbac.py
-- [[Test role hierarchy levels.]] - rationale - gateway/tests/test_rbac.py
-- [[Test setting user roles.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC allows authorized access.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC blocks unauthorized access attempts.]] - rationale - gateway/tests/test_rbac.py
-- [[Test that RBAC is properly initialized in middleware.]] - rationale - gateway/tests/test_rbac.py
-- [[Test tool tier access permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[Test user management hierarchy.]] - rationale - gateway/tests/test_rbac.py
-- [[Test viewer role permissions.]] - rationale - gateway/tests/test_rbac.py
-- [[TestAdminAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestClassificationSets]] - code - gateway/tests/test_tool_acl.py
-- [[TestCollaboratorAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestDenyUnknownFalse]] - code - gateway/tests/test_tool_acl.py
-- [[TestGroupToolAllowlist]] - code - gateway/tests/test_tool_acl.py
-- [[TestOwnerAccess]] - code - gateway/tests/test_tool_acl.py
-- [[TestOwnerGroupContext]] - code - gateway/tests/test_group_rbac.py
-- [[TestRBACConfig]] - code - gateway/tests/test_rbac.py
-- [[TestRBACErrorHandling]] - code - gateway/tests/test_rbac.py
-- [[TestRBACIntegration]] - code - gateway/tests/test_rbac.py
-- [[TestRBACManager]] - code - gateway/tests/test_rbac.py
-- [[TestToolRateLimiting]] - code - gateway/tests/test_tool_acl.py
-- [[TestViewerAccess]] - code - gateway/tests/test_tool_acl.py
-- [[Tests for gatewaysecuritytool_acl.py — V9-T2 Tool-level access control.]] - rationale - gateway/tests/test_tool_acl.py
-- [[Tests for gatewaysoccontributors.py — ContributorManager record building. No…]] - rationale - gateway/tests/test_soc_contributors.py
-- [[Tool security tiers for RBAC permissions.]] - rationale - gateway/security/rbac_config.py
-- [[Tool-Level Access Control (v0.9.0 Tranche 2) Enforces per-user, per-group tool…]] - rationale - gateway/security/tool_acl.py
-- [[ToolACLConfig]] - code - gateway/security/tool_acl.py
-- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
-- [[ToolTier]] - code - gateway/security/rbac_config.py
-- [[Tools not in the rate-limit map should always pass.]] - rationale - gateway/tests/test_tool_acl.py
-- [[User roles in AgentShroud RBAC system. Hierarchy (highest to lowest) OWNER …]] - rationale - gateway/security/rbac_config.py
-- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
-- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
-- [[_get_rbac_manager()]] - code - gateway/soc/auth.py
-- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
-- [[_make_rbac()]] - code - gateway/tests/test_tool_acl.py
-- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
-- [[acl_config()]] - code - gateway/tests/test_group_rbac.py
-- [[asyncio_61]] - code
-- [[enforcer()_1]] - code - gateway/tests/test_group_rbac.py
-- [[enforcer()_2]] - code - gateway/tests/test_tool_acl.py
-- [[fixture_103]] - code
-- [[fixture_104]] - code
-- [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
+- [[SharedMemoryManager]] - code - gateway/security/shared_memory.py
+- [[TDD — WS-E finding RT-5 (HIGH) shared-memory write access control. Before this…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[TDD — Workstream A (v1.2.0) Group memory namespace isolation. Tests that -…]] - rationale - gateway/tests/test_group_isolation.py
+- [[TeamsConfig]] - code - gateway/security/group_config.py
+- [[TestAuthorizationHelper]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
+- [[TestHermesDashboardForwarderBinding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesTrustSeeding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestTopicScopedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestUserPrivateMemory]] - code - gateway/tests/test_shared_memory.py
+- [[Tests for gatewaysecurityshared_memory.py — V9-T1 Group shared memory +…]] - rationale - gateway/tests/test_shared_memory.py
+- [[Top-level teams configuration parsed from agentshroud.yaml `teams` section.]] - rationale - gateway/security/group_config.py
+- [[_apply_persisted_overrides()]] - code - gateway/security/group_config.py
+- [[fixture_72]] - code
+- [[fixture_73]] - code
+- [[fixture_74]] - code
+- [[fixture_75]] - code
 - [[group_workspace.py]] - code - gateway/security/group_workspace.py
-- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
-- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
-- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
-- [[rbac()_3]] - code - gateway/tests/test_group_rbac.py
-- [[rbac()_4]] - code - gateway/tests/test_tool_acl.py
-- [[rbac.py]] - code - gateway/security/rbac.py
-- [[rbac_config.py]] - code - gateway/security/rbac_config.py
-- [[socauth.py]] - code - gateway/soc/auth.py
-- [[str_17]] - code
-- [[teams()_3]] - code - gateway/tests/test_group_rbac.py
-- [[test_group_rbac.py]] - code - gateway/tests/test_group_rbac.py
-- [[test_rbac.py]] - code - gateway/tests/test_rbac.py
-- [[test_soc_contributors.py]] - code - gateway/tests/test_soc_contributors.py
-- [[test_tool_acl.py]] - code - gateway/tests/test_tool_acl.py
-- [[tool_acl.py]] - code - gateway/security/tool_acl.py
-- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[rbac()]] - code - gateway/tests/test_group_isolation.py
+- [[rbac()_1]] - code - gateway/tests/test_shared_memory.py
+- [[rbac()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[session_manager()_1]] - code - gateway/tests/test_group_isolation.py
+- [[session_manager()_2]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()_3]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
+- [[shared_memory()]] - code - gateway/tests/test_group_isolation.py
+- [[shared_memory()_1]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[shared_memory.py]] - code - gateway/security/shared_memory.py
+- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
+- [[teams()_1]] - code - gateway/tests/test_group_isolation.py
+- [[test_group_isolation.py]] - code - gateway/tests/test_group_isolation.py
+- [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
+- [[test_shared_memory_write_acl.py]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[tmp_workspace()]] - code - gateway/tests/test_group_isolation.py
+- [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
+- [[trust_manager()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -231,48 +115,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_socrouter.py]]
-- 18 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 18 edges to [[_COMMUNITY_middleware.py]]
-- 17 edges to [[_COMMUNITY_TeamsConfig]]
-- 14 edges to [[_COMMUNITY_MiddlewareManager]]
-- 14 edges to [[_COMMUNITY_ws_soc_endpoint]]
-- 12 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 10 edges to [[_COMMUNITY_ContributorManager]]
-- 8 edges to [[_COMMUNITY_GroupRegistry]]
-- 7 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 7 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 7 edges to [[_COMMUNITY_GroupWorkspaceManager]]
-- 7 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 6 edges to [[_COMMUNITY_SharedMemoryManager]]
+- 25 edges to [[_COMMUNITY_Role]]
+- 17 edges to [[_COMMUNITY_UserSessionManager]]
+- 13 edges to [[_COMMUNITY_GroupWorkspaceManager]]
+- 11 edges to [[_COMMUNITY_TestPrivateContentDetection]]
+- 7 edges to [[_COMMUNITY_GroupConfig]]
+- 6 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 6 edges to [[_COMMUNITY_socrouter.py]]
 - 5 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 5 edges to [[_COMMUNITY_test_soc_edge.py]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 4 edges to [[_COMMUNITY_MCPPermissionManager]]
-- 4 edges to [[_COMMUNITY_GroupRoleResolver]]
-- 4 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 4 edges to [[_COMMUNITY_GroupRole]]
-- 3 edges to [[_COMMUNITY_TestCollaboratorPersistence]]
-- 3 edges to [[_COMMUNITY_EdgeStore]]
-- 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 2 edges to [[_COMMUNITY_forward.py]]
-- 1 edge to [[_COMMUNITY_TestMemberGroupContext]]
-- 1 edge to [[_COMMUNITY_TestCVE2026_9367TerminalToolDenied]]
-- 1 edge to [[_COMMUNITY_RateLimiter]]
-- 1 edge to [[_COMMUNITY_dot-__init__]]
-- 1 edge to [[_COMMUNITY_AuditChain]]
-- 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_TestGroupRoleResolver]]
-- 1 edge to [[_COMMUNITY_TestOriginAwareAuthorization]]
-- 1 edge to [[_COMMUNITY_TestReadOnlyMemberGroupContext]]
-- 1 edge to [[_COMMUNITY_test_module_stats.py]]
-- 1 edge to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY_LockdownLevel]]
+- 5 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
+- 5 edges to [[_COMMUNITY_GroupRoleResolver]]
+- 5 edges to [[_COMMUNITY_test_tool_acl.py]]
+- 4 edges to [[_COMMUNITY_test_collaborator_responses.py]]
+- 4 edges to [[_COMMUNITY_AgentRegistry]]
+- 3 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_SecurityPipeline]]
+- 2 edges to [[_COMMUNITY_GroupRegistry]]
+- 2 edges to [[_COMMUNITY_TrustLevel]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_ContributorManager]]
+- 2 edges to [[_COMMUNITY_run]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryWriteACL]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryNamespaceIsolation]]
+- 1 edge to [[_COMMUNITY_TestCrossBotTrustPivot]]
+- 1 edge to [[_COMMUNITY_TestHermesEgressAllowlist]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryInvisibleFromDM]]
+- 1 edge to [[_COMMUNITY_TestUserMemoryWriteACL]]
+- 1 edge to [[_COMMUNITY_TestBotIdIsolationInSharedMemory]]
+- 1 edge to [[_COMMUNITY_TestMergedMemory]]
+- 1 edge to [[_COMMUNITY_TestWriteFailurePath]]
+- 1 edge to [[_COMMUNITY_TestHermesDashboardBridgeReachability]]
+- 1 edge to [[_COMMUNITY_TestSessionPathSeparation]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPersistence]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_ForwardRequest]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
+- 1 edge to [[_COMMUNITY_socmodels.py]]
+- 1 edge to [[_COMMUNITY_make_event]]
+- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
 
 ## Top bridge nodes
-- [[RBACConfig]] - degree 85, connects to 22 communities
-- [[Role]] - degree 56, connects to 15 communities
-- [[rbac_config.py]] - degree 45, connects to 15 communities
-- [[socauth.py]] - degree 27, connects to 8 communities
-- [[test_group_rbac.py]] - degree 21, connects to 7 communities
+- [[RBACConfig]] - degree 85, connects to 27 communities
+- [[test_security_regressions_v1_2.py]] - degree 19, connects to 9 communities
+- [[TeamsConfig]] - degree 40, connects to 8 communities
+- [[test_group_isolation.py]] - degree 20, connects to 5 communities
+- [[test_shared_memory_write_acl.py]] - degree 16, connects to 5 communities

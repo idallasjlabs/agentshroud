@@ -1,34 +1,29 @@
 ---
 source_file: ""
 type: "code"
-community: "TestPIIDetection"
+community: "TestEgressTelegramNotify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/TestEgressTelegramNotify
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_credit_card_amex()]] - `references` [EXTRACTED]
-- [[dot-test_credit_card_no_dashes()]] - `references` [EXTRACTED]
-- [[dot-test_credit_card_visa()]] - `references` [EXTRACTED]
-- [[dot-test_email_standard()]] - `references` [EXTRACTED]
-- [[dot-test_email_with_plus()]] - `references` [EXTRACTED]
-- [[dot-test_empty_and_none_input()]] - `references` [EXTRACTED]
-- [[dot-test_multiple_pii_single_message()]] - `references` [EXTRACTED]
-- [[dot-test_no_false_positive_on_dates()]] - `references` [EXTRACTED]
-- [[dot-test_no_false_positive_on_zip()]] - `references` [EXTRACTED]
-- [[dot-test_phone_international()]] - `references` [EXTRACTED]
-- [[dot-test_phone_us_standard()]] - `references` [EXTRACTED]
-- [[dot-test_pii_boundary_handling()]] - `references` [EXTRACTED]
-- [[dot-test_pii_in_code_block()]] - `references` [EXTRACTED]
-- [[dot-test_pii_in_json()]] - `references` [EXTRACTED]
-- [[dot-test_pii_with_obfuscation_attempt()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_no_dashes()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_space_separated()]] - `references` [EXTRACTED]
-- [[dot-test_ssn_standard_format()]] - `references` [EXTRACTED]
-- [[dot-test_unicode_pii()]] - `references` [EXTRACTED]
+- [[dot-test_answer_callback_error()]] - `references` [EXTRACTED]
+- [[dot-test_answer_callback_success()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_allow_always_returns_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_approve_1h()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_approve_4h()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_approve_permanent()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_deny()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_deny_returns_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_invalid_format()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_missing_agent_id_safe()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_request_not_found()]] - `references` [EXTRACTED]
+- [[dot-test_handle_callback_returns_agent_id()]] - `references` [EXTRACTED]
+- [[dot-test_notify_pending_failure()]] - `references` [EXTRACTED]
+- [[dot-test_notify_pending_success()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

@@ -10,7 +10,7 @@ members: 8
 ## Members
 - [[AgentShroud — Collaborator Knowledge Base]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
 - [[Collaboration Guidelines]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
-- [[Contact_2]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Contact_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
 - [[Project Goals]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
 - [[What Does It Do]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
 - [[What is AgentShroud_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md

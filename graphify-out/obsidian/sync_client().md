@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_dashboard.py"
+source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
 community: "app"
-location: "L41"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Sync TestClient for WebSocket tests]] - `rationale_for` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[fixture_48]] - `references` [EXTRACTED]
-- [[test_dashboard.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_41]] - `references` [EXTRACTED]
+- [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "DraftEntry"
+community: "HeuristicClassifier"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DraftEntry
+  - community/HeuristicClassifier
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_host_confusion_urls_rejected_and_never_fetched()]] - `references` [EXTRACTED]
-- [[dot-test_ssrf_unsafe_urls_rejected_before_fetch()]] - `references` [EXTRACTED]
+- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
+- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
+- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DraftEntry
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

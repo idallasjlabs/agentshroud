@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Oracle — Feedback Analyst_10]] - document - docker/config/openclaw/skills/i-oracle/README.md
-- [[Purpose_107]] - document - docker/config/openclaw/skills/i-oracle/README.md
+- [[Purpose_105]] - document - docker/config/openclaw/skills/i-oracle/README.md
 - [[Related Skills_69]] - document - docker/config/openclaw/skills/i-oracle/README.md
 - [[Usage_75]] - document - docker/config/openclaw/skills/i-oracle/README.md
 - [[openclawskillsi-oracleREADME]] - document - docker/config/openclaw/skills/i-oracle/README.md

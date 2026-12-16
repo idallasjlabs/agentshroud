@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "EdgeStore"
+community: "EdgeOAuthService"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EdgeOAuthService
 ---
 
 # ._denied()
@@ -16,4 +16,4 @@ tags:
 - [[dot-load_access_token()]] - `calls` [EXTRACTED]
 - [[EdgeOAuthService]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

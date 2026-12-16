@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "mock_stream"
+community: "_call_llm_stream"
 location: "L656"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/_call_llm_stream
 ---
 
 # test_call_llm_stream_sends_full_history()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[The full messages history (system + prior turns) is sent in the request body.]] - `rationale_for` [EXTRACTED]
 - [[_call_llm_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_48]] - `references` [EXTRACTED]
-- [[mock_stream()_10]] - `contains` [EXTRACTED]
-- [[mock_stream()_12]] - `indirect_call` [INFERRED]
+- [[asyncio_45]] - `references` [EXTRACTED]
+- [[mock_stream()_14]] - `contains` [EXTRACTED]
+- [[mock_stream()_25]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/_call_llm_stream

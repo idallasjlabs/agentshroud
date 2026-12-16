@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_egress_callback_non_dict_result_is_handled"
-location: "L5716"
+community: "FakeRBAC"
+location: "L5673"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_egress_callback_non_dict_result_is_handled
+  - community/FakeRBAC
 ---
 
 # handle_callback()
 
 ## Connections
-- [[dot-test_egress_callback_non_dict_result_is_handled()]] - `contains` [EXTRACTED]
+- [[dot-test_egress_callback_applies_queue_decision()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_egress_callback_non_dict_result_is_handled
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

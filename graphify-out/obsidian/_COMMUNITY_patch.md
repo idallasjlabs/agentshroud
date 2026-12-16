@@ -8,8 +8,8 @@ members: 62
 **Members:** 62 nodes
 
 ## Members
-- [[dot-setup_method()_4]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-setup_method()_5]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-setup_method()_1]] - code - gateway/tests/test_runtime_engines.py
+- [[dot-setup_method()_2]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-test_auto_detect_priority()]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-test_build()]] - code - gateway/tests/test_runtime_engines.py
 - [[dot-test_build_with_args()]] - code - gateway/tests/test_runtime_engines.py
@@ -80,17 +80,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_test_runtime_engines.py]]
+- 6 edges to [[_COMMUNITY_DockerEngine]]
 - 6 edges to [[_COMMUNITY_detect_runtime]]
 - 4 edges to [[_COMMUNITY_AppleContainerEngine]]
-- 4 edges to [[_COMMUNITY_DockerEngine]]
 - 4 edges to [[_COMMUNITY_PodmanEngine]]
 - 3 edges to [[_COMMUNITY_api.py]]
-- 2 edges to [[_COMMUNITY_ContainerEngine]]
-- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_ServiceManager]]
 
 ## Top bridge nodes
-- [[get_engine()]] - degree 19, connects to 9 communities
+- [[get_engine()]] - degree 19, connects to 8 communities
 - [[TestGetEngine]] - degree 10, connects to 4 communities
 - [[patch]] - degree 51, connects to 2 communities
 - [[TestDockerEngine]] - degree 25, connects to 2 communities

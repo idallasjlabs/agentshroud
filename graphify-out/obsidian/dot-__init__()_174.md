@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/consent_framework.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "ServerConfig"
-location: "L71"
+community: "call_pipeline.py"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServerConfig
+  - community/call_pipelinepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ConsentFramework]] - `method` [EXTRACTED]
+- [[dot-__init__()_175]] - `calls` [EXTRACTED]
+- [[_Denied]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServerConfig
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

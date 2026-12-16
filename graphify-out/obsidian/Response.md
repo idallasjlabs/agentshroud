@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "server.py"
+community: "A2APeerTestDouble"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/A2APeerTestDouble
 ---
 
 # Response
 
 ## Connections
-- [[firmware_bin()]] - `references` [EXTRACTED]
+- [[dot-_handle()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/PrivacyPolicyEnforcer
 ---
 
 # Enum
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
+- [[ServicePrivacy]] - `inherits` [EXTRACTED]
+- [[privacy_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

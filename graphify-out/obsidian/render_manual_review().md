@@ -12,7 +12,7 @@ tags:
 # render_manual_review()
 
 ## Connections
-- [[Any_47]] - `references` [EXTRACTED]
+- [[Any_41]] - `references` [EXTRACTED]
 - [[Render the manual-review markdown listing every unmatched entry.]] - `rationale_for` [EXTRACTED]
 - [[main()_23]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]

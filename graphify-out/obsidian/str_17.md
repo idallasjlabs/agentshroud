@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "PermissionLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/PermissionLevel
 ---
 
 # str
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
+- [[MCPTransport]] - `inherits` [EXTRACTED]
+- [[PermissionLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

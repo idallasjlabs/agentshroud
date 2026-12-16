@@ -1,23 +1,28 @@
 ---
-source_file: "gateway/security/drift_detector.py"
-type: "code"
-community: "ContainerSnapshot"
-location: "L1"
+source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
+type: "document"
+community: "drift_detector.py"
+location: "L10"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/drift_detectorpy
 ---
 
 # drift_detector.py
 
 ## Connections
-- [[ContainerSnapshot]] - `contains` [EXTRACTED]
-- [[Drift Detection — detect unauthorized container config changes. Snapshots…]] - `rationale_for` [EXTRACTED]
-- [[DriftAlert]] - `contains` [EXTRACTED]
-- [[DriftDetector]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports_from` [EXTRACTED]
-- [[test_security_integration.py]] - `imports_from` [EXTRACTED]
+- [[Configuration_25]] - `contains` [EXTRACTED]
+- [[Database Schema]] - `contains` [EXTRACTED]
+- [[Drift Categories and Severity]] - `contains` [EXTRACTED]
+- [[Environment Variables_6]] - `contains` [EXTRACTED]
+- [[Function Details_12]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_13]] - `contains` [EXTRACTED]
+- [[Mode Enforce vs Monitor_2]] - `contains` [EXTRACTED]
+- [[Purpose_133]] - `contains` [EXTRACTED]
+- [[Related_17]] - `contains` [EXTRACTED]
+- [[Responsibilities_17]] - `contains` [EXTRACTED]
+- [[Threat Model_6]] - `contains` [EXTRACTED]
+- [[drift_detector.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/document #graphify/EXTRACTED #community/drift_detectorpy

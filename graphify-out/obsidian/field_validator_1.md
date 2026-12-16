@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "CompetitiveIntelReport"
+community: "ForwardRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/ForwardRequest
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-report_id_not_empty()]] - `references` [EXTRACTED]
-- [[dot-source_not_empty()]] - `references` [EXTRACTED]
+- [[dot-body_not_empty()]] - `references` [EXTRACTED]
+- [[dot-content_not_empty()]] - `references` [EXTRACTED]
+- [[dot-path_not_empty()]] - `references` [EXTRACTED]
+- [[dot-subject_not_empty()]] - `references` [EXTRACTED]
+- [[dot-validate_base64()]] - `references` [EXTRACTED]
+- [[dot-validate_source()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

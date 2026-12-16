@@ -1,27 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "discover_upstream_versions.py"
+community: "_run_4b"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/_run_4b
 ---
 
 # Path
 
 ## Connections
-- [[_apply_row()]] - `references` [EXTRACTED]
-- [[_arg_rows()]] - `references` [EXTRACTED]
-- [[_edit()]] - `references` [EXTRACTED]
-- [[_image_rows()]] - `references` [EXTRACTED]
-- [[_pin_files()]] - `references` [EXTRACTED]
-- [[_read_env()_1]] - `references` [EXTRACTED]
-- [[_wazuh_row()]] - `references` [EXTRACTED]
-- [[apply_and_commit()]] - `references` [EXTRACTED]
-- [[apply_inventory()]] - `references` [EXTRACTED]
-- [[build_inventory()]] - `references` [EXTRACTED]
-- [[merge_green_dependabot()]] - `references` [EXTRACTED]
-- [[run_inventory()]] - `references` [EXTRACTED]
+- [[_run()_5]] - `references` [EXTRACTED]
+- [[_run_4b()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/_run_4b

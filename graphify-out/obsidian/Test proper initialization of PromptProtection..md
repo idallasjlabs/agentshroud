@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: ".test_initialization"
+community: "run"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_initialization
+  - community/run
 ---
 
 # Test proper initialization of PromptProtection.
 
 ## Connections
-- [[dot-test_initialization()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-test_initialization()_5]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_initialization
+#graphify/rationale #graphify/EXTRACTED #community/run

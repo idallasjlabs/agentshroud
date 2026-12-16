@@ -1,17 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[client()_15]] - `references` [EXTRACTED]
-- [[reset_env_and_task()]] - `references` [EXTRACTED]
+- [[dot-guard()_6]] - `references` [EXTRACTED]
+- [[dot-guard()_4]] - `references` [EXTRACTED]
+- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
+- [[dot-sandbox()]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_3]] - `references` [EXTRACTED]
+- [[dot-store()_3]] - `references` [EXTRACTED]
+- [[dot-token_validator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

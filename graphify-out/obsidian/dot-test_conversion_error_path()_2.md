@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
-location: "L497"
+community: "soc/models.py"
+location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/soc/modelspy
 ---
 
 # .test_conversion_error_path()
 
 ## Connections
-- [[TestFromDict]] - `method` [EXTRACTED]
+- [[TestFromEgressAttempt]] - `method` [EXTRACTED]
+- [[domain()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

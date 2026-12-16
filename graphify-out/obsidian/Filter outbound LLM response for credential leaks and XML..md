@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
 community: "LLMProxy"
-location: "L1802"
+location: "L1805"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Filter outbound LLM response for credential leaks and XML.
 
 ## Connections
-- [[dot-_filter_outbound()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-_filter_outbound()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/LLMProxy

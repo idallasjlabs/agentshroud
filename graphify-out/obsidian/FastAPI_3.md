@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan"
+community: "server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/serverpy
 ---
 
 # FastAPI
 
 ## Connections
-- [[lifespan()]] - `references` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[_lifespan()]] - `references` [EXTRACTED]
+- [[server.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/serverpy

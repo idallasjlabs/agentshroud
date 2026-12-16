@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "test_delegation.py"
+community: "DelegationPrivilege"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_delegationpy
+  - community/DelegationPrivilege
 ---
 
 # .test_cleanup_expired_removes_and_returns_count()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestListAndCleanup]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_delegationpy
+#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Pull Request Generator (PR)_2]] - document - docker/config/openclaw/skills/i-pr/README.md
-- [[Purpose_109]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Purpose_107]] - document - docker/config/openclaw/skills/i-pr/README.md
 - [[Related Skills_71]] - document - docker/config/openclaw/skills/i-pr/README.md
 - [[Usage_77]] - document - docker/config/openclaw/skills/i-pr/README.md
 - [[openclawskillsi-prREADME]] - document - docker/config/openclaw/skills/i-pr/README.md

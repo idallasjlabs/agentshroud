@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "code"
-community: "TestConfigValidation"
+community: "ForwardRequest"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestConfigValidation
+  - community/ForwardRequest
 ---
 
 # test_valid_sources()
@@ -16,4 +16,4 @@ tags:
 - [[Test all valid sources are accepted]] - `rationale_for` [EXTRACTED]
 - [[test_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestConfigValidation
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

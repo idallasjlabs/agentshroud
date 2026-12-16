@@ -12,7 +12,7 @@ tags:
 # Project Management (PM)
 
 ## Connections
-- [[Purpose_108]] - `contains` [EXTRACTED]
+- [[Purpose_106]] - `contains` [EXTRACTED]
 - [[Related Skills_70]] - `contains` [EXTRACTED]
 - [[Usage_76]] - `contains` [EXTRACTED]
 - [[openclawskillsi-pmREADME]] - `contains` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
 community: "LLMProxy"
-location: "L2214"
+location: "L2217"
 tags:
   - graphify/code
   - graphify/INFERRED

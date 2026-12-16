@@ -1,21 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupWorkspaceManager"
+community: "XMLLeakFilter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/XMLLeakFilter
 ---
 
 # fixture
 
 ## Connections
-- [[dot-proxy()]] - `references` [EXTRACTED]
-- [[manager()_4]] - `references` [EXTRACTED]
-- [[rbac()_5]] - `references` [EXTRACTED]
-- [[session_manager()_4]] - `references` [EXTRACTED]
-- [[shared_memory()_2]] - `references` [EXTRACTED]
-- [[teams()_4]] - `references` [EXTRACTED]
+- [[dot-xml_filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/code #graphify/EXTRACTED #community/XMLLeakFilter

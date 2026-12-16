@@ -23,8 +23,8 @@ members: 21
 - [[TestExtractFilePaths]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestIsOwner]] - code - gateway/tests/test_middleware_coverage.py
 - [[TestSetConfig]] - code - gateway/tests/test_middleware_coverage.py
-- [[_bot()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[fixture_111]] - code
+- [[_bot()]] - code - gateway/tests/test_middleware_coverage.py
+- [[fixture_95]] - code
 - [[mm()]] - code - gateway/tests/test_middleware_coverage.py
 - [[temp_workspace()_1]] - code - gateway/tests/test_middleware_coverage.py
 - [[test_middleware_coverage.py]] - code - gateway/tests/test_middleware_coverage.py
@@ -39,10 +39,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY__req]]
-- 4 edges to [[_COMMUNITY_middleware.py]]
-- 4 edges to [[_COMMUNITY__FakeRBAC]]
+- 4 edges to [[_COMMUNITY_PIIConfig]]
 - 4 edges to [[_COMMUNITY__tool_req]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY__FakeRBAC_1]]
+- 3 edges to [[_COMMUNITY_UserSessionManager]]
 - 3 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_TestScanToolResult]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]

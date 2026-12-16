@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "EdgeStore"
-location: "L52"
+community: "KeyRotationManager"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/KeyRotationManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_100]] - `calls` [EXTRACTED]
-- [[TokenRejected]] - `method` [EXTRACTED]
+- [[MockValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

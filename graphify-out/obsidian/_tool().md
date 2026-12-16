@@ -12,7 +12,7 @@ tags:
 # _tool()
 
 ## Connections
-- [[Path_35]] - `references` [EXTRACTED]
+- [[Path_33]] - `references` [EXTRACTED]
 - [[_colima()]] - `calls` [EXTRACTED]
 - [[_gate_fakes()]] - `calls` [EXTRACTED]
 - [[_prepare()]] - `calls` [EXTRACTED]

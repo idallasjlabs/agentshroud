@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ApprovalRequest"
+community: "PIIConfig"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/PIIConfig
 ---
 
 # RedactionDetail
@@ -23,10 +23,10 @@ tags:
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[TestMiddlewareIntegration]] - `uses` [INFERRED]
 - [[TestRealWorldScenarios]] - `uses` [INFERRED]
-- [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
+- [[TestToolResultSanitizer]] - `uses` [INFERRED]
 - [[_analyze_and_anonymize()]] - `calls` [EXTRACTED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 - [[sanitizer.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

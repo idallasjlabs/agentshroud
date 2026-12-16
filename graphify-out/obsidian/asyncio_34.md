@@ -1,22 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/ApprovalRequest
 ---
 
 # asyncio
 
 ## Connections
-- [[test_generic_target_returns_json_as_is()]] - `references` [EXTRACTED]
-- [[test_generic_target_sends_content_body()]] - `references` [EXTRACTED]
-- [[test_openai_empty_choices_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_malformed_response_raises_forward_error()]] - `references` [EXTRACTED]
-- [[test_openai_payload_includes_model()]] - `references` [EXTRACTED]
-- [[test_openai_target_returns_content_string()]] - `references` [EXTRACTED]
-- [[test_openai_target_sends_messages_body()]] - `references` [EXTRACTED]
+- [[dot-test_both_owner_dm_and_group_notified()]] - `references` [EXTRACTED]
+- [[dot-test_default_send_stub_returns_ok()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_no_group_side_effect()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_routes_only_to_owner()]] - `references` [EXTRACTED]
+- [[dot-test_group_chat_receives_thread_reply()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_contains_action_type()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_references_group_chat_id()]] - `references` [EXTRACTED]
+- [[dot-test_owner_receives_dm_for_group_approval()]] - `references` [EXTRACTED]
+- [[dot-test_route_approval_auto_detects_group_context()]] - `references` [EXTRACTED]
+- [[dot-test_router_works_without_send_fn()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

@@ -12,11 +12,11 @@ tags:
 # _StubForwarder
 
 ## Connections
-- [[dot-__init__()_164]] - `method` [EXTRACTED]
+- [[dot-__init__()_152]] - `method` [EXTRACTED]
 - [[dot-forward()_2]] - `method` [EXTRACTED]
 - [[Records what it was asked to forward; returns a canned response.]] - `rationale_for` [EXTRACTED]
 - [[forwarder()_1]] - `calls` [EXTRACTED]
-- [[proxy()]] - `references` [EXTRACTED]
+- [[proxy()_1]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 - [[test_agent_card_discovery_is_never_policy_gated()]] - `references` [EXTRACTED]
 - [[test_agent_card_discovery_is_still_audited()]] - `references` [EXTRACTED]

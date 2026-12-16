@@ -1,28 +1,24 @@
 ---
 type: community
-members: 67
+members: 61
 ---
 
 # sunday-upgrade-apply.sh
 
-**Members:** 67 nodes
+**Members:** 61 nodes
 
 ## Members
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - code - scripts/sunday-upgrade-apply.sh
 - [[Build one service at a time]] - rationale - scripts/sunday-upgrade-apply.sh
 - [[COMPOSE (asb compose command string)]] - code - scripts/asb
 - [[COMPOSE_CMD]] - code - scripts/sunday-upgrade-apply.sh
-- [[Compose profile gating (voicehermesfull)]] - rationale - scripts/asb
 - [[HEAD_AT_START]] - code - scripts/sunday-upgrade-apply.sh
-- [[PATH_69]] - code - scripts/sunday-upgrade-apply.sh
-- [[PROJECT (compose project name)]] - code - scripts/asb
+- [[PATH_71]] - code - scripts/sunday-upgrade-apply.sh
 - [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - rationale - scripts/sunday-upgrade-apply.sh
 - [[S15 asb _preserve_nonempty_secrets restores emptymissing values and keeps new non-empty ones]] - concept - tests/startup_smoke/test_bot_boot_static.sh
-- [[S16 asb rebuildclean-rebuild build with $_PROFILE_FLAG]] - concept - tests/startup_smoke/test_bot_boot_static.sh
 - [[Shared working-tree stability guard]] - rationale - scripts/sunday-upgrade-apply.sh
 - [[Sunday apply exit-code contract]] - rationale - scripts/sunday-upgrade-apply.sh
 - [[UPGRADE_LOCK]] - code - scripts/sunday-upgrade-apply.sh
-- [[_PROFILE_FLAG]] - code - scripts/asb
 - [[_agent_selfcheck()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_assert_agent_version()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_assert_head_unchanged()]] - code - scripts/sunday-upgrade-apply.sh
@@ -53,8 +49,6 @@ members: 67
 - [[_take_apply_lock()]] - code - scripts/sunday-upgrade-apply.sh
 - [[_ts()_1]] - code - scripts/sunday-upgrade-apply.sh
 - [[_wait_for_docker()]] - code - scripts/sunday-upgrade-apply.sh
-- [[asb clean-rebuild fullhermes]] - code - scripts/asb
-- [[asb rebuild fullhermes]] - code - scripts/asb
 - [[asb up fullhermes]] - code - scripts/asb
 - [[check_noop_gate()]] - code - scripts/sunday-upgrade-apply.sh
 - [[detects HEAD moving mid-run]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
@@ -86,14 +80,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 16 edges to [[_COMMUNITY_sunday-scan.sh]]
 - 13 edges to [[_COMMUNITY_upgrade-2026-09-21]]
+- 4 edges to [[_COMMUNITY_check-vendor-compat.sh]]
+- 4 edges to [[_COMMUNITY_asb clean-rebuild fullhermes]]
 - 2 edges to [[_COMMUNITY_plan_remediation]]
-- 2 edges to [[_COMMUNITY_check-vendor-compat.sh]]
 - 2 edges to [[_COMMUNITY_container-runtime.sh]]
-- 2 edges to [[_COMMUNITY_Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]]
 - 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]]
 
 ## Top bridge nodes
-- [[sunday-upgrade-apply.sh]] - degree 58, connects to 7 communities
+- [[sunday-upgrade-apply.sh]] - degree 58, connects to 6 communities
 - [[sunday-upgrade-apply.sh script]] - degree 30, connects to 2 communities
 - [[phase_baseline()]] - degree 15, connects to 2 communities
 - [[phase_preflight()]] - degree 14, connects to 2 communities

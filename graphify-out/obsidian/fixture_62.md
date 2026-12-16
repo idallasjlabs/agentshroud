@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPermissionManager"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/make_event
 ---
 
 # fixture
 
 ## Connections
-- [[config()]] - `references` [EXTRACTED]
-- [[mgr()_2]] - `references` [EXTRACTED]
+- [[bus()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/make_event

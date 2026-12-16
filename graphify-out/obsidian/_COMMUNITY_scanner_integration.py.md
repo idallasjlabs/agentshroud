@@ -1,15 +1,18 @@
 ---
 type: community
-members: 95
+members: 102
 ---
 
 # scanner_integration.py
 
-**Members:** 95 nodes
+**Members:** 102 nodes
 
 ## Members
 - [[dot-_all_not_run_patches()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_all_domains_have_required_fields()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
+- [[dot-test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_compliance_new_keys_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_compute_weighted_subscore_full_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_compute_weighted_subscore_zero_for_empty_map()]] - code - gateway/tests/test_scanner_integration.py
@@ -38,6 +41,7 @@ members: 95
 - [[New compliance sub-scores (EU AI Act, ISO 42001, NIST CSF, DISA STIG) appear in…]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Read and return the Docker daemon config from daemon.json, or {} if unavailable.]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if app_state has a non-None attribute with the given name.]] - rationale - gateway/security/scanner_integration.py
+- [[Return True if fluent-bit pidfile tmpfluent-bit.pid exists with a live PID.]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if running inside a Docker container (.dockerenv present).]] - rationale - gateway/security/scanner_integration.py
 - [[Return True if the named Docker container is currently in 'running' state. Uses…]] - rationale - gateway/security/scanner_integration.py
 - [[Return docker-compose.yml text for containerized-deployment evidence checks.]] - rationale - gateway/security/scanner_integration.py
@@ -66,6 +70,8 @@ members: 95
 - [[Score domain 7 Network Segmentation (0-5). 3=Docker network architecture…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 8 Secrets Management (0-5). 2=Docker secrets + key_vault…]] - rationale - gateway/security/scanner_integration.py
 - [[TestComputeScorecard_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreNetworkSegmentation_1]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSecretsManagement_1]] - code - gateway/tests/test_scanner_integration.py
 - [[_app_state_has()]] - code - gateway/security/scanner_integration.py
 - [[_compute_weighted_subscore returns 0.0 for an empty domain map.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[_compute_weighted_subscore returns 100.0 when all domains score 5.]] - rationale - gateway/tests/test_scanner_integration.py
@@ -75,6 +81,7 @@ members: 95
 - [[_evaluate_mandatory_gates()]] - code - gateway/security/scanner_integration.py
 - [[_is_container_running()]] - code - gateway/security/scanner_integration.py
 - [[_is_containerized()]] - code - gateway/security/scanner_integration.py
+- [[_is_fluent_bit_running()]] - code - gateway/security/scanner_integration.py
 - [[_read_compose_text()]] - code - gateway/security/scanner_integration.py
 - [[_read_docker_daemon_config()]] - code - gateway/security/scanner_integration.py
 - [[_score_access_control_authorization()]] - code - gateway/security/scanner_integration.py
@@ -112,25 +119,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_test_scanner_integration.py]]
-- 11 edges to [[_COMMUNITY_Any]]
+- 39 edges to [[_COMMUNITY_test_scanner_integration.py]]
+- 9 edges to [[_COMMUNITY_get_trivy_summary]]
 - 8 edges to [[_COMMUNITY_get_wazuh_summary]]
-- 6 edges to [[_COMMUNITY_get_trivy_summary]]
 - 5 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
-- 3 edges to [[_COMMUNITY_get_sbom]]
+- 3 edges to [[_COMMUNITY_get_clamav_summary]]
 - 2 edges to [[_COMMUNITY__score_secure_development]]
 - 2 edges to [[_COMMUNITY_test_soc_bots.py]]
 - 2 edges to [[_COMMUNITY_FalcoAlertWatcher]]
 - 2 edges to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_test_clamav_pipeline.py]]
 - 1 edge to [[_COMMUNITY_parse_trivy_output]]
+- 1 edge to [[_COMMUNITY_parse_clamscan_output]]
 - 1 edge to [[_COMMUNITY_get_trivy_image_summaries]]
 - 1 edge to [[_COMMUNITY_test_scorecard_scoring.py]]
 - 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
 
 ## Top bridge nodes
-- [[scanner_integration.py]] - degree 71, connects to 14 communities
-- [[compute_scorecard()]] - degree 61, connects to 8 communities
+- [[scanner_integration.py]] - degree 71, connects to 13 communities
+- [[compute_scorecard()]] - degree 61, connects to 7 communities
 - [[_app_state_has()]] - degree 23, connects to 1 community
 - [[TestComputeScorecard_1]] - degree 21, connects to 1 community
 - [[dot-_all_not_run_patches()]] - degree 18, connects to 1 community

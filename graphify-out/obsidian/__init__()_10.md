@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L169"
+community: "FakeRBAC"
+location: "L5606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/FakeRBAC
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `contains` [EXTRACTED]
+- [[dot-test_non_owner_activity_is_tracked_for_unknown_user()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

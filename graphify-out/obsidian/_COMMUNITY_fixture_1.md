@@ -11,7 +11,7 @@ members: 6
 - [[_start()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[bindir()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[checkout()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[fixture_68]] - code
+- [[fixture_53]] - code
 - [[handoff()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[lock()]] - code - gateway/tests/test_docker_overload_guards.py
 
@@ -31,6 +31,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[checkout()]] - degree 3, connects to 2 communities
 - [[_start()]] - degree 3, connects to 2 communities
-- [[fixture_68]] - degree 5, connects to 1 community
+- [[fixture_53]] - degree 5, connects to 1 community
 - [[bindir()]] - degree 3, connects to 1 community
 - [[handoff()]] - degree 2, connects to 1 community

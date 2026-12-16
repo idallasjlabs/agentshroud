@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "GroupConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupConfig
 ---
 
 # BaseModel
@@ -15,4 +15,4 @@ tags:
 - [[ProjectConfig]] - `inherits` [EXTRACTED]
 - [[TeamsConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/GroupConfig

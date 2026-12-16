@@ -12,7 +12,7 @@ tags:
 # MCP AWS Profile Configuration (MCPM-AWS-PROFILE)
 
 ## Connections
-- [[Purpose_45]] - `contains` [EXTRACTED]
+- [[Purpose_43]] - `contains` [EXTRACTED]
 - [[Related Skills_6]] - `contains` [EXTRACTED]
 - [[Usage_12]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcpm-aws-profileREADME]] - `contains` [EXTRACTED]

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/soc/services.py"
 type: "code"
 community: "ServiceManager"
-location: "L45"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .__init__()
 
 ## Connections
-- [[_FakeUnixSocket]] - `method` [EXTRACTED]
+- [[Any_17]] - `references` [EXTRACTED]
+- [[ServiceManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

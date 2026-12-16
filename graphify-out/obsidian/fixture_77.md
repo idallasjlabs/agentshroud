@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "test_tool_acl.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/test_tool_aclpy
 ---
 
 # fixture
 
 ## Connections
-- [[engine()]] - `references` [EXTRACTED]
+- [[dot-enforcer()]] - `references` [EXTRACTED]
+- [[enforcer()_1]] - `references` [EXTRACTED]
+- [[rbac()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy

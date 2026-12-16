@@ -19,7 +19,7 @@ tags:
 - [[dot-record_success()]] - `calls` [EXTRACTED]
 - [[dot-record_violation()]] - `calls` [EXTRACTED]
 - [[dot-register_agent()]] - `calls` [EXTRACTED]
-- [[TrustLevel_1]] - `calls` [EXTRACTED]
+- [[TrustLevel]] - `calls` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrustLevel

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_sanitizer"
+community: ".test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field"
 location: "L1604"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field
 ---
 
 # .test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field()
@@ -15,6 +15,6 @@ tags:
 - [[JSON message field should keep healthcheck SKILL.md text unchanged when sandbox…]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field

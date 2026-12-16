@@ -1,12 +1,12 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "AgentShroud™ Security Policy"
+community: "AgentShroud Operations Cheat Sheet"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Policy
+  - community/AgentShroud_Operations_Cheat_Sheet
 ---
 
 # AgentShroud™ Security Policy
@@ -23,7 +23,7 @@ tags:
 - [[Security Architecture_11]] - `contains` [EXTRACTED]
 - [[Security Scanning]] - `contains` [EXTRACTED]
 - [[Supported Versions]] - `contains` [EXTRACTED]
-- [[Trademark_1]] - `references` [INFERRED]
+- [[Trademark]] - `references` [INFERRED]
 - [[Upstream Agent CVE Tracking]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Policy
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Cheat_Sheet

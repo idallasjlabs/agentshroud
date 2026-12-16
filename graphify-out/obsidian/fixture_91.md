@@ -1,20 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditStore"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/PromptGuard
 ---
 
 # fixture
 
 ## Connections
-- [[dot-audit_store()]] - `references` [EXTRACTED]
-- [[dot-audit_store()_1]] - `references` [EXTRACTED]
-- [[dot-export_config()]] - `references` [EXTRACTED]
-- [[dot-store()_1]] - `references` [EXTRACTED]
-- [[dot-store()_2]] - `references` [EXTRACTED]
+- [[dot-guard()]] - `references` [EXTRACTED]
+- [[dot-ledger()]] - `references` [EXTRACTED]
+- [[dot-ledger()_1]] - `references` [EXTRACTED]
+- [[dot-pipeline()]] - `references` [EXTRACTED]
+- [[dot-pipeline()_1]] - `references` [EXTRACTED]
+- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

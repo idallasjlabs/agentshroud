@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "EdgeStore"
+community: "_ctx"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_ctx
 ---
 
 # ._idem_key()
@@ -16,4 +16,4 @@ tags:
 - [[ApprovalContext]] - `references` [EXTRACTED]
 - [[EdgeApprovals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_ctx

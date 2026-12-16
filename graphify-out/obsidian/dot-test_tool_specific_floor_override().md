@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "test_differential_pii_detector.py"
+community: "DifferentialPIIDetector"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/DifferentialPIIDetector
 ---
 
 # .test_tool_specific_floor_override()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPerToolConfiguration]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L81"
+community: "facades.py"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/facadespy
 ---
 
 # _searxng_proxy()
@@ -19,4 +19,4 @@ tags:
 - [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `calls` [EXTRACTED]
 - [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/facadespy

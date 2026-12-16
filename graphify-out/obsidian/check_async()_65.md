@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "test_mcp_proxy.py"
-location: "L498"
+community: "HTTPConnectProxy"
+location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/HTTPConnectProxy
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - `contains` [EXTRACTED]
+- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

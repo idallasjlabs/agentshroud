@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Code Review (CR)_1]] - document - docker/config/openclaw/skills/i-cr/README.md
-- [[Purpose_97]] - document - docker/config/openclaw/skills/i-cr/README.md
+- [[Purpose_95]] - document - docker/config/openclaw/skills/i-cr/README.md
 - [[Related Skills_59]] - document - docker/config/openclaw/skills/i-cr/README.md
 - [[Usage_65]] - document - docker/config/openclaw/skills/i-cr/README.md
 - [[openclawskillsi-crREADME]] - document - docker/config/openclaw/skills/i-cr/README.md

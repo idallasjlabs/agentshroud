@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
 community: "_write"
-location: "L180"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED

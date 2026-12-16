@@ -1,16 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "Path"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/Path
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_103]] - `references` [EXTRACTED]
+- [[_age()]] - `references` [EXTRACTED]
+- [[_bash()_1]] - `references` [EXTRACTED]
+- [[_block()]] - `references` [EXTRACTED]
+- [[_dev_launcher()]] - `references` [EXTRACTED]
+- [[_lock_script()]] - `references` [EXTRACTED]
+- [[_run_apply_guard()]] - `references` [EXTRACTED]
+- [[_tool()]] - `references` [EXTRACTED]
+- [[_wait_dev()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/Path

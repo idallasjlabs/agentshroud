@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy.py"
+source_file: "chatbot/test_main.py"
 type: "code"
-community: "MCPToolCall"
-location: "L615"
+community: "chatbot/main.py"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/chatbot/mainpy
 ---
 
 # .test_rate_limit_enforced()
 
 ## Connections
-- [[MCPToolCall]] - `calls` [EXTRACTED]
-- [[TestProxyRateLimiting]] - `method` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[Exceeding the rate limit returns 429.]] - `rationale_for` [EXTRACTED]
+- [[TestRateLimit]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

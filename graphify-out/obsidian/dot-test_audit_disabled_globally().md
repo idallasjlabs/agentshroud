@@ -12,7 +12,7 @@ tags:
 # .test_audit_disabled_globally()
 
 ## Connections
-- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_10]] - `calls` [EXTRACTED]
 - [[PrivacyPolicyEnforcer]] - `calls` [EXTRACTED]
 - [[TestAuditAndAlert]] - `method` [EXTRACTED]
 

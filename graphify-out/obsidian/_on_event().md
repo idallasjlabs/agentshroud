@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "SOCWebSocketHandler"
 location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_soc_realtime_coveragepy
+  - community/SOCWebSocketHandler
 ---
 
 # _on_event()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_event_fan_out()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler

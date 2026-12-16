@@ -23,7 +23,7 @@ tags:
 - [[Resource Limits_2]] - `contains` [EXTRACTED]
 - [[Secrets_3]] - `contains` [EXTRACTED]
 - [[Security Hardening_3]] - `contains` [EXTRACTED]
-- [[Summary_39]] - `contains` [EXTRACTED]
+- [[Summary_34]] - `contains` [EXTRACTED]
 - [[Volumes_3]] - `contains` [EXTRACTED]
 - [[agentshroud-gateway_1]] - `contains` [EXTRACTED]
 - [[tmpfs Mounts_1]] - `contains` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "rationale"
 community: "FakeKeychain"
-location: "L221"
+location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

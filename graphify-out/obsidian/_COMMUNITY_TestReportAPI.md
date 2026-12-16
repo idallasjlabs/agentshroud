@@ -16,8 +16,8 @@ members: 10
 - [[dot-test_unknown_report_404()]] - code - gateway/tests/test_report_store.py
 - [[Route-level POSTGET apireports through the FastAPI app (SCRUM-79).]] - rationale - gateway/tests/test_report_store.py
 - [[TestReportAPI]] - code - gateway/tests/test_report_store.py
-- [[fixture_26]] - code
-- [[store()]] - code - gateway/tests/test_report_store.py
+- [[fixture_19]] - code
+- [[store()_2]] - code - gateway/tests/test_report_store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,5 +32,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[TestReportAPI]] - degree 9, connects to 2 communities
-- [[store()]] - degree 3, connects to 2 communities
+- [[store()_2]] - degree 3, connects to 2 communities
 - [[dot-client()]] - degree 3, connects to 1 community

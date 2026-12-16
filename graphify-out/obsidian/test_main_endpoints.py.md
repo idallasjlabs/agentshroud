@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "fastapi.md"
+community: "app"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/app
 ---
 
 # test_main_endpoints.py
@@ -24,12 +24,12 @@ tags:
 - [[TestHermesDashboardPathTraversal]] - `contains` [EXTRACTED]
 - [[TestHermesDashboardProxyHeaders]] - `contains` [EXTRACTED]
 - [[TestHermesDashboardWsProxy]] - `contains` [EXTRACTED]
-- [[TestMCPProxyEndpoint_1]] - `contains` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `contains` [EXTRACTED]
 - [[TestQuarantineEndpoints]] - `contains` [EXTRACTED]
 - [[TestScanParameterAllowlists]] - `contains` [EXTRACTED]
 - [[TestStatusEndpoint]] - `contains` [EXTRACTED]
 - [[TestStreamingProxyStatusPropagation]] - `contains` [EXTRACTED]
-- [[auth_dep()_2]] - `imports` [EXTRACTED]
+- [[auth_dep()_4]] - `imports` [EXTRACTED]
 - [[fastapi]] - `imports_from` [EXTRACTED]
 - [[health.py]] - `imports_from` [EXTRACTED]
 - [[hermes_dashboard_proxy()]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[receive_security_alert()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/app

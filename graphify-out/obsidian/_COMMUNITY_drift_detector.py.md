@@ -24,8 +24,8 @@ members: 18
 - [[Related_17]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
 - [[Responsibilities_17]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
 - [[Threat Model_6]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
+- [[drift_detector.py_2]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
 - [[drift_detector.py_1]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
-- [[drift_detector.py]] - document - docs/vault/02 - Modules/Security Modules/drift_detector.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,4 +38,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[drift_detector.py]] - degree 2, connects to 1 community
+- [[drift_detector.py_1]] - degree 2, connects to 1 community

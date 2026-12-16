@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/dns_filter.py"
+source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: ".__init__"
-location: "L174"
+community: "FileSandbox"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/FileSandbox
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[dot-get_flagged_queries()]] - `calls` [EXTRACTED]
-- [[DNSFilter]] - `method` [EXTRACTED]
-- [[DNSQuery]] - `references` [EXTRACTED]
+- [[dot-get_security_violations()]] - `calls` [EXTRACTED]
+- [[FileOperation]] - `references` [EXTRACTED]
+- [[FileSandbox]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

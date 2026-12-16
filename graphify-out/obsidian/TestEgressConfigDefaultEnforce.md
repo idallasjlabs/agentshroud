@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "EgressFilter"
+community: "TestEgressFilterConfig"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressFilter
+  - community/TestEgressFilterConfig
 ---
 
 # TestEgressConfigDefaultEnforce
@@ -16,4 +16,4 @@ tags:
 - [[EgressFilterConfig]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/EXTRACTED #community/TestEgressFilterConfig

@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_asyncio_7]]
+- 4 edges to [[_COMMUNITY_asyncio_2]]
 - 2 edges to [[_COMMUNITY_AuditStore]]
 - 1 edge to [[_COMMUNITY_AuditEvent]]
 

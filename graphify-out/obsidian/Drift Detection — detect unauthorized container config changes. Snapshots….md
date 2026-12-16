@@ -12,6 +12,6 @@ tags:
 # Drift Detection — detect unauthorized container config changes. Snapshots…
 
 ## Connections
-- [[drift_detector.py_2]] - `rationale_for` [EXTRACTED]
+- [[drift_detector.py]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot

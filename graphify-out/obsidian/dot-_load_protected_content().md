@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "MiddlewareManager"
+community: "run"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/run
 ---
 
 # ._load_protected_content()
 
 ## Connections
-- [[dot-__init__()_209]] - `calls` [EXTRACTED]
+- [[dot-__init__()_219]] - `calls` [EXTRACTED]
 - [[dot-add_protected_content()]] - `calls` [EXTRACTED]
 - [[Load protected content from configured sources.]] - `rationale_for` [EXTRACTED]
 - [[PromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/run

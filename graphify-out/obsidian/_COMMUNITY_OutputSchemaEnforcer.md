@@ -8,7 +8,7 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[dot-__init__()_114]] - code - gateway/security/output_schema.py
+- [[dot-__init__()_101]] - code - gateway/security/output_schema.py
 - [[dot-_register_default_schema()]] - code - gateway/security/output_schema.py
 - [[dot-register_schema()]] - code - gateway/security/output_schema.py
 - [[dot-test_custom_schema_enforced()]] - code - gateway/tests/test_output_schema.py
@@ -18,7 +18,7 @@ members: 34
 - [[dot-test_raw_file_path_stripped()]] - code - gateway/tests/test_output_schema.py
 - [[dot-test_raw_tool_payload_stripped()]] - code - gateway/tests/test_output_schema.py
 - [[dot-test_valid_output_passes()]] - code - gateway/tests/test_output_schema.py
-- [[dot-validate()]] - code - gateway/security/output_schema.py
+- [[dot-validate()_1]] - code - gateway/security/output_schema.py
 - [[A custom schema with a stricter max_length is applied correctly.]] - rationale - gateway/tests/test_output_schema.py
 - [[Absolute file paths should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
 - [[Base64 blobs  1 KB encoded (≈ 1370 chars) should be redacted.]] - rationale - gateway/tests/test_output_schema.py
@@ -39,7 +39,7 @@ members: 34
 - [[Validate output against the named schema. Args output The agent response text…]] - rationale - gateway/security/output_schema.py
 - [[Validates outbound responses against structural schemas. Usage enforcer =…]] - rationale - gateway/security/output_schema.py
 - [[enforcer()]] - code - gateway/tests/test_output_schema.py
-- [[fixture_73]] - code
+- [[fixture_59]] - code
 - [[output_schema.py]] - code - gateway/security/output_schema.py
 - [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
 
@@ -51,8 +51,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[OutputSchemaEnforcer]] - degree 10, connects to 2 communities
+- [[OutputSchemaEnforcer]] - degree 10, connects to 1 community

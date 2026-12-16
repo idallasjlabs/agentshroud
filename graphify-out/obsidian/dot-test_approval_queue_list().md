@@ -15,6 +15,6 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Test listing pending approvals.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalEndpoints]] - `method` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/app

@@ -1,17 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyVault"
+community: "RBACConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/RBACConfig
 ---
 
 # fixture
 
 ## Connections
-- [[config()_2]] - `references` [EXTRACTED]
-- [[vault()]] - `references` [EXTRACTED]
+- [[rbac()]] - `references` [EXTRACTED]
+- [[session_manager()_1]] - `references` [EXTRACTED]
+- [[shared_memory()]] - `references` [EXTRACTED]
+- [[teams()_1]] - `references` [EXTRACTED]
+- [[tmp_workspace()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

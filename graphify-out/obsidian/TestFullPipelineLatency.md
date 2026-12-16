@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "load_config"
+community: "test_security_integration.py"
 location: "L208"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/load_config
+  - community/test_security_integrationpy
 ---
 
 # TestFullPipelineLatency
@@ -23,4 +23,4 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/load_config
+#graphify/code #graphify/INFERRED #community/test_security_integrationpy

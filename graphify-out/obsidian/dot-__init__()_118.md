@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_citation_verifier.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "DraftEntry"
-location: "L29"
+community: "EdgeStore"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DraftEntry
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeFetcher]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
+- [[Path_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DraftEntry
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

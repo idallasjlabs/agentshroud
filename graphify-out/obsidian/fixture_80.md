@@ -1,23 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestFileSandbox"
+community: "IntelReportStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/IntelReportStore
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_4]] - `references` [EXTRACTED]
-- [[dot-guard()_5]] - `references` [EXTRACTED]
-- [[dot-monitor_sandbox()]] - `references` [EXTRACTED]
-- [[dot-sandbox()]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_2]] - `references` [EXTRACTED]
-- [[dot-sanitizer()_1]] - `references` [EXTRACTED]
-- [[dot-store()_3]] - `references` [EXTRACTED]
-- [[dot-token_validator()]] - `references` [EXTRACTED]
+- [[dot-store()]] - `references` [EXTRACTED]
+- [[dot-store_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

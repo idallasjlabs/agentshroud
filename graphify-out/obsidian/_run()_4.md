@@ -15,8 +15,8 @@ tags:
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[_base_config()_1]] - `calls` [EXTRACTED]
-- [[_boom()_11]] - `contains` [EXTRACTED]
-- [[_boom()_10]] - `indirect_call` [INFERRED]
+- [[_boom()_10]] - `contains` [EXTRACTED]
+- [[_boom()_9]] - `indirect_call` [INFERRED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
 - [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `contains` [EXTRACTED]
 

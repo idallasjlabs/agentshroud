@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "AsyncMock"
+community: "_make_proxy"
 location: "L570"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AsyncMock
+  - community/_make_proxy
 ---
 
 # scan()
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_structured_field_sanitization_blocks_delivery()]] - `indirect_call` [INFERRED]
 - [[_pass_result()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AsyncMock
+#graphify/code #graphify/INFERRED #community/_make_proxy

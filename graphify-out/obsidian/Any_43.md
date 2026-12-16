@@ -1,19 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "parse_trivy_output"
+community: "EdgeOAuthService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/EdgeOAuthService
 ---
 
 # Any
 
 ## Connections
-- [[generate_summary()_1]] - `references` [EXTRACTED]
-- [[parse_trivy_output()]] - `references` [EXTRACTED]
-- [[run_trivy_scan()_2]] - `references` [EXTRACTED]
-- [[save_report()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_125]] - `references` [EXTRACTED]
+- [[dot-_issue()]] - `references` [EXTRACTED]
+- [[dot-authorize()]] - `references` [EXTRACTED]
+- [[dot-consent_view()]] - `references` [EXTRACTED]
+- [[dot-exchange_authorization_code()]] - `references` [EXTRACTED]
+- [[dot-exchange_refresh_token()]] - `references` [EXTRACTED]
+- [[dot-get_client()_1]] - `references` [EXTRACTED]
+- [[dot-load_access_token()]] - `references` [EXTRACTED]
+- [[dot-load_authorization_code()]] - `references` [EXTRACTED]
+- [[dot-load_refresh_token()]] - `references` [EXTRACTED]
+- [[dot-register_client()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

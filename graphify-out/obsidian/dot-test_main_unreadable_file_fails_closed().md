@@ -12,10 +12,10 @@ tags:
 # .test_main_unreadable_file_fails_closed()
 
 ## Connections
-- [[Path_34]] - `references` [EXTRACTED]
+- [[Path_32]] - `references` [EXTRACTED]
 - [[TestScanEntrypointInProcess]] - `method` [EXTRACTED]
 - [[_write_tree()]] - `calls` [EXTRACTED]
-- [[boom()_4]] - `contains` [EXTRACTED]
-- [[boom()_3]] - `indirect_call` [INFERRED]
+- [[boom()_5]] - `contains` [EXTRACTED]
+- [[boom()_4]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

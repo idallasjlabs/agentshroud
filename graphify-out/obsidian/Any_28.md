@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPermissionManager"
+community: "soc_correlation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/soc_correlationpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_4]] - `references` [EXTRACTED]
+- [[dot-to_dict()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/soc_correlationpy

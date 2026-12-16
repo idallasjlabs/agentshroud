@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "rationale"
-community: "lifespan.py"
+community: "test_e2e_proxy.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_e2e_proxypy
 ---
 
 # Tests for the canary verification system.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_canary.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy

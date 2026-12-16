@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "_write"
+community: "fixture"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_write
+  - community/fixture
 ---
 
 # fixture
 
 ## Connections
-- [[_no_enable_env()]] - `references` [EXTRACTED]
+- [[bindir()]] - `references` [EXTRACTED]
+- [[checkout()]] - `references` [EXTRACTED]
+- [[handoff()]] - `references` [EXTRACTED]
+- [[lock()]] - `references` [EXTRACTED]
+- [[viewer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_write
+#graphify/code #graphify/EXTRACTED #community/fixture

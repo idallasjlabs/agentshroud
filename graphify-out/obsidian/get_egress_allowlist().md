@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EgressAllowlistResponse]] - `calls` [EXTRACTED]
 - [[Get current egress allowlist configuration.]] - `rationale_for` [EXTRACTED]
-- [[get_2]] - `references` [EXTRACTED]
+- [[get_3]] - `references` [EXTRACTED]
 - [[get_egress_config()]] - `calls` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 

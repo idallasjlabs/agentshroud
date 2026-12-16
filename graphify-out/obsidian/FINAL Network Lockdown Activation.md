@@ -16,7 +16,7 @@ tags:
 - [[Changes_5]] - `contains` [EXTRACTED]
 - [[Plan AgentShroud Security Hardening — Real Agent Containment]] - `contains` [EXTRACTED]
 - [[Pre-Flight Checklist]] - `contains` [EXTRACTED]
-- [[Verification_3]] - `contains` [EXTRACTED]
-- [[Verification_9]] - `contains` [EXTRACTED]
+- [[Verification_4]] - `contains` [EXTRACTED]
+- [[Verification_10]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment

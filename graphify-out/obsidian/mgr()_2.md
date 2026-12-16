@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "MCPPermissionManager"
+community: "PermissionLevel"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/PermissionLevel
 ---
 
 # mgr()
 
 ## Connections
 - [[MCPPermissionManager]] - `uses` [INFERRED]
-- [[fixture_62]] - `references` [EXTRACTED]
+- [[fixture_96]] - `references` [EXTRACTED]
 - [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

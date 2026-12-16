@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "._fake_aiohttp"
-location: "L263"
+community: "test_benchmark_regression.py"
+location: "L902"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_fake_aiohttp
+  - community/test_benchmark_regressionpy
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-_fake_aiohttp()]] - `contains` [EXTRACTED]
+- [[_fake_contributor_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_fake_aiohttp
+#graphify/code #graphify/EXTRACTED #community/test_benchmark_regressionpy

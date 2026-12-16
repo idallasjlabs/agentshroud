@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_delete()]] - `calls` [EXTRACTED]
 - [[_get()]] - `calls` [EXTRACTED]
-- [[_post()_1]] - `calls` [EXTRACTED]
+- [[_post()]] - `calls` [EXTRACTED]
 - [[_put()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 

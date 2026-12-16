@@ -1,28 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "test_progressive_lockdown.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/test_progressive_lockdownpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_complete_user_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_cross_session_blocking()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_file_path_isolation()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_normalizes_invisible_unicode()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_own_workspace_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_middleware_user_identification()]] - `references` [EXTRACTED]
-- [[dot-test_multi_turn_block_reason_hides_score()]] - `references` [EXTRACTED]
-- [[dot-test_owner_admin_access()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_conversation_logging()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_session_context_injection()]] - `references` [EXTRACTED]
-- [[dot-test_webhook_user_id_extraction()]] - `references` [EXTRACTED]
+- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `references` [EXTRACTED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `references` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

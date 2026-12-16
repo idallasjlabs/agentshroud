@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "._relay"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/_relay
 ---
 
 # ._agent_id_for_peer()
@@ -16,4 +16,4 @@ tags:
 - [[HTTPConnectProxy]] - `method` [EXTRACTED]
 - [[Resolve source IP to a bot_id; lazily extends registry via DNS. The startup…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/_relay

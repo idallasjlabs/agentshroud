@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "mock_stream"
-location: "L602"
+community: "AgentTarget"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/AgentTarget
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_llm_stream_resp()]] - `calls` [EXTRACTED]
-- [[test_call_llm_stream_flushes_trailing_fragment()]] - `contains` [EXTRACTED]
+- [[_mock_stream_response()]] - `calls` [EXTRACTED]
+- [[test_stream_raises_forward_error_on_http_status_error()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

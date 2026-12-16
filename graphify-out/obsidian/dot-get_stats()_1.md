@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/ingest_api/event_bus.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L95"
+community: "._check_impl"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/_check_impl
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
-- [[EventBus]] - `method` [EXTRACTED]
+- [[dot-get_log()]] - `calls` [EXTRACTED]
+- [[dot-get_top_destinations()]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[Get summary statistics of egress attempts.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/_check_impl

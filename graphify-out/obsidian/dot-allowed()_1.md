@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L71"
+community: "a2a_policy.py"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/a2a_policypy
 ---
 
 # .allowed()
 
 ## Connections
-- [[MCPPolicyDecision]] - `method` [EXTRACTED]
+- [[A2APolicyDecision]] - `method` [EXTRACTED]
 - [[True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on its own —…_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/a2a_policypy

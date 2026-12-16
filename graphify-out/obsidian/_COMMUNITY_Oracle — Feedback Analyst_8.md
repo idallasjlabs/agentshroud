@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Oracle — Feedback Analyst_8]] - document - .agents/skills/oracle/README.md
-- [[Purpose_64]] - document - .agents/skills/oracle/README.md
+- [[Purpose_62]] - document - .agents/skills/oracle/README.md
 - [[Related Skills_26]] - document - .agents/skills/oracle/README.md
 - [[Usage_32]] - document - .agents/skills/oracle/README.md
 - [[oracleREADME]] - document - .agents/skills/oracle/README.md

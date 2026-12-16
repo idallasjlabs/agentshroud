@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_permissions.py"
 type: "rationale"
-community: "MCPPermissionManager"
+community: "PermissionLevel"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/PermissionLevel
 ---
 
 # Tests for MCP permission system.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_mcp_permissions.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/rationale #graphify/EXTRACTED #community/PermissionLevel

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "GroupApprovalRouter"
 location: "L108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/GroupApprovalRouter
 ---
 
 # Return True if agent_id represents a Telegram group workspace.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-is_group_context()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/GroupApprovalRouter

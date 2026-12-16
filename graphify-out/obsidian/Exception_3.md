@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_skills_reload_impl"
+community: "ReportIntegrityError"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_skills_reload_impl
+  - community/ReportIntegrityError
 ---
 
 # Exception
 
 ## Connections
-- [[SkillGuardBlocked]] - `inherits` [EXTRACTED]
+- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl
+#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError

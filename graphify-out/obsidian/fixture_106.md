@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_edge.py"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[client()_14]] - `references` [EXTRACTED]
-- [[edge()_1]] - `references` [EXTRACTED]
-- [[holder()]] - `references` [EXTRACTED]
-- [[state()]] - `references` [EXTRACTED]
+- [[enforce_config()]] - `references` [EXTRACTED]
+- [[middleware_manager()]] - `references` [EXTRACTED]
+- [[strict_sandbox()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

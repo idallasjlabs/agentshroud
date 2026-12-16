@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "MemoryLifecycleConfig"
+community: "test_memory_lifecycle.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryLifecycleConfig
+  - community/test_memory_lifecyclepy
 ---
 
 # memory_lifecycle.py
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ContentThreat]] - `contains` [EXTRACTED]
 - [[ContentThreatType]] - `contains` [EXTRACTED]
-- [[Enum_12]] - `imports_from` [EXTRACTED]
+- [[Enum_23]] - `imports_from` [EXTRACTED]
 - [[MemoryLifecycleConfig]] - `imports` [EXTRACTED]
 - [[MemoryLifecycleManager]] - `contains` [EXTRACTED]
 - [[RetentionAction]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleConfig
+#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

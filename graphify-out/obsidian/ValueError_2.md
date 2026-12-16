@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ScanResult"
+community: "call_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/call_pipelinepy
 ---
 
 # ValueError
 
 ## Connections
-- [[SkillScanError]] - `inherits` [EXTRACTED]
+- [[ProfileError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

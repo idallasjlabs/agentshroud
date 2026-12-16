@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_delegation.py"
+source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Delegation"
-location: "L192"
+community: "test_session_manager.py"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Delegation
+  - community/test_session_managerpy
 ---
 
 # TestSerialization
 
 ## Connections
-- [[dot-test_delegation_to_dict_and_back()]] - `method` [EXTRACTED]
-- [[Delegation]] - `uses` [INFERRED]
-- [[DelegationPrivilege]] - `uses` [INFERRED]
-- [[test_delegation.py]] - `contains` [EXTRACTED]
+- [[dot-test_session_to_dict_and_back()]] - `method` [EXTRACTED]
+- [[UserSession]] - `uses` [INFERRED]
+- [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Delegation
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

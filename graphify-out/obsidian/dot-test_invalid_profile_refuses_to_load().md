@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
 community: "_write"
-location: "L114"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,6 +15,6 @@ tags:
 - [[TestFailClosed]] - `method` [EXTRACTED]
 - [[_variant()]] - `calls` [EXTRACTED]
 - [[_write()]] - `calls` [EXTRACTED]
-- [[parametrize_15]] - `references` [EXTRACTED]
+- [[parametrize_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_write

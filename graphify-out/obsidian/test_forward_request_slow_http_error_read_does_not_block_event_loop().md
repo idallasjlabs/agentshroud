@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Same freeze, but on the HTTPError branch's e.read() — also moved off the event…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_85]] - `references` [EXTRACTED]
+- [[asyncio_84]] - `references` [EXTRACTED]
 - [[canary()]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_82]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_81]] - `indirect_call` [INFERRED]

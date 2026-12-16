@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_sync"
+community: "ToolChainAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sync
+  - community/ToolChainAnalyzer
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_insert_adds_exactly_n_entries_and_still_parses()]] - `references` [EXTRACTED]
-- [[dot-test_string_literals_match_black_quote_preference()]] - `references` [EXTRACTED]
+- [[dot-test_shell_bleed_bypass_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sync
+#graphify/code #graphify/EXTRACTED #community/ToolChainAnalyzer

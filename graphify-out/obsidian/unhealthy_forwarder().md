@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ForwarderConfig]] - `uses` [INFERRED]
 - [[HTTPForwarder]] - `uses` [INFERRED]
-- [[fixture_44]] - `references` [EXTRACTED]
+- [[fixture_32]] - `references` [EXTRACTED]
 - [[test_canary.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

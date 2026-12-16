@@ -30,10 +30,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_ApprovalHardening]]
-- 3 edges to [[_COMMUNITY_ApprovalHardeningConfig]]
 - 3 edges to [[_COMMUNITY_DeceptionDetection]]
+- 3 edges to [[_COMMUNITY_ApprovalHardeningConfig]]
 - 1 edge to [[_COMMUNITY_TestApprovalHardening]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 
 ## Top bridge nodes
 - [[test_approval_hardening.py]] - degree 9, connects to 4 communities

@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Message sent via Telegram includes a Container Image Scans section.]] - `rationale_for` [EXTRACTED]
 - [[TestRunAndSendCveReportImageScans]] - `method` [EXTRACTED]
-- [[_fake_send()_12]] - `contains` [EXTRACTED]
+- [[_fake_send()_14]] - `contains` [EXTRACTED]
 - [[_fake_send()_8]] - `indirect_call` [INFERRED]
 - [[_fake_trivy_scan()_3]] - `contains` [EXTRACTED]
 - [[_fake_trivy_scan()_5]] - `indirect_call` [INFERRED]
-- [[asyncio_62]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

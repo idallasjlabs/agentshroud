@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-from_source()]] - `calls` [EXTRACTED]
-- [[Path_52]] - `references` [EXTRACTED]
+- [[Path_34]] - `references` [EXTRACTED]
 - [[Read every manifest entry under source, failing CLOSED on unreadable files.…]] - `rationale_for` [EXTRACTED]
 - [[SkillsManifest]] - `uses` [INFERRED]
-- [[main()_30]] - `calls` [EXTRACTED]
+- [[main()_21]] - `calls` [EXTRACTED]
 - [[scan.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ScanResult

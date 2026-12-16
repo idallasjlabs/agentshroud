@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "multi_host_test.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/multi_host_testpy
 ---
 
 # Enum
 
 ## Connections
-- [[Action]] - `inherits` [EXTRACTED]
-- [[Resource]] - `inherits` [EXTRACTED]
-- [[rbac.py]] - `imports_from` [EXTRACTED]
+- [[HostStatus]] - `inherits` [EXTRACTED]
+- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/multi_host_testpy

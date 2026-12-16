@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_api_contract_fuzz.py"
+community: "test_config_validation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_api_contract_fuzzpy
+  - community/test_config_validationpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_endpoint_survives_adversarial_body()]] - `references` [EXTRACTED]
+- [[dot-test_file_exists()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/test_config_validationpy

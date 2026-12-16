@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "management.py"
+community: "decide_approval"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/decide_approval
 ---
 
 # post
 
 ## Connections
-- [[rotate_credential()]] - `references` [EXTRACTED]
+- [[decide_approval()]] - `references` [EXTRACTED]
+- [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/decide_approval

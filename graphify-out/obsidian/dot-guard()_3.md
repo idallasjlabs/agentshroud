@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_context_guard.py"
+source_file: "gateway/tests/test_metadata_guard.py"
 type: "code"
-community: "TestSourceTagging"
-location: "L57"
+community: "deep_security_test"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSourceTagging
+  - community/deep_security_test
 ---
 
 # .guard()
 
 ## Connections
-- [[ContextGuard]] - `calls` [EXTRACTED]
-- [[TestSourceTagging]] - `method` [EXTRACTED]
-- [[fixture_43]] - `references` [EXTRACTED]
+- [[MetadataGuard]] - `calls` [EXTRACTED]
+- [[TestDocumentTagging]] - `method` [EXTRACTED]
+- [[fixture_100]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSourceTagging
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

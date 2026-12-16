@@ -12,7 +12,7 @@ tags:
 # MCP Doctor (MCPM-DOCTOR)
 
 ## Connections
-- [[Purpose_80]] - `contains` [EXTRACTED]
+- [[Purpose_78]] - `contains` [EXTRACTED]
 - [[Related Skills_42]] - `contains` [EXTRACTED]
 - [[Usage_48]] - `contains` [EXTRACTED]
 - [[hermesskillsi-mcpm-doctorREADME]] - `contains` [EXTRACTED]

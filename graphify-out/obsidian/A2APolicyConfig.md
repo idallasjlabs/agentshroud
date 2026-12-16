@@ -12,9 +12,9 @@ tags:
 # A2APolicyConfig
 
 ## Connections
-- [[dot-__init__()_166]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_3]] - `method` [EXTRACTED]
-- [[dot-from_dict()_7]] - `method` [EXTRACTED]
+- [[dot-__init__()_200]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_5]] - `method` [EXTRACTED]
+- [[dot-from_dict()_9]] - `method` [EXTRACTED]
 - [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
 - [[Declarative A2A security policy. Loaded from the ``a2a_policy`` section of…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]

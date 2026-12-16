@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "load_config"
+community: "ingest_api/config.py"
 location: "L56"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/load_config
+  - community/ingest_api/configpy
 ---
 
 # test_config_with_ssh()
@@ -20,4 +20,4 @@ tags:
 - [[fixture_136]] - `references` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/load_config
+#graphify/code #graphify/INFERRED #community/ingest_api/configpy

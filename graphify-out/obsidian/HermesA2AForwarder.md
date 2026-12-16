@@ -12,8 +12,8 @@ tags:
 # HermesA2AForwarder
 
 ## Connections
-- [[dot-__init__()_165]] - `method` [EXTRACTED]
-- [[dot-close()_18]] - `method` [EXTRACTED]
+- [[dot-__init__()_199]] - `method` [EXTRACTED]
+- [[dot-close()_20]] - `method` [EXTRACTED]
 - [[dot-forward()_3]] - `method` [EXTRACTED]
 - [[Real HTTP forwarder to Hermes's internal A2A JSON-RPC listener. Matches the…]] - `rationale_for` [EXTRACTED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]

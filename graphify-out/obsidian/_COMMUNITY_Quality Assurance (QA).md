@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_112]] - document - docker/config/openclaw/skills/i-qa/README.md
+- [[Purpose_110]] - document - docker/config/openclaw/skills/i-qa/README.md
 - [[Quality Assurance (QA)]] - document - docker/config/openclaw/skills/i-qa/README.md
 - [[Related Skills_74]] - document - docker/config/openclaw/skills/i-qa/README.md
 - [[Usage_80]] - document - docker/config/openclaw/skills/i-qa/README.md

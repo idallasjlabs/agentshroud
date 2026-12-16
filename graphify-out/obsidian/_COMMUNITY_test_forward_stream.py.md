@@ -35,8 +35,8 @@ members: 57
 - [[_sentences_from_deltas()]] - code - gateway/ingest_api/routes/forward.py
 - [[_stream()_1]] - code - gateway/tests/test_forward_stream.py
 - [[_target()]] - code - gateway/tests/test_forward_stream.py
-- [[asyncio_89]] - code
-- [[parametrize_36]] - code
+- [[asyncio_88]] - code
+- [[parametrize_37]] - code
 - [[process_outbound()_21]] - code - gateway/tests/test_forward_stream.py
 - [[process_outbound()_22]] - code - gateway/tests/test_forward_stream.py
 - [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - code - gateway/tests/test_forward_stream.py
@@ -74,16 +74,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_AgentTarget]]
-- 8 edges to [[_COMMUNITY_forward.py]]
+- 9 edges to [[_COMMUNITY_AgentTarget]]
+- 6 edges to [[_COMMUNITY_ForwardRequest]]
+- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 4 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_TestConfigValidation]]
 - 2 edges to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_ApprovalRequest]]
+- 1 edge to [[_COMMUNITY_make_event]]
 
 ## Top bridge nodes
-- [[test_forward_stream.py]] - degree 44, connects to 5 communities
+- [[test_forward_stream.py]] - degree 44, connects to 4 communities
 - [[_resolve_user_trust_level()]] - degree 12, connects to 3 communities
 - [[_make_stream_app_state()]] - degree 15, connects to 2 communities
 - [[test_forward_stream_rejects_non_openai_compat_target()]] - degree 5, connects to 2 communities

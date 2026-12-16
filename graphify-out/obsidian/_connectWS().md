@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_handleWSEvent()]] - `calls` [EXTRACTED]
-- [[_post()_1]] - `calls` [EXTRACTED]
+- [[_post()]] - `calls` [EXTRACTED]
 - [[_setWSStatus()]] - `calls` [EXTRACTED]
 - [[_showLoginModal()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]

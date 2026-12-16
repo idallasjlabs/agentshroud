@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "TestKeyLeakDetection"
+community: "SecurityPipeline"
 location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyLeakDetection
+  - community/SecurityPipeline
 ---
 
 # ._make_vault_pipeline()
@@ -21,6 +21,6 @@ tags:
 - [[KeyVault]] - `calls` [EXTRACTED]
 - [[KeyVaultConfig]] - `calls` [EXTRACTED]
 - [[SecurityPipeline]] - `calls` [EXTRACTED]
-- [[TestKeyLeakDetection_1]] - `method` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyLeakDetection
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

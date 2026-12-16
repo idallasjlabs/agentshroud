@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L93"
+community: "facades.py"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/facadespy
 ---
 
 # ._age_hours()
 
 ## Connections
-- [[dot-run()_2]] - `calls` [EXTRACTED]
+- [[dot-run()_8]] - `calls` [EXTRACTED]
 - [[PkeStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/facadespy

@@ -12,7 +12,7 @@ tags:
 # _post_stream()
 
 ## Connections
-- [[app()_1]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 - [[test_forward_stream_503_when_no_pipeline_configured()]] - `calls` [EXTRACTED]
 - [[test_forward_stream_drops_credential_bearing_sentence()]] - `calls` [EXTRACTED]

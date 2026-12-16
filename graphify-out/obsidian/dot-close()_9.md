@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "EdgeStore"
-location: "L77"
+community: "ServiceManager"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/ServiceManager
 ---
 
 # .close()
 
 ## Connections
-- [[EdgeService]] - `method` [EXTRACTED]
+- [[_FakeUnixSocket]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

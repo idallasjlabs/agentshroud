@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressAction"
+community: "_make_filter"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/_make_filter
 ---
 
 # _make_filter()
@@ -16,7 +16,7 @@ tags:
 - [[dot-test_allowed_cidr()]] - `calls` [EXTRACTED]
 - [[dot-test_allowed_domain_passes()]] - `calls` [EXTRACTED]
 - [[dot-test_allowed_domain_still_allowed_in_monitor()]] - `calls` [EXTRACTED]
-- [[dot-test_allowed_ip()_1]] - `calls` [EXTRACTED]
+- [[dot-test_allowed_ip()]] - `calls` [EXTRACTED]
 - [[dot-test_attempt_fields()]] - `calls` [EXTRACTED]
 - [[dot-test_bare_hostname()]] - `calls` [EXTRACTED]
 - [[dot-test_denied_domain_overrides_allow()]] - `calls` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[EgressFilterConfig]] - `calls` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/_make_filter

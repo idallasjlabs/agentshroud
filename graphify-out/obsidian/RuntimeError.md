@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_service_routes.py"
+community: "KillSwitchError"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/KillSwitchError
 ---
 
 # RuntimeError
 
 ## Connections
-- [[DescriptorIntegrityError]] - `inherits` [EXTRACTED]
+- [[KillSwitchError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchError

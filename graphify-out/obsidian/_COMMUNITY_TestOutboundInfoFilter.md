@@ -25,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_OutboundInfoFilter]]
 - 2 edges to [[_COMMUNITY_dot-test_performance]]
 - 1 edge to [[_COMMUNITY_dot-test_common_tools_not_filtered]]
 - 1 edge to [[_COMMUNITY_dot-test_telegram_user_id_filtering]]
@@ -33,7 +33,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-test_credential_path_filtering]]
 - 1 edge to [[_COMMUNITY_dot-test_operational_path_filtering]]
 - 1 edge to [[_COMMUNITY_dot-test_code_block_filtering]]
-- 1 edge to [[_COMMUNITY_dot-setup_method]]
+- 1 edge to [[_COMMUNITY_dot-setup_method_1]]
 - 1 edge to [[_COMMUNITY_dot-test_partial_xml_tool_tag_is_filtered]]
 - 1 edge to [[_COMMUNITY_dot-test_collaborator_name_filtering]]
 - 1 edge to [[_COMMUNITY_dot-test_admin_private_service_data_redacted]]
@@ -43,7 +43,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-test_monitor_mode]]
 - 1 edge to [[_COMMUNITY_dot-test_initialization_with_config]]
 - 1 edge to [[_COMMUNITY_dot-test_risk_classification]]
-- 1 edge to [[_COMMUNITY_dot-test_edge_cases_1]]
+- 1 edge to [[_COMMUNITY_dot-test_edge_cases]]
 - 1 edge to [[_COMMUNITY_dot-test_pattern_overlaps]]
 - 1 edge to [[_COMMUNITY_dot-test_context_aware_user_id_filtering]]
 - 1 edge to [[_COMMUNITY_dot-test_tailscale_hostname_filtering]]

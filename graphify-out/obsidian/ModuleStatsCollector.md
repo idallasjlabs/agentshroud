@@ -12,7 +12,7 @@ tags:
 # ModuleStatsCollector
 
 ## Connections
-- [[dot-__init__()_76]] - `method` [EXTRACTED]
+- [[dot-__init__()_81]] - `method` [EXTRACTED]
 - [[dot-record()]] - `method` [EXTRACTED]
 - [[dot-reset()_1]] - `method` [EXTRACTED]
 - [[dot-snapshot()]] - `method` [EXTRACTED]

@@ -1,20 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "test_us_ssn_regex_tightened.py"
+community: "test_clamav_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_us_ssn_regex_tightenedpy
+  - community/test_clamav_pipelinepy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_cve_dense_report_body_preserved()]] - `references` [EXTRACTED]
-- [[test_cve_pattern_not_flagged_as_ssn()]] - `references` [EXTRACTED]
-- [[test_cve_with_five_digit_suffix_not_flagged()]] - `references` [EXTRACTED]
-- [[test_real_ssn_still_flagged()]] - `references` [EXTRACTED]
-- [[test_ssn_at_start_of_string_still_flagged()]] - `references` [EXTRACTED]
+- [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_clamav_clean_payload()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_error_fail_open()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_malware_blocked()]] - `references` [EXTRACTED]
+- [[test_pipeline_clamav_not_configured()]] - `references` [EXTRACTED]
+- [[test_pipeline_short_base64_not_scanned()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_binary_not_found()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_clean()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_empty_input()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_infected()]] - `references` [EXTRACTED]
+- [[test_scan_bytes_timeout()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_us_ssn_regex_tightenedpy
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

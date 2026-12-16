@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-recommendation()]] - `references` [EXTRACTED]
-- [[IntEnum_3]] - `inherits` [EXTRACTED]
+- [[IntEnum_1]] - `inherits` [EXTRACTED]
 - [[TestAggregation]] - `uses` [INFERRED]
 - [[TestCleanSkill]] - `uses` [INFERRED]
 - [[What the caller should do with the scanned skill.]] - `rationale_for` [EXTRACTED]
-- [[main()_30]] - `uses` [INFERRED]
+- [[main()_21]] - `uses` [INFERRED]
 - [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]

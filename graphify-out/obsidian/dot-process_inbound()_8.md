@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "PassthroughPipeline"
-location: "L60"
+community: "BlockingPipeline"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/BlockingPipeline
 ---
 
 # .process_inbound()
@@ -15,4 +15,4 @@ tags:
 - [[FakePipelineResult_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/BlockingPipeline

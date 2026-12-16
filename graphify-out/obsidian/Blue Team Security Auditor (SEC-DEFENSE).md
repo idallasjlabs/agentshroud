@@ -12,7 +12,7 @@ tags:
 # Blue Team Security Auditor (SEC-DEFENSE)
 
 ## Connections
-- [[Purpose_67]] - `contains` [EXTRACTED]
+- [[Purpose_65]] - `contains` [EXTRACTED]
 - [[Related Skills_29]] - `contains` [EXTRACTED]
 - [[Usage_35]] - `contains` [EXTRACTED]
 - [[sec-defenseREADME]] - `contains` [EXTRACTED]

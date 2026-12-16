@@ -12,7 +12,7 @@ tags:
 # _log_audit()
 
 ## Connections
-- [[Any_87]] - `references` [EXTRACTED]
+- [[Any_80]] - `references` [EXTRACTED]
 - [[AuditLogEntry]] - `calls` [EXTRACTED]
 - [[AuditResult]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]

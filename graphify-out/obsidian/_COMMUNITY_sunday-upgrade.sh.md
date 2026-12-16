@@ -1,14 +1,15 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # sunday-upgrade.sh
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[PATH_23]] - code - scripts/sunday-upgrade.sh
+- [[PATH_25]] - code - scripts/sunday-upgrade.sh
+- [[SUNDAY_SESSION_ID]] - code - scripts/sunday-upgrade.sh
 - [[_check_dialog()]] - code - scripts/sunday-upgrade.sh
 - [[_notify_on_exit()]] - code - scripts/sunday-upgrade.sh
 - [[_other_run_live()]] - code - scripts/sunday-upgrade.sh

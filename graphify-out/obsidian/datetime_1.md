@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EnvelopeSigner"
+community: "archive_old_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/archive_old_events
 ---
 
 # datetime
 
 ## Connections
-- [[dot-__init__()_27]] - `references` [EXTRACTED]
-- [[facades.py]] - `imports_from` [EXTRACTED]
+- [[archive_old_events()]] - `references` [EXTRACTED]
+- [[audit_archive.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

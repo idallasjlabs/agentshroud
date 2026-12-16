@@ -1,18 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "._validate_network_definitions"
+community: "daily_cve_report.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_validate_network_definitions
+  - community/daily_cve_reportpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_parse_service_network_config()]] - `references` [EXTRACTED]
-- [[dot-_validate_network_definitions()]] - `references` [EXTRACTED]
-- [[dot-get_security_report()]] - `references` [EXTRACTED]
+- [[check_upstream_cves()]] - `references` [EXTRACTED]
+- [[format_cve_report()]] - `references` [EXTRACTED]
+- [[format_upstream_cve_alert()]] - `references` [EXTRACTED]
+- [[run_and_send_cve_report()]] - `references` [EXTRACTED]
+- [[run_upstream_cve_check()]] - `references` [EXTRACTED]
+- [[run_upstream_cve_check_all_agents()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_validate_network_definitions
+#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy

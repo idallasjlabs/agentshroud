@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_chat_completions_alias.py"
+community: "test_session_manager.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_chat_completions_aliaspy
+  - community/test_session_managerpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_2]] - `references` [EXTRACTED]
+- [[mgr()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_chat_completions_aliaspy
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

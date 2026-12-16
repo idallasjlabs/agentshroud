@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "InstructionEnvelope"
+community: "SecurityPipeline"
 location: "L541"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InstructionEnvelope
+  - community/SecurityPipeline
 ---
 
 # .test_signer_failure_never_blocks()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestEnvelopeSignerInPipeline]] - `method` [EXTRACTED]
 - [[_make_signer_pipeline()]] - `calls` [EXTRACTED]
-- [[asyncio_22]] - `references` [EXTRACTED]
+- [[asyncio_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InstructionEnvelope
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

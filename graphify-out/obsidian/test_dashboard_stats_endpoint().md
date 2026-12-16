@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[GET dashboardstats returns JSON stats]] - `rationale_for` [EXTRACTED]
-- [[asyncio_30]] - `references` [EXTRACTED]
+- [[asyncio_70]] - `references` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboardpy

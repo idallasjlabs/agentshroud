@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan"
+community: "lifespan.py"
 location: "L108"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespan
+  - community/lifespanpy
 ---
 
 # lifespan()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-build_full_mesh()]] - `calls` [EXTRACTED]
 - [[dot-default()]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_4]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_6]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_5]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
 - [[AgentRegistry]] - `uses` [INFERRED]
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[AlertTelegramRelay]] - `uses` [INFERRED]
@@ -45,7 +45,7 @@ tags:
 - [[EnvelopeSigner]] - `uses` [INFERRED]
 - [[EventBus]] - `uses` [INFERRED]
 - [[FalcoAlertWatcher]] - `uses` [INFERRED]
-- [[FastAPI_3]] - `references` [EXTRACTED]
+- [[FastAPI_2]] - `references` [EXTRACTED]
 - [[FastAPI lifespan - startup and shutdown]] - `rationale_for` [EXTRACTED]
 - [[GroupRegistry]] - `uses` [INFERRED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
@@ -84,7 +84,7 @@ tags:
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[ToolResultInjectionScanner]] - `uses` [INFERRED]
-- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
@@ -110,13 +110,13 @@ tags:
 - [[_wazuh_periodic()]] - `contains` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[check_monitor_mode_warnings()]] - `calls` [EXTRACTED]
-- [[client()_6]] - `calls` [INFERRED]
-- [[client()_13]] - `calls` [INFERRED]
-- [[client()_8]] - `calls` [INFERRED]
-- [[client()]] - `calls` [INFERRED]
-- [[client()_16]] - `calls` [INFERRED]
+- [[client()_15]] - `calls` [INFERRED]
+- [[client()_11]] - `calls` [INFERRED]
 - [[client()_17]] - `calls` [INFERRED]
-- [[client()_10]] - `calls` [INFERRED]
+- [[client()_4]] - `calls` [INFERRED]
+- [[client()_14]] - `calls` [INFERRED]
+- [[client()_5]] - `calls` [INFERRED]
+- [[client()_6]] - `calls` [INFERRED]
 - [[config_watcher()]] - `calls` [EXTRACTED]
 - [[configure_rules()]] - `calls` [EXTRACTED]
 - [[get_module_mode()]] - `calls` [EXTRACTED]
@@ -132,4 +132,4 @@ tags:
 - [[start_edge_forwarder()]] - `calls` [EXTRACTED]
 - [[test_lifespan_initialization()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/lifespan
+#graphify/code #graphify/INFERRED #community/lifespanpy

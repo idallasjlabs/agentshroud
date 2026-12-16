@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "get_wazuh_summary"
+community: "FalcoAlertWatcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_wazuh_summary
+  - community/FalcoAlertWatcher
 ---
 
 # datetime
 
 ## Connections
+- [[falco_monitor.py]] - `imports_from` [EXTRACTED]
 - [[read_alerts()]] - `references` [EXTRACTED]
-- [[wazuh_client.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

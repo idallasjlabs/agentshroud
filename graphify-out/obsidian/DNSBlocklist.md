@@ -12,15 +12,15 @@ tags:
 # DNSBlocklist
 
 ## Connections
-- [[dot-__init__()_211]] - `method` [EXTRACTED]
+- [[dot-__init__()_209]] - `method` [EXTRACTED]
 - [[dot-_periodic_update_loop()]] - `method` [EXTRACTED]
 - [[dot-download_blocklist()]] - `method` [EXTRACTED]
 - [[dot-is_blocked()_2]] - `method` [EXTRACTED]
 - [[dot-load_from_text()]] - `method` [EXTRACTED]
 - [[dot-parse_hosts_line()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_32]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_14]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_37]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_27]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_28]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_38]] - `calls` [EXTRACTED]
 - [[dot-start_periodic_updates()]] - `method` [EXTRACTED]
 - [[dot-stats()]] - `method` [EXTRACTED]
 - [[dot-stop()_11]] - `method` [EXTRACTED]

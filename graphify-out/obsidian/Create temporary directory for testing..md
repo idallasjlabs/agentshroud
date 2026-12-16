@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: ".config"
+community: "run"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/config
+  - community/run
 ---
 
 # Create temporary directory for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-temp_dir()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/config
+#graphify/rationale #graphify/EXTRACTED #community/run

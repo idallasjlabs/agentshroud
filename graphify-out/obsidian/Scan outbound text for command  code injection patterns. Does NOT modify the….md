@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "XMLLeakFilter"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/XMLLeakFilter
 ---
 
 # Scan outbound text for command / code injection patterns. Does NOT modify the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-scan_command_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/XMLLeakFilter

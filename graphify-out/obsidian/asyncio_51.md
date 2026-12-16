@@ -1,34 +1,28 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/A2AProxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_add_egress_rule_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_allowlist_persistence()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_once()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_permanent()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_session()]] - `references` [EXTRACTED]
-- [[dot-test_approve_endpoint_logic()]] - `references` [EXTRACTED]
-- [[dot-test_cleanup_expired_requests()_1]] - `references` [EXTRACTED]
-- [[dot-test_denial_flow()]] - `references` [EXTRACTED]
-- [[dot-test_deny_endpoint_logic()]] - `references` [EXTRACTED]
-- [[dot-test_denylist_persistence()]] - `references` [EXTRACTED]
-- [[dot-test_emergency_block_all_denies_requests()]] - `references` [EXTRACTED]
-- [[dot-test_existing_rule_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_get_egress_rules_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_pending_requests_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_remove_egress_rule_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_rule_management()]] - `references` [EXTRACTED]
-- [[dot-test_session_rules_not_persisted()]] - `references` [EXTRACTED]
-- [[dot-test_timeout_behavior()]] - `references` [EXTRACTED]
-- [[test_egress_approval.py]] - `imports` [EXTRACTED]
+- [[test_agent_card_discovery_is_never_policy_gated()]] - `references` [EXTRACTED]
+- [[test_agent_card_discovery_is_still_audited()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_malformed_body_is_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_task_ownership_violation_blocked()]] - `references` [EXTRACTED]
+- [[test_process_inbound_request_unknown_token_is_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

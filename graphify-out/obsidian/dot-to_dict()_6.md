@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/canary.py"
+source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "lifespan"
-location: "L50"
+community: "test_session_manager.py"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/test_session_managerpy
 ---
 
 # .to_dict()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
-- [[CanaryResult_1]] - `method` [EXTRACTED]
+- [[Any_19]] - `references` [EXTRACTED]
+- [[Convert session to dictionary for serialization.]] - `rationale_for` [EXTRACTED]
+- [[UserSession]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/test_session_managerpy

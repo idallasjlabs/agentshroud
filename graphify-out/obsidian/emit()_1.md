@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
 community: "EdgeStore"
-location: "L120"
+location: "L102"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -12,6 +12,6 @@ tags:
 # emit()
 
 ## Connections
-- [[stack()]] - `indirect_call` [INFERRED]
+- [[edge()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/EdgeStore

@@ -12,7 +12,7 @@ tags:
 # TrustDecayPolicy
 
 ## Connections
-- [[dot-__init__()_5]] - `calls` [EXTRACTED]
+- [[dot-__init__()_2]] - `calls` [EXTRACTED]
 - [[dot-__post_init__()]] - `method` [EXTRACTED]
 - [[dot-build_full_mesh()]] - `references` [EXTRACTED]
 - [[Configuration for how incidents decay peer trust scores. Attributes…]] - `rationale_for` [EXTRACTED]

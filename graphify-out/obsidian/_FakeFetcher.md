@@ -12,8 +12,8 @@ tags:
 # _FakeFetcher
 
 ## Connections
-- [[dot-__call__()_10]] - `method` [EXTRACTED]
-- [[dot-__init__()_118]] - `method` [EXTRACTED]
+- [[dot-__call__()_6]] - `method` [EXTRACTED]
+- [[dot-__init__()_103]] - `method` [EXTRACTED]
 - [[dot-_verifier()]] - `calls` [EXTRACTED]
 - [[dot-_verifier()_1]] - `calls` [EXTRACTED]
 - [[dot-test_host_confusion_urls_rejected_and_never_fetched()]] - `calls` [EXTRACTED]

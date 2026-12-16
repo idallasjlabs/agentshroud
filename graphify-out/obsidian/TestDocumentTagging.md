@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_metadata_guard.py"
 type: "code"
-community: "MetadataGuard"
+community: "deep_security_test"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MetadataGuard
+  - community/deep_security_test
 ---
 
 # TestDocumentTagging
 
 ## Connections
-- [[dot-guard()_6]] - `method` [EXTRACTED]
+- [[dot-guard()_3]] - `method` [EXTRACTED]
 - [[dot-test_document_tag_creation()]] - `method` [EXTRACTED]
 - [[dot-test_document_tag_lookup_by_hash()]] - `method` [EXTRACTED]
 - [[dot-test_document_tag_untrusted_source()]] - `method` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[MetadataGuard]] - `uses` [INFERRED]
 - [[test_metadata_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MetadataGuard
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

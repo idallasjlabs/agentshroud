@@ -1,22 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyEngine"
+community: "test_file_sandbox_message_gate.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/test_file_sandbox_message_gatepy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_enforce_denies_when_queue_downgrades_requires_wait_to_false()]] - `references` [EXTRACTED]
-- [[test_enforce_falls_back_to_legacy_queue_signature_without_force_tier()]] - `references` [EXTRACTED]
-- [[test_enforce_high_risk_method_approved_resolves_to_allow()]] - `references` [EXTRACTED]
-- [[test_enforce_high_risk_method_rejected_resolves_to_deny()]] - `references` [EXTRACTED]
-- [[test_enforce_high_risk_method_with_no_approval_queue_fails_closed()]] - `references` [EXTRACTED]
-- [[test_enforce_low_risk_method_bypasses_approval_queue_entirely()]] - `references` [EXTRACTED]
-- [[test_enforce_task_ownership_violation_never_reaches_approval_queue()]] - `references` [EXTRACTED]
+- [[dot-test_non_owner_cross_path_plain_message_still_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_owner_message_mentioning_other_users_file_not_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_owner_plain_message_with_path_not_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_plain_message_mentioning_config_yaml_not_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_plain_message_mentioning_etc_passwd_not_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_plain_message_mentioning_memory_not_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_tool_call_with_unauthorized_path_still_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy

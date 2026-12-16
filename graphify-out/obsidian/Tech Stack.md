@@ -1,12 +1,12 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Features"
+community: "dashboard/README.md"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/dashboard/READMEmd
 ---
 
 # Tech Stack
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

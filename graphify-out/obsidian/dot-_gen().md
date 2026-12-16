@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "TestStreamingProxyStatusPropagation"
 location: "L815"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/TestStreamingProxyStatusPropagation
 ---
 
 # ._gen()
@@ -15,6 +15,6 @@ tags:
 - [[dot-test_upstream_200_streams_sse_as_before()]] - `calls` [EXTRACTED]
 - [[dot-test_upstream_400_returns_400_with_body()]] - `calls` [EXTRACTED]
 - [[TestStreamingProxyStatusPropagation]] - `method` [EXTRACTED]
-- [[_g()_1]] - `contains` [EXTRACTED]
+- [[_g()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/TestStreamingProxyStatusPropagation

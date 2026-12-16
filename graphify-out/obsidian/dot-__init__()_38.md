@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: "docker/config/hermes/skills/i-browser/scripts/browse.py"
 type: "code"
-community: "FakeKeychain"
-location: "L191"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[dot-_load_config()_1]] - `calls` [EXTRACTED]
+- [[SecureBrowser_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

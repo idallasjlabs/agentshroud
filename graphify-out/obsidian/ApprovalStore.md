@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # ApprovalStore
 
 ## Connections
-- [[dot-__init__()_91]] - `references` [EXTRACTED]
-- [[dot-__init__()_92]] - `method` [EXTRACTED]
-- [[dot-close()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_33]] - `references` [EXTRACTED]
+- [[dot-__init__()_34]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `method` [EXTRACTED]
 - [[dot-initialize()_1]] - `method` [EXTRACTED]
-- [[dot-load_all()_1]] - `method` [EXTRACTED]
+- [[dot-load_all()]] - `method` [EXTRACTED]
 - [[dot-load_pending()]] - `method` [EXTRACTED]
-- [[dot-save()_2]] - `method` [EXTRACTED]
+- [[dot-save()_1]] - `method` [EXTRACTED]
 - [[dot-test_restart_recovery_preserves_timeout_action()]] - `calls` [EXTRACTED]
 - [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
 - [[dot-test_store_persists_across_reopen()]] - `calls` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[SQLite-backed persistence for approval queue items.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `uses` [INFERRED]
-- [[TestPersistence_2]] - `uses` [INFERRED]
+- [[TestPersistence_1]] - `uses` [INFERRED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
 - [[approval_queuestore.py]] - `contains` [EXTRACTED]
 - [[edge()]] - `uses` [INFERRED]
@@ -37,8 +37,8 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `uses` [INFERRED]
-- [[store()_2]] - `uses` [INFERRED]
-- [[store()_3]] - `uses` [INFERRED]
+- [[store()]] - `uses` [INFERRED]
+- [[store()_1]] - `uses` [INFERRED]
 - [[temp_store()]] - `uses` [INFERRED]
 - [[test_approval_store.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

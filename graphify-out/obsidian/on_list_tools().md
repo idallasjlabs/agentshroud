@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "EdgeStore"
-location: "L361"
+community: "test_edge_service_routes.py"
+location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_edge_service_routespy
 ---
 
 # on_list_tools()
@@ -15,4 +15,4 @@ tags:
 - [[_build_server()]] - `indirect_call` [INFERRED]
 - [[_request_token()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

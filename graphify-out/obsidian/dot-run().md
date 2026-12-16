@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L175"
+community: "DockerEngine"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/DockerEngine
 ---
 
 # .run()
 
 ## Connections
-- [[Any_11]] - `references` [EXTRACTED]
-- [[HermesDelegate]] - `method` [EXTRACTED]
-- [[wrap_untrusted()]] - `calls` [EXTRACTED]
+- [[DockerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

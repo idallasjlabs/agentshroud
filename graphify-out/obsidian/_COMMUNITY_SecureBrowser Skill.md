@@ -45,7 +45,7 @@ members: 43
 - [[Step 2 Test Locally]] - document - skills/custom/securebrowser/README.md
 - [[Step 3 Publish]] - document - skills/custom/securebrowser/README.md
 - [[Support]] - document - skills/custom/securebrowser/README.md
-- [[Troubleshooting_5]] - document - skills/custom/securebrowser/README.md
+- [[Troubleshooting_6]] - document - skills/custom/securebrowser/README.md
 - [[URL Access Control]] - document - skills/custom/securebrowser/README.md
 - [[Usage Examples_2]] - document - skills/custom/securebrowser/README.md
 - [[With 1Password]] - document - skills/custom/securebrowser/README.md

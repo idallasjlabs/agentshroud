@@ -12,6 +12,6 @@ tags:
 # Overall Security Posture: **STRONG** 🟢
 
 ## Connections
-- [[Summary_29]] - `contains` [EXTRACTED]
+- [[Summary_24]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_3_Final

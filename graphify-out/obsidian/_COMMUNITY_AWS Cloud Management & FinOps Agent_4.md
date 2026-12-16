@@ -38,7 +38,7 @@ members: 32
 - [[Tag Audit Process_4]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
 - [[Tagging Standard_4]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
 - [[Target 40% Full-Year Reduction on Global Services Resources_4]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
-- [[Workflow_6]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
+- [[Workflow_8]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
 - [[openclawskillsi-awsSKILL]] - document - docker/config/openclaw/skills/i-aws/SKILL.md
 
 ## Live Query (requires Dataview plugin)

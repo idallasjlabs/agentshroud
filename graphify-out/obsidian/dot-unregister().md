@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "ContainerConfig"
+community: "AgentRegistry"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContainerConfig
+  - community/AgentRegistry
 ---
 
 # .unregister()
@@ -16,4 +16,4 @@ tags:
 - [[ContainerConfig]] - `references` [EXTRACTED]
 - [[Remove an agent from the registry.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContainerConfig
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

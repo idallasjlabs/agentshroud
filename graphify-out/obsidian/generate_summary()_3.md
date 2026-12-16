@@ -1,24 +1,29 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "FalcoAlertWatcher"
-location: "L268"
+community: "get_wazuh_summary"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/get_wazuh_summary
 ---
 
 # generate_summary()
 
 ## Connections
-- [[Any_73]] - `references` [EXTRACTED]
+- [[Any_67]] - `references` [EXTRACTED]
 - [[Generate a summary dict suitable for the health report. Args alerts List of…_1]] - `rationale_for` [EXTRACTED]
-- [[categorize_alerts()]] - `calls` [EXTRACTED]
-- [[falco_alerts()]] - `calls` [EXTRACTED]
-- [[falco_monitor.py]] - `contains` [EXTRACTED]
-- [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
+- [[get_clamav_summary()]] - `calls` [EXTRACTED]
+- [[get_falco_summary()]] - `calls` [EXTRACTED]
+- [[get_fim_events()]] - `calls` [EXTRACTED]
+- [[get_rootkit_events()]] - `calls` [EXTRACTED]
+- [[get_trivy_image_summaries()]] - `calls` [EXTRACTED]
+- [[get_trivy_summary()]] - `calls` [EXTRACTED]
+- [[get_wazuh_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
+- [[wazuh_alerts()]] - `calls` [EXTRACTED]
+- [[wazuh_client.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

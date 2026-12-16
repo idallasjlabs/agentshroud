@@ -12,7 +12,7 @@ tags:
 # Option 1: Gateway-Level Filtering (Recommended)
 
 ## Connections
-- [[Implementation Status_2]] - `contains` [EXTRACTED]
+- [[Implementation Status_1]] - `contains` [EXTRACTED]
 - [[Implementation Strategy]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Credential_Security_Policy

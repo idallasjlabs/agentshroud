@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Browser — Secure Browser Automation]] - document - .agents/skills/browser/README.md
-- [[Purpose_50]] - document - .agents/skills/browser/README.md
+- [[Purpose_48]] - document - .agents/skills/browser/README.md
 - [[Related Skills_12]] - document - .agents/skills/browser/README.md
 - [[Usage_18]] - document - .agents/skills/browser/README.md
 - [[browserREADME]] - document - .agents/skills/browser/README.md

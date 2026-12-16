@@ -12,16 +12,16 @@ tags:
 # OutputCanary
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_147]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_234]] - `method` [EXTRACTED]
 - [[dot-_create_detection_patterns()]] - `method` [EXTRACTED]
 - [[dot-_create_invisible_canary()]] - `method` [EXTRACTED]
 - [[dot-_scan_for_canary()]] - `method` [EXTRACTED]
 - [[dot-check_response()_1]] - `method` [EXTRACTED]
 - [[dot-cleanup_expired_canaries()]] - `method` [EXTRACTED]
 - [[dot-generate_canary()]] - `method` [EXTRACTED]
-- [[dot-get_status()_1]] - `method` [EXTRACTED]
-- [[dot-setup_method()_34]] - `calls` [EXTRACTED]
+- [[dot-get_status()_2]] - `method` [EXTRACTED]
+- [[dot-setup_method()_37]] - `calls` [EXTRACTED]
 - [[dot-test_incident_logging()]] - `calls` [EXTRACTED]
 - [[dot-test_output_canary_instantiates()]] - `calls` [EXTRACTED]
 - [[dot-test_partial_canary_match_handling()]] - `calls` [EXTRACTED]

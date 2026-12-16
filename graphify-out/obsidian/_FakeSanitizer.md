@@ -12,8 +12,8 @@ tags:
 # _FakeSanitizer
 
 ## Connections
-- [[dot-block_credentials()_1]] - `method` [EXTRACTED]
-- [[dot-filter_xml_blocks()_1]] - `method` [EXTRACTED]
+- [[dot-block_credentials()]] - `method` [EXTRACTED]
+- [[dot-filter_xml_blocks()]] - `method` [EXTRACTED]
 - [[dot-sanitize()_1]] - `method` [EXTRACTED]
 - [[_run_stream()]] - `calls` [EXTRACTED]
 - [[test_credential_injector_called_in_streaming_path()]] - `calls` [EXTRACTED]

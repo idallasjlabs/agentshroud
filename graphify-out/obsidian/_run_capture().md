@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[fake_run()]] - `indirect_call` [INFERRED]
-- [[run_clamscan()]] - `calls` [EXTRACTED]
+- [[run_clamscan()_1]] - `calls` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 - [[test_run_clamscan_clamdscan_command_has_no_clamscan_only_flags()]] - `calls` [EXTRACTED]
 - [[test_run_clamscan_clamscan_command_unchanged()]] - `calls` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: ".get"
+community: "classify"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get
+  - community/classify
 ---
 
 # Any
 
 ## Connections
-- [[dot-get()]] - `references` [EXTRACTED]
-- [[dot-list()]] - `references` [EXTRACTED]
+- [[_is_benign_skip()]] - `references` [EXTRACTED]
+- [[classify()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get
+#graphify/code #graphify/EXTRACTED #community/classify

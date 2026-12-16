@@ -15,6 +15,6 @@ tags:
 - [[Files to Modify]] - `contains` [EXTRACTED]
 - [[Plan AgentShroud Security Hardening — Real Agent Containment]] - `contains` [EXTRACTED]
 - [[Root Causes (5 distinct bugs)]] - `contains` [EXTRACTED]
-- [[Verification_3]] - `contains` [EXTRACTED]
+- [[Verification_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agent_Containment

@@ -9,7 +9,7 @@ members: 28
 
 ## Members
 - [[dot-_make_report()]] - code - gateway/tests/test_intel_pipeline.py
-- [[dot-load_all()]] - code - gateway/security/intel_report.py
+- [[dot-load_all()_1]] - code - gateway/security/intel_report.py
 - [[dot-store()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-store_dir()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-test_chain_hash_links_reports()]] - code - gateway/tests/test_intel_pipeline.py
@@ -31,11 +31,11 @@ members: 28
 - [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
 - [[IntelReportStore]] - code - gateway/security/intel_report.py
 - [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
-- [[Path_41]] - code
+- [[Path_43]] - code
 - [[Persistent store for competitive intelligence reports. Each report is saved as…]] - rationale - gateway/security/intel_report.py
 - [[TestIntelReportStore]] - code - gateway/tests/test_intel_pipeline.py
 - [[Walk the entire report chain and verify hash linkage. Returns (True, Chain…]] - rationale - gateway/security/intel_report.py
-- [[fixture_90]] - code
+- [[fixture_80]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,4 +54,4 @@ SORT file.name ASC
 - [[IntelReportStore]] - degree 29, connects to 4 communities
 - [[TestIntelReportStore]] - degree 22, connects to 2 communities
 - [[dot-_make_report()]] - degree 13, connects to 1 community
-- [[dot-load_all()]] - degree 4, connects to 1 community
+- [[dot-load_all()_1]] - degree 4, connects to 1 community

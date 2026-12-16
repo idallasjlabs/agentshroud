@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "RBACConfig"
+community: "Role"
 location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Role
 ---
 
 # TestRBACIntegration
 
 ## Connections
-- [[dot-setup_method()_30]] - `method` [EXTRACTED]
-- [[dot-teardown_method()_5]] - `method` [EXTRACTED]
+- [[dot-setup_method()_21]] - `method` [EXTRACTED]
+- [[dot-teardown_method()_4]] - `method` [EXTRACTED]
 - [[dot-test_rbac_allows_authorized_access()]] - `method` [EXTRACTED]
 - [[dot-test_rbac_blocks_unauthorized_access()]] - `method` [EXTRACTED]
 - [[dot-test_rbac_handles_missing_user_id()]] - `method` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Test RBAC integration with middleware.]] - `rationale_for` [EXTRACTED]
 - [[test_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Role

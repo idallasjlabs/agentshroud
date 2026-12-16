@@ -22,10 +22,10 @@ tags:
 - [[TestSensitivePathBlocking]] - `contains` [EXTRACTED]
 - [[TestStagingPatternDetection]] - `contains` [EXTRACTED]
 - [[Tests for file IO sandboxing.]] - `rationale_for` [EXTRACTED]
-- [[default_config()_1]] - `contains` [EXTRACTED]
+- [[default_config()_3]] - `contains` [EXTRACTED]
 - [[file_sandbox.py]] - `imports_from` [EXTRACTED]
 - [[sandbox()]] - `contains` [EXTRACTED]
-- [[strict_config()_1]] - `contains` [EXTRACTED]
+- [[strict_config()_2]] - `contains` [EXTRACTED]
 - [[strict_sandbox()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FileSandbox

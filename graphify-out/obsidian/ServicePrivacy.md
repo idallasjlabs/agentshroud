@@ -12,8 +12,8 @@ tags:
 # ServicePrivacy
 
 ## Connections
-- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
-- [[Enum_33]] - `inherits` [EXTRACTED]
+- [[dot-from_dict()_11]] - `calls` [EXTRACTED]
+- [[Enum_31]] - `inherits` [EXTRACTED]
 - [[Privacy classification for a service.]] - `rationale_for` [EXTRACTED]
 - [[TestPrivacyPolicyParsing]] - `uses` [INFERRED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]

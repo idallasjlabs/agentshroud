@@ -12,7 +12,7 @@ tags:
 # .test_skips_empty_files_returns_next_valid()
 
 ## Connections
-- [[TestLoadLatestJson_1]] - `method` [EXTRACTED]
+- [[TestLoadLatestJson]] - `method` [EXTRACTED]
 - [[_load_latest_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/get_trivy_summary

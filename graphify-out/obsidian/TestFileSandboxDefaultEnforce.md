@@ -12,7 +12,7 @@ tags:
 # TestFileSandboxDefaultEnforce
 
 ## Connections
-- [[dot-test_default_mode_is_enforce()_3]] - `method` [EXTRACTED]
+- [[dot-test_default_mode_is_enforce()_6]] - `method` [EXTRACTED]
 - [[FileSandboxConfig]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 

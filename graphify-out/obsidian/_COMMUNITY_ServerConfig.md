@@ -8,7 +8,7 @@ members: 46
 **Members:** 46 nodes
 
 ## Members
-- [[dot-__init__()_174]] - code - gateway/security/consent_framework.py
+- [[dot-__init__()_159]] - code - gateway/security/consent_framework.py
 - [[dot-add_to_blacklist()]] - code - gateway/security/consent_framework.py
 - [[dot-add_to_whitelist()]] - code - gateway/security/consent_framework.py
 - [[dot-get_blacklist()]] - code - gateway/security/consent_framework.py
@@ -51,7 +51,7 @@ members: 46
 - [[Tests for consent_framework module - MCP server config validation. TDD Written…]] - rationale - gateway/tests/test_consent_framework.py
 - [[Validate a server configuration before execution.]] - rationale - gateway/security/consent_framework.py
 - [[consent_framework.py]] - code - gateway/security/consent_framework.py
-- [[fixture_97]] - code
+- [[fixture_88]] - code
 - [[framework()]] - code - gateway/tests/test_consent_framework.py
 - [[test_consent_framework.py]] - code - gateway/tests/test_consent_framework.py
 
@@ -63,14 +63,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_test_security_audit.py]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
-- 1 edge to [[_COMMUNITY_dot-__init__]]
+- 2 edges to [[_COMMUNITY_TestAuth]]
+- 2 edges to [[_COMMUNITY_PIIConfig]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
 
 ## Top bridge nodes
 - [[ConsentFramework]] - degree 14, connects to 3 communities
-- [[ConsentDecision]] - degree 10, connects to 3 communities
+- [[ConsentDecision]] - degree 10, connects to 2 communities
 - [[consent_framework.py]] - degree 7, connects to 1 community

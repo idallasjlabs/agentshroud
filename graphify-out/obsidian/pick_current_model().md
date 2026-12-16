@@ -12,7 +12,7 @@ tags:
 # pick_current_model()
 
 ## Connections
-- [[Any_72]] - `references` [EXTRACTED]
+- [[Any_69]] - `references` [EXTRACTED]
 - [[ModelCost]] - `calls` [EXTRACTED]
 - [[main()_32]] - `calls` [EXTRACTED]
 - [[model_usage.py]] - `contains` [EXTRACTED]

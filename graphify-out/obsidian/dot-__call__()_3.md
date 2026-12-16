@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_descriptors.py"
+source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "FakeKeychain"
-location: "L198"
+community: "RateLimitGuard"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/RateLimitGuard
 ---
 
 # .__call__()
 
 ## Connections
-- [[FakeKeychain]] - `method` [EXTRACTED]
+- [[FakeClock_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeKeychain
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

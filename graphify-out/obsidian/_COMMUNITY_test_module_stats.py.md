@@ -8,11 +8,11 @@ members: 38
 **Members:** 38 nodes
 
 ## Members
-- [[dot-__init__()_76]] - code - gateway/security/module_stats.py
+- [[dot-__init__()_81]] - code - gateway/security/module_stats.py
 - [[dot-record()]] - code - gateway/security/module_stats.py
 - [[dot-reset()_1]] - code - gateway/security/module_stats.py
-- [[dot-setup_method()_17]] - code - gateway/tests/test_module_stats.py
-- [[dot-setup_method()_18]] - code - gateway/tests/test_module_stats.py
+- [[dot-setup_method()_11]] - code - gateway/tests/test_module_stats.py
+- [[dot-setup_method()_12]] - code - gateway/tests/test_module_stats.py
 - [[dot-snapshot()]] - code - gateway/security/module_stats.py
 - [[dot-test_allowed_egress_counts_as_allowed()]] - code - gateway/tests/test_module_stats.py
 - [[dot-test_denied_egress_counts_as_blocked()]] - code - gateway/tests/test_module_stats.py
@@ -20,7 +20,7 @@ members: 38
 - [[dot-test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
 - [[dot-test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
 - [[Decision]] - code - gateway/security/module_stats.py
-- [[Enum_18]] - code
+- [[Enum_15]] - code
 - [[Ergonomic recorder for enforcement points — never raises. ``sanitized=True``…]] - rationale - gateway/security/module_stats.py
 - [[Live per-module enforcement counters (SCRUM-80). Feeds the SOC dashboard's per-…]] - rationale - gateway/security/module_stats.py
 - [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
@@ -55,19 +55,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_EgressFilter]]
+- 7 edges to [[_COMMUNITY_EgressFilter]]
 - 5 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 2 edges to [[_COMMUNITY_EgressAction]]
 - 2 edges to [[_COMMUNITY_socrouter.py]]
-- 2 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 2 edges to [[_COMMUNITY_A2AProxy]]
+- 2 edges to [[_COMMUNITY_a2a_policy.py]]
 - 2 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 1 edge to [[_COMMUNITY_A2AProxy]]
-- 1 edge to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_dot-_check_impl]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
 
 ## Top bridge nodes
 - [[record_decision()]] - degree 16, connects to 7 communities
-- [[test_module_stats.py]] - degree 19, connects to 3 communities
-- [[TestEgressWiringEndToEnd]] - degree 7, connects to 2 communities
+- [[test_module_stats.py]] - degree 19, connects to 2 communities
 - [[get_collector()]] - degree 11, connects to 1 community
+- [[TestEgressWiringEndToEnd]] - degree 7, connects to 1 community
 - [[TestEnforcementWiring]] - degree 7, connects to 1 community

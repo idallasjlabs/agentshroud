@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[MCP Doctor (MCPM-DOCTOR)]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Purpose_80]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Purpose_78]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
 - [[Related Skills_42]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
 - [[Usage_48]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
 - [[hermesskillsi-mcpm-doctorREADME]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md

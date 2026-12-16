@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_discover_upstream_versions.py"
+source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "FakeSources"
-location: "L464"
+community: "RateLimitGuard"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FakeSources
+  - community/RateLimitGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeSources]] - `method` [EXTRACTED]
+- [[FakeClock_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FakeSources
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

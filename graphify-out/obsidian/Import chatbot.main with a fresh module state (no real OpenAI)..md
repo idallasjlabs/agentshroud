@@ -1,17 +1,17 @@
 ---
 source_file: "chatbot/test_main.py"
 type: "rationale"
-community: "test_main.py"
+community: "chatbot/main.py"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_mainpy
+  - community/chatbot/mainpy
 ---
 
 # Import chatbot.main with a fresh module state (no real OpenAI).
 
 ## Connections
-- [[app()]] - `rationale_for` [EXTRACTED]
+- [[app()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_mainpy
+#graphify/rationale #graphify/EXTRACTED #community/chatbot/mainpy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[MemoryIntegrityConfig]] - `calls` [EXTRACTED]
-- [[Test default configuration values._3]] - `rationale_for` [EXTRACTED]
+- [[Test default configuration values._2]] - `rationale_for` [EXTRACTED]
 - [[TestMemoryIntegrityConfig]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

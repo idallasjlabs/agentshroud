@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/runtime/docker_engine.py"
+source_file: "gateway/runtime/engine.py"
 type: "code"
 community: "DockerEngine"
-location: "L139"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # .inspect()
 
 ## Connections
-- [[dot-_cmd()]] - `calls` [EXTRACTED]
-- [[Any_49]] - `references` [EXTRACTED]
-- [[DockerEngine]] - `method` [EXTRACTED]
+- [[Any_2]] - `references` [EXTRACTED]
+- [[ContainerEngine]] - `method` [EXTRACTED]
+- [[Return detailed container metadata.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DockerEngine

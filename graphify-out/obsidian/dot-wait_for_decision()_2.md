@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/approval_queue/enhanced_queue.py"
+source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "EdgeStore"
-location: "L341"
+community: "_LegacyStubApprovalQueue"
+location: "L397"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/_LegacyStubApprovalQueue
 ---
 
 # .wait_for_decision()
 
 ## Connections
-- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
-- [[Wait for an approval decision. Returns True if approved, False if deniedtimed…]] - `rationale_for` [EXTRACTED]
+- [[_LegacyStubApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/_LegacyStubApprovalQueue

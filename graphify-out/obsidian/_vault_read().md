@@ -1,0 +1,18 @@
+---
+source_file: "gateway/inbound_edge/descriptors.py"
+type: "code"
+community: "descriptors.py"
+location: "L131"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/descriptorspy
+---
+
+# _vault_read()
+
+## Connections
+- [[Any_51]] - `references` [EXTRACTED]
+- [[descriptors.py]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/descriptorspy

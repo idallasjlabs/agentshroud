@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_router.py"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_routerpy
+  - community/chatbot/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[router()_2]] - `references` [EXTRACTED]
-- [[router_config()]] - `references` [EXTRACTED]
+- [[app()_1]] - `references` [EXTRACTED]
+- [[client()_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_routerpy
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

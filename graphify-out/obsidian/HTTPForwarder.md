@@ -12,10 +12,10 @@ tags:
 # HTTPForwarder
 
 ## Connections
-- [[dot-__init__()_66]] - `method` [EXTRACTED]
+- [[dot-__init__()_73]] - `method` [EXTRACTED]
 - [[dot-forward()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_8]] - `method` [EXTRACTED]
-- [[dot-health_check()_1]] - `method` [EXTRACTED]
+- [[dot-get_stats()_4]] - `method` [EXTRACTED]
+- [[dot-health_check()_2]] - `method` [EXTRACTED]
 - [[dot-set_response_handler()]] - `method` [EXTRACTED]
 - [[Forwards sanitized requests to the OpenClaw backend. In production, uses…]] - `rationale_for` [EXTRACTED]
 - [[forwarder()]] - `uses` [INFERRED]

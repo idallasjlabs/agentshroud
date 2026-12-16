@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "load_config"
+community: "BaseModel"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/BaseModel
 ---
 
 # LedgerEntry
@@ -21,4 +21,4 @@ tags:
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 - [[ledger.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/BaseModel

@@ -17,7 +17,7 @@ members: 10
 - [[dot-test_log_tool_result()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_pii_redacted_flag()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_tampered_chain_detected()]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestAuditTrail]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestAuditTrail_1]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,4 +30,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_mcp_proxy.py]]
 
 ## Top bridge nodes
-- [[TestAuditTrail]] - degree 10, connects to 1 community
+- [[TestAuditTrail_1]] - degree 10, connects to 1 community

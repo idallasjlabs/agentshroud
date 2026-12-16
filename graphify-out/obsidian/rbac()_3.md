@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_group_rbac.py"
+source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "RBACConfig"
-location: "L79"
+community: "test_tool_acl.py"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/test_tool_aclpy
 ---
 
 # rbac()
 
 ## Connections
-- [[RBACConfig]] - `uses` [INFERRED]
-- [[fixture_103]] - `references` [EXTRACTED]
-- [[test_group_rbac.py]] - `contains` [EXTRACTED]
+- [[_make_rbac()]] - `calls` [EXTRACTED]
+- [[fixture_77]] - `references` [EXTRACTED]
+- [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy

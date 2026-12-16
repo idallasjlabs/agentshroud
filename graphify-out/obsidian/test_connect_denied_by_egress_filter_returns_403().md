@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "test_http_proxy.py"
+community: "HTTPConnectProxy"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - community/HTTPConnectProxy
 ---
 
 # test_connect_denied_by_egress_filter_returns_403()
@@ -18,8 +18,8 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[_MockWriter_1]] - `calls` [EXTRACTED]
 - [[_make_stream()_1]] - `calls` [EXTRACTED]
-- [[asyncio_73]] - `references` [EXTRACTED]
-- [[check_async()_62]] - `contains` [EXTRACTED]
+- [[asyncio_78]] - `references` [EXTRACTED]
+- [[check_async()_63]] - `contains` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

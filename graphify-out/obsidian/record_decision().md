@@ -12,12 +12,12 @@ tags:
 # record_decision()
 
 ## Connections
-- [[dot-_audit()_1]] - `calls` [EXTRACTED]
-- [[dot-can_use_tool()]] - `calls` [EXTRACTED]
+- [[dot-_audit()]] - `calls` [EXTRACTED]
+- [[dot-can_use_tool()_1]] - `calls` [EXTRACTED]
 - [[dot-can_use_tool_from_origin()]] - `calls` [EXTRACTED]
 - [[dot-check()]] - `calls` [EXTRACTED]
-- [[dot-evaluate()]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_1]] - `calls` [EXTRACTED]
+- [[dot-evaluate()]] - `calls` [EXTRACTED]
 - [[dot-test_record_decision_helper()]] - `calls` [EXTRACTED]
 - [[dot-test_record_decision_never_raises()]] - `calls` [EXTRACTED]
 - [[Ergonomic recorder for enforcement points — never raises. ``sanitized=True``…]] - `rationale_for` [EXTRACTED]

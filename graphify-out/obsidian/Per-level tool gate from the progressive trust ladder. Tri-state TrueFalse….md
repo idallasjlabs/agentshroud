@@ -12,6 +12,6 @@ tags:
 # Per-level tool gate from the progressive trust ladder. Tri-state: True/False…
 
 ## Connections
-- [[dot-is_tool_allowed()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-is_tool_allowed()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TrustLevel

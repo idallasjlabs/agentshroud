@@ -28,7 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_test_progressive_lockdown.py]]
+- 2 edges to [[_COMMUNITY__make_proxy]]
+- 1 edge to [[_COMMUNITY_test_progressive_lockdown.py]]
 
 ## Top bridge nodes
 - [[TestCollabLockdownNotifications]] - degree 9, connects to 1 community

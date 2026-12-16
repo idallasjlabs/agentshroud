@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[dot-agentsskillsi-cicdREADME]] - document - .agents/skills/i-cicd/README.md
 - [[CICD Pipeline Advisor (CICD)_1]] - document - .agents/skills/i-cicd/README.md
-- [[Purpose_55]] - document - .agents/skills/i-cicd/README.md
+- [[Purpose_53]] - document - .agents/skills/i-cicd/README.md
 - [[Related Skills_17]] - document - .agents/skills/i-cicd/README.md
 - [[Usage_23]] - document - .agents/skills/i-cicd/README.md
 

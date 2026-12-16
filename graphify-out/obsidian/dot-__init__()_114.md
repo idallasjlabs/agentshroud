@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/output_schema.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "OutputSchemaEnforcer"
-location: "L67"
+community: "MCPPolicyEngine"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/MCPPolicyEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_register_default_schema()]] - `calls` [EXTRACTED]
-- [[OutputSchemaEnforcer]] - `method` [EXTRACTED]
+- [[_FakeApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

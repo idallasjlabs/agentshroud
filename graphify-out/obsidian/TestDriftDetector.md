@@ -12,8 +12,8 @@ tags:
 # TestDriftDetector
 
 ## Connections
-- [[dot-setup_method()_38]] - `method` [EXTRACTED]
-- [[dot-teardown_method()_7]] - `method` [EXTRACTED]
+- [[dot-setup_method()_5]] - `method` [EXTRACTED]
+- [[dot-teardown_method()]] - `method` [EXTRACTED]
 - [[dot-test_acknowledge_alert()]] - `method` [EXTRACTED]
 - [[dot-test_alerts_persisted()]] - `method` [EXTRACTED]
 - [[dot-test_config_hash_changes()]] - `method` [EXTRACTED]

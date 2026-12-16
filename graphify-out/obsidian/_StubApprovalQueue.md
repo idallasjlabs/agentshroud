@@ -12,7 +12,7 @@ tags:
 # _StubApprovalQueue
 
 ## Connections
-- [[dot-__init__()_121]] - `method` [EXTRACTED]
+- [[dot-__init__()_106]] - `method` [EXTRACTED]
 - [[dot-submit_tool_request()_3]] - `method` [EXTRACTED]
 - [[dot-wait_for_decision()_3]] - `method` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]

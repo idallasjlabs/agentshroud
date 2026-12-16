@@ -12,7 +12,7 @@ tags:
 # MatchResult
 
 ## Connections
-- [[dot-__init__()_134]] - `method` [EXTRACTED]
+- [[dot-__init__()_124]] - `method` [EXTRACTED]
 - [[dot-confident()]] - `method` [EXTRACTED]
 - [[Outcome of matching one registry entry to the advisory feed.]] - `rationale_for` [EXTRACTED]
 - [[match_entry()]] - `calls` [EXTRACTED]

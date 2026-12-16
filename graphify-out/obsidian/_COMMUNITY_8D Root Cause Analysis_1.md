@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[8D Root Cause Analysis_1]] - document - docker/config/openclaw/skills/i-eightd/README.md
-- [[Purpose_100]] - document - docker/config/openclaw/skills/i-eightd/README.md
+- [[Purpose_98]] - document - docker/config/openclaw/skills/i-eightd/README.md
 - [[Related Skills_62]] - document - docker/config/openclaw/skills/i-eightd/README.md
 - [[Usage_68]] - document - docker/config/openclaw/skills/i-eightd/README.md
 - [[openclawskillsi-eightdREADME]] - document - docker/config/openclaw/skills/i-eightd/README.md

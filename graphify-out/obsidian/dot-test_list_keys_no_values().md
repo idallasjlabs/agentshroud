@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_vault.py"
 type: "code"
-community: "TestKeyRotation"
+community: "lifespan.py"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKeyRotation
+  - community/lifespanpy
 ---
 
 # .test_list_keys_no_values()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestKeyStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKeyRotation
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -12,7 +12,7 @@ tags:
 # subagent_monitor.py
 
 ## Connections
-- [[Enum_35]] - `imports_from` [EXTRACTED]
+- [[Enum_32]] - `imports_from` [EXTRACTED]
 - [[SubagentEvent]] - `contains` [EXTRACTED]
 - [[SubagentEventType]] - `contains` [EXTRACTED]
 - [[SubagentInfo]] - `contains` [EXTRACTED]

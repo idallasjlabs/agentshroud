@@ -45,7 +45,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]]
-- 4 edges to [[_COMMUNITY_SecurityFinding]]
+- 4 edges to [[_COMMUNITY_SecurityFinding_1]]
 - 1 edge to [[_COMMUNITY_AgentShroud Weekly Upgrade Report — 2026-08-30_1]]
 - 1 edge to [[_COMMUNITY_AgentShroud Weekly Upgrade — 2026-09-06]]
 

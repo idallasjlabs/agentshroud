@@ -12,7 +12,7 @@ tags:
 # TestConfigRoundTrip
 
 ## Connections
-- [[dot-client()_4]] - `method` [EXTRACTED]
+- [[dot-client()_3]] - `method` [EXTRACTED]
 - [[dot-test_put_then_get()]] - `method` [EXTRACTED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 

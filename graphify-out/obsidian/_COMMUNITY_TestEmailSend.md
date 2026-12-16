@@ -10,11 +10,11 @@ members: 21
 ## Members
 - [[dot-test_allowed_recipient_response_has_sanitized_body()]] - code - gateway/tests/test_channel_ownership.py
 - [[dot-test_allowed_recipient_returns_200()]] - code - gateway/tests/test_channel_ownership.py
-- [[dot-test_missing_required_fields_returns_422()_1]] - code - gateway/tests/test_channel_ownership.py
+- [[dot-test_missing_required_fields_returns_422()]] - code - gateway/tests/test_channel_ownership.py
 - [[dot-test_missing_to_returns_422()]] - code - gateway/tests/test_channel_ownership.py
 - [[dot-test_owner_body_not_redacted()]] - code - gateway/tests/test_channel_ownership.py
 - [[dot-test_pii_redacted_for_unknown_recipient()]] - code - gateway/tests/test_channel_ownership.py
-- [[dot-test_requires_auth()_4]] - code - gateway/tests/test_channel_ownership.py
+- [[dot-test_requires_auth()_3]] - code - gateway/tests/test_channel_ownership.py
 - [[dot-test_response_has_timestamp()]] - code - gateway/tests/test_channel_ownership.py
 - [[dot-test_unknown_recipient_no_queue_returns_403()]] - code - gateway/tests/test_channel_ownership.py
 - [[dot-test_unknown_recipient_queued_for_approval()]] - code - gateway/tests/test_channel_ownership.py
@@ -45,5 +45,5 @@ SORT file.name ASC
 - [[TestEmailSend]] - degree 11, connects to 1 community
 - [[dot-test_owner_body_not_redacted()]] - degree 3, connects to 1 community
 - [[dot-test_pii_redacted_for_unknown_recipient()]] - degree 3, connects to 1 community
-- [[dot-test_requires_auth()_4]] - degree 3, connects to 1 community
+- [[dot-test_requires_auth()_3]] - degree 3, connects to 1 community
 - [[dot-test_unknown_recipient_queued_for_approval()]] - degree 3, connects to 1 community

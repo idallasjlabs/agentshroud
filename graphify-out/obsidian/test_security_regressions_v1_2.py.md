@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "middleware.py"
+community: "RBACConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/RBACConfig
 ---
 
 # test_security_regressions_v1_2.py
@@ -20,10 +20,10 @@ tags:
 - [[TestHermesEgressAllowlist]] - `contains` [EXTRACTED]
 - [[TestHermesTrustSeeding]] - `contains` [EXTRACTED]
 - [[TestSessionPathSeparation]] - `contains` [EXTRACTED]
-- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustLevel]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
-- [[session_manager()_1]] - `contains` [EXTRACTED]
+- [[session_manager()_2]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
 - [[smm()]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

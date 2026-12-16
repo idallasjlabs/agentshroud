@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "RBACConfig"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/RBACConfig
 ---
 
 # .get_user_collab_mode()
@@ -16,4 +16,4 @@ tags:
 - [[Return the effective collab_mode for a user. Resolution order 1. Per-user…]] - `rationale_for` [EXTRACTED]
 - [[TeamsConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_lifespan_prune.py"
+community: "generate_branding_assets.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_lifespan_prunepy
+  - community/generate_branding_assetspy
 ---
 
 # Path
 
 ## Connections
-- [[_make_md()]] - `references` [EXTRACTED]
+- [[ensure()]] - `references` [EXTRACTED]
+- [[save()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

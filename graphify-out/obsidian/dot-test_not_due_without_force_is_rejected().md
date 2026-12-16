@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[CredentialInfo]] - `calls` [EXTRACTED]
 - [[TestRotateGuardBranches]] - `method` [EXTRACTED]
-- [[asyncio_42]] - `references` [EXTRACTED]
+- [[asyncio_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

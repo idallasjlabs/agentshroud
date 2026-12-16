@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ApprovalRequest"
+community: "test_main_simple.py"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/test_main_simplepy
 ---
 
 # ApprovalDecision
@@ -20,4 +20,4 @@ tags:
 - [[test_approval_decision_valid()]] - `uses` [INFERRED]
 - [[test_main_simple.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/test_main_simplepy

@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_network_validator_gate.py"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_network_validator_gatepy
+  - community/PrivacyPolicyEnforcer
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[default_policy()]] - `references` [EXTRACTED]
+- [[enforcer()_3]] - `references` [EXTRACTED]
+- [[rbac()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_network_validator_gatepy
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

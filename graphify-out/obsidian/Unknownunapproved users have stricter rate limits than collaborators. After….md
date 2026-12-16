@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: ".test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice"
+community: ".test_stranger_within_limit_triggers_approval_workflow"
 location: "L7723"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice
+  - community/test_stranger_within_limit_triggers_approval_workflow
 ---
 
 # Unknown/unapproved users have stricter rate limits than collaborators. After…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestStrangerRateLimit]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice
+#graphify/rationale #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow

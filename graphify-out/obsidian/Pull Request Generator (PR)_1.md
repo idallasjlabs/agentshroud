@@ -12,7 +12,7 @@ tags:
 # Pull Request Generator (PR)
 
 ## Connections
-- [[Purpose_85]] - `contains` [EXTRACTED]
+- [[Purpose_83]] - `contains` [EXTRACTED]
 - [[Related Skills_47]] - `contains` [EXTRACTED]
 - [[Usage_53]] - `contains` [EXTRACTED]
 - [[hermesskillsi-prREADME]] - `contains` [EXTRACTED]

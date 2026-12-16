@@ -12,6 +12,6 @@ tags:
 # "Connection timeout"
 
 ## Connections
-- [[Troubleshooting_2]] - `contains` [EXTRACTED]
+- [[Troubleshooting_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Control_UI_Connection_Guide

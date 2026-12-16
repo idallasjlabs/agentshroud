@@ -1,5 +1,5 @@
 ---
-source_file: ".cursor/agents/aws.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
 community: "AWS Cloud Management & FinOps Agent"
 location: "L366"
@@ -12,6 +12,6 @@ tags:
 # Workflow
 
 ## Connections
-- [[AWS Cloud Management & FinOps Agent_2]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

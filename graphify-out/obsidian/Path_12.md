@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_skills_reload_impl"
+community: "export-email-reports.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_skills_reload_impl
+  - community/export-email-reportspy
 ---
 
 # Path
 
 ## Connections
-- [[_skills_reload_paths()]] - `references` [EXTRACTED]
+- [[export_bot()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_skills_reload_impl
+#graphify/code #graphify/EXTRACTED #community/export-email-reportspy

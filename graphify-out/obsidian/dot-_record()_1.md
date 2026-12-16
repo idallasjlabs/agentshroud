@@ -1,18 +1,23 @@
 ---
-source_file: "gateway/security/canary_tripwire.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "CanaryTripwire"
-location: "L63"
+community: "call_pipeline.py"
+location: "L533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/call_pipelinepy
 ---
 
 # ._record()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[CanaryTripwire]] - `method` [EXTRACTED]
+- [[dot-call_tool()]] - `calls` [EXTRACTED]
+- [[dot-list_tools()]] - `calls` [EXTRACTED]
+- [[dot-record_auth_denial()]] - `calls` [EXTRACTED]
+- [[Any_61]] - `references` [EXTRACTED]
+- [[EdgeCallPipeline]] - `method` [EXTRACTED]
+- [[EdgePrincipal]] - `references` [EXTRACTED]
+- [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/call_pipelinepy

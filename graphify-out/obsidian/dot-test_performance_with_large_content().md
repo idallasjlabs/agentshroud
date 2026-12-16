@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test performance with large content.]] - `rationale_for` [EXTRACTED]
-- [[TestIntegration_1]] - `method` [EXTRACTED]
+- [[TestIntegration]] - `method` [EXTRACTED]
 - [[ToolResultSanitizer_1]] - `calls` [EXTRACTED]
 - [[ToolResultSanitizerConfig]] - `calls` [EXTRACTED]
 

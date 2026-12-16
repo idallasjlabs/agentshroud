@@ -251,6 +251,15 @@ LAUNCHER_NOTE=""
 _notify_on_exit() {
   local rc=$? note msg open
   sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" "${LAUNCHER_STAGE:-unknown}" "$rc" "${LAUNCHER_NOTE:-}" 1
+  # Archive this run's transcript (restorable: claude-sessions --restore <id>),
+  # whatever the outcome — but never while its session is still running.
+  if [ -n "${SESSION_ID:-}" ]; then
+    if tmux has-session -t "${SESSION:-}" 2>/dev/null; then
+      echo "[sunday-upgrade] transcript ${SESSION_ID} not archived: session ${SESSION} is still running"
+    else
+      echo "[sunday-upgrade] transcript: $(sunday_archive_session "${HOME}/.claude" "$SESSION_ID")"
+    fi
+  fi
   [ "${NOTIFY_ON_EXIT:-0}" = 1 ] || return 0
   msg="$(sunday_run_summary "$rc" "${STACK_STATE:-}" "${REPORT_STAGED:-0}" "${CUT_OFF:-0}" "${FINISH_STATUS:-}")"
   # CRITICALs deployed only because the replaced image already had them (the
@@ -623,8 +632,12 @@ rm -f "$FINISHED_FILE"
 MISSION_FILE="$REPO/reports/sunday/${TODAY}/mission-${SESSION}.md"
 { cat "$PROMPT_FILE"; sunday_run_context "$FORCE" "$RUN_REASON" "$(date +%H:%M)"
   printf -- '- Report file for this run: %s\n' "${REPORT_MD#"$REPO"/}"; } > "$MISSION_FILE"
+# A known id, so the exit trap can archive exactly this run's transcript and
+# the launcher record says which one to restore for review.
+SESSION_ID="$(sunday_new_session_id)"
+export SUNDAY_SESSION_ID="$SESSION_ID"
 tmux new-session -d -s "$SESSION" -c "$REPO" \
-  "claude --remote-control --name '$SESSION' $EXTRA -- \"\$(cat '$MISSION_FILE')\""
+  "claude --remote-control --name '$SESSION' --session-id '$SESSION_ID' $EXTRA -- \"\$(cat '$MISSION_FILE')\""
 tmux pipe-pane -t "$SESSION" -o "cat >> '$LOG'"
 
 # _check_dialog <when> — end the run now if the session's screen shows a

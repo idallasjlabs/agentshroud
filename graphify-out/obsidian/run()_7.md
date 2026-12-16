@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[_run()_14]] - `indirect_call` [INFERRED]
+- [[_run()_15]] - `indirect_call` [INFERRED]
 - [[fixture_145]] - `references` [EXTRACTED]
 - [[test_colima_firewall_route.py]] - `contains` [EXTRACTED]
 - [[test_healthy_vm_is_left_alone()]] - `calls` [EXTRACTED]

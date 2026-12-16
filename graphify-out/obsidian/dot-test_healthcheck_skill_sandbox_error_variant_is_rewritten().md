@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "asyncio"
+community: ".test_healthcheck_skill_sandbox_error_variant_is_rewritten"
 location: "L1337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_healthcheck_skill_sandbox_error_variant_is_rewritten
 ---
 
 # .test_healthcheck_skill_sandbox_error_variant_is_rewritten()
@@ -15,6 +15,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[Wording variants for healthcheck SKILL.md sandbox errors should be rewritten.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_healthcheck_skill_sandbox_error_variant_is_rewritten

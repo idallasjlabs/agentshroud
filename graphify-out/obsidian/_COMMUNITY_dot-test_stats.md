@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[dot-test_stats()_2]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_stats()_1]] - code - gateway/tests/test_outbound_filter.py
 - [[Test filter statistics.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
@@ -22,4 +22,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestOutboundInfoFilter]]
 
 ## Top bridge nodes
-- [[dot-test_stats()_2]] - degree 2, connects to 1 community
+- [[dot-test_stats()_1]] - degree 2, connects to 1 community

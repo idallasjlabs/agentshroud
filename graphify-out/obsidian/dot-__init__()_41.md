@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/dashboard/proxy_status.py"
+source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "ProxyDashboard"
-location: "L83"
+community: "FakeKeychain"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/FakeKeychain
 ---
 
 # .__init__()
 
 ## Connections
-- [[ProxyDashboard]] - `method` [EXTRACTED]
+- [[FakeKeychain]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

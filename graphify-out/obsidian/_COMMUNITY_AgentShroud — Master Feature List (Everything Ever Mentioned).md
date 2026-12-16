@@ -22,7 +22,7 @@ members: 17
 - [[G. Trademark  IP]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[Infrastructure_12]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[MASTER-FEATURE-LIST]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Summary_36]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Summary_31]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[v1.0.0 — Fortress (Polish + Public Release)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 - [[⚠️ STATUS UPDATE — 2026-07-09 (read before the per-item marks below)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 

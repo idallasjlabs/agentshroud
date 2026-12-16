@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_progressive_trust_integration.py"
+source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "TrustLevel"
-location: "L345"
+community: "FileSandbox"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/FileSandbox
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[TestEnforcementMode]] - `method` [EXTRACTED]
+- [[FileSandboxConfig]] - `calls` [EXTRACTED]
+- [[TestFileSandboxDefaultEnforce]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

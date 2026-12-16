@@ -1,15 +1,16 @@
 ---
 type: community
-members: 27
+members: 36
 ---
 
 # MemoryLifecycleManager
 
-**Members:** 27 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-__init__()_187]] - code - gateway/security/memory_lifecycle.py
-- [[dot-__post_init__()_6]] - code - gateway/security/memory_lifecycle.py
+- [[dot-__init__()_16]] - code - gateway/security/memory_lifecycle.py
+- [[dot-__post_init__()_1]] - code - gateway/security/memory_lifecycle.py
+- [[dot-__post_init__()_2]] - code - gateway/security/memory_lifecycle.py
 - [[dot-_cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
 - [[dot-_cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
 - [[dot-archive_file()]] - code - gateway/security/memory_lifecycle.py
@@ -19,11 +20,16 @@ members: 27
 - [[dot-get_recent_actions()]] - code - gateway/security/memory_lifecycle.py
 - [[dot-get_recent_threats()]] - code - gateway/security/memory_lifecycle.py
 - [[dot-run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
+- [[dot-sanitize_content()]] - code - gateway/security/memory_lifecycle.py
+- [[dot-scan_content_for_threats()]] - code - gateway/security/memory_lifecycle.py
+- [[dot-validate_memory_write()]] - code - gateway/security/memory_lifecycle.py
 - [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Any_69]] - code
+- [[Any_5]] - code
 - [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
+- [[ContentThreat]] - code - gateway/security/memory_lifecycle.py
+- [[Detected threat in memory file content.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Get current lifecycle management status.]] - rationale - gateway/security/memory_lifecycle.py
@@ -31,10 +37,13 @@ members: 27
 - [[Get threats detected in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Manages memory file lifecycle and content security.]] - rationale - gateway/security/memory_lifecycle.py
 - [[MemoryLifecycleManager]] - code - gateway/security/memory_lifecycle.py
-- [[Path_53]] - code
+- [[Path_7]] - code
 - [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
 - [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Sanitize content by removingredacting threats.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Scan memory file content for security threats.]] - rationale - gateway/security/memory_lifecycle.py
 - [[Test Memory Lifecycle and Integrity]] - code - gateway/tests/test_memory_lifecycle.py
+- [[Validate content before writing to memory file.]] - rationale - gateway/security/memory_lifecycle.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,20 +53,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ContentThreat]]
-- 5 edges to [[_COMMUNITY_MemoryLifecycleConfig]]
-- 3 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
+- 9 edges to [[_COMMUNITY_test_memory_lifecycle.py]]
+- 4 edges to [[_COMMUNITY_TestMemoryLifecycleManager]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_dot-__init__]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_TestMemoryLifecycleManager]]
 
 ## Top bridge nodes
-- [[MemoryLifecycleManager]] - degree 28, connects to 10 communities
+- [[MemoryLifecycleManager]] - degree 28, connects to 7 communities
+- [[ContentThreat]] - degree 10, connects to 2 communities
 - [[RetentionAction]] - degree 6, connects to 1 community
-- [[dot-get_recent_threats()]] - degree 4, connects to 1 community
-- [[dot-__init__()_187]] - degree 3, connects to 1 community
-- [[Path_53]] - degree 3, connects to 1 community
+- [[dot-__init__()_16]] - degree 3, connects to 1 community
+- [[Test Memory Lifecycle and Integrity]] - degree 2, connects to 1 community

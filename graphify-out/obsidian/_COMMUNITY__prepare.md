@@ -8,7 +8,7 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[_g()]] - code - gateway/tests/test_docker_overload_guards.py
+- [[_g()_1]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_prepare()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[test_prepare_on_a_retry_reuses_the_branch()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[test_prepare_puts_the_run_on_its_branch_with_the_inventory()]] - code - gateway/tests/test_docker_overload_guards.py
@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[_prepare()]] - degree 8, connects to 3 communities
-- [[_g()]] - degree 7, connects to 2 communities
+- [[_g()_1]] - degree 7, connects to 2 communities
 - [[test_prepare_on_a_retry_reuses_the_branch()]] - degree 3, connects to 1 community
 - [[test_prepare_puts_the_run_on_its_branch_with_the_inventory()]] - degree 3, connects to 1 community
 - [[test_prepare_reuse_merges_main_into_the_branch()]] - degree 3, connects to 1 community

@@ -12,6 +12,6 @@ tags:
 # Parse from a YAML/dict representation. Example YAML: privacy: services: gmail:…
 
 ## Connections
-- [[dot-from_dict()_8]] - `rationale_for` [EXTRACTED]
+- [[dot-from_dict()_10]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

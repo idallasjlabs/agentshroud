@@ -12,7 +12,7 @@ tags:
 # CitationVerifier
 
 ## Connections
-- [[dot-__init__()_122]] - `method` [EXTRACTED]
+- [[dot-__init__()_107]] - `method` [EXTRACTED]
 - [[dot-_verifier()]] - `calls` [EXTRACTED]
 - [[dot-_verifier()_1]] - `calls` [EXTRACTED]
 - [[dot-_verify_url()]] - `method` [EXTRACTED]

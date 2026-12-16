@@ -10,9 +10,9 @@ members: 60
 ## Members
 - [[dot-__call__()_14]] - code - gateway/tests/test_cron_state_monitor.py
 - [[dot-__call__()_15]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_219]] - code - gateway/security/cron_state_monitor.py
-- [[dot-__init__()_220]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_221]] - code - gateway/tests/test_cron_state_monitor.py
+- [[dot-__init__()_215]] - code - gateway/security/cron_state_monitor.py
+- [[dot-__init__()_216]] - code - gateway/tests/test_cron_state_monitor.py
+- [[dot-__init__()_217]] - code - gateway/tests/test_cron_state_monitor.py
 - [[dot-_dispatch_aggregate()]] - code - gateway/security/cron_state_monitor.py
 - [[dot-_episode_id()]] - code - gateway/security/cron_state_monitor.py
 - [[dot-_evaluate()]] - code - gateway/security/cron_state_monitor.py
@@ -64,7 +64,7 @@ members: 60
 - [[_hermes_store()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_oc_job()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_openclaw_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[asyncio_86]] - code
+- [[asyncio_85]] - code
 - [[cron_state_monitor.py]] - code - gateway/security/cron_state_monitor.py
 - [[test_cron_state_monitor.py]] - code - gateway/tests/test_cron_state_monitor.py
 - [[test_poll_loop_runs_and_stops()]] - code - gateway/tests/test_cron_state_monitor.py
@@ -77,11 +77,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_app_main.c]]
 - 1 edge to [[_COMMUNITY_wakeword.c]]
 
 ## Top bridge nodes
-- [[CronStateMonitor]] - degree 33, connects to 2 communities
 - [[Task]] - degree 3, connects to 2 communities
+- [[CronStateMonitor]] - degree 33, connects to 1 community

@@ -16,7 +16,7 @@ members: 12
 - [[dot-test_script_exists_test_is_present()]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_verification_log_written()]] - code - gateway/tests/test_observatory_mode.py
 - [[Automated verification that verify_killswitch() returns required fields.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Path_5]] - code
+- [[Path_8]] - code
 - [[TestKillSwitchVerification]] - code - gateway/tests/test_observatory_mode.py
 - [[dry_run=True must never trigger actual kill switch execution.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[verify_killswitch() must write a log entry for auditability.]] - rationale - gateway/tests/test_observatory_mode.py

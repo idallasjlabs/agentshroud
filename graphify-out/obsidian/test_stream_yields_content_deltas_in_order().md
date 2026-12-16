@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[_sse_lines()]] - `calls` [EXTRACTED]
-- [[asyncio_35]] - `references` [EXTRACTED]
-- [[mock_stream()_28]] - `indirect_call` [INFERRED]
+- [[asyncio_32]] - `references` [EXTRACTED]
+- [[mock_stream()_11]] - `indirect_call` [INFERRED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

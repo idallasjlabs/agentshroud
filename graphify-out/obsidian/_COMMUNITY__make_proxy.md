@@ -1,78 +1,41 @@
 ---
 type: community
-members: 65
+members: 28
 ---
 
 # _make_proxy
 
-**Members:** 65 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-__init__()_125]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_already_in_channel_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_cached_corr_without_colon_falls_back_to_channel()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_cached_inbound_corr_skips_history_lookup()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_cant_kick_self_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_dm_reply_recovers_inbound_via_conversations_history()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_history_error_records_outbound_without_correlation()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_malformed_json_body_forwards_with_empty_payload()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_missing_args_return_false()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_missing_args_return_false()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_missing_channel_or_text_skips_tracking()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_name_truncated_to_80_chars()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_network_error_returns_synthetic_failure()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_no_token_returns_false()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_no_token_returns_false()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_no_token_returns_none()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_not_in_channel_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_other_error_returns_false()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_other_error_returns_false()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_recovery_exception_is_non_fatal()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_redaction_count_access_error_is_non_fatal()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_slack_error_returns_none()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_structured_text_serialized_for_preview()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_success_posts_with_bearer_token()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_success_returns_channel_id_with_sanitized_name()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_success_returns_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_success_returns_true()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_system_message_not_tracked()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_thread_reply_recovers_inbound_via_conversations_replies()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_tracker_exception_does_not_break_response()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-test_unknown_content_type_ignored()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[A dict text payload is JSON-serialized before the 80-char preview.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Bodies with an unrecognized Content-Type are not parsed at all.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Cached correlation for the channel → no Slack history call; outbound is…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Channel name is lowercased, spacesunderscores → hyphens, symbols dropped.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Connection failure → {'ok' False, 'error' exc} (no exception leaks).]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Correlation ID with no '' separator → outbound attributed to channel id.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Coverage tests for SlackAPIProxy — tracker recovery, Slack API call layer,…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Create a SlackAPIProxy with a fake token and no real secretfile IO.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Exception during inbound recovery → swallowed; outbound still recorded.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Happy path POSTs to slack.comapimethod with injected bot token.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[History lookup returns ok=False → no inbound record; outbound still logged,…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Non-owner channel error reading info_filter_redaction_count is swallowed and…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Non-thread reply → conversations.history lookup; bot and subtype messages are…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Pipeline result whose redaction-count attribute raises on access.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[TestBodyParsing]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestCallSlackApi]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestInviteChannelMember]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestKickChannelMember]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestOutboundTracking]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestProvisionGroupChannel]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestRedactionCountErrorSwallow]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[Thread reply with no cached corr → conversations.replies lookup recovers the…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Tracker errors are non-fatal — Slack response still returned to bot.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Unparseable JSON body → warning logged, empty payload forwarded (no crash).]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[_RaisingRedactionResult]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[_make_proxy()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[asyncio_45]] - code
-- [[chat.postMessage without channeltext → nothing recorded, no lookups.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()_2]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()_3]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[is_system=True chat.postMessage bypasses the tracker entirely.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[test_slack_proxy_coverage.py]] - code - gateway/tests/test_slack_proxy_coverage.py
+- [[dot-_run_owner_cmd()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-_run_owner_cmd()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_locked_includes_unlock_hint()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_locked_lists_suspended_user()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_locked_no_active_lockdowns()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_locked_shows_all_non_normal_users()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_owner_messages_pass_despite_collab_suspension()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_suspended_drop_notice_respects_cooldown()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_suspended_user_gets_drop_notice()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_unlock_clears_suspended_drop_cooldown()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_unlock_known_user_succeeds()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_unlock_unknown_user_reports_no_state()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-test_unlock_without_user_id_shows_usage()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Drive a single owner command through the proxy and capture admin notices.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Owner messages must never be blocked by the suspension logic.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Return a TelegramAPIProxy wired with fake deps (no real HTTP).]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[TestLockedCommand]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestSuspendedDropNotice]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestUnlockCommand]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Verify suspended users get a drop notice (rate-limited to avoid spam).]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[_make_proxy()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[_make_update()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[_wrap()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[capture()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[capture()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[capture()_2]] - code - gateway/tests/test_progressive_lockdown.py
+- [[capture_notice()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[capture_notice()_1]] - code - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,13 +45,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_SlackAPIProxy]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 8 edges to [[_COMMUNITY_test_progressive_lockdown.py]]
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_TestCollabLockdownNotifications]]
 
 ## Top bridge nodes
-- [[test_slack_proxy_coverage.py]] - degree 12, connects to 2 communities
-- [[_make_proxy()]] - degree 33, connects to 1 community
-- [[dot-test_dm_reply_recovers_inbound_via_conversations_history()]] - degree 7, connects to 1 community
-- [[dot-test_history_error_records_outbound_without_correlation()]] - degree 7, connects to 1 community
-- [[dot-test_recovery_exception_is_non_fatal()]] - degree 7, connects to 1 community
+- [[_make_proxy()_1]] - degree 17, connects to 3 communities
+- [[TestLockedCommand]] - degree 7, connects to 2 communities
+- [[TestUnlockCommand]] - degree 7, connects to 2 communities
+- [[dot-_run_owner_cmd()_1]] - degree 14, connects to 1 community
+- [[_make_update()]] - degree 6, connects to 1 community

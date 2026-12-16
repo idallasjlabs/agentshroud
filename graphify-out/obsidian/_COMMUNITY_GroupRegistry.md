@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # GroupRegistry
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[dot-_make_rbac()]] - code - gateway/tests/test_rbac.py
@@ -41,7 +41,9 @@ members: 34
 - [[Return group by ID, or None.]] - rationale - gateway/security/rbac_config.py
 - [[TestGroupRegistry]] - code - gateway/tests/test_rbac.py
 - [[Tests for GroupRegistry auto-groups and custom group management.]] - rationale - gateway/tests/test_rbac.py
+- [[Write only custom groups to disk (auto-groups are derived at runtime).]] - rationale - gateway/security/rbac_config.py
 - [[_load_persisted_groups()]] - code - gateway/security/rbac_config.py
+- [[_persist_groups()]] - code - gateway/security/rbac_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,14 +53,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_RBACConfig]]
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 8 edges to [[_COMMUNITY_Role]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
 
 ## Top bridge nodes
-- [[GroupRegistry]] - degree 24, connects to 3 communities
-- [[Group]] - degree 8, connects to 2 communities
-- [[TestGroupRegistry]] - degree 16, connects to 1 community
+- [[GroupRegistry]] - degree 24, connects to 2 communities
+- [[TestGroupRegistry]] - degree 16, connects to 2 communities
+- [[_persist_groups()]] - degree 10, connects to 2 communities
 - [[dot-_make_rbac()]] - degree 12, connects to 1 community
-- [[dot-create_group()]] - degree 4, connects to 1 community
+- [[Group]] - degree 8, connects to 1 community

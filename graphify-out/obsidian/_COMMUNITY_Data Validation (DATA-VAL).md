@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Data Validation (DATA-VAL)]] - document - docker/config/openclaw/skills/i-data/README.md
-- [[Purpose_99]] - document - docker/config/openclaw/skills/i-data/README.md
+- [[Purpose_97]] - document - docker/config/openclaw/skills/i-data/README.md
 - [[Related Skills_61]] - document - docker/config/openclaw/skills/i-data/README.md
 - [[Usage_67]] - document - docker/config/openclaw/skills/i-data/README.md
 - [[openclawskillsi-dataREADME]] - document - docker/config/openclaw/skills/i-data/README.md

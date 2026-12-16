@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[dot-check_drift()]] - `calls` [EXTRACTED]
-- [[drift_detector.py_2]] - `contains` [EXTRACTED]
+- [[drift_detector.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ContainerSnapshot

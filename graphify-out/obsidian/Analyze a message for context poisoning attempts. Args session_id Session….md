@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: ".analyze_message"
+community: "ContextGuard"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/ContextGuard
 ---
 
 # Analyze a message for context poisoning attempts. Args: session_id: Session…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-analyze_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/analyze_message
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_executor.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "test_hermes_forwarder_drops_non_http"
-location: "L56"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_forwarder_drops_non_http
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # __init__()
 
 ## Connections
-- [[test_hermes_forwarder_drops_non_http()]] - `contains` [EXTRACTED]
+- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

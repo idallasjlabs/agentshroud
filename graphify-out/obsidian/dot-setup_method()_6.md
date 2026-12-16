@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "code"
-community: "TestToolResultInjectionScanner"
-location: "L23"
+community: "TestXMLLeakFilter"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestToolResultInjectionScanner
+  - community/TestXMLLeakFilter
 ---
 
 # .setup_method()
 
 ## Connections
 - [[Set up test fixtures.]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultInjectionScanner]] - `method` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `calls` [EXTRACTED]
+- [[TestXMLLeakFilter]] - `method` [EXTRACTED]
+- [[XMLLeakFilter]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/TestXMLLeakFilter

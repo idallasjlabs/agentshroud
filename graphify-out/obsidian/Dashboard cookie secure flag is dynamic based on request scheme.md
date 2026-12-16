@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "load_config"
+community: "decide_approval"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/load_config
+  - community/decide_approval
 ---
 
 # Dashboard cookie secure flag is dynamic based on request scheme
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDashboardSecureCookie]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/load_config
+#graphify/rationale #graphify/EXTRACTED #community/decide_approval

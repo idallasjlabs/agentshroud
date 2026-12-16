@@ -1,21 +1,21 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Features"
+community: "dashboard/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Features
+  - community/dashboard/READMEmd
 ---
 
 # AgentShroud Dashboard
 
 ## Connections
 - [[Components (to be implemented in Week 2)]] - `contains` [EXTRACTED]
-- [[Features]] - `contains` [EXTRACTED]
-- [[Implementation Status]] - `contains` [EXTRACTED]
+- [[Features_3]] - `contains` [EXTRACTED]
+- [[Implementation Status_2]] - `contains` [EXTRACTED]
 - [[Tech Stack]] - `contains` [EXTRACTED]
 - [[dashboardREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Features
+#graphify/document #graphify/EXTRACTED #community/dashboard/READMEmd

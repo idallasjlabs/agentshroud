@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L396"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # enhanced_mfa_queue()
@@ -20,4 +20,4 @@ tags:
 - [[fixture_112]] - `references` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EdgeStore
+#graphify/code #graphify/INFERRED #community/EnhancedApprovalQueue

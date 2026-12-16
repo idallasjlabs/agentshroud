@@ -1,42 +1,34 @@
 ---
 type: community
-members: 29
+members: 21
 ---
 
 # asyncio
 
-**Members:** 29 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-test_emergency_disabled_trigger_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_generate_returns_typed_token()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_in_progress_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_max_attempts_exceeded_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_not_due_without_force_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_read_generic_exception_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_read_nonzero_returncode_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_read_success_strips_whitespace()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_read_timeout_yields_none()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_retire_clears_old_reference_when_grace_expired()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_retire_noop_when_no_grace_period()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_scheduled_rotation_disabled_short_circuits()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_store_failure_marks_failed()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_store_nonzero_returncode_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_store_rejects_malformed_reference()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_store_success()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_store_timeout_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_unknown_credential_returns_error()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_validate_with_validator_that_raises_fails_closed()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[dot-test_validate_without_registered_validator_passes()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestCheckAndRotateDisabled]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestEmergencyAndRetire]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestGenerateAndValidate]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestReadFrom1Password]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestRotateGuardBranches]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestStoreIn1Password]] - code - gateway/tests/test_key_rotation_internals.py
-- [[_old_cred()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[asyncio_42]] - code
-- [[validate()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[dot-test_event_to_dict_includes_bot_id()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_log_event_default_bot_id_is_openclaw()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_log_event_stores_bot_id()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_migration_adds_bot_id_column()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_query_events_bot_filter()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_query_events_bot_filter_combined_with_severity()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_after_archival_uses_explicit_anchor()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_after_archival_without_anchor_fails_closed()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_first_row_keeps_genesis_semantics()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_mid_chain_detects_relinked_first_row()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_mid_chain_detects_tampered_row()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_mid_chain_start_id_succeeds()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_unknown_start_id_fails_closed()]] - code - gateway/tests/test_audit_export.py
+- [[After the head is archived, the archived predecessor's entry_hash is the anchor.]] - rationale - gateway/tests/test_audit_export.py
+- [[Opening a pre-migration DB (no bot_id column) should auto-migrate.]] - rationale - gateway/tests/test_audit_export.py
+- [[Rewriting the first examined row's prev_hash must not be self-anchoring.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditStoreAnchoredVerify]] - code - gateway/tests/test_audit_export.py
+- [[TestAuditStoreBotId]] - code - gateway/tests/test_audit_export.py
+- [[Verify per-bot filtering in AuditStore (v1.1.0 multi-bot support).]] - rationale - gateway/tests/test_audit_export.py
+- [[asyncio_52]] - code
+- [[verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204).]] - rationale - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,13 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_KeyRotationConfig]]
-- 3 edges to [[_COMMUNITY_CredentialInfo]]
-- 1 edge to [[_COMMUNITY_TestStatusHelpers]]
+- 6 edges to [[_COMMUNITY_AuditExporter]]
+- 5 edges to [[_COMMUNITY_AuditStore]]
+- 4 edges to [[_COMMUNITY_TestAuditStore]]
+- 2 edges to [[_COMMUNITY_AuditEvent]]
+- 2 edges to [[_COMMUNITY_dot-test_concurrent_log_event_two_connections_keeps_linear_chain]]
 
 ## Top bridge nodes
-- [[_old_cred()]] - degree 9, connects to 3 communities
-- [[TestRotateGuardBranches]] - degree 8, connects to 2 communities
-- [[TestGenerateAndValidate]] - degree 5, connects to 1 community
-- [[TestReadFrom1Password]] - degree 5, connects to 1 community
-- [[TestStoreIn1Password]] - degree 5, connects to 1 community
+- [[asyncio_52]] - degree 25, connects to 3 communities
+- [[TestAuditStoreAnchoredVerify]] - degree 11, connects to 2 communities
+- [[TestAuditStoreBotId]] - degree 10, connects to 2 communities
+- [[dot-test_migration_adds_bot_id_column()]] - degree 4, connects to 1 community

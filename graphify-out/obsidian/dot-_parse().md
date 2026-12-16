@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "EnvelopeSigner"
-location: "L102"
+community: "facades.py"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/facadespy
 ---
 
 # ._parse()
 
 ## Connections
-- [[dot-run()_2]] - `calls` [EXTRACTED]
-- [[Any_11]] - `references` [EXTRACTED]
+- [[dot-run()_8]] - `calls` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[PkeStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/facadespy

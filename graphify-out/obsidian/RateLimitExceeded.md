@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-create_session()]] - `calls` [EXTRACTED]
 - [[SessionError]] - `inherits` [EXTRACTED]
-- [[TestRateLimiting_1]] - `uses` [INFERRED]
+- [[TestRateLimiting]] - `uses` [INFERRED]
 - [[session_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

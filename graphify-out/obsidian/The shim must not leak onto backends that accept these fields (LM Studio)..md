@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
 community: "_make_proxy"
-location: "L1383"
+location: "L1392"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

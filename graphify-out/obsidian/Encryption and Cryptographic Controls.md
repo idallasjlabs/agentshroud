@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Encryption and Cryptographic Controls"
+community: "AgentShroud Security Architecture"
 location: "L324"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Encryption_and_Cryptographic_Controls
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Encryption and Cryptographic Controls
@@ -17,4 +17,4 @@ tags:
 - [[Memory Encryption]] - `contains` [EXTRACTED]
 - [[Transport Encryption]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Encryption_and_Cryptographic_Controls
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

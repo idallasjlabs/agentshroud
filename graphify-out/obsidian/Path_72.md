@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "plan_remediation"
+community: "test_container_dns_check.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/test_container_dns_checkpy
 ---
 
 # Path
 
 ## Connections
-- [[read_pin()]] - `references` [EXTRACTED]
-- [[write_pin()]] - `references` [EXTRACTED]
+- [[_block()_1]] - `references` [EXTRACTED]
+- [[_run()_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy

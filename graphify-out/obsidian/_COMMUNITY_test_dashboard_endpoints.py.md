@@ -1,24 +1,57 @@
 ---
 type: community
-members: 21
+members: 54
 ---
 
 # test_dashboard_endpoints.py
 
-**Members:** 21 nodes
+**Members:** 54 nodes
 
 ## Members
+- [[dot-__init__()_156]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-__init__()_157]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-append()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-emit()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-push()_3]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-recent()]] - code - gateway/web/dashboard_endpoints.py
+- [[dot-tail()]] - code - gateway/web/dashboard_endpoints.py
+- [[Alert]] - code - gateway/web/dashboard_endpoints.py
+- [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
+- [[Any_54]] - code
+- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
+- [[Dashboard API endpoints for proxy status, alerts, SSH hosts, and logs. These…]] - rationale - gateway/web/dashboard_endpoints.py
+- [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
+- [[LogRecord_1]] - code
+- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Recent securityaudit log entries. Optional ``bot=`` query parameter restricts…]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Ring buffer for recent logaudit entries.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Simple in-memory alert store. Thread-safe enough for single-process use.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[Tests for dashboard API endpoints proxystatus, alertssummary, sshhosts,…]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[When pipeline exists, stats should reflect its data.]] - rationale - gateway/tests/test_dashboard_endpoints.py
-- [[asyncio_58]] - code
+- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
+- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
+- [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
+- [[asyncio_56]] - code
 - [[auth_headers()]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[client()_13]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[fixture_96]] - code
+- [[client()_11]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
+- [[fixture_87]] - code
+- [[get_6]] - code
+- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
+- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[tail parameter is clamped to 1-100.]] - rationale - gateway/tests/test_dashboard_endpoints.py
+- [[test_alert_store_push_and_summary()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_empty()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_with_alerts()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_dashboard_endpoints.py]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_log_buffer_ring()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_log_buffer_tail()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_returns_entries()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_tail_clamped()]] - code - gateway/tests/test_dashboard_endpoints.py
@@ -38,13 +71,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_LogBuffer]]
-- 3 edges to [[_COMMUNITY_dashboard_endpoints.py]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_AlertTelegramRelay]]
 - 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes
-- [[test_dashboard_endpoints.py]] - degree 24, connects to 4 communities
-- [[client()_13]] - degree 4, connects to 2 communities
+- [[dashboard_endpoints.py]] - degree 18, connects to 4 communities
+- [[test_dashboard_endpoints.py]] - degree 24, connects to 2 communities
+- [[client()_11]] - degree 4, connects to 2 communities
+- [[AlertStore]] - degree 8, connects to 1 community
+- [[BufferHandler]] - degree 4, connects to 1 community

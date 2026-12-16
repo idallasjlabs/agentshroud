@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "rationale"
-community: "test_adversarial_injection.py"
+community: "HeuristicClassifier"
 location: "L240"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_adversarial_injectionpy
+  - community/HeuristicClassifier
 ---
 
 # Combined: detected if ANY defense layer triggers.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_any_detector_fires()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_adversarial_injectionpy
+#graphify/rationale #graphify/EXTRACTED #community/HeuristicClassifier

@@ -1,22 +1,22 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L401"
+community: "a2a_policy.py"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/a2a_policypy
 ---
 
 # .enforce()
 
 ## Connections
 - [[dot-evaluate()_1]] - `calls` [EXTRACTED]
-- [[Any_44]] - `references` [EXTRACTED]
-- [[Evaluate and resolve the decision to a terminal ALLOWDENY. For…]] - `rationale_for` [EXTRACTED]
-- [[MCPPolicyDecision]] - `calls` [EXTRACTED]
-- [[MCPPolicyEngine]] - `method` [EXTRACTED]
+- [[A2APolicyDecision]] - `calls` [EXTRACTED]
+- [[A2APolicyEngine]] - `method` [EXTRACTED]
+- [[Evaluate and resolve the decision to a terminal ALLOWDENY. Identical fail-…]] - `rationale_for` [EXTRACTED]
+- [[_method_of()]] - `calls` [EXTRACTED]
 - [[_norm()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/a2a_policypy

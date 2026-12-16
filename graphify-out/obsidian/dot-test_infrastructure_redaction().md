@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: ".test_infrastructure_redaction"
+community: "run"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_infrastructure_redaction
+  - community/run
 ---
 
 # .test_infrastructure_redaction()
@@ -15,4 +15,4 @@ tags:
 - [[Test redaction of targeted infrastructure details. Generic hostnames (e.g.…]] - `rationale_for` [EXTRACTED]
 - [[TestPromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_infrastructure_redaction
+#graphify/code #graphify/EXTRACTED #community/run

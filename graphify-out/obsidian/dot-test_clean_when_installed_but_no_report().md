@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Any"
-location: "L261"
+community: "get_trivy_summary"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/get_trivy_summary
 ---
 
 # .test_clean_when_installed_but_no_report()
 
 ## Connections
-- [[TestGetClamavSummary]] - `method` [EXTRACTED]
-- [[get_clamav_summary()]] - `calls` [EXTRACTED]
+- [[TestGetTrivySummary]] - `method` [EXTRACTED]
+- [[get_trivy_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/get_trivy_summary
