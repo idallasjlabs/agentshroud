@@ -12,7 +12,7 @@ tags:
 # A2AProxy
 
 ## Connections
-- [[dot-__init__()_150]] - `method` [EXTRACTED]
+- [[dot-__init__()_151]] - `method` [EXTRACTED]
 - [[dot-_audit()]] - `method` [EXTRACTED]
 - [[dot-_record_trust_violation()]] - `method` [EXTRACTED]
 - [[dot-extract_text_for_pii_scan()]] - `method` [EXTRACTED]

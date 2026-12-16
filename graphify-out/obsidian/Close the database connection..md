@@ -12,6 +12,6 @@ tags:
 # Close the database connection.
 
 ## Connections
-- [[dot-close()_4]] - `rationale_for` [EXTRACTED]
+- [[dot-close()_5]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

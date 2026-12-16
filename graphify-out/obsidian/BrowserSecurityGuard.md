@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "BrowserSecurityGuard"
+community: "test_all_modules_enforce.py"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/test_all_modules_enforcepy
 ---
 
 # BrowserSecurityGuard
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
 - [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_130]] - `method` [EXTRACTED]
+- [[dot-__init__()_186]] - `method` [EXTRACTED]
 - [[dot-analyze_content()]] - `method` [EXTRACTED]
 - [[dot-analyze_screenshot()]] - `method` [EXTRACTED]
 - [[dot-can_enter_credentials()]] - `method` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

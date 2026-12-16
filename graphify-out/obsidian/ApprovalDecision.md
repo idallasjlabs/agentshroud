@@ -12,7 +12,7 @@ tags:
 # ApprovalDecision
 
 ## Connections
-- [[BaseModel_2]] - `inherits` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[User's decision on a pending approval request]] - `rationale_for` [EXTRACTED]
 - [[approval.py]] - `imports` [EXTRACTED]
 - [[decide_approval()]] - `uses` [INFERRED]

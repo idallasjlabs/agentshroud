@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "AlertTelegramRelay"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/AlertTelegramRelay
 ---
 
 # Any
 
 ## Connections
-- [[dot-validate_event()]] - `references` [EXTRACTED]
+- [[dot-__call__()_11]] - `references` [EXTRACTED]
+- [[dot-__init__()_163]] - `references` [EXTRACTED]
+- [[dot-_clean_tool()]] - `references` [EXTRACTED]
+- [[dot-_coerce()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

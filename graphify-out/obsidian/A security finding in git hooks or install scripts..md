@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "GitGuard"
+community: "SecurityFinding"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/SecurityFinding
 ---
 
 # A security finding in git hooks or install scripts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SecurityFinding]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GitGuard
+#graphify/rationale #graphify/EXTRACTED #community/SecurityFinding

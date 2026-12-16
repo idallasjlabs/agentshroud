@@ -1,21 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "._extract_egress_targets"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/EdgeStore
 ---
 
 # Any
 
 ## Connections
-- [[dot-_execute_tool_call()]] - `references` [EXTRACTED]
-- [[dot-_extract_egress_targets()]] - `references` [EXTRACTED]
-- [[dot-_sanitize_admin_private_data()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_10]] - `references` [EXTRACTED]
-- [[dot-send_request()_1]] - `references` [EXTRACTED]
-- [[dot-send_request()_2]] - `references` [EXTRACTED]
+- [[dot-_count_denial()]] - `references` [EXTRACTED]
+- [[dot-_p0()]] - `references` [EXTRACTED]
+- [[dot-_record()_1]] - `references` [EXTRACTED]
+- [[dot-_scrub()]] - `references` [EXTRACTED]
+- [[dot-call_tool()]] - `references` [EXTRACTED]
+- [[dot-list_tools()]] - `references` [EXTRACTED]
+- [[dot-record_auth_denial()]] - `references` [EXTRACTED]
+- [[dot-run()_2]] - `references` [EXTRACTED]
+- [[_result()]] - `references` [EXTRACTED]
+- [[_string_leaves()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

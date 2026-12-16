@@ -12,8 +12,8 @@ tags:
 # ApprovalQueueConfig
 
 ## Connections
-- [[dot-__init__()_35]] - `references` [EXTRACTED]
-- [[dot-__init__()_195]] - `references` [EXTRACTED]
+- [[dot-__init__()_38]] - `references` [EXTRACTED]
+- [[dot-__init__()_194]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
@@ -29,9 +29,9 @@ tags:
 - [[TestToolRiskClassification]] - `uses` [INFERRED]
 - [[_queue()]] - `calls` [EXTRACTED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
-- [[approval_queue()_1]] - `uses` [INFERRED]
+- [[approval_queue()]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
-- [[edge()_2]] - `uses` [INFERRED]
+- [[edge()]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue()]] - `uses` [INFERRED]
 - [[enhanced_queue.py]] - `imports` [EXTRACTED]

@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: "gateway/security/canary.py"
 type: "code"
-community: "._scan_for_canary"
-location: "L32"
+community: "test_canary.py"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_scan_for_canary
+  - community/test_canarypy
 ---
 
 # CanaryResult
 
 ## Connections
-- [[dot-_scan_for_canary()]] - `calls` [EXTRACTED]
-- [[dot-check_response()]] - `calls` [EXTRACTED]
-- [[Result of checking a response for canary presence.]] - `rationale_for` [EXTRACTED]
-- [[output_canary.py]] - `contains` [EXTRACTED]
+- [[dot-to_dict()_11]] - `method` [EXTRACTED]
+- [[Result of running the canary system.]] - `rationale_for` [EXTRACTED]
+- [[canary.py]] - `contains` [EXTRACTED]
+- [[run_canary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_scan_for_canary
+#graphify/code #graphify/EXTRACTED #community/test_canarypy

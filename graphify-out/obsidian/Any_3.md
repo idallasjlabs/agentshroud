@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/main.py"
+community: "test_daily_cve_report.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_daily_cve_reportpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_1]] - `references` [EXTRACTED]
+- [[generate_summary()]] - `references` [EXTRACTED]
+- [[parse_trivy_output()]] - `references` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `references` [EXTRACTED]
+- [[save_report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy

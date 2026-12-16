@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_canary.py"
+community: "test_dashboard_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/test_dashboard_endpointspy
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_8]] - `references` [EXTRACTED]
+- [[dot-recent()]] - `references` [EXTRACTED]
+- [[dot-tail()]] - `references` [EXTRACTED]
+- [[_check_host()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

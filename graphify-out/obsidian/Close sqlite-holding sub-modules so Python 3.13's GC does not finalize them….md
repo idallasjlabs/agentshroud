@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "RBACConfig"
+community: "TestRBACIntegration"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/TestRBACIntegration
 ---
 
 # Close sqlite-holding sub-modules so Python 3.13's GC does not finalize them…
 
 ## Connections
-- [[dot-teardown_method()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-teardown_method()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestRBACIntegration

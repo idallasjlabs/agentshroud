@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "._scan_for_canary"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_scan_for_canary
+  - community/ServiceManager
 ---
 
 # Any
 
 ## Connections
-- [[dot-_scan_for_canary()]] - `references` [EXTRACTED]
-- [[dot-get_status()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_62]] - `references` [EXTRACTED]
+- [[dot-_describe_service()]] - `references` [EXTRACTED]
+- [[dot-_get_engine()]] - `references` [EXTRACTED]
+- [[_inspect_via_socket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_scan_for_canary
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

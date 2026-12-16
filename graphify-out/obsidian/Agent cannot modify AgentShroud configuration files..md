@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "test_privilege_separation.py"
+community: "TestConfigurationProtection"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/TestConfigurationProtection
 ---
 
 # Agent cannot modify AgentShroud configuration files.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConfigurationProtection]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigurationProtection

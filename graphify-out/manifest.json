@@ -3660,9 +3660,9 @@
     "semantic_hash": "81b9b720979447899a6e4e2f81fb63b0"
   },
   "docker/setup-secrets.sh": {
-    "mtime": 1797448826.575573,
-    "seen": 1797448868.900589,
-    "ast_hash": "e6eeca3d2bf9c428edb41dd0695807b4",
+    "mtime": 1797450171.8764331,
+    "seen": 1797450230.4604878,
+    "ast_hash": "3ffa9179936c7586d257408dc352d08f",
     "semantic_hash": ""
   },
   "docker/tests/test-get-credential.sh": {
@@ -13127,9 +13127,9 @@
     "semantic_hash": ""
   },
   "scripts/smoke.d/test-edge-keygen.sh": {
-    "mtime": 1797446519.3436923,
-    "seen": 1797446568.611873,
-    "ast_hash": "fc2a90cc19ae464f8747d837cb4faea7",
+    "mtime": 1797450171.8771126,
+    "seen": 1797450230.477061,
+    "ast_hash": "f1a6c7662159d3524c71fea23fb91822",
     "semantic_hash": ""
   },
   "tests/startup_smoke/test_hermes_edge_delegate_profile.sh": {

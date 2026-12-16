@@ -12,7 +12,7 @@ tags:
 # Browser — Secure Browser Automation
 
 ## Connections
-- [[Purpose_92]] - `contains` [EXTRACTED]
+- [[Purpose_91]] - `contains` [EXTRACTED]
 - [[Related Skills_56]] - `contains` [EXTRACTED]
 - [[Usage_62]] - `contains` [EXTRACTED]
 - [[openclawskillsi-browserREADME]] - `contains` [EXTRACTED]

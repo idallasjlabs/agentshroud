@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TokenValidator"
+community: "MCPAuditTrail"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/MCPAuditTrail
 ---
 
 # Any
 
 ## Connections
-- [[dot-_decode_token()]] - `references` [EXTRACTED]
+- [[dot-generate_report()]] - `references` [EXTRACTED]
+- [[dot-log_tool_call()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail

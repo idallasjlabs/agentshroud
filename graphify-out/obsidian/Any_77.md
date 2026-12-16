@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "A2APolicyConfig"
+community: "cli/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyConfig
+  - community/cli/mainpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_9]] - `references` [EXTRACTED]
+- [[_edge_result()]] - `references` [EXTRACTED]
+- [[_output()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

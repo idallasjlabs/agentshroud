@@ -1,18 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "WebProxyResult"
+community: "version_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyResult
+  - community/version_routespy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_audit()_1]] - `references` [EXTRACTED]
-- [[dot-get_stats()_18]] - `references` [EXTRACTED]
-- [[dot-to_dict()_10]] - `references` [EXTRACTED]
+- [[downgrade_version()]] - `references` [EXTRACTED]
+- [[get_current_version()]] - `references` [EXTRACTED]
+- [[get_version_history()]] - `references` [EXTRACTED]
+- [[review_version()]] - `references` [EXTRACTED]
+- [[rollback_version()]] - `references` [EXTRACTED]
+- [[upgrade_version()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyResult
+#graphify/code #graphify/EXTRACTED #community/version_routespy

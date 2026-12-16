@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "AlertDispatcher"
+community: "test_security_audit.py"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/test_security_auditpy
 ---
 
 # AlertDispatcher
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_16]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_18]] - `method` [EXTRACTED]
 - [[dot-_format_alert_message()]] - `method` [EXTRACTED]
 - [[dot-_is_duplicate()]] - `method` [EXTRACTED]
 - [[dot-_is_rate_limited()]] - `method` [EXTRACTED]
@@ -32,8 +32,8 @@ tags:
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestAlertDispatcher]] - `uses` [INFERRED]
 - [[TestAuditTrail]] - `uses` [INFERRED]
-- [[TestConcurrency_1]] - `uses` [INFERRED]
-- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
+- [[TestConcurrency]] - `uses` [INFERRED]
+- [[alert_dispatcher.py]] - `contains` [EXTRACTED]
 - [[dispatcher()_1]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

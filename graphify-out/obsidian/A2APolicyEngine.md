@@ -12,12 +12,12 @@ tags:
 # A2APolicyEngine
 
 ## Connections
-- [[dot-__init__()_150]] - `references` [EXTRACTED]
-- [[dot-__init__()_202]] - `method` [EXTRACTED]
+- [[dot-__init__()_151]] - `references` [EXTRACTED]
+- [[dot-__init__()_199]] - `method` [EXTRACTED]
 - [[dot-_decide()]] - `method` [EXTRACTED]
 - [[dot-_tier_for()]] - `method` [EXTRACTED]
-- [[dot-enforce()]] - `method` [EXTRACTED]
-- [[dot-evaluate()]] - `method` [EXTRACTED]
+- [[dot-enforce()_1]] - `method` [EXTRACTED]
+- [[dot-evaluate()_1]] - `method` [EXTRACTED]
 - [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
 - [[dot-test_configured_allowlist_still_works_alongside_fail_closed_default()]] - `calls` [EXTRACTED]
 - [[dot-test_engine_constructed_with_no_config_at_all_is_fail_closed()]] - `calls` [EXTRACTED]

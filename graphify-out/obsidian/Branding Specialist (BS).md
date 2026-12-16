@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-bsREADME]] - `contains` [EXTRACTED]
-- [[Purpose_52]] - `contains` [EXTRACTED]
+- [[Purpose_51]] - `contains` [EXTRACTED]
 - [[Related Skills_16]] - `contains` [EXTRACTED]
 - [[Usage_22]] - `contains` [EXTRACTED]
 

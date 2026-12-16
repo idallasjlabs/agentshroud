@@ -12,7 +12,7 @@ tags:
 # ApprovalQueue
 
 ## Connections
-- [[dot-__init__()_195]] - `method` [EXTRACTED]
+- [[dot-__init__()_194]] - `method` [EXTRACTED]
 - [[dot-_append_audit_event()]] - `method` [EXTRACTED]
 - [[dot-_expire_stale()]] - `method` [EXTRACTED]
 - [[dot-_load_pending_store()]] - `method` [EXTRACTED]
@@ -36,13 +36,13 @@ tags:
 - [[TestSSHRequireApprovalFalse]] - `uses` [INFERRED]
 - [[_queue()]] - `calls` [EXTRACTED]
 - [[_submit_high_risk()]] - `uses` [INFERRED]
-- [[approval_queue()]] - `uses` [INFERRED]
 - [[approval_queue()_1]] - `uses` [INFERRED]
+- [[approval_queue()]] - `uses` [INFERRED]
+- [[client()_18]] - `uses` [INFERRED]
 - [[client()_19]] - `uses` [INFERRED]
-- [[client()_20]] - `uses` [INFERRED]
 - [[queue()]] - `uses` [INFERRED]
 - [[queue.py]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [INFERRED]
 - [[test_approval_queue.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_cleanup_decided_persists_removal_to_disk()]] - `uses` [INFERRED]

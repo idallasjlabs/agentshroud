@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AlertDispatcher"
+community: "test_security_audit.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlertDispatcher
+  - community/test_security_auditpy
 ---
 
 # Any
@@ -18,4 +18,4 @@ tags:
 - [[dot-get_digest()]] - `references` [EXTRACTED]
 - [[dot-get_stats()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlertDispatcher
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

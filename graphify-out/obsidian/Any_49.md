@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "GroupApprovalRouter"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/GroupApprovalRouter
 ---
 
 # Any
 
 ## Connections
-- [[dot-get_lifecycle_status()]] - `references` [EXTRACTED]
+- [[dot-__init__()_136]] - `references` [EXTRACTED]
+- [[dot-_default_send()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

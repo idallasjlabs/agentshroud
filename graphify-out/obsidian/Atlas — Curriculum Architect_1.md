@@ -12,7 +12,7 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Purpose_71]] - `contains` [EXTRACTED]
+- [[Purpose_70]] - `contains` [EXTRACTED]
 - [[Related Skills_35]] - `contains` [EXTRACTED]
 - [[Usage_41]] - `contains` [EXTRACTED]
 - [[hermesskillsi-atlasREADME]] - `contains` [EXTRACTED]

@@ -15,7 +15,7 @@ tags:
 - [[AGENTSHROUD_CONFIG]] - `contains` [EXTRACTED]
 - [[Default Search Order (when NOT set)]] - `contains` [EXTRACTED]
 - [[Description_8]] - `contains` [EXTRACTED]
-- [[Related Notes_46]] - `contains` [EXTRACTED]
+- [[Related Notes_45]] - `contains` [EXTRACTED]
 - [[Usage_6]] - `contains` [EXTRACTED]
 - [[When to Set]] - `contains` [EXTRACTED]
 

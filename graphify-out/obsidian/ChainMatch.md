@@ -16,7 +16,7 @@ tags:
 - [[dot-_trigger_alert()_1]] - `references` [EXTRACTED]
 - [[dot-analyze_tool_call()]] - `references` [EXTRACTED]
 - [[A detected suspicious chain.]] - `rationale_for` [EXTRACTED]
-- [[TestToolChainAnalyzer]] - `uses` [INFERRED]
+- [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 

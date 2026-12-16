@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "KeyRotationManager"
+community: "Any"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/Any
 ---
 
 # Any
@@ -21,6 +21,6 @@ tags:
 - [[dot-get_health_score()]] - `references` [EXTRACTED]
 - [[dot-register_credential()]] - `references` [EXTRACTED]
 - [[dot-rotate_credential()]] - `references` [EXTRACTED]
-- [[dot-validate()_2]] - `references` [EXTRACTED]
+- [[dot-validate()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/code #graphify/EXTRACTED #community/Any

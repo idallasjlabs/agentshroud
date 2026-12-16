@@ -12,7 +12,7 @@ tags:
 # AlertSeverity
 
 ## Connections
-- [[IntEnum_2]] - `inherits` [EXTRACTED]
+- [[IntEnum_3]] - `inherits` [EXTRACTED]
 - [[TestAnomalyDetection]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]

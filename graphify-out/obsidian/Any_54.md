@@ -1,22 +1,35 @@
 ---
 source_file: ""
 type: "code"
-community: "descriptors.py"
+community: "Any"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/Any
 ---
 
 # Any
 
 ## Connections
-- [[_text()]] - `references` [EXTRACTED]
-- [[_vault_read()]] - `references` [EXTRACTED]
-- [[_vault_write()]] - `references` [EXTRACTED]
-- [[build_manifest()]] - `references` [EXTRACTED]
-- [[canonical_bytes()]] - `references` [EXTRACTED]
-- [[descriptor_hash()]] - `references` [EXTRACTED]
-- [[verify_descriptors()]] - `references` [EXTRACTED]
+- [[dot-__init__()_90]] - `references` [EXTRACTED]
+- [[dot-_check_request_rate()]] - `references` [EXTRACTED]
+- [[dot-_check_system_resources()_1]] - `references` [EXTRACTED]
+- [[dot-_check_token_usage()]] - `references` [EXTRACTED]
+- [[dot-_check_tool_call_rate()]] - `references` [EXTRACTED]
+- [[dot-_get_system_stats()]] - `references` [EXTRACTED]
+- [[dot-_log_heartbeat_result()]] - `references` [EXTRACTED]
+- [[dot-_log_verification_result()]] - `references` [EXTRACTED]
+- [[dot-_send_anomaly_alert()]] - `references` [EXTRACTED]
+- [[dot-_send_heartbeat_alert()]] - `references` [EXTRACTED]
+- [[dot-_send_verification_alert()]] - `references` [EXTRACTED]
+- [[dot-_test_docker_available()]] - `references` [EXTRACTED]
+- [[dot-_test_killswitch_mode()]] - `references` [EXTRACTED]
+- [[dot-_test_script_exists()]] - `references` [EXTRACTED]
+- [[dot-_test_script_permissions()]] - `references` [EXTRACTED]
+- [[dot-_test_script_syntax()]] - `references` [EXTRACTED]
+- [[dot-anomaly_detection()]] - `references` [EXTRACTED]
+- [[dot-get_status()_1]] - `references` [EXTRACTED]
+- [[dot-heartbeat_check()]] - `references` [EXTRACTED]
+- [[dot-verify_killswitch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/Any

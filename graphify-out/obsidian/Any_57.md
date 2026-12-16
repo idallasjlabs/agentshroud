@@ -11,6 +11,6 @@ tags:
 # Any
 
 ## Connections
-- [[dot-get_stats()_14]] - `references` [EXTRACTED]
+- [[dot-to_dict()_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_canarypy

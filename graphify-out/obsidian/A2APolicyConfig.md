@@ -12,8 +12,8 @@ tags:
 # A2APolicyConfig
 
 ## Connections
-- [[dot-__init__()_202]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_199]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_5]] - `method` [EXTRACTED]
 - [[dot-from_dict()_9]] - `method` [EXTRACTED]
 - [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
 - [[Declarative A2A security policy. Loaded from the ``a2a_policy`` section of…]] - `rationale_for` [EXTRACTED]

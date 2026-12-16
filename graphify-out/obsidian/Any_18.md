@@ -11,7 +11,7 @@ tags:
 # Any
 
 ## Connections
-- [[dot-__init__()_37]] - `references` [EXTRACTED]
+- [[dot-__init__()_41]] - `references` [EXTRACTED]
 - [[dot-analyze_tool_call()]] - `references` [EXTRACTED]
 - [[dot-get_global_stats()_1]] - `references` [EXTRACTED]
 - [[dot-get_session_stats()_1]] - `references` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Purpose_90]] - `contains` [EXTRACTED]
+- [[Purpose_89]] - `contains` [EXTRACTED]
 - [[Related Skills_54]] - `contains` [EXTRACTED]
 - [[Usage_60]] - `contains` [EXTRACTED]
 - [[openclawskillsi-atlasREADME]] - `contains` [EXTRACTED]

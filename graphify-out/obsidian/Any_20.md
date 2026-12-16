@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestOutboundInfoFilter"
+community: "TestAggregateResults"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundInfoFilter
+  - community/TestAggregateResults
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_56]] - `references` [EXTRACTED]
-- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_4]] - `references` [EXTRACTED]
+- [[_stub_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundInfoFilter
+#graphify/code #graphify/EXTRACTED #community/TestAggregateResults
