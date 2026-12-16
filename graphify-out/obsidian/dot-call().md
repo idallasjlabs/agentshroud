@@ -12,7 +12,7 @@ tags:
 # .call()
 
 ## Connections
-- [[Any_68]] - `references` [EXTRACTED]
+- [[Any_66]] - `references` [EXTRACTED]
 - [[GatewayClient]] - `method` [EXTRACTED]
 - [[GatewayError]] - `calls` [EXTRACTED]
 

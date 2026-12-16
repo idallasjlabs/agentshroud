@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/memory_lifecycle.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "middleware.py"
-location: "L67"
+community: "a2a_policy.py"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/a2a_policypy
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[RetentionAction]] - `method` [EXTRACTED]
+- [[A2APolicyConfig]] - `method` [EXTRACTED]
+- [[_norm()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/a2a_policypy

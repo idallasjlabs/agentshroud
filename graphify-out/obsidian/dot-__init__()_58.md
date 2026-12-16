@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/ingest_api/auth.py"
+source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "RateLimiter"
-location: "L37"
+community: "ResourceGuard"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/ResourceGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args max_requests Maximum requests allowed in the time window window_seconds…]] - `rationale_for` [EXTRACTED]
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
+- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
+- [[ResourceGuard]] - `method` [EXTRACTED]
+- [[ResourceLimits]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

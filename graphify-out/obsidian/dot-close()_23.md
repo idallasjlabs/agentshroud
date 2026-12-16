@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_http_proxy.py"
+source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L101"
+community: "ingest_api/main.py"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/ingest_api/mainpy
 ---
 
 # .close()
 
 ## Connections
-- [[_MockWriter_1]] - `method` [EXTRACTED]
+- [[Close database connection]] - `rationale_for` [EXTRACTED]
+- [[DataLedger]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

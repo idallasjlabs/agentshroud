@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/context_integrity.py"
+source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "ContextGuard"
-location: "L64"
+community: "run"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/run
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_85]] - `references` [EXTRACTED]
-- [[ContextIntegrityScorer]] - `method` [EXTRACTED]
+- [[dot-_ensure_base_directory()]] - `calls` [EXTRACTED]
+- [[PathIsolationConfig]] - `references` [EXTRACTED]
+- [[PathIsolationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/run

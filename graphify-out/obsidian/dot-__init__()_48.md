@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/dashboard/proxy_status.py"
+source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "ProxyDashboard"
-location: "L83"
+community: "URLAnalyzer"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyDashboard
+  - community/URLAnalyzer
 ---
 
 # .__init__()
 
 ## Connections
-- [[ProxyDashboard]] - `method` [EXTRACTED]
+- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - `rationale_for` [EXTRACTED]
+- [[URLAnalyzer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyDashboard
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

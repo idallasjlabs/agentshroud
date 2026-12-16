@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/security/credential_injector.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L41"
+community: "CredentialInjector"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/CredentialInjector
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeFacade]] - `method` [EXTRACTED]
+- [[dot-_load_credentials()]] - `calls` [EXTRACTED]
+- [[dot-_load_default_mappings()]] - `calls` [EXTRACTED]
+- [[CredentialInjector]] - `method` [EXTRACTED]
+- [[CredentialInjectorConfig]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/CredentialInjector

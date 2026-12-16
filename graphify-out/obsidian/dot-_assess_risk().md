@@ -15,6 +15,6 @@ tags:
 - [[dot-assess_risk()]] - `calls` [EXTRACTED]
 - [[dot-request_approval()]] - `calls` [EXTRACTED]
 - [[EgressApprovalQueue]] - `method` [EXTRACTED]
-- [[RiskLevel]] - `references` [EXTRACTED]
+- [[RiskLevel_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

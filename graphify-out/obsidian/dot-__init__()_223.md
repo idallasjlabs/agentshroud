@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/ingest_api/router.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L52"
+community: "ObsidianVault"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/ObsidianVault
 ---
 
 # .__init__()
 
 ## Connections
-- [[Initialize router Args config Router configuration]] - `rationale_for` [EXTRACTED]
-- [[MultiAgentRouter]] - `method` [EXTRACTED]
-- [[RouterConfig]] - `references` [EXTRACTED]
+- [[ObsidianVault]] - `references` [EXTRACTED]
+- [[VaultTool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

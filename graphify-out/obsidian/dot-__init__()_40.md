@@ -1,18 +1,17 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "SecureBrowser"
-location: "L65"
+community: "_PipelineCaptor"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/_PipelineCaptor
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_load_config()]] - `calls` [EXTRACTED]
-- [[SecureBrowser]] - `method` [EXTRACTED]
+- [[_PipelineCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/_PipelineCaptor

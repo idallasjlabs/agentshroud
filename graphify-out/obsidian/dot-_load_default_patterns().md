@@ -12,7 +12,7 @@ tags:
 # ._load_default_patterns()
 
 ## Connections
-- [[dot-__init__()_37]] - `calls` [EXTRACTED]
+- [[dot-__init__()_41]] - `calls` [EXTRACTED]
 - [[ChainPattern]] - `calls` [EXTRACTED]
 - [[Load default suspicious chain patterns.]] - `rationale_for` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "TestPresidioPathContract"
-location: "L210"
+community: "make_proxy"
+location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPresidioPathContract
+  - community/make_proxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeRecognizerResult]] - `method` [EXTRACTED]
+- [[FakeApprovalQueue]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract
+#graphify/code #graphify/EXTRACTED #community/make_proxy

@@ -2,7 +2,7 @@
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
 community: "MCPToolCall"
-location: "L66"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .__post_init__()
 
 ## Connections
-- [[MCPToolResult]] - `method` [EXTRACTED]
+- [[MCPToolCall]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

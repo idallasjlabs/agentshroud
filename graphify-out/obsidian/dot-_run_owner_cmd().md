@@ -15,7 +15,7 @@ tags:
 - [[Drive a single owner command through the proxy and capture admin notices.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `references` [EXTRACTED]
 - [[TestLockedCommand]] - `method` [EXTRACTED]
-- [[_make_update()]] - `calls` [EXTRACTED]
+- [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap()]] - `calls` [EXTRACTED]
 - [[capture_notice()]] - `indirect_call` [INFERRED]
 

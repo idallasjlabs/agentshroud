@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_sanitizer.py"
+source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "test_sanitizer.py"
-location: "L154"
+community: "SkillGuard"
+location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sanitizerpy
+  - community/SkillGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeAnalyzer]] - `method` [EXTRACTED]
+- [[SkillGuard]] - `method` [EXTRACTED]
+- [[_Rule]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sanitizerpy
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

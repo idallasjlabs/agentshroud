@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "._get_disk_io_stats"
+community: "ResourceGuard"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/ResourceGuard
 ---
 
 # ._get_disk_io_stats()
 
 ## Connections
-- [[dot-__init__()_57]] - `calls` [EXTRACTED]
+- [[dot-__init__()_58]] - `calls` [EXTRACTED]
 - [[dot-check_disk_write_limit()]] - `calls` [EXTRACTED]
-- [[Any_75]] - `references` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
 - [[Get current disk IO statistics.]] - `rationale_for` [EXTRACTED]
 - [[ResourceGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

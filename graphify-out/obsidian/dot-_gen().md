@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "StreamHead"
+community: "app"
 location: "L815"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StreamHead
+  - community/app
 ---
 
 # ._gen()
@@ -17,4 +17,4 @@ tags:
 - [[TestStreamingProxyStatusPropagation]] - `method` [EXTRACTED]
 - [[_g()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StreamHead
+#graphify/code #graphify/EXTRACTED #community/app

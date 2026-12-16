@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/url_analyzer.py"
+source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "URLAnalyzer"
-location: "L102"
+community: "SecureBrowser"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/SecureBrowser
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - `rationale_for` [EXTRACTED]
-- [[URLAnalyzer]] - `method` [EXTRACTED]
+- [[dot-_load_config()]] - `calls` [EXTRACTED]
+- [[SecureBrowser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

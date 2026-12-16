@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "EdgeCallPipeline"
+community: "EdgeStore"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/EdgeStore
 ---
 
 # ._check_limits()
@@ -20,4 +20,4 @@ tags:
 - [[_rank()]] - `calls` [EXTRACTED]
 - [[_write_budget()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

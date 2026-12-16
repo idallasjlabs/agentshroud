@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "middleware.py"
+community: "MiddlewareManager"
 location: "L459"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/MiddlewareManager
 ---
 
 # ._record_guard_init_failure()
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[Exception_15]] - `references` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[Exception]] - `references` [EXTRACTED]
 - [[MiddlewareManager]] - `method` [EXTRACTED]
 - [[Record a guard __init__ exception so the request path can fail closed. For…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_tier_for()]] - `calls` [EXTRACTED]
-- [[dot-evaluate()]] - `calls` [EXTRACTED]
+- [[dot-evaluate()_1]] - `calls` [EXTRACTED]
 - [[A2AMethod]] - `references` [EXTRACTED]
 - [[A2APolicyDecision]] - `calls` [EXTRACTED]
 - [[A2APolicyEngine]] - `method` [EXTRACTED]

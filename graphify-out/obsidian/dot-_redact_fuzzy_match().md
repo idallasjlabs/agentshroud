@@ -12,7 +12,7 @@ tags:
 # ._redact_fuzzy_match()
 
 ## Connections
-- [[dot-scan_response()]] - `calls` [EXTRACTED]
+- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
 - [[PromptProtection]] - `method` [EXTRACTED]
 - [[ProtectedContent]] - `references` [EXTRACTED]
 - [[Redact text that fuzzy matches protected content.]] - `rationale_for` [EXTRACTED]

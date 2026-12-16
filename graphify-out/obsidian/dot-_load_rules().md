@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressRule"
+community: "EgressApprovalQueue"
 location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressRule
+  - community/EgressApprovalQueue
 ---
 
 # ._load_rules()
 
 ## Connections
-- [[dot-__init__()_8]] - `calls` [EXTRACTED]
-- [[dot-from_dict()_1]] - `calls` [EXTRACTED]
+- [[dot-__init__()_137]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
 - [[ApprovalMode]] - `calls` [EXTRACTED]
 - [[EgressApprovalQueue]] - `method` [EXTRACTED]
 - [[EgressRule]] - `calls` [EXTRACTED]
 - [[Load rules from persistent storage.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressRule
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

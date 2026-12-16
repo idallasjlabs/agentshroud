@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "EgressScope"
+community: "EgressApprovalQueue"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressScope
+  - community/EgressApprovalQueue
 ---
 
 # ._save_rules()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-add_rule()]] - `calls` [EXTRACTED]
 - [[dot-approve()]] - `calls` [EXTRACTED]
-- [[dot-cleanup_expired()_3]] - `calls` [EXTRACTED]
+- [[dot-cleanup_expired()_1]] - `calls` [EXTRACTED]
 - [[dot-deny()]] - `calls` [EXTRACTED]
 - [[dot-remove_rule()]] - `calls` [EXTRACTED]
 - [[dot-revoke_decision()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[EgressScope]] - `calls` [EXTRACTED]
 - [[Save rules to persistent storage.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressScope
+#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue

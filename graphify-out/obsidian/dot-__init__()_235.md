@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L54"
+community: "ToolResultSanitizer"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/ToolResultSanitizer
 ---
 
 # .__init__()
 
 ## Connections
-- [[Clock_1]] - `method` [EXTRACTED]
+- [[ToolResultSanitizer_1]] - `method` [EXTRACTED]
+- [[ToolResultSanitizerConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

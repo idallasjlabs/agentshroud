@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "_token"
 location: "L550"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/_token
 ---
 
 # ._wire()
@@ -24,4 +24,4 @@ tags:
 - [[_profile()_2]] - `calls` [EXTRACTED]
 - [[handler()_8]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/_token

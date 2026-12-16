@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "MCPProxy"
+community: "test_mcp_proxy.py"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPProxy
+  - community/test_mcp_proxypy
 ---
 
 # ._load_privacy_policy()
 
 ## Connections
-- [[dot-__init__()_86]] - `calls` [EXTRACTED]
+- [[dot-__init__()_91]] - `calls` [EXTRACTED]
 - [[dot-_recompile_private_data_patterns()]] - `calls` [EXTRACTED]
 - [[Load optional admin-private tool patterns from policy file.]] - `rationale_for` [EXTRACTED]
 - [[MCPPermissionManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPProxy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

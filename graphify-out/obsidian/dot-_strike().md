@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "EdgeCallPipeline"
+community: "EdgeStore"
 location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeCallPipeline
+  - community/EdgeStore
 ---
 
 # ._strike()
@@ -18,4 +18,4 @@ tags:
 - [[EdgePrincipal]] - `references` [EXTRACTED]
 - [[_rank()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeCallPipeline
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

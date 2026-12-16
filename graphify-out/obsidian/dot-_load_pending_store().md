@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "ApprovalRequest"
+community: "test_mfa_guard.py"
 location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/test_mfa_guardpy
 ---
 
 # ._load_pending_store()
 
 ## Connections
-- [[dot-__init__()_195]] - `calls` [EXTRACTED]
+- [[dot-__init__()_194]] - `calls` [EXTRACTED]
 - [[ApprovalQueue]] - `method` [EXTRACTED]
 - [[Load queue items from store file when present.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

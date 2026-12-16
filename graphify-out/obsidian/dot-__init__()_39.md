@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "SkillGuardBlocked"
-location: "L964"
+community: "EnhancedApprovalQueue"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkillGuardBlocked
+  - community/EnhancedApprovalQueue
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_38]] - `calls` [EXTRACTED]
-- [[dot-__init__()_39]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[ApprovalStore]] - `method` [EXTRACTED]
+- [[Path_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuardBlocked
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

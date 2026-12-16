@@ -1,23 +1,21 @@
 ---
-source_file: "gateway/proxy/mcp_permissions.py"
+source_file: "gateway/security/rbac.py"
 type: "code"
-community: "MCPProxy"
-location: "L440"
+community: "RBACConfig"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPProxy
+  - community/RBACConfig
 ---
 
 # .check_tool_permission()
 
 ## Connections
-- [[dot-_record_private_access_attempt()]] - `calls` [EXTRACTED]
-- [[dot-check_all()]] - `calls` [EXTRACTED]
-- [[dot-get_trust_level()]] - `calls` [EXTRACTED]
-- [[dot-infer_permission_level()]] - `calls` [EXTRACTED]
-- [[Check if an agent can call a specific tool. Default-allow only blocks if trust…]] - `rationale_for` [EXTRACTED]
-- [[MCPPermissionManager]] - `method` [EXTRACTED]
-- [[PermissionCheck]] - `calls` [EXTRACTED]
+- [[dot-get_user_role()_1]] - `calls` [EXTRACTED]
+- [[Check if a user can use tools of a specific tier.]] - `rationale_for` [EXTRACTED]
+- [[PermissionResult]] - `calls` [EXTRACTED]
+- [[RBACManager]] - `method` [EXTRACTED]
+- [[ToolTier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPProxy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

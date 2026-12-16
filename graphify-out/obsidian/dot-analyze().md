@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[_FakeAnalyzer]] - `method` [EXTRACTED]
-- [[_FakeRecognizerResult_1]] - `calls` [EXTRACTED]
+- [[_FakeRecognizerResult]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Path"
+community: "test_skill_guard.py"
 location: "L566"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/test_skill_guardpy
 ---
 
 # ._run_sync()
@@ -18,4 +18,4 @@ tags:
 - [[Path_34]] - `references` [EXTRACTED]
 - [[TestSyncScriptPreflight]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

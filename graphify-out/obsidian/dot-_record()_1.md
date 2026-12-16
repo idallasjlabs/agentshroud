@@ -1,19 +1,23 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L339"
+community: "EdgeStore"
+location: "L533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/EdgeStore
 ---
 
 # ._record()
 
 ## Connections
-- [[dot-test_mcp_error_denial_becomes_one_info_line()]] - `calls` [EXTRACTED]
-- [[dot-test_unexpected_errors_keep_their_traceback()]] - `calls` [EXTRACTED]
-- [[TestExpectedDenialLogging]] - `method` [EXTRACTED]
+- [[dot-call_tool()]] - `calls` [EXTRACTED]
+- [[dot-list_tools()]] - `calls` [EXTRACTED]
+- [[dot-record_auth_denial()]] - `calls` [EXTRACTED]
+- [[Any_42]] - `references` [EXTRACTED]
+- [[EdgeCallPipeline]] - `method` [EXTRACTED]
+- [[EdgePrincipal]] - `references` [EXTRACTED]
+- [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

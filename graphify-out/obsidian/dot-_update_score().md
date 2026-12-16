@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustLevel"
+community: "TrustManager"
 location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/TrustManager
 ---
 
 # ._update_score()
@@ -19,7 +19,7 @@ tags:
 - [[dot-record_success()]] - `calls` [EXTRACTED]
 - [[dot-record_violation()]] - `calls` [EXTRACTED]
 - [[dot-register_agent()]] - `calls` [EXTRACTED]
-- [[TrustLevel_1]] - `calls` [EXTRACTED]
+- [[TrustLevel]] - `calls` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/TrustManager

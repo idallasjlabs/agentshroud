@@ -12,11 +12,11 @@ tags:
 # ._load_custom_patterns()
 
 ## Connections
-- [[dot-__init__()_37]] - `calls` [EXTRACTED]
+- [[dot-__init__()_41]] - `calls` [EXTRACTED]
 - [[ChainAction]] - `calls` [EXTRACTED]
 - [[ChainPattern]] - `calls` [EXTRACTED]
 - [[Load custom patterns from configuration.]] - `rationale_for` [EXTRACTED]
-- [[RiskLevel_1]] - `calls` [EXTRACTED]
+- [[RiskLevel]] - `calls` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

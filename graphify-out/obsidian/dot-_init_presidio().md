@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/ingest_api/sanitizer.py"
+source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "PIISanitizer"
-location: "L105"
+community: "DifferentialPIIDetector"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/DifferentialPIIDetector
 ---
 
 # ._init_presidio()
 
 ## Connections
-- [[dot-__init__()_99]] - `calls` [EXTRACTED]
-- [[Initialize Microsoft Presidio engines Falls back to regex if PresidiospaCy…]] - `rationale_for` [EXTRACTED]
-- [[PIISanitizer]] - `method` [EXTRACTED]
+- [[dot-__init__()_191]] - `calls` [EXTRACTED]
+- [[Attempt to initialise Presidio deterministically; else regex. SECURITY never…]] - `rationale_for` [EXTRACTED]
+- [[DifferentialPIIDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

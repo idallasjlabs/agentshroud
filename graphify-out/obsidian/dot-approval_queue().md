@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "code"
-community: "fixture"
+community: "TestEgressApprovalQueue"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/TestEgressApprovalQueue
 ---
 
 # .approval_queue()
@@ -15,6 +15,6 @@ tags:
 - [[Create EgressApprovalQueue instance for testing.]] - `rationale_for` [EXTRACTED]
 - [[EgressApprovalQueue]] - `calls` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `method` [EXTRACTED]
-- [[fixture_28]] - `references` [EXTRACTED]
+- [[fixture_82]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue
