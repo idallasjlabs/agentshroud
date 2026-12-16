@@ -12,7 +12,7 @@ tags:
 # upgrade_version()
 
 ## Connections
-- [[Any_81]] - `references` [EXTRACTED]
+- [[Any_79]] - `references` [EXTRACTED]
 - [[Upgrade to a target version. Requires approval_id unless dry_run.]] - `rationale_for` [EXTRACTED]
 - [[VersionRequest]] - `references` [EXTRACTED]
 - [[post_8]] - `references` [EXTRACTED]

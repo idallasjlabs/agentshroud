@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "AgentRegistry"
+community: "test_security_audit.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/test_security_auditpy
 ---
 
 # test_security_hardening.py
@@ -39,7 +39,7 @@ tags:
 - [[Tests for Phase 7 Security Hardening modules. Tests encrypted_store,…]] - `rationale_for` [EXTRACTED]
 - [[ThreatAction]] - `imports` [EXTRACTED]
 - [[TrustConfig]] - `imports` [EXTRACTED]
-- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustLevel]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[_secure_zero()]] - `imports` [EXTRACTED]
 - [[agent_isolation.py]] - `imports_from` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

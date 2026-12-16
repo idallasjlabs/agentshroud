@@ -15,7 +15,7 @@ tags:
 - [[Pipeline must BLOCK (not pass through) when OutputCanary crashes for non-owner.]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[_BrokenOutputCanary]] - `calls` [EXTRACTED]
-- [[asyncio_66]] - `references` [EXTRACTED]
+- [[asyncio_64]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

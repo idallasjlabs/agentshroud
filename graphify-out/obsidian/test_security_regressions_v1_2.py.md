@@ -20,7 +20,7 @@ tags:
 - [[TestHermesEgressAllowlist]] - `contains` [EXTRACTED]
 - [[TestHermesTrustSeeding]] - `contains` [EXTRACTED]
 - [[TestSessionPathSeparation]] - `contains` [EXTRACTED]
-- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustLevel]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[session_manager()]] - `contains` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
 - [[smm()]] - `contains` [EXTRACTED]
 - [[tmp_workspace()]] - `contains` [EXTRACTED]
-- [[trust_manager()]] - `contains` [EXTRACTED]
+- [[trust_manager()_1]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - `rationale_for` [EXTRACTED]
 

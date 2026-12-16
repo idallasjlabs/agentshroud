@@ -35,7 +35,7 @@ tags:
 - [[TestHashChainIntegration]] - `contains` [EXTRACTED]
 - [[TestInjectionDetection]] - `contains` [EXTRACTED]
 - [[TestInspectorEdgeCases]] - `contains` [EXTRACTED]
-- [[TestPIIDetection_1]] - `contains` [EXTRACTED]
+- [[TestPIIDetection_2]] - `contains` [EXTRACTED]
 - [[TestPassthroughMode]] - `contains` [EXTRACTED]
 - [[TestPrivacyPolicyEvents]] - `contains` [EXTRACTED]
 - [[TestProcessingTime]] - `contains` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[TestThreatLevelCalc]] - `contains` [EXTRACTED]
 - [[ThreatLevel_2]] - `imports` [EXTRACTED]
 - [[audit()_1]] - `contains` [EXTRACTED]
-- [[config()_3]] - `contains` [EXTRACTED]
+- [[config()_2]] - `contains` [EXTRACTED]
 - [[inspector()]] - `contains` [EXTRACTED]
 - [[mcp_audit.py]] - `imports_from` [EXTRACTED]
 - [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[passthrough_proxy()]] - `contains` [EXTRACTED]
-- [[proxy()_2]] - `contains` [EXTRACTED]
+- [[proxy()]] - `contains` [EXTRACTED]
 - [[strict_inspector()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

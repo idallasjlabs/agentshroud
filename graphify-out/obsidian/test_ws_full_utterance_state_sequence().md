@@ -15,8 +15,8 @@ tags:
 - [[LISTEN → binary PCM → END → STT → forwardstream → TTS → PCM + END → idle.]] - `rationale_for` [EXTRACTED]
 - [[_pcm_bytes()]] - `calls` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[mock_stream()_19]] - `contains` [EXTRACTED]
-- [[mock_stream()_18]] - `indirect_call` [INFERRED]
+- [[mock_stream()_26]] - `contains` [EXTRACTED]
+- [[mock_stream()_24]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

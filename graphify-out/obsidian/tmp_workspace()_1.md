@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_group_isolation.py"
+source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
 community: "SharedMemoryManager"
-location: "L61"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # tmp_workspace()
 
 ## Connections
-- [[fixture_83]] - `references` [EXTRACTED]
-- [[test_group_isolation.py]] - `contains` [EXTRACTED]
+- [[fixture_72]] - `references` [EXTRACTED]
+- [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

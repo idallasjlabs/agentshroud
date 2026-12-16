@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "_make_proxy"
+community: "test_llm_proxy_local_parity.py"
 location: "L972"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/test_llm_proxy_local_paritypy
 ---
 
 # test_model_ref_round_trip()
@@ -16,8 +16,8 @@ tags:
 - [[_fake_forward()_22]] - `contains` [EXTRACTED]
 - [[_fake_forward()_24]] - `indirect_call` [INFERRED]
 - [[_make_proxy()_4]] - `calls` [EXTRACTED]
-- [[asyncio_65]] - `references` [EXTRACTED]
-- [[parametrize_24]] - `references` [EXTRACTED]
+- [[asyncio_63]] - `references` [EXTRACTED]
+- [[parametrize_23]] - `references` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_local_paritypy

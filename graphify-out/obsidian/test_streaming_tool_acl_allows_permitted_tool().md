@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "LLMProxy"
 location: "L571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/LLMProxy
 ---
 
 # test_streaming_tool_acl_allows_permitted_tool()
@@ -16,7 +16,7 @@ tags:
 - [[LLMProxy]] - `uses` [INFERRED]
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[_FakeToolACL]] - `calls` [EXTRACTED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

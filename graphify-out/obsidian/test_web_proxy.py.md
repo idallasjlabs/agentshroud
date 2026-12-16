@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebProxyConfig"
+community: "WebProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxyConfig
+  - community/WebProxy
 ---
 
 # test_web_proxy.py
@@ -24,7 +24,7 @@ tags:
 - [[TestEncodedPayloads]] - `contains` [EXTRACTED]
 - [[TestHiddenContent]] - `contains` [EXTRACTED]
 - [[TestIsDomainAllowed]] - `contains` [EXTRACTED]
-- [[TestPIIDetection_2]] - `contains` [EXTRACTED]
+- [[TestPIIDetection_1]] - `contains` [EXTRACTED]
 - [[TestPassthroughMode_1]] - `contains` [EXTRACTED]
 - [[TestPromptInjectionDetection]] - `contains` [EXTRACTED]
 - [[TestRateLimiting_3]] - `contains` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[web_config.py_2]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxyConfig
+#graphify/code #graphify/EXTRACTED #community/WebProxy

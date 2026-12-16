@@ -12,7 +12,7 @@ tags:
 # test_limit_request_body_chunked_body_over_limit_rejected()
 
 ## Connections
-- [[asyncio_47]] - `references` [EXTRACTED]
+- [[asyncio_44]] - `references` [EXTRACTED]
 - [[limit_request_body rejects chunked bodies over 1MB with 413.]] - `rationale_for` [EXTRACTED]
 - [[limit_request_body()]] - `calls` [EXTRACTED]
 - [[mock_call_next()]] - `contains` [EXTRACTED]

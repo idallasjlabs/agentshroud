@@ -23,12 +23,12 @@ tags:
 - [[Tests for gatewaysecurityshared_memory.py — V9-T1 Group shared memory +…]] - `rationale_for` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
-- [[rbac()_1]] - `contains` [EXTRACTED]
+- [[rbac()]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[session_mgr()]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
 - [[smm()_1]] - `contains` [EXTRACTED]
-- [[tmp_workspace()_2]] - `contains` [EXTRACTED]
+- [[tmp_workspace()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

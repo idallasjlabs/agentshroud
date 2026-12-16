@@ -17,7 +17,7 @@ tags:
 - [[dot-test_privileged_service_is_critical()]] - `calls` [EXTRACTED]
 - [[Path_57]] - `references` [EXTRACTED]
 - [[_write()_2]] - `indirect_call` [INFERRED]
-- [[fixture_112]] - `references` [EXTRACTED]
+- [[fixture_103]] - `references` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/NetworkValidator

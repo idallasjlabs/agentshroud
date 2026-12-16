@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[MFAGuard]] - `uses` [INFERRED]
-- [[parametrize_30]] - `references` [EXTRACTED]
+- [[parametrize_29]] - `references` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

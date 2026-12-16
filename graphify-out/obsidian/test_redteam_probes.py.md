@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "test_redteam_probes.py"
+community: "EgressPolicy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/EgressPolicy
 ---
 
 # test_redteam_probes.py
@@ -23,7 +23,7 @@ tags:
 - [[Red Team Probe Tests — Phase 5 Steve Hay's specific attack probes. Each test…]] - `rationale_for` [EXTRACTED]
 - [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[TrustConfig]] - `imports` [EXTRACTED]
-- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustLevel]] - `imports` [EXTRACTED]
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[_make_approval_queue()]] - `contains` [EXTRACTED]
 - [[_make_full_pipeline()]] - `contains` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[pipeline()_2]] - `contains` [EXTRACTED]
 - [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
 - [[test_admin_action_requires_approval()]] - `contains` [EXTRACTED]
 - [[test_audit_chain_records_all_events()]] - `contains` [EXTRACTED]
 - [[test_audit_chain_tamper_detection()]] - `contains` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[test_trust_escalation_blocked()]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

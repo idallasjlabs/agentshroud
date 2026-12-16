@@ -15,7 +15,7 @@ tags:
 - [[ScanRequest]] - `uses` [INFERRED]
 - [[SidecarScanner]] - `uses` [INFERRED]
 - [[Verify sidecar scanner works.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_29]] - `references` [EXTRACTED]
+- [[asyncio_28]] - `references` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

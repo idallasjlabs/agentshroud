@@ -12,7 +12,7 @@ tags:
 # url_analyzer.py
 
 ## Connections
-- [[Enum_3]] - `imports_from` [EXTRACTED]
+- [[Enum_2]] - `imports_from` [EXTRACTED]
 - [[URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…]] - `rationale_for` [EXTRACTED]
 - [[URLAnalysisResult]] - `contains` [EXTRACTED]
 - [[URLAnalyzer]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "test_telegram_proxy_inbound.py"
+community: "._make_proxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_inboundpy
+  - community/_make_proxy
 ---
 
 # test_telegram_proxy_inbound.py
@@ -16,7 +16,7 @@ tags:
 - [[BlockingPipeline]] - `contains` [EXTRACTED]
 - [[EncodingDetectingPipeline]] - `contains` [EXTRACTED]
 - [[FakePipelineResult_1]] - `contains` [EXTRACTED]
-- [[FakeRBAC]] - `contains` [EXTRACTED]
+- [[FakeRBAC_1]] - `contains` [EXTRACTED]
 - [[MiddlewareResult]] - `imports` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `contains` [EXTRACTED]
 - [[RateLimiter]] - `imports` [EXTRACTED]
@@ -38,12 +38,12 @@ tags:
 - [[TestStrangerRateLimit]] - `contains` [EXTRACTED]
 - [[Tests for TelegramAPIProxy inbound security pipeline integration. Proves that…]] - `rationale_for` [EXTRACTED]
 - [[_make_group_update()]] - `contains` [EXTRACTED]
-- [[_make_update()_1]] - `contains` [EXTRACTED]
+- [[_make_update()]] - `contains` [EXTRACTED]
 - [[_no_owner_mirror()]] - `contains` [EXTRACTED]
 - [[_no_real_telegram_network()]] - `contains` [EXTRACTED]
 - [[_wrap_response()]] - `contains` [EXTRACTED]
-- [[asyncio_14]] - `imports` [EXTRACTED]
+- [[asyncio_60]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

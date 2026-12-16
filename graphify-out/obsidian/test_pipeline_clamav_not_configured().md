@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "test_security_audit.py"
+community: "test_clamav_pipeline.py"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_clamav_pipelinepy
 ---
 
 # test_pipeline_clamav_not_configured()
@@ -18,4 +18,4 @@ tags:
 - [[asyncio_7]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

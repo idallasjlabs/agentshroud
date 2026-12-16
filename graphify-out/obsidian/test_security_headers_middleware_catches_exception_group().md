@@ -12,7 +12,7 @@ tags:
 # test_security_headers_middleware_catches_exception_group()
 
 ## Connections
-- [[asyncio_47]] - `references` [EXTRACTED]
+- [[asyncio_44]] - `references` [EXTRACTED]
 - [[mock_call_next_raises()]] - `indirect_call` [INFERRED]
 - [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is…]] - `rationale_for` [EXTRACTED]
 - [[security_headers_middleware()]] - `calls` [EXTRACTED]

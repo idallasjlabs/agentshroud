@@ -12,7 +12,7 @@ tags:
 # test_security_headers_middleware_reraises_non_group()
 
 ## Connections
-- [[asyncio_47]] - `references` [EXTRACTED]
+- [[asyncio_44]] - `references` [EXTRACTED]
 - [[mock_call_next_raises()_1]] - `contains` [EXTRACTED]
 - [[mock_call_next_raises()]] - `indirect_call` [INFERRED]
 - [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - `rationale_for` [EXTRACTED]

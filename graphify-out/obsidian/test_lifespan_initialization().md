@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Test FastAPI lifespan initialization]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[asyncio_47]] - `references` [EXTRACTED]
+- [[asyncio_44]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [INFERRED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 

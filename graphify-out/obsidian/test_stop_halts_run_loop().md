@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[FalcoAlertWatcher]] - `uses` [INFERRED]
-- [[asyncio_68]] - `references` [EXTRACTED]
+- [[asyncio_61]] - `references` [EXTRACTED]
 - [[counting_poll()]] - `indirect_call` [INFERRED]
 - [[test_falco_watcher.py]] - `contains` [EXTRACTED]
 

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FUZZ]] - `references` [EXTRACTED]
 - [[given]] - `references` [EXTRACTED]
-- [[parametrize_27]] - `references` [EXTRACTED]
+- [[parametrize_26]] - `references` [EXTRACTED]
 - [[test_edge_fuzz.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy

@@ -17,7 +17,7 @@ tags:
 - [[Update egress allowlist configuration (owner only).]] - `rationale_for` [EXTRACTED]
 - [[get_egress_config()]] - `calls` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
-- [[put_1]] - `references` [EXTRACTED]
+- [[put]] - `references` [EXTRACTED]
 - [[set_egress_config()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

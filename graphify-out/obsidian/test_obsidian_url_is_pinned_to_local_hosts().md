@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_obsidian_url()]] - `calls` [EXTRACTED]
-- [[parametrize_25]] - `references` [EXTRACTED]
+- [[parametrize_24]] - `references` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

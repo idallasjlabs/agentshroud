@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_call_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_85]] - `references` [EXTRACTED]
+- [[asyncio_81]] - `references` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[mock_forward()_16]] - `contains` [EXTRACTED]
 - [[mock_forward()_12]] - `indirect_call` [INFERRED]

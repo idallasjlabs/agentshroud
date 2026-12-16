@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[asyncio_41]] - `references` [EXTRACTED]
 - [[cleanup_expired()]] - `contains` [EXTRACTED]
-- [[get_pending_requests()_1]] - `contains` [EXTRACTED]
+- [[get_pending_requests()]] - `contains` [EXTRACTED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

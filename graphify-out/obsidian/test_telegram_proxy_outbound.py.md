@@ -46,9 +46,9 @@ tags:
 - [[_make_sanitizer()]] - `contains` [EXTRACTED]
 - [[_proxy_for_forward()]] - `contains` [EXTRACTED]
 - [[_run_forward()]] - `contains` [EXTRACTED]
-- [[asyncio_67]] - `imports` [EXTRACTED]
+- [[asyncio_47]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
