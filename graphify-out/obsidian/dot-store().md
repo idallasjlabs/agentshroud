@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[IntelReportStore]] - `references` [EXTRACTED]
-- [[Path_44]] - `references` [EXTRACTED]
+- [[Path_43]] - `references` [EXTRACTED]
 - [[TestIntelReportStore]] - `method` [EXTRACTED]
-- [[fixture_79]] - `references` [EXTRACTED]
+- [[fixture_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IntelReportStore

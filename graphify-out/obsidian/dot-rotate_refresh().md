@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "_h"
+community: "EdgeStore"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_h
+  - community/EdgeStore
 ---
 
 # .rotate_refresh()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-_one()]] - `calls` [EXTRACTED]
 - [[dot-peek_refresh()]] - `calls` [EXTRACTED]
-- [[Any_71]] - `references` [EXTRACTED]
+- [[Any_40]] - `references` [EXTRACTED]
 - [[Consume a refresh token. Reuse of a consumed token revokes its family.]] - `rationale_for` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 - [[_h()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_h
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

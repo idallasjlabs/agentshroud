@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "_h"
+community: "EdgeStore"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_h
+  - community/EdgeStore
 ---
 
 # .peek_code()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-_one()]] - `calls` [EXTRACTED]
 - [[dot-take_code()]] - `calls` [EXTRACTED]
-- [[Any_71]] - `references` [EXTRACTED]
+- [[Any_40]] - `references` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 - [[_h()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_h
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

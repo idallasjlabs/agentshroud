@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
-community: "RBACConfig"
-location: "L128"
+community: "DNSBlocklist"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/DNSBlocklist
 ---
 
 # .setup_method()
 
 ## Connections
-- [[RBACManager]] - `calls` [EXTRACTED]
-- [[Set up test environment._2]] - `rationale_for` [EXTRACTED]
-- [[TestRBACManager]] - `method` [EXTRACTED]
+- [[DNSBlocklist]] - `calls` [EXTRACTED]
+- [[TestLoadFromText]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

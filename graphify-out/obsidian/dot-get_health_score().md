@@ -12,7 +12,7 @@ tags:
 # .get_health_score()
 
 ## Connections
-- [[Any_59]] - `references` [EXTRACTED]
+- [[Any_55]] - `references` [EXTRACTED]
 - [[Calculate overall credential health score.]] - `rationale_for` [EXTRACTED]
 - [[KeyRotationManager]] - `method` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustManager"
+community: "TrustLevel"
 location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/TrustLevel
 ---
 
 # .is_tool_allowed()
@@ -16,4 +16,4 @@ tags:
 - [[Per-level tool gate from the progressive trust ladder. Tri-state TrueFalse…]] - `rationale_for` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

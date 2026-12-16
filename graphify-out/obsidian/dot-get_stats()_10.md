@@ -12,7 +12,7 @@ tags:
 # .get_stats()
 
 ## Connections
-- [[Any_45]] - `references` [EXTRACTED]
+- [[Any_42]] - `references` [EXTRACTED]
 - [[Get proxy statistics.]] - `rationale_for` [EXTRACTED]
 - [[MCPProxy]] - `method` [EXTRACTED]
 

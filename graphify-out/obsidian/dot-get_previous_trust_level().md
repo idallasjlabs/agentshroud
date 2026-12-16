@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "ProgressiveTrustConfig"
+community: "ToolACLEnforcer"
 location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/ToolACLEnforcer
 ---
 
 # .get_previous_trust_level()
@@ -17,4 +17,4 @@ tags:
 - [[ProgressiveTrustConfig]] - `method` [EXTRACTED]
 - [[TrustLevel_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

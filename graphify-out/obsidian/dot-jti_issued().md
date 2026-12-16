@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "_h"
+community: "EdgeStore"
 location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_h
+  - community/EdgeStore
 ---
 
 # .jti_issued()
@@ -15,4 +15,4 @@ tags:
 - [[dot-_one()]] - `calls` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_h
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

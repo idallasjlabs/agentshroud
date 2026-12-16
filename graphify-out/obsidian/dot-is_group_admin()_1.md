@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: "gateway/security/group_config.py"
 type: "code"
-community: "._teams_config"
-location: "L162"
+community: "RBACConfig"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_teams_config
+  - community/RBACConfig
 ---
 
 # .is_group_admin()
 
 ## Connections
-- [[dot-_teams_config()]] - `indirect_call` [INFERRED]
-- [[Check group admin status via TeamsConfig if available.]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[TeamsConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_teams_config
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

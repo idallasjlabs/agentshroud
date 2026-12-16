@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_edge_facades.py"
-location: "L135"
+community: "facades.py"
+location: "L747"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_facadespy
+  - community/facadespy
 ---
 
 # .run()
 
 ## Connections
-- [[dot-_age_hours()]] - `calls` [EXTRACTED]
-- [[dot-_parse()]] - `calls` [EXTRACTED]
-- [[Any_89]] - `references` [EXTRACTED]
-- [[PkeStatus]] - `method` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
+- [[VaultTool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy
+#graphify/code #graphify/EXTRACTED #community/facadespy

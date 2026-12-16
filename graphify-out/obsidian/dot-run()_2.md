@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "EdgeStore"
-location: "L84"
+community: "SOCWebSocketHandler"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/SOCWebSocketHandler
 ---
 
 # .run()
 
 ## Connections
-- [[Any_42]] - `references` [EXTRACTED]
-- [[Facade]] - `method` [EXTRACTED]
+- [[dot-_event_fan_out()]] - `calls` [EXTRACTED]
+- [[dot-_keepalive_loop()]] - `calls` [EXTRACTED]
+- [[Main connection loop.]] - `rationale_for` [EXTRACTED]
+- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

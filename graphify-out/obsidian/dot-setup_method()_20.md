@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_resource_guard.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestResourceGuard"
-location: "L19"
+community: "PromptGuard"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestResourceGuard
+  - community/PromptGuard
 ---
 
 # .setup_method()
 
 ## Connections
-- [[ResourceGuard]] - `calls` [EXTRACTED]
-- [[ResourceLimits]] - `calls` [EXTRACTED]
-- [[TestResourceGuard]] - `method` [EXTRACTED]
+- [[PromptGuard]] - `calls` [EXTRACTED]
+- [[TestPromptGuard_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestResourceGuard
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

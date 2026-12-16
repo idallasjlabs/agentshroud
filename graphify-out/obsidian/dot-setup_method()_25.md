@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_multilingual_injection.py"
+source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "PromptGuard"
-location: "L10"
+community: "test_ws_e_rt2_inbound_encoding.py"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # .setup_method()
 
 ## Connections
-- [[PromptGuard]] - `calls` [EXTRACTED]
-- [[Set up PromptGuard with standard thresholds.]] - `rationale_for` [EXTRACTED]
-- [[TestMultilingualInjection]] - `method` [EXTRACTED]
+- [[Set up test fixtures._4]] - `rationale_for` [EXTRACTED]
+- [[TestToolResultInjectionScanner]] - `method` [EXTRACTED]
+- [[ToolResultInjectionScanner]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

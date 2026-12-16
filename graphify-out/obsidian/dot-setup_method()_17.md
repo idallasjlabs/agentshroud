@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/tests/test_tool_result_sanitizer_enhanced.py"
+source_file: "gateway/tests/test_heuristic_classifier.py"
 type: "code"
-community: ".setup_method"
-location: "L51"
+community: "HeuristicClassifier"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setup_method
+  - community/HeuristicClassifier
 ---
 
 # .setup_method()
 
 ## Connections
-- [[Set up test fixtures._2]] - `rationale_for` [EXTRACTED]
-- [[TestToolResultSanitizer_1]] - `method` [EXTRACTED]
-- [[ToolResultSanitizer_1]] - `calls` [EXTRACTED]
-- [[ToolResultSanitizerConfig]] - `calls` [EXTRACTED]
+- [[HeuristicClassifier]] - `calls` [EXTRACTED]
+- [[TestHeuristicClassifier]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setup_method
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

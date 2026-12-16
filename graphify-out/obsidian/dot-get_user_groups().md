@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "RBACConfig"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/RBACConfig
 ---
 
 # .get_user_groups()
@@ -18,4 +18,4 @@ tags:
 - [[Return all groups the user belongs to.]] - `rationale_for` [EXTRACTED]
 - [[TeamsConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

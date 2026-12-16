@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AuditStore]] - `calls` [EXTRACTED]
 - [[TestAuditStoreBotId]] - `method` [EXTRACTED]
-- [[fixture_80]] - `references` [EXTRACTED]
+- [[fixture_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AuditStore

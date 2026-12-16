@@ -12,7 +12,7 @@ tags:
 # .score_reversibility()
 
 ## Connections
-- [[Any_18]] - `references` [EXTRACTED]
+- [[Any_11]] - `references` [EXTRACTED]
 - [[Return a reversibility score for the given tool call (1.0 = safe, 0.1 =…]] - `rationale_for` [EXTRACTED]
 - [[ReversibilityScore]] - `calls` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `method` [EXTRACTED]

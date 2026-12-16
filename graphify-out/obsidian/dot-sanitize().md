@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "MiddlewareManager"
+community: "PIIConfig"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/PIIConfig
 ---
 
 # .sanitize()
@@ -20,4 +20,4 @@ tags:
 - [[PIISanitizer]] - `method` [EXTRACTED]
 - [[RedactionResult]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

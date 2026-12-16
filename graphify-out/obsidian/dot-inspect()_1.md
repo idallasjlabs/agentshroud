@@ -12,7 +12,7 @@ tags:
 # .inspect()
 
 ## Connections
-- [[Any_5]] - `references` [EXTRACTED]
+- [[Any_2]] - `references` [EXTRACTED]
 - [[ContainerEngine]] - `method` [EXTRACTED]
 - [[Return detailed container metadata.]] - `rationale_for` [EXTRACTED]
 

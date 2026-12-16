@@ -16,6 +16,6 @@ tags:
 - [[FileSandboxConfig]] - `calls` [EXTRACTED]
 - [[Monitor-mode sandbox for comparison testing.]] - `rationale_for` [EXTRACTED]
 - [[TestFileSandbox]] - `method` [EXTRACTED]
-- [[fixture_109]] - `references` [EXTRACTED]
+- [[fixture_107]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FileSandbox

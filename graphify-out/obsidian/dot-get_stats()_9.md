@@ -12,7 +12,7 @@ tags:
 # .get_stats()
 
 ## Connections
-- [[Any_39]] - `references` [EXTRACTED]
+- [[Any_35]] - `references` [EXTRACTED]
 - [[ApprovalHardening]] - `method` [EXTRACTED]
 - [[Get statistics about approval hardening.]] - `rationale_for` [EXTRACTED]
 

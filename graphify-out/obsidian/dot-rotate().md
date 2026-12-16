@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "_secure_zero"
+community: "EncryptedStore"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_secure_zero
+  - community/EncryptedStore
 ---
 
 # .rotate()
@@ -17,4 +17,4 @@ tags:
 - [[Re-encrypt blobs with a new master secret. Args blobs List of encrypted blobs…]] - `rationale_for` [EXTRACTED]
 - [[_secure_zero()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_secure_zero
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

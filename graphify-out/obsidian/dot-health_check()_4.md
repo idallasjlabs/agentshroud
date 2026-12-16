@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/proxy/forwarder.py"
+source_file: "gateway/runtime/podman_engine.py"
 type: "code"
-community: "test_canary.py"
-location: "L145"
+community: "PodmanEngine"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/PodmanEngine
 ---
 
 # .health_check()
 
 ## Connections
-- [[dot-forward()_2]] - `calls` [EXTRACTED]
-- [[Check if the OpenClaw backend is healthy.]] - `rationale_for` [EXTRACTED]
-- [[HTTPForwarder]] - `method` [EXTRACTED]
+- [[dot-_cmd()_1]] - `calls` [EXTRACTED]
+- [[PodmanEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/PodmanEngine

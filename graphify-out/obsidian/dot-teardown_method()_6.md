@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestMemoryLifecycleManager"
-location: "L199"
+community: "TestTrustManager"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMemoryLifecycleManager
+  - community/TestTrustManager
 ---
 
 # .teardown_method()
 
 ## Connections
-- [[Clean up test environment.]] - `rationale_for` [EXTRACTED]
-- [[TestMemoryLifecycleManager]] - `method` [EXTRACTED]
+- [[TestTrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMemoryLifecycleManager
+#graphify/code #graphify/EXTRACTED #community/TestTrustManager

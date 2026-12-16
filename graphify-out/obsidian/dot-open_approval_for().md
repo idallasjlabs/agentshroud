@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "_h"
+community: "EdgeStore"
 location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_h
+  - community/EdgeStore
 ---
 
 # .open_approval_for()
@@ -16,4 +16,4 @@ tags:
 - [[EdgeStore]] - `method` [EXTRACTED]
 - [[The newest unconsumed, unexpired request_id for this idempotency key.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_h
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

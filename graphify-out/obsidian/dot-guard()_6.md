@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_context_guard.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
 community: "ContextGuard"
-location: "L57"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ContextGuard]] - `calls` [EXTRACTED]
-- [[TestSourceTagging]] - `method` [EXTRACTED]
-- [[fixture_122]] - `references` [EXTRACTED]
+- [[TestContextGuard_1]] - `method` [EXTRACTED]
+- [[fixture_107]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ContextGuard

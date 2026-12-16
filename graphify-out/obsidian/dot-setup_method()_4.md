@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "TestRBACIntegration"
-location: "L341"
+community: "DockerEngine"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestRBACIntegration
+  - community/DockerEngine
 ---
 
 # .setup_method()
 
 ## Connections
-- [[MiddlewareManager]] - `calls` [EXTRACTED]
-- [[Set up test environment.]] - `rationale_for` [EXTRACTED]
-- [[TestRBACIntegration]] - `method` [EXTRACTED]
+- [[DockerEngine]] - `calls` [EXTRACTED]
+- [[TestDockerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestRBACIntegration
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

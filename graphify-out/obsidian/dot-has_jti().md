@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "_h"
+community: "EdgeStore"
 location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_h
+  - community/EdgeStore
 ---
 
 # .has_jti()
@@ -16,4 +16,4 @@ tags:
 - [[EdgeStore]] - `method` [EXTRACTED]
 - [[Whether ``jti`` was ever issued (and not yet purged) — guards a typo'd kill.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_h
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[AlertStore]] - `method` [EXTRACTED]
-- [[Any_58]] - `references` [EXTRACTED]
+- [[Any_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

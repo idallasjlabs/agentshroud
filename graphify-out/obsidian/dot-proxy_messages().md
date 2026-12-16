@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: ".proxy_messages"
+community: "LLMProxy"
 location: "L973"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/proxy_messages
+  - community/LLMProxy
 ---
 
 # .proxy_messages()
@@ -42,4 +42,4 @@ tags:
 - [[openai_to_anthropic_request()]] - `calls` [EXTRACTED]
 - [[openai_to_gemini_request()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/proxy_messages
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

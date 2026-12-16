@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_a2a_proxy.py"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "A2AProxy"
-location: "L452"
+community: "AuditStore"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/AuditStore
 ---
 
 # .log_event()
 
 ## Connections
-- [[_Event]] - `calls` [EXTRACTED]
-- [[_StubAuditStore]] - `method` [EXTRACTED]
+- [[dot-_get_latest_hash()]] - `calls` [EXTRACTED]
+- [[AuditEvent]] - `calls` [EXTRACTED]
+- [[AuditStore]] - `method` [EXTRACTED]
+- [[Log a new audit event with hash chain integrity. Args bot_id Identifier of…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/AuditStore

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "PromptGuard"
 location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/PromptGuard
 ---
 
 # .get_mode()
@@ -15,4 +15,4 @@ tags:
 - [[PIISanitizer]] - `method` [EXTRACTED]
 - [[Return current enforcement mode Returns enforce or monitor]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

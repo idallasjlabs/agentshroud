@@ -16,6 +16,6 @@ tags:
 - [[KeyRotationConfig]] - `calls` [EXTRACTED]
 - [[KeyRotationManager]] - `calls` [EXTRACTED]
 - [[TestKeyRotationManager]] - `method` [EXTRACTED]
-- [[fixture_61]] - `references` [EXTRACTED]
+- [[fixture_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KeyRotationManager

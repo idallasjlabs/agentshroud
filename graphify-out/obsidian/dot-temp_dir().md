@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Create temporary directory for testing.]] - `rationale_for` [EXTRACTED]
 - [[TestPathIsolationManager]] - `method` [EXTRACTED]
-- [[fixture_124]] - `references` [EXTRACTED]
+- [[fixture_130]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run

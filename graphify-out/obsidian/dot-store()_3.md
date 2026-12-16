@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[EncryptedStore]] - `calls` [EXTRACTED]
 - [[TestCryptography]] - `method` [EXTRACTED]
-- [[fixture_109]] - `references` [EXTRACTED]
+- [[fixture_107]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FileSandbox

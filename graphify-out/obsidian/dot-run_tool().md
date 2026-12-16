@@ -12,7 +12,7 @@ tags:
 # .run_tool()
 
 ## Connections
-- [[Any_89]] - `references` [EXTRACTED]
+- [[Any_88]] - `references` [EXTRACTED]
 - [[ObsidianVault]] - `method` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 

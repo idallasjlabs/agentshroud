@@ -12,6 +12,6 @@ tags:
 # .run()
 
 ## Connections
-- [[Facade_1]] - `method` [EXTRACTED]
+- [[Facade]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EdgeStore

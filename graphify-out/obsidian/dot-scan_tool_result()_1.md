@@ -15,6 +15,6 @@ tags:
 - [[dot-scan()_1]] - `calls` [EXTRACTED]
 - [[PromptGuard]] - `method` [EXTRACTED]
 - [[Scan tool result content for indirect prompt injection. Tool results (web…]] - `rationale_for` [EXTRACTED]
-- [[ScanResult_1]] - `calls` [EXTRACTED]
+- [[ScanResult]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PromptGuard
