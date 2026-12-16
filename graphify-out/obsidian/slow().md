@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "_token"
+community: "test_edge_pipeline.py"
 location: "L439"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_token
+  - community/test_edge_pipelinepy
 ---
 
 # slow()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_concurrency_cap()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/_token
+#graphify/code #graphify/INFERRED #community/test_edge_pipelinepy

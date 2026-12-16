@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "tool_result_injection.py"
+community: "PrivacyPolicyEnforcer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tool_result_injectionpy
+  - community/PrivacyPolicyEnforcer
 ---
 
 # str
 
 ## Connections
-- [[InjectionAction]] - `inherits` [EXTRACTED]
-- [[InjectionSeverity]] - `inherits` [EXTRACTED]
+- [[ServicePrivacy]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tool_result_injectionpy
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

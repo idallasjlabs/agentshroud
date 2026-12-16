@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/popup.js"
 type: "code"
-community: "background.js"
+community: "popup.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backgroundjs
+  - community/popupjs
 ---
 
 # statusEl
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[popup.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backgroundjs
+#graphify/code #graphify/EXTRACTED #community/popupjs

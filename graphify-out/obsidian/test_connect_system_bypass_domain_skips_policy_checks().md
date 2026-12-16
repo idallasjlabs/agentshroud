@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "test_http_proxy.py"
+community: "HTTPConnectProxy"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxypy
+  - community/HTTPConnectProxy
 ---
 
 # test_connect_system_bypass_domain_skips_policy_checks()
@@ -19,8 +19,8 @@ tags:
 - [[_MockWriter_1]] - `calls` [EXTRACTED]
 - [[_make_stream()_1]] - `calls` [EXTRACTED]
 - [[_open_conn()_3]] - `indirect_call` [INFERRED]
-- [[asyncio_73]] - `references` [EXTRACTED]
-- [[check_async()_63]] - `contains` [EXTRACTED]
+- [[asyncio_78]] - `references` [EXTRACTED]
+- [[check_async()_64]] - `contains` [EXTRACTED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxypy
+#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy

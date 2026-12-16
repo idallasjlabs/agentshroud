@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_group_isolation.py"
+source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "middleware.py"
-location: "L71"
+community: "telegram_proxy.py"
+location: "L29"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/middlewarepy
+  - graphify/INFERRED
+  - community/telegram_proxypy
 ---
 
 # teams()
 
 ## Connections
+- [[GroupConfig]] - `uses` [INFERRED]
+- [[ProjectConfig]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_11]] - `references` [EXTRACTED]
-- [[test_group_isolation.py]] - `contains` [EXTRACTED]
+- [[fixture_22]] - `references` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/INFERRED #community/telegram_proxypy

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "RBACConfig"
+community: "ToolResultInjectionScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/ToolResultInjectionScanner
 ---
 
 # str
 
 ## Connections
-- [[Role]] - `inherits` [EXTRACTED]
-- [[ToolTier]] - `inherits` [EXTRACTED]
+- [[InjectionAction]] - `inherits` [EXTRACTED]
+- [[InjectionSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

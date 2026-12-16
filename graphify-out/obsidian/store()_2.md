@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_approval_store.py"
+source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L38"
+community: "test_edge_e2e_sdk.py"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/test_edge_e2e_sdkpy
 ---
 
 # store()
 
 ## Connections
-- [[ApprovalStore]] - `uses` [INFERRED]
-- [[Path_65]] - `references` [EXTRACTED]
-- [[fixture_123]] - `references` [EXTRACTED]
-- [[test_approval_store.py]] - `contains` [EXTRACTED]
+- [[EdgeStore]] - `uses` [INFERRED]
+- [[fixture_78]] - `references` [EXTRACTED]
+- [[test_edge_jwt.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

@@ -15,8 +15,8 @@ tags:
 - [[ON forwardstream body carries metadata={no_memory True}.]] - `rationale_for` [EXTRACTED]
 - [[_call_agent_stream()]] - `calls` [EXTRACTED]
 - [[asyncio_16]] - `references` [EXTRACTED]
-- [[mock_stream()_19]] - `contains` [EXTRACTED]
-- [[mock_stream()_18]] - `indirect_call` [INFERRED]
+- [[mock_stream()_7]] - `contains` [EXTRACTED]
+- [[mock_stream()_6]] - `indirect_call` [INFERRED]
 - [[test_voice_latency_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

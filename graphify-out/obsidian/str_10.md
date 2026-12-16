@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "web_proxy.py"
+community: "WebContentScanner"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/WebContentScanner
 ---
 
 # str
 
 ## Connections
-- [[EgressChannel]] - `inherits` [EXTRACTED]
+- [[FindingSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

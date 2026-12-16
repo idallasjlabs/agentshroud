@@ -1,33 +1,23 @@
 ---
 source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "BotConfig"
-location: "L1"
+community: "Pydantic"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/BotConfig
+  - community/Pydantic
 ---
 
-# pydantic.md
+# Pydantic
 
 ## Connections
-- [[Pydantic_1]] - `contains` [EXTRACTED]
-- [[api.py_2]] - `imports_from` [EXTRACTED]
-- [[bot_config.py]] - `imports_from` [EXTRACTED]
-- [[chatbotmain.py]] - `imports_from` [EXTRACTED]
-- [[forward.py]] - `imports_from` [EXTRACTED]
-- [[group_config.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
-- [[installer.py_2]] - `imports_from` [EXTRACTED]
-- [[intel_report.py]] - `imports_from` [EXTRACTED]
-- [[management.py]] - `imports_from` [EXTRACTED]
-- [[socmodels.py]] - `imports_from` [EXTRACTED]
-- [[socrouter.py]] - `imports_from` [EXTRACTED]
-- [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
-- [[test_intel_pipeline.py]] - `imports_from` [EXTRACTED]
-- [[version_routes.py]] - `imports_from` [EXTRACTED]
+- [[Field Validators]] - `contains` [EXTRACTED]
+- [[Key Configuration Models]] - `contains` [EXTRACTED]
+- [[Purpose_120]] - `contains` [EXTRACTED]
+- [[Related Notes_55]] - `contains` [EXTRACTED]
+- [[Where Used_3]] - `contains` [EXTRACTED]
+- [[pydantic_1]] - `contains` [EXTRACTED]
+- [[v2 vs v1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/BotConfig
+#graphify/document #graphify/EXTRACTED #community/Pydantic

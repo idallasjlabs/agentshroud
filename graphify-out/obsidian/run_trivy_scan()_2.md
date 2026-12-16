@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "code"
-community: "parse_trivy_output"
+community: "run_trivy_scan"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/run_trivy_scan
 ---
 
 # run_trivy_scan()
@@ -21,7 +21,7 @@ tags:
 - [[dot-test_run_timeout()]] - `calls` [EXTRACTED]
 - [[dot-test_run_whitespace_only_stdout_is_error()]] - `calls` [EXTRACTED]
 - [[dot-test_trivy_binary_not_found()]] - `calls` [EXTRACTED]
-- [[Any_43]] - `references` [EXTRACTED]
+- [[Any_41]] - `references` [EXTRACTED]
 - [[Run a Trivy scan and return parsed results. Args target Scan target…]] - `rationale_for` [EXTRACTED]
 - [[daily_cve_report.py]] - `imports` [EXTRACTED]
 - [[parse_trivy_output()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 - [[trivy_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/EXTRACTED #community/run_trivy_scan

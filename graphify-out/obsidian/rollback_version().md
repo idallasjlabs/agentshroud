@@ -12,7 +12,7 @@ tags:
 # rollback_version()
 
 ## Connections
-- [[Any_83]] - `references` [EXTRACTED]
+- [[Any_79]] - `references` [EXTRACTED]
 - [[Rollback to the previous version. Requires approval_id.]] - `rationale_for` [EXTRACTED]
 - [[RollbackRequest]] - `references` [EXTRACTED]
 - [[post_7]] - `references` [EXTRACTED]

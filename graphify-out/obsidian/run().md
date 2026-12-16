@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_discover_upstream_versions.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "TestFetchDockerhubTagsUsesCurl"
-location: "L407"
+community: "ProgressiveLockdown"
+location: "L618"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/TestFetchDockerhubTagsUsesCurl
+  - graphify/EXTRACTED
+  - community/ProgressiveLockdown
 ---
 
 # run()
 
 ## Connections
-- [[dot-_fake_run()]] - `indirect_call` [INFERRED]
+- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestFetchDockerhubTagsUsesCurl
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

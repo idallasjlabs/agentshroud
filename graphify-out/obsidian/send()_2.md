@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_slack_socket_client.py"
+source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: ".test_hello_message_not_dispatched"
-location: "L224"
+community: "_run_asgi"
+location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hello_message_not_dispatched
+  - community/_run_asgi
 ---
 
 # send()
 
 ## Connections
-- [[dot-test_hello_message_not_dispatched()]] - `contains` [EXTRACTED]
+- [[_run_asgi()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hello_message_not_dispatched
+#graphify/code #graphify/EXTRACTED #community/_run_asgi

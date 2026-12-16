@@ -12,9 +12,9 @@ tags:
 # test_call_agent_uses_structured_timeout()
 
 ## Connections
-- [[__aenter__()]] - `contains` [EXTRACTED]
-- [[__aexit__()]] - `contains` [EXTRACTED]
-- [[__init__()]] - `contains` [EXTRACTED]
+- [[__aenter__()_7]] - `contains` [EXTRACTED]
+- [[__aexit__()_7]] - `contains` [EXTRACTED]
+- [[__init__()_23]] - `contains` [EXTRACTED]
 - [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…]] - `rationale_for` [EXTRACTED]
 - [[asyncio_48]] - `references` [EXTRACTED]
 - [[stream()]] - `contains` [EXTRACTED]

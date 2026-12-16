@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressAction"
+community: "TestInteractiveApproval"
 location: "L335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/TestInteractiveApproval
 ---
 
 # request_approval()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_unknown_domain_denied_when_denied()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/TestInteractiveApproval

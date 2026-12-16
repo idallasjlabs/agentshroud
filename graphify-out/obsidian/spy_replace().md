@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "middleware.py"
+community: "UserSessionManager"
 location: "L328"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/middlewarepy
+  - community/UserSessionManager
 ---
 
 # spy_replace()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_save_uses_atomic_replace()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/middlewarepy
+#graphify/code #graphify/INFERRED #community/UserSessionManager

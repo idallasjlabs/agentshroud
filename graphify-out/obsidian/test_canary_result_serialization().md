@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Canary result should serialize to dict properly.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_36]] - `references` [EXTRACTED]
+- [[asyncio_34]] - `references` [EXTRACTED]
 - [[run_canary()]] - `calls` [EXTRACTED]
 - [[test_canary.py]] - `contains` [EXTRACTED]
 

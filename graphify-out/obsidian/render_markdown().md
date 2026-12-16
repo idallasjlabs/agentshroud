@@ -12,7 +12,7 @@ tags:
 # render_markdown()
 
 ## Connections
-- [[Any_54]] - `references` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
 - [[The report's upgrade table — one line per row, nothing dropped.]] - `rationale_for` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[run_inventory()]] - `calls` [EXTRACTED]

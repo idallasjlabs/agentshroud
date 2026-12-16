@@ -17,7 +17,7 @@ tags:
 - [[Imports From  Exports To_1]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_5]] - `contains` [EXTRACTED]
 - [[Known Issues  Notes_1]] - `contains` [EXTRACTED]
-- [[Purpose_7]] - `contains` [EXTRACTED]
+- [[Purpose_6]] - `contains` [EXTRACTED]
 - [[Related_6]] - `contains` [EXTRACTED]
 - [[Responsibilities_5]] - `contains` [EXTRACTED]
 - [[SSHConfig Fields]] - `contains` [EXTRACTED]

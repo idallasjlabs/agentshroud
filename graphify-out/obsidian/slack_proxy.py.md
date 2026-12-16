@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "read_secret"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/read_secret
 ---
 
 # slack_proxy.py
@@ -22,4 +22,4 @@ tags:
 - [[test_slack_proxy.py]] - `imports_from` [EXTRACTED]
 - [[test_slack_proxy_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/read_secret

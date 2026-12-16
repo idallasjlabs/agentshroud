@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentRegistry"
+community: "PromptGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/PromptGuard
 ---
 
 # str
 
 ## Connections
-- [[IsolationStatus]] - `inherits` [EXTRACTED]
+- [[ThreatAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

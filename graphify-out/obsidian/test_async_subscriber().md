@@ -12,7 +12,7 @@ tags:
 # test_async_subscriber()
 
 ## Connections
-- [[asyncio_4]] - `references` [EXTRACTED]
+- [[asyncio_6]] - `references` [EXTRACTED]
 - [[cb()]] - `contains` [EXTRACTED]
 - [[cb()_1]] - `indirect_call` [INFERRED]
 - [[make_event()]] - `calls` [EXTRACTED]

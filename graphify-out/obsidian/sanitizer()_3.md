@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_21]] - `references` [EXTRACTED]
+- [[fixture_74]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

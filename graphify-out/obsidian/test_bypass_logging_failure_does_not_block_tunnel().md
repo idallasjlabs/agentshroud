@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "test_http_proxy_coverage.py"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/test_http_proxy_coveragepy
 ---
 
 # test_bypass_logging_failure_does_not_block_tunnel()
@@ -20,4 +20,4 @@ tags:
 - [[log_external_decision()]] - `contains` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

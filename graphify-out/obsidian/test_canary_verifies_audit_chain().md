@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Canary should verify audit chain integrity.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_36]] - `references` [EXTRACTED]
+- [[asyncio_34]] - `references` [EXTRACTED]
 - [[run_canary()]] - `calls` [EXTRACTED]
 - [[test_canary.py]] - `contains` [EXTRACTED]
 

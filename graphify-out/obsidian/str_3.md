@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "DelegationPrivilege"
+community: "ProgressiveLockdown"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/ProgressiveLockdown
 ---
 
 # str
 
 ## Connections
-- [[DelegationPrivilege]] - `inherits` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

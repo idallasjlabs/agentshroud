@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_gateway_email_service.py"
+source_file: "browser-extension/popup.js"
 type: "code"
-community: "app"
-location: "L167"
+community: "popup.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/popupjs
 ---
 
 # send()
 
 ## Connections
-- [[dot-test_email_send_routes_through_injectable_service()]] - `contains` [EXTRACTED]
+- [[background.js]] - `references` [EXTRACTED]
+- [[popup.js]] - `contains` [EXTRACTED]
+- [[setStatus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/popupjs

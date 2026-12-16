@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "load_config"
+community: "lifespan.py"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/load_config
+  - community/lifespanpy
 ---
 
 # test_config()
@@ -19,6 +19,6 @@ tags:
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[conftest.py]] - `contains` [EXTRACTED]
-- [[fixture_132]] - `references` [EXTRACTED]
+- [[fixture_134]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/load_config
+#graphify/code #graphify/INFERRED #community/lifespanpy

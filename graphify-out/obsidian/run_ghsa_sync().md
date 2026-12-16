@@ -15,7 +15,7 @@ tags:
 - [[Path_58]] - `references` [EXTRACTED]
 - [[Run the GHSA pipeline for EVERY registered agent, each on its OWN path. Returns…]] - `rationale_for` [EXTRACTED]
 - [[list_cve_agents()]] - `calls` [EXTRACTED]
-- [[main()_35]] - `calls` [EXTRACTED]
+- [[main()_34]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 - [[sync_agent_ghsa()]] - `calls` [EXTRACTED]
 

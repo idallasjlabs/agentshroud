@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "test_router.py"
+community: "AgentTarget"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_routerpy
+  - community/AgentTarget
 ---
 
 # raise_for_status()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_forward_uses_chat_path()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_routerpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

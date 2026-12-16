@@ -12,7 +12,7 @@ tags:
 # progressive_trust_config.py
 
 ## Connections
-- [[Enum_29]] - `imports_from` [EXTRACTED]
+- [[Enum_28]] - `imports_from` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `contains` [EXTRACTED]
 - [[PromotionThreshold]] - `contains` [EXTRACTED]
 - [[TrustLevel]] - `contains` [EXTRACTED]

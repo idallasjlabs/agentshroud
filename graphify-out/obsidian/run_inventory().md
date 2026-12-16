@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[LiveSources]] - `calls` [EXTRACTED]
-- [[Path_42]] - `references` [EXTRACTED]
+- [[Path_39]] - `references` [EXTRACTED]
 - [[apply_and_commit()]] - `calls` [EXTRACTED]
 - [[apply_inventory()]] - `calls` [EXTRACTED]
 - [[build_inventory()]] - `calls` [EXTRACTED]
 - [[discover()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
-- [[main()_27]] - `calls` [EXTRACTED]
+- [[main()_25]] - `calls` [EXTRACTED]
 - [[merge_green_dependabot()]] - `calls` [EXTRACTED]
 - [[render_markdown()]] - `calls` [EXTRACTED]
 

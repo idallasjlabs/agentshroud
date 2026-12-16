@@ -19,7 +19,7 @@ tags:
 - [[SkillsManifest]] - `imports` [EXTRACTED]
 - [[_build_tree()]] - `contains` [EXTRACTED]
 - [[_print_findings()]] - `contains` [EXTRACTED]
-- [[main()_30]] - `contains` [EXTRACTED]
+- [[main()_29]] - `contains` [EXTRACTED]
 - [[skill_guard.py]] - `imports_from` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports_from` [EXTRACTED]
 
