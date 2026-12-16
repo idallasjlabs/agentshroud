@@ -12,7 +12,7 @@ tags:
 # _run_apply_guard()
 
 ## Connections
-- [[Path_35]] - `references` [EXTRACTED]
+- [[Path_31]] - `references` [EXTRACTED]
 - [[_bash()_1]] - `calls` [EXTRACTED]
 - [[_block()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]

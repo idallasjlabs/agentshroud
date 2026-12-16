@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_progressive_lockdown.py"
+source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "PassthroughPipeline"
-location: "L615"
+community: ".test_fetch_paginates_via_link_cursor"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/test_fetch_paginates_via_link_cursor
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `contains` [EXTRACTED]
+- [[dot-test_fetch_paginates_via_link_cursor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/test_fetch_paginates_via_link_cursor

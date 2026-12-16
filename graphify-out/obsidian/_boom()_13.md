@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "test_voice_gateway.py"
-location: "L188"
+community: "TeamsConfig"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/TeamsConfig
 ---
 
 # _boom()
 
 ## Connections
-- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `contains` [EXTRACTED]
+- [[dot-test_user_write_io_failure_returns_false()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

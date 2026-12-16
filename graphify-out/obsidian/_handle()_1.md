@@ -12,10 +12,10 @@ tags:
 # _handle()
 
 ## Connections
-- [[StreamReader_1]] - `references` [EXTRACTED]
-- [[StreamWriter_1]] - `references` [EXTRACTED]
+- [[StreamReader_2]] - `references` [EXTRACTED]
+- [[StreamWriter_2]] - `references` [EXTRACTED]
 - [[_pump()]] - `calls` [EXTRACTED]
 - [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
-- [[main()_15]] - `indirect_call` [INFERRED]
+- [[main()_16]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_egress_filter.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "EgressAction"
-location: "L351"
+community: "_patch_open"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/_patch_open
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_emits_egress_event_to_event_bus()]] - `contains` [EXTRACTED]
+- [[dot-test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/_patch_open

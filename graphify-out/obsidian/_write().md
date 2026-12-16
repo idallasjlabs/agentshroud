@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_connection_support_and_docs_are_exposed()]] - `calls` [EXTRACTED]
+- [[dot-test_daily_vault_writes_defaults_to_zero()]] - `calls` [EXTRACTED]
 - [[dot-test_duplicate_vendor_refuses()]] - `calls` [EXTRACTED]
 - [[dot-test_env_cannot_enable_an_unimplemented_chat_bridge()]] - `calls` [EXTRACTED]
 - [[dot-test_env_enables_a_disabled_profile()]] - `calls` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # _handle_websocket()
 
 ## Connections
-- [[Any_68]] - `references` [EXTRACTED]
+- [[Any_65]] - `references` [EXTRACTED]
 - [[Proxy a WebSocket connection after validating auth. Auth is extracted from the…]] - `rationale_for` [EXTRACTED]
 - [[_check_basic_auth()]] - `calls` [EXTRACTED]
 - [[_check_token_auth()]] - `calls` [EXTRACTED]

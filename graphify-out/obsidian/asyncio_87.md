@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "load_config"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/lifespanpy
 ---
 
 # asyncio
@@ -22,4 +22,4 @@ tags:
 - [[test_query_with_time_filters()]] - `references` [EXTRACTED]
 - [[test_record_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

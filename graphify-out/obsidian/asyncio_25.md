@@ -1,30 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "test_collaborator_greeter.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_collaborator_greeterpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_1000_entries_all_recorded()]] - `references` [EXTRACTED]
-- [[dot-test_50_concurrent_writes()]] - `references` [EXTRACTED]
-- [[dot-test_concurrent_write_and_read()]] - `references` [EXTRACTED]
-- [[dot-test_content_hashes_are_unique()]] - `references` [EXTRACTED]
-- [[dot-test_delete_entry_removes_it()]] - `references` [EXTRACTED]
-- [[dot-test_delete_nonexistent_returns_false()]] - `references` [EXTRACTED]
-- [[dot-test_enforce_retention_deletes_expired()]] - `references` [EXTRACTED]
-- [[dot-test_entry_retrieval_by_id()]] - `references` [EXTRACTED]
-- [[dot-test_hash_is_sha256()]] - `references` [EXTRACTED]
-- [[dot-test_hash_matches_content()]] - `references` [EXTRACTED]
-- [[dot-test_nonexistent_entry_returns_none()]] - `references` [EXTRACTED]
-- [[dot-test_query_filter_by_source()]] - `references` [EXTRACTED]
-- [[dot-test_query_pagination()]] - `references` [EXTRACTED]
-- [[dot-test_stats_correct()]] - `references` [EXTRACTED]
-- [[test_audit_chain.py]] - `imports` [EXTRACTED]
+- [[test_bot_isolation()]] - `references` [EXTRACTED]
+- [[test_exception_in_maybe_greet_returns_false()]] - `references` [EXTRACTED]
+- [[test_first_call_sends_greeting_and_persists_state()]] - `references` [EXTRACTED]
+- [[test_first_name_none_uses_there_fallback()]] - `references` [EXTRACTED]
+- [[test_missing_logo_returns_false()]] - `references` [EXTRACTED]
+- [[test_missing_taglines_falls_back_to_default()]] - `references` [EXTRACTED]
+- [[test_random_tagline_pulled_from_file()]] - `references` [EXTRACTED]
+- [[test_repeat_after_24h_greets_again()]] - `references` [EXTRACTED]
+- [[test_repeat_within_24h_is_suppressed()]] - `references` [EXTRACTED]
+- [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
+- [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy

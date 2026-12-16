@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/tests/test_security_integration.py"
+source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "test_security_integration.py"
-location: "L103"
+community: "ApprovalRequest"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/ApprovalRequest
 ---
 
 # approval_queue()
 
 ## Connections
 - [[ApprovalQueue]] - `uses` [INFERRED]
-- [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[fixture_21]] - `references` [EXTRACTED]
-- [[test_security_integration.py]] - `contains` [EXTRACTED]
+- [[Create approval queue instance for testing]] - `rationale_for` [EXTRACTED]
+- [[fixture_61]] - `references` [EXTRACTED]
+- [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

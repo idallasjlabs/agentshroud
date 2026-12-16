@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "PassthroughPipeline"
+community: "test_hermes_forwarder_drops_non_http"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - community/test_hermes_forwarder_drops_non_http
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `references` [EXTRACTED]
-- [[dot-test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - `references` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
+- [[test_hermes_forwarder_drops_non_http()]] - `references` [EXTRACTED]
+- [[test_telegram_executor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/EXTRACTED #community/test_hermes_forwarder_drops_non_http

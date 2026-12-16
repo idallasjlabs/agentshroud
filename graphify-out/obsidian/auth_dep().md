@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/ingest_api/routes/health.py"
+source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "fastapi.md"
-location: "L18"
+community: "ingest_api/main.py"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/ingest_api/mainpy
 ---
 
 # auth_dep()
@@ -15,6 +15,6 @@ tags:
 - [[Auth dependency that uses the app state config.]] - `rationale_for` [EXTRACTED]
 - [[Request_1]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
-- [[health.py]] - `contains` [EXTRACTED]
+- [[dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

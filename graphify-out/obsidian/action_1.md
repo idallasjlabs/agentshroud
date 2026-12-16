@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/manifest.json"
 type: "code"
-community: "browser-extension/manifest.json"
+community: "action"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser-extension/manifestjson
+  - community/action
 ---
 
 # action
@@ -16,4 +16,4 @@ tags:
 - [[default_popup]] - `contains` [EXTRACTED]
 - [[default_title]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser-extension/manifestjson
+#graphify/code #graphify/EXTRACTED #community/action

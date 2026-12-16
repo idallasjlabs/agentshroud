@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_group_approval_routing.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "ApprovalRequest"
-location: "L44"
+community: "test_soc_realtime_coverage.py"
+location: "L696"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ApprovalRequest
+  - community/test_soc_realtime_coveragepy
 ---
 
 # _send()
 
 ## Connections
-- [[mock_send_message()]] - `indirect_call` [INFERRED]
+- [[dot-test_fan_out_honours_edge_subscription()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ApprovalRequest
+#graphify/code #graphify/INFERRED #community/test_soc_realtime_coveragepy

@@ -12,8 +12,8 @@ tags:
 # _apply_row()
 
 ## Connections
-- [[Any_54]] - `references` [EXTRACTED]
-- [[Path_42]] - `references` [EXTRACTED]
+- [[Any_52]] - `references` [EXTRACTED]
+- [[Path_39]] - `references` [EXTRACTED]
 - [[Write one BEHIND row's edits; mark it UPDATED. A row whose edit no longer…]] - `rationale_for` [EXTRACTED]
 - [[apply_and_commit()]] - `calls` [EXTRACTED]
 - [[apply_inventory()]] - `calls` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "test_voice_gateway.py"
-location: "L85"
+community: "TeamsConfig"
+location: "L235"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_gatewaypy
+  - community/TeamsConfig
 ---
 
 # _boom()
 
 ## Connections
-- [[test_lifespan_tolerates_warmup_failure()]] - `indirect_call` [INFERRED]
-- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `indirect_call` [INFERRED]
+- [[dot-test_group_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
+- [[dot-test_user_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy
+#graphify/code #graphify/INFERRED #community/TeamsConfig

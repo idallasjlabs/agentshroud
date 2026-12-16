@@ -1,21 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ServiceManager"
+community: "RateLimitGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/RateLimitGuard
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_get_logs_module_filter_case_insensitive()]] - `references` [EXTRACTED]
-- [[dot-test_get_logs_module_filter_empty_returns_all()]] - `references` [EXTRACTED]
-- [[dot-test_get_logs_module_filter_excludes_non_matching()]] - `references` [EXTRACTED]
-- [[dot-test_get_logs_module_filter_keeps_matching_lines()]] - `references` [EXTRACTED]
-- [[dot-test_get_logs_no_engine_returns_empty()]] - `references` [EXTRACTED]
-- [[dot-test_get_logs_no_filter_returns_tail()]] - `references` [EXTRACTED]
+- [[test_pipeline_blocks_and_downstream_not_reached()]] - `references` [EXTRACTED]
+- [[test_pipeline_disabled_guard_passthrough()]] - `references` [EXTRACTED]
+- [[test_pipeline_no_guard_is_unchanged()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

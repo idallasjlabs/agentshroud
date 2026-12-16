@@ -1,29 +1,29 @@
 ---
 source_file: ""
 type: "code"
-community: "TestEgressTelegramNotify"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressTelegramNotify
+  - community/AgentTarget
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_answer_callback_error()]] - `references` [EXTRACTED]
-- [[dot-test_answer_callback_success()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_allow_always_returns_agent_id()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_approve_1h()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_approve_4h()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_approve_permanent()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_deny()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_deny_returns_agent_id()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_invalid_format()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_missing_agent_id_safe()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_request_not_found()]] - `references` [EXTRACTED]
-- [[dot-test_handle_callback_returns_agent_id()]] - `references` [EXTRACTED]
-- [[dot-test_notify_pending_failure()]] - `references` [EXTRACTED]
-- [[dot-test_notify_pending_success()]] - `references` [EXTRACTED]
+- [[test_forward_to_agent_http_error()]] - `references` [EXTRACTED]
+- [[test_forward_to_agent_offline()]] - `references` [EXTRACTED]
+- [[test_forward_to_agent_timeout()]] - `references` [EXTRACTED]
+- [[test_forward_to_agent_unexpected_error()]] - `references` [EXTRACTED]
+- [[test_forward_uses_chat_path()]] - `references` [EXTRACTED]
+- [[test_health_check_healthy_agent()]] - `references` [EXTRACTED]
+- [[test_health_check_offline_agent()]] - `references` [EXTRACTED]
+- [[test_health_check_single_target()]] - `references` [EXTRACTED]
+- [[test_health_check_uses_health_path()]] - `references` [EXTRACTED]
+- [[test_hermes_and_openclaw_coexist()]] - `references` [EXTRACTED]
+- [[test_resolve_target_default()]] - `references` [EXTRACTED]
+- [[test_resolve_target_explicit()]] - `references` [EXTRACTED]
+- [[test_resolve_target_invalid_explicit()]] - `references` [EXTRACTED]
+- [[test_resolves_hermes_target()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

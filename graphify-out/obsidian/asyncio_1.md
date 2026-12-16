@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # asyncio
@@ -23,4 +23,4 @@ tags:
 - [[dot-test_single_outbound_under_200ms()]] - `references` [EXTRACTED]
 - [[dot-test_write_baseline_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

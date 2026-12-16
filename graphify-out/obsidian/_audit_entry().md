@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "_audit_entry"
+community: "SecurityEvent"
 location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_audit_entry
+  - community/SecurityEvent
 ---
 
 # _audit_entry()
@@ -25,4 +25,4 @@ tags:
 - [[SimpleNamespace]] - `references` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_audit_entry
+#graphify/code #graphify/EXTRACTED #community/SecurityEvent

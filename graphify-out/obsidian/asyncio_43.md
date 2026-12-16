@@ -1,38 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_egress_endpoints.py"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_egress_endpointspy
+  - community/A2APolicyEngine
 ---
 
 # asyncio
 
 ## Connections
-- [[test_manage_egress_add_remove_rule_and_risk()]] - `references` [EXTRACTED]
-- [[test_manage_egress_emergency_toggle()]] - `references` [EXTRACTED]
-- [[test_manage_egress_log_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_egress_pending_endpoint_includes_summary()]] - `references` [EXTRACTED]
-- [[test_manage_egress_rules_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_privacy_policy_and_audit_endpoints()]] - `references` [EXTRACTED]
-- [[test_manage_scan_all_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_scanners_history_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_scanners_summary_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_correlation_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_events_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_export_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_export_invalid_format()]] - `references` [EXTRACTED]
-- [[test_manage_soc_report_endpoint()]] - `references` [EXTRACTED]
-- [[test_manage_soc_report_falls_back_to_contributor_logs()]] - `references` [EXTRACTED]
-- [[test_outbound_quarantine_endpoints()]] - `references` [EXTRACTED]
-- [[test_quarantine_list_endpoint()]] - `references` [EXTRACTED]
-- [[test_quarantine_release_and_discard_flow()]] - `references` [EXTRACTED]
-- [[test_quarantine_summary_endpoint()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_empty()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_limit()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_returns_history()]] - `references` [EXTRACTED]
-- [[test_soc_scanners_recent_status_filter()]] - `references` [EXTRACTED]
+- [[test_enforce_denies_when_queue_downgrades_requires_wait_to_false()]] - `references` [EXTRACTED]
+- [[test_enforce_falls_back_to_legacy_queue_signature_without_force_tier()]] - `references` [EXTRACTED]
+- [[test_enforce_high_risk_method_approved_resolves_to_allow()]] - `references` [EXTRACTED]
+- [[test_enforce_high_risk_method_rejected_resolves_to_deny()]] - `references` [EXTRACTED]
+- [[test_enforce_high_risk_method_with_no_approval_queue_fails_closed()]] - `references` [EXTRACTED]
+- [[test_enforce_low_risk_method_bypasses_approval_queue_entirely()]] - `references` [EXTRACTED]
+- [[test_enforce_task_ownership_violation_never_reaches_approval_queue()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

@@ -12,7 +12,7 @@ tags:
 # _lifespan()
 
 ## Connections
-- [[FastAPI_2]] - `references` [EXTRACTED]
+- [[FastAPI]] - `references` [EXTRACTED]
 - [[_warm()]] - `indirect_call` [INFERRED]
 - [[server.py]] - `contains` [EXTRACTED]
 

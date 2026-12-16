@@ -1,32 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "test_main_endpoints.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/test_main_endpointspy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_critical_tool_approval_flow()]] - `references` [EXTRACTED]
-- [[dot-test_critical_tool_denial_flow()]] - `references` [EXTRACTED]
-- [[dot-test_critical_tool_requires_approval()]] - `references` [EXTRACTED]
-- [[dot-test_enforce_mode_disabled()]] - `references` [EXTRACTED]
-- [[dot-test_get_tool_risk_tier()]] - `references` [EXTRACTED]
-- [[dot-test_low_risk_tool_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_low_risk_tool_no_approval()]] - `references` [EXTRACTED]
-- [[dot-test_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_requires_approval()]] - `references` [EXTRACTED]
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - `references` [EXTRACTED]
-- [[dot-test_restore_pending_items()]] - `references` [EXTRACTED]
-- [[dot-test_timeout_auto_deny()]] - `references` [EXTRACTED]
-- [[dot-test_wait_for_decision()]] - `references` [EXTRACTED]
-- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - `references` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `references` [EXTRACTED]
-- [[test_websocket_notifications()]] - `references` [EXTRACTED]
+- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
+- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
+- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
+- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

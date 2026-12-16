@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ArgumentParser]] - `references` [EXTRACTED]
 - [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy

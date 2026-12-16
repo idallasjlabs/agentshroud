@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
 community: "asyncio"
-location: "L573"
+location: "L1285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # _fake_send()
 
 ## Connections
-- [[dot-test_second_check_does_not_resend()]] - `contains` [EXTRACTED]
+- [[dot-test_daily_fs_scan_skips_security_log_tree()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

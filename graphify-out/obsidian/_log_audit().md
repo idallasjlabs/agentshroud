@@ -12,7 +12,7 @@ tags:
 # _log_audit()
 
 ## Connections
-- [[Any_87]] - `references` [EXTRACTED]
+- [[Any_82]] - `references` [EXTRACTED]
 - [[AuditLogEntry]] - `calls` [EXTRACTED]
 - [[AuditResult]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
@@ -56,7 +56,7 @@ tags:
 - [[test_log_audit_survives_app_state_failure()]] - `calls` [EXTRACTED]
 - [[unpause_collaborator_endpoint()]] - `calls` [EXTRACTED]
 - [[update_display_name()]] - `calls` [EXTRACTED]
-- [[update_service()]] - `calls` [EXTRACTED]
+- [[update_service()_1]] - `calls` [EXTRACTED]
 - [[upgrade_bot()_1]] - `calls` [EXTRACTED]
 - [[upgrade_gateway()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]

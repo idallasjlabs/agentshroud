@@ -12,7 +12,7 @@ tags:
 # _base_policy_engine()
 
 ## Connections
-- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `calls` [EXTRACTED]
 - [[proxy()]] - `calls` [EXTRACTED]

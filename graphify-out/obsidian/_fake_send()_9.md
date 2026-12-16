@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
 community: "asyncio"
-location: "L1434"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # _fake_send()
 
 ## Connections
-- [[dot-test_critical_image_finding_uses_red_icon()]] - `contains` [EXTRACTED]
+- [[dot-test_trivy_error_still_sends_error_report()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

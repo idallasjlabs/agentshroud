@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_alert_telegram_relay.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "test_api_alerts_endpoint_emits_bus_event"
-location: "L135"
+community: "TestMCPResultEndpoint"
+location: "L178"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_api_alerts_endpoint_emits_bus_event
+  - community/TestMCPResultEndpoint
 ---
 
 # _capture()
 
 ## Connections
-- [[test_api_alerts_endpoint_emits_bus_event()]] - `indirect_call` [INFERRED]
+- [[dot-test_body_agent_id_used_without_header()]] - `indirect_call` [INFERRED]
+- [[dot-test_header_user_id_overrides_body_agent_id()_1]] - `indirect_call` [INFERRED]
+- [[ProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_api_alerts_endpoint_emits_bus_event
+#graphify/code #graphify/INFERRED #community/TestMCPResultEndpoint

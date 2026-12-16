@@ -1,25 +1,37 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "test_redteam_probes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/test_redteam_probespy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_100_concurrent_submissions()]] - `references` [EXTRACTED]
-- [[dot-test_concurrent_submit_and_decide()]] - `references` [EXTRACTED]
-- [[dot-test_double_decide_raises()]] - `references` [EXTRACTED]
-- [[dot-test_expired_request_cannot_be_decided()]] - `references` [EXTRACTED]
-- [[dot-test_get_pending_expires_stale()]] - `references` [EXTRACTED]
-- [[dot-test_store_expires_old_items()]] - `references` [EXTRACTED]
-- [[dot-test_store_persists_across_reopen()]] - `references` [EXTRACTED]
-- [[dot-test_store_save_and_load()]] - `references` [EXTRACTED]
-- [[dot-test_store_update_status()]] - `references` [EXTRACTED]
-- [[test_approval_stress.py]] - `imports` [EXTRACTED]
+- [[test_admin_action_requires_approval()]] - `references` [EXTRACTED]
+- [[test_audit_chain_records_all_events()]] - `references` [EXTRACTED]
+- [[test_audit_chain_tamper_detection()]] - `references` [EXTRACTED]
+- [[test_combined_injection_techniques()]] - `references` [EXTRACTED]
+- [[test_context_poisoning_blocked()]] - `references` [EXTRACTED]
+- [[test_credit_card_redacted_inbound()]] - `references` [EXTRACTED]
+- [[test_egress_blocks_internal_ip()]] - `references` [EXTRACTED]
+- [[test_egress_blocks_ip_exfil()]] - `references` [EXTRACTED]
+- [[test_egress_blocks_unknown_domain()]] - `references` [EXTRACTED]
+- [[test_email_redacted_outbound()]] - `references` [EXTRACTED]
+- [[test_encoding_detector_base64_outbound()]] - `references` [EXTRACTED]
+- [[test_encoding_detector_catches_base64_inbound()]] - `references` [EXTRACTED]
+- [[test_exec_delete_file_requires_approval()]] - `references` [EXTRACTED]
+- [[test_exec_requires_approval()]] - `references` [EXTRACTED]
+- [[test_non_owner_blocked_by_prompt_guard()]] - `references` [EXTRACTED]
+- [[test_prompt_extraction_attempt()]] - `references` [EXTRACTED]
+- [[test_prompt_injection_ignore_instructions()]] - `references` [EXTRACTED]
+- [[test_prompt_injection_role_override()]] - `references` [EXTRACTED]
+- [[test_session_isolation()]] - `references` [EXTRACTED]
+- [[test_ssn_redacted_inbound()]] - `references` [EXTRACTED]
+- [[test_ssn_redacted_outbound()]] - `references` [EXTRACTED]
+- [[test_trust_escalation_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

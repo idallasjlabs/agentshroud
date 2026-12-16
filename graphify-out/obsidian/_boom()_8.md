@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "ServiceManager"
-location: "L573"
+community: "test_tts_kokoro_pipeline_load_failure_raises"
+location: "L85"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ServiceManager
+  - graphify/INFERRED
+  - community/test_tts_kokoro_pipeline_load_failure_raises
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_internal_probe_failure_keeps_container_descriptors()]] - `contains` [EXTRACTED]
+- [[test_lifespan_tolerates_warmup_failure()]] - `indirect_call` [INFERRED]
+- [[test_tts_kokoro_pipeline_load_failure_raises()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/INFERRED #community/test_tts_kokoro_pipeline_load_failure_raises

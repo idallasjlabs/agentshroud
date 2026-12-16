@@ -1,24 +1,35 @@
 ---
 source_file: ""
 type: "code"
-community: "hermes_dashboard_ws_proxy"
+community: "asyncio"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/asyncio
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
-- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
-- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
-- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
-- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
-- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
-- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
-- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
+- [[dot-test_emergency_disabled_trigger_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_generate_returns_typed_token()]] - `references` [EXTRACTED]
+- [[dot-test_in_progress_is_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_max_attempts_exceeded_is_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_not_due_without_force_is_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_read_generic_exception_yields_none()]] - `references` [EXTRACTED]
+- [[dot-test_read_nonzero_returncode_yields_none()]] - `references` [EXTRACTED]
+- [[dot-test_read_success_strips_whitespace()]] - `references` [EXTRACTED]
+- [[dot-test_read_timeout_yields_none()]] - `references` [EXTRACTED]
+- [[dot-test_retire_clears_old_reference_when_grace_expired()]] - `references` [EXTRACTED]
+- [[dot-test_retire_noop_when_no_grace_period()]] - `references` [EXTRACTED]
+- [[dot-test_scheduled_rotation_disabled_short_circuits()]] - `references` [EXTRACTED]
+- [[dot-test_store_failure_marks_failed()]] - `references` [EXTRACTED]
+- [[dot-test_store_nonzero_returncode_is_false()]] - `references` [EXTRACTED]
+- [[dot-test_store_rejects_malformed_reference()]] - `references` [EXTRACTED]
+- [[dot-test_store_success()]] - `references` [EXTRACTED]
+- [[dot-test_store_timeout_is_false()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_credential_returns_error()]] - `references` [EXTRACTED]
+- [[dot-test_validate_with_validator_that_raises_fails_closed()]] - `references` [EXTRACTED]
+- [[dot-test_validate_without_registered_validator_passes()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "test_approval_hardening.py"
+community: "TestApprovalHardening"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_approval_hardeningpy
+  - community/TestApprovalHardening
 ---
 
 # approval_hardening.py
@@ -16,7 +16,7 @@ tags:
 - [[ApprovalHardeningConfig]] - `contains` [EXTRACTED]
 - [[DeceptionDetection]] - `contains` [EXTRACTED]
 - [[DeniedRequest]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py_2]] - `imports_from` [EXTRACTED]
 - [[test_approval_hardening.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_approval_hardeningpy
+#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
