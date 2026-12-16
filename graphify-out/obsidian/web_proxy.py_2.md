@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "web_proxy.py"
+community: "WebProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/WebProxy
 ---
 
 # web_proxy.py
@@ -19,7 +19,7 @@ tags:
 - [[EgressEvent]] - `imports` [EXTRACTED]
 - [[EgressMonitor]] - `imports` [EXTRACTED]
 - [[EgressMonitorConfig]] - `imports` [EXTRACTED]
-- [[Enum_21]] - `imports_from` [EXTRACTED]
+- [[Enum_42]] - `imports_from` [EXTRACTED]
 - [[NetworkValidator]] - `imports` [EXTRACTED]
 - [[OAuthSecurityValidator]] - `imports` [EXTRACTED]
 - [[ProxyAction]] - `contains` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[browser_security.py]] - `imports_from` [EXTRACTED]
 - [[dns_filter.py]] - `imports_from` [EXTRACTED]
 - [[egress_monitor.py]] - `imports_from` [EXTRACTED]
-- [[http_proxy.py]] - `imports_from` [EXTRACTED]
+- [[http_proxy.py_2]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[network_validator.py]] - `imports_from` [EXTRACTED]
 - [[oauth_security.py]] - `imports_from` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[web_config.py_2]] - `imports_from` [EXTRACTED]
 - [[web_content_scanner.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web_proxypy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

@@ -2,7 +2,7 @@
 source_file: "config/inbound-edge/schema.json"
 type: "code"
 community: "dlp"
-location: "L56"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED

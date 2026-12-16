@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[OAuthSecurityValidator]] - `uses` [INFERRED]
-- [[fixture_10]] - `references` [EXTRACTED]
+- [[fixture_8]] - `references` [EXTRACTED]
 - [[test_oauth_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_security_auditpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: ".verify_export_integrity"
+community: "SecurityEvent"
 location: "L364"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/verify_export_integrity
+  - community/SecurityEvent
 ---
 
 # timestamp()
@@ -16,4 +16,4 @@ tags:
 - [[dot-verify_export_integrity()]] - `indirect_call` [INFERRED]
 - [[from_audit_chain_entry()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/verify_export_integrity
+#graphify/code #graphify/INFERRED #community/SecurityEvent

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ToolResultSanitizer_1]] - `contains` [EXTRACTED]
 - [[ToolResultSanitizerConfig]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
+- [[middleware.py_2]] - `imports_from` [EXTRACTED]
 - [[sanitize_tool_result()]] - `contains` [EXTRACTED]
 - [[test_tool_result_sanitizer_enhanced.py]] - `imports_from` [EXTRACTED]
 

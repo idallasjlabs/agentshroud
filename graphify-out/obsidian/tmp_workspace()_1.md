@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "middleware.py"
+community: "TeamsConfig"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TeamsConfig
 ---
 
 # tmp_workspace()
 
 ## Connections
 - [[Isolated temporary workspace for session manager.]] - `rationale_for` [EXTRACTED]
-- [[fixture_12]] - `references` [EXTRACTED]
+- [[fixture_82]] - `references` [EXTRACTED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

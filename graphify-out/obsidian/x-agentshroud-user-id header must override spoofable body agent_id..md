@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
+community: "TestMCPProxyEndpoint"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/TestMCPProxyEndpoint
 ---
 
 # x-agentshroud-user-id header must override spoofable body agent_id.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_header_user_id_overrides_body_agent_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/TestMCPProxyEndpoint

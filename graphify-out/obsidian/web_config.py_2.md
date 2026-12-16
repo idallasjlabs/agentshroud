@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DomainSettings]] - `contains` [EXTRACTED]
 - [[WebProxyConfig]] - `contains` [EXTRACTED]
-- [[http_proxy.py]] - `imports_from` [EXTRACTED]
+- [[http_proxy.py_2]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[test_heartbeat_egress.py]] - `imports_from` [EXTRACTED]
 - [[test_http_proxy.py]] - `imports_from` [EXTRACTED]

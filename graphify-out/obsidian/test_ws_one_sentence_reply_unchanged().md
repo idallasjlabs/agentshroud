@@ -16,9 +16,9 @@ tags:
 - [[_mock_synthesize()]] - `contains` [EXTRACTED]
 - [[_mock_synthesize()_1]] - `indirect_call` [INFERRED]
 - [[_pcm_bytes()]] - `calls` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[mock_stream()_15]] - `contains` [EXTRACTED]
-- [[mock_stream()_12]] - `indirect_call` [INFERRED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[mock_stream()_27]] - `contains` [EXTRACTED]
+- [[mock_stream()_25]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

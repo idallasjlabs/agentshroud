@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Synthetic v1modelsid response so hermes v0.16.0 preflight succeeds. The…]] - `rationale_for` [EXTRACTED]
-- [[client()_3]] - `contains` [EXTRACTED]
+- [[client()_2]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[test_v1_messages_still_goes_through_proxy()]] - `contains` [EXTRACTED]
 - [[test_v1_models_get_returns_synthetic_200()]] - `contains` [EXTRACTED]

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[A live stand-in for lazydocker, with a chosen number of open sockets.]] - `rationale_for` [EXTRACTED]
 - [[_start()]] - `contains` [EXTRACTED]
-- [[fixture_68]] - `references` [EXTRACTED]
+- [[fixture_64]] - `references` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 - [[test_dry_run_reports_without_closing()]] - `calls` [EXTRACTED]
 - [[test_healthy_lazydocker_is_left_open()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_a2a_trust_scoring.py"
+source_file: "gateway/tests/test_a2a_integration.py"
 type: "code"
-community: "ProgressiveTrustConfig"
-location: "L74"
+community: "A2APolicyConfig"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveTrustConfig
+  - community/A2APolicyConfig
 ---
 
 # trust_manager()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_99]] - `references` [EXTRACTED]
-- [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
+- [[fixture_117]] - `references` [EXTRACTED]
+- [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig
