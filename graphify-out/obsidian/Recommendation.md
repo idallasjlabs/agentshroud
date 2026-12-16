@@ -1,25 +1,25 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "ScanResult"
+community: "scan.py"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/scanpy
 ---
 
 # Recommendation
 
 ## Connections
 - [[dot-recommendation()]] - `references` [EXTRACTED]
-- [[IntEnum_3]] - `inherits` [EXTRACTED]
+- [[IntEnum_1]] - `inherits` [EXTRACTED]
 - [[TestAggregation]] - `uses` [INFERRED]
 - [[TestCleanSkill]] - `uses` [INFERRED]
 - [[What the caller should do with the scanned skill.]] - `rationale_for` [EXTRACTED]
-- [[main()_29]] - `uses` [INFERRED]
+- [[main()_13]] - `uses` [INFERRED]
 - [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/scanpy

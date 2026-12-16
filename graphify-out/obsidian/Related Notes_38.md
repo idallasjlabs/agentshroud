@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md"
+source_file: "docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md"
 type: "document"
-community: "Prompt Injection Blocks"
-location: "L78"
+community: "MCP Proxy Errors"
+location: "L104"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Prompt_Injection_Blocks
+  - community/MCP_Proxy_Errors
 ---
 
 # Related Notes
 
 ## Connections
-- [[Prompt Injection Blocks_2]] - `contains` [EXTRACTED]
+- [[MCP Proxy Errors_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Prompt_Injection_Blocks
+#graphify/document #graphify/EXTRACTED #community/MCP_Proxy_Errors

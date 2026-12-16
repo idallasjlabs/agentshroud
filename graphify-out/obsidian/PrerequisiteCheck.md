@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "api.py"
+community: "installer.py"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/installerpy
 ---
 
 # PrerequisiteCheck
 
 ## Connections
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_7]] - `inherits` [EXTRACTED]
 - [[check_prerequisites()]] - `calls` [EXTRACTED]
 - [[installer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/installerpy

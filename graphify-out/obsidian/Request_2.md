@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security.py"
+community: "decide_approval"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_securitypy
+  - community/decide_approval
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()_2]] - `references` [EXTRACTED]
+- [[auth_dep()_1]] - `references` [EXTRACTED]
+- [[decide_approval()]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
+- [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_securitypy
+#graphify/code #graphify/EXTRACTED #community/decide_approval

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/pytest.ini.md"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "pytest.ini"
+community: "fastapi.md"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pytestini
+  - community/fastapimd
 ---
 
 # Purpose
 
 ## Connections
-- [[pytest.ini_1]] - `contains` [EXTRACTED]
+- [[FastAPI_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pytestini
+#graphify/document #graphify/EXTRACTED #community/fastapimd

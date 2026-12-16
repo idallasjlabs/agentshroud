@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeOAuthService"
+community: "installer.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/installerpy
 ---
 
 # Request
 
 ## Connections
-- [[edge_rpc()]] - `references` [EXTRACTED]
+- [[installer_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/installerpy

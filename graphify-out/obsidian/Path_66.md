@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "DNSBlocklist"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/DNSBlocklist
 ---
 
 # Path
 
 ## Connections
-- [[_load()]] - `references` [EXTRACTED]
+- [[dot-__init__()_212]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

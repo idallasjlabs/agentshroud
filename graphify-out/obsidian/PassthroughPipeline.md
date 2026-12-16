@@ -12,7 +12,7 @@ tags:
 # PassthroughPipeline
 
 ## Connections
-- [[dot-process_inbound()_8]] - `method` [EXTRACTED]
+- [[dot-process_inbound()]] - `method` [EXTRACTED]
 - [[dot-test_attach_lockdown_replaces_instance()]] - `calls` [EXTRACTED]
 - [[dot-test_falco_critical_escalates_instance_shared_with_telegram()]] - `calls` [EXTRACTED]
 - [[dot-test_proxy_falls_back_to_private_instance_when_standalone()]] - `calls` [EXTRACTED]

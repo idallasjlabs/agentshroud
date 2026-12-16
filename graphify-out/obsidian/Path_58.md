@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "sync-cve-registry.py"
+community: "generate_branding_assets.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/generate_branding_assetspy
 ---
 
 # Path
 
 ## Connections
-- [[run_ghsa_sync()]] - `references` [EXTRACTED]
-- [[sync_agent_ghsa()]] - `references` [EXTRACTED]
+- [[ensure()]] - `references` [EXTRACTED]
+- [[save()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

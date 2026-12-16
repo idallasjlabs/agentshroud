@@ -1,12 +1,12 @@
 ---
-source_file: "scripts/export-bot-conversations.py"
+source_file: "scripts/export-telegram-history.py"
 type: "rationale"
-community: "export-bot-conversations.py"
-location: "L44"
+community: "export-telegram-history.py"
+location: "L51"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/export-bot-conversationspy
+  - community/export-telegram-historypy
 ---
 
 # Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_parse_since()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/export-bot-conversationspy
+#graphify/rationale #graphify/EXTRACTED #community/export-telegram-historypy

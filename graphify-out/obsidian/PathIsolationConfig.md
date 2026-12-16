@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "middleware.py"
+community: "PathIsolationManager"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PathIsolationManager
 ---
 
 # PathIsolationConfig
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_217]] - `references` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_222]] - `references` [EXTRACTED]
 - [[dot-config()_4]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()_3]] - `calls` [EXTRACTED]
 - [[dot-test_default_config()_8]] - `calls` [EXTRACTED]
@@ -24,10 +24,10 @@ tags:
 - [[TestPathIsolationConfig]] - `uses` [INFERRED]
 - [[TestPathIsolationManager]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[path_isolation.py]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_path_isolation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

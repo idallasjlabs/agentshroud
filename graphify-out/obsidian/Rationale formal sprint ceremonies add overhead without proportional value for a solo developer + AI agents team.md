@@ -1,11 +1,11 @@
 ---
 source_file: "docs/governance/SPRINT_CADENCE.md"
 type: "rationale"
-community: "Incident → Test Backfill Rule (R3 extension): every postmortem must add a regression test in the same PR as the fix, not deferred"
+community: "GSD (Get Shit Done) cadence — adopted in place of formal Scrum/SAFe sprints"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Incident__Test_Backfill_Rule_R3_extension_every_postmortem_must_add_a_regression_test_in_the_same_PR_as_the_fix_not_deferred
+  - community/GSD_Get_Shit_Done_cadence__adopted_in_place_of_formal_Scrum/SAFe_sprints
 ---
 
 # Rationale: formal sprint ceremonies add overhead without proportional value for a solo developer + AI agents team
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GSD (Get Shit Done) cadence — adopted in place of formal ScrumSAFe sprints]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Incident__Test_Backfill_Rule_R3_extension_every_postmortem_must_add_a_regression_test_in_the_same_PR_as_the_fix_not_deferred
+#graphify/rationale #graphify/EXTRACTED #community/GSD_Get_Shit_Done_cadence__adopted_in_place_of_formal_Scrum/SAFe_sprints

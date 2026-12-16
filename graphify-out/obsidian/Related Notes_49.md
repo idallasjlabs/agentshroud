@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/trivy.md"
+source_file: "docs/vault/05 - Dependencies/playwright.md"
 type: "document"
-community: "Trivy"
-location: "L43"
+community: "Playwright"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Trivy
+  - community/Playwright
 ---
 
 # Related Notes
 
 ## Connections
-- [[Trivy_1]] - `contains` [EXTRACTED]
+- [[Playwright_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Trivy
+#graphify/document #graphify/EXTRACTED #community/Playwright

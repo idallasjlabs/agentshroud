@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "telegram_proxy.py"
+community: "TeamsConfig"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/TeamsConfig
 ---
 
 # ProjectConfig
@@ -16,11 +16,11 @@ tags:
 - [[dot-matches_topic()]] - `method` [EXTRACTED]
 - [[dot-normalise_topics()]] - `method` [EXTRACTED]
 - [[A project defines a scoped focus area for a team.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[project()]] - `uses` [INFERRED]
 - [[teams()]] - `uses` [INFERRED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

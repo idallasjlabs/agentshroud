@@ -12,9 +12,9 @@ tags:
 # PermissionResult
 
 ## Connections
-- [[dot-__init__()_165]] - `calls` [EXTRACTED]
-- [[dot-check_permission()]] - `calls` [EXTRACTED]
-- [[dot-check_tool_permission()_1]] - `calls` [EXTRACTED]
+- [[dot-__init__()_173]] - `calls` [EXTRACTED]
+- [[dot-check_permission()_1]] - `calls` [EXTRACTED]
+- [[dot-check_tool_permission()_2]] - `calls` [EXTRACTED]
 - [[dot-list_users_and_roles()]] - `calls` [EXTRACTED]
 - [[dot-set_user_role()_1]] - `calls` [EXTRACTED]
 - [[Result of permission check.]] - `rationale_for` [EXTRACTED]

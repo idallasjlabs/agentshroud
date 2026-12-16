@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "ProgressiveLockdown"
+community: "LockdownLevel"
 location: "L4"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/LockdownLevel
 ---
 
 # Progressive Lockdown — per-principal cumulative risk scoring and escalation.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[progressive_lockdown.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/rationale #graphify/EXTRACTED #community/LockdownLevel

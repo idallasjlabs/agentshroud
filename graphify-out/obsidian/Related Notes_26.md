@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Container Errors.md"
+source_file: "docs/vault/05 - Dependencies/presidio-analyzer.md"
 type: "document"
-community: "Container Errors"
-location: "L119"
+community: "Presidio Analyzer"
+location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Container_Errors
+  - community/Presidio_Analyzer
 ---
 
 # Related Notes
 
 ## Connections
-- [[Container Errors_2]] - `contains` [EXTRACTED]
+- [[Presidio Analyzer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Container_Errors
+#graphify/document #graphify/EXTRACTED #community/Presidio_Analyzer

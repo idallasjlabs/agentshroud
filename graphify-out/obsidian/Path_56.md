@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_run"
+community: "FalcoAlertWatcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run
+  - community/FalcoAlertWatcher
 ---
 
 # Path
 
 ## Connections
-- [[_versions_file()]] - `references` [EXTRACTED]
+- [[dot-__init__()_178]] - `references` [EXTRACTED]
+- [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditStore"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/EdgeStore
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_136]] - `references` [EXTRACTED]
+- [[_parse()]] - `references` [EXTRACTED]
+- [[load_profiles()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

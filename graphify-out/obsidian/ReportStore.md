@@ -12,7 +12,7 @@ tags:
 # ReportStore
 
 ## Connections
-- [[dot-__init__()_61]] - `method` [EXTRACTED]
+- [[dot-__init__()_64]] - `method` [EXTRACTED]
 - [[dot-_check_size()]] - `method` [EXTRACTED]
 - [[dot-_enforce_count_cap()]] - `method` [EXTRACTED]
 - [[dot-_path()]] - `method` [EXTRACTED]
@@ -20,11 +20,11 @@ tags:
 - [[dot-_sanitize_async()]] - `method` [EXTRACTED]
 - [[dot-_sanitize_sync()]] - `method` [EXTRACTED]
 - [[dot-_valid_id()]] - `method` [EXTRACTED]
-- [[dot-client()]] - `calls` [EXTRACTED]
+- [[dot-client()_4]] - `calls` [EXTRACTED]
 - [[dot-delete()]] - `method` [EXTRACTED]
 - [[dot-get()]] - `method` [EXTRACTED]
 - [[dot-list()]] - `method` [EXTRACTED]
-- [[dot-save()_1]] - `method` [EXTRACTED]
+- [[dot-save()_2]] - `method` [EXTRACTED]
 - [[dot-save_async()]] - `method` [EXTRACTED]
 - [[dot-test_async_sanitizer_refused_on_sync_save()]] - `calls` [EXTRACTED]
 - [[dot-test_content_cap_default_is_1mb()]] - `calls` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[report_store.py]] - `contains` [EXTRACTED]
-- [[store()]] - `uses` [INFERRED]
+- [[store()_2]] - `uses` [INFERRED]
 - [[test_report_store.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ReportStore

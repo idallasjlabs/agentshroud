@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "normalize_input"
+community: "discover_upstream_versions.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/normalize_input
+  - community/discover_upstream_versionspy
 ---
 
 # Pattern
 
 ## Connections
-- [[dot-_score_signal()]] - `references` [EXTRACTED]
+- [[_tag_pattern()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/normalize_input
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

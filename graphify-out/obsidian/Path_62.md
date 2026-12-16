@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_alert_dispatcher_retry.py"
+community: "sync-cve-registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_alert_dispatcher_retrypy
+  - community/sync-cve-registrypy
 ---
 
 # Path
 
 ## Connections
-- [[dispatcher()_1]] - `references` [EXTRACTED]
+- [[run_ghsa_sync()]] - `references` [EXTRACTED]
+- [[sync_agent_ghsa()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_alert_dispatcher_retrypy
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

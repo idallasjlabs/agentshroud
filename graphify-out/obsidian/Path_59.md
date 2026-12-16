@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_lifespan_prune.py"
+community: "get_wazuh_summary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_lifespan_prunepy
+  - community/get_wazuh_summary
 ---
 
 # Path
 
 ## Connections
-- [[_make_md()]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_lifespan_prunepy
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

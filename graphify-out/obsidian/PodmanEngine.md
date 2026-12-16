@@ -12,7 +12,7 @@ tags:
 # PodmanEngine
 
 ## Connections
-- [[dot-__init__()_135]] - `method` [EXTRACTED]
+- [[dot-__init__()_144]] - `method` [EXTRACTED]
 - [[dot-_cmd()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_compose()]] - `method` [EXTRACTED]
 - [[dot-build()_2]] - `method` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[dot-compose_up()_2]] - `method` [EXTRACTED]
 - [[dot-exec()_2]] - `method` [EXTRACTED]
 - [[dot-generate_systemd()]] - `method` [EXTRACTED]
-- [[dot-health_check()_3]] - `method` [EXTRACTED]
+- [[dot-health_check()_2]] - `method` [EXTRACTED]
 - [[dot-inspect()_2]] - `method` [EXTRACTED]
 - [[dot-logs()_2]] - `method` [EXTRACTED]
 - [[dot-network_create()_2]] - `method` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[Container engine backed by the Podman CLI.]] - `rationale_for` [EXTRACTED]
 - [[ContainerEngine]] - `inherits` [EXTRACTED]
 - [[ContainerInfo]] - `uses` [INFERRED]
-- [[TestGetEngine_1]] - `uses` [INFERRED]
+- [[TestGetEngine]] - `uses` [INFERRED]
 - [[TestPodmanEngine]] - `uses` [INFERRED]
 - [[get_engine()]] - `uses` [INFERRED]
 - [[podman_engine.py]] - `contains` [EXTRACTED]

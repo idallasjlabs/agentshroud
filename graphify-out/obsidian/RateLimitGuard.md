@@ -12,7 +12,7 @@ tags:
 # RateLimitGuard
 
 ## Connections
-- [[dot-__init__()_59]] - `method` [EXTRACTED]
+- [[dot-__init__()_62]] - `method` [EXTRACTED]
 - [[dot-_burst_limit()]] - `method` [EXTRACTED]
 - [[dot-_sustained_limit()]] - `method` [EXTRACTED]
 - [[dot-check()_2]] - `method` [EXTRACTED]

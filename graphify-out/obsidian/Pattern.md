@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "discover_upstream_versions.py"
+community: "OutputCanary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/OutputCanary
 ---
 
 # Pattern
 
 ## Connections
-- [[_tag_pattern()]] - `references` [EXTRACTED]
+- [[dot-_create_detection_patterns()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/OutputCanary

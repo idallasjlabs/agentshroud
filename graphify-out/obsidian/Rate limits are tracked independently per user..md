@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "test_tool_acl.py"
+community: "TestCVE2026_9367TerminalToolDenied"
 location: "L285"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/TestCVE2026_9367TerminalToolDenied
 ---
 
 # Rate limits are tracked independently per user.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_per_user_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/rationale #graphify/EXTRACTED #community/TestCVE2026_9367TerminalToolDenied

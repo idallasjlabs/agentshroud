@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TeamsConfig"
+community: "GroupWorkspaceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupWorkspaceManager
 ---
 
 # PermissionError
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GroupAccessDenied]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
