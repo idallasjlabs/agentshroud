@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_aiter()]] - `calls` [EXTRACTED]
 - [[_filtered_sentence_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_89]] - `references` [EXTRACTED]
+- [[asyncio_88]] - `references` [EXTRACTED]
 - [[process_outbound()_22]] - `contains` [EXTRACTED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 

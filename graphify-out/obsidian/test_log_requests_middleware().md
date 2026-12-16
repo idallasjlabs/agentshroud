@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test request logging middleware]] - `rationale_for` [EXTRACTED]
-- [[asyncio_82]] - `references` [EXTRACTED]
+- [[asyncio_38]] - `references` [EXTRACTED]
 - [[log_requests()]] - `calls` [EXTRACTED]
 - [[mock_call_next()_3]] - `indirect_call` [INFERRED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]

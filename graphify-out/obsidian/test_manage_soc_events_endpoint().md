@@ -12,7 +12,7 @@ tags:
 # test_manage_soc_events_endpoint()
 
 ## Connections
-- [[asyncio_43]] - `references` [EXTRACTED]
+- [[asyncio_42]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 

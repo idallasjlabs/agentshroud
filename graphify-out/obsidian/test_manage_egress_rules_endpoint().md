@@ -12,7 +12,7 @@ tags:
 # test_manage_egress_rules_endpoint()
 
 ## Connections
-- [[asyncio_43]] - `references` [EXTRACTED]
+- [[asyncio_42]] - `references` [EXTRACTED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

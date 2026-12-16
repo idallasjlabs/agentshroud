@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "EncryptedStore"
+community: "AgentRegistry"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EncryptedStore
+  - community/AgentRegistry
 ---
 
 # test_security_hardening.py
@@ -43,10 +43,10 @@ tags:
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[_secure_zero()]] - `imports` [EXTRACTED]
 - [[agent_isolation.py]] - `imports_from` [EXTRACTED]
-- [[drift_detector.py_2]] - `imports_from` [EXTRACTED]
+- [[drift_detector.py]] - `imports_from` [EXTRACTED]
 - [[egress_filter.py]] - `imports_from` [EXTRACTED]
 - [[encrypted_store.py]] - `imports_from` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EncryptedStore
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Emitting with no subscribers doesn't raise]] - `rationale_for` [EXTRACTED]
-- [[asyncio_4]] - `references` [EXTRACTED]
+- [[asyncio_6]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 

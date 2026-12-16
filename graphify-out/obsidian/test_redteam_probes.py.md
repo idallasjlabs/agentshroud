@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "lifespan.py"
+community: "test_redteam_probes.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_redteam_probespy
 ---
 
 # test_redteam_probes.py
@@ -33,7 +33,7 @@ tags:
 - [[egress_filter.py]] - `imports_from` [EXTRACTED]
 - [[encoding_detector.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[pipeline()_1]] - `contains` [EXTRACTED]
+- [[pipeline()_2]] - `contains` [EXTRACTED]
 - [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[test_trust_escalation_blocked()]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[When both PII sanitizer and prompt guard detect issues.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_13]] - `references` [EXTRACTED]
+- [[asyncio_45]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

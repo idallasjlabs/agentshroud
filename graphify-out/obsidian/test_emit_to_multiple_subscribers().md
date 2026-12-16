@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Multiple subscribers all receive the same event]] - `rationale_for` [EXTRACTED]
-- [[asyncio_4]] - `references` [EXTRACTED]
+- [[asyncio_6]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "test_router.py"
+community: "AgentTarget"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_routerpy
+  - community/AgentTarget
 ---
 
 # test_resolve_target_invalid_explicit()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[Test routing with invalid explicit target falls back to default]] - `rationale_for` [EXTRACTED]
-- [[asyncio_74]] - `references` [EXTRACTED]
+- [[asyncio_32]] - `references` [EXTRACTED]
 - [[test_router.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_routerpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

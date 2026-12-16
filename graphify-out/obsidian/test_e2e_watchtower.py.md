@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "lifespan.py"
+community: "test_e2e_watchtower.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_e2e_watchtowerpy
 ---
 
 # test_e2e_watchtower.py
@@ -40,16 +40,16 @@ tags:
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
 - [[encoding_detector.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[pii_config()]] - `contains` [EXTRACTED]
-- [[pipeline()]] - `contains` [EXTRACTED]
+- [[pii_config()_1]] - `contains` [EXTRACTED]
+- [[pipeline()_1]] - `contains` [EXTRACTED]
 - [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[prompt_guard.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer()_1]] - `contains` [EXTRACTED]
+- [[sanitizer()_4]] - `contains` [EXTRACTED]
 - [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_enhanced_sanitizer_error()]] - `contains` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - `contains` [EXTRACTED]
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - `contains` [EXTRACTED]
-- [[trust_manager()]] - `contains` [EXTRACTED]
+- [[trust_manager()_4]] - `contains` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

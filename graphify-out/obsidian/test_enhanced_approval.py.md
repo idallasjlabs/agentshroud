@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "EdgeStore"
+community: "EnhancedApprovalQueue"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/EnhancedApprovalQueue
 ---
 
 # test_enhanced_approval.py
@@ -20,14 +20,14 @@ tags:
 - [[MCPToolCall]] - `imports` [EXTRACTED]
 - [[TestApprovalWorkflow]] - `contains` [EXTRACTED]
 - [[TestMCPProxyIntegration]] - `contains` [EXTRACTED]
-- [[TestPersistence_2]] - `contains` [EXTRACTED]
+- [[TestPersistence_1]] - `contains` [EXTRACTED]
 - [[TestToolRiskClassification]] - `contains` [EXTRACTED]
 - [[Tests for Enhanced Approval Queue with Tool Risk Tiers]] - `rationale_for` [EXTRACTED]
 - [[ToolRiskConfig]] - `imports` [EXTRACTED]
 - [[ToolRiskPolicy]] - `imports` [EXTRACTED]
 - [[_HangingWebSocket]] - `contains` [EXTRACTED]
 - [[approval_queuestore.py]] - `imports_from` [EXTRACTED]
-- [[asyncio_40]] - `imports` [EXTRACTED]
+- [[asyncio_15]] - `imports` [EXTRACTED]
 - [[enhanced_queue()]] - `contains` [EXTRACTED]
 - [[enhanced_queue.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[test_websocket_notifications()]] - `contains` [EXTRACTED]
 - [[tool_risk_config()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

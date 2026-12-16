@@ -12,7 +12,7 @@ tags:
 # test_generic_denial_does_not_record_a2a_specific_violation_types()
 
 ## Connections
-- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_8]] - `calls` [EXTRACTED]
 - [[A plain default-deny (unknownunlisted peer) is a routing decision, not…]] - `rationale_for` [EXTRACTED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
@@ -20,7 +20,7 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[_StubForwarder_2]] - `calls` [EXTRACTED]
 - [[_jsonrpc()_2]] - `calls` [EXTRACTED]
-- [[asyncio_56]] - `references` [EXTRACTED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A2APeerTestDouble]] - `calls` [EXTRACTED]
-- [[fixture_95]] - `references` [EXTRACTED]
+- [[fixture_117]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

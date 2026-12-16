@@ -12,7 +12,7 @@ tags:
 # test_limit_request_body_client_disconnect_returns_clean_response()
 
 ## Connections
-- [[asyncio_82]] - `references` [EXTRACTED]
+- [[asyncio_38]] - `references` [EXTRACTED]
 - [[disconnecting_stream()]] - `indirect_call` [INFERRED]
 - [[limit_request_body returns a clean 400 when the client drops mid-upload.…]] - `rationale_for` [EXTRACTED]
 - [[limit_request_body()]] - `calls` [EXTRACTED]

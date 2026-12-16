@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Test FastAPI lifespan initialization]] - `rationale_for` [EXTRACTED]
-- [[app()_1]] - `indirect_call` [INFERRED]
-- [[asyncio_82]] - `references` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[asyncio_38]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [INFERRED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
