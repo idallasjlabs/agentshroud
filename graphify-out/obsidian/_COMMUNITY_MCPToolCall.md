@@ -8,8 +8,8 @@ members: 75
 **Members:** 75 nodes
 
 ## Members
-- [[dot-__post_init__()_7]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-__post_init__()_8]] - code - gateway/proxy/mcp_proxy.py
+- [[dot-__post_init__()_9]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-_execute_tool_call()]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-test_admin_private_data_not_redacted_for_owner()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_admin_private_data_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
@@ -69,19 +69,19 @@ members: 75
 - [[TestProxyRateLimiting]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestProxyResultProcessing]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestProxyStats]] - code - gateway/tests/test_mcp_proxy.py
-- [[__init__()_15]] - code - gateway/tests/test_mcp_proxy.py
+- [[__init__()_12]] - code - gateway/tests/test_mcp_proxy.py
 - [[_fake_execute()]] - code - gateway/tests/test_mcp_proxy.py
 - [[_fake_execute()_1]] - code - gateway/tests/test_mcp_proxy.py
 - [[_ok()_1]] - code - gateway/tests/test_mcp_policy.py
-- [[asyncio_72]] - code
+- [[asyncio_67]] - code
 - [[check_async()_61]] - code - gateway/tests/test_mcp_proxy.py
 - [[check_async()_62]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_2]] - code - gateway/tests/test_mcp_proxy.py
 - [[emit()_3]] - code - gateway/tests/test_mcp_proxy.py
 - [[emit()_4]] - code - gateway/tests/test_mcp_proxy.py
 - [[emit()_5]] - code - gateway/tests/test_mcp_proxy.py
 - [[emit()_6]] - code - gateway/tests/test_mcp_proxy.py
 - [[emit()_7]] - code - gateway/tests/test_mcp_proxy.py
+- [[emit()_8]] - code - gateway/tests/test_mcp_proxy.py
 - [[test_mcp_proxy_allows_policy_permitted_call()]] - code - gateway/tests/test_mcp_policy.py
 
 ## Live Query (requires Dataview plugin)
@@ -92,14 +92,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_MCPProxy]]
-- 16 edges to [[_COMMUNITY_test_mcp_proxy.py]]
+- 34 edges to [[_COMMUNITY_test_mcp_proxy.py]]
 - 8 edges to [[_COMMUNITY_MCPPolicyEngine]]
 - 4 edges to [[_COMMUNITY_make_proxy]]
-- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 4 edges to [[_COMMUNITY_dot-_extract_egress_targets]]
 - 3 edges to [[_COMMUNITY_TestMCPProxyIntegration]]
 - 3 edges to [[_COMMUNITY_MCPAuditTrail]]
+- 3 edges to [[_COMMUNITY_MCPInspector]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_AuthRequired]]
 - 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
 
 ## Top bridge nodes

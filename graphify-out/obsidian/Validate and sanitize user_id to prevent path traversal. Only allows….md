@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "lifespan.py"
 location: "L244"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/lifespanpy
 ---
 
 # Validate and sanitize user_id to prevent path traversal. Only allows…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_validate_user_id()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

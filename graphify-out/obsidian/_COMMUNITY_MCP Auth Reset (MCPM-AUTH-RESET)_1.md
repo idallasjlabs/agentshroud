@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_102]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
+- [[Purpose_101]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
 - [[Related Skills_66]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
 - [[Usage_72]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
 - [[openclawskillsi-mcpm-auth-resetREADME]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md

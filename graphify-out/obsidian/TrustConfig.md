@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustConfig"
+community: "TrustManager"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/TrustManager
 ---
 
 # TrustConfig
 
 ## Connections
-- [[dot-__init__()_162]] - `calls` [EXTRACTED]
+- [[dot-__init__()_3]] - `calls` [EXTRACTED]
 - [[dot-__post_init__()_1]] - `method` [EXTRACTED]
 - [[dot-_pipeline_with_trust()]] - `calls` [EXTRACTED]
 - [[dot-_shared_tm()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_points()]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()_3]] - `calls` [EXTRACTED]
+- [[dot-test_default_config()_1]] - `calls` [EXTRACTED]
 - [[dot-test_empty_bot_list_does_not_raise()]] - `calls` [EXTRACTED]
 - [[dot-test_propagation_limited_to_max_depth()]] - `calls` [EXTRACTED]
 - [[dot-test_propagation_registers_unregistered_peer_agent()]] - `calls` [EXTRACTED]
@@ -27,10 +27,10 @@ tags:
 - [[dot-test_trust_escalation_attack()]] - `calls` [EXTRACTED]
 - [[dot-test_trust_level_progression()]] - `calls` [EXTRACTED]
 - [[TestBuildFullMesh]] - `uses` [INFERRED]
-- [[TestConfig_1]] - `uses` [INFERRED]
+- [[TestConfig]] - `uses` [INFERRED]
 - [[TestGetIncidentsLimit]] - `uses` [INFERRED]
 - [[TestIncidentPropagation]] - `uses` [INFERRED]
-- [[TestTrustLevels_1]] - `uses` [INFERRED]
+- [[TestTrustLevels]] - `uses` [INFERRED]
 - [[TestTrustManager]] - `uses` [INFERRED]
 - [[TestTrustManagerHardened]] - `uses` [INFERRED]
 - [[TestTrustViolationRecording]] - `uses` [INFERRED]
@@ -47,8 +47,8 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_security_hardening.py]] - `imports` [EXTRACTED]
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
-- [[trust_manager()_1]] - `uses` [INFERRED]
-- [[trust_manager()_3]] - `uses` [INFERRED]
+- [[trust_manager()_2]] - `uses` [INFERRED]
+- [[trust_manager()_5]] - `uses` [INFERRED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustConfig
+#graphify/code #graphify/EXTRACTED #community/TrustManager

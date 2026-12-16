@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "WebProxy"
 location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/HTTPConnectProxy
+  - community/WebProxy
 ---
 
 # WebProxy
 
 ## Connections
-- [[dot-__init__()_208]] - `references` [EXTRACTED]
+- [[dot-__init__()_231]] - `references` [EXTRACTED]
 - [[dot-__init__()_185]] - `method` [EXTRACTED]
 - [[dot-_audit()_1]] - `method` [EXTRACTED]
 - [[dot-allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[dot-check_request()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_18]] - `method` [EXTRACTED]
-- [[dot-scan_response()_2]] - `method` [EXTRACTED]
+- [[dot-get_stats()_17]] - `method` [EXTRACTED]
+- [[dot-scan_response()_1]] - `method` [EXTRACTED]
 - [[dot-setUp()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_denylist()_1]] - `calls` [EXTRACTED]
 - [[dot-test_custom_domain_size_limit()]] - `calls` [EXTRACTED]
@@ -64,4 +64,4 @@ tags:
 - [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/HTTPConnectProxy
+#graphify/code #graphify/INFERRED #community/WebProxy

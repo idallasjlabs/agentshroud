@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "UserSessionManager"
+community: "lifespan.py"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/lifespanpy
 ---
 
 # WebhookReceiver
 
 ## Connections
-- [[dot-__init__()_13]] - `method` [EXTRACTED]
+- [[dot-__init__()_14]] - `method` [EXTRACTED]
 - [[dot-_can_create_directory()]] - `method` [EXTRACTED]
 - [[dot-_extract_message()]] - `method` [EXTRACTED]
 - [[dot-_extract_user_id()_1]] - `method` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[test_webhook_strips_pii()]] - `uses` [INFERRED]
 - [[webhook_receiver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

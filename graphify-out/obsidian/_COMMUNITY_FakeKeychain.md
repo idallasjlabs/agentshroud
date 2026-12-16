@@ -8,8 +8,8 @@ members: 52
 **Members:** 52 nodes
 
 ## Members
-- [[dot-__call__()_2]] - code - gateway/tests/test_edge_descriptors.py
-- [[dot-__init__()_45]] - code - gateway/tests/test_edge_descriptors.py
+- [[dot-__call__()_1]] - code - gateway/tests/test_edge_descriptors.py
+- [[dot-__init__()_49]] - code - gateway/tests/test_edge_descriptors.py
 - [[dot-_paths()]] - code - gateway/tests/test_edge_descriptors.py
 - [[dot-test_access_class_is_read_or_write()]] - code - gateway/tests/test_edge_descriptors.py
 - [[dot-test_added_tool_refuses()]] - code - gateway/tests/test_edge_descriptors.py
@@ -58,7 +58,7 @@ members: 52
 - [[The signing key lives in the OWNER's macOS keychain, read and written through…]] - rationale - gateway/tests/test_edge_descriptors.py
 - [[_keypair()]] - code - gateway/tests/test_edge_descriptors.py
 - [[_sign()]] - code - gateway/tests/test_edge_descriptors.py
-- [[parametrize_6]] - code
+- [[parametrize_8]] - code
 - [[test_edge_descriptors.py]] - code - gateway/tests/test_edge_descriptors.py
 
 ## Live Query (requires Dataview plugin)

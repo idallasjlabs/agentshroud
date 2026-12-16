@@ -19,7 +19,7 @@ members: 28
 - [[dot-get_auth()]] - code - src/interfaces/text_control_center.py
 - [[dot-get_key()_1]] - code - src/interfaces/text_control_center.py
 - [[dot-make_api_request()]] - code - src/interfaces/text_control_center.py
-- [[dot-run()_3]] - code - src/interfaces/text_control_center.py
+- [[dot-run()_5]] - code - src/interfaces/text_control_center.py
 - [[ANSI]] - code - src/interfaces/text_control_center.py
 - [[AgentShroud Text Control Center - Full Terminal TUI Dashboard Usage python3…]] - rationale - src/interfaces/text_control_center.py
 - [[Clear screen and position cursor at home]] - rationale - src/interfaces/text_control_center.py

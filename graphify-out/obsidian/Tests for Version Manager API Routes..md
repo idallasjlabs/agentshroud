@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_version_routes.py"
 type: "rationale"
-community: "version_routes.py"
+community: "TestVersionRoutes"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/TestVersionRoutes
 ---
 
 # Tests for Version Manager API Routes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_version_routes.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/version_routespy
+#graphify/rationale #graphify/EXTRACTED #community/TestVersionRoutes

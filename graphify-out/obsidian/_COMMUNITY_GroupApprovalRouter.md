@@ -1,14 +1,14 @@
 ---
 type: community
-members: 42
+members: 46
 ---
 
 # GroupApprovalRouter
 
-**Members:** 42 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[dot-__init__()_137]] - code - gateway/approval_queue/group_router.py
+- [[dot-__init__()_136]] - code - gateway/approval_queue/group_router.py
 - [[dot-_build_group_reply_text()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_build_owner_dm_text()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_default_send()]] - code - gateway/approval_queue/group_router.py
@@ -22,12 +22,13 @@ members: 42
 - [[dot-test_is_group_context_false_for_default()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_is_group_context_true_for_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_router_works_without_send_fn()]] - code - gateway/tests/test_group_approval_routing.py
-- [[Any_50]] - code
+- [[Any_49]] - code
 - [[Build the group thread reply notification text.]] - rationale - gateway/approval_queue/group_router.py
 - [[Build the owner DM notification text.]] - rationale - gateway/approval_queue/group_router.py
 - [[Cover the no-op _default_send stub used when no transport is injected.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Extract the raw chat_id from a group-{chat_id} agent_id.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Extract the raw chat_id from a group-{chat_id} agent_id. Returns None if the…]] - rationale - gateway/approval_queue/group_router.py
+- [[Group-aware Approval Router (v1.2.0 Workstream A). When an approval request…]] - rationale - gateway/approval_queue/group_router.py
 - [[GroupApprovalRouter]] - code - gateway/approval_queue/group_router.py
 - [[GroupApprovalRouter must correctly distinguish group vs DM context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[GroupApprovalRouter wired with a mock Telegram send function.]] - rationale - gateway/tests/test_group_approval_routing.py
@@ -39,6 +40,7 @@ members: 42
 - [[Route an approval notification to the appropriate recipients. Routing logic -…]] - rationale - gateway/approval_queue/group_router.py
 - [[Router with no send_message_fn uses the default stub (no network calls).]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Routes approval notifications to owner DM and (optionally) group thread. Args…]] - rationale - gateway/approval_queue/group_router.py
+- [[TDD — Workstream A (v1.2.0) Group approval routing. Tests that - When an…]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[TestGroupApprovalRouterContextDetection]] - code - gateway/tests/test_group_approval_routing.py
 - [[TestGroupApprovalRouterDefaultSend]] - code - gateway/tests/test_group_approval_routing.py
 - [[_send()]] - code - gateway/tests/test_group_approval_routing.py
@@ -46,10 +48,12 @@ members: 42
 - [[agent_id starting with 'group-' is recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[agent_id='default' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[extract_group_chat_id returns None for non-group agent IDs.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[fixture_89]] - code
+- [[fixture_77]] - code
+- [[group_router.py]] - code - gateway/approval_queue/group_router.py
 - [[mock_send_message()]] - code - gateway/tests/test_group_approval_routing.py
 - [[router()]] - code - gateway/tests/test_group_approval_routing.py
 - [[router_with_sent()]] - code - gateway/tests/test_group_approval_routing.py
+- [[test_group_approval_routing.py]] - code - gateway/tests/test_group_approval_routing.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,12 +63,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_ApprovalRequest]]
-- 7 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 14 edges to [[_COMMUNITY_ApprovalRequest]]
+- 2 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
 
 ## Top bridge nodes
-- [[GroupApprovalRouter]] - degree 21, connects to 2 communities
-- [[TestGroupApprovalRouterContextDetection]] - degree 10, connects to 2 communities
-- [[TestGroupApprovalRouterDefaultSend]] - degree 6, connects to 2 communities
-- [[dot-route_approval()]] - degree 6, connects to 1 community
-- [[dot-test_router_works_without_send_fn()]] - degree 5, connects to 1 community
+- [[test_group_approval_routing.py]] - degree 12, connects to 2 communities
+- [[group_router.py]] - degree 5, connects to 2 communities
+- [[GroupApprovalRouter]] - degree 21, connects to 1 community
+- [[TestGroupApprovalRouterContextDetection]] - degree 10, connects to 1 community
+- [[TestGroupApprovalRouterDefaultSend]] - degree 6, connects to 1 community

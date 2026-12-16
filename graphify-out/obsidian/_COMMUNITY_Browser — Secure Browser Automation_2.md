@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Browser — Secure Browser Automation_2]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Purpose_92]] - document - docker/config/openclaw/skills/i-browser/README.md
+- [[Purpose_91]] - document - docker/config/openclaw/skills/i-browser/README.md
 - [[Related Skills_56]] - document - docker/config/openclaw/skills/i-browser/README.md
 - [[Usage_62]] - document - docker/config/openclaw/skills/i-browser/README.md
 - [[openclawskillsi-browserREADME]] - document - docker/config/openclaw/skills/i-browser/README.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "rationale"
-community: "test_file_sandbox.py"
+community: "FileSandbox"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_file_sandboxpy
+  - community/FileSandbox
 ---
 
 # Tests for file I/O sandboxing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_file_sandbox.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_file_sandboxpy
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

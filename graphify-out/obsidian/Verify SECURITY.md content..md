@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "test_docs_accuracy.py"
+community: "TestContributingMdAccuracy"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/TestContributingMdAccuracy
 ---
 
 # Verify SECURITY.md content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSecurityMdAccuracy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/rationale #graphify/EXTRACTED #community/TestContributingMdAccuracy

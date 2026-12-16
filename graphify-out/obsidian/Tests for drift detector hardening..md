@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "rationale"
-community: "DriftDetector"
+community: "test_security_audit.py"
 location: "L920"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DriftDetector
+  - community/test_security_auditpy
 ---
 
 # Tests for drift detector hardening.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDriftDetectorHardened]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DriftDetector
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

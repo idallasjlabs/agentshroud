@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "asyncio"
 location: "L33"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/asyncio
 ---
 
 # Unsubscribed callback stops receiving events
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_unsubscribe_stops_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

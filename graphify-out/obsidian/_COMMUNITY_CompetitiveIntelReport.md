@@ -57,8 +57,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_dot-verify_entry]]
 - 2 edges to [[_COMMUNITY_TestIntelReportHashIntegrity]]
 - 2 edges to [[_COMMUNITY_test_intel_endpoint.py]]
-- 2 edges to [[_COMMUNITY_EgressFilterConfig]]
-- 2 edges to [[_COMMUNITY_telegram_proxy.py]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_make_httpx_fetcher]]
 
 ## Top bridge nodes

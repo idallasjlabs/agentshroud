@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "RBACConfig"
+community: "soc/auth.py"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/soc/authpy
 ---
 
 # TestVerifyBearer
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_mismatch()]] - `method` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/soc/authpy

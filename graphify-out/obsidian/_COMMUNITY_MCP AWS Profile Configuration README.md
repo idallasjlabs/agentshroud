@@ -12,7 +12,7 @@ members: 7
 - [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - document - .agents/skills/i-mcpm-aws-profile/README.md
 - [[MCP AWS Profile Configuration README]] - document - .agents/skills/i-mcpm-aws-profile/README.md
 - [[MCP AWS Profile Configuration Skill]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Purpose_27]] - document - .agents/skills/i-mcpm-aws-profile/README.md
+- [[Purpose_26]] - document - .agents/skills/i-mcpm-aws-profile/README.md
 - [[Related Skills_1]] - document - .agents/skills/i-mcpm-aws-profile/README.md
 - [[Usage_4]] - document - .agents/skills/i-mcpm-aws-profile/README.md
 

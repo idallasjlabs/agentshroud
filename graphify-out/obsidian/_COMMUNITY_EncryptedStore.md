@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # EncryptedStore
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[dot-__init__()_4]] - code - gateway/security/encrypted_store.py
@@ -19,6 +19,7 @@ members: 29
 - [[dot-test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_encrypted_store_constant_time()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[dot-test_encrypted_store_error_no_key_leak()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[dot-test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_file_secret()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
@@ -30,6 +31,7 @@ members: 29
 - [[dot-test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
 - [[dot-test_wrong_key_fails()]] - code - gateway/tests/test_security_hardening.py
 - [[AES-256-GCM encrypted storage with key derivation and rotation support.]] - rationale - gateway/security/encrypted_store.py
+- [[Decryption errors shouldn't expose the encryption key.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[EncryptedStore]] - code - gateway/security/encrypted_store.py
 - [[Encryptiondecryption time should not leak plaintext length.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Extract the key_id from an encrypted blob without decrypting.]] - rationale - gateway/security/encrypted_store.py
@@ -46,17 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY__secure_zero]]
-- 5 edges to [[_COMMUNITY_dot-decrypt]]
-- 3 edges to [[_COMMUNITY_TestCryptography]]
+- 11 edges to [[_COMMUNITY__secure_zero]]
+- 6 edges to [[_COMMUNITY_test_security_audit.py]]
+- 4 edges to [[_COMMUNITY_deep_security_test]]
+- 2 edges to [[_COMMUNITY_TestCryptography]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_AgentRegistry]]
-- 2 edges to [[_COMMUNITY_test_security_integration.py]]
-- 2 edges to [[_COMMUNITY_TestInfoLeakage]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
 
 ## Top bridge nodes
-- [[EncryptedStore]] - degree 37, connects to 9 communities
+- [[EncryptedStore]] - degree 37, connects to 6 communities
 - [[TestEncryptedStore]] - degree 19, connects to 1 community
+- [[dot-test_encrypted_store_error_no_key_leak()]] - degree 3, connects to 1 community
 - [[dot-test_encrypted_store_constant_time()]] - degree 3, connects to 1 community

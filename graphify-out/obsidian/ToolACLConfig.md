@@ -12,7 +12,7 @@ tags:
 # ToolACLConfig
 
 ## Connections
-- [[dot-__init__()_131]] - `calls` [EXTRACTED]
+- [[dot-__init__()_133]] - `calls` [EXTRACTED]
 - [[dot-effective_admin()]] - `method` [EXTRACTED]
 - [[dot-effective_collaborator_allowed()]] - `method` [EXTRACTED]
 - [[dot-effective_private()]] - `method` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[TestGroupToolAllowlist]] - `uses` [INFERRED]
 - [[TestNoRBACConfig]] - `uses` [INFERRED]
 - [[acl_config()]] - `uses` [INFERRED]
-- [[enforcer()_1]] - `uses` [INFERRED]
+- [[enforcer()_2]] - `uses` [INFERRED]
 - [[test_group_rbac.py]] - `imports` [EXTRACTED]
 - [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]

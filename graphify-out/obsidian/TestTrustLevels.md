@@ -1,21 +1,22 @@
 ---
-source_file: "gateway/tests/test_mcp_permissions.py"
+source_file: "gateway/tests/test_trust_manager.py"
 type: "code"
-community: "TestTrustLevels"
-location: "L121"
+community: "TrustManager"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestTrustLevels
+  - community/TrustManager
 ---
 
 # TestTrustLevels
 
 ## Connections
-- [[dot-test_clamp_high()]] - `method` [EXTRACTED]
-- [[dot-test_clamp_low()]] - `method` [EXTRACTED]
-- [[dot-test_default_trust_is_1()]] - `method` [EXTRACTED]
-- [[dot-test_set_and_get()]] - `method` [EXTRACTED]
-- [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
+- [[dot-test_default_config()_1]] - `method` [EXTRACTED]
+- [[dot-test_trust_level_ordering()]] - `method` [EXTRACTED]
+- [[Test trust level hierarchy and thresholds.]] - `rationale_for` [EXTRACTED]
+- [[TrustConfig]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
+- [[test_trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestTrustLevels
+#graphify/code #graphify/EXTRACTED #community/TrustManager

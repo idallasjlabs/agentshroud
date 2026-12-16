@@ -1,11 +1,11 @@
 ---
 type: community
-members: 155
+members: 193
 ---
 
 # MiddlewareManager
 
-**Members:** 155 nodes
+**Members:** 193 nodes
 
 ## Members
 - [[dot-__init__()]] - code - gateway/security/tool_result_sanitizer.py
@@ -26,6 +26,8 @@ members: 155
 - [[dot-_is_tool_call_request()]] - code - gateway/ingest_api/middleware.py
 - [[dot-_log_redaction_audit()]] - code - gateway/security/tool_result_sanitizer.py
 - [[dot-_reconstruct_result()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_record_guard_init_failure()]] - code - gateway/ingest_api/middleware.py
+- [[dot-_resolve_threshold()]] - code - gateway/ingest_api/sanitizer.py
 - [[dot-_sanitize_presidio()]] - code - gateway/ingest_api/sanitizer.py
 - [[dot-_sanitize_regex()]] - code - gateway/ingest_api/sanitizer.py
 - [[dot-close()]] - code - gateway/ingest_api/middleware.py
@@ -40,7 +42,6 @@ members: 155
 - [[dot-get_multi_turn_tracker()]] - code - gateway/ingest_api/middleware.py
 - [[dot-get_network_validator()]] - code - gateway/ingest_api/middleware.py
 - [[dot-get_output_canary()]] - code - gateway/ingest_api/middleware.py
-- [[dot-get_rbac_manager()]] - code - gateway/ingest_api/middleware.py
 - [[dot-get_tool_chain_analyzer()]] - code - gateway/ingest_api/middleware.py
 - [[dot-mock_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-process_request()]] - code - gateway/ingest_api/middleware.py
@@ -50,12 +51,18 @@ members: 155
 - [[dot-sanitizer()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-scan_tool_result()]] - code - gateway/ingest_api/middleware.py
 - [[dot-set_config()]] - code - gateway/ingest_api/middleware.py
-- [[dot-setup_method()]] - code - gateway/tests/test_rbac.py
+- [[dot-test_actual_test_count_meets_minimum()]] - code - gateway/tests/test_docs_accuracy.py
+- [[dot-test_all_module_attrs_exist_after_init()]] - code - gateway/tests/test_docs_accuracy.py
 - [[dot-test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_default_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_defaults()]] - code - gateway/tests/test_middleware_coverage.py
+- [[dot-test_denied_with_reason()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_email_content_scanning()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_empty_content_handling()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_endpoint_reports_no_key_collisions_and_high_total()]] - code - gateway/tests/test_docs_accuracy.py
+- [[dot-test_every_pipeline_module_attr_is_a_lifespan_kwarg()]] - code - gateway/tests/test_docs_accuracy.py
 - [[dot-test_extract_scannable_content_dict()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_extract_scannable_content_list()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_extract_scannable_content_string()]] - code - gateway/tests/test_tool_result_pii.py
@@ -63,9 +70,11 @@ members: 155
 - [[dot-test_icloud_contact_scanning()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_init_all_modules_fail_falls_back_to_none()]] - code - gateway/tests/test_middleware_coverage.py
 - [[dot-test_initialization()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_manage_modules_endpoint_uses_the_same_registry()]] - code - gateway/tests/test_docs_accuracy.py
 - [[dot-test_middleware_set_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_middleware_set_config_disabled()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_middleware_set_config_missing()]] - code - gateway/tests/test_tool_result_pii.py
+- [[dot-test_module_has_implementation()]] - code - gateway/tests/test_docs_accuracy.py
 - [[dot-test_process_tool_result_no_sanitizer()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_process_tool_result_sanitizer_error()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_process_tool_result_success()]] - code - gateway/tests/test_tool_result_pii.py
@@ -79,6 +88,7 @@ members: 155
 - [[Any]] - code
 - [[Any_1]] - code
 - [[Apply monitorenforce + redactblock semantics to a redaction result.]] - rationale - gateway/ingest_api/sanitizer.py
+- [[BaseModel]] - code
 - [[CLAUDE.md §7.8 mandates a 0.9 minimum PII confidence — guard the floor. The…]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Check RBAC permissions for the request.]] - rationale - gateway/ingest_api/middleware.py
 - [[Check for unauthorized cross-session access attempts. Implementation note…]] - rationale - gateway/ingest_api/middleware.py
@@ -86,39 +96,48 @@ members: 155
 - [[Check if user_id is the system owner via RBAC config (single source of truth).]] - rationale - gateway/ingest_api/middleware.py
 - [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Detect PII in content and apply the enforcement action Args content Text to…]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Documentation Verification Tests — ensure docs match reality.]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[Enforce per-user, per-bot session isolation rules. Each (user_id, bot_id) pair…]] - rationale - gateway/ingest_api/middleware.py
+- [[Every SecurityPipeline.ALL_MODULE_ATTRS name must be passed as a kwarg in…]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Exception]] - code
+- [[Execute SSH command with validation and approval]] - rationale - gateway/ingest_api/main.py
+- [[Execute the real endpoint against a fully-populated app_state and verify it…]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[Extract potential file paths from message content.]] - rationale - gateway/ingest_api/middleware.py
 - [[Extract text content from various tool result formats for PII scanning]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Extract user ID from request data.]] - rationale - gateway/ingest_api/middleware.py
 - [[Filter outbound response to remove sensitive XML and path information. Args…]] - rationale - gateway/ingest_api/middleware.py
 - [[Get PII config for a specific tool, applying overrides if configured]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Get or create a PIISanitizer instance for the specified tool]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Get the RBAC manager for external access.]] - rationale - gateway/ingest_api/middleware.py
 - [[Individual redaction record]] - rationale - gateway/ingest_api/models.py
 - [[Log PII redaction for audit trail without logging actual PII]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Manages the P1 security middleware modules.]] - rationale - gateway/ingest_api/middleware.py
 - [[MiddlewareManager]] - code - gateway/ingest_api/middleware.py
+- [[MiddlewareResult]] - code - gateway/ingest_api/middleware.py
 - [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[PII Sanitization Engine for AgentShroud Gateway Detects and redacts personally…]] - rationale - gateway/ingest_api/sanitizer.py
 - [[PII configuration with per-tool overrides]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
-- [[PIIConfig]] - code - gateway/ingest_api/config.py
 - [[Process request through all middleware modules.]] - rationale - gateway/ingest_api/middleware.py
 - [[Process tool result through PII sanitization before it reaches agent Args…]] - rationale - gateway/ingest_api/middleware.py
 - [[Reconstruct the tool result with sanitized content]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Record a guard __init__ exception so the request path can fail closed. For…]] - rationale - gateway/ingest_api/middleware.py
 - [[Recursively extract string content from dictionary]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[RedactionDetail]] - code - gateway/ingest_api/models.py
 - [[RedactionResult]] - code - gateway/ingest_api/models.py
+- [[Request to execute an SSH command]] - rationale - gateway/ingest_api/models.py
+- [[Response from SSH command execution]] - rationale - gateway/ingest_api/models.py
+- [[Result from middleware processing.]] - rationale - gateway/ingest_api/middleware.py
 - [[Result of PII sanitization]] - rationale - gateway/ingest_api/models.py
 - [[Return True only when the request contains actual tool calls or tool results.…]] - rationale - gateway/ingest_api/middleware.py
+- [[Return the effective confidence threshold for one call (raise-only). The…]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Return the name of a failed critical guard, or None if all healthy. Uses…]] - rationale - gateway/ingest_api/middleware.py
+- [[SSHExecRequest]] - code - gateway/ingest_api/models.py
+- [[SSHExecResponse]] - code - gateway/ingest_api/models.py
 - [[Sanitize a tool result for PII before it reaches the agent Args tool_name…]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Sanitize using Microsoft Presidio Wraps synchronous Presidio calls in…]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Sanitize using regex patterns (fallback mode) Detects - US_SSN XXX-XX-XXXX -…]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Scan tool result for injection attempts and return sanitized content. Args…]] - rationale - gateway/ingest_api/middleware.py
 - [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
-- [[Set up test environment.]] - rationale - gateway/tests/test_rbac.py
 - [[Shutdown middleware background tasks cleanly.]] - rationale - gateway/ingest_api/middleware.py
+- [[Test configuration loading and validation]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test content extraction from dictionary results]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test content extraction from list results]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test content extraction from string results]] - rationale - gateway/tests/test_tool_result_pii.py
@@ -136,6 +155,7 @@ members: 155
 - [[Test scanning email content for sensitive data]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test scanning iCloud contact data for PII]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test successful tool result processing]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test that different tools get different PII configurations]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test the ToolResultPIIConfig configuration class]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test the ToolResultSanitizer class]] - rationale - gateway/tests/test_tool_result_pii.py
@@ -143,12 +163,19 @@ members: 155
 - [[Test tool result processing when sanitizer raises an exception]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test tool-specific configuration overrides]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[TestConfidenceFloor]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestConfigurationLoading]] - code - gateway/tests/test_tool_result_pii.py
 - [[TestInit]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestLifespanWiresEveryPipelineModule]] - code - gateway/tests/test_docs_accuracy.py
+- [[TestManageModulesEndpointAccuracy]] - code - gateway/tests/test_docs_accuracy.py
 - [[TestMiddlewareIntegration]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestMiddlewareResult]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestReadmeModulesMatchCode]] - code - gateway/tests/test_docs_accuracy.py
 - [[TestRealWorldScenarios]] - code - gateway/tests/test_tool_result_pii.py
+- [[TestTestCountAccuracy]] - code - gateway/tests/test_docs_accuracy.py
 - [[TestToolResultPIIConfig]] - code - gateway/tests/test_tool_result_pii.py
 - [[TestToolResultSanitizer]] - code - gateway/tests/test_tool_result_pii.py
 - [[Tests for Tool Result PII Sanitization Comprehensive tests for the tool result…]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[The endpoint's P1 section must be generated from ALL_MODULE_ATTRS, not a…]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[Tool Result PII Sanitizer Wraps the existing PIISanitizer for tool-result-…]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Tool result PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Tool result PII sanitizer with per-tool configuration]] - rationale - gateway/security/tool_result_sanitizer.py
@@ -156,10 +183,21 @@ members: 155
 - [[ToolResultPIIConfig]] - code - gateway/security/tool_result_sanitizer.py
 - [[ToolResultSanitizer]] - code - gateway/security/tool_result_sanitizer.py
 - [[Track every MiddlewareManager instantiated in this class and close its sqlite-…]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Verify managemodules enumerates every module MiddlewareManager wires.…]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify each module listed in README has actual implementation.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[Verify test count claims in READMEdocs are reasonable.]] - rationale - gateway/tests/test_docs_accuracy.py
+- [[We should have at least 350 tests (README says 351+).]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[_analyze_and_anonymize()]] - code - gateway/ingest_api/sanitizer.py
+- [[_execute_and_record()]] - code - gateway/ingest_api/main.py
 - [[asyncio]] - code
+- [[asyncio_1]] - code
 - [[fixture]] - code
-- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[parametrize]] - code
+- [[process_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[process_request()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[process_request()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[ssh_exec()]] - code - gateway/ingest_api/main.py
+- [[test_docs_accuracy.py]] - code - gateway/tests/test_docs_accuracy.py
 - [[test_tool_result_pii.py]] - code - gateway/tests/test_tool_result_pii.py
 - [[tool_result_sanitizer.py]] - code - gateway/security/tool_result_sanitizer.py
 - [[tracker()]] - code - gateway/tests/test_tool_result_pii.py
@@ -172,62 +210,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_PIISanitizer]]
-- 23 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 11 edges to [[_COMMUNITY_middleware.py]]
-- 9 edges to [[_COMMUNITY__req]]
-- 8 edges to [[_COMMUNITY_RBACConfig]]
-- 7 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 6 edges to [[_COMMUNITY_MiddlewareResult]]
-- 5 edges to [[_COMMUNITY_PromptGuard]]
+- 50 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 16 edges to [[_COMMUNITY_lifespan.py]]
+- 8 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 6 edges to [[_COMMUNITY_RBACConfig]]
+- 6 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 5 edges to [[_COMMUNITY_run]]
+- 5 edges to [[_COMMUNITY_test_middleware_coverage.py]]
 - 5 edges to [[_COMMUNITY_socrouter.py]]
+- 5 edges to [[_COMMUNITY_TestContributingMdAccuracy]]
 - 5 edges to [[_COMMUNITY_AsyncMock]]
-- 4 edges to [[_COMMUNITY_test_sanitizer.py]]
-- 4 edges to [[_COMMUNITY_EdgeStore]]
-- 4 edges to [[_COMMUNITY_run]]
-- 4 edges to [[_COMMUNITY_test_docs_accuracy.py]]
-- 4 edges to [[_COMMUNITY_UserSessionManager]]
-- 3 edges to [[_COMMUNITY__write]]
-- 3 edges to [[_COMMUNITY_asyncio_1]]
-- 3 edges to [[_COMMUNITY_test_redteam_probes.py]]
-- 3 edges to [[_COMMUNITY_DataLedger]]
-- 3 edges to [[_COMMUNITY_test_block_credentials.py]]
-- 3 edges to [[_COMMUNITY_test_canary.py]]
-- 3 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 3 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 3 edges to [[_COMMUNITY_test_edge_pipeline.py]]
-- 3 edges to [[_COMMUNITY_test_filter_xml_blocks.py]]
-- 3 edges to [[_COMMUNITY_test_security_integration.py]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 2 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_test_privilege_separation.py]]
-- 2 edges to [[_COMMUNITY_LogSanitizer]]
+- 4 edges to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
+- 4 edges to [[_COMMUNITY_FileSandbox]]
+- 4 edges to [[_COMMUNITY_asyncio_4]]
+- 3 edges to [[_COMMUNITY__FakeRBAC_1]]
+- 3 edges to [[_COMMUNITY_deep_security_test]]
+- 3 edges to [[_COMMUNITY_app]]
+- 3 edges to [[_COMMUNITY_SecurityPipeline]]
+- 3 edges to [[_COMMUNITY_forward.py]]
+- 2 edges to [[_COMMUNITY_TestRBACIntegration]]
 - 2 edges to [[_COMMUNITY_SubagentMonitor]]
-- 2 edges to [[_COMMUNITY_TestApprovalHardening]]
-- 2 edges to [[_COMMUNITY_web_proxy.py]]
-- 2 edges to [[_COMMUNITY_EgressEvent]]
-- 2 edges to [[_COMMUNITY_PathIsolationManager]]
-- 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_TestPromptGuard]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
+- 2 edges to [[_COMMUNITY_ApprovalRequest]]
+- 2 edges to [[_COMMUNITY_make_event]]
+- 2 edges to [[_COMMUNITY_AuthRequired]]
 - 1 edge to [[_COMMUNITY_ContextGuard]]
-- 1 edge to [[_COMMUNITY_MetadataGuard]]
 - 1 edge to [[_COMMUNITY_EnvironmentGuard]]
 - 1 edge to [[_COMMUNITY_GitGuard]]
-- 1 edge to [[_COMMUNITY_FileSandboxConfig]]
-- 1 edge to [[_COMMUNITY_FileSandbox]]
 - 1 edge to [[_COMMUNITY_ResourceGuard]]
 - 1 edge to [[_COMMUNITY_SessionManager]]
-- 1 edge to [[_COMMUNITY_TokenValidator]]
 - 1 edge to [[_COMMUNITY_ServerConfig]]
 - 1 edge to [[_COMMUNITY_AgentRegistry]]
-- 1 edge to [[_COMMUNITY_ToolResultInjectionScanner]]
-- 1 edge to [[_COMMUNITY_AlertDispatcher]]
-- 1 edge to [[_COMMUNITY_BrowserSecurityGuard]]
+- 1 edge to [[_COMMUNITY_test_memory_lifecycle.py]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_MemoryLifecycleManager]]
+- 1 edge to [[_COMMUNITY_ApprovalHardening]]
+- 1 edge to [[_COMMUNITY_ApprovalHardeningConfig]]
 - 1 edge to [[_COMMUNITY_CredentialInjector]]
-- 1 edge to [[_COMMUNITY_DriftDetector]]
 - 1 edge to [[_COMMUNITY_KeyRotationManager]]
 - 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
 - 1 edge to [[_COMMUNITY_MultiTurnTracker]]
@@ -237,12 +256,15 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ToolChainAnalyzer]]
 - 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 - 1 edge to [[_COMMUNITY_ToolResultSanitizerConfig]]
+- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_StatusResponse]]
 - 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 1 edge to [[_COMMUNITY_load_all_secret_file_values]]
 
 ## Top bridge nodes
-- [[MiddlewareManager]] - degree 115, connects to 42 communities
-- [[PIIConfig]] - degree 100, connects to 24 communities
-- [[sanitizer.py]] - degree 26, connects to 17 communities
-- [[tool_result_sanitizer.py]] - degree 11, connects to 4 communities
+- [[MiddlewareManager]] - degree 115, connects to 36 communities
+- [[MiddlewareResult]] - degree 20, connects to 6 communities
+- [[BaseModel]] - degree 17, connects to 6 communities
+- [[ssh_exec()]] - degree 10, connects to 5 communities
 - [[test_tool_result_pii.py]] - degree 18, connects to 3 communities

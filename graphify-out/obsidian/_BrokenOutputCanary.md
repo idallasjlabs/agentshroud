@@ -12,7 +12,7 @@ tags:
 # _BrokenOutputCanary
 
 ## Connections
-- [[dot-check_response()_1]] - `method` [EXTRACTED]
+- [[dot-check_response()]] - `method` [EXTRACTED]
 - [[OutputCanary that always crashes.]] - `rationale_for` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - `calls` [EXTRACTED]

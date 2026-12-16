@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "TestCVE2026_9367TerminalToolDenied"
+community: "ToolACLEnforcer"
 location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCVE2026_9367TerminalToolDenied
+  - community/ToolACLEnforcer
 ---
 
 # TestToolRateLimiting
@@ -20,4 +20,4 @@ tags:
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCVE2026_9367TerminalToolDenied
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

@@ -24,7 +24,7 @@ members: 30
 - [[Kill Switch Procedure_1]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
 - [[Legend]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
 - [[Quick Reference_14]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Related Notes_59]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
+- [[Related Notes_58]] - document - docs/vault/09 - Diagrams/Full System Flowchart.md
 - [[Restart Procedure_2]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 - [[Shutdown & Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Startup Flow Diagram (vault note)]] - document - docs/vault/09 - Diagrams/Startup Flow Diagram.md
@@ -77,7 +77,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_canary.py]]
 - 1 edge to [[_COMMUNITY_clamav_scanner.py]]
 - 1 edge to [[_COMMUNITY_dns_filter.py]]
-- 1 edge to [[_COMMUNITY_drift_detector.py_1]]
+- 1 edge to [[_COMMUNITY_drift_detector.py]]
 - 1 edge to [[_COMMUNITY_egress_filter.py]]
 - 1 edge to [[_COMMUNITY_encrypted_store.py]]
 - 1 edge to [[_COMMUNITY_env_guard.py]]
@@ -92,7 +92,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_auth.py]]
 - 1 edge to [[_COMMUNITY_event_bus.py]]
 - 1 edge to [[_COMMUNITY_ledger.py]]
-- 1 edge to [[_COMMUNITY_middleware.py_1]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_sanitizer.py]]
 - 1 edge to [[_COMMUNITY_version_routes.py_1]]
 - 1 edge to [[_COMMUNITY_Gateway Python Dependencies (`gatewayrequirements.txt`)]]

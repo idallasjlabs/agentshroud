@@ -27,15 +27,15 @@ members: 28
 - [[dot-test_verify_chain_empty_store_is_valid()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-test_verify_chain_fails_for_tampered_entry()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-test_verify_chain_passes_for_intact_store()]] - code - gateway/tests/test_intel_pipeline.py
-- [[dot-verify_chain()_1]] - code - gateway/security/intel_report.py
+- [[dot-verify_chain()_2]] - code - gateway/security/intel_report.py
 - [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
 - [[IntelReportStore]] - code - gateway/security/intel_report.py
 - [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
-- [[Path_46]] - code
+- [[Path_44]] - code
 - [[Persistent store for competitive intelligence reports. Each report is saved as…]] - rationale - gateway/security/intel_report.py
 - [[TestIntelReportStore]] - code - gateway/tests/test_intel_pipeline.py
 - [[Walk the entire report chain and verify hash linkage. Returns (True, Chain…]] - rationale - gateway/security/intel_report.py
-- [[fixture_91]] - code
+- [[fixture_79]] - code
 
 ## Live Query (requires Dataview plugin)
 

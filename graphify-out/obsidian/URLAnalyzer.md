@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-__init__()_185]] - `references` [EXTRACTED]
-- [[dot-__init__()_44]] - `method` [EXTRACTED]
+- [[dot-__init__()_48]] - `method` [EXTRACTED]
 - [[dot-_check_base64()]] - `method` [EXTRACTED]
 - [[dot-_is_private_ip()]] - `method` [EXTRACTED]
 - [[dot-_is_ssrf()]] - `method` [EXTRACTED]

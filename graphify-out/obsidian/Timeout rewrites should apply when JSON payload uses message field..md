@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "TestOutboundPipelineIntegration"
+community: "asyncio"
 location: "L848"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundPipelineIntegration
+  - community/asyncio
 ---
 
 # Timeout rewrites should apply when JSON payload uses message field.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_timeout_error_is_sanitized_for_json_message_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundPipelineIntegration
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

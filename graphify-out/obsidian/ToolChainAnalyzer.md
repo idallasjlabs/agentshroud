@@ -12,8 +12,8 @@ tags:
 # ToolChainAnalyzer
 
 ## Connections
-- [[dot-__init__()_132]] - `calls` [EXTRACTED]
-- [[dot-__init__()_37]] - `method` [EXTRACTED]
+- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_41]] - `method` [EXTRACTED]
 - [[dot-_calculate_risk_score()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_sessions()_1]] - `method` [EXTRACTED]
 - [[dot-_detect_chain_patterns()]] - `method` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[TestParamSanitization]] - `uses` [INFERRED]
 - [[TestReversibilityScoring]] - `uses` [INFERRED]
 - [[TestShellBleedPatterns]] - `uses` [INFERRED]
-- [[TestToolChainAnalyzer]] - `uses` [INFERRED]
+- [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]

@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[dot-agentsskillsi-mcREADME]] - document - .agents/skills/i-mc/README.md
 - [[GSDE&G Development Master Checklist (MC)_1]] - document - .agents/skills/i-mc/README.md
-- [[Purpose_55]] - document - .agents/skills/i-mc/README.md
+- [[Purpose_54]] - document - .agents/skills/i-mc/README.md
 - [[Related Skills_19]] - document - .agents/skills/i-mc/README.md
 - [[Usage_25]] - document - .agents/skills/i-mc/README.md
 

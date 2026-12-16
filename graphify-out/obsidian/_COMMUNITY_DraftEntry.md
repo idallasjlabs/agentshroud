@@ -8,8 +8,8 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[dot-__call__()_7]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-__init__()_100]] - code - gateway/tests/test_citation_verifier.py
+- [[dot-__call__()_6]] - code - gateway/tests/test_citation_verifier.py
+- [[dot-__init__()_103]] - code - gateway/tests/test_citation_verifier.py
 - [[dot-_verifier()]] - code - gateway/tests/test_citation_verifier.py
 - [[dot-_verifier()_1]] - code - gateway/tests/test_citation_verifier.py
 - [[dot-test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py

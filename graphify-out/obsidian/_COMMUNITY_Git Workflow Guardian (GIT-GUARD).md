@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/openclaw/skills/i-gg/README.md
-- [[Purpose_99]] - document - docker/config/openclaw/skills/i-gg/README.md
+- [[Purpose_98]] - document - docker/config/openclaw/skills/i-gg/README.md
 - [[Related Skills_63]] - document - docker/config/openclaw/skills/i-gg/README.md
 - [[Usage_69]] - document - docker/config/openclaw/skills/i-gg/README.md
 - [[openclawskillsi-ggREADME]] - document - docker/config/openclaw/skills/i-gg/README.md

@@ -8,8 +8,8 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-__call__()_3]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-__init__()_54]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-__call__()_2]] - code - gateway/tests/test_progressive_lockdown.py
+- [[dot-__init__()_57]] - code - gateway/tests/test_progressive_lockdown.py
 - [[dot-advance()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[dot-test_blocks_inside_window_still_escalate()]] - code - gateway/tests/test_progressive_lockdown.py
 - [[dot-test_decay_off_by_default_blocks_never_age_out()]] - code - gateway/tests/test_progressive_lockdown.py

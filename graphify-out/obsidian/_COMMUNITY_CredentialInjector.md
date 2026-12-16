@@ -8,7 +8,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-__init__()_234]] - code - gateway/security/credential_injector.py
+- [[dot-__init__()_236]] - code - gateway/security/credential_injector.py
 - [[dot-_load_credentials()]] - code - gateway/security/credential_injector.py
 - [[dot-_load_default_mappings()]] - code - gateway/security/credential_injector.py
 - [[dot-get_all_loaded_values()]] - code - gateway/security/credential_injector.py
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_TestCredentialInjector]]
 - 2 edges to [[_COMMUNITY_TestCredentialLeakDetection]]
 - 2 edges to [[_COMMUNITY_TestOAuthInjection]]
-- 2 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_test_credential_injector.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_TestLeakDetection]]
@@ -54,4 +54,4 @@ SORT file.name ASC
 - [[dot-injector()]] - degree 4, connects to 2 communities
 - [[dot-injector_with_secrets()]] - degree 4, connects to 2 communities
 - [[dot-injector()_1]] - degree 4, connects to 2 communities
-- [[dot-__init__()_234]] - degree 4, connects to 1 community
+- [[dot-__init__()_236]] - degree 4, connects to 1 community

@@ -12,7 +12,7 @@ tags:
 # URLVerdict
 
 ## Connections
-- [[Enum_3]] - `inherits` [EXTRACTED]
+- [[Enum_2]] - `inherits` [EXTRACTED]
 - [[TestDataExfiltration]] - `uses` [INFERRED]
 - [[TestLegitimateURLsAllowed]] - `uses` [INFERRED]
 - [[TestPIIInURLs]] - `uses` [INFERRED]

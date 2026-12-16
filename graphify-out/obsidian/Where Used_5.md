@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/pydantic.md"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "telegram_proxy.py"
-location: "L22"
+community: "test_soc_realtime_coverage.py"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # Where Used
 
 ## Connections
-- [[Pydantic_1]] - `contains` [EXTRACTED]
+- [[FastAPI_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/document #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

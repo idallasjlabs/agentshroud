@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Athena — Knowledge Distiller_8]] - document - .agents/skills/athena/README.md
-- [[Purpose_45]] - document - .agents/skills/athena/README.md
+- [[Purpose_44]] - document - .agents/skills/athena/README.md
 - [[Related Skills_9]] - document - .agents/skills/athena/README.md
 - [[Usage_15]] - document - .agents/skills/athena/README.md
 - [[athenaREADME]] - document - .agents/skills/athena/README.md
