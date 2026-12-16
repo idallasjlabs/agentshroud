@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ws_soc_endpoint"
+community: "soc/auth.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ws_soc_endpoint
+  - community/soc/authpy
 ---
 
 # websocket
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[soc_websocket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ws_soc_endpoint
+#graphify/code #graphify/EXTRACTED #community/soc/authpy
