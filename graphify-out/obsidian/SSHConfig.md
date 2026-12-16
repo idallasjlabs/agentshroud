@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/ssh_config.py"
 type: "code"
-community: "load_config"
+community: "lifespan.py"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/lifespanpy
 ---
 
 # SSHConfig
 
 ## Connections
-- [[dot-__init__()_90]] - `references` [EXTRACTED]
+- [[dot-__init__()_71]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-test_ssh_approval_sanitizes_command_pii()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

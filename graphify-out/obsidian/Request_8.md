@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/A2APolicyConfig
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()_3]] - `references` [EXTRACTED]
-- [[decide_approval()]] - `references` [EXTRACTED]
-- [[list_pending_approvals()]] - `references` [EXTRACTED]
-- [[submit_approval_request()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

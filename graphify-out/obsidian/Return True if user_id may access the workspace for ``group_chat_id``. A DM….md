@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_workspace.py"
 type: "rationale"
-community: "GroupWorkspaceManager"
+community: "TeamsConfig"
 location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupWorkspaceManager
+  - community/TeamsConfig
 ---
 
 # Return True if user_id may access the workspace for ``group_chat_id``. A DM…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-can_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupWorkspaceManager
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

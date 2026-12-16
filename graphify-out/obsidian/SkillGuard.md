@@ -12,7 +12,7 @@ tags:
 # SkillGuard
 
 ## Connections
-- [[dot-__init__()_185]] - `method` [EXTRACTED]
+- [[dot-__init__()_169]] - `method` [EXTRACTED]
 - [[dot-_line_at()]] - `method` [EXTRACTED]
 - [[dot-_scan_opaque_blobs()]] - `method` [EXTRACTED]
 - [[dot-scan_file()]] - `method` [EXTRACTED]
@@ -54,12 +54,12 @@ tags:
 - [[TestObfuscation]] - `uses` [INFERRED]
 - [[TestOversizedUnscannable]] - `uses` [INFERRED]
 - [[TestPathTraversal]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
+- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
 - [[TestSecretAccess]] - `uses` [INFERRED]
 - [[_skills_reload_impl()]] - `calls` [EXTRACTED]
 - [[api.py_2]] - `imports` [EXTRACTED]
 - [[guard()_2]] - `uses` [INFERRED]
-- [[main()_30]] - `calls` [EXTRACTED]
+- [[main()_29]] - `calls` [EXTRACTED]
 - [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]

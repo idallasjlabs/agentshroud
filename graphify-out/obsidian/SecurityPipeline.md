@@ -1,29 +1,29 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "lifespan.py"
+community: "SecurityPipeline"
 location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/SecurityPipeline
 ---
 
 # SecurityPipeline
 
 ## Connections
-- [[dot-__init__()_129]] - `method` [EXTRACTED]
+- [[dot-__init__()_54]] - `method` [EXTRACTED]
 - [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-_maybe_record_trust_violation()]] - `method` [EXTRACTED]
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-_pipeline_with_trust()]] - `calls` [EXTRACTED]
 - [[dot-_process_inbound_core()]] - `method` [EXTRACTED]
 - [[dot-_process_outbound_core()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_12]] - `method` [EXTRACTED]
+- [[dot-get_stats()_4]] - `method` [EXTRACTED]
 - [[dot-pipeline()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-process_inbound()_2]] - `method` [EXTRACTED]
-- [[dot-process_outbound()_2]] - `method` [EXTRACTED]
+- [[dot-process_inbound()]] - `method` [EXTRACTED]
+- [[dot-process_outbound()]] - `method` [EXTRACTED]
 - [[dot-set_global_mode()]] - `method` [EXTRACTED]
 - [[dot-test_detector_failure_fails_closed_for_non_owner()]] - `calls` [EXTRACTED]
 - [[dot-test_full_trust_tool_result_injection_audited_not_blocked()]] - `calls` [EXTRACTED]
@@ -72,10 +72,10 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[list_security_modules()]] - `uses` [INFERRED]
-- [[pipeline()_2]] - `uses` [INFERRED]
 - [[pipeline()]] - `uses` [INFERRED]
+- [[pipeline()_1]] - `uses` [INFERRED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/SecurityPipeline

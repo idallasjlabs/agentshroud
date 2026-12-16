@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "code"
-community: "load_config"
+community: "lifespan.py"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/lifespanpy
 ---
 
 # SSHResult
@@ -28,4 +28,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

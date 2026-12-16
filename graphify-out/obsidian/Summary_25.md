@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/security/security-inventory.md"
 type: "document"
-community: "Added"
-location: "L661"
+community: "Security Modules (58)"
+location: "L215"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Added
+  - community/Security_Modules_58
 ---
 
 # Summary
 
 ## Connections
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
+- [[🛡️ AgentShroud Security Inventory (v0.8.0)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Added
+#graphify/document #graphify/EXTRACTED #community/Security_Modules_58

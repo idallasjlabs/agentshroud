@@ -12,7 +12,7 @@ tags:
 # Socrates — Dialogue Architect
 
 ## Connections
-- [[Purpose_118]] - `contains` [EXTRACTED]
+- [[Purpose_115]] - `contains` [EXTRACTED]
 - [[Related Skills_80]] - `contains` [EXTRACTED]
 - [[Usage_86]] - `contains` [EXTRACTED]
 - [[openclawskillsi-socratesREADME]] - `contains` [EXTRACTED]

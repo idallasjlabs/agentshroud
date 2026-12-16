@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "read_secret"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/read_secret
 ---
 
 # Slack API Proxy — secures outbound bot → Slack traffic. Outbound: Bot Slack API…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[slack_proxy.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/read_secret

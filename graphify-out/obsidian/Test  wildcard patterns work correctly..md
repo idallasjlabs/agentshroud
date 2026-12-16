@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "test_privilege_separation.py"
+community: "TestPatternMatching"
 location: "L240"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_privilege_separationpy
+  - community/TestPatternMatching
 ---
 
 # Test ** wildcard patterns work correctly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_wildcard_pattern_matching()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_privilege_separationpy
+#graphify/rationale #graphify/EXTRACTED #community/TestPatternMatching

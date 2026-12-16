@@ -12,7 +12,7 @@ tags:
 # SSHWriteFileResponse
 
 ## Connections
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
+- [[BaseModel_3]] - `inherits` [EXTRACTED]
 - [[Response from POST sshwrite_file. success reflects whether the remote write…]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]

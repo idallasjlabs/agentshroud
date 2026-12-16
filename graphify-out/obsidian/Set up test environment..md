@@ -12,6 +12,6 @@ tags:
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor

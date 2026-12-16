@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "[1.5.0] \"A2A Governance\" (2026-08-14)"
-location: "L915"
+community: "Architecture Overview"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/150_A2A_Governance_2026-08-14
+  - community/Architecture_Overview
 ---
 
 # Summary
 
 ## Connections
-- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - `contains` [EXTRACTED]
+- [[Architecture Overview]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/150_A2A_Governance_2026-08-14
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overview

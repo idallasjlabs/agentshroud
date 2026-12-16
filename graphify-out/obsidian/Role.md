@@ -12,7 +12,7 @@ tags:
 # Role
 
 ## Connections
-- [[dot-__init__()_182]] - `references` [EXTRACTED]
+- [[dot-__init__()_164]] - `references` [EXTRACTED]
 - [[dot-_build_permission_matrix()]] - `references` [EXTRACTED]
 - [[dot-_build_tool_permissions()]] - `references` [EXTRACTED]
 - [[dot-audit_privilege_change()]] - `references` [EXTRACTED]
@@ -50,12 +50,12 @@ tags:
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[rbac.py]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[run()_5]] - `uses` [INFERRED]
+- [[run()_6]] - `uses` [INFERRED]
 - [[set_user_role()]] - `uses` [INFERRED]
 - [[set_user_role()_1]] - `uses` [INFERRED]
 - [[socauth.py]] - `imports` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_17]] - `inherits` [EXTRACTED]
+- [[str_16]] - `inherits` [EXTRACTED]
 - [[test_e2e.py]] - `imports` [EXTRACTED]
 - [[test_forward_pii_sanitized_and_ledger_entry()]] - `uses` [INFERRED]
 - [[test_privacy_policy.py]] - `imports` [EXTRACTED]

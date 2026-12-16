@@ -12,14 +12,14 @@ tags:
 # SessionManager
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_177]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_153]] - `method` [EXTRACTED]
 - [[dot-_fingerprint()]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired()_1]] - `method` [EXTRACTED]
+- [[dot-cleanup_expired()_2]] - `method` [EXTRACTED]
 - [[dot-create_session()]] - `method` [EXTRACTED]
 - [[dot-destroy_session()]] - `method` [EXTRACTED]
 - [[dot-generate_instruction_nonce()]] - `method` [EXTRACTED]
-- [[dot-manager()_2]] - `calls` [INFERRED]
+- [[dot-manager()_1]] - `calls` [INFERRED]
 - [[dot-register_event_source()]] - `method` [EXTRACTED]
 - [[dot-rotate_session()]] - `method` [EXTRACTED]
 - [[dot-test_cleanup_expired()]] - `calls` [INFERRED]
@@ -35,8 +35,8 @@ tags:
 - [[TestRateLimiting_1]] - `uses` [INFERRED]
 - [[TestSessionCleanup]] - `uses` [INFERRED]
 - [[TestSessionValidation]] - `uses` [INFERRED]
-- [[manager()_3]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
+- [[manager()_4]] - `uses` [INFERRED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
 - [[session_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

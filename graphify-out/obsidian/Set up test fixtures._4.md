@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_xml_leak_filter.py"
+source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "MiddlewareManager"
-location: "L20"
+community: "ToolResultInjectionScanner"
+location: "L24"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/ToolResultInjectionScanner
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_31]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_28]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner

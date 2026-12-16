@@ -12,7 +12,7 @@ tags:
 # Security Review (SEC)
 
 ## Connections
-- [[Purpose_117]] - `contains` [EXTRACTED]
+- [[Purpose_114]] - `contains` [EXTRACTED]
 - [[Related Skills_79]] - `contains` [EXTRACTED]
 - [[Usage_85]] - `contains` [EXTRACTED]
 - [[openclawskillsi-secREADME]] - `contains` [EXTRACTED]

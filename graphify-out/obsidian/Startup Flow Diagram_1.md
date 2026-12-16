@@ -12,7 +12,7 @@ tags:
 # Startup Flow Diagram
 
 ## Connections
-- [[Related Notes_58]] - `contains` [EXTRACTED]
+- [[Related Notes_56]] - `contains` [EXTRACTED]
 - [[Startup Flow Diagram]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Startup_Flow_Diagram

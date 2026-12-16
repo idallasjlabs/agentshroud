@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: ".get_role"
+community: "GroupRoleResolver"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/get_role
+  - community/GroupRoleResolver
 ---
 
 # Return True if user_id is the owner in group_chat_id.
 
 ## Connections
-- [[dot-is_owner()]] - `rationale_for` [EXTRACTED]
+- [[dot-is_owner()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/get_role
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

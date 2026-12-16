@@ -11,7 +11,7 @@ tags:
 # Request
 
 ## Connections
-- [[auth_dep()_2]] - `references` [EXTRACTED]
+- [[auth_dep()_3]] - `references` [EXTRACTED]
 - [[cors_middleware()]] - `references` [EXTRACTED]
 - [[create_report()]] - `references` [EXTRACTED]
 - [[get_my_permissions()]] - `references` [EXTRACTED]

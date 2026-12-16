@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "prompt_protection.py"
+community: "TestPromptProtection"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/prompt_protectionpy
+  - community/TestPromptProtection
 ---
 
 # Result of scanning and redacting content.
 
 ## Connections
-- [[RedactionResult]] - `rationale_for` [EXTRACTED]
+- [[RedactionResult_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/prompt_protectionpy
+#graphify/rationale #graphify/EXTRACTED #community/TestPromptProtection

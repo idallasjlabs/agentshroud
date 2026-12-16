@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "deep_security_test"
+community: "Session"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Session
 ---
 
 # Session
@@ -18,8 +18,8 @@ tags:
 - [[dot-test_session_cannot_impersonate()]] - `calls` [INFERRED]
 - [[dot-test_session_different_fingerprints()]] - `calls` [EXTRACTED]
 - [[dot-test_session_rate_limit()]] - `calls` [EXTRACTED]
-- [[TestAuth_1]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
+- [[TestAuth]] - `uses` [INFERRED]
+- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
 - [[TestResourceProtection]] - `uses` [INFERRED]
 - [[deep_security_test()]] - `uses` [INFERRED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[t_session()]] - `calls` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/Session
