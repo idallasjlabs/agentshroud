@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "rationale"
-community: "test_forward_stream.py"
+community: "forward.py"
 location: "L387"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/forwardpy
 ---
 
 # Target resolution + P1 middleware + inbound security pipeline — shared by the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_process_inbound()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/rationale #graphify/EXTRACTED #community/forwardpy

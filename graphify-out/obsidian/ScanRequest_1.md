@@ -12,7 +12,7 @@ tags:
 # ScanRequest
 
 ## Connections
-- [[BaseModel_11]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[run_scanner()]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "rationale"
-community: "lifespan.py"
+community: "DataLedger"
 location: "L14"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/DataLedger
 ---
 
 # Test creating a ledger entry
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_record_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/DataLedger

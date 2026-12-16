@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: "test_context_integrity.py"
+community: "ContextGuard"
 location: "L470"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_context_integritypy
+  - community/ContextGuard
 ---
 
 # Return ordered list of provenance records for the session.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_segment_provenance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_context_integritypy
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

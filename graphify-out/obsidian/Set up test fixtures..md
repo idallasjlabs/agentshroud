@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "TestXMLLeakFilter"
+community: "run"
 location: "L20"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestXMLLeakFilter
+  - community/run
 ---
 
 # Set up test fixtures.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-setup_method()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestXMLLeakFilter
+#graphify/rationale #graphify/EXTRACTED #community/run

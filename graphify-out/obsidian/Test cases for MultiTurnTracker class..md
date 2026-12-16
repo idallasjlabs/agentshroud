@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "MultiTurnTracker"
+community: "TestMultiTurnTracker"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MultiTurnTracker
+  - community/TestMultiTurnTracker
 ---
 
 # Test cases for MultiTurnTracker class.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMultiTurnTracker]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MultiTurnTracker
+#graphify/rationale #graphify/EXTRACTED #community/TestMultiTurnTracker

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "PIIConfig"
+community: "PromptGuard"
 location: "L296"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/PromptGuard
 ---
 
 # Test resilience against denial of service patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDoSPrevention]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

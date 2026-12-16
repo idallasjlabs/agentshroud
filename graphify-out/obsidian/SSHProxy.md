@@ -12,7 +12,7 @@ tags:
 # SSHProxy
 
 ## Connections
-- [[dot-__init__()_71]] - `method` [EXTRACTED]
+- [[dot-__init__()_74]] - `method` [EXTRACTED]
 - [[dot-execute()]] - `method` [EXTRACTED]
 - [[dot-is_auto_approved()]] - `method` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
@@ -92,7 +92,7 @@ tags:
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[proxy()_2]] - `uses` [INFERRED]
+- [[proxy()]] - `uses` [INFERRED]
 - [[proxy.py]] - `contains` [EXTRACTED]
 - [[ssh_exec()]] - `uses` [INFERRED]
 - [[ssh_proxy__init__.py]] - `imports` [EXTRACTED]

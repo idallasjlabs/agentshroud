@@ -12,7 +12,7 @@ tags:
 # SlackAPIProxy
 
 ## Connections
-- [[dot-__init__()_145]] - `method` [EXTRACTED]
+- [[dot-__init__()_154]] - `method` [EXTRACTED]
 - [[dot-_call_slack_api()]] - `method` [EXTRACTED]
 - [[dot-_intercept_connections_open()]] - `method` [EXTRACTED]
 - [[dot-_is_owner_channel()]] - `method` [EXTRACTED]

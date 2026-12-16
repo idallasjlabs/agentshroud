@@ -12,7 +12,7 @@ tags:
 # SidecarScanner
 
 ## Connections
-- [[dot-__init__()_66]] - `method` [EXTRACTED]
+- [[dot-__init__()_69]] - `method` [EXTRACTED]
 - [[dot-get_stats()_6]] - `method` [EXTRACTED]
 - [[dot-scan()]] - `method` [EXTRACTED]
 - [[Sidecar security scanner — reduced security, traffic can bypass. This is for…]] - `rationale_for` [EXTRACTED]

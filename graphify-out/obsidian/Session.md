@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Session"
+community: "TestAuth"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Session
+  - community/TestAuth
 ---
 
 # Session
@@ -27,4 +27,4 @@ tags:
 - [[t_session()]] - `calls` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Session
+#graphify/code #graphify/EXTRACTED #community/TestAuth

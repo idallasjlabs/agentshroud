@@ -12,10 +12,10 @@ tags:
 # SlackSocketClient
 
 ## Connections
-- [[dot-__init__()_196]] - `method` [EXTRACTED]
+- [[dot-__init__()_207]] - `method` [EXTRACTED]
 - [[dot-_connect_and_handle()]] - `method` [EXTRACTED]
 - [[dot-_get_wss_url()]] - `method` [EXTRACTED]
-- [[dot-run()_11]] - `method` [EXTRACTED]
+- [[dot-run()_12]] - `method` [EXTRACTED]
 - [[dot-stop()_9]] - `method` [EXTRACTED]
 - [[Maintains a persistent Socket Mode WebSocket connection to Slack. Call run() as…]] - `rationale_for` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]

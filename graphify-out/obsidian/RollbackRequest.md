@@ -12,7 +12,7 @@ tags:
 # RollbackRequest
 
 ## Connections
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[Request for rollback operation.]] - `rationale_for` [EXTRACTED]
 - [[rollback_version()]] - `references` [EXTRACTED]
 - [[version_routes.py]] - `contains` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "TestConfigValidation"
+community: "ingest_api/config.py"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestConfigValidation
+  - community/ingest_api/configpy
 ---
 
 # RouterConfig
 
 ## Connections
-- [[dot-__init__()_50]] - `references` [EXTRACTED]
+- [[dot-__init__()_223]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-test_invalid_router_url_rejected()]] - `calls` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-test_valid_router_url_accepted()]] - `calls` [EXTRACTED]
 - [[dot-validate_default_url()]] - `method` [EXTRACTED]
 - [[dot-validate_targets()]] - `method` [EXTRACTED]
-- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[BaseModel_13]] - `inherits` [EXTRACTED]
 - [[Multi-agent router configuration]] - `rationale_for` [EXTRACTED]
 - [[MultiAgentRouter]] - `uses` [INFERRED]
 - [[TestConfigValidation]] - `uses` [INFERRED]
@@ -32,8 +32,8 @@ tags:
 - [[ingest_apiconfig.py]] - `contains` [EXTRACTED]
 - [[ingest_apirouter.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[router()]] - `uses` [INFERRED]
-- [[router()_2]] - `uses` [INFERRED]
+- [[router()_1]] - `uses` [INFERRED]
+- [[router()_3]] - `uses` [INFERRED]
 - [[router_config()]] - `uses` [INFERRED]
 - [[test_config()]] - `uses` [INFERRED]
 - [[test_config()_1]] - `uses` [INFERRED]
@@ -53,4 +53,4 @@ tags:
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestConfigValidation
+#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy

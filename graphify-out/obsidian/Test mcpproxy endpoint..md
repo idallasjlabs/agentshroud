@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "test_main_endpoints.py"
+community: ".test_mcp_proxy_endpoint"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/test_mcp_proxy_endpoint
 ---
 
 # Test /mcp/proxy endpoint.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestMCPProxyEndpoint_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxy_endpoint

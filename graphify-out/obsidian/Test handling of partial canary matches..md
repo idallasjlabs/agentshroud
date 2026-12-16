@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "middleware.py"
+community: "CanaryConfig"
 location: "L106"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/CanaryConfig
 ---
 
 # Test handling of partial canary matches.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_partial_canary_match_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/CanaryConfig

@@ -16,7 +16,7 @@ tags:
 - [[dot-blocked()]] - `method` [EXTRACTED]
 - [[dot-extend()]] - `method` [EXTRACTED]
 - [[dot-recommendation()]] - `method` [EXTRACTED]
-- [[dot-scan_file()]] - `calls` [EXTRACTED]
+- [[dot-scan_file()_1]] - `calls` [EXTRACTED]
 - [[dot-scan_skill_tree()]] - `calls` [EXTRACTED]
 - [[dot-severity()]] - `method` [EXTRACTED]
 - [[Aggregated result of scanning a skill file or an entire skill tree.]] - `rationale_for` [EXTRACTED]

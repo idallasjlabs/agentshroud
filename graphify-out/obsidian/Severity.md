@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "SkillGuard"
+community: "Severity"
 location: "L76"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SkillGuard
+  - community/Severity
 ---
 
 # Severity
 
 ## Connections
 - [[dot-severity()]] - `references` [EXTRACTED]
-- [[IntEnum_3]] - `inherits` [EXTRACTED]
+- [[IntEnum_1]] - `inherits` [EXTRACTED]
 - [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - `rationale_for` [EXTRACTED]
 - [[TestAggregation]] - `uses` [INFERRED]
 - [[TestCleanSkill]] - `uses` [INFERRED]
@@ -25,4 +25,4 @@ tags:
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SkillGuard
+#graphify/code #graphify/INFERRED #community/Severity

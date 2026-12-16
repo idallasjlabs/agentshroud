@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "test_main_endpoints.py"
+community: "TestApprovalEndpoints"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/TestApprovalEndpoints
 ---
 
 # Test approval queue endpoints.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestApprovalEndpoints]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/rationale #graphify/EXTRACTED #community/TestApprovalEndpoints

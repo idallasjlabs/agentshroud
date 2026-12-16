@@ -12,13 +12,13 @@ tags:
 # SubagentMonitor
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_202]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_213]] - `method` [EXTRACTED]
 - [[dot-_log_event()]] - `method` [EXTRACTED]
 - [[dot-check_tool_usage()]] - `method` [EXTRACTED]
 - [[dot-deregister()]] - `method` [EXTRACTED]
 - [[dot-get_active()]] - `method` [EXTRACTED]
-- [[dot-get_audit_log()_6]] - `method` [EXTRACTED]
+- [[dot-get_audit_log()_8]] - `method` [EXTRACTED]
 - [[dot-get_flagged_events()]] - `method` [EXTRACTED]
 - [[dot-kill_agent()]] - `method` [EXTRACTED]
 - [[dot-kill_all()]] - `method` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestAuth]] - `uses` [INFERRED]
 - [[TestResourceProtection]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor()_1]] - `uses` [INFERRED]
 - [[strict_monitor()]] - `uses` [INFERRED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]

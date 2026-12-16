@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "MemoryLifecycleConfig"
+community: "middleware.py"
 location: "L193"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MemoryLifecycleConfig
+  - community/middlewarepy
 ---
 
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_7]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_18]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MemoryLifecycleConfig
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

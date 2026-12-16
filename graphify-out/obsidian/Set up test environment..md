@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "TestMemoryIntegrityMonitor"
-location: "L71"
+community: "MiddlewareManager"
+location: "L342"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMemoryIntegrityMonitor
+  - community/MiddlewareManager
 ---
 
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

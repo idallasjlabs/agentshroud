@@ -12,10 +12,10 @@ tags:
 # SessionManager
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_153]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_163]] - `method` [EXTRACTED]
 - [[dot-_fingerprint()]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired()_2]] - `method` [EXTRACTED]
+- [[dot-cleanup_expired()_1]] - `method` [EXTRACTED]
 - [[dot-create_session()]] - `method` [EXTRACTED]
 - [[dot-destroy_session()]] - `method` [EXTRACTED]
 - [[dot-generate_instruction_nonce()]] - `method` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[TestSessionCleanup]] - `uses` [INFERRED]
 - [[TestSessionValidation]] - `uses` [INFERRED]
 - [[manager()_4]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[session_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

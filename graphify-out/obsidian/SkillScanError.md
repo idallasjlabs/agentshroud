@@ -12,10 +12,10 @@ tags:
 # SkillScanError
 
 ## Connections
-- [[dot-scan_file()]] - `calls` [EXTRACTED]
+- [[dot-scan_file()_1]] - `calls` [EXTRACTED]
 - [[Raised when SkillGuard is handed content it cannot scan.]] - `rationale_for` [EXTRACTED]
 - [[TestAggregation]] - `uses` [INFERRED]
-- [[ValueError_1]] - `inherits` [EXTRACTED]
+- [[ValueError_2]] - `inherits` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]
 

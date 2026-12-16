@@ -12,8 +12,8 @@ tags:
 # SCLCaller
 
 ## Connections
-- [[dot-__init__()_164]] - `method` [EXTRACTED]
-- [[dot-is_group_admin()]] - `method` [EXTRACTED]
+- [[dot-__init__()_172]] - `method` [EXTRACTED]
+- [[dot-is_group_admin()_1]] - `method` [EXTRACTED]
 - [[dot-is_owner()_5]] - `method` [EXTRACTED]
 - [[dot-require()_1]] - `method` [EXTRACTED]
 - [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]

@@ -1,22 +1,23 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "SecureBrowser"
-location: "L34"
+community: "tool_chain_analyzer.py"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/tool_chain_analyzerpy
 ---
 
 # RiskLevel
 
 ## Connections
-- [[dot-_classify_risk()]] - `references` [EXTRACTED]
-- [[dot-_log_action()]] - `references` [EXTRACTED]
-- [[dot-_requires_approval()]] - `references` [EXTRACTED]
+- [[dot-_load_custom_patterns()]] - `calls` [EXTRACTED]
 - [[Enum_5]] - `inherits` [EXTRACTED]
-- [[Risk classification for browser actions]] - `rationale_for` [EXTRACTED]
-- [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
+- [[Risk levels for tool call chains.]] - `rationale_for` [EXTRACTED]
+- [[TestToolChainAnalyzer]] - `uses` [INFERRED]
+- [[str_4]] - `inherits` [EXTRACTED]
+- [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
+- [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/tool_chain_analyzerpy

@@ -12,7 +12,7 @@ tags:
 # ServiceManager
 
 ## Connections
-- [[dot-__init__()_56]] - `method` [EXTRACTED]
+- [[dot-__init__()_59]] - `method` [EXTRACTED]
 - [[dot-_describe_service()]] - `method` [EXTRACTED]
 - [[dot-_get_engine()]] - `method` [EXTRACTED]
 - [[dot-_logs_via_socket()]] - `method` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[ServiceDescriptor]] - `uses` [INFERRED]
 - [[ServiceStatus]] - `uses` [INFERRED]
 - [[TestDescribeService]] - `uses` [INFERRED]
-- [[TestGetEngine]] - `uses` [INFERRED]
+- [[TestGetEngine_1]] - `uses` [INFERRED]
 - [[TestGetLogs]] - `uses` [INFERRED]
 - [[TestLifecycleActions]] - `uses` [INFERRED]
 - [[TestListServices]] - `uses` [INFERRED]

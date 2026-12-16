@@ -12,7 +12,7 @@ tags:
 # TelegramAPIProxy
 
 ## Connections
-- [[dot-__init__()_162]] - `method` [EXTRACTED]
+- [[dot-__init__()_76]] - `method` [EXTRACTED]
 - [[dot-_active_bot_id()]] - `method` [EXTRACTED]
 - [[dot-_active_send_token()]] - `method` [EXTRACTED]
 - [[dot-_answer_callback_query()]] - `method` [EXTRACTED]
@@ -159,7 +159,7 @@ tags:
 - [[dot-_trigger_web_search_log()]] - `method` [EXTRACTED]
 - [[dot-_username_for_bot()]] - `method` [EXTRACTED]
 - [[dot-attach_lockdown()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_16]] - `method` [EXTRACTED]
+- [[dot-get_stats()_17]] - `method` [EXTRACTED]
 - [[dot-proxy()]] - `calls` [EXTRACTED]
 - [[dot-proxy_request()]] - `method` [EXTRACTED]
 - [[ApprovalMode]] - `uses` [INFERRED]
