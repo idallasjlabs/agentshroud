@@ -30,8 +30,8 @@ members: 24
 - [[fake_urlopen()_76]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[fake_urlopen()_77]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[impl_capture()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[run()_4]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[run()_5]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[run()_6]] - code - gateway/tests/test_telegram_proxy_multibot.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,4 +47,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[TestMultiBotContextvarRouting]] - degree 12, connects to 2 communities
-- [[run()_5]] - degree 2, connects to 1 community
+- [[run()_6]] - degree 2, connects to 1 community

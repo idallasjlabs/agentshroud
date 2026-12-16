@@ -12,7 +12,7 @@ members: 70
 - [[dot-test_auto_revert_timer_logic()]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_critical_logged_when_setting_non_enforce()]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_custom_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
-- [[dot-test_default_mode_is_enforce()_3]] - code - gateway/tests/test_observatory_mode.py
+- [[dot-test_default_mode_is_enforce()_5]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_default_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
 - [[dot-test_get_mode_default_enforce()]] - code - gateway/tests/test_web_api_coverage.py
 - [[dot-test_get_module_mode_pinned_modules()]] - code - gateway/tests/test_observatory_mode.py
@@ -69,11 +69,11 @@ members: 70
 - [[TestObservatoryModeAPI]] - code - gateway/tests/test_observatory_mode.py
 - [[_auto_revert()]] - code - gateway/web/api.py
 - [[_make_app()]] - code - gateway/tests/test_observatory_mode.py
-- [[asyncio_70]] - code
+- [[asyncio_71]] - code
 - [[client()_16]] - code - gateway/tests/test_observatory_mode.py
 - [[fake_sleep()_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[fast_sleep()]] - code - gateway/tests/test_observatory_mode.py
-- [[fixture_106]] - code
+- [[fixture_110]] - code
 - [[put_2]] - code
 - [[reset_env_and_task()]] - code - gateway/tests/test_observatory_mode.py
 - [[set_mode()]] - code - gateway/web/api.py
@@ -87,19 +87,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_SecurityPipeline]]
 - 5 edges to [[_COMMUNITY_api.py]]
+- 4 edges to [[_COMMUNITY_PIISanitizer]]
 - 3 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY__engine]]
-- 2 edges to [[_COMMUNITY_SecurityConfig]]
+- 2 edges to [[_COMMUNITY__engine]]
+- 2 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
 - 1 edge to [[_COMMUNITY_TestKillSwitchVerification]]
 - 1 edge to [[_COMMUNITY_TestSetMode]]
 - 1 edge to [[_COMMUNITY_KillSwitchConfig]]
 - 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_require_auth]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[test_observatory_mode.py]] - degree 24, connects to 9 communities
+- [[test_observatory_mode.py]] - degree 24, connects to 10 communities
 - [[ModeRequest]] - degree 18, connects to 2 communities
 - [[TestObservatoryMode]] - degree 12, connects to 1 community
 - [[TestMode]] - degree 9, connects to 1 community

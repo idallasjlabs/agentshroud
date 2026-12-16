@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 51
 ---
 
 # test_edge_obsidian_vault.py
 
-**Members:** 52 nodes
+**Members:** 51 nodes
 
 ## Members
 - [[dot-__call__()_16]] - code - gateway/tests/test_edge_obsidian_vault.py
@@ -55,7 +55,6 @@ members: 52
 - [[test_slug_outside_enum_refused_by_schema()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_tasks_scopes()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_tasks_skip_bad_listing_names_and_truncate()]] - code - gateway/tests/test_edge_obsidian_vault.py
-- [[test_title_traversal_refused_by_schema_and_facade()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_unknown_tool_and_client_settings()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_upstream_error_fails_closed()]] - code - gateway/tests/test_edge_obsidian_vault.py
 - [[test_write_guard_blocks_a_buggy_builder()]] - code - gateway/tests/test_edge_obsidian_vault.py
@@ -69,15 +68,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_ObsidianVault]]
+- 12 edges to [[_COMMUNITY_ObsidianVault]]
+- 6 edges to [[_COMMUNITY_facades.py]]
 - 4 edges to [[_COMMUNITY_EnvelopeSigner]]
-- 2 edges to [[_COMMUNITY__open_tasks]]
-- 1 edge to [[_COMMUNITY__insert_under_heading]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_descriptors.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[test_edge_obsidian_vault.py]] - degree 51, connects to 6 communities
+- [[test_edge_obsidian_vault.py]] - degree 51, connects to 5 communities
 - [[_assert_wrapped()]] - degree 6, connects to 2 communities
 - [[_vault()]] - degree 29, connects to 1 community
 - [[test_archive_limits()]] - degree 7, connects to 1 community

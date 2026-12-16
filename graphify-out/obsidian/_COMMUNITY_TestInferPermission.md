@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_MCPPermissionManager]]
+- 2 edges to [[_COMMUNITY_MCPProxy]]
 
 ## Top bridge nodes
 - [[TestInferPermission]] - degree 8, connects to 1 community

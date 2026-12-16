@@ -1,16 +1,16 @@
 ---
 type: community
-members: 39
+members: 42
 ---
 
 # TestWebProxySecurityIntegration
 
-**Members:** 39 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[dot-__init__()_46]] - code - gateway/tests/test_web_proxy_security.py
-- [[dot-__init__()_47]] - code - gateway/tests/test_web_proxy_security.py
-- [[dot-__init__()_48]] - code - gateway/tests/test_web_proxy_security.py
+- [[dot-__init__()_51]] - code - gateway/tests/test_web_proxy_security.py
+- [[dot-__init__()_52]] - code - gateway/tests/test_web_proxy_security.py
+- [[dot-__init__()_53]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-setUp()]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-test_browser_security_blocks_high_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-test_browser_security_flags_medium_risk_urls()]] - code - gateway/tests/test_web_proxy_security.py
@@ -25,12 +25,14 @@ members: 39
 - [[dot-test_oauth_security_error_handling()]] - code - gateway/tests/test_web_proxy_security.py
 - [[dot-test_oauth_security_flags_auth_headers()]] - code - gateway/tests/test_web_proxy_security.py
 - [[Enum_11]] - code
+- [[Enum_12]] - code
 - [[Integration tests for web proxy security modules. Tests that DNS filter,…]] - rationale - gateway/tests/test_web_proxy_security.py
 - [[MockDNSVerdict]] - code - gateway/tests/test_web_proxy_security.py
 - [[MockEgressChannel]] - code - gateway/tests/test_web_proxy_security.py
 - [[MockEgressEvent]] - code - gateway/tests/test_web_proxy_security.py
 - [[MockThreatLevel]] - code - gateway/tests/test_web_proxy_security.py
 - [[MockURLResult]] - code - gateway/tests/test_web_proxy_security.py
+- [[ProxyAction]] - code - gateway/proxy/web_proxy.py
 - [[Set up test fixtures._1]] - rationale - gateway/tests/test_web_proxy_security.py
 - [[Test that DNS filter blocks suspicious domains.]] - rationale - gateway/tests/test_web_proxy_security.py
 - [[Test that DNS filter errors cause fail-closed behavior.]] - rationale - gateway/tests/test_web_proxy_security.py
@@ -46,6 +48,7 @@ members: 39
 - [[Test that multiple security modules work together correctly.]] - rationale - gateway/tests/test_web_proxy_security.py
 - [[Test that security modules are properly integrated into web proxy.]] - rationale - gateway/tests/test_web_proxy_security.py
 - [[TestWebProxySecurityIntegration]] - code - gateway/tests/test_web_proxy_security.py
+- [[str_5]] - code
 - [[test_web_proxy_security.py]] - code - gateway/tests/test_web_proxy_security.py
 
 ## Live Query (requires Dataview plugin)
@@ -56,10 +59,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_WebProxy]]
+- 3 edges to [[_COMMUNITY_WebProxyConfig]]
+- 3 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 2 edges to [[_COMMUNITY_web_proxy.py]]
 - 2 edges to [[_COMMUNITY_WebProxyResult]]
 
 ## Top bridge nodes
 - [[TestWebProxySecurityIntegration]] - degree 18, connects to 2 communities
 - [[test_web_proxy_security.py]] - degree 11, connects to 2 communities
+- [[ProxyAction]] - degree 8, connects to 2 communities
 - [[dot-setUp()]] - degree 3, connects to 1 community
+- [[Enum_11]] - degree 2, connects to 1 community

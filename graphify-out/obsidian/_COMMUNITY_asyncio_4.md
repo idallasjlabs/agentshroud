@@ -1,52 +1,34 @@
 ---
 type: community
-members: 39
+members: 21
 ---
 
 # asyncio
 
-**Members:** 39 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_cookie_not_secure_on_http()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_dashboard_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_dashboard_bad_token_returns_403()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_dashboard_cookie_auth_serves_html()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_dashboard_no_auth_returns_403()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_dashboard_token_sets_cookie_and_redirects()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_json_api_has_cache_control()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_status_has_security_headers()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_status_returns_current_version()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_token_with_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_token_with_valid_cookie()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_token_without_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
-- [[All API responses should include basic security headers.]] - rationale - gateway/tests/test_security_fixes.py
-- [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Cookie secure=False on HTTP requests]] - rationale - gateway/tests/test_security_fixes.py
-- [[Dashboard cookie secure flag is dynamic based on request scheme]] - rationale - gateway/tests/test_security_fixes.py
-- [[Dashboard should set httpOnly cookie and redirect to clean URL]] - rationale - gateway/tests/test_security_fixes.py
-- [[Dashboard ws-token endpoint returns token only for cookie-authed sessions]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboard with invalid cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboard with no auth returns 403]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboard with valid cookie serves HTML_1]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboardws-token with bad cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboardws-token with valid cookie returns token]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboardws-token without cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboardtoken=valid sets cookie and redirects to dashboard]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET dashboardtoken=wrong returns 403]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET status should include security headers]] - rationale - gateway/tests/test_security_fixes.py
-- [[GET status should return current version]] - rationale - gateway/tests/test_security_fixes.py
-- [[JSON API responses should have Cache-Control no-store]] - rationale - gateway/tests/test_security_fixes.py
-- [[TestDashboardCookieAuth]] - code - gateway/tests/test_security_fixes.py
-- [[TestDashboardSecureCookie]] - code - gateway/tests/test_security_fixes.py
-- [[TestDashboardWSToken]] - code - gateway/tests/test_security_fixes.py
-- [[TestGlobalSecurityHeaders]] - code - gateway/tests/test_security_fixes.py
-- [[TestTelegramProxyClientDisconnect]] - code - gateway/tests/test_security_fixes.py
-- [[TestVersionConsistency]] - code - gateway/tests/test_security_fixes.py
-- [[Version strings should be consistent across the codebase.]] - rationale - gateway/tests/test_security_fixes.py
-- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
+- [[dot-test_event_to_dict_includes_bot_id()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_log_event_default_bot_id_is_openclaw()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_log_event_stores_bot_id()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_migration_adds_bot_id_column()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_query_events_bot_filter()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_query_events_bot_filter_combined_with_severity()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_after_archival_uses_explicit_anchor()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_after_archival_without_anchor_fails_closed()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_first_row_keeps_genesis_semantics()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_mid_chain_detects_relinked_first_row()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_mid_chain_detects_tampered_row()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_from_mid_chain_start_id_succeeds()]] - code - gateway/tests/test_audit_export.py
+- [[dot-test_verify_unknown_start_id_fails_closed()]] - code - gateway/tests/test_audit_export.py
+- [[After the head is archived, the archived predecessor's entry_hash is the anchor.]] - rationale - gateway/tests/test_audit_export.py
+- [[Opening a pre-migration DB (no bot_id column) should auto-migrate.]] - rationale - gateway/tests/test_audit_export.py
+- [[Rewriting the first examined row's prev_hash must not be self-anchoring.]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditStoreAnchoredVerify]] - code - gateway/tests/test_audit_export.py
+- [[TestAuditStoreBotId]] - code - gateway/tests/test_audit_export.py
+- [[Verify per-bot filtering in AuditStore (v1.1.0 multi-bot support).]] - rationale - gateway/tests/test_audit_export.py
 - [[asyncio_57]] - code
+- [[verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204).]] - rationale - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,13 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_telegram_api_proxy]]
+- 6 edges to [[_COMMUNITY_AuditExporter]]
+- 5 edges to [[_COMMUNITY_AuditStore]]
+- 4 edges to [[_COMMUNITY_TestAuditStore]]
+- 2 edges to [[_COMMUNITY_AuditEvent]]
+- 2 edges to [[_COMMUNITY_dot-test_concurrent_log_event_two_connections_keeps_linear_chain]]
 
 ## Top bridge nodes
-- [[dot-test_client_disconnect_returns_499()]] - degree 5, connects to 2 communities
-- [[asyncio_57]] - degree 15, connects to 1 community
-- [[TestDashboardCookieAuth]] - degree 7, connects to 1 community
-- [[TestDashboardWSToken]] - degree 5, connects to 1 community
-- [[TestGlobalSecurityHeaders]] - degree 4, connects to 1 community
+- [[asyncio_57]] - degree 25, connects to 3 communities
+- [[TestAuditStoreAnchoredVerify]] - degree 11, connects to 2 communities
+- [[TestAuditStoreBotId]] - degree 10, connects to 2 communities
+- [[dot-test_migration_adds_bot_id_column()]] - degree 4, connects to 1 community

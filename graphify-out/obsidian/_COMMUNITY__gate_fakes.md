@@ -30,7 +30,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_test_docker_overload_guards.py]]
 - 2 edges to [[_COMMUNITY__bash]]
-- 1 edge to [[_COMMUNITY_Path]]
+- 1 edge to [[_COMMUNITY_Path_1]]
 
 ## Top bridge nodes
 - [[_gate_fakes()]] - degree 10, connects to 3 communities

@@ -94,27 +94,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
-- 6 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 5 edges to [[_COMMUNITY_PIIConfig]]
-- 5 edges to [[_COMMUNITY_call_pipeline.py]]
-- 4 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 4 edges to [[_COMMUNITY_ApprovalRequest]]
+- 16 edges to [[_COMMUNITY_EdgeStore]]
+- 10 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 4 edges to [[_COMMUNITY_LockdownLevel]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
 - 3 edges to [[_COMMUNITY_EnvelopeSigner]]
-- 3 edges to [[_COMMUNITY_EncodingDetector]]
+- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
 - 3 edges to [[_COMMUNITY_PromptGuard]]
 - 3 edges to [[_COMMUNITY_test_mfa_guard.py]]
 - 3 edges to [[_COMMUNITY_CanaryTripwire]]
 - 3 edges to [[_COMMUNITY_ObsidianVault]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
+- 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
+- 2 edges to [[_COMMUNITY_PIISanitizer]]
 - 2 edges to [[_COMMUNITY_AuditStore]]
-- 2 edges to [[_COMMUNITY_ApprovalStore]]
+- 2 edges to [[_COMMUNITY_EdgeCallPipeline]]
 - 1 edge to [[_COMMUNITY_AuditEvent]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[test_edge_pipeline.py]] - degree 53, connects to 17 communities
-- [[edge()_2]] - degree 25, connects to 13 communities
+- [[test_edge_pipeline.py]] - degree 53, connects to 16 communities
+- [[edge()_2]] - degree 25, connects to 11 communities
 - [[TestObsidianVaultWrites]] - degree 12, connects to 2 communities
 - [[dot-_wire()]] - degree 11, connects to 2 communities
 - [[_profile()_2]] - degree 16, connects to 1 community

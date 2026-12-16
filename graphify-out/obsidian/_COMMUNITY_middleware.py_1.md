@@ -22,8 +22,8 @@ members: 17
 - [[Responsibilities_22]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[Security Modules Initialized]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[Tool Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[middleware.py_2]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[middleware.py_1]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[middleware.py]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[process_request Flow]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 
 ## Live Query (requires Dataview plugin)
@@ -37,4 +37,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[middleware.py]] - degree 2, connects to 1 community
+- [[middleware.py_1]] - degree 2, connects to 1 community

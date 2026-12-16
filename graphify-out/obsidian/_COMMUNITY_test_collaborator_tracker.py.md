@@ -11,7 +11,7 @@ members: 37
 - [[Owner messages are now recorded with is_owner=True (not silently dropped).]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[Real Telegram UIDs (9-10 digits) must NOT be pruned.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[Unit tests for CollaboratorActivityTracker.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[fixture_48]] - code
+- [[fixture_53]] - code
 - [[get_activity_summary returns a by_bot breakdown keyed by bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
 - [[record_activity with bot_id='hermes' stores bot_id in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py

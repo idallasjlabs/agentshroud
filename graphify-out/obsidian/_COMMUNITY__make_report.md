@@ -37,7 +37,7 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_asyncio_6]]
 - 4 edges to [[_COMMUNITY_test_daily_cve_report.py]]
 - 2 edges to [[_COMMUNITY_daily_cve_report.py]]
-- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
+- 1 edge to [[_COMMUNITY_parse_trivy_output]]
 
 ## Top bridge nodes
 - [[format_cve_report()]] - degree 17, connects to 4 communities

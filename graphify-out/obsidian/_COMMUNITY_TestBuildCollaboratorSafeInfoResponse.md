@@ -49,10 +49,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 6 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 1 edge to [[_COMMUNITY_normalize_input]]
 
 ## Top bridge nodes
 - [[TestBuildCollaboratorSafeInfoResponse]] - degree 21, connects to 2 communities

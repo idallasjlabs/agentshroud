@@ -34,7 +34,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 8 edges to [[_COMMUNITY_Any_1]]
+- 8 edges to [[_COMMUNITY_Any_2]]
 
 ## Top bridge nodes
 - [[dot-verify_killswitch()]] - degree 10, connects to 2 communities

@@ -21,7 +21,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_7]]
+- 1 edge to [[_COMMUNITY_asyncio_11]]
 
 ## Top bridge nodes
 - [[dot-test_json_without_content_type_empty_text_with_message_is_still_filtered()]] - degree 4, connects to 3 communities

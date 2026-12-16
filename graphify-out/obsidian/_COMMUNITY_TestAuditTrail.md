@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MCPToolCall]]
+- 1 edge to [[_COMMUNITY_test_mcp_proxy.py]]
 
 ## Top bridge nodes
 - [[TestAuditTrail_1]] - degree 10, connects to 1 community

@@ -1,14 +1,13 @@
 ---
 type: community
-members: 73
+members: 67
 ---
 
 # test_scanner_integration.py
 
-**Members:** 73 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[dot-test_at_least_one()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_baseline_three_when_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
@@ -32,18 +31,16 @@ members: 73
 - [[dot-test_returns_empty_when_no_image_reports()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_returns_one_entry_per_report_file()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_three_when_both_running()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_three_when_semgrep_and_precommit_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_two_when_falco_running()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_two_when_wazuh_running()]] - code - gateway/tests/test_scanner_integration.py
 - [[dot-test_zero_when_not_run()_1]] - code - gateway/tests/test_scanner_integration.py
 - [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Any_35]] - code
+- [[Any_32]] - code
 - [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
-- [[Path_32]] - code
+- [[Path_36]] - code
 - [[Return per-image Trivy scan summaries from saved image reports. Reads reports…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 10 Compliance Auditing (0-5). 0=not run, 2=has failures, 3=zero…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 11 Secure Development (0-5). 1=Trivy in build, 2=semgrep config,…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 12 Incident Response (0-5). 1=SOC exists, 2=Falco running,…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 4 Container Hardening (0-5). Baseline of 3 because docker-…]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 5 Runtime Protection (0-5). 1=module exists, 2=running with…]] - rationale - gateway/security/scanner_integration.py
@@ -56,7 +53,6 @@ members: 73
 - [[TestScoreNetworkSegmentation_1]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreRuntimeProtection_1]] - code - gateway/tests/test_scanner_integration.py
 - [[TestScoreSecretsManagement_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSecureDevelopment_1]] - code - gateway/tests/test_scanner_integration.py
 - [[Tests for gatewaysecurityscanner_integration.py — V9-T3 Scanner Aggregation.…]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Unknown bot_id with no config match falls through and returns all entries.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Write a fake image report file in the expected filename format.]] - rationale - gateway/tests/test_scanner_integration.py
@@ -73,13 +69,11 @@ members: 73
 - [[_score_incident_response()]] - code - gateway/security/scanner_integration.py
 - [[_score_logging_monitoring()]] - code - gateway/security/scanner_integration.py
 - [[_score_runtime_protection()]] - code - gateway/security/scanner_integration.py
-- [[_score_secure_development()]] - code - gateway/security/scanner_integration.py
 - [[_wazuh_clean()]] - code - gateway/tests/test_scanner_integration.py
 - [[_wazuh_not_run()]] - code - gateway/tests/test_scanner_integration.py
 - [[_write_image_report()]] - code - gateway/tests/test_scanner_integration.py
 - [[bot_id + config param restricts results to that bot's image.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[get_trivy_image_summaries()]] - code - gateway/security/scanner_integration.py
-- [[path_factory()]] - code - gateway/tests/test_scanner_integration.py
 - [[test_scanner_integration.py]] - code - gateway/tests/test_scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
@@ -90,16 +84,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_scanner_integration.py]]
-- 24 edges to [[_COMMUNITY_Any]]
+- 27 edges to [[_COMMUNITY_scanner_integration.py]]
+- 22 edges to [[_COMMUNITY_Any]]
 - 10 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
 - 5 edges to [[_COMMUNITY_get_wazuh_summary]]
 - 5 edges to [[_COMMUNITY_get_trivy_summary]]
 - 4 edges to [[_COMMUNITY_get_sbom]]
+- 2 edges to [[_COMMUNITY_get_clamav_summary]]
+- 2 edges to [[_COMMUNITY__score_secure_development]]
 
 ## Top bridge nodes
-- [[test_scanner_integration.py]] - degree 63, connects to 6 communities
+- [[test_scanner_integration.py]] - degree 63, connects to 8 communities
 - [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
 - [[_score_compliance_auditing()]] - degree 10, connects to 3 communities
-- [[Any_35]] - degree 16, connects to 2 communities
+- [[Any_32]] - degree 16, connects to 2 communities
 - [[_score_incident_response()]] - degree 9, connects to 2 communities

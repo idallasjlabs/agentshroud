@@ -8,7 +8,7 @@ members: 28
 **Members:** 28 nodes
 
 ## Members
-- [[dot-__init__()_188]] - code - gateway/tests/test_key_rotation.py
+- [[dot-__init__()_198]] - code - gateway/tests/test_key_rotation.py
 - [[dot-test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
 - [[dot-test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
 - [[dot-test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
@@ -31,7 +31,7 @@ members: 28
 - [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
 - [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
 - [[Tests for automated key rotation (R-22)]] - rationale - gateway/tests/test_key_rotation.py
-- [[asyncio_73]] - code
+- [[asyncio_75]] - code
 - [[test_credentials_health_endpoint()]] - code - gateway/tests/test_key_rotation.py
 - [[test_credentials_status_endpoint()]] - code - gateway/tests/test_key_rotation.py
 - [[test_key_rotation.py]] - code - gateway/tests/test_key_rotation.py
@@ -48,7 +48,7 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_KeyRotationConfig]]
 - 8 edges to [[_COMMUNITY_CredentialInfo]]
 - 3 edges to [[_COMMUNITY_KeyRotationManager]]
-- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_require_auth]]
 
 ## Top bridge nodes
 - [[test_key_rotation.py]] - degree 20, connects to 4 communities

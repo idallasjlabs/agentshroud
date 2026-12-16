@@ -9,7 +9,7 @@ members: 14
 
 ## Members
 - [[AgentShroud Security Proxy]] - document - docs/requirements/use-cases.md
-- [[Overview_48]] - document - docs/requirements/use-cases.md
+- [[Overview_47]] - document - docs/requirements/use-cases.md
 - [[UC-001 User Sends Message to Agent (PII Sanitization Flow)]] - document - docs/requirements/use-cases.md
 - [[UC-002 Agent Calls MCP Tool (Inspection + Permission Check)]] - document - docs/requirements/use-cases.md
 - [[UC-003 Agent Fetches Web Content (SSRF Check + Content Scan)]] - document - docs/requirements/use-cases.md

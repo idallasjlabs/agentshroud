@@ -17,9 +17,9 @@ members: 42
 - [[Output Format_58]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
 - [[Persona_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
 - [[Production-Specific Review Checks_3]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Purpose_34]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Purpose_35]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Purpose_36]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[Purpose_35]] - document - docker/config/openclaw/skills/i-mac/README.md
+- [[Purpose_36]] - document - docker/config/openclaw/skills/i-mc/README.md
+- [[Purpose_37]] - document - docker/config/openclaw/skills/i-mcpm/README.md
 - [[Quality Checklist_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
 - [[Related Skills_2]] - document - docker/config/openclaw/skills/i-mac/README.md
 - [[Related Skills_3]] - document - docker/config/openclaw/skills/i-mc/README.md

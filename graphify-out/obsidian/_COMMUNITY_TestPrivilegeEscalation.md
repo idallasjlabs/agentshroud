@@ -32,8 +32,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_Session]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 2 edges to [[_COMMUNITY_TestAuth]]
+- 1 edge to [[_COMMUNITY_PromptGuard]]
 - 1 edge to [[_COMMUNITY_SubagentMonitor]]
 - 1 edge to [[_COMMUNITY_ServerConfig]]
 

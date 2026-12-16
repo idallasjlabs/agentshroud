@@ -1,23 +1,23 @@
 ---
 type: community
-members: 86
+members: 85
 ---
 
 # test_e2e_proxy.py
 
-**Members:** 86 nodes
+**Members:** 85 nodes
 
 ## Members
-- [[dot-__init__()_66]] - code - gateway/proxy/sidecar.py
-- [[dot-__init__()_67]] - code - gateway/tests/test_e2e_proxy.py
-- [[dot-__init__()_68]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-__init__()_69]] - code - gateway/proxy/sidecar.py
+- [[dot-__init__()_70]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-__init__()_71]] - code - gateway/tests/test_e2e_proxy.py
 - [[dot-forward()]] - code - gateway/tests/test_e2e_proxy.py
 - [[dot-get_stats()_6]] - code - gateway/proxy/sidecar.py
-- [[dot-process_inbound()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[dot-process_outbound()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-process_inbound()_4]] - code - gateway/tests/test_e2e_proxy.py
+- [[dot-process_outbound()_3]] - code - gateway/tests/test_e2e_proxy.py
 - [[dot-scan()]] - code - gateway/proxy/sidecar.py
 - [[A pipeline-blocked outbound response must NOT be delivered. Regression test…]] - rationale - gateway/tests/test_e2e_proxy.py
-- [[Any_23]] - code
+- [[Any_25]] - code
 - [[Configure egress filter to block a domain — verify denied.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[E2E Proxy Pipeline Tests — verify security pipeline actually works. These tests…]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[Forwarder stub returning a canned bot response body.]] - rationale - gateway/tests/test_e2e_proxy.py
@@ -55,16 +55,15 @@ members: 86
 - [[Verify webhook receiver strips PII.]] - rationale - gateway/tests/test_e2e_proxy.py
 - [[_PassInboundPipeline]] - code - gateway/tests/test_e2e_proxy.py
 - [[_StubForwarder]] - code - gateway/tests/test_e2e_proxy.py
-- [[asyncio_27]] - code
+- [[asyncio_29]] - code
 - [[blocking_outbound()]] - code - gateway/tests/test_e2e_proxy.py
 - [[crashing_outbound()]] - code - gateway/tests/test_e2e_proxy.py
-- [[egress_filter()_1]] - code - gateway/tests/test_e2e_proxy.py
-- [[fixture_35]] - code
+- [[fixture_41]] - code
 - [[forwarder()]] - code - gateway/tests/test_e2e_proxy.py
 - [[pii_config()]] - code - gateway/tests/test_e2e_proxy.py
 - [[pipeline()]] - code - gateway/tests/test_e2e_proxy.py
 - [[prompt_guard()]] - code - gateway/tests/test_e2e_proxy.py
-- [[sanitizer()_2]] - code - gateway/tests/test_e2e_proxy.py
+- [[sanitizer()]] - code - gateway/tests/test_e2e_proxy.py
 - [[sidecar.py_2]] - code - gateway/proxy/sidecar.py
 - [[test_approval_queue_enforced()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_audit_chain_empty_valid()]] - code - gateway/tests/test_e2e_proxy.py
@@ -93,7 +92,7 @@ members: 86
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_webhook_receiver_processes()]] - code - gateway/tests/test_e2e_proxy.py
 - [[test_webhook_strips_pii()]] - code - gateway/tests/test_e2e_proxy.py
-- [[trust_manager()]] - code - gateway/tests/test_e2e_proxy.py
+- [[trust_manager()_1]] - code - gateway/tests/test_e2e_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -103,22 +102,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_PipelineAction]]
-- 8 edges to [[_COMMUNITY_SecurityPipeline]]
+- 13 edges to [[_COMMUNITY_test_security_audit.py]]
 - 7 edges to [[_COMMUNITY_UserSessionManager]]
-- 7 edges to [[_COMMUNITY_HTTPForwarder]]
-- 6 edges to [[_COMMUNITY_EgressFilter]]
-- 5 edges to [[_COMMUNITY_PIIConfig]]
+- 7 edges to [[_COMMUNITY_test_canary.py]]
+- 5 edges to [[_COMMUNITY_AuditChain]]
+- 4 edges to [[_COMMUNITY_PIISanitizer]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_EgressPolicy]]
+- 3 edges to [[_COMMUNITY_EgressFilterConfig]]
 - 3 edges to [[_COMMUNITY_PromptGuard]]
 - 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_EgressPolicy]]
 - 2 edges to [[_COMMUNITY_TrustConfig]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_ProgressiveTrustConfig]]
+- 1 edge to [[_COMMUNITY_EgressFilter]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
 
 ## Top bridge nodes
-- [[test_e2e_proxy.py]] - degree 63, connects to 12 communities
-- [[egress_filter()_1]] - degree 5, connects to 2 communities
+- [[test_e2e_proxy.py]] - degree 63, connects to 14 communities
 - [[test_inbound_outbound_both_audited()]] - degree 5, connects to 2 communities
-- [[trust_manager()]] - degree 4, connects to 2 communities
-- [[asyncio_27]] - degree 27, connects to 1 community
+- [[trust_manager()_1]] - degree 4, connects to 2 communities
+- [[asyncio_29]] - degree 27, connects to 1 community
+- [[test_webhook_outbound_block_withheld()]] - degree 7, connects to 1 community

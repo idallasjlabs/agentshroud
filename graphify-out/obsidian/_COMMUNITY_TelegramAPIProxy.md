@@ -1,11 +1,11 @@
 ---
 type: community
-members: 139
+members: 142
 ---
 
 # TelegramAPIProxy
 
-**Members:** 139 nodes
+**Members:** 142 nodes
 
 ## Members
 - [[dot-_active_bot_id()]] - code - gateway/proxy/telegram_proxy.py
@@ -15,6 +15,8 @@ members: 139
 - [[dot-_edit_telegram_message()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_emit_quarantine_event()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_enforce_group_workspace_access()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_extract_owner_target()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_extract_owner_target_resolved()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_filter_inbound_updates()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_find_blocked_group_command()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_forward_file_download()]] - code - gateway/proxy/telegram_proxy.py
@@ -32,7 +34,6 @@ members: 139
 - [[dot-_is_suppressed_outbound_payload()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_is_within_project_scope()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_collaborator_privacy_query()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_looks_like_command_enumeration_query()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_execution_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_file_metadata_question()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_looks_like_model_status_question()]] - code - gateway/proxy/telegram_proxy.py
@@ -46,6 +47,7 @@ members: 139
 - [[dot-_queue_collaborator_access_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_resolve_collaborator_mode()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_resolve_display_name()]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-_resolve_pending_username_target()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_send_collaborator_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_send_collaborator_safe_info_response()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_send_disclosure()]] - code - gateway/proxy/telegram_proxy.py
@@ -68,13 +70,12 @@ members: 139
 - [[dot-_telegram_kick_member()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-_username_for_bot()]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-attach_lockdown()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-get_stats()_16]] - code - gateway/proxy/telegram_proxy.py
+- [[dot-get_stats()_17]] - code - gateway/proxy/telegram_proxy.py
 - [[dot-proxy_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[Best-effort Telegram sender with bounded retries.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Best-effort async event emission for quarantine actions.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Build a GroupWorkspaceManager from current teamsRBAC config. Returns a fresh,…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Create a single-use invite link for a Telegram group. Returns URL or None.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Detect collaborator probes asking for direct commandtool inventories.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts asking about other userssessionsidentities.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator requests to run commands or perform direct execution.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect conceptual file-purpose questions without direct content requests.]] - rationale - gateway/proxy/telegram_proxy.py
@@ -96,6 +97,7 @@ members: 139
 - [[Notify a collaborator that a privileged command is not available.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Notify a collaborator they have exceeded the hourly rate limit.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Notify an unknownunapproved user they have exceeded the access request rate…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Parse owner command target as numeric id or known collaborator alias.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Per-request bot token for gateway-originated Telegram sends. Returns the token…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Per-request bot_id for activity tracking. Returns the bot_id set by…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Persist blocked inbound messages for admin review. Also records the block in…]] - rationale - gateway/proxy/telegram_proxy.py
@@ -104,6 +106,8 @@ members: 139
 - [[Queue owner approval request for unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Resolve a readable label for user id when available. Priority user self-set…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Resolve effective collaboration mode for a user. Resolution order 1. user-…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resolve owner target from pending-request username aliases (e.g., approve ana).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resolve target by id, static alias, or pending username alias. Resolution…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return (command, target bot username) a collaborator may not send, else (,…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return True if text has any keyword overlap with the user's project…]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return True if user_id has active (non-expired) immunity.]] - rationale - gateway/proxy/telegram_proxy.py
@@ -146,7 +150,6 @@ members: 139
 - [[_open_once_retried()]] - code - gateway/proxy/telegram_proxy.py
 - [[_persist_groups()]] - code - gateway/security/rbac_config.py
 - [[_read_chunks()]] - code - gateway/proxy/telegram_proxy.py
-- [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -156,64 +159,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 63 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 38 edges to [[_COMMUNITY_dot-_filter_outbound]]
-- 16 edges to [[_COMMUNITY_telegram_proxy.py]]
-- 11 edges to [[_COMMUNITY_normalize_input]]
-- 10 edges to [[_COMMUNITY_socrouter.py]]
-- 9 edges to [[_COMMUNITY_dot-_make_proxy]]
-- 9 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
-- 7 edges to [[_COMMUNITY_test_progressive_lockdown.py]]
-- 7 edges to [[_COMMUNITY_RBACConfig]]
-- 6 edges to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
+- 75 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 36 edges to [[_COMMUNITY_dot-_filter_outbound]]
+- 11 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 10 edges to [[_COMMUNITY_test_collaborator_responses.py]]
+- 9 edges to [[_COMMUNITY_telegram_proxy.py]]
+- 8 edges to [[_COMMUNITY_asyncio]]
+- 8 edges to [[_COMMUNITY_socrouter.py]]
+- 7 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 7 edges to [[_COMMUNITY_dot-_looks_like_safe_collaborator_info_query]]
 - 5 edges to [[_COMMUNITY_GroupRegistry]]
-- 5 edges to [[_COMMUNITY_TeamsConfig]]
+- 5 edges to [[_COMMUNITY__make_proxy]]
 - 5 edges to [[_COMMUNITY_dot-_s]]
+- 4 edges to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
 - 4 edges to [[_COMMUNITY_dot-_normalize_command_token]]
-- 4 edges to [[_COMMUNITY_dot-_extract_owner_target_resolved]]
 - 3 edges to [[_COMMUNITY_dot-_bot_is_mentioned]]
+- 3 edges to [[_COMMUNITY_test_progressive_lockdown.py]]
 - 3 edges to [[_COMMUNITY_dot-_is_group_message]]
 - 3 edges to [[_COMMUNITY_dot-_sanitize_reason]]
 - 3 edges to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 3 edges to [[_COMMUNITY_GroupWorkspaceManager]]
 - 3 edges to [[_COMMUNITY_dot-_extract_first_egress_target]]
-- 3 edges to [[_COMMUNITY_asyncio_5]]
-- 2 edges to [[_COMMUNITY_dot-test_activity_command_renders_entries]]
-- 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
+- 3 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_DelegationPrivilege]]
 - 2 edges to [[_COMMUNITY_TestTelegram400Retry]]
+- 2 edges to [[_COMMUNITY_TestInboundChokepointWiring]]
 - 2 edges to [[_COMMUNITY_RateLimiter]]
 - 2 edges to [[_COMMUNITY_TestTelegramDispatch]]
 - 2 edges to [[_COMMUNITY_dot-_is_valid_domain_name]]
 - 2 edges to [[_COMMUNITY_test_telegram_pipeline.py]]
 - 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 2 edges to [[_COMMUNITY_dot-_rewrite_known_runtime_errors]]
 - 2 edges to [[_COMMUNITY_TestReplayBufferOffsetParsing]]
 - 1 edge to [[_COMMUNITY_ApprovalMode]]
 - 1 edge to [[_COMMUNITY_TestParseModeStrippedAfterPIIRedaction]]
-- 1 edge to [[_COMMUNITY__make_update]]
-- 1 edge to [[_COMMUNITY_dot-test_unknown_user_always_gets_pending_or_rate_limit_notice]]
-- 1 edge to [[_COMMUNITY_TestOwnerMirrorCoalescing]]
-- 1 edge to [[_COMMUNITY_TestDefaultBotId]]
+- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_multipart_body]]
+- 1 edge to [[_COMMUNITY__wrap_response]]
 - 1 edge to [[_COMMUNITY_SlackAPIProxy]]
-- 1 edge to [[_COMMUNITY_MiddlewareResult]]
+- 1 edge to [[_COMMUNITY_TestFullAccessMiddlewareBypass]]
 - 1 edge to [[_COMMUNITY_TestMultiBotContextvarRouting]]
-- 1 edge to [[_COMMUNITY_asyncio_7]]
 - 1 edge to [[_COMMUNITY_TestOutboundScanUnification]]
-- 1 edge to [[_COMMUNITY_dot-test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice]]
+- 1 edge to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
+- 1 edge to [[_COMMUNITY_dot-test_collaborator_revoke_command_is_blocked]]
 - 1 edge to [[_COMMUNITY_read_secret]]
-- 1 edge to [[_COMMUNITY_test_edge_e2e_sdk.py]]
-- 1 edge to [[_COMMUNITY_GitGuard]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 1 edge to [[_COMMUNITY_FileSandboxConfig]]
 - 1 edge to [[_COMMUNITY_BotConfig]]
 - 1 edge to [[_COMMUNITY_dot-_teams_config]]
 - 1 edge to [[_COMMUNITY_TestWebSearchLog]]
-- 1 edge to [[_COMMUNITY_SecurityEvent]]
-- 1 edge to [[_COMMUNITY_MultiTurnTracker]]
+- 1 edge to [[_COMMUNITY_TestResponseConsistency]]
 - 1 edge to [[_COMMUNITY_TestComputeBotScorecard]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
-- [[TelegramAPIProxy]] - degree 217, connects to 50 communities
+- [[TelegramAPIProxy]] - degree 217, connects to 46 communities
 - [[dot-_filter_inbound_updates()]] - degree 100, connects to 13 communities
 - [[_persist_groups()]] - degree 10, connects to 3 communities
 - [[dot-_emit_quarantine_event()]] - degree 6, connects to 3 communities

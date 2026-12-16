@@ -20,10 +20,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_BlockingPipeline]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
 - 1 edge to [[_COMMUNITY_TestOutboundPipelineIntegration]]
 - 1 edge to [[_COMMUNITY__make_sanitizer]]
-- 1 edge to [[_COMMUNITY_asyncio_7]]
+- 1 edge to [[_COMMUNITY_asyncio_11]]
 
 ## Top bridge nodes
 - [[dot-test_form_outbound_pipeline_block_non_owner()]] - degree 6, connects to 4 communities

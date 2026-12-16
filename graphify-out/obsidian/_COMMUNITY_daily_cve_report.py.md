@@ -11,7 +11,7 @@ members: 31
 - [[dot-test_returns_false_when_file_missing()]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_returns_false_when_sent_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
 - [[dot-test_returns_true_when_sent_today()]] - code - gateway/tests/test_daily_cve_report.py
-- [[Any_50]] - code
+- [[Any_47]] - code
 - [[Background loop checks for new upstream agent CVEs once per day at report_hour…]] - rationale - gateway/security/daily_cve_report.py
 - [[Background loop pull the GHSA feed as source of truth once per day. This is a…]] - rationale - gateway/security/daily_cve_report.py
 - [[Background loop sends one CVE report per day at ``report_hour`` UTC. Runs…]] - rationale - gateway/security/daily_cve_report.py
@@ -50,18 +50,19 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_test_daily_cve_report.py]]
 - 4 edges to [[_COMMUNITY_asyncio_6]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_test_security_toolchain.py]]
+- 3 edges to [[_COMMUNITY_parse_trivy_output]]
 - 3 edges to [[_COMMUNITY_sync-cve-registry.py]]
 - 3 edges to [[_COMMUNITY_list_cve_agents]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 - 3 edges to [[_COMMUNITY_format_upstream_cve_alert]]
 - 2 edges to [[_COMMUNITY__make_report]]
 - 2 edges to [[_COMMUNITY__build_image_targets]]
 - 1 edge to [[_COMMUNITY_run_trivy_scan]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
 - [[daily_cve_report.py]] - degree 28, connects to 10 communities
-- [[Any_50]] - degree 6, connects to 4 communities
+- [[Any_47]] - degree 6, connects to 4 communities
 - [[run_upstream_cve_check()]] - degree 10, connects to 2 communities
 - [[get_agent_cve_source()]] - degree 6, connects to 2 communities
 - [[cve_report_scheduler()]] - degree 5, connects to 2 communities

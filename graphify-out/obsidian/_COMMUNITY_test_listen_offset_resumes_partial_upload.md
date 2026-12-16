@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_asyncio_8]]
+- 3 edges to [[_COMMUNITY_asyncio_9]]
 - 2 edges to [[_COMMUNITY_test_voice_gateway.py]]
 - 1 edge to [[_COMMUNITY_AsyncMock]]
 

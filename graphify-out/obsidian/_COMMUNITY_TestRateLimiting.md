@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MCPPermissionManager]]
+- 1 edge to [[_COMMUNITY_MCPProxy]]
 
 ## Top bridge nodes
 - [[TestRateLimiting]] - degree 4, connects to 1 community

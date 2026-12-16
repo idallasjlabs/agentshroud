@@ -48,8 +48,8 @@ members: 42
 - [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
 - [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
 - [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
-- [[fixture_100]] - code
-- [[patch_4]] - code
+- [[fixture_103]] - code
+- [[patch_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,7 +59,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_middleware.py]]
+- 5 edges to [[_COMMUNITY_PathIsolationManager]]
 
 ## Top bridge nodes
 - [[TestPathIsolationManager]] - degree 23, connects to 1 community

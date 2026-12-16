@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_SharedMemoryManager]]
 
 ## Top bridge nodes
 - [[TestGroupMemoryNamespaceIsolation]] - degree 7, connects to 1 community

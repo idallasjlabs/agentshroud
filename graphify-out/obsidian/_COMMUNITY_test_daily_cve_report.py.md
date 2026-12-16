@@ -55,7 +55,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
 - 1 edge to [[_COMMUNITY_dot-test_short_text_passes_through_unchanged]]
 - 1 edge to [[_COMMUNITY_sync-cve-registry.py]]
-- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
+- 1 edge to [[_COMMUNITY_parse_trivy_output]]
 
 ## Top bridge nodes
 - [[test_daily_cve_report.py]] - degree 35, connects to 12 communities

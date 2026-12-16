@@ -38,7 +38,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_TrustManager]]
 - 3 edges to [[_COMMUNITY_TrustConfig]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_TrustLevel]]
 - 1 edge to [[_COMMUNITY_AgentRegistry]]
 
 ## Top bridge nodes

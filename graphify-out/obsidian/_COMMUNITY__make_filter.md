@@ -1,11 +1,11 @@
 ---
 type: community
-members: 53
+members: 41
 ---
 
 # _make_filter
 
-**Members:** 53 nodes
+**Members:** 41 nodes
 
 ## Members
 - [[dot-test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
@@ -32,8 +32,6 @@ members: 53
 - [[dot-test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
 - [[dot-test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
-- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
-- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
 - [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
 - [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
 - [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
@@ -50,17 +48,7 @@ members: 53
 - [[TestLogging]] - code - gateway/tests/test_egress_filter.py
 - [[TestMonitorMode]] - code - gateway/tests/test_egress_filter.py
 - [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
-- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
-- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
 - [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
-- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
-- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
-- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
-- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,14 +58,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_EgressFilter]]
-- 11 edges to [[_COMMUNITY_EgressPolicy]]
-- 7 edges to [[_COMMUNITY_TestInteractiveApproval]]
-- 1 edge to [[_COMMUNITY_ApprovalMode]]
+- 14 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 6 edges to [[_COMMUNITY_EgressPolicy]]
+- 4 edges to [[_COMMUNITY_EgressFilter]]
+- 3 edges to [[_COMMUNITY_asyncio_7]]
 
 ## Top bridge nodes
-- [[test_egress_filter.py]] - degree 30, connects to 4 communities
-- [[_make_filter()]] - degree 32, connects to 3 communities
-- [[TestEnforceMode]] - degree 12, connects to 2 communities
-- [[TestIPRules]] - degree 11, connects to 2 communities
-- [[_make_deny_all_filter()]] - degree 9, connects to 2 communities
+- [[_make_filter()]] - degree 32, connects to 4 communities
+- [[TestEnforceMode]] - degree 12, connects to 3 communities
+- [[TestIPRules]] - degree 11, connects to 3 communities
+- [[TestEgressAttempt]] - degree 6, connects to 2 communities
+- [[TestLogging]] - degree 7, connects to 1 community

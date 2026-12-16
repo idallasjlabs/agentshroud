@@ -22,7 +22,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_KeyRotationConfig]]
-- 1 edge to [[_COMMUNITY_asyncio_1]]
+- 1 edge to [[_COMMUNITY_asyncio_3]]
 
 ## Top bridge nodes
 - [[TestStatusHelpers]] - degree 4, connects to 1 community

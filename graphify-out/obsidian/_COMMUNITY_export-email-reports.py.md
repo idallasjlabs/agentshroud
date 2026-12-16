@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[Export dated competitive-report .md files (the source content actually emailed…]] - rationale - scripts/export-email-reports.py
 - [[Parse --since into a UTC-aware datetime. Accepts 'YYYY-MM-DD' or 'YYYY-MM-DD…]] - rationale - scripts/export-email-reports.py
-- [[Path_10]] - code
+- [[Path_11]] - code
 - [[Why report .md source files stand in for a missing sent-mail ledger]] - rationale - scripts/export-email-reports.py
 - [[_list_report_files()]] - code - scripts/export-email-reports.py
 - [[_parse_since()]] - code - scripts/export-email-reports.py
@@ -28,7 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_export-bot-conversations.py]]
+- 1 edge to [[_COMMUNITY_export-bot-conversations.py]]
+- 1 edge to [[_COMMUNITY_export-telegram-history.py]]
 
 ## Top bridge nodes
-- [[_parse_since()]] - degree 6, connects to 1 community
+- [[_parse_since()]] - degree 6, connects to 2 communities

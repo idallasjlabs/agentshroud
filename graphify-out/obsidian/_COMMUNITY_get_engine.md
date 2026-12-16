@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # get_engine
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[dot-test_auto_detect_priority()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_explicit_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_explicit_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_explicit_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_invalid_runtime()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_no_runtime_available()]] - code - gateway/tests/test_runtime_engines.py
-- [[Return an appropriate container engine instance. Args preference Explicit…]] - rationale - gateway/runtime/__init__.py
-- [[TestGetEngine_1]] - code - gateway/tests/test_runtime_engines.py
-- [[get_engine()]] - code - gateway/runtime/__init__.py
+- [[get_engine]] - code - gateway/runtime/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,22 +16,3 @@ members: 9
 TABLE source_file, type FROM #community/get_engine
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_patch]]
-- 3 edges to [[_COMMUNITY_api.py]]
-- 2 edges to [[_COMMUNITY_ContainerEngine]]
-- 2 edges to [[_COMMUNITY_test_runtime_engines.py]]
-- 2 edges to [[_COMMUNITY_DockerEngine]]
-- 2 edges to [[_COMMUNITY_PodmanEngine]]
-- 2 edges to [[_COMMUNITY_AppleContainerEngine]]
-- 1 edge to [[_COMMUNITY_ServiceManager]]
-- 1 edge to [[_COMMUNITY_detect_runtime]]
-- 1 edge to [[_COMMUNITY_ApprovalRequest]]
-
-## Top bridge nodes
-- [[get_engine()]] - degree 19, connects to 9 communities
-- [[TestGetEngine_1]] - degree 10, connects to 4 communities
-- [[dot-test_auto_detect_priority()]] - degree 3, connects to 1 community
-- [[dot-test_explicit_apple()]] - degree 3, connects to 1 community
-- [[dot-test_explicit_docker()]] - degree 3, connects to 1 community

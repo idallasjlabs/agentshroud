@@ -8,7 +8,7 @@ members: 58
 **Members:** 58 nodes
 
 ## Members
-- [[dot-__post_init__()_2]] - code - gateway/security/trust_manager.py
+- [[dot-__post_init__()_1]] - code - gateway/security/trust_manager.py
 - [[dot-_shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
 - [[dot-build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
 - [[dot-test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
@@ -60,7 +60,7 @@ members: 58
 - [[TrustConfig]] - code - gateway/security/trust_manager.py
 - [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
 - [[build_full_mesh N-agent-scalable topology construction. Adding a 3rd4thNth…]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
-- [[fixture_66]] - code
+- [[fixture_64]] - code
 - [[manager()]] - code - gateway/tests/test_trust_manager.py
 - [[strict_config()]] - code - gateway/tests/test_trust_manager.py
 - [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
@@ -75,21 +75,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_TrustManager]]
-- 7 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 4 edges to [[_COMMUNITY_SecurityPipeline]]
+- 21 edges to [[_COMMUNITY_TrustManager]]
+- 11 edges to [[_COMMUNITY_TrustLevel]]
+- 4 edges to [[_COMMUNITY_asyncio_1]]
 - 3 edges to [[_COMMUNITY_TestTrustManager]]
-- 3 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
 - 2 edges to [[_COMMUNITY_test_redteam_probes.py]]
 - 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
 - 2 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
 - 2 edges to [[_COMMUNITY_AgentRegistry]]
 - 1 edge to [[_COMMUNITY_TestTrustProgression]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[TrustConfig]] - degree 38, connects to 9 communities
-- [[test_trust_manager.py]] - degree 16, connects to 4 communities
+- [[TrustConfig]] - degree 38, connects to 8 communities
+- [[test_trust_manager.py]] - degree 16, connects to 3 communities
 - [[dot-build_full_mesh()]] - degree 12, connects to 3 communities
 - [[TestTrustManagerHardened]] - degree 6, connects to 2 communities
 - [[TestBuildFullMesh]] - degree 14, connects to 1 community

@@ -49,8 +49,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_FileSandboxConfig]]
 - 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_TestPromptGuard]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
 
 ## Top bridge nodes
-- [[TestFileSandbox]] - degree 24, connects to 2 communities
+- [[TestFileSandbox]] - degree 24, connects to 4 communities

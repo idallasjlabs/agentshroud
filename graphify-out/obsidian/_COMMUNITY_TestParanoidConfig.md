@@ -39,12 +39,12 @@ members: 40
 - [[dot-test_telemetry_disabled()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_trust_manager_enabled()]] - code - gateway/tests/test_config_validation.py
 - [[Parse a .env file into a dict (ignoring comments and blanks).]] - rationale - gateway/tests/test_config_validation.py
-- [[Path_27]] - code
+- [[Path_30]] - code
 - [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
 - [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
 - [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
-- [[fixture_42]] - code
+- [[fixture_49]] - code
 - [[minimal.env should have reasonable defaults.]] - rationale - gateway/tests/test_config_validation.py
 - [[paranoid.env should enable ALL security features.]] - rationale - gateway/tests/test_config_validation.py
 - [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py

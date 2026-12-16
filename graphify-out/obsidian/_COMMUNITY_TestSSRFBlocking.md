@@ -18,7 +18,7 @@ members: 12
 - [[dot-test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_ipv6_loopback_blocked()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_localhost_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[dot-test_public_ip_allowed()_1]] - code - gateway/tests/test_web_proxy.py
+- [[dot-test_public_ip_allowed()]] - code - gateway/tests/test_web_proxy.py
 - [[TestSSRFBlocking]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_WebProxyConfig]]
 
 ## Top bridge nodes
 - [[TestSSRFBlocking]] - degree 12, connects to 1 community

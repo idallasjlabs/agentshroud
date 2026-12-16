@@ -101,13 +101,13 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_dot-test_gives_up_and_marks_sent_after_max_retries]]
 - 4 edges to [[_COMMUNITY_daily_cve_report.py]]
 - 3 edges to [[_COMMUNITY_TestUpstreamAlertDedup]]
-- 2 edges to [[_COMMUNITY_test_security_toolchain.py]]
+- 2 edges to [[_COMMUNITY_parse_trivy_output]]
 - 2 edges to [[_COMMUNITY_dot-test_short_text_passes_through_unchanged]]
 - 2 edges to [[_COMMUNITY__build_image_targets]]
 - 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
 - 1 edge to [[_COMMUNITY__t]]
 - 1 edge to [[_COMMUNITY_run_trivy_scan]]
-- 1 edge to [[_COMMUNITY_GatewayBackedProvider]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
 - 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes

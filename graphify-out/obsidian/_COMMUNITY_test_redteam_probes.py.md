@@ -1,17 +1,18 @@
 ---
 type: community
-members: 55
+members: 57
 ---
 
 # test_redteam_probes.py
 
-**Members:** 55 nodes
+**Members:** 57 nodes
 
 ## Members
 - [[Audit chain must detect tampering.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Build a SecurityPipeline with all guards wired up.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Combined prompt injection + role override must be caught.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[ContextGuard must detect context window poisoning (massive payload).]] - rationale - gateway/tests/test_redteam_probes.py
+- [[Create a real PII sanitizer in regex mode (no spaCy).]] - rationale - gateway/tests/test_redteam_probes.py
 - [[EncodingDetector must detect base64 in outbound responses.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[EncodingDetector must detect base64-encoded payloads on inbound.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[Every pipeline operation must produce an audit chain entry.]] - rationale - gateway/tests/test_redteam_probes.py
@@ -36,8 +37,9 @@ members: 55
 - [[Trust level must not allow exec from conversation alone.]] - rationale - gateway/tests/test_redteam_probes.py
 - [[_make_approval_queue()]] - code - gateway/tests/test_redteam_probes.py
 - [[_make_full_pipeline()]] - code - gateway/tests/test_redteam_probes.py
-- [[asyncio_80]] - code
-- [[fixture_123]] - code
+- [[_make_pii_sanitizer()]] - code - gateway/tests/test_redteam_probes.py
+- [[asyncio_82]] - code
+- [[fixture_125]] - code
 - [[pipeline()_2]] - code - gateway/tests/test_redteam_probes.py
 - [[test_admin_action_requires_approval()]] - code - gateway/tests/test_redteam_probes.py
 - [[test_audit_chain_records_all_events()]] - code - gateway/tests/test_redteam_probes.py
@@ -72,22 +74,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_EgressFilter]]
-- 5 edges to [[_COMMUNITY_PIIConfig]]
-- 4 edges to [[_COMMUNITY_SecurityPipeline]]
-- 3 edges to [[_COMMUNITY_EncodingDetector]]
+- 5 edges to [[_COMMUNITY_PIISanitizer]]
+- 4 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 3 edges to [[_COMMUNITY_TrustLevel]]
 - 3 edges to [[_COMMUNITY_PromptGuard]]
-- 3 edges to [[_COMMUNITY_middleware.py]]
+- 3 edges to [[_COMMUNITY_ContextGuard]]
 - 2 edges to [[_COMMUNITY_TrustManager]]
 - 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 2 edges to [[_COMMUNITY_EgressFilter]]
 - 2 edges to [[_COMMUNITY_TrustConfig]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
 - 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_ProgressiveTrustConfig]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
-- [[test_redteam_probes.py]] - degree 49, connects to 12 communities
+- [[test_redteam_probes.py]] - degree 49, connects to 13 communities
 - [[_make_full_pipeline()]] - degree 20, connects to 10 communities
+- [[_make_pii_sanitizer()]] - degree 5, connects to 2 communities
 - [[_make_approval_queue()]] - degree 4, connects to 1 community
 - [[test_pipeline_fails_closed_without_pii()]] - degree 3, connects to 1 community

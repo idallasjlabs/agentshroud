@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_app]]
+- 1 edge to [[_COMMUNITY_version_routes.py]]
 
 ## Top bridge nodes
 - [[TestVersionRoutes]] - degree 14, connects to 1 community

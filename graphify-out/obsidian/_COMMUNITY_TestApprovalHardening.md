@@ -8,7 +8,7 @@ members: 110
 **Members:** 110 nodes
 
 ## Members
-- [[dot-__init__()_96]] - code - gateway/security/approval_hardening.py
+- [[dot-__init__()_98]] - code - gateway/security/approval_hardening.py
 - [[dot-_check_description_parameter_mismatch()]] - code - gateway/security/approval_hardening.py
 - [[dot-_check_misleading_language()]] - code - gateway/security/approval_hardening.py
 - [[dot-_check_parameter_obfuscation()]] - code - gateway/security/approval_hardening.py
@@ -20,7 +20,7 @@ members: 110
 - [[dot-analyze_request()]] - code - gateway/security/approval_hardening.py
 - [[dot-config()_3]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-format_hardened_message()]] - code - gateway/security/approval_hardening.py
-- [[dot-get_stats()_10]] - code - gateway/security/approval_hardening.py
+- [[dot-get_stats()_9]] - code - gateway/security/approval_hardening.py
 - [[dot-hardening()]] - code - gateway/tests/test_approval_hardening.py
 - [[dot-is_request_in_cooldown()]] - code - gateway/security/approval_hardening.py
 - [[dot-record_denied_request()]] - code - gateway/security/approval_hardening.py
@@ -55,7 +55,7 @@ members: 110
 - [[dot-test_repeat_request_pattern_detection()]] - code - gateway/tests/test_approval_hardening.py
 - [[Analyze an approval request for potential deception or social engineering.…]] - rationale - gateway/security/approval_hardening.py
 - [[Anti-social-engineering hardening for approval queue.]] - rationale - gateway/security/approval_hardening.py
-- [[Any_36]] - code
+- [[Any_33]] - code
 - [[ApprovalHardening]] - code - gateway/security/approval_hardening.py
 - [[ApprovalHardeningConfig]] - code - gateway/security/approval_hardening.py
 - [[Check for misleading language patterns in description.]] - rationale - gateway/security/approval_hardening.py
@@ -115,8 +115,8 @@ members: 110
 - [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
 - [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
 - [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
-- [[fixture_70]] - code
-- [[patch_2]] - code
+- [[fixture_68]] - code
+- [[patch_3]] - code
 - [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
@@ -127,10 +127,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_middleware.py]]
+- 5 edges to [[_COMMUNITY_middleware.py]]
+- 4 edges to [[_COMMUNITY_run]]
 - 2 edges to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[ApprovalHardening]] - degree 26, connects to 2 communities
-- [[ApprovalHardeningConfig]] - degree 16, connects to 2 communities
+- [[ApprovalHardening]] - degree 26, connects to 3 communities
+- [[ApprovalHardeningConfig]] - degree 16, connects to 3 communities
 - [[approval_hardening.py]] - degree 6, connects to 1 community

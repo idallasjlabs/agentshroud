@@ -8,7 +8,7 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[dot-__init__()_17]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[dot-__init__()_18]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-_patch_http()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-read()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[dot-test_404_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
@@ -21,8 +21,8 @@ members: 15
 - [[TestHostOsHardening]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[TestIsContainerRunning]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[_FakeResp_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[boom()]] - code - gateway/tests/test_scanner_integration_coverage.py
 - [[boom()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[boom()_2]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 

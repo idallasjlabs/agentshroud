@@ -1,15 +1,13 @@
 ---
 type: community
-members: 101
+members: 94
 ---
 
 # TestConfigValidation
 
-**Members:** 101 nodes
+**Members:** 94 nodes
 
 ## Members
-- [[dot-__init__()_50]] - code - gateway/ingest_api/router.py
-- [[dot-filter()]] - code - gateway/ingest_api/lifespan.py
 - [[dot-test_chat_console_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_compose_sets_nemotron_local_model_overrides()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_empty_content_rejected()]] - code - gateway/tests/test_config_validation.py
@@ -26,7 +24,6 @@ members: 101
 - [[dot-test_invalid_source_rejected()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_invalid_target_url_rejected()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_lifespan_op_prewarm_guarded_against_pytest()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_main_compose_sets_openclaw_bind_lan_default()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_openclaw_patch_defaults_to_qwen_local_model()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_openclaw_patch_script_emits_per_chat_group_agents()]] - code - gateway/tests/test_config_validation.py
@@ -52,11 +49,11 @@ members: 101
 - [[dot-test_switch_model_script_uses_current_target_syntax()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_valid_forward_request()]] - code - gateway/tests/test_config_validation.py
 - [[dot-test_valid_router_url_accepted()]] - code - gateway/tests/test_config_validation.py
-- [[dot-validate_default_url()]] - code - gateway/ingest_api/config.py
-- [[dot-validate_targets()]] - code - gateway/ingest_api/config.py
+- [[An empty share-sheet payload is rejected before it reaches the pipeline.]] - rationale - gateway/tests/test_security.py
 - [[Bot startup should not load Anthropic secrets when Ollama local model is…]] - rationale - gateway/tests/test_config_validation.py
 - [[Chat console launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
 - [[Control center launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
+- [[ForwardRequest]] - code - gateway/ingest_api/models.py
 - [[GatewayConfig validation behavior.]] - rationale - gateway/tests/test_config_validation.py
 - [[HERMES_DASHBOARD_INSECURE may only be enabled with a loopback-only host…]] - rationale - gateway/tests/test_config_validation.py
 - [[Hermes Dockerfile must install xxd — terminal_tool hex dumps fail without it.]] - rationale - gateway/tests/test_config_validation.py
@@ -65,13 +62,8 @@ members: 101
 - [[Hermes must receive OPENAI_API_KEY from the shared openai_api_key Docker…]] - rationale - gateway/tests/test_config_validation.py
 - [[Hermes startup notifications must use X-AgentShroud-System 1 (bypasses content…]] - rationale - gateway/tests/test_config_validation.py
 - [[Init config should seed auth profiles for cloud providers and Ollama in local…]] - rationale - gateway/tests/test_config_validation.py
-- [[Initialize router Args config Router configuration]] - rationale - gateway/ingest_api/router.py
-- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
-- [[Lifespan filter should suppress repeated malformed HTTP warning noise.]] - rationale - gateway/tests/test_config_validation.py
-- [[LogRecord]] - code
 - [[Main compose stack should expose a single model-mode switch with localcloud…]] - rationale - gateway/tests/test_config_validation.py
 - [[Model switch helper should support local and major cloud providers.]] - rationale - gateway/tests/test_config_validation.py
-- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
 - [[Online notice must appear after readiness probes to avoid premature status…]] - rationale - gateway/tests/test_config_validation.py
 - [[OpenClaw SOUL.md must carry the same 'never blanket-refuse cannot connect'…]] - rationale - gateway/tests/test_config_validation.py
 - [[OpenClaw patch script should default to local Ollama but keep API adapter…]] - rationale - gateway/tests/test_config_validation.py
@@ -80,26 +72,23 @@ members: 101
 - [[Operator guidance should use valid switch_model target syntax (no legacy cloud…]] - rationale - gateway/tests/test_config_validation.py
 - [[Primary compose stack should bind OpenClaw gateway to lan by default for host…]] - rationale - gateway/tests/test_config_validation.py
 - [[Proxy CIDR fallback should include current 10.254 ranges plus legacy…]] - rationale - gateway/tests/test_config_validation.py
-- [[RouterConfig]] - code - gateway/ingest_api/config.py
-- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
-- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
+- [[Request to forward content through the gateway Received from iOS Shortcuts,…]] - rationale - gateway/ingest_api/models.py
 - [[Startup notification Telegram calls should be marked as system-originated.]] - rationale - gateway/tests/test_config_validation.py
 - [[Startup script should verify Telegrammodel readiness before sending online…]] - rationale - gateway/tests/test_config_validation.py
 - [[Startup wrapper should default OpenClaw bind to loopback unless explicitly…]] - rationale - gateway/tests/test_config_validation.py
 - [[Startupshutdown notifications should use minimal, non-identifying text.]] - rationale - gateway/tests/test_config_validation.py
-- [[Suppress noisy uvicorn warning spam for malformed probe traffic.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Test all valid sources are accepted]] - rationale - gateway/tests/test_security.py
+- [[Test that empty content is rejected]] - rationale - gateway/tests/test_security.py
+- [[Test that invalid source is rejected]] - rationale - gateway/tests/test_security.py
 - [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
 - [[TestConfigValidation]] - code - gateway/tests/test_config_validation.py
 - [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
-- [[Validate that default_url uses httphttps and targets an internal Docker host.…]] - rationale - gateway/ingest_api/config.py
-- [[Validate that each target URL uses httphttps and targets an internal Docker…]] - rationale - gateway/ingest_api/config.py
+- [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
 - [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
-- [[_DropInvalidHTTPRequestFilter]] - code - gateway/ingest_api/lifespan.py
-- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
 - [[agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-…]] - rationale - gateway/tests/test_config_validation.py
 - [[apply-patches.js must create per-chat group-{chatId} agents for the approval…]] - rationale - gateway/tests/test_config_validation.py
 - [[apply-patches.js must reference AGENTSHROUD_GROUP_CHAT_IDS (multi-group).…]] - rationale - gateway/tests/test_config_validation.py
-- [[field_validator_1]] - code
+- [[content_type is a closed Literal set; a shortcut cannot invent new types.]] - rationale - gateway/tests/test_security.py
 - [[openclaw init patch script must quarantine malformed JSON instead of exiting.]] - rationale - gateway/tests/test_config_validation.py
 - [[openclaw init patch script must remove unsupported gateway.model key.]] - rationale - gateway/tests/test_config_validation.py
 - [[openclaw init patch script must seed Telegram group allowlist when policy is…]] - rationale - gateway/tests/test_config_validation.py
@@ -107,8 +96,12 @@ members: 101
 - [[parametrize_7]] - code
 - [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied. The…]] - rationale - gateway/tests/test_config_validation.py
 - [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
-- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
-- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
+- [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
+- [[test_invalid_source_rejection()]] - code - gateway/tests/test_security.py
+- [[test_shortcut_empty_content_rejected()]] - code - gateway/tests/test_security.py
+- [[test_shortcut_rejects_unknown_content_type()]] - code - gateway/tests/test_security.py
+- [[test_shortcut_source_accepted()]] - code - gateway/tests/test_security.py
+- [[test_valid_sources()]] - code - gateway/tests/test_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -118,15 +111,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_lifespan.py]]
-- 16 edges to [[_COMMUNITY_AgentTarget]]
+- 11 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 9 edges to [[_COMMUNITY_fastapi]]
+- 6 edges to [[_COMMUNITY_forward.py]]
+- 4 edges to [[_COMMUNITY_AgentTarget]]
+- 4 edges to [[_COMMUNITY_test_main_simple.py]]
 - 4 edges to [[_COMMUNITY_TestParanoidConfig]]
-- 2 edges to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 3 edges to [[_COMMUNITY_test_forward_routing.py]]
+- 3 edges to [[_COMMUNITY_asyncio_8]]
+- 2 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[RouterConfig]] - degree 40, connects to 3 communities
-- [[test_config_validation.py]] - degree 9, connects to 2 communities
-- [[_install_uvicorn_warning_filter()]] - degree 4, connects to 2 communities
-- [[TestConfigValidation]] - degree 45, connects to 1 community
-- [[_DropInvalidHTTPRequestFilter]] - degree 6, connects to 1 community
+- [[ForwardRequest]] - degree 42, connects to 8 communities
+- [[test_config_validation.py]] - degree 9, connects to 3 communities
+- [[TestConfigValidation]] - degree 45, connects to 2 communities
+- [[test_empty_content_rejection()]] - degree 3, connects to 1 community
+- [[test_invalid_source_rejection()]] - degree 3, connects to 1 community

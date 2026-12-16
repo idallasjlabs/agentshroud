@@ -43,7 +43,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Path]]
+- 12 edges to [[_COMMUNITY_Path_1]]
 - 9 edges to [[_COMMUNITY__gate_fakes]]
 - 9 edges to [[_COMMUNITY__bash]]
 - 8 edges to [[_COMMUNITY__run_lock]]

@@ -1,43 +1,104 @@
 ---
 type: community
-members: 49
+members: 123
 ---
 
 # TestOutboundInfoFilter
 
-**Members:** 49 nodes
+**Members:** 123 nodes
 
 ## Members
+- [[dot-__init__()_56]] - code - gateway/security/outbound_filter.py
+- [[dot-_classify_response_risk()]] - code - gateway/security/outbound_filter.py
+- [[dot-_compile_patterns()]] - code - gateway/security/outbound_filter.py
+- [[dot-_has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-_is_allowed_for_trust()]] - code - gateway/security/outbound_filter.py
 - [[dot-_time_one_filter()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-filter_response()_1]] - code - gateway/security/outbound_filter.py
+- [[dot-get_stats()_4]] - code - gateway/security/outbound_filter.py
+- [[dot-setup_method()_7]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-setup_method()_8]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_admin_private_service_data_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_agentshroud_name_not_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_case_insensitive()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_code_block_filtering()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_collaborator_name_filtering()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_common_tools_not_filtered()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_comprehensive_attack_scenarios()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_context_aware_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_credential_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_custom_patterns()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_edge_cases()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_flagging_form()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_initialization_default()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_initialization_with_config()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_internal_url_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_legitimate_responses_not_matched()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_mcp_tool_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_monitor_mode()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_multiple_categories()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_operational_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_partial_xml_tool_tag_is_filtered()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_pattern_overlaps()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_performance()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_possessive_flagging()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_present_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_prevents_form()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_private_ip_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_progressive_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_real_world_agent_responses()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_redaction_applied()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_risk_classification()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_security_architecture_filtering()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_stats()_1]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_tailnet_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_tailscale_hostname_filtering()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_telegram_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_trust_level_overrides()]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_with_pii_sanitizer_compatibility()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_workspace_internal_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[A single match found by the outbound filter.]] - rationale - gateway/security/outbound_filter.py
 - [[Admin-private service references should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[AgentShroud brand name must pass through unredacted (Fix C).]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Any_20]] - code
+- [[Categories of information that may need filtering.]] - rationale - gateway/security/outbound_filter.py
+- [[Check if a disclosure category is permitted for the user's trust level. Default…]] - rationale - gateway/security/outbound_filter.py
+- [[Classify the risk level of a response based on info disclosure density.]] - rationale - gateway/security/outbound_filter.py
+- [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
+- [[Comprehensive tests for the Outbound Information Filter Tests all filtering…]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Enum_13]] - code
+- [[Filter agent response for sensitive information disclosure. Args…]] - rationale - gateway/security/outbound_filter.py
+- [[FilterMatch]] - code - gateway/security/outbound_filter.py
+- [[FilterResult_1]] - code - gateway/security/outbound_filter.py
+- [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
+- [[InfoCategory]] - code - gateway/security/outbound_filter.py
+- [[Initialize the outbound information filter. Args config Configuration…]] - rationale - gateway/security/outbound_filter.py
+- [[Integration tests with other security components.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Known collaborator names should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Main outbound information filtering engine. Uses compiled regex patterns to…]] - rationale - gateway/security/outbound_filter.py
+- [[Matched text is replaced with RESPONSE_FILTERED.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Normal helpful responses must NOT trigger the pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Original pattern exact past-tense form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Outbound Information Filter for AgentShroud Gateway Prevents disclosure of…]] - rationale - gateway/security/outbound_filter.py
+- [[OutboundInfoFilter]] - code - gateway/security/outbound_filter.py
+- [[Pattern is case-insensitive.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Pattern is in the OPERATIONAL category.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Possessive form AGENTSHROUD's behavioral analysis flagging.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Result of filtering agent response content.]] - rationale - gateway/security/outbound_filter.py
+- [[Set up test fixtures._3]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Split-fragment XML tags must still be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test adding custom filter patterns.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test against realistic attack scenarios.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test cases for the widened fabricated_security_notice pattern.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test context-aware user ID filtering.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test edge cases and boundary conditions.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filter initializes with custom configuration.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test filter initializes with default configuration.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test filter statistics.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test filtering with multiple information categories.]] - rationale - gateway/tests/test_outbound_filter.py
@@ -52,11 +113,24 @@ members: 49
 - [[Test that function_calls XML blocks are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test that internal URLs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test that internal file paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that monitor mode logs but doesn't redact.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that outbound filter works alongside PII sanitizer.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test that private IP addresses are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test that security module references are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that sensitive MCP tool names are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 - [[Test that tailnet IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that trust level overrides work correctly.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test with realistic agent response patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestFabricatedSecurityNotice]] - code - gateway/tests/test_outbound_filter.py
+- [[TestIntegration]] - code - gateway/tests/test_outbound_filter.py
 - [[TestOutboundInfoFilter]] - code - gateway/tests/test_outbound_filter.py
 - [[Workspace runtime paths should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[blocking suspicious code execution' variant.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[blocking' continuous form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[continues blocking' — adverb + gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[flagging' gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[outbound_filter.py]] - code - gateway/security/outbound_filter.py
+- [[test_outbound_filter.py]] - code - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,10 +140,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_OutboundInfoFilter]]
-- 1 edge to [[_COMMUNITY_outbound_filter.py]]
-- 1 edge to [[_COMMUNITY_dot-test_mcp_tool_filtering]]
-- 1 edge to [[_COMMUNITY_dot-test_agentshroud_name_not_redacted]]
+- 3 edges to [[_COMMUNITY_asyncio_1]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_PIISanitizer]]
 
 ## Top bridge nodes
-- [[TestOutboundInfoFilter]] - degree 34, connects to 4 communities
+- [[OutboundInfoFilter]] - degree 25, connects to 2 communities
+- [[outbound_filter.py]] - degree 9, connects to 2 communities
+- [[FilterResult_1]] - degree 5, connects to 2 communities

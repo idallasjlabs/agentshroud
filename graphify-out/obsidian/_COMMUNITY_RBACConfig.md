@@ -1,25 +1,24 @@
 ---
 type: community
-members: 175
+members: 156
 ---
 
 # RBACConfig
 
-**Members:** 175 nodes
+**Members:** 156 nodes
 
 ## Members
-- [[dot-__init__()_162]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-__init__()_163]] - code - gateway/security/rbac.py
-- [[dot-__init__()_164]] - code - gateway/soc/auth.py
-- [[dot-__init__()_165]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-__post_init__()_5]] - code - gateway/security/rbac_config.py
+- [[dot-__init__()_171]] - code - gateway/security/rbac.py
+- [[dot-__init__()_172]] - code - gateway/soc/auth.py
+- [[dot-__init__()_173]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-__post_init__()_6]] - code - gateway/security/rbac_config.py
 - [[dot-_build_permission_matrix()]] - code - gateway/security/rbac.py
 - [[dot-_build_tool_permissions()]] - code - gateway/security/rbac.py
 - [[dot-audit_privilege_change()]] - code - gateway/security/rbac.py
 - [[dot-can_user_manage_user()]] - code - gateway/security/rbac.py
-- [[dot-check_permission()]] - code - gateway/security/rbac.py
-- [[dot-check_permission()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-check_tool_permission()_1]] - code - gateway/security/rbac.py
+- [[dot-check_permission()_1]] - code - gateway/security/rbac.py
+- [[dot-check_permission()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[dot-check_tool_permission()_2]] - code - gateway/security/rbac.py
 - [[dot-get_role_hierarchy()]] - code - gateway/security/rbac.py
 - [[dot-get_user_permissions_summary()]] - code - gateway/security/rbac.py
 - [[dot-get_user_role()_1]] - code - gateway/security/rbac_config.py
@@ -31,8 +30,8 @@ members: 175
 - [[dot-list_users_and_roles()]] - code - gateway/security/rbac.py
 - [[dot-set_user_role()]] - code - gateway/security/rbac_config.py
 - [[dot-set_user_role()_1]] - code - gateway/security/rbac.py
-- [[dot-setup_method()_25]] - code - gateway/tests/test_rbac.py
-- [[dot-teardown_method()_4]] - code - gateway/tests/test_rbac.py
+- [[dot-setup_method()_26]] - code - gateway/tests/test_rbac.py
+- [[dot-teardown_method()_5]] - code - gateway/tests/test_rbac.py
 - [[dot-test_bearer_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_cookie_raw_bearer_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_default_config_initialization()]] - code - gateway/tests/test_rbac.py
@@ -74,8 +73,7 @@ members: 175
 - [[dot-test_wrong_bearer_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-test_x_soc_token_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[dot-wire_teams_config()]] - code - gateway/security/rbac_config.py
-- [[Any_62]] - code
-- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[Any_63]] - code
 - [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
 - [[Build tool tier permissions for each role.]] - rationale - gateway/security/rbac.py
 - [[Check if a user can use tools of a specific tier.]] - rationale - gateway/security/rbac.py
@@ -86,8 +84,7 @@ members: 175
 - [[Close sqlite-holding sub-modules so Python 3.13's GC does not finalize them…]] - rationale - gateway/tests/test_rbac.py
 - [[Configuration for Role-Based Access Control.]] - rationale - gateway/security/rbac_config.py
 - [[Constant-time comparison against the gateway shared secret.]] - rationale - gateway/soc/auth.py
-- [[Ensure the persistence store's parent directory exists. Returns False on…]] - rationale - gateway/security/rbac_config.py
-- [[Enum_31]] - code
+- [[Enum_32]] - code
 - [[Env overrides should drive runtime ownercollaborator identity.]] - rationale - gateway/tests/test_rbac.py
 - [[FastAPI dependency resolve Bearercookie token → user_id → role.]] - rationale - gateway/soc/auth.py
 - [[Get a summary of permissions for a user.]] - rationale - gateway/security/rbac.py
@@ -101,8 +98,6 @@ members: 175
 - [[Log privilege changes; emit WARNING for escalations (unusual patterns).]] - rationale - gateway/security/rbac.py
 - [[Merge group membership and admin IDs from TeamsConfig into RBAC. Called from…]] - rationale - gateway/security/rbac_config.py
 - [[Minimal RBAC stand-in with controllable check_permission results.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Pause a collaborator's bot access without removing their record (file-locked).…]] - rationale - gateway/security/rbac_config.py
-- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
 - [[PermissionResult]] - code - gateway/security/rbac.py
 - [[Public FastAPI dependency injected by SCL route handlers.]] - rationale - gateway/soc/auth.py
 - [[RBAC Configuration - Role-Based Access Control Configuration Defines user roles…]] - rationale - gateway/security/rbac_config.py
@@ -112,10 +107,7 @@ members: 175
 - [[RBACManager]] - code - gateway/security/rbac.py
 - [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
 - [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix). Applies…]] - rationale - gateway/security/rbac_config.py
-- [[Read persisted paused-collaborator IDs from disk. Owner-initiated manual pause…]] - rationale - gateway/security/rbac_config.py
-- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
 - [[Result of permission check.]] - rationale - gateway/security/rbac.py
-- [[Resume a paused collaborator's bot access (file-locked). Removes the UID from…]] - rationale - gateway/security/rbac_config.py
 - [[Return True if changing from_role → to_role represents an escalation.]] - rationale - gateway/security/rbac.py
 - [[Role]] - code - gateway/security/rbac_config.py
 - [[Role-Based Access Control Manager.]] - rationale - gateway/security/rbac.py
@@ -157,32 +149,21 @@ members: 175
 - [[TestSCLCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestVerifyBearer]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[Tool security tiers for RBAC permissions.]] - rationale - gateway/security/rbac_config.py
-- [[Tool-Level Access Control (v0.9.0 Tranche 2) Enforces per-user, per-group tool…]] - rationale - gateway/security/tool_acl.py
-- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
 - [[ToolTier]] - code - gateway/security/rbac_config.py
 - [[User roles in AgentShroud RBAC system. Hierarchy (highest to lowest) OWNER …]] - rationale - gateway/security/rbac_config.py
-- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
 - [[_FakeRBAC_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
 - [[_get_rbac_manager()]] - code - gateway/soc/auth.py
-- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
 - [[_resolve_caller()]] - code - gateway/soc/auth.py
 - [[_verify_bearer()]] - code - gateway/soc/auth.py
-- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
 - [[asyncio_63]] - code
 - [[get_caller()]] - code - gateway/soc/auth.py
-- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
 - [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
 - [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
-- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
-- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
 - [[rbac.py]] - code - gateway/security/rbac.py
 - [[rbac_config.py]] - code - gateway/security/rbac_config.py
 - [[socauth.py]] - code - gateway/soc/auth.py
-- [[str_16]] - code
+- [[str_18]] - code
 - [[test_rbac.py]] - code - gateway/tests/test_rbac.py
-- [[tool_acl.py]] - code - gateway/security/tool_acl.py
-- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -192,40 +173,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 54 edges to [[_COMMUNITY_socrouter.py]]
-- 26 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
-- 19 edges to [[_COMMUNITY_TeamsConfig]]
-- 11 edges to [[_COMMUNITY_middleware.py]]
+- 44 edges to [[_COMMUNITY_socrouter.py]]
+- 17 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 15 edges to [[_COMMUNITY_SharedMemoryManager]]
+- 14 edges to [[_COMMUNITY_telegram_proxy.py]]
 - 11 edges to [[_COMMUNITY_ws_soc_endpoint]]
-- 8 edges to [[_COMMUNITY_GroupRegistry]]
+- 9 edges to [[_COMMUNITY_ToolACLEnforcer]]
 - 8 edges to [[_COMMUNITY_MiddlewareManager]]
-- 7 edges to [[_COMMUNITY_test_tool_acl.py]]
-- 7 edges to [[_COMMUNITY_GroupRoleResolver]]
+- 8 edges to [[_COMMUNITY_GroupRegistry]]
 - 7 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 7 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 7 edges to [[_COMMUNITY_ContributorManager]]
 - 7 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 7 edges to [[_COMMUNITY_telegram_proxy.py]]
 - 7 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 6 edges to [[_COMMUNITY_run]]
 - 6 edges to [[_COMMUNITY_test_soc_edge.py]]
 - 5 edges to [[_COMMUNITY_UserSessionManager]]
 - 5 edges to [[_COMMUNITY_MCPPolicyEngine]]
+- 5 edges to [[_COMMUNITY_middleware.py]]
 - 5 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 4 edges to [[_COMMUNITY_SecurityPipeline]]
-- 4 edges to [[_COMMUNITY_MCPPermissionManager]]
+- 4 edges to [[_COMMUNITY_MCPProxy]]
 - 3 edges to [[_COMMUNITY_TestCollaboratorPersistence]]
-- 2 edges to [[_COMMUNITY_test_forward_stream.py]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
-- 1 edge to [[_COMMUNITY_RateLimiter]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_test_module_stats.py]]
-- 1 edge to [[_COMMUNITY_ApprovalRequest]]
-- 1 edge to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 3 edges to [[_COMMUNITY_GroupRoleResolver]]
+- 3 edges to [[_COMMUNITY_GroupWorkspaceManager]]
+- 2 edges to [[_COMMUNITY_forward.py]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_PIISanitizer]]
+- 1 edge to [[_COMMUNITY_AuditChain]]
+- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_EdgeStore]]
 
 ## Top bridge nodes
-- [[RBACConfig]] - degree 85, connects to 22 communities
-- [[rbac_config.py]] - degree 45, connects to 16 communities
+- [[RBACConfig]] - degree 85, connects to 26 communities
+- [[rbac_config.py]] - degree 45, connects to 18 communities
 - [[Role]] - degree 56, connects to 13 communities
 - [[socauth.py]] - degree 27, connects to 8 communities
-- [[rbac.py]] - degree 16, connects to 4 communities
+- [[RBACManager]] - degree 37, connects to 4 communities

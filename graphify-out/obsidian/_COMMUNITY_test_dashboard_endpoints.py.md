@@ -10,10 +10,10 @@ members: 21
 ## Members
 - [[Tests for dashboard API endpoints proxystatus, alertssummary, sshhosts,…]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[When pipeline exists, stats should reflect its data.]] - rationale - gateway/tests/test_dashboard_endpoints.py
-- [[asyncio_60]] - code
-- [[auth_headers()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[asyncio_61]] - code
+- [[auth_headers()_1]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[client()_14]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[fixture_95]] - code
+- [[fixture_99]] - code
 - [[tail parameter is clamped to 1-100.]] - rationale - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_empty()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
@@ -41,9 +41,9 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_LogBuffer]]
 - 3 edges to [[_COMMUNITY_dashboard_endpoints.py]]
 - 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
 - [[test_dashboard_endpoints.py]] - degree 24, connects to 4 communities

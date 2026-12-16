@@ -46,7 +46,7 @@ members: 40
 - [[find_transition_id()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
 - [[jira_dev_ticket.py]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
 - [[resolve_cloud_id()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
-- [[run()_2]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[run()_3]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
 - [[transition_issue()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
 
 ## Live Query (requires Dataview plugin)

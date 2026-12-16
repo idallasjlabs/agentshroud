@@ -12,10 +12,10 @@ members: 41
 - [[Build a system message with the current datetime for voice context.]] - rationale - voice_gateway/server.py
 - [[Build the per-device OTA token allowlist (SCRUM-58). Owner-gated rollout only…]] - rationale - voice_gateway/server.py
 - [[Constant-time allowlist check for an OTA ``token=`` value. Returns True when…]] - rationale - voice_gateway/server.py
-- [[Enum_17]] - code
-- [[FastAPI]] - code
+- [[Enum_16]] - code
+- [[FastAPI_2]] - code
 - [[Parse a spoken usetellaskswitch to modelagent command. Returns (kind,…]] - rationale - voice_gateway/server.py
-- [[Request_3]] - code
+- [[Request_4]] - code
 - [[Response]] - code
 - [[Return the requested volume (0-100, clamped) for a spoken set the volume…]] - rationale - voice_gateway/server.py
 - [[Send a heartbeat every 4 s to keep Tailscale Funnel relay and hotspot NAT alive.]] - rationale - voice_gateway/server.py
@@ -60,10 +60,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_test_voice_latency_guard.py]]
 - 3 edges to [[_COMMUNITY__call_llm_stream]]
-- 1 edge to [[_COMMUNITY_test_main_endpoints.py]]
+- 1 edge to [[_COMMUNITY_hermes_dashboard_ws_proxy]]
 - 1 edge to [[_COMMUNITY_tts.py]]
 - 1 edge to [[_COMMUNITY_test_voice_stt_model_ab.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 - 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes

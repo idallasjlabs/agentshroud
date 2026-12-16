@@ -8,7 +8,7 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[dot-__init__()_55]] - code - gateway/ingest_api/auth.py
+- [[dot-__init__()_58]] - code - gateway/ingest_api/auth.py
 - [[dot-check()_1]] - code - gateway/ingest_api/auth.py
 - [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -40,9 +40,9 @@ members: 40
 - [[fake_rate_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_rate_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[fake_rl_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_24]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_66]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_67]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_send()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_52]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_53]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[test_rate_limiter()]] - code - gateway/tests/test_security.py
 - [[test_rate_limiter_allows_requests()]] - code - gateway/tests/test_auth.py
 - [[test_rate_limiter_blocks_excess_requests()]] - code - gateway/tests/test_auth.py
@@ -57,20 +57,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY__wrap_response]]
-- 14 edges to [[_COMMUNITY__make_update]]
-- 8 edges to [[_COMMUNITY_test_security.py]]
-- 7 edges to [[_COMMUNITY_asyncio_5]]
-- 3 edges to [[_COMMUNITY_dot-_make_proxy]]
+- 26 edges to [[_COMMUNITY__wrap_response]]
+- 8 edges to [[_COMMUNITY_FakeRBAC]]
+- 8 edges to [[_COMMUNITY_fastapi]]
+- 8 edges to [[_COMMUNITY_asyncio]]
+- 2 edges to [[_COMMUNITY_telegram_proxy.py]]
+- 2 edges to [[_COMMUNITY_test_telegram_proxy_inbound.py]]
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
 - 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 1 edge to [[_COMMUNITY_RBACConfig]]
-- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
-- 1 edge to [[_COMMUNITY_dot-test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice]]
+- 1 edge to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
 
 ## Top bridge nodes
-- [[RateLimiter]] - degree 25, connects to 7 communities
+- [[RateLimiter]] - degree 25, connects to 6 communities
 - [[dot-test_collaborator_rate_limit_resets_after_window()]] - degree 10, connects to 4 communities
-- [[dot-test_owner_unaffected_by_collaborator_rate_limiter()]] - degree 9, connects to 4 communities
 - [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - degree 10, connects to 3 communities
 - [[dot-test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()]] - degree 10, connects to 3 communities
+- [[dot-test_collaborator_rate_limit_notice_retries_next_message_when_send_fails()]] - degree 10, connects to 3 communities

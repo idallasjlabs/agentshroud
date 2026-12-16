@@ -26,7 +26,7 @@ members: 60
 - [[dot-test_write_pin_refuses_an_absent_key()]] - code - gateway/tests/test_auto_remediate_cves.py
 - [[dot-test_write_pin_replaces_only_the_target_line()]] - code - gateway/tests/test_auto_remediate_cves.py
 - [[dot-test_write_pin_round_trips_through_read_pin()]] - code - gateway/tests/test_auto_remediate_cves.py
-- [[dot-to_dict()_12]] - code - scripts/auto_remediate_cves.py
+- [[dot-to_dict()_11]] - code - scripts/auto_remediate_cves.py
 - [[2026.7.1-2' is AgentShroud's own rebuild counter, not upstream semver. An…]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[Already-triaged entries are somebody's assessed verdict — a version bump…]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[An operator may cap how far forward an unattended job may jump.]] - rationale - gateway/tests/test_auto_remediate_cves.py
@@ -37,7 +37,7 @@ members: 60
 - [[Minimal registry entry shaped like agent_cve_registry.py's dicts.]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[No upstream fix means no version bump can honestly clear it.]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[Parse a dotted numeric version to a comparable tuple. A trailing ``-N`` on any…]] - rationale - scripts/auto_remediate_cves.py
-- [[Path_72]] - code
+- [[Path_73]] - code
 - [[Read one ``KEY=value`` pin from a versions.env-style file.]] - rationale - scripts/auto_remediate_cves.py
 - [[Reading and rewriting dockerversions.env.]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[RemediationPlan]] - code - scripts/auto_remediate_cves.py

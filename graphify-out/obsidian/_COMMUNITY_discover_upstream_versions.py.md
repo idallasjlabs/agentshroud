@@ -14,8 +14,8 @@ members: 43
 - [[Discover the latest upstream releases of the tools AgentShroud wraps. WHY THIS…]] - rationale - scripts/discover_upstream_versions.py
 - [[Merge each Dependabot PR whose CI is green into the run's branch, so its bump…]] - rationale - scripts/discover_upstream_versions.py
 - [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
-- [[Path_39]] - code
-- [[Pattern]] - code
+- [[Path_47]] - code
+- [[Pattern_1]] - code
 - [[Tag records for a Docker Hub repository, newest first (via curl). curl, not…]] - rationale - scripts/discover_upstream_versions.py
 - [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py
 - [[Tracked Dockerfiles and compose files — never doc copies of them.]] - rationale - scripts/discover_upstream_versions.py
@@ -46,7 +46,7 @@ members: 43
 - [[discover_upstream_versions.py]] - code - scripts/discover_upstream_versions.py
 - [[fetch_dockerhub_tags()]] - code - scripts/discover_upstream_versions.py
 - [[fetch_npm_versions()]] - code - scripts/discover_upstream_versions.py
-- [[main()_25]] - code - scripts/discover_upstream_versions.py
+- [[main()_27]] - code - scripts/discover_upstream_versions.py
 - [[merge_green_dependabot()]] - code - scripts/discover_upstream_versions.py
 - [[render_markdown()]] - code - scripts/discover_upstream_versions.py
 - [[run_inventory()]] - code - scripts/discover_upstream_versions.py

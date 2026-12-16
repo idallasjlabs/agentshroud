@@ -46,7 +46,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_test_voice_gateway.py]]
 - 8 edges to [[_COMMUNITY_mock_stream]]
-- 5 edges to [[_COMMUNITY_asyncio_8]]
+- 5 edges to [[_COMMUNITY_asyncio_9]]
 - 3 edges to [[_COMMUNITY_server.py]]
 
 ## Top bridge nodes

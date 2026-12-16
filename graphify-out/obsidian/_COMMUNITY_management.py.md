@@ -9,7 +9,7 @@ members: 39
 
 ## Members
 - [[AgentShroud Management Dashboard routes. All manage routes require…]] - rationale - gateway/web/management.py
-- [[BaseModel_2]] - code
+- [[BaseModel_4]] - code
 - [[EgressAllowlistResponse]] - code - gateway/web/management.py
 - [[EgressAllowlistUpdate]] - code - gateway/web/management.py
 - [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
@@ -37,12 +37,12 @@ members: 39
 - [[dashboard()]] - code - gateway/web/management.py
 - [[dashboard_main()]] - code - gateway/web/management.py
 - [[falco_dashboard()]] - code - gateway/web/management.py
-- [[get_2]] - code
+- [[get_4]] - code
 - [[get_egress_allowlist()]] - code - gateway/web/management.py
 - [[killswitch()]] - code - gateway/web/management.py
 - [[management.py]] - code - gateway/web/management.py
 - [[modules()]] - code - gateway/web/management.py
-- [[post_1]] - code
+- [[post_2]] - code
 - [[rotate_credential()]] - code - gateway/web/management.py
 - [[security_overview()]] - code - gateway/web/management.py
 - [[ssh()]] - code - gateway/web/management.py
@@ -56,13 +56,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_EgressFilter]]
+- 7 edges to [[_COMMUNITY_EgressFilterConfig]]
 - 4 edges to [[_COMMUNITY_KeyRotationConfig]]
 - 4 edges to [[_COMMUNITY_KeyRotationManager]]
-- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_require_auth]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_ApprovalRequest]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_fastapi]]
+- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
 - 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes

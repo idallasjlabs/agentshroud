@@ -19,8 +19,8 @@ members: 46
 - [[Sentence-chunked TTS synthesize() is called once per sentence; all PCM arrives…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[__aenter__()_7]] - code - gateway/tests/test_voice_gateway.py
 - [[__aexit__()_7]] - code - gateway/tests/test_voice_gateway.py
-- [[__init__()_23]] - code - gateway/tests/test_voice_gateway.py
-- [[_aiter_lines()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[__init__()_22]] - code - gateway/tests/test_voice_gateway.py
+- [[_aiter_lines()_2]] - code - gateway/tests/test_voice_gateway.py
 - [[_call_agent_stream POSTs to forwardstream and yields each sentence event as…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_call_agent_stream must POST to forwardstream with streamtrue, not the old…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…]] - rationale - gateway/tests/test_voice_gateway.py
@@ -29,18 +29,18 @@ members: 46
 - [[_mock_synthesize()]] - code - gateway/tests/test_voice_gateway.py
 - [[_mock_synthesize()_1]] - code - gateway/tests/test_voice_gateway.py
 - [[_sse_body()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_10]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_11]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_12]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_13]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_14]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_15]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_16]] - code - gateway/tests/test_voice_gateway.py
 - [[mock_stream()_17]] - code - gateway/tests/test_voice_gateway.py
 - [[mock_stream()_18]] - code - gateway/tests/test_voice_gateway.py
 - [[mock_stream()_19]] - code - gateway/tests/test_voice_gateway.py
 - [[mock_stream()_20]] - code - gateway/tests/test_voice_gateway.py
 - [[mock_stream()_21]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_22]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_23]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_24]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_25]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_26]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_27]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_28]] - code - gateway/tests/test_voice_gateway.py
 - [[stream()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_call_agent_read_timeout_returns_fallback()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_call_agent_stream_empty_stream_yields_nothing()]] - code - gateway/tests/test_voice_gateway.py
@@ -64,7 +64,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_test_voice_gateway.py]]
-- 11 edges to [[_COMMUNITY_asyncio_8]]
+- 11 edges to [[_COMMUNITY_asyncio_9]]
 - 8 edges to [[_COMMUNITY__call_llm_stream]]
 - 7 edges to [[_COMMUNITY_test_voice_latency_guard.py]]
 - 3 edges to [[_COMMUNITY_app]]

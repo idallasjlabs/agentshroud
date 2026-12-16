@@ -8,10 +8,10 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[dot-__init__()_107]] - code - gateway/proxy/web_content_scanner.py
+- [[dot-__init__()_110]] - code - gateway/proxy/web_content_scanner.py
 - [[dot-setUp()_1]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_billion_laughs_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[dot-test_case_insensitive()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[dot-test_case_insensitive()_1]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_detected_in_svg()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_detected_when_mislabelled_as_text()]] - code - gateway/tests/test_xml_dtd_control.py
 - [[dot-test_doctype_internal_subset_detected()]] - code - gateway/tests/test_xml_dtd_control.py
@@ -37,7 +37,7 @@ members: 32
 - [[The '' block inside DOCTYPE is what xmlParseInternalSubset parses.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[The distinction this whole control rests on.]] - rationale - gateway/tests/test_xml_dtd_control.py
 - [[WebContentScanner]] - code - gateway/proxy/web_content_scanner.py
-- [[str_10]] - code
+- [[str_12]] - code
 - [[test_xml_dtd_control.py]] - code - gateway/tests/test_xml_dtd_control.py
 - [[web_content_scanner.py]] - code - gateway/proxy/web_content_scanner.py
 
@@ -50,11 +50,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_ScanResult_1]]
-- 3 edges to [[_COMMUNITY_WebProxy]]
+- 3 edges to [[_COMMUNITY_web_proxy.py]]
 - 1 edge to [[_COMMUNITY_TestTriageClassLevelCoverage]]
 - 1 edge to [[_COMMUNITY_TestDefenseLayerVocabulary]]
-- 1 edge to [[_COMMUNITY_DNSFilterConfig]]
 - 1 edge to [[_COMMUNITY__t]]
+- 1 edge to [[_COMMUNITY_HTTPConnectProxy]]
 
 ## Top bridge nodes
 - [[WebContentScanner]] - degree 20, connects to 5 communities

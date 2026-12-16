@@ -1,17 +1,18 @@
 ---
 type: community
-members: 46
+members: 47
 ---
 
 # TestPromptGuard
 
-**Members:** 46 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[dot-guard()]] - code - gateway/tests/test_security_audit.py
 - [[dot-guard()_1]] - code - gateway/tests/test_security_audit.py
+- [[dot-guard()_2]] - code - gateway/tests/test_security_audit.py
+- [[dot-sandbox()]] - code - gateway/tests/test_security_audit.py
+- [[dot-sanitizer()_2]] - code - gateway/tests/test_security_audit.py
 - [[dot-sanitizer()_3]] - code - gateway/tests/test_security_audit.py
-- [[dot-store()_3]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_base64_injection()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_clean_conversation()]] - code - gateway/tests/test_security_audit.py
 - [[dot-test_clean_message_not_blocked()]] - code - gateway/tests/test_security_audit.py
@@ -53,7 +54,7 @@ members: 46
 - [[TestPromptGuard]] - code - gateway/tests/test_security_audit.py
 - [[Token boundary attack.]] - rationale - gateway/tests/test_security_audit.py
 - [[URL-based indirect injection.]] - rationale - gateway/tests/test_security_audit.py
-- [[fixture_97]] - code
+- [[fixture_101]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,18 +64,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_test_security_audit.py]]
+- 2 edges to [[_COMMUNITY_FileSandboxConfig]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
 - 2 edges to [[_COMMUNITY_PromptGuard]]
-- 2 edges to [[_COMMUNITY_deep_security_test]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_TestPIIDetection]]
+- 1 edge to [[_COMMUNITY_PIISanitizer]]
+- 1 edge to [[_COMMUNITY_TokenValidator]]
+- 1 edge to [[_COMMUNITY_TestFileSandbox]]
+- 1 edge to [[_COMMUNITY_TestAuth]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
 - 1 edge to [[_COMMUNITY_EnvironmentGuard]]
-- 1 edge to [[_COMMUNITY_KeyVaultConfig]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_LogSanitizer]]
+- 1 edge to [[_COMMUNITY_TestCryptography]]
 
 ## Top bridge nodes
+- [[dot-sandbox()]] - degree 4, connects to 3 communities
+- [[dot-sanitizer()_3]] - degree 4, connects to 3 communities
 - [[TestPromptGuard]] - degree 19, connects to 2 communities
 - [[TestContextGuard_1]] - degree 14, connects to 2 communities
-- [[fixture_97]] - degree 8, connects to 2 communities
-- [[dot-token_validator()]] - degree 3, connects to 2 communities
-- [[dot-store()_3]] - degree 3, connects to 2 communities
+- [[fixture_101]] - degree 8, connects to 2 communities

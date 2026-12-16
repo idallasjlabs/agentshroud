@@ -37,8 +37,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_EgressFilter]]
-- 1 edge to [[_COMMUNITY_GitGuard]]
+- 8 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 1 edge to [[_COMMUNITY_FileSandboxConfig]]
 
 ## Top bridge nodes
 - [[TestEgressConfigDefaultEnforce]] - degree 3, connects to 2 communities

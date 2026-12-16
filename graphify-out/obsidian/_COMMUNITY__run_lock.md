@@ -10,7 +10,7 @@ members: 9
 ## Members
 - [[_age()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_run_lock()]] - code - gateway/tests/test_docker_overload_guards.py
-- [[parametrize_10]] - code
+- [[parametrize_11]] - code
 - [[test_exit_never_removes_another_runs_lock()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[test_lock_is_released_after_a_normal_run()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[test_lock_of_a_dead_owner_is_taken_over_at_once()]] - code - gateway/tests/test_docker_overload_guards.py
@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_test_docker_overload_guards.py]]
-- 2 edges to [[_COMMUNITY_Path]]
+- 2 edges to [[_COMMUNITY_Path_1]]
 - 1 edge to [[_COMMUNITY__bash]]
 
 ## Top bridge nodes

@@ -14,14 +14,14 @@ members: 34
 - [[__getattr__()]] - code - gateway/tests/test_edge_fuzz.py
 - [[_keys()]] - code - gateway/tests/test_edge_fuzz.py
 - [[boom()_16]] - code - gateway/tests/test_edge_fuzz.py
-- [[fixture_111]] - code
+- [[fixture_114]] - code
 - [[given]] - code
 - [[handler()_6]] - code - gateway/tests/test_edge_fuzz.py
 - [[handler()_7]] - code - gateway/tests/test_edge_fuzz.py
 - [[inner()]] - code - gateway/tests/test_edge_fuzz.py
 - [[method()_1]] - code - gateway/tests/test_edge_fuzz.py
 - [[no_exec()]] - code - gateway/tests/test_edge_fuzz.py
-- [[parametrize_26]] - code
+- [[parametrize_27]] - code
 - [[permissive()]] - code - gateway/tests/test_edge_fuzz.py
 - [[test_control_characters_rejected_in_single_line_fields()]] - code - gateway/tests/test_edge_fuzz.py
 - [[test_control_characters_rejected_in_task()]] - code - gateway/tests/test_edge_fuzz.py
@@ -52,12 +52,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_EnvelopeSigner]]
-- 3 edges to [[_COMMUNITY_GatewayBackedProvider]]
-- 2 edges to [[_COMMUNITY_test_edge_facades.py]]
+- 3 edges to [[_COMMUNITY_test_edge_service_routes.py]]
+- 2 edges to [[_COMMUNITY_facades.py]]
 - 2 edges to [[_COMMUNITY_ObsidianVault]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_ApprovalRequest]]
+- 1 edge to [[_COMMUNITY_fastapi]]
 - 1 edge to [[_COMMUNITY_descriptors.py]]
+- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
 
 ## Top bridge nodes
 - [[test_edge_fuzz.py]] - degree 28, connects to 7 communities

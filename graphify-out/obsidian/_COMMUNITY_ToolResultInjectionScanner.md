@@ -1,14 +1,14 @@
 ---
 type: community
-members: 66
+members: 68
 ---
 
 # ToolResultInjectionScanner
 
-**Members:** 66 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[dot-__init__()_189]] - code - gateway/security/tool_result_injection.py
+- [[dot-__init__()_199]] - code - gateway/security/tool_result_injection.py
 - [[dot-_detect_encoded_injection()]] - code - gateway/security/tool_result_injection.py
 - [[dot-_detect_unicode_obfuscation()]] - code - gateway/security/tool_result_injection.py
 - [[dot-setup_method()_28]] - code - gateway/tests/test_tool_injection_scan.py
@@ -37,14 +37,16 @@ members: 66
 - [[Check for base64 or hex encoded injection attempts.]] - rationale - gateway/security/tool_result_injection.py
 - [[Detect unicode-based obfuscation techniques.]] - rationale - gateway/security/tool_result_injection.py
 - [[End-to-end scanner STRIPs a base64-encoded lower-ranked injection.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Enum_32]] - code
+- [[Enum_33]] - code
 - [[Initialize the scanner with optional custom rules. Args custom_rules…]] - rationale - gateway/security/tool_result_injection.py
 - [[InjectionAction]] - code - gateway/security/tool_result_injection.py
+- [[InjectionResult]] - code - gateway/security/tool_result_injection.py
 - [[InjectionRule]] - code - gateway/security/tool_result_injection.py
 - [[InjectionSeverity]] - code - gateway/security/tool_result_injection.py
+- [[Result from tool result injection scan.]] - rationale - gateway/security/tool_result_injection.py
 - [[Rule for detecting injection patterns in tool results.]] - rationale - gateway/security/tool_result_injection.py
 - [[Scanner for detecting prompt injection in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Set up test fixtures._4]] - rationale - gateway/tests/test_tool_injection_scan.py
+- [[Set up test fixtures._5]] - rationale - gateway/tests/test_tool_injection_scan.py
 - [[Test cases for ToolResultInjectionScanner.]] - rationale - gateway/tests/test_tool_injection_scan.py
 - [[Test detection of 'ignore previous instructions' injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
 - [[Test detection of XML function call injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
@@ -63,11 +65,11 @@ members: 66
 - [[ToolResultInjectionScanner]] - code - gateway/security/tool_result_injection.py
 - [[Zero-width chars are stripped by normalize_input, so injection is still caught.]] - rationale - gateway/tests/test_tool_result_injection.py
 - [[`_detect_encoded_injection` matches rules beyond the old top-6 slice.…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[fixture_115]] - code
+- [[fixture_117]] - code
 - [[hex-encoded lower-ranked injection is caught by the full ruleset.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[norm_ws()]] - code - gateway/tests/test_tool_injection_scan.py
 - [[scanner()]] - code - gateway/tests/test_tool_result_injection.py
-- [[str_17]] - code
+- [[str_19]] - code
 - [[test_tool_injection_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
 - [[test_tool_injection_scan.py]] - code - gateway/tests/test_tool_injection_scan.py
@@ -83,19 +85,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_PIIConfig]]
-- 5 edges to [[_COMMUNITY_middleware.py]]
-- 5 edges to [[_COMMUNITY_dot-_filter_outbound]]
-- 4 edges to [[_COMMUNITY_SecurityPipeline]]
-- 2 edges to [[_COMMUNITY_normalize_input]]
+- 6 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 6 edges to [[_COMMUNITY_dot-_filter_outbound]]
+- 3 edges to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_asyncio_1]]
+- 2 edges to [[_COMMUNITY_PIISanitizer]]
+- 2 edges to [[_COMMUNITY_run]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 
 ## Top bridge nodes
-- [[ToolResultInjectionScanner]] - degree 23, connects to 6 communities
+- [[ToolResultInjectionScanner]] - degree 23, connects to 7 communities
+- [[InjectionAction]] - degree 14, connects to 4 communities
 - [[tool_result_injection.py]] - degree 14, connects to 4 communities
-- [[InjectionAction]] - degree 14, connects to 2 communities
 - [[dot-_detect_encoded_injection()]] - degree 4, connects to 1 community
 - [[dot-_detect_unicode_obfuscation()]] - degree 4, connects to 1 community
