@@ -12,7 +12,7 @@ tags:
 # A2AProxy
 
 ## Connections
-- [[dot-__init__()_225]] - `method` [EXTRACTED]
+- [[dot-__init__()_151]] - `method` [EXTRACTED]
 - [[dot-_audit()_1]] - `method` [EXTRACTED]
 - [[dot-_record_trust_violation()]] - `method` [EXTRACTED]
 - [[dot-extract_text_for_pii_scan()]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[Terminates inbound A2A HTTP requests, enforces policy, forwards. Usage proxy…]] - `rationale_for` [EXTRACTED]
 - [[ViolationType]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
-- [[proxy()_3]] - `uses` [INFERRED]
+- [[proxy()_2]] - `uses` [INFERRED]
 - [[test_a2a_integration.py]] - `imports` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `imports` [EXTRACTED]

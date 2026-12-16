@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2026
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Feedback Guidelines_4]] - document - .omp/agents/i-cr.md
-- [[Output Format_61]] - document - .omp/agents/i-cr.md
-- [[Production-Specific Review Checks_4]] - document - .omp/agents/i-cr.md
-- [[Review Principles_4]] - document - .omp/agents/i-cr.md
-- [[Role_156]] - document - .omp/agents/i-cr.md
-- [[Skill Code Review (CR)_4]] - document - .omp/agents/i-cr.md
-- [[i-cr_2]] - document - .omp/agents/i-cr.md
+- [[Authentication_1]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Option 1 GitHub Login]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Option 2 Personal Access Token]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +18,9 @@ members: 7
 TABLE source_file, type FROM #community/Community_2026
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Authentication_1]] - degree 3, connects to 1 community

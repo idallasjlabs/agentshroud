@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1391
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Trillian Host Compose Override]] - document - docker/docker-compose.agentshroud-bot.trillian.yml
-- [[upgrade.sh]] - code - docker/upgrade.sh
-- [[upgrade.sh script]] - code - docker/upgrade.sh
+- [[Auth Methods]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Current Usage]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Key Features]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Purpose_79]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Related Notes_47]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[Security Note_1]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[python-jose_1]] - document - docs/vault/05 - Dependencies/python-jose.md
+- [[python-jose]] - document - docs/vault/05 - Dependencies/python-jose.md
 
 ## Live Query (requires Dataview plugin)
 

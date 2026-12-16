@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_pipeline.py"
+community: "TokenValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/TokenValidator
 ---
 
 # Exception
 
 ## Connections
-- [[_Denied]] - `inherits` [EXTRACTED]
+- [[TokenError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/TokenValidator

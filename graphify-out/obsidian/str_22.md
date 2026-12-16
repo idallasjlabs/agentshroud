@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "LockdownLevel"
+community: "soc/router.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/soc/routerpy
 ---
 
 # str
 
 ## Connections
-- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[Action]] - `inherits` [EXTRACTED]
+- [[Resource]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

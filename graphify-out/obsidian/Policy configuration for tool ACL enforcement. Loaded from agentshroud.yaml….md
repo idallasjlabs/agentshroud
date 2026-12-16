@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "test_tool_acl.py"
+community: "RBACConfig"
 location: "L171"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/RBACConfig
 ---
 
 # Policy configuration for tool ACL enforcement. Loaded from agentshroud.yaml…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ToolACLConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

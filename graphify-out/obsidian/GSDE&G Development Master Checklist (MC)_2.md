@@ -1,21 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mc/README.md"
+source_file: "docker/config/hermes/skills/i-mc/README.md"
 type: "document"
-community: "openclaw/skills/i-cr/SKILL.md"
+community: "GSDE&G Development Master Checklist (MC)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-cr/SKILLmd
+  - community/GSDEG_Development_Master_Checklist_MC
 ---
 
 # GSDE&G Development Master Checklist (MC)
 
 ## Connections
-- [[Purpose_167]] - `contains` [EXTRACTED]
-- [[Related Skills_110]] - `contains` [EXTRACTED]
-- [[Usage_124]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-mcREADME]] - `contains` [EXTRACTED]
+- [[Purpose_76]] - `contains` [EXTRACTED]
+- [[Related Skills_39]] - `contains` [EXTRACTED]
+- [[Usage_46]] - `contains` [EXTRACTED]
+- [[hermesskillsi-mcREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_MC

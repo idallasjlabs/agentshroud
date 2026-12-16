@@ -9,7 +9,7 @@ members: 8
 
 ## Members
 - [[_mode()]] - code - scripts/smoke.d/test-edge-keygen.sh
-- [[check()_3]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[check()_2]] - code - scripts/smoke.d/test-edge-keygen.sh
 - [[ensure_keychain()]] - code - scripts/smoke.d/test-edge-keygen.sh
 - [[get_secret()]] - code - scripts/smoke.d/test-edge-keygen.sh
 - [[keychain_get()]] - code - scripts/smoke.d/test-edge-keygen.sh

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/apollo/SKILL.md"
+source_file: ".omp/agents/daedalus.md"
 type: "document"
-community: "Technical Specification"
-location: "L8"
+community: "Daedalus — Concept Illustrator"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Role
 
 ## Connections
-- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

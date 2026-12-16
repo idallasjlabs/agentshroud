@@ -11,7 +11,7 @@ members: 27
 - [[dot-_has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
-- [[dot-test_case_insensitive()_3]] - code - gateway/tests/test_outbound_filter.py
+- [[dot-test_case_insensitive()_2]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
 - [[dot-test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
@@ -44,8 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_OutboundInfoFilter]]
 - 2 edges to [[_COMMUNITY_outbound_filter.py]]
+- 2 edges to [[_COMMUNITY_OutboundInfoFilter]]
 
 ## Top bridge nodes
 - [[TestFabricatedSecurityNotice]] - degree 19, connects to 2 communities

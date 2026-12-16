@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_e2e_watchtower.py"
+source_file: "gateway/tests/test_pipeline_unit.py"
 type: "code"
-community: "PIISanitizer"
-location: "L164"
+community: "asyncio"
+location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/asyncio
 ---
 
 # .test_clean_response_passes_unchanged()
 
 ## Connections
-- [[TestE2E03OutboundPIIRedaction]] - `method` [EXTRACTED]
-- [[asyncio_7]] - `references` [EXTRACTED]
+- [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `method` [EXTRACTED]
+- [[asyncio_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/asyncio

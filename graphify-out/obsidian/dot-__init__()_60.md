@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/audit_export.py"
+source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "test_audit_export.py"
-location: "L28"
+community: "_HeadFakeClient"
+location: "L818"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_audit_exportpy
+  - community/_HeadFakeClient
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_default_jsonld_context()]] - `calls` [EXTRACTED]
-- [[AuditExportConfig]] - `method` [EXTRACTED]
+- [[_HeadFakeClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_audit_exportpy
+#graphify/code #graphify/EXTRACTED #community/_HeadFakeClient

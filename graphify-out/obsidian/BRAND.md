@@ -12,7 +12,7 @@ tags:
 # BRAND.md
 
 ## Connections
-- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
-- [[TRADEMARK_2]] - `references` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
+- [[TRADEMARK_1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

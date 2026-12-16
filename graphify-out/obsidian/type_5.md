@@ -1,17 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "opencode.json"
 type: "code"
-community: "allowed_hours"
-location: "L66"
+community: "mcp"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/allowed_hours
+  - community/mcp
 ---
 
 # type
 
 ## Connections
-- [[end]] - `contains` [EXTRACTED]
+- [[atlassian-agentshroud]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/allowed_hours
+#graphify/code #graphify/EXTRACTED #community/mcp

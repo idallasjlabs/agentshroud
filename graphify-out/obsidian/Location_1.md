@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/weather/SKILL.md"
+source_file: "skills/openclaw/session-logs/SKILL.md"
 type: "document"
-community: "Weather Skill"
-location: "L32"
+community: "Common Queries"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Weather_Skill
+  - community/Common_Queries
 ---
 
 # Location
 
 ## Connections
-- [[Weather Skill]] - `contains` [EXTRACTED]
+- [[session-logs]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Weather_Skill
+#graphify/document #graphify/EXTRACTED #community/Common_Queries

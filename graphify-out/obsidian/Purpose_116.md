@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/socrates/README.md"
+source_file: "docker/config/openclaw/skills/i-socrates/README.md"
 type: "document"
 community: "Socrates — Dialogue Architect"
 location: "L6"
@@ -12,6 +12,6 @@ tags:
 # Purpose
 
 ## Connections
-- [[Socrates — Dialogue Architect_1]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "rationale"
-community: "SkillGuard"
+community: "ScanResult"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SkillGuard
+  - community/ScanResult
 ---
 
 # SkillGuard preflight CLI — ``python -m gateway.skills.scan <source>``…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[scan.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SkillGuard
+#graphify/rationale #graphify/EXTRACTED #community/ScanResult

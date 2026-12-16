@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ci.agent.md"
+source_file: ".cursor/agents/i-ci.md"
 type: "document"
-community: "Community 2233"
-location: "L11"
+community: "Community 2104"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2233
+  - community/Community_2104
 ---
 
 # Skill: ci
 
 ## Connections
-- [[i-ci.agent]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-ci]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2233
+#graphify/document #graphify/EXTRACTED #community/Community_2104

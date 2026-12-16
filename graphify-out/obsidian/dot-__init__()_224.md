@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/killswitch_monitor.py"
+source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "KillSwitchConfig"
-location: "L37"
+community: "test_soc_realtime_coverage.py"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/test_soc_realtime_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-from_env()_3]] - `calls` [EXTRACTED]
-- [[Any_86]] - `references` [EXTRACTED]
-- [[KillSwitchConfig]] - `references` [EXTRACTED]
-- [[KillSwitchMonitor]] - `method` [EXTRACTED]
+- [[PermissionResult]] - `calls` [EXTRACTED]
+- [[_FakeRBAC_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

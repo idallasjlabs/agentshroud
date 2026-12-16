@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill devsecops]] - document - .agents/agents/i-devsecops.md
-- [[i-devsecops]] - document - .agents/agents/i-devsecops.md
+- [[.test_context_aware_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test context-aware user ID filtering.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_2216
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1410]]
+
+## Top bridge nodes
+- [[.test_context_aware_user_id_filtering()]] - degree 2, connects to 1 community

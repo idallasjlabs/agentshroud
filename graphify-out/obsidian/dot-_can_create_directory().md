@@ -12,9 +12,9 @@ tags:
 # ._can_create_directory()
 
 ## Connections
-- [[dot-__init__()_181]] - `calls` [EXTRACTED]
+- [[dot-__init__()_163]] - `calls` [EXTRACTED]
 - [[Check if we can create the given directory path.]] - `rationale_for` [EXTRACTED]
-- [[Path_63]] - `references` [EXTRACTED]
+- [[Path_49]] - `references` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebhookReceiver

@@ -1,26 +1,32 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Community 655
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Claude (Codex on Marvin)]] - document - docs/security/history-purge-plan.md
-- [[Git History Purge Plan]] - document - docs/security/history-purge-plan.md
-- [[GitHub Cache Warning]] - document - docs/security/history-purge-plan.md
-- [[Multi-Layer .gitignore Secret Protection]] - rationale - docs/security/SECURITY_VERIFICATION.md
-- [[Pi]] - document - docs/security/history-purge-plan.md
-- [[Post-Purge — Other Instances]] - document - docs/security/history-purge-plan.md
-- [[Post-Rotation Verification]] - document - docs/security/history-purge-plan.md
-- [[Pre-Purge Checklist]] - document - docs/security/history-purge-plan.md
-- [[Procedure]] - document - docs/security/history-purge-plan.md
-- [[SECURITY_VERIFICATION]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Secret Rotation Checklist]] - document - docs/security/history-purge-plan.md
-- [[Trillian (when back online)]] - document - docs/security/history-purge-plan.md
-- [[history-purge-plan]] - document - docs/security/history-purge-plan.md
+- [[_container_age_seconds()]] - code - docker/scripts/start-agentshroud.sh
+- [[_dns_warmup_probe()]] - code - docker/scripts/start-agentshroud.sh
+- [[_enforce_sandbox_cap()]] - code - docker/scripts/start-agentshroud.sh
+- [[_model_runtime_ready()]] - code - docker/scripts/start-agentshroud.sh
+- [[_poll_openclaw_ready()]] - code - docker/scripts/start-agentshroud.sh
+- [[_read_hc_secret()]] - code - docker/scripts/start-agentshroud.sh
+- [[_read_secret_file()]] - code - docker/scripts/start-agentshroud.sh
+- [[_reap_exited_sandboxes()]] - code - docker/scripts/start-agentshroud.sh
+- [[_reap_idle_sandboxes()]] - code - docker/scripts/start-agentshroud.sh
+- [[_reconcile_security_critical_cron()]] - code - docker/scripts/start-agentshroud.sh
+- [[_rename_to_meaningful()]] - code - docker/scripts/start-agentshroud.sh
+- [[_slack_send()]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_bot_token()_1]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_get_me_ready()_1]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_send()_2]] - code - docker/scripts/start-agentshroud.sh
+- [[_telegram_send_photo()_1]] - code - docker/scripts/start-agentshroud.sh
+- [[op_proxy_read_with_retry()]] - code - docker/scripts/start-agentshroud.sh
+- [[start-agentshroud.sh]] - code - docker/scripts/start-agentshroud.sh
+- [[start-agentshroud.sh script]] - code - docker/scripts/start-agentshroud.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +34,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_655
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 621]]
-- 1 edge to [[_COMMUNITY_Community 1016]]
-
-## Top bridge nodes
-- [[SECURITY_VERIFICATION]] - degree 4, connects to 2 communities
-- [[history-purge-plan]] - degree 4, connects to 1 community

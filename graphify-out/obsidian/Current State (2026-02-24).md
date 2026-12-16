@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[AgentShroud Security Hardening Plan]] - `contains` [EXTRACTED]
-- [[Architecture_7]] - `contains` [EXTRACTED]
-- [[Endpoints]] - `contains` [EXTRACTED]
+- [[Architecture_6]] - `contains` [EXTRACTED]
+- [[Endpoints_1]] - `contains` [EXTRACTED]
 - [[Module Status Summary]] - `contains` [EXTRACTED]
-- [[PII Detection_1]] - `contains` [EXTRACTED]
+- [[PII Detection]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Hardening_Plan

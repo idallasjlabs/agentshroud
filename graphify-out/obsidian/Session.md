@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Session"
+community: "SessionManager"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Session
+  - community/SessionManager
 ---
 
 # Session
@@ -23,8 +23,8 @@ tags:
 - [[TestResourceProtection]] - `uses` [INFERRED]
 - [[deep_security_test()]] - `uses` [INFERRED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[session_security.py_2]] - `contains` [EXTRACTED]
+- [[session_security.py]] - `contains` [EXTRACTED]
 - [[t_session()]] - `calls` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Session
+#graphify/code #graphify/EXTRACTED #community/SessionManager

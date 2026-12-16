@@ -12,7 +12,7 @@ tags:
 # SSHProxy
 
 ## Connections
-- [[dot-__init__()_85]] - `method` [EXTRACTED]
+- [[dot-__init__()_32]] - `method` [EXTRACTED]
 - [[dot-execute()]] - `method` [EXTRACTED]
 - [[dot-is_auto_approved()]] - `method` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
@@ -87,12 +87,12 @@ tags:
 - [[TestSSHValidateCwd]] - `uses` [INFERRED]
 - [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - `uses` [INFERRED]
 - [[TestValidateCommand]] - `uses` [INFERRED]
-- [[client()_14]] - `uses` [INFERRED]
-- [[client()_15]] - `uses` [INFERRED]
+- [[client()_1]] - `uses` [INFERRED]
+- [[client()_2]] - `uses` [INFERRED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[proxy()_1]] - `uses` [INFERRED]
+- [[proxy()]] - `uses` [INFERRED]
 - [[proxy.py]] - `contains` [EXTRACTED]
 - [[ssh_exec()]] - `uses` [INFERRED]
 - [[ssh_proxy__init__.py]] - `imports` [EXTRACTED]

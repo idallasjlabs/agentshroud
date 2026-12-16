@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-pr.agent.md"
+source_file: ".cursor/agents/i-pr.md"
 type: "document"
 community: "Skill: Pull Request (PR) Generator"
-location: "L54"
+location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Constraints
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_3]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

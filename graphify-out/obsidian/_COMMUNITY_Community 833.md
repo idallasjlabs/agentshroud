@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 833
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Configuration  Environment Variables]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Function Details_6]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.forward(path, body, headers, method)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.health_check()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[HTTPForwarder.set_response_handler(handler)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Key Classes  Functions_9]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Purpose_127]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Related_11]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[Responsibilities_11]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[forwarder.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
-- [[forwarder.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[1. GitHub MCP Authentication Reset_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[2. Atlassian MCP Authentication Reset_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[3. AWS API MCP Authentication Reset_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Authentication Reset Procedures_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[If Using SSO_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Manual Re-authentication_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Option A Default AWS Profile_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Option B Named Profile_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 1 Generate New Personal Access Token_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 2 Update .env File_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 3 Verify Authentication_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Step 4 Restart Claude Code_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Verify Authentication_12]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Verify Authentication_13]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[When Authentication Expires_6]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +30,9 @@ members: 12
 TABLE source_file, type FROM #community/Community_833
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 781]]
+
+## Top bridge nodes
+- [[Authentication Reset Procedures_6]] - degree 4, connects to 1 community

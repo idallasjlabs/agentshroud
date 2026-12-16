@@ -18,10 +18,10 @@ tags:
 - [[Container Security Scorecard — 12-domain maturity assessment. Standards basis…]] - `rationale_for` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[compute_bot_scorecard()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 

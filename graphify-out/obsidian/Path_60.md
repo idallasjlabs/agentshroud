@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestOAuthInjection"
+community: "get_wazuh_summary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOAuthInjection
+  - community/get_wazuh_summary
 ---
 
 # Path
 
 ## Connections
-- [[dot-_make_anthropic_injector()]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOAuthInjection
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

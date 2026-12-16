@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_services_coverage.py"
+source_file: "gateway/soc/router.py"
 type: "code"
-community: "_patch_open"
-location: "L210"
+community: "test_soc_router_coverage.py"
+location: "L3011"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/test_soc_router_coveragepy
 ---
 
 # connect()
 
 ## Connections
-- [[dot-test_standby_when_no_socket_and_no_process()]] - `contains` [EXTRACTED]
+- [[_unix_call()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

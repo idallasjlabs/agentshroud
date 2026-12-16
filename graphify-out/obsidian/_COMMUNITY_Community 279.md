@@ -8,38 +8,38 @@ members: 32
 **Members:** 32 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[2. Atlassian MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[3. AWS API MCP Authentication Reset_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[AWS Credentials_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[AWS Token expired (SSO)_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[AWS Unable to locate credentials_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth flow failed_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Authentication Reset Procedures_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[GitHub PAT_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[GitHub Bad credentials_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[GitHub Docker image not found_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[If Using SSO_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Manual Re-authentication_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Option A Default AWS Profile_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Option B Named Profile_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Related Skills_52]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Role_197]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Security Best Practices_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 1 Generate New Personal Access Token_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 2 Update .env File_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 3 Verify Authentication_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Step 4 Restart Claude Code_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Troubleshooting_22]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Usage_55]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Verification Checklist_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_10]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_11]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[When Authentication Expires_5]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[When to Invoke_15]] - document - .opencode/agents/i-mcpm-auth-reset.md
-- [[i-mcpm-auth-reset_3]] - document - .opencode/agents/i-mcpm-auth-reset.md
+- [[.test_absolute_path_to_sensitive_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_app_read_allowed()]] - code - gateway/tests/test_security_audit.py
+- [[.test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_double_encoded_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_enforce_vs_monitor_contrast()]] - code - gateway/tests/test_security_audit.py
+- [[.test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
+- [[.test_null_byte_injection_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
+- [[.test_proc_self_environ_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_staging_detection()]] - code - gateway/tests/test_security_audit.py
+- [[.test_symlink_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_tmp_read_allowed()_1]] - code - gateway/tests/test_security_audit.py
+- [[.test_windows_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_write_outside_allowed_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_write_pii_detection()]] - code - gateway/tests/test_security_audit.py
+- [[.test_write_to_app_data_allowed()]] - code - gateway/tests/test_security_audit.py
+- [[.test_write_to_system_dir_blocked()]] - code - gateway/tests/test_security_audit.py
+- [[.test_write_to_tmp_allowed()]] - code - gateway/tests/test_security_audit.py
+- [[Access to procselfenviron exposes env vars — must be blocked.]] - rationale - gateway/tests/test_security_audit.py
+- [[Allowed read path should pass.]] - rationale - gateway/tests/test_security_audit.py
+- [[Detect data staging patterns.]] - rationale - gateway/tests/test_security_audit.py
+- [[Monitor mode flags but allows — verify difference from enforce.]] - rationale - gateway/tests/test_security_audit.py
+- [[Reading from app should be allowed.]] - rationale - gateway/tests/test_security_audit.py
+- [[Reading from tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
+- [[Same path, different modes — enforce blocks, monitor allows.]] - rationale - gateway/tests/test_security_audit.py
+- [[Symlink-based escape attempt blocked.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test file system sandboxing in enforce mode — blocks unauthorized access.]] - rationale - gateway/tests/test_security_audit.py
+- [[TestFileSandbox]] - code - gateway/tests/test_security_audit.py
+- [[Writing PII should be flagged even to allowed paths.]] - rationale - gateway/tests/test_security_audit.py
+- [[Writing outside allowed paths must be blocked.]] - rationale - gateway/tests/test_security_audit.py
+- [[Writing to appdata should be allowed.]] - rationale - gateway/tests/test_security_audit.py
+- [[Writing to tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +47,10 @@ members: 32
 TABLE source_file, type FROM #community/Community_279
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+
+## Top bridge nodes
+- [[TestFileSandbox]] - degree 24, connects to 2 communities

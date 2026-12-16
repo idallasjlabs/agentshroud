@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/ingest_api/routes/forward.py"
+source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "rationale"
-community: "AgentTarget"
-location: "L127"
+community: "test_dashboard.py"
+location: "L386"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/test_dashboardpy
 ---
 
 # Auth dependency that uses the app state config.
 
 ## Connections
-- [[auth_dep()_3]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy

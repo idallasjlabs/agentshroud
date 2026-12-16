@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/security/mcp_policy.py"
+source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "MCPPolicyEngine"
-location: "L252"
+community: "FileSandbox"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/FileSandbox
 ---
 
 # .__init__()
 
 ## Connections
-- [[MCPPolicyConfig]] - `calls` [EXTRACTED]
-- [[MCPPolicyEngine]] - `method` [EXTRACTED]
+- [[FileSandbox]] - `method` [EXTRACTED]
+- [[FileSandboxConfig]] - `references` [EXTRACTED]
+- [[PIIScanner]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

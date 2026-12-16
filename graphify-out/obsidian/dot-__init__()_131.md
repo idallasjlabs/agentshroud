@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_key_rotation.py"
+source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "test_key_rotation.py"
-location: "L30"
+community: "ContributorManager"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/ContributorManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[MockValidator]] - `method` [EXTRACTED]
+- [[ContributorManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/ContributorManager

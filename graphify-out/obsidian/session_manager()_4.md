@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_file_sandbox_message_gate.py"
+source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "test_file_sandbox_message_gate.py"
-location: "L43"
+community: "GroupWorkspaceManager"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/GroupWorkspaceManager
 ---
 
 # session_manager()
 
 ## Connections
 - [[UserSessionManager]] - `uses` [INFERRED]
-- [[fixture_104]] - `references` [EXTRACTED]
-- [[test_file_sandbox_message_gate.py]] - `contains` [EXTRACTED]
+- [[fixture_122]] - `references` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

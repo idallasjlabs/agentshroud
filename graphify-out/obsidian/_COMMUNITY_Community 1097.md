@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1097
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Phase 1 — Foundation (Bot Container + Telegram, Gateway API + Ledger)]] - concept - docs/diagrams/images/diagram-23-roadmap-gantt.svg
-- [[Phase 2 — Security Core (HMAC Auth + PII Sanitizer, HTTP CONNECT Proxy, Approval Queue)]] - concept - docs/diagrams/images/diagram-23-roadmap-gantt.svg
-- [[Phase 3 — Credential Isolation (Op-Proxy, 1Password service account)]] - concept - docs/diagrams/images/diagram-23-roadmap-gantt.svg
-- [[Phase 4 — Channels (iMessage MCP, iCloud Email, MCP Proxy Inspector)]] - concept - docs/diagrams/images/diagram-23-roadmap-gantt.svg
-- [[Phase 5 — Stability (context limit fix, cascading retry + startup)]] - concept - docs/diagrams/images/diagram-23-roadmap-gantt.svg
-- [[Phase 6 — Observability (Prometheus + Grafana, log aggregation)]] - concept - docs/diagrams/images/diagram-23-roadmap-gantt.svg
-- [[Phase 7 — Enterprise Hardening (multi-tenant isolation, IEC 62443 policy docs, external contributor access)]] - concept - docs/diagrams/images/diagram-23-roadmap-gantt.svg
+- [[.test_returns_latest_sbom()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_none_for_empty_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_none_when_no_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_two_when_sbom_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_empty_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_no_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[Return the latest SBOM (Software Bill of Materials) as parsed JSON.]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 3 Supply Chain (0-5). 0=no SBOM, 2=SBOM exists, 3=SBOM has…]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetSbom]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSupplyChain_1]] - code - gateway/tests/test_scanner_integration.py
+- [[_score_supply_chain()]] - code - gateway/security/scanner_integration.py
+- [[get_sbom()_1]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +27,17 @@ members: 7
 TABLE source_file, type FROM #community/Community_1097
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 233]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 515]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 578]]
+
+## Top bridge nodes
+- [[get_sbom()_1]] - degree 9, connects to 4 communities
+- [[_score_supply_chain()]] - degree 9, connects to 4 communities
+- [[TestGetSbom]] - degree 4, connects to 1 community
+- [[TestScoreSupplyChain_1]] - degree 4, connects to 1 community

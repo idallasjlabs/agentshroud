@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/athena/SKILL.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
 community: "Athena — Knowledge Distiller"
-location: "L14"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Persona
 
 ## Connections
-- [[Athena — Knowledge Distiller_1]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

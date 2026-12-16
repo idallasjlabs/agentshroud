@@ -12,7 +12,7 @@ tags:
 # .test_measured_when_clean_not_fresh()
 
 ## Connections
-- [[TestScoreMalwareDefense_1]] - `method` [EXTRACTED]
+- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
 - [[_clamav_clean()]] - `calls` [EXTRACTED]
 - [[_score_malware_defense()]] - `calls` [EXTRACTED]
 

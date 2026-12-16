@@ -8,7 +8,7 @@ members: 44
 **Members:** 44 nodes
 
 ## Members
-- [[dot-__init__()_81]] - code - gateway/dashboard/proxy_status.py
+- [[dot-__init__()_36]] - code - gateway/dashboard/proxy_status.py
 - [[dot-get_display()]] - code - gateway/dashboard/proxy_status.py
 - [[dot-get_report()]] - code - gateway/dashboard/proxy_status.py
 - [[dot-record_message_proxied()]] - code - gateway/dashboard/proxy_status.py
@@ -37,7 +37,7 @@ members: 44
 - [[ProxyStatusReport.to_display should produce readable strings.]] - rationale - gateway/tests/test_proxy_dashboard.py
 - [[Return human-readable dashboard strings.]] - rationale - gateway/dashboard/proxy_status.py
 - [[Tests for the proxy dashboard status display.]] - rationale - gateway/tests/test_proxy_dashboard.py
-- [[proxy_status.py_2]] - code - gateway/dashboard/proxy_status.py
+- [[proxy_status.py]] - code - gateway/dashboard/proxy_status.py
 - [[test_dashboard_audit_broken()]] - code - gateway/tests/test_proxy_dashboard.py
 - [[test_dashboard_audit_status()]] - code - gateway/tests/test_proxy_dashboard.py
 - [[test_dashboard_canary_failed()]] - code - gateway/tests/test_proxy_dashboard.py

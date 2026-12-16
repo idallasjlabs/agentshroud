@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: ".omp/agents/daedalus.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L22"
+community: "Daedalus — Concept Illustrator"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Athena — Knowledge Distiller_4]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

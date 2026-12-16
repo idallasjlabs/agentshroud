@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1629
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Favicon 32x32 (AgentShroud logo mark)]] - image - branding/favicons/favicon-32x32.png
+- [[Atlas — Curriculum Architect_3]] - document - .agents/skills/atlas/README.md
+- [[Purpose_96]] - document - .agents/skills/atlas/README.md
+- [[Related Skills_26]] - document - .agents/skills/atlas/README.md
+- [[Usage_35]] - document - .agents/skills/atlas/README.md
+- [[atlasREADME]] - document - .agents/skills/atlas/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rate_limit_guard.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "RateLimitGuard"
-location: "L29"
+community: "EnhancedApprovalQueue"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/EnhancedApprovalQueue
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeClock_1]] - `method` [EXTRACTED]
+- [[Facade_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,17 +1,20 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 2123"
-location: "L247"
+community: "Community 532"
+location: "L1173"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2123
+  - community/Community_532
 ---
 
 # Added
 
 ## Connections
-- [[1.5.1 A2A Governance (2026-08-22)]] - `contains` [EXTRACTED]
+- [[Phase 1 Foundation]] - `contains` [EXTRACTED]
+- [[Phase 2 Gateway Layer]] - `contains` [EXTRACTED]
+- [[Phase 3A3B Security Hardening]] - `contains` [EXTRACTED]
+- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2123
+#graphify/document #graphify/EXTRACTED #community/Community_532

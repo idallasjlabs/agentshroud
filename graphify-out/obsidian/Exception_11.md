@@ -11,6 +11,7 @@ tags:
 # Exception
 
 ## Connections
-- [[global_exception_handler()]] - `references` [EXTRACTED]
+- [[ForwardError]] - `inherits` [EXTRACTED]
+- [[RouterError]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

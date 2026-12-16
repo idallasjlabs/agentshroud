@@ -1,21 +1,21 @@
 ---
-source_file: ".agents/skills/i-data/README.md"
+source_file: "docker/config/openclaw/skills/i-data/README.md"
 type: "document"
-community: ".agents/skills/i-cr/SKILL.md"
+community: "Data Validation (DATA-VAL)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-cr/SKILLmd
+  - community/Data_Validation_DATA-VAL
 ---
 
 # Data Validation (DATA-VAL)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-dataREADME]] - `contains` [EXTRACTED]
-- [[Purpose_27]] - `contains` [EXTRACTED]
-- [[Related Skills_1]] - `contains` [EXTRACTED]
-- [[Usage_1]] - `contains` [EXTRACTED]
+- [[Purpose_98]] - `contains` [EXTRACTED]
+- [[Related Skills_61]] - `contains` [EXTRACTED]
+- [[Usage_68]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-dataREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Data_Validation_DATA-VAL

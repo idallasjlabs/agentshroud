@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "TestGroupMemoryWriteACL"
+community: "test_shared_memory_write_acl.py"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestGroupMemoryWriteACL
+  - community/test_shared_memory_write_aclpy
 ---
 
 # TestGroupMemoryWriteACL
@@ -20,4 +20,4 @@ tags:
 - [[dot-test_unknown_group_write_is_blocked()]] - `method` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestGroupMemoryWriteACL
+#graphify/code #graphify/EXTRACTED #community/test_shared_memory_write_aclpy

@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/daedalus/SKILL.md"
+source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
 type: "document"
 community: "Daedalus — Concept Illustrator"
 location: "L6"
@@ -12,12 +12,12 @@ tags:
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Input Requirements_17]] - `contains` [EXTRACTED]
-- [[Output Format_31]] - `contains` [EXTRACTED]
+- [[Input Requirements_11]] - `contains` [EXTRACTED]
+- [[Output Format_18]] - `contains` [EXTRACTED]
 - [[Persona_11]] - `contains` [EXTRACTED]
-- [[Quality Checklist_17]] - `contains` [EXTRACTED]
-- [[Role_59]] - `contains` [EXTRACTED]
+- [[Quality Checklist_11]] - `contains` [EXTRACTED]
+- [[Role_24]] - `contains` [EXTRACTED]
 - [[System Prompt_11]] - `contains` [EXTRACTED]
-- [[daedalusSKILL]] - `contains` [EXTRACTED]
+- [[hermesskillsi-daedalusSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

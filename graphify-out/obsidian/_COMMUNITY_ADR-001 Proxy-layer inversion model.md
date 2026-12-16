@@ -11,7 +11,7 @@ members: 5
 - [[ADR-001-proxy-layer-inversion]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
 - [[ADR-001 Proxy-layer inversion model]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
 - [[Alternatives rejected]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
-- [[Decision_4]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
+- [[Decision_8]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
 - [[Rationale]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
 
 ## Live Query (requires Dataview plugin)

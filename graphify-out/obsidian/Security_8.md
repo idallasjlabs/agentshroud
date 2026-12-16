@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/api.py.md"
+source_file: "skills/custom/browser-fetch/SKILL.md"
 type: "document"
-community: "api.py"
-location: "L29"
+community: "Browser Fetch Skill"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Browser_Fetch_Skill
 ---
 
 # Security
 
 ## Connections
-- [[api.py_1]] - `contains` [EXTRACTED]
+- [[Browser Fetch Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/apipy
+#graphify/document #graphify/EXTRACTED #community/Browser_Fetch_Skill

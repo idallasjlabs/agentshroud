@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-ab.md"
+source_file: ".agents/skills/i-ab/SKILL.md"
 type: "document"
 community: "Skill: Audit Branch (AB) — Merge Regression Detection"
-location: "L111"
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED

@@ -46,16 +46,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_EgressRule]]
-- 6 edges to [[_COMMUNITY_EgressScope]]
 - 6 edges to [[_COMMUNITY_ApprovalMode]]
+- 6 edges to [[_COMMUNITY_EgressScope]]
 - 2 edges to [[_COMMUNITY_fixture]]
-- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
 - 1 edge to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_make_event]]
+- 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes
 - [[EgressApprovalQueue]] - degree 32, connects to 7 communities

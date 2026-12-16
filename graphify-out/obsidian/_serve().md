@@ -12,7 +12,7 @@ tags:
 # _serve()
 
 ## Connections
-- [[_handle()_3]] - `indirect_call` [INFERRED]
+- [[_handle()_4]] - `indirect_call` [INFERRED]
 - [[start_edge_forwarder()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

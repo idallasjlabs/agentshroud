@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "lifespan.py"
-location: "L100"
+community: "A2APolicyConfig"
+location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/A2APolicyConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[RateLimiter_1]] - `method` [EXTRACTED]
+- [[HermesA2AForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

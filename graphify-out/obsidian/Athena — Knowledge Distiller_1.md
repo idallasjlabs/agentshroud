@@ -12,10 +12,10 @@ tags:
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[Input Requirements_11]] - `contains` [EXTRACTED]
-- [[Output Format_24]] - `contains` [EXTRACTED]
-- [[Persona_5]] - `contains` [EXTRACTED]
-- [[Role_53]] - `contains` [EXTRACTED]
+- [[Input Requirements_1]] - `contains` [EXTRACTED]
+- [[Output Format_7]] - `contains` [EXTRACTED]
+- [[Persona_1]] - `contains` [EXTRACTED]
+- [[Role_12]] - `contains` [EXTRACTED]
 - [[athenaSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

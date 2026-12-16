@@ -27,7 +27,7 @@ tags:
 - [[dot-test_unknown_tool_returns_none()]] - `calls` [EXTRACTED]
 - [[dot-test_vouching_required_for_top_rung()]] - `calls` [EXTRACTED]
 - [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - `rationale_for` [EXTRACTED]
-- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 

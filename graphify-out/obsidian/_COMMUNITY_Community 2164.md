@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2164
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_33]] - document - .opencode/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_33]] - document - .opencode/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_4]] - document - .opencode/agents/i-data-ai-ot.md
-- [[i-data-ai-ot_3]] - document - .opencode/agents/i-data-ai-ot.md
+- [[patch-slack-sdk.sh]] - code - docker/scripts/patch-slack-sdk.sh
+- [[patch-slack-sdk.sh script]] - code - docker/scripts/patch-slack-sdk.sh
 
 ## Live Query (requires Dataview plugin)
 

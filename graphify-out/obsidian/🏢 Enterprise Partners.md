@@ -12,6 +12,6 @@ tags:
 # 🏢 Enterprise Partners
 
 ## Connections
-- [[Acknowledgments]] - `contains` [EXTRACTED]
+- [[Acknowledgments_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Release_Notes_-_AgentShroud_v090

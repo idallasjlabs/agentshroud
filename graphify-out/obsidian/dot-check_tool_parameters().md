@@ -18,6 +18,6 @@ tags:
 - [[Block non-owner tool calls that reference admin-private data pathscontent.]] - `rationale_for` [EXTRACTED]
 - [[MCPPermissionManager]] - `method` [EXTRACTED]
 - [[PermissionCheck]] - `calls` [EXTRACTED]
-- [[_walk()]] - `contains` [EXTRACTED]
+- [[_walk()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PermissionCheck

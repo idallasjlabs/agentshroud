@@ -12,7 +12,7 @@ tags:
 # Sprint Cadence Decision
 
 ## Connections
-- [[Decision_1]] - `contains` [EXTRACTED]
+- [[Decision_7]] - `contains` [EXTRACTED]
 - [[GSD Issue Requirements]] - `contains` [EXTRACTED]
 - [[SPRINT_CADENCE]] - `contains` [EXTRACTED]
 - [[Skills Available (if needed)]] - `contains` [EXTRACTED]

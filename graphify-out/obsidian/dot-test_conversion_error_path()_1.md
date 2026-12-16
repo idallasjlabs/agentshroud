@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "TestFromAnomalyAlert"
-location: "L460"
+community: "soc/models.py"
+location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFromAnomalyAlert
+  - community/soc/modelspy
 ---
 
 # .test_conversion_error_path()
 
 ## Connections
-- [[TestFromAnomalyAlert]] - `method` [EXTRACTED]
-- [[title()]] - `contains` [EXTRACTED]
+- [[TestFromEgressAttempt]] - `method` [EXTRACTED]
+- [[domain()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFromAnomalyAlert
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

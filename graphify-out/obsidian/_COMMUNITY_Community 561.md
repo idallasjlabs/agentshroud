@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 561
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[1. Enhanced Management Dashboard Routes (`gatewaywebmanagement.py`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[2. Responsive CSS Framework (`gatewaywebstaticagentshroud-dashboard.css`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[3. Main Dashboard Template (`gatewaywebtemplatesdashboard.html`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[AgentShroud Web Control Center - Implementation Summary]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✅ Dashboard Pages Created]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✅ Design Principles Met]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✅ Technical Implementation]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[✨ Security Features]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🌐 Access Points]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🎨 Branding Compliance]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🎯 Key Features Implemented]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[📋 Task Completed Successfully]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[📱 Device Compatibility]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🔄 Next Steps]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🔧 Architecture]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🚀 What Was Built]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
-- [[🚢 Deployment Status]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[Agent Isolation Module Badge Icon]] - image - branding/icons/modules/agent-isolation-256x256.png
+- [[AgentShroud App Icon (64x64)]] - image - branding/icons/app/icon-64x64.png
+- [[AgentShroud BadgeAvatar Logo Variant (120x120)]] - image - branding/logos/variants/badge-120x120.png
+- [[AgentShroud Brand Collateral Mockup]] - image - branding/logos/png/logo-mockup.png
+- [[AgentShroud Logo (SVG Wrapper, Embedded Raster)]] - image - branding/logos/svg/logo.svg
+- [[AgentShroud Logo - GlowTransparent Variant]] - image - branding/logos/png/logo-transparent.png
+- [[AgentShroud Primary Logo Lockup]] - image - branding/logos/png/logo.png
+- [[AgentShroud macOS App Icon (1024x1024, Rounded Squircle)]] - image - branding/icons/app/icon-macos-rounded-1024x1024.png
+- [[Approval Queue Module Badge Icon]] - image - branding/icons/modules/approval-queue-256x256.png
+- [[Audit Ledger Module Badge Icon]] - image - branding/icons/modules/audit-ledger-256x256.png
+- [[Credential Isolation Module Badge Icon]] - image - branding/icons/modules/credential-iso-256x256.png
+- [[Drift Detector Module Badge Icon]] - image - branding/icons/modules/drift-detector-256x256.png
+- [[Egress Filter Module Badge Icon]] - image - branding/icons/modules/egress-filter-256x256.png
+- [[Encrypted Store Module Badge Icon]] - image - branding/icons/modules/encrypted-store-256x256.png
+- [[HTTP Proxy Module Badge Icon]] - image - branding/icons/modules/http-proxy-256x256.png
+- [[Kill Switch Module Badge Icon]] - image - branding/icons/modules/kill-switch-256x256.png
+- [[Live Dashboard Module Badge Icon]] - image - branding/icons/modules/live-dashboard-256x256.png
+- [[PII Sanitizer Module Badge Icon]] - image - branding/icons/modules/pii-sanitizer-256x256.png
+- [[Prompt Guard Module Badge Icon]] - image - branding/icons/modules/prompt-guard-256x256.png
+- [[SSH Proxy Module Badge Icon]] - image - branding/icons/modules/ssh-proxy-256x256.png
+- [[Trust Manager Module Badge Icon]] - image - branding/icons/modules/trust-manager-256x256.png
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +36,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_561
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 91]]
-
-## Top bridge nodes
-- [[AgentShroud Web Control Center - Implementation Summary]] - degree 11, connects to 1 community

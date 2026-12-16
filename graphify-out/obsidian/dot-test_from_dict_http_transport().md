@@ -12,7 +12,7 @@ tags:
 # .test_from_dict_http_transport()
 
 ## Connections
-- [[dot-from_dict()_6]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_3]] - `calls` [EXTRACTED]
 - [[TestConfigParsing]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

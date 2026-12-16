@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/spacy.md"
+source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "spaCy"
-location: "L27"
+community: "test_edge_service_routes.py"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/test_edge_service_routespy
 ---
 
 # Where Used
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[httpx_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/test_edge_service_routespy

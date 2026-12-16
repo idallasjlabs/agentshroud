@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/path_isolation.py"
+source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "code"
-community: "PathIsolationManager"
-location: "L286"
+community: "DataExfilVolumeGuard"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/DataExfilVolumeGuard
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Get statistics about path isolation manager.]] - `rationale_for` [EXTRACTED]
-- [[PathIsolationManager]] - `method` [EXTRACTED]
-- [[any_37]] - `references` [EXTRACTED]
+- [[DataExfilVolumeGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard

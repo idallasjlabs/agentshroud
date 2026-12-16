@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_a2a_integration.py"
+source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "A2APeerTestDouble"
-location: "L55"
+community: "ToolResultSanitizer"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APeerTestDouble
+  - community/ToolResultSanitizer
 ---
 
 # .__init__()
 
 ## Connections
-- [[A2APeerTestDouble]] - `method` [EXTRACTED]
+- [[ToolResultSanitizer_1]] - `method` [EXTRACTED]
+- [[ToolResultSanitizerConfig]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APeerTestDouble
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

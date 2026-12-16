@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_intel_endpoint.py"
+community: "NetworkValidator"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/NetworkValidator
 ---
 
 # fixture
 
 ## Connections
-- [[client()_18]] - `references` [EXTRACTED]
+- [[tmp_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/code #graphify/EXTRACTED #community/NetworkValidator

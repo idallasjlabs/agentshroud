@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 19"
+community: "Community 9"
 location: "L1504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_9
 ---
 
 # _FakeDecideQueue
 
 ## Connections
-- [[.__init__()_214]] - `method` [EXTRACTED]
-- [[.get_pending()_2]] - `method` [EXTRACTED]
-- [[ApprovalMode]] - `uses` [INFERRED]
-- [[ApprovalQueueItem_3]] - `uses` [INFERRED]
-- [[Mirrors EnhancedApprovalQueue's public surface (gatewayapproval_queueenhanced_]] - `rationale_for` [EXTRACTED]
-- [[Role_1]] - `uses` [INFERRED]
+- [[.__init__()_34]] - `method` [EXTRACTED]
+- [[.get_pending()]] - `method` [EXTRACTED]
+- [[Mirrors EnhancedApprovalQueue's public surface…]] - `rationale_for` [EXTRACTED]
 - [[test_approvals_approve_calls_decide()]] - `calls` [EXTRACTED]
 - [[test_approvals_body_optional()]] - `calls` [EXTRACTED]
 - [[test_approvals_deny_calls_decide()]] - `calls` [EXTRACTED]
@@ -27,4 +24,4 @@ tags:
 - [[test_approvals_unknown_id_is_404()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_9

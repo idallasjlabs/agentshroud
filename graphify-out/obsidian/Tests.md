@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "[0.9.0] — feat/v0.9.0-soc-team-collab — \"Sentinel\" (2026-03-18)"
-location: "L869"
+community: "[Unreleased] — feat/http-connect-proxy + feat/credential-isolation"
+location: "L1000"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18
+  - community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
 ---
 
 # Tests
 
 ## Connections
-- [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - `contains` [EXTRACTED]
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/090__feat/v090-soc-team-collab__Sentinel_2026-03-18
+#graphify/document #graphify/EXTRACTED #community/Unreleased__feat/http-connect-proxy__feat/credential-isolation

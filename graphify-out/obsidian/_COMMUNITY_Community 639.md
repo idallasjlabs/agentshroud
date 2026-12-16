@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 639
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Get Shit Done (GSD) Cadence]] - document - docs/architecture/agentic-os.md
-- [[8. Governance Model]] - document - docs/architecture/agentic-os.md
-- [[AgentShroud CLAUDE.md operating rules]] - document - CLAUDE.md
-- [[Branch Protection (belt-and-suspenders)]] - document - docs/architecture/agentic-os.md
-- [[Cron Daily CVE Triage & Remediation Scan]] - document - docker/bots/openclaw/config/cron/jobs.json
-- [[No Security Theater (Rule A-E)]] - rationale - CLAUDE.md
-- [[No Security Theater Rules]] - document - docs/architecture/agentic-os.md
-- [[Prove the Outcome, Never the Steps]] - rationale - CLAUDE.md
-- [[Recurring Governance Rituals]] - document - docs/architecture/agentic-os.md
-- [[Weekly Upgrades EVERYTHING Means Everything]] - rationale - CLAUDE.md
-- [[curl_json()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
-- [[cve_prefetch.py]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
-- [[gatewaysecurityagent_cve_registry.py GHSA registry]] - concept - docker/config/openclaw/cron/scripts/prefetch-ghsa-registry.sh
-- [[known_ghsa_ids()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
-- [[main()_7]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
-- [[prefetch-ghsa-registry.sh (known-GHSA-ID cache prefetch)]] - code - docker/config/openclaw/cron/scripts/prefetch-ghsa-registry.sh
+- [[.agentsskillsi-mcpm-doctorSKILL]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[1. Check MCP Configuration]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[2. Test GitHub MCP Server]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[3. Test Atlassian MCP Server]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[4. Test AWS API MCP Server]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Common Issues & Fixes]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Capabilities]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Diagnostic Workflow]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Issue AWS credentials not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Atlassian OAuth token expired]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Issue Docker not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Issue GitHub MCP authentication failed]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Issue npx not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Issue uvx not found]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Output Format_77]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Related Skills_100]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Role_166]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
+- [[When to Invoke_14]] - document - .agents/skills/i-mcpm-doctor/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +34,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_639
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-
-## Top bridge nodes
-- [[8. Governance Model]] - degree 6, connects to 1 community
-- [[Prove the Outcome, Never the Steps]] - degree 2, connects to 1 community

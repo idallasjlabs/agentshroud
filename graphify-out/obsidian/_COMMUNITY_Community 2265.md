@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[FEED_HOSTS]] - code - gateway/security/feed_hosts.py
-- [[PERMANENT_EGRESS_DOMAINS]] - code - gateway/security/egress_config.py
+- [[Skill ci_4]] - document - .github/agents/i-ci.agent.md
+- [[i-ci.agent]] - document - .github/agents/i-ci.agent.md
 
 ## Live Query (requires Dataview plugin)
 

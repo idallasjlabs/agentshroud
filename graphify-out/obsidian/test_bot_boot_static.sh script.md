@@ -12,7 +12,7 @@ tags:
 # test_bot_boot_static.sh script
 
 ## Connections
-- [[check()_10]] - `calls` [EXTRACTED]
+- [[check()_8]] - `calls` [EXTRACTED]
 - [[test_bot_boot_static.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_bot_boot_staticsh

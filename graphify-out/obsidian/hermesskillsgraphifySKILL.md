@@ -12,6 +12,6 @@ tags:
 # hermes/skills/graphify/SKILL.md
 
 ## Connections
-- [[graphify_2]] - `contains` [EXTRACTED]
+- [[graphify]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

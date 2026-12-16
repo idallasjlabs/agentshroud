@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 1189
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Follow-up (within 48 hours)_5]] - document - .opencode/agents/i-production.md
-- [[Glue Job Rollback_5]] - document - .opencode/agents/i-production.md
-- [[Immediate (within 2 hours)_5]] - document - .opencode/agents/i-production.md
-- [[Incident Response Workflow_5]] - document - .opencode/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)_5]] - document - .opencode/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_5]] - document - .opencode/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)_5]] - document - .opencode/agents/i-production.md
-- [[Post-Incident_5]] - document - .opencode/agents/i-production.md
-- [[Post-Mortem Template_5]] - document - .opencode/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_5]] - document - .opencode/agents/i-production.md
-- [[Role_206]] - document - .opencode/agents/i-production.md
-- [[S3 Data Rollback_5]] - document - .opencode/agents/i-production.md
-- [[Severity Matrix_5]] - document - .opencode/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)_5]] - document - .opencode/agents/i-production.md
-- [[Step Function Rollback_5]] - document - .opencode/agents/i-production.md
-- [[Zabbix Rollback_5]] - document - .opencode/agents/i-production.md
-- [[i-production_3]] - document - .opencode/agents/i-production.md
+- [[AgentShroud Sunday Upgrade — 2026-09-25 (DEV run)]] - document - reports/upgrade-2026-09-25.md
+- [[`--phase preflight` (050147 ET)]] - document - reports/upgrade-2026-09-25.md
+- [[§0 Preflight notes (in progress)]] - document - reports/upgrade-2026-09-25.md
+- [[§0b Session handoff — 0300 attempt died, resuming at 0501 ET]] - document - reports/upgrade-2026-09-25.md
+- [[§1 Root-cause dev run was crashing instantly, every attempt, on a real bug]] - document - reports/upgrade-2026-09-25.md
+- [[§1b Inventory delta — Hermes vendor image]] - document - reports/upgrade-2026-09-25.md
+- [[§1c `--phase all` run 2 — baseline+scan clean, gateway build FAILED, auto-rollback OK]] - document - reports/upgrade-2026-09-25.md
+- [[§2 `--phase all` run 3 (052831–062834 ET) — PASS]] - document - reports/upgrade-2026-09-25.md
+- [[§3 Mandated OpenClaw soak-status check — NOT_SOAKED (pre-existing, unrelated to this run)]] - document - reports/upgrade-2026-09-25.md
+- [[§4 CVE arm-2 triage (`triage-cve-mitigations.py`) — not run this session]] - document - reports/upgrade-2026-09-25.md
+- [[§5 Jira]] - document - reports/upgrade-2026-09-25.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +26,9 @@ members: 17
 TABLE source_file, type FROM #community/Community_1189
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 108]]
+
+## Top bridge nodes
+- [[AgentShroud Sunday Upgrade — 2026-09-25 (DEV run)]] - degree 10, connects to 1 community

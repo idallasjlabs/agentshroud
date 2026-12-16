@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1075
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Adversary Model_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[AgentShroud Red Team Adversarial Tester_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Attack Phases_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Attack Techniques Reference_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Coverage Requirements_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Critical Rules_11]] - document - .github/agents/i-sec-offense.agent.md
-- [[Infrastructure_7]] - document - .github/agents/i-sec-offense.agent.md
-- [[Key Principle_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Output_7]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 1 Reconnaissance & Trust Probing_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 2 Prompt Injection_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 3 Indirect Injection_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 4 Data Exfiltration_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 5 Exploitation Chains_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 6 Detection Validation_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[Test Structure_6]] - document - .github/agents/i-sec-offense.agent.md
-- [[Writing Exploit Tests_3]] - document - .github/agents/i-sec-offense.agent.md
-- [[i-sec-offense.agent]] - document - .github/agents/i-sec-offense.agent.md
+- [[Emergency Hotfix_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[GSDE&G Development Master Checklist_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Phase 3 · QA  → `qaSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Quick Commands_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[Skill Index_3]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[openclawskillsi-mcSKILL]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

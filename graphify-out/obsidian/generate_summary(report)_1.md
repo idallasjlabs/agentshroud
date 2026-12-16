@@ -12,6 +12,6 @@ tags:
 # generate_summary(report)
 
 ## Connections
-- [[Function Details_30]] - `contains` [EXTRACTED]
+- [[Function Details_51]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/trivy_reportpy

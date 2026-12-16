@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mm.agent.md"
+source_file: ".cursor/agents/i-mm.md"
 type: "document"
-community: "Community 558"
-location: "L129"
+community: "Community 372"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_558
+  - community/Community_372
 ---
 
 # XMind Generation via MCP
@@ -16,4 +16,4 @@ tags:
 - [[MCP Tool xmind-generator-mcp_3]] - `contains` [EXTRACTED]
 - [[Skill Mindmap Architect (MM)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_558
+#graphify/document #graphify/EXTRACTED #community/Community_372

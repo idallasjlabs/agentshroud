@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1352
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Hermes API forwarder must include an HTTP-method peek to drop non-HTTP connectio]] - rationale - gateway/tests/test_telegram_executor.py
-- [[Non-HTTP bytes (e.g. TLS ClientHello) must be dropped without proxying.]] - rationale - gateway/tests/test_telegram_executor.py
-- [[lifespan startup must install ThreadPoolExecutor(max_workers=64).]] - rationale - gateway/tests/test_telegram_executor.py
-- [[test_hermes_forwarder_drops_non_http()]] - code - gateway/tests/test_telegram_executor.py
-- [[test_lifespan_hermes_forwarder_has_http_peek()]] - code - gateway/tests/test_telegram_executor.py
-- [[test_lifespan_installs_64_worker_executor()]] - code - gateway/tests/test_telegram_executor.py
-- [[test_telegram_executor.py]] - code - gateway/tests/test_telegram_executor.py
+- [[Additional Controls Checklist]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Context_7]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Critical Files (v0.8.0 Changes)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[DELIVERABLE 2 — Maturity Scorecard]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Implementation Sequence (v0.8.0 Execution Order)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Top-10 Gaps by Exploitability x Impact (Post v0.8.0)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Verification Plan]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[security-assessment-v0.8.0-25-domain]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 443]]
+- 1 edge to [[_COMMUNITY_Community 1532]]
+- 1 edge to [[_COMMUNITY_Community 1945]]
+- 1 edge to [[_COMMUNITY_Community 1197]]
 
 ## Top bridge nodes
-- [[test_telegram_executor.py]] - degree 4, connects to 1 community
+- [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - degree 11, connects to 3 communities
+- [[Verification Plan]] - degree 2, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/proxy/url_analyzer.py"
+source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "test_url_analyzer.py"
-location: "L55"
+community: "WebProxyResult"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/WebProxyResult
 ---
 
 # .flagged()
 
 ## Connections
-- [[URLAnalysisResult]] - `method` [EXTRACTED]
+- [[WebProxyResult]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/WebProxyResult

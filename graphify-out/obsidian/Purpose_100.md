@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/hermes/README.md"
+source_file: "docker/config/openclaw/skills/i-hermes/README.md"
 type: "document"
 community: "Hermes — Podcast Production Orchestrator"
 location: "L6"

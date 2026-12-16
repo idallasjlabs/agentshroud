@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mac/SKILL.md"
+source_file: ".opencode/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 246"
-location: "L291"
+community: "Community 501"
+location: "L287"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_501
 ---
 
 # A. `mac_app_catalog.json` — Machine-readable manifest
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 5 — Output Generation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_246
+#graphify/document #graphify/EXTRACTED #community/Community_501

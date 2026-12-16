@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-hdev.md"
+source_file: ".github/agents/i-hdev.agent.md"
 type: "document"
-community: "Community 878"
-location: "L155"
+community: "Community 493"
+location: "L159"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_878
+  - community/Community_493
 ---
 
 # Step 2b — Create the Jira ticket
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_878
+#graphify/document #graphify/EXTRACTED #community/Community_493

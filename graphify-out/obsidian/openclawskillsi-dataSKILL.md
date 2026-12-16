@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-data/SKILL.md
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_7]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

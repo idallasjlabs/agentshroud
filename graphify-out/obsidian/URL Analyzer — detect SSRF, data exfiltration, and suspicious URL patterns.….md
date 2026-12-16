@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "test_url_analyzer.py"
+community: "URLAnalyzer"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_url_analyzerpy
+  - community/URLAnalyzer
 ---
 
 # URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…
 
 ## Connections
-- [[url_analyzer.py_2]] - `rationale_for` [EXTRACTED]
+- [[url_analyzer.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_url_analyzerpy
+#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

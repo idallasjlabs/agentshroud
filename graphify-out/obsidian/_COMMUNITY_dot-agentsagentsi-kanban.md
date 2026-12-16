@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-kanban]] - document - .agents/agents/i-kanban.md
-- [[Skill kanban_2]] - document - .agents/agents/i-kanban.md
+- [[Skill kanban_1]] - document - .agents/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

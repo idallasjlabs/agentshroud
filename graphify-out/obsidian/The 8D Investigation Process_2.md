@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/eightd-root-cause-analysis.md"
+source_file: ".agents/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 786"
+community: "Community 444"
 location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_786
+  - community/Community_444
 ---
 
 # The 8D Investigation Process
@@ -23,4 +23,4 @@ tags:
 - [[D7 — Systemic Prevention_2]] - `contains` [EXTRACTED]
 - [[D8 — Documentation & Recognition_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_786
+#graphify/document #graphify/EXTRACTED #community/Community_444

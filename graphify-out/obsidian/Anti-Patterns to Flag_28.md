@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: ".agents/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 892"
-location: "L227"
+community: "Community 638"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_892
+  - community/Community_638
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_892
+#graphify/document #graphify/EXTRACTED #community/Community_638

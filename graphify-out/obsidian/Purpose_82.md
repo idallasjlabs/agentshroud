@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/installer.py.md"
+source_file: "docker/config/hermes/skills/i-pm/README.md"
 type: "document"
-community: "installer.py"
-location: "L15"
+community: "Project Management (PM)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/Project_Management_PM
 ---
 
 # Purpose
 
 ## Connections
-- [[installer.py_2]] - `contains` [EXTRACTED]
+- [[Project Management (PM)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/installerpy
+#graphify/document #graphify/EXTRACTED #community/Project_Management_PM

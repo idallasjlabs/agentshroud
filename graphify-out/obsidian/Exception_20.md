@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestAuth"
+community: "MiddlewareManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/MiddlewareManager
 ---
 
 # Exception
 
 ## Connections
-- [[OAuthError]] - `inherits` [EXTRACTED]
+- [[dot-_record_guard_init_failure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

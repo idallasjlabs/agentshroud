@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/proxy/telegram_proxy.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "TelegramAPIProxy"
-location: "L1020"
+community: "EgressFilter"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/EgressFilter
 ---
 
 # .get_stats()
 
 ## Connections
-- [[TelegramAPIProxy]] - `method` [EXTRACTED]
+- [[dot-get_log()]] - `calls` [EXTRACTED]
+- [[dot-get_top_destinations()]] - `calls` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[Get summary statistics of egress attempts.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

@@ -12,6 +12,6 @@ tags:
 # socrates/README.md
 
 ## Connections
-- [[Socrates — Dialogue Architect_1]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

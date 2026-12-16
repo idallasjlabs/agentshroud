@@ -12,7 +12,7 @@ tags:
 # TestAlreadySentToday
 
 ## Connections
-- [[dot-test_returns_false_when_file_missing()_2]] - `method` [EXTRACTED]
+- [[dot-test_returns_false_when_file_missing()]] - `method` [EXTRACTED]
 - [[dot-test_returns_false_when_sent_yesterday()]] - `method` [EXTRACTED]
 - [[dot-test_returns_true_when_sent_today()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]

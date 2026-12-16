@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "TestFileSandbox"
+community: "TestContextGuard"
 location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/TestContextGuard
 ---
 
 # .test_rapid_fire_messages()
@@ -15,4 +15,4 @@ tags:
 - [[Rapid messages shouldn't cause errors.]] - `rationale_for` [EXTRACTED]
 - [[TestContextGuard_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/code #graphify/EXTRACTED #community/TestContextGuard

@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sav.md"
+source_file: "docker/config/openclaw/skills/i-sav/SKILL.md"
 type: "document"
-community: "Community 359"
-location: "L7"
+community: "Community 316"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_359
+  - community/Community_316
 ---
 
 # System Audit Vault (Obsidian)
@@ -16,6 +16,6 @@ tags:
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_4]] - `contains` [EXTRACTED]
 - [[OUTPUT FORMAT_4]] - `contains` [EXTRACTED]
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_4]] - `contains` [EXTRACTED]
-- [[sav_2]] - `contains` [EXTRACTED]
+- [[openclawskillsi-savSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_359
+#graphify/document #graphify/EXTRACTED #community/Community_316

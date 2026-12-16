@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Backup & Restore Runbook — AgentShroud]]
+- 1 edge to [[_COMMUNITY_raspberry-pi]]
 
 ## Top bridge nodes
 - [[Daily Operations Runbook — AgentShroud]] - degree 5, connects to 1 community

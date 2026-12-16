@@ -1,25 +1,24 @@
 ---
-source_file: "docker/config/hermes/skills/i-eightd/SKILL.md"
+source_file: ".omp/agents/eightd-root-cause-analysis.md"
 type: "document"
-community: "Community 255"
-location: "L14"
+community: "Community 466"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_466
 ---
 
 # 8D Root Cause Analysis — Data-Driven Control System Investigation
 
 ## Connections
+- [[.ompagentseightd-root-cause-analysis]] - `contains` [EXTRACTED]
 - [[Agent Interaction Protocol_6]] - `contains` [EXTRACTED]
 - [[Architecture Context_6]] - `contains` [EXTRACTED]
-- [[Critical Rules_18]] - `contains` [EXTRACTED]
-- [[Input Requirements_64]] - `contains` [EXTRACTED]
-- [[Learning System (Continuous Improvement)_1]] - `contains` [EXTRACTED]
-- [[Overview_7]] - `contains` [EXTRACTED]
-- [[SKILL_94]] - `contains` [EXTRACTED]
+- [[Critical Rules_17]] - `contains` [EXTRACTED]
+- [[Input Requirements_60]] - `contains` [EXTRACTED]
+- [[Learning System and XML Configuration Parsing_4]] - `contains` [EXTRACTED]
+- [[Overview_24]] - `contains` [EXTRACTED]
 - [[The 8D Investigation Process_6]] - `contains` [EXTRACTED]
-- [[XML Configuration File Parsing_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_255
+#graphify/document #graphify/EXTRACTED #community/Community_466

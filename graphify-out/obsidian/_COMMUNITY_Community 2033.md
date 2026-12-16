@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2033
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[$id]] - code - config/inbound-edge/schema.json
-- [[$schema]] - code - config/inbound-edge/schema.json
-- [[additionalProperties]] - code - config/inbound-edge/schema.json
-- [[required]] - code - config/inbound-edge/schema.json
-- [[schema.json]] - code - config/inbound-edge/schema.json
-- [[title]] - code - config/inbound-edge/schema.json
-- [[type]] - code - config/inbound-edge/schema.json
+- [[4) LANGUAGE & TOOLING STANDARDS]] - document - .github/copilot-instructions.md
+- [[Bash Standards]] - document - .github/copilot-instructions.md
+- [[Config Validation]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1139]]
+- 1 edge to [[_COMMUNITY_Community 1117]]
 
 ## Top bridge nodes
-- [[schema.json]] - degree 7, connects to 1 community
+- [[4) LANGUAGE & TOOLING STANDARDS]] - degree 3, connects to 1 community

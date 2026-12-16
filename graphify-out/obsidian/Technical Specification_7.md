@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
 type: "document"
-community: "Community 698"
+community: "Community 920"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_698
+  - community/Community_920
 ---
 
 # Technical Specification
@@ -15,10 +15,10 @@ tags:
 - [[API Call Structure_7]] - `contains` [EXTRACTED]
 - [[Apollo — Audio Systems Producer_10]] - `contains` [EXTRACTED]
 - [[Audio Quality Settings_7]] - `contains` [EXTRACTED]
-- [[Error Handling_14]] - `contains` [EXTRACTED]
+- [[Error Handling_13]] - `contains` [EXTRACTED]
 - [[Primary API Text-to-Dialogue_7]] - `contains` [EXTRACTED]
 - [[Quick Mode Create Podcast API_7]] - `contains` [EXTRACTED]
 - [[Script Parsing_7]] - `contains` [EXTRACTED]
 - [[Voice Configuration_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_698
+#graphify/document #graphify/EXTRACTED #community/Community_920

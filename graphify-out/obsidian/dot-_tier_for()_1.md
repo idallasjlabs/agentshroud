@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "A2APolicyEngine"
-location: "L555"
+community: "MCPPolicyEngine"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/MCPPolicyEngine
 ---
 
 # ._tier_for()
 
 ## Connections
 - [[dot-_decide()_1]] - `calls` [EXTRACTED]
-- [[A2AMethod]] - `references` [EXTRACTED]
-- [[A2APolicyEngine]] - `method` [EXTRACTED]
+- [[MCPPolicyEngine]] - `method` [EXTRACTED]
+- [[Resolve the risk tier for a tool. Explicit classification (qualified beats…]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

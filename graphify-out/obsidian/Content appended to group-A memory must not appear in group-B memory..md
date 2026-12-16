@@ -12,6 +12,6 @@ tags:
 # Content appended to group-A memory must not appear in group-B memory.
 
 ## Connections
-- [[dot-test_group_a_write_invisible_from_group_b()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_group_a_write_invisible_from_group_b()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestGroupMemoryNamespaceIsolation

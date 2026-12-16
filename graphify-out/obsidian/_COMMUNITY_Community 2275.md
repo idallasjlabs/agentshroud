@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill devsecops_4]] - document - .omp/agents/i-devsecops.md
-- [[i-devsecops_2]] - document - .omp/agents/i-devsecops.md
+- [[i-security-reviewer.agent]] - document - .github/agents/i-security-reviewer.agent.md
+- [[security-reviewer_4]] - document - .github/agents/i-security-reviewer.agent.md
 
 ## Live Query (requires Dataview plugin)
 

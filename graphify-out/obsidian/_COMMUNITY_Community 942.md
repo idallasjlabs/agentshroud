@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 942
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_argv_shape()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_custom_user()]] - code - gateway/tests/test_multi_host_test.py
-- [[Build the ssh argv for a host. Non-interactive, fail-fast on connect.      ``Bat]] - rationale - gateway/tools/multi_host_test.py
-- [[Describe exactly what would run, without executing anything.]] - rationale - gateway/tools/multi_host_test.py
-- [[TestBuildSshArgv]] - code - gateway/tests/test_multi_host_test.py
-- [[Turn argparse REMAINDER tokens into a command string.      Drops a leading ``--`]] - rationale - gateway/tools/multi_host_test.py
-- [[_dry_run_report()]] - code - gateway/tools/multi_host_test.py
-- [[_resolve_command()]] - code - gateway/tools/multi_host_test.py
-- [[build_ssh_argv()]] - code - gateway/tools/multi_host_test.py
-- [[multi_host_test.py]] - code - gateway/tools/multi_host_test.py
+- [[.test_basic_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_normalization()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_security_concerns()]] - code - gateway/tests/test_approval_hardening.py
+- [[DeceptionDetection]] - code - gateway/security/approval_hardening.py
+- [[Result of deception detection analysis.]] - rationale - gateway/security/approval_hardening.py
+- [[Test DeceptionDetection dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic detection result creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection with default values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting when description is normalized.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting with security concerns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 514]]
-- 3 edges to [[_COMMUNITY_Community 973]]
-- 3 edges to [[_COMMUNITY_Community 1072]]
-- 3 edges to [[_COMMUNITY_Community 785]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 1258]]
-- 1 edge to [[_COMMUNITY_Community 887]]
-- 1 edge to [[_COMMUNITY_Community 886]]
-- 1 edge to [[_COMMUNITY_Community 1172]]
-- 1 edge to [[_COMMUNITY_Community 1073]]
+- 6 edges to [[_COMMUNITY_Community 453]]
+- 4 edges to [[_COMMUNITY_Community 234]]
+- 3 edges to [[_COMMUNITY_Community 1095]]
 
 ## Top bridge nodes
-- [[multi_host_test.py]] - degree 15, connects to 10 communities
-- [[TestBuildSshArgv]] - degree 6, connects to 3 communities
-- [[build_ssh_argv()]] - degree 6, connects to 1 community
-- [[_dry_run_report()]] - degree 4, connects to 1 community
-- [[_resolve_command()]] - degree 3, connects to 1 community
+- [[DeceptionDetection]] - degree 16, connects to 3 communities
+- [[TestDeceptionDetection]] - degree 5, connects to 1 community
+- [[.test_format_hardened_message_basic()]] - degree 3, connects to 1 community
+- [[.test_format_hardened_message_with_normalization()]] - degree 3, connects to 1 community
+- [[.test_format_hardened_message_with_security_concerns()]] - degree 3, connects to 1 community

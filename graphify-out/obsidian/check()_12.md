@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_hermes_cron_html_email.sh"
+source_file: "tests/startup_smoke/test_openclaw_readiness_retry.sh"
 type: "code"
-community: "test_hermes_cron_html_email.sh"
-location: "L12"
+community: "test_openclaw_readiness_retry.sh"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_cron_html_emailsh
+  - community/test_openclaw_readiness_retrysh
 ---
 
 # check()
 
 ## Connections
-- [[test_hermes_cron_html_email.sh]] - `defines` [EXTRACTED]
-- [[test_hermes_cron_html_email.sh script]] - `calls` [EXTRACTED]
+- [[test_openclaw_readiness_retry.sh]] - `defines` [EXTRACTED]
+- [[test_openclaw_readiness_retry.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_cron_html_emailsh
+#graphify/code #graphify/EXTRACTED #community/test_openclaw_readiness_retrysh

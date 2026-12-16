@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/sf/SKILL.md"
+source_file: ".omp/agents/sf.md"
 type: "document"
 community: "Salesforce CLI (`sf`) Agent"
-location: "L51"
+location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED

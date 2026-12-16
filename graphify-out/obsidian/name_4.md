@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/browser-fetch/package.json"
+source_file: "browser-extension/manifest.json"
 type: "code"
-community: "browser-fetch/package.json"
-location: "L2"
+community: "browser-extension/manifest.json"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser-fetch/packagejson
+  - community/browser-extension/manifestjson
 ---
 
 # name
 
 ## Connections
-- [[browser-fetchpackage.json]] - `contains` [EXTRACTED]
+- [[browser-extensionmanifest.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser-fetch/packagejson
+#graphify/code #graphify/EXTRACTED #community/browser-extension/manifestjson

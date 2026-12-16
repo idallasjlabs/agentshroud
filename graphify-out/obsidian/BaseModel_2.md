@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "installer.py"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/AgentTarget
 ---
 
 # BaseModel
 
 ## Connections
-- [[InstallConfig]] - `inherits` [EXTRACTED]
-- [[PrerequisiteCheck]] - `inherits` [EXTRACTED]
+- [[SSHConfig]] - `inherits` [EXTRACTED]
+- [[SSHHostConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Container Errors_2]] - `contains` [EXTRACTED]
-- [[Shutdown & Recovery_1]] - `references` [EXTRACTED]
+- [[Shutdown & Recovery]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Container_Errors

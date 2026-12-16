@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_130]] - document - docker/config/hermes/skills/i-sad/README.md
-- [[Related Skills_60]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Purpose_85]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Related Skills_49]] - document - docker/config/hermes/skills/i-sad/README.md
 - [[System Audit Documentation_1]] - document - docker/config/hermes/skills/i-sad/README.md
-- [[Usage_71]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Usage_57]] - document - docker/config/hermes/skills/i-sad/README.md
 - [[hermesskillsi-sadREADME]] - document - docker/config/hermes/skills/i-sad/README.md
 
 ## Live Query (requires Dataview plugin)

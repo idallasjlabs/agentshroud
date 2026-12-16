@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pr.agent.md"
+source_file: ".omp/agents/mnemosyne.md"
 type: "document"
-community: "Skill: Pull Request (PR) Generator"
-location: "L13"
+community: "Mnemosyne — Retention Engineer"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Pull_Request_PR_Generator
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_3]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

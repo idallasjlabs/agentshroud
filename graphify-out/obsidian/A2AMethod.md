@@ -12,18 +12,18 @@ tags:
 # A2AMethod
 
 ## Connections
-- [[dot-_decide()_1]] - `references` [EXTRACTED]
-- [[dot-_tier_for()_1]] - `references` [EXTRACTED]
+- [[dot-_decide()]] - `references` [EXTRACTED]
+- [[dot-_tier_for()]] - `references` [EXTRACTED]
 - [[dot-parse_jsonrpc_request()]] - `calls` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[Canonical (v1.0 PascalCase) A2A JSON-RPC methods this engine governs.]] - `rationale_for` [EXTRACTED]
-- [[Enum_40]] - `inherits` [EXTRACTED]
+- [[Enum_22]] - `inherits` [EXTRACTED]
 - [[ParsedA2ARequest]] - `uses` [INFERRED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
 - [[_method_of()]] - `calls` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[str_23]] - `inherits` [EXTRACTED]
+- [[str_10]] - `inherits` [EXTRACTED]
 - [[test_a2a_policy.py]] - `imports` [EXTRACTED]
 - [[test_a2a_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `imports` [EXTRACTED]

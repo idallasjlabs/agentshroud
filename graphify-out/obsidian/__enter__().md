@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: ".test_stranger_within_limit_triggers_approval_workflow"
-location: "L7839"
+community: "TestUpstreamAlertDedup"
+location: "L661"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_stranger_within_limit_triggers_approval_workflow
+  - community/TestUpstreamAlertDedup
 ---
 
 # __enter__()
 
 ## Connections
-- [[fake_urlopen()_19]] - `contains` [EXTRACTED]
+- [[dot-test_patched_versions_carried_into_result()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_stranger_within_limit_triggers_approval_workflow
+#graphify/code #graphify/EXTRACTED #community/TestUpstreamAlertDedup

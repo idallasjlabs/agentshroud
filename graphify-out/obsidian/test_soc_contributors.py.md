@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "ContributorManager"
+community: "soc/models.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/soc/modelspy
 ---
 
 # test_soc_contributors.py
@@ -18,9 +18,9 @@ tags:
 - [[TestLockdownLevelWiring]] - `contains` [EXTRACTED]
 - [[TestPausedFieldWiring]] - `contains` [EXTRACTED]
 - [[Tests for gatewaysoccontributors.py — ContributorManager record building. No…]] - `rationale_for` [EXTRACTED]
-- [[_FakeRBAC_2]] - `contains` [EXTRACTED]
+- [[_FakeRBAC]] - `contains` [EXTRACTED]
 - [[contributors.py]] - `imports_from` [EXTRACTED]
 - [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/athena/SKILL.md"
+source_file: ".cursor/agents/vulcan.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L8"
+community: "Vulcan — Subject Matter Auditor"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # Role
 
 ## Connections
-- [[Athena — Knowledge Distiller_1]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

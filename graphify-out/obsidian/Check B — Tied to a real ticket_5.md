@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ab.md"
+source_file: ".agents/skills/i-ab/SKILL.md"
 type: "document"
-community: "Community 1334"
-location: "L110"
+community: "Community 831"
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1334
+  - community/Community_831
 ---
 
 # Check B — Tied to a real ticket?
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Step 4 — Triage each finding_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1334
+#graphify/document #graphify/EXTRACTED #community/Community_831

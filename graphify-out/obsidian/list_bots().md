@@ -26,8 +26,8 @@ tags:
 - [[Resource]] - `uses` [INFERRED]
 - [[Return the list of registered bots. Falls back to backward-compat OpenClaw…]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
+- [[get_9]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 

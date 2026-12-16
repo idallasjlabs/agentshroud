@@ -1,47 +1,59 @@
 ---
 type: community
-members: 34
+members: 46
 ---
 
 # Community 122
 
-**Members:** 34 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[.__init__()_101]] - code - gateway/security/key_rotation.py
-- [[.add_custom_policy()]] - code - gateway/security/key_rotation_config.py
-- [[.get_op_reference()]] - code - gateway/security/key_rotation_config.py
-- [[.get_policy()_1]] - code - gateway/security/key_rotation_config.py
-- [[.is_emergency_trigger_enabled()]] - code - gateway/security/key_rotation_config.py
-- [[.test_add_custom_policy()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_default_config_has_common_policies()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_default_policy_values()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_op_reference_builds_correctly()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_policy_returns_default_for_unknown_type()]] - code - gateway/tests/test_key_rotation.py
-- [[Add or update a rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
-- [[Build a complete op reference for a credential.]] - rationale - gateway/security/key_rotation_config.py
-- [[Check if a specific emergency trigger is enabled.]] - rationale - gateway/security/key_rotation_config.py
-- [[Configuration for key rotation policies and schedules.]] - rationale - gateway/security/key_rotation_config.py
-- [[CredentialRotationPolicy_1]] - code - gateway/security/key_rotation_config.py
-- [[Get rotation policy for a credential type, falling back to api_key default.]] - rationale - gateway/security/key_rotation_config.py
-- [[Initialize the key rotation manager.]] - rationale - gateway/security/key_rotation.py
-- [[KeyRotationConfig]] - code - gateway/security/key_rotation.py
-- [[KeyRotationConfig_1]] - code - gateway/security/key_rotation_config.py
-- [[Rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
-- [[RotationStatus]] - code - gateway/security/key_rotation.py
-- [[Status of a credential rotation.]] - rationale - gateway/security/key_rotation.py
-- [[Test adding custom policy for new credential type.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential rotation policy configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test default config includes policies for common credential types.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test default policy has reasonable values.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test get_policy falls back to api_key for unknown types.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test key rotation configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test op reference building.]] - rationale - gateway/tests/test_key_rotation.py
-- [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationConfig]] - code - gateway/tests/test_key_rotation.py
-- [[datetime_5]] - code - gateway/security/key_rotation.py
-- [[key_rotation.py]] - code - gateway/security/key_rotation.py
-- [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
+- [[.__init__()_208]] - code - gateway/security/instruction_envelope.py
+- [[._compute_signature()]] - code - gateway/security/instruction_envelope.py
+- [[.sign()]] - code - gateway/security/instruction_envelope.py
+- [[.test_different_keys_fail_verification()]] - code - gateway/tests/test_instruction_envelope.py
+- [[.test_different_signers_same_key_verify()]] - code - gateway/tests/test_instruction_envelope.py
+- [[.test_envelope_wraps_system_prompt()]] - code - gateway/tests/test_instruction_envelope.py
+- [[.test_envelope_wraps_tool_result()]] - code - gateway/tests/test_instruction_envelope.py
+- [[.test_sign_and_verify_roundtrip()]] - code - gateway/tests/test_instruction_envelope.py
+- [[.test_tampered_content_fails()]] - code - gateway/tests/test_instruction_envelope.py
+- [[.test_tampered_signature_fails()]] - code - gateway/tests/test_instruction_envelope.py
+- [[.verify()]] - code - gateway/security/instruction_envelope.py
+- [[.wrap_system_prompt()]] - code - gateway/security/instruction_envelope.py
+- [[.wrap_tool_result()]] - code - gateway/security/instruction_envelope.py
+- [[A signed instruction or tool result.]] - rationale - gateway/security/instruction_envelope.py
+- [[Convenience sign a system prompt as issuer='system'.]] - rationale - gateway/security/instruction_envelope.py
+- [[Convenience sign a tool result as issuer='tooltool_name'.]] - rationale - gateway/security/instruction_envelope.py
+- [[EnvelopeSigner]] - code - gateway/security/instruction_envelope.py
+- [[Envelopes signed with one key should not verify with a different key.]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[InstructionEnvelope]] - code - gateway/security/instruction_envelope.py
+- [[Modifying content after signing should fail verification.]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[Modifying the signature directly should fail verification.]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[Return True if the envelope's signature is valid.]] - rationale - gateway/security/instruction_envelope.py
+- [[Return ``(content, source)`` if ``wrapped`` is intact and correctly signed.]] - rationale - gateway/security/instruction_envelope.py
+- [[Return ``content`` wrapped and signed as untrusted third-party input.]] - rationale - gateway/security/instruction_envelope.py
+- [[Return a signed envelope for content.]] - rationale - gateway/security/instruction_envelope.py
+- [[Signed Instruction Envelopes — C46 Wraps instructions and tool results in HMAC-…]] - rationale - gateway/security/instruction_envelope.py
+- [[Signs and verifies InstructionEnvelopes. Usage signer = EnvelopeSigner() env…]] - rationale - gateway/security/instruction_envelope.py
+- [[TestEnvelopeSigner]] - code - gateway/tests/test_instruction_envelope.py
+- [[Tests for EnvelopeSigner (C46 — Signed Instruction Envelopes).]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[Two signers sharing the same key can cross-verify envelopes.]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[_defang()]] - code - gateway/security/instruction_envelope.py
+- [[_id()]] - code - gateway/tests/test_untrusted_envelope.py
+- [[fixture_131]] - code
+- [[instruction_envelope.py]] - code - gateway/security/instruction_envelope.py
+- [[sign() + verify() should return True for unmodified content.]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[signer()]] - code - gateway/tests/test_instruction_envelope.py
+- [[test_embedded_delimiters_are_neutralised()]] - code - gateway/tests/test_untrusted_envelope.py
+- [[test_instruction_envelope.py]] - code - gateway/tests/test_instruction_envelope.py
+- [[test_signature_verifies_and_detects_tampering()]] - code - gateway/tests/test_untrusted_envelope.py
+- [[test_source_is_sanitised()]] - code - gateway/tests/test_untrusted_envelope.py
+- [[test_untrusted_envelope.py]] - code - gateway/tests/test_untrusted_envelope.py
+- [[test_wrapped_content_is_delimited_and_labelled()]] - code - gateway/tests/test_untrusted_envelope.py
+- [[unwrap_untrusted()]] - code - gateway/security/instruction_envelope.py
+- [[wrap_system_prompt() sets issuer='system' and passes verification.]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[wrap_tool_result() sets issuer='toolname' and passes verification.]] - rationale - gateway/tests/test_instruction_envelope.py
+- [[wrap_untrusted()]] - code - gateway/security/instruction_envelope.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,21 +63,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 261]]
-- 14 edges to [[_COMMUNITY_Community 271]]
-- 11 edges to [[_COMMUNITY_Community 198]]
-- 8 edges to [[_COMMUNITY_Community 479]]
-- 6 edges to [[_COMMUNITY_Community 166]]
-- 5 edges to [[_COMMUNITY_Community 1991]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 2017]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 431]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 11 edges to [[_COMMUNITY_Community 322]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 321]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[KeyRotationConfig_1]] - degree 44, connects to 7 communities
-- [[key_rotation.py]] - degree 12, connects to 7 communities
-- [[RotationStatus]] - degree 20, connects to 6 communities
-- [[CredentialRotationPolicy_1]] - degree 24, connects to 5 communities
-- [[TestKeyRotationConfig]] - degree 12, connects to 4 communities
+- [[EnvelopeSigner]] - degree 34, connects to 8 communities
+- [[InstructionEnvelope]] - degree 12, connects to 2 communities
+- [[instruction_envelope.py]] - degree 11, connects to 2 communities
+- [[wrap_untrusted()]] - degree 11, connects to 1 community
+- [[unwrap_untrusted()]] - degree 8, connects to 1 community

@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 958
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[MoE (Mixture-of-Experts) Streaming Inference]] - concept - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
-- [[Newsletter Local Inference Engines_1]] - document - docker/config/hermes/cron/prompts/newsletter-local-inference-engines.txt
-- [[Newsletter MoE Streaming  SSD Offload]] - document - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
-- [[Today in AI (Daily Newsletter)]] - document - docker/config/hermes/cron/prompts/today-in-ai.txt
-- [[Turbo Fieldfare (MLX inference backend)]] - concept - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
-- [[Turbo Fieldfare Fix Watch_1]] - document - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
-- [[Turbo Fieldfare GitHub Issue 84 (decoder_consume bug)]] - concept - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
-- [[oMLX (local model backend)]] - concept - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
-- [[oMLX MoE Streaming Health Check]] - document - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[1. Clone the Repository_2]] - document - docs/operations/macos.md
+- [[2. Install Docker Desktop]] - document - docs/operations/macos.md
+- [[3. Set Up Secrets_2]] - document - docs/operations/macos.md
+- [[4. Configure AgentShroud_2]] - document - docs/operations/macos.md
+- [[5. Build and Start_2]] - document - docs/operations/macos.md
+- [[6. Verify_3]] - document - docs/operations/macos.md
+- [[Apple Silicon vs Intel]] - document - docs/operations/macos.md
+- [[Deploying AgentShroud on macOS (Apple Silicon  Intel)]] - document - docs/operations/macos.md
+- [[Docker Desktop Resource Allocation]] - document - docs/operations/macos.md
+- [[Fresh Install_2]] - document - docs/operations/macos.md
+- [[Prerequisites_13]] - document - docs/operations/macos.md
+- [[Running Without Docker (Native Python)]] - document - docs/operations/macos.md
+- [[Updating to Latest Release_2]] - document - docs/operations/macos.md
+- [[macos]] - document - docs/operations/macos.md
 
 ## Live Query (requires Dataview plugin)
 

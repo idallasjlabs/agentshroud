@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-cr.md
 
 ## Connections
-- [[Skill Code Review (CR)_3]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR

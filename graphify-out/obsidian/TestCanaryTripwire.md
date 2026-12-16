@@ -12,7 +12,7 @@ tags:
 # TestCanaryTripwire
 
 ## Connections
-- [[dot-setup_method()_17]] - `method` [EXTRACTED]
+- [[dot-setup_method()_9]] - `method` [EXTRACTED]
 - [[dot-test_api_key_canary()]] - `method` [EXTRACTED]
 - [[dot-test_base64_canary()]] - `method` [EXTRACTED]
 - [[dot-test_case_insensitive()]] - `method` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-test_custom_config()_1]] - `method` [EXTRACTED]
 - [[dot-test_empty_input()]] - `method` [EXTRACTED]
 - [[dot-test_no_canaries()]] - `method` [EXTRACTED]
-- [[dot-test_normal_content_passes()_1]] - `method` [EXTRACTED]
+- [[dot-test_normal_content_passes()]] - `method` [EXTRACTED]
 - [[dot-test_plain_canary_detected()]] - `method` [EXTRACTED]
 - [[dot-test_reversed_canary()]] - `method` [EXTRACTED]
 - [[dot-test_rot13_canary()]] - `method` [EXTRACTED]

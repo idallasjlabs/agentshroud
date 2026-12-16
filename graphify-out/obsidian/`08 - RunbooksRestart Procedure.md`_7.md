@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sav/SKILL.md"
+source_file: ".opencode/agents/sav.md"
 type: "document"
-community: "Community 268"
-location: "L330"
+community: "Community 330"
+location: "L331"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_330
 ---
 
 # `08 - Runbooks/Restart Procedure.md`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_268
+#graphify/document #graphify/EXTRACTED #community/Community_330

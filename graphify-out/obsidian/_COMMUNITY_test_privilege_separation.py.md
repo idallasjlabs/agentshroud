@@ -20,7 +20,7 @@ members: 84
 - [[dot-test_modules_source_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_multiple_violations_tracked()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_normal_operations_not_violations()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_path_traversal_blocked()]] - code - gateway/tests/test_privilege_separation.py
+- [[dot-test_path_traversal_blocked()_1]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_relative_path_resolution()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_security_module_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_sensitive_config_read_blocked()]] - code - gateway/tests/test_privilege_separation.py
@@ -29,14 +29,14 @@ members: 84
 - [[dot-test_symlink_resolution()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_system_info_read_allowed()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_system_prompt_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_tmp_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[dot-test_tmp_write_allowed()_1]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_usr_bin_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_var_log_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_violation_recorded_in_audit()]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_wildcard_pattern_matching()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_workspace_read_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[dot-test_workspace_read_allowed()_1]] - code - gateway/tests/test_privilege_separation.py
 - [[dot-test_workspace_subdirectory_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_workspace_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
+- [[dot-test_workspace_write_allowed()_1]] - code - gateway/tests/test_privilege_separation.py
 - [[Agent can read basic system info.]] - rationale - gateway/tests/test_privilege_separation.py
 - [[Agent can read its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
 - [[Agent can still write to its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
@@ -88,9 +88,9 @@ members: 84
 - [[TestSystemPathProtection]] - code - gateway/tests/test_privilege_separation.py
 - [[TestWorkspaceAccessPreserved]] - code - gateway/tests/test_privilege_separation.py
 - [[enforce_config()]] - code - gateway/tests/test_privilege_separation.py
-- [[fixture_40]] - code
+- [[fixture_104]] - code
 - [[middleware_manager()]] - code - gateway/tests/test_privilege_separation.py
-- [[strict_sandbox()]] - code - gateway/tests/test_privilege_separation.py
+- [[strict_sandbox()_1]] - code - gateway/tests/test_privilege_separation.py
 - [[test_privilege_separation.py]] - code - gateway/tests/test_privilege_separation.py
 
 ## Live Query (requires Dataview plugin)
@@ -109,4 +109,4 @@ SORT file.name ASC
 - [[test_privilege_separation.py]] - degree 17, connects to 3 communities
 - [[enforce_config()]] - degree 4, connects to 1 community
 - [[middleware_manager()]] - degree 4, connects to 1 community
-- [[strict_sandbox()]] - degree 4, connects to 1 community
+- [[strict_sandbox()_1]] - degree 4, connects to 1 community

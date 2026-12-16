@@ -11,7 +11,7 @@ members: 4
 - [[find-sessions.sh]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
 - [[find-sessions.sh script]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
 - [[list_sessions()]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[usage()_4]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[usage()_5]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/model-usage/SKILL.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Model usage"
-location: "L27"
+community: "MCP / OAuth Environment Configuration Guide"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_usage
+  - community/MCP_/_OAuth_Environment_Configuration_Guide
 ---
 
 # Overview
 
 ## Connections
-- [[Model usage]] - `contains` [EXTRACTED]
+- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_usage
+#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

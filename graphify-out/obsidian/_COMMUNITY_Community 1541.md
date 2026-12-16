@@ -1,26 +1,19 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 1541
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_43]] - document - .opencode/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor_5]] - document - .opencode/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark_5]] - document - .opencode/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_5]] - document - .opencode/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`_5]] - document - .opencode/agents/i-tdd.md
-- [[Role_211]] - document - .opencode/agents/i-tdd.md
-- [[Rules_43]] - document - .opencode/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)_5]] - document - .opencode/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns_5]] - document - .opencode/agents/i-tdd.md
-- [[Step Function Input Validation_5]] - document - .opencode/agents/i-tdd.md
-- [[Test Structure_10]] - document - .opencode/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`_5]] - document - .opencode/agents/i-tdd.md
-- [[i-tdd_3]] - document - .opencode/agents/i-tdd.md
+- [[Approval Process]] - document - branding/guidelines/brand-guidelines.md
+- [[Co-Branding Guidelines]] - document - branding/guidelines/brand-guidelines.md
+- [[Color Constraints]] - document - branding/guidelines/brand-guidelines.md
+- [[Placement Rules]] - document - branding/guidelines/brand-guidelines.md
+- [[Principles]] - document - branding/guidelines/brand-guidelines.md
+- [[Prohibited Uses]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +21,9 @@ members: 13
 TABLE source_file, type FROM #community/Community_1541
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1284]]
+
+## Top bridge nodes
+- [[Co-Branding Guidelines]] - degree 6, connects to 1 community

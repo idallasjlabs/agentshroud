@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "RateLimiter"
+community: "test_dashboard.py"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimiter
+  - community/test_dashboardpy
 ---
 
 # RateLimiter
 
 ## Connections
-- [[dot-__init__()_30]] - `calls` [EXTRACTED]
-- [[dot-__init__()_58]] - `method` [EXTRACTED]
-- [[dot-check()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_176]] - `calls` [EXTRACTED]
+- [[dot-__init__()_59]] - `method` [EXTRACTED]
+- [[dot-check()_1]] - `method` [EXTRACTED]
 - [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - `calls` [EXTRACTED]
 - [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - `calls` [EXTRACTED]
 - [[dot-test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()]] - `calls` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[TestCollaboratorRateLimitRecovery]] - `uses` [INFERRED]
 - [[TestInboundPipelineOnGetUpdates]] - `uses` [INFERRED]
 - [[ingest_apiauth.py]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_auth.py]] - `imports` [EXTRACTED]
 - [[test_rate_limiter()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_allows_requests()]] - `calls` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[test_security.py]] - `imports` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimiter
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

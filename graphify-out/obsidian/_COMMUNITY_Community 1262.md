@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1262
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Current Status_4]] - document - docs/integrations/README.md
-- [[Integrations Documentation]] - document - docs/integrations/README.md
-- [[Network Security  Egress Control Flowchart]] - image - docs/diagrams/images/diagram-13-network-security-egress.png
-- [[Planned Documents_3]] - document - docs/integrations/README.md
-- [[README_122]] - document - docs/integrations/README.md
+- [[1. Summary line_3]] - document - reports/upgrade-2026-10-12.md
+- [[2. Environment mapping_2]] - document - reports/upgrade-2026-10-12.md
+- [[3. Upgrade table_1]] - document - reports/upgrade-2026-10-12.md
+- [[4. Security findings_1]] - document - reports/upgrade-2026-10-12.md
+- [[5. Verification evidence_1]] - document - reports/upgrade-2026-10-12.md
+- [[6. Breaking changes  needs human_1]] - document - reports/upgrade-2026-10-12.md
+- [[7. Rollback instructions_1]] - document - reports/upgrade-2026-10-12.md
+- [[8. Time spent_1]] - document - reports/upgrade-2026-10-12.md
+- [[Coverage gateway-side mitigation (owner directive — vendor patch is not the finish line)]] - document - reports/upgrade-2026-10-12.md
+- [[Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)]] - document - reports/upgrade-2026-10-12.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 421]]
+- 1 edge to [[_COMMUNITY_Community 113]]
 
 ## Top bridge nodes
-- [[README_122]] - degree 3, connects to 1 community
-- [[Network Security  Egress Control Flowchart]] - degree 2, connects to 1 community
+- [[Sunday Upgrade 2026-10-12 — DEV run (on-demand, owner-requested pipeline-hardening exercise)]] - degree 9, connects to 1 community

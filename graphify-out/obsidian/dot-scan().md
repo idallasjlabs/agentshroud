@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/security/file_sandbox.py"
+source_file: "gateway/proxy/sidecar.py"
 type: "code"
-community: "FileSandbox"
-location: "L52"
+community: "SidecarScanner"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/SidecarScanner
 ---
 
 # .scan()
 
 ## Connections
-- [[PIIFinding]] - `calls` [EXTRACTED]
-- [[PIIScanResult]] - `calls` [EXTRACTED]
-- [[PIIScanner]] - `method` [EXTRACTED]
+- [[Scan a message through the security pipeline.]] - `rationale_for` [EXTRACTED]
+- [[ScanRequest]] - `references` [EXTRACTED]
+- [[ScanResponse]] - `calls` [EXTRACTED]
+- [[SidecarScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/SidecarScanner

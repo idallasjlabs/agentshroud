@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "AgentShroud Agentic OS"
+community: "14. Gap Analysis & Recommendations"
 location: "L878"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Agentic_OS
+  - community/14_Gap_Analysis__Recommendations
 ---
 
 # Productivity Recommendations
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[14. Gap Analysis & Recommendations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS
+#graphify/document #graphify/EXTRACTED #community/14_Gap_Analysis__Recommendations

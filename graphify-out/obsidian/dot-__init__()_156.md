@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
+source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "lifespan.py"
-location: "L111"
+community: "A2AProxy"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/A2AProxy
 ---
 
 # .__init__()
 
 ## Connections
-- [[EgressFilter]] - `references` [EXTRACTED]
-- [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[WebProxy]] - `references` [EXTRACTED]
-- [[WebProxyConfig]] - `calls` [EXTRACTED]
+- [[A2APolicyEngine]] - `references` [EXTRACTED]
+- [[A2AProxy]] - `method` [EXTRACTED]
+- [[Any_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

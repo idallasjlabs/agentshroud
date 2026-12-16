@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1316
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_all_servers_answer()]] - code - gateway/tests/test_container_dns_check.py
-- [[.test_all_servers_answer()_1]] - code - gateway/tests/test_container_dns_check.py
-- [[.test_container_without_dns_override_passes()]] - code - gateway/tests/test_container_dns_check.py
-- [[.test_dead_server_fails_the_deploy_and_is_named()]] - code - gateway/tests/test_container_dns_check.py
-- [[.test_dead_server_is_a_failure_that_names_it()]] - code - gateway/tests/test_container_dns_check.py
-- [[.test_never_restarts_anything()]] - code - gateway/tests/test_container_dns_check.py
-- [[.test_probe_matches_the_health_check()]] - code - gateway/tests/test_container_dns_check.py
-- [[Path_29]] - code - gateway/tests/test_container_dns_check.py
-- [[TestHealthCheckDnsServers]] - code - gateway/tests/test_container_dns_check.py
-- [[TestPostDeployDnsServers]] - code - gateway/tests/test_container_dns_check.py
-- [[_block()]] - code - gateway/tests/test_container_dns_check.py
-- [[_run()_2]] - code - gateway/tests/test_container_dns_check.py
-- [[_run_hc()]] - code - gateway/tests/test_container_dns_check.py
-- [[_run_pd()]] - code - gateway/tests/test_container_dns_check.py
-- [[test_container_dns_check.py]] - code - gateway/tests/test_container_dns_check.py
+- [[_http_event_handler()]] - code - firmware/voice-terminal/main/ota.c
+- [[_nvs_get_etag()]] - code - firmware/voice-terminal/main/ota.c
+- [[_nvs_set_etag()]] - code - firmware/voice-terminal/main/ota.c
+- [[_ws_to_https_base()]] - code - firmware/voice-terminal/main/ota.c
+- [[esp_err_t]] - code
+- [[esp_http_client_event_t]] - code
+- [[ota.c]] - code - firmware/voice-terminal/main/ota.c
+- [[ota.h]] - code - firmware/voice-terminal/main/ota.h
+- [[ota_check()]] - code - firmware/voice-terminal/main/ota.c
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +24,12 @@ members: 15
 TABLE source_file, type FROM #community/Community_1316
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+
+## Top bridge nodes
+- [[ota.c]] - degree 7, connects to 1 community
+- [[ota_check()]] - degree 6, connects to 1 community
+- [[ota.h]] - degree 2, connects to 1 community

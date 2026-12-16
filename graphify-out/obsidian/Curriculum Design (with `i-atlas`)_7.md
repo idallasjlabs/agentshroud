@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
+source_file: ".opencode/agents/i-mm.md"
 type: "document"
-community: "Community 322"
-location: "L253"
+community: "Community 410"
+location: "L255"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_410
 ---
 
 # Curriculum Design (with `/i-atlas`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_322
+#graphify/document #graphify/EXTRACTED #community/Community_410

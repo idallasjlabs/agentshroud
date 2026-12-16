@@ -12,6 +12,6 @@ tags:
 # KeyVault.get_key(name, agent_id)
 
 ## Connections
-- [[Function Details_49]] - `contains` [EXTRACTED]
+- [[Function Details_14]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

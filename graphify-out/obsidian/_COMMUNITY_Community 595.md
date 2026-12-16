@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 595
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[ASGI application auth-gated transparent reverse proxy for Canvas.      Handles]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Any_22]] - code - gateway/proxy/canvas_proxy.py
-- [[Build headers to forward upstream, stripping hop-by-hop and Authorization.]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Proxy a WebSocket connection after validating auth.      Auth is extracted from]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Proxy an HTTP request after validating Basic Auth.]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Return gateway password from secret file or env var.]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Validate HTTP Basic Auth credentials against the gateway password.]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Validate token query parameter against the gateway password.]] - rationale - gateway/proxy/canvas_proxy.py
-- [[_build_proxy_headers()]] - code - gateway/proxy/canvas_proxy.py
-- [[_check_basic_auth()]] - code - gateway/proxy/canvas_proxy.py
-- [[_check_token_auth()]] - code - gateway/proxy/canvas_proxy.py
-- [[_handle_http()]] - code - gateway/proxy/canvas_proxy.py
-- [[_handle_websocket()]] - code - gateway/proxy/canvas_proxy.py
-- [[_read_gateway_password()]] - code - gateway/proxy/canvas_proxy.py
-- [[canvas_proxy.py]] - code - gateway/proxy/canvas_proxy.py
-- [[canvas_proxy_app()]] - code - gateway/proxy/canvas_proxy.py
+- [[.opencodeagentsgraphify]] - document - .opencode/agents/graphify.md
+- [[graphify_7]] - document - .opencode/agents/graphify.md
+- [[For --update and --cluster-only_7]] - document - .opencode/agents/graphify.md
+- [[For graphify add and --watch_7]] - document - .opencode/agents/graphify.md
+- [[For graphify query_7]] - document - .opencode/agents/graphify.md
+- [[For the commit hook and native CLAUDE.md integration_7]] - document - .opencode/agents/graphify.md
+- [[Honesty Rules_7]] - document - .opencode/agents/graphify.md
+- [[Interpreter guard for subcommands_7]] - document - .opencode/agents/graphify.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_7]] - document - .opencode/agents/graphify.md
+- [[Step 1 - Ensure graphify is installed_7]] - document - .opencode/agents/graphify.md
+- [[Step 2 - Detect files_7]] - document - .opencode/agents/graphify.md
+- [[Step 2.5 - Video and audio (only if video files detected)_7]] - document - .opencode/agents/graphify.md
+- [[Step 3 - Extract entities and relationships_7]] - document - .opencode/agents/graphify.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_7]] - document - .opencode/agents/graphify.md
+- [[Step 5 - Label communities_7]] - document - .opencode/agents/graphify.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_7]] - document - .opencode/agents/graphify.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_7]] - document - .opencode/agents/graphify.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_7]] - document - .opencode/agents/graphify.md
+- [[Usage_133]] - document - .opencode/agents/graphify.md
+- [[What You Must Do When Invoked_7]] - document - .opencode/agents/graphify.md
+- [[What graphify is for_7]] - document - .opencode/agents/graphify.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +36,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_595
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 452]]
-
-## Top bridge nodes
-- [[canvas_proxy_app()]] - degree 8, connects to 3 communities

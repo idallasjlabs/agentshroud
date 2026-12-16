@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1057
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_all_upstreams_fail_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_failover_to_second_upstream()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_first_upstream_succeeds()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Build a fake `socket` module namespace driving forward_query without IO.      E]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Forward a DNS query to upstream resolvers with failover.]] - rationale - gateway/proxy/dns_forwarder.py
-- [[TestForwardQuery]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[forward_query()]] - code - gateway/proxy/dns_forwarder.py
-- [[make_fake_socket_module()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.agentsagentsathena]] - document - .agents/agents/athena.md
+- [[description of what this does]] - document - .agents/agents/athena.md
+- [[Athena — Knowledge Distiller]] - document - .agents/agents/athena.md
+- [[Input Requirements_10]] - document - .agents/agents/athena.md
+- [[Output Format_23]] - document - .agents/agents/athena.md
+- [[Persona_4]] - document - .agents/agents/athena.md
+- [[Quality Checklist_10]] - document - .agents/agents/athena.md
+- [[Role_51]] - document - .agents/agents/athena.md
+- [[System Prompt_4]] - document - .agents/agents/athena.md
+- [[User Prompt Template_3]] - document - .agents/agents/athena.md
+- [[cheatsheet]] - document - .agents/agents/athena.md
+- [[show_notes]] - document - .agents/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +27,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1057
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 452]]
-- 2 edges to [[_COMMUNITY_Community 590]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 774]]
-
-## Top bridge nodes
-- [[forward_query()]] - degree 7, connects to 3 communities
-- [[TestForwardQuery]] - degree 6, connects to 3 communities
-- [[make_fake_socket_module()]] - degree 5, connects to 1 community

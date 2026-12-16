@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-crpr.md"
+source_file: ".opencode/agents/i-mm.md"
 type: "document"
-community: "Community 1335"
+community: "Community 410"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1335
+  - community/Community_410
 ---
 
 # Role
 
 ## Connections
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_5]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1335
+#graphify/document #graphify/EXTRACTED #community/Community_410

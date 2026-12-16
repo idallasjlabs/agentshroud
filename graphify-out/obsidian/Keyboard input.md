@@ -12,6 +12,6 @@ tags:
 # Keyboard input
 
 ## Connections
-- [[Examples]] - `contains` [EXTRACTED]
+- [[Examples_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Examples

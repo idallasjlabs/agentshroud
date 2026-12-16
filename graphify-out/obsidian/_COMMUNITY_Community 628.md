@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 628
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.get_document_tag()]] - code - gateway/security/metadata_guard.py
-- [[.guard()_1]] - code - gateway/tests/test_metadata_guard.py
-- [[.tag_document()]] - code - gateway/security/metadata_guard.py
-- [[.test_document_tag_creation()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_document_tag_lookup_by_hash()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_document_tag_untrusted_source()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_get_document_tag_unknown_hash_returns_none()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_tag_document_different_content_different_hash()]] - code - gateway/tests/test_metadata_guard.py
-- [[Create and store a provenance tag for a document.]] - rationale - gateway/security/metadata_guard.py
-- [[DocumentTag]] - code - gateway/security/metadata_guard.py
-- [[Look up a document tag by its SHA-256 content hash.]] - rationale - gateway/security/metadata_guard.py
-- [[Numbered security control catalog (C8, C9, C18, C47, ...)]] - concept - gateway/tests/test_prompt_guard.py
-- [[Provenance record for a document ingested into the agent context.]] - rationale - gateway/security/metadata_guard.py
-- [[TestDocumentTagging]] - code - gateway/tests/test_metadata_guard.py
-- [[metadata_guard.py]] - code - gateway/security/metadata_guard.py
-- [[test_metadata_guard.py]] - code - gateway/tests/test_metadata_guard.py
+- [[.opencodeagentsi-qa]] - document - .opencode/agents/i-qa.md
+- [[A. AWS Glue Jobs_7]] - document - .opencode/agents/i-qa.md
+- [[B. AWS Step Functions_7]] - document - .opencode/agents/i-qa.md
+- [[C. AWS Athena_7]] - document - .opencode/agents/i-qa.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_7]] - document - .opencode/agents/i-qa.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_7]] - document - .opencode/agents/i-qa.md
+- [[F. IAM Policies_7]] - document - .opencode/agents/i-qa.md
+- [[G. Tailscale  Network_7]] - document - .opencode/agents/i-qa.md
+- [[General Rules_7]] - document - .opencode/agents/i-qa.md
+- [[H. Service Control for Production Testing_7]] - document - .opencode/agents/i-qa.md
+- [[H.1 Pause Glue Jobs Before Testing_7]] - document - .opencode/agents/i-qa.md
+- [[H.2 Pause Step Functions Before Testing_7]] - document - .opencode/agents/i-qa.md
+- [[H.3 Database Tables for Test Data_7]] - document - .opencode/agents/i-qa.md
+- [[H.4 Cleanup Verification Checklist_7]] - document - .opencode/agents/i-qa.md
+- [[Objective_13]] - document - .opencode/agents/i-qa.md
+- [[Output Format_96]] - document - .opencode/agents/i-qa.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_7]] - document - .opencode/agents/i-qa.md
+- [[Role_249]] - document - .opencode/agents/i-qa.md
+- [[Skill Quality Assurance (QA)_7]] - document - .opencode/agents/i-qa.md
+- [[Testing Hierarchy_7]] - document - .opencode/agents/i-qa.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +35,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_628
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 365]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-
-## Top bridge nodes
-- [[test_metadata_guard.py]] - degree 5, connects to 2 communities
-- [[Numbered security control catalog (C8, C9, C18, C47, ...)]] - degree 3, connects to 2 communities
-- [[TestDocumentTagging]] - degree 9, connects to 1 community
-- [[DocumentTag]] - degree 7, connects to 1 community
-- [[.tag_document()]] - degree 3, connects to 1 community

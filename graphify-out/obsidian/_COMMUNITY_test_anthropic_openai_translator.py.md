@@ -40,13 +40,13 @@ members: 73
 - [[anthropic_openai_translator.py]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_response()]] - code - gateway/proxy/anthropic_openai_translator.py
-- [[asyncio_15]] - code
-- [[asyncio_16]] - code
-- [[fake_open()]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[asyncio_84]] - code
+- [[asyncio_85]] - code
+- [[fake_open()_2]] - code - gateway/tests/test_claude_via_openai_path.py
 - [[is_rate_limited_post_retry()]] - code - gateway/proxy/llm_quota_detector.py
-- [[llm_proxy.py]] - code - gateway/proxy/llm_proxy.py
-- [[mock_forward()]] - code - gateway/tests/test_claude_via_openai_path.py
-- [[mock_forward()_1]] - code - gateway/tests/test_rate_limit_failover.py
+- [[llm_proxy.py_2]] - code - gateway/proxy/llm_proxy.py
+- [[mock_forward()_5]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[mock_forward()_6]] - code - gateway/tests/test_rate_limit_failover.py
 - [[openai_to_anthropic_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[openai_to_anthropic_response()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[test_anthropic_openai_translator.py]] - code - gateway/tests/test_anthropic_openai_translator.py
@@ -101,7 +101,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
 
 ## Top bridge nodes
-- [[llm_proxy.py]] - degree 27, connects to 7 communities
+- [[llm_proxy.py_2]] - degree 27, connects to 7 communities
 - [[test_rate_limit_failover.py]] - degree 9, connects to 2 communities
 - [[is_rate_limited_post_retry()]] - degree 8, connects to 2 communities
 - [[anthropic_to_openai_request()]] - degree 19, connects to 1 community

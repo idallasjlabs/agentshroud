@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: ".cursor/agents/oracle.md"
 type: "document"
-community: "Community 1659"
-location: "L15"
+community: "Community 1369"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1659
+  - community/Community_1369
 ---
 
 # Persona
 
 ## Connections
-- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1659
+#graphify/document #graphify/EXTRACTED #community/Community_1369

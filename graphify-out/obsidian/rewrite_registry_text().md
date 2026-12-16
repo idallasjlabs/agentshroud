@@ -1,25 +1,21 @@
 ---
-source_file: "scripts/triage-cve-mitigations.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "triage-cve-mitigations.py"
-location: "L969"
+community: "migrate-cve-registry-ghsa.py"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # rewrite_registry_text()
 
 ## Connections
-- [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place. For each…]] - `rationale_for` [EXTRACTED]
-- [[TriageResult]] - `references` [EXTRACTED]
-- [[_consume_field]] - `calls` [EXTRACTED]
-- [[_consume_field()]] - `calls` [EXTRACTED]
-- [[_nl()]] - `contains` [EXTRACTED]
-- [[_py_list_literal()]] - `calls` [EXTRACTED]
-- [[final_status()]] - `calls` [EXTRACTED]
-- [[main()]] - `calls` [EXTRACTED]
-- [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
+- [[Any_42]] - `references` [EXTRACTED]
+- [[Rewrite every ``id old`` line and set ghsa_idcve_id right after it.…]] - `rationale_for` [EXTRACTED]
+- [[_py_literal()]] - `calls` [EXTRACTED]
+- [[main()_23]] - `calls` [EXTRACTED]
+- [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

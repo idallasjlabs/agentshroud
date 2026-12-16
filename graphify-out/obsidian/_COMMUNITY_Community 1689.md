@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1689
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Per-subfolder graphify-out avoids output clobbering]] - rationale - docker/config/hermes/skills/graphify/references/github-and-merge.md
+- [[Branding Specialist (BS)_1]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Purpose_135]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Related Skills_65]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[Usage_75]] - document - docker/config/openclaw/skills/i-bs/README.md
+- [[openclawskillsi-bsREADME]] - document - docker/config/openclaw/skills/i-bs/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1689
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 151]]
+
+## Top bridge nodes
+- [[Branding Specialist (BS)_1]] - degree 5, connects to 1 community

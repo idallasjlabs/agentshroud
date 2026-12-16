@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1831
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[GitHub MCP Server (concept)]] - concept - docker/config/hermes/skills/i-mcpm/SKILL.md
+- [[entries]] - code - docker/config/hermes/manifest.json
+- [[generated_at]] - code - docker/config/hermes/manifest.json
+- [[hermesmanifest.json]] - code - docker/config/hermes/manifest.json
+- [[version_5]] - code - docker/config/hermes/manifest.json
 
 ## Live Query (requires Dataview plugin)
 

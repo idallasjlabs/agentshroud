@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/proxy/slack_socket_client.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: ".test_events_api_envelope_dispatches_handle_event"
-location: "L66"
+community: "test_soc_edge.py"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_events_api_envelope_dispatches_handle_event
+  - community/test_soc_edgepy
 ---
 
 # .run()
 
 ## Connections
-- [[dot-_connect_and_handle()]] - `calls` [EXTRACTED]
-- [[dot-_get_wss_url()]] - `calls` [EXTRACTED]
-- [[Main reconnect loop. Runs until stop() is called.]] - `rationale_for` [EXTRACTED]
-- [[SlackSocketClient]] - `method` [EXTRACTED]
-- [[compute_backoff()]] - `calls` [EXTRACTED]
+- [[Any_18]] - `references` [EXTRACTED]
+- [[Facade]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

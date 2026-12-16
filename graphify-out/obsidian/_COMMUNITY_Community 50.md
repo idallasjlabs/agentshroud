@@ -1,61 +1,91 @@
 ---
 type: community
-members: 48
+members: 78
 ---
 
 # Community 50
 
-**Members:** 48 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[.__init__()_23]] - code - gateway/inbound_edge/store.py
-- [[._one()]] - code - gateway/inbound_edge/store.py
-- [[.add_client()]] - code - gateway/inbound_edge/store.py
-- [[.add_ticket()]] - code - gateway/inbound_edge/store.py
-- [[.approval_for_ticket()]] - code - gateway/inbound_edge/store.py
-- [[.close()_6]] - code - gateway/inbound_edge/store.py
-- [[.consume_approval()]] - code - gateway/inbound_edge/store.py
-- [[.consume_enrollment()]] - code - gateway/inbound_edge/store.py
-- [[.db()]] - code - gateway/inbound_edge/store.py
-- [[.enrollment_window_vendor()]] - code - gateway/inbound_edge/store.py
-- [[.get_client()_2]] - code - gateway/inbound_edge/store.py
-- [[.has_jti()]] - code - gateway/inbound_edge/store.py
-- [[.jti_issued()]] - code - gateway/inbound_edge/store.py
-- [[.kill()]] - code - gateway/inbound_edge/store.py
-- [[.killed_reason()]] - code - gateway/inbound_edge/store.py
-- [[.list_clients()]] - code - gateway/inbound_edge/store.py
-- [[.list_kills()]] - code - gateway/inbound_edge/store.py
-- [[.open_approval_for()]] - code - gateway/inbound_edge/store.py
-- [[.open_enrollment()]] - code - gateway/inbound_edge/store.py
-- [[.peek_code()]] - code - gateway/inbound_edge/store.py
-- [[.peek_pending()]] - code - gateway/inbound_edge/store.py
-- [[.peek_refresh()]] - code - gateway/inbound_edge/store.py
-- [[.put_approval()]] - code - gateway/inbound_edge/store.py
-- [[.put_code()]] - code - gateway/inbound_edge/store.py
-- [[.put_pending()]] - code - gateway/inbound_edge/store.py
-- [[.put_refresh()]] - code - gateway/inbound_edge/store.py
-- [[.record_jti()]] - code - gateway/inbound_edge/store.py
-- [[.revoke_refresh_family()]] - code - gateway/inbound_edge/store.py
-- [[.rotate_refresh()]] - code - gateway/inbound_edge/store.py
-- [[.take_code()]] - code - gateway/inbound_edge/store.py
-- [[.take_pending()]] - code - gateway/inbound_edge/store.py
-- [[.unkill()]] - code - gateway/inbound_edge/store.py
-- [[Any_14]] - code - gateway/inbound_edge/store.py
-- [[Async SQLite store. One instance per gateway process.]] - rationale - gateway/inbound_edge/store.py
-- [[Atomically mark an approval used. True for exactly one caller.]] - rationale - gateway/inbound_edge/store.py
-- [[Connection]] - code - gateway/inbound_edge/store.py
-- [[Consume a refresh token. Reuse of a consumed token revokes its family.]] - rationale - gateway/inbound_edge/store.py
-- [[EdgeStore_4]] - code - gateway/inbound_edge/store.py
-- [[Mint a one-time code the owner types on the consent page. Returned once.]] - rationale - gateway/inbound_edge/store.py
-- [[Path_2]] - code - gateway/inbound_edge/store.py
-- [[RFC 7009 revocation of a refresh token kills its whole family.]] - rationale - gateway/inbound_edge/store.py
-- [[Return and delete an unexpired code. A second call returns None.]] - rationale - gateway/inbound_edge/store.py
-- [[The newest unconsumed, unexpired request_id for this idempotency key.]] - rationale - gateway/inbound_edge/store.py
-- [[The vendor with an open (unused, unexpired) enrollment, if exactly one.]] - rationale - gateway/inbound_edge/store.py
-- [[True exactly once for an unexpired code bound to ``vendor``; else None.]] - rationale - gateway/inbound_edge/store.py
-- [[Whether ``jti`` was ever issued (and not yet purged) — guards a typo'd kill.]] - rationale - gateway/inbound_edge/store.py
-- [[_h()]] - code - gateway/inbound_edge/store.py
-- [[store.py_1]] - code - gateway/inbound_edge/store.py
+- [[._no_docker()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_agent_label_falls_back_when_source_missing()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_all_agents_omitting_bot_tokens_preserves_default_behavior()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_all_agents_runs_each_independently_and_isolates_failure()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_all_agents_uses_per_agent_token_when_provided()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_check_scoped_to_agent_registry_and_repo()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_critical_image_finding_uses_red_icon()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_dedup_is_per_agent()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_hermes_zero_stays_silent_via_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_hermes_zero_still_reports_when_always_report_zero()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_image_scan_error_does_not_abort_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_image_scan_result_in_return_value()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_image_scan_summary_appended_to_message()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_image_scans_run_for_each_target()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_alert_when_registry_current()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_telegram_send_when_no_token()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_openclaw_zero_stays_silent()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_error_on_github_api_failure()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_summary_without_token()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_second_check_does_not_resend()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_sends_alert_when_new_cves_found()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_sends_telegram_on_success()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_trivy_error_still_sends_error_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_zero_report_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
+- [[2026-08-04 fix Hermes zero-CVE heartbeats confused the owner because they're…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[2026-08-04 each wrapped agent's alert must go out via ITS OWN bot token (so it…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A Telegram failure on the new-CVE alert path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A Telegram failure on the zero-report path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A critical finding in an image scan uses the red icon.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[A failing image scan appends an error line but does not raise.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Backward compatibility no bot_tokens arg means every agent still gets the…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[If the per-agent source config is missing, the label falls back gracefully.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Message sent via Telegram includes a Container Image Scans section.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[OpenClaw and Hermes are processed on fully separate paths; one failing never…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Owner wants to SEE a Hermes report even with 0 new advisories.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Pin _running_image to the docker-unavailable fallback (same as…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Return value includes image_scans list.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Run a Trivy scan, format the report, and send via Telegram. Args bot_token…]] - rationale - gateway/security/daily_cve_report.py
+- [[TestPerAgentUpstreamChecks]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunAndSendCveReport]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunAndSendCveReportImageScans]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunUpstreamCveCheck]] - code - gateway/tests/test_daily_cve_report.py
+- [[The daily fs scan of  must exclude varlogsecurity (trivy's own cache +…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[_boom_send()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_boom_send()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_check()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_4]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_5]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_6]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_7]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_8]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_9]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_10]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_11]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_12]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_13]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_14]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_15]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_16]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_17]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_send()_18]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_3]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_4]] - code - gateway/tests/test_daily_cve_report.py
+- [[_fake_trivy_scan()_5]] - code - gateway/tests/test_daily_cve_report.py
+- [[asyncio_17]] - code
+- [[check_upstream_cves(agent_id=...) selects that agent's OWN repo + list.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[run_and_send_cve_report calls run_trivy_scan with scan_type='image' for each…]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,13 +95,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 2048]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 11 edges to [[_COMMUNITY_Community 754]]
+- 8 edges to [[_COMMUNITY_Community 157]]
+- 6 edges to [[_COMMUNITY_Community 434]]
+- 5 edges to [[_COMMUNITY_Community 584]]
+- 4 edges to [[_COMMUNITY_Community 342]]
+- 3 edges to [[_COMMUNITY_Community 1238]]
+- 2 edges to [[_COMMUNITY_Community 576]]
+- 2 edges to [[_COMMUNITY_Community 461]]
+- 1 edge to [[_COMMUNITY_Community 875]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 355]]
+- 1 edge to [[_COMMUNITY_Community 1404]]
 
 ## Top bridge nodes
-- [[EdgeStore_4]] - degree 52, connects to 7 communities
+- [[run_and_send_cve_report()]] - degree 18, connects to 10 communities
+- [[asyncio_17]] - degree 40, connects to 4 communities
+- [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - degree 6, connects to 2 communities
+- [[TestPerAgentUpstreamChecks]] - degree 11, connects to 1 community
+- [[TestRunAndSendCveReportImageScans]] - degree 7, connects to 1 community

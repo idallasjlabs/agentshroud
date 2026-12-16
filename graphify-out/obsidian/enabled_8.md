@@ -2,7 +2,7 @@
 source_file: "opencode.json"
 type: "code"
 community: "mcp"
-location: "L60"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # enabled
 
 ## Connections
-- [[safari]] - `contains` [EXTRACTED]
+- [[xmind]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp

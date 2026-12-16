@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 807
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Allowlist]] - document - docker/bot-capabilities.md
-- [[Already in your environment at startup]] - document - docker/bot-capabilities.md
-- [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - document - docker/bot-capabilities.md
-- [[Credential flow]] - document - docker/bot-capabilities.md
-- [[Credentials set at startup (already in environment)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[How to retrieve a credential]] - document - docker/bot-capabilities.md
-- [[How to retrieve a credential at runtime]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Known working credential paths]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Known working credentials]] - document - docker/bot-capabilities.md
-- [[What NEVER to do]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[What NEVER to do_1]] - document - docker/bot-capabilities.md
-- [[You do NOT have direct 1Password access]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🏗️ Credential Architecture — How Secrets Are Retrieved]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[.test_ws_activity_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
+- [[TestWebSocketHandshakeAuth]] - code - gateway/tests/test_security_fixes.py
+- [[WS wsactivity accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals rejects the master auth token -- R3-L4 removed the master-…]] - rationale - gateway/tests/test_security_fixes.py
+- [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 376]]
-- 1 edge to [[_COMMUNITY_Community 805]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[🏗️ Credential Architecture — How Secrets Are Retrieved]] - degree 7, connects to 1 community
-- [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - degree 7, connects to 1 community
+- [[TestWebSocketHandshakeAuth]] - degree 9, connects to 1 community
+- [[.test_ws_activity_accepts_valid_token()]] - degree 3, connects to 1 community
+- [[.test_ws_approvals_accepts_valid_token()]] - degree 3, connects to 1 community

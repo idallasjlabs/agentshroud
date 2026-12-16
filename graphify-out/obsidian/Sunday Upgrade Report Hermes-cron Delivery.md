@@ -1,16 +1,13 @@
 ---
 source_file: "scripts/hermes-cron/sunday-upgrade-report.sh"
 type: "code"
-community: "check-vendor-compat.sh"
+community: "Sunday Upgrade Report Hermes-cron Delivery"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check-vendor-compatsh
+  - community/Sunday_Upgrade_Report_Hermes-cron_Delivery
 ---
 
 # Sunday Upgrade Report Hermes-cron Delivery
 
-## Connections
-- [[sunday-upgrade.sh (remote-control launcher)]] - `shares_data_with` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/check-vendor-compatsh
+#graphify/code #graphify/EXTRACTED #community/Sunday_Upgrade_Report_Hermes-cron_Delivery

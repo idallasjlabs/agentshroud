@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "EgressAction"
-location: "L475"
+community: "EgressPolicy"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/EgressPolicy
 ---
 
 # notify_pending()
 
 ## Connections
-- [[test_egress_filter_no_notification_on_allow()]] - `contains` [EXTRACTED]
+- [[test_egress_filter_notifies_on_deny()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

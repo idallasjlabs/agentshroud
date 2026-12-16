@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "asyncio"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/asyncio
 ---
 
 # TestE2E05CanaryTripwire
@@ -18,4 +18,4 @@ tags:
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/asyncio

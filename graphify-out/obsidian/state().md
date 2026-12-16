@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L128"
+community: "test_soc_edge.py"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/test_soc_edgepy
 ---
 
 # state()
 
 ## Connections
-- [[fixture_34]] - `references` [EXTRACTED]
-- [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
+- [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[fixture_108]] - `references` [EXTRACTED]
+- [[test_soc_edge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

@@ -1,59 +1,80 @@
 ---
 type: community
-members: 46
+members: 67
 ---
 
 # Community 68
 
-**Members:** 46 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[.__call__()_2]] - code - gateway/tests/test_alert_telegram_relay.py
-- [[.check_response()_1]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.close()_18]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.delete_entry()]] - code - gateway/ingest_api/ledger.py
-- [[.get_entry()]] - code - gateway/ingest_api/ledger.py
-- [[.get_stats()_1]] - code - gateway/ingest_api/ledger.py
-- [[.sanitize()_2]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_all_actions_false_without_engine()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_allowed_chain_passes()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_analyzer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_blocked_rewrite_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_blocked_with_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_blocked_without_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_cross_user_path_blocked()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_exception_fails_open()_1]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_filter_applied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_filter_not_applied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_isolation_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_filter_passthrough()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_own_workspace_path_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_bypasses_sandbox()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_restart_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_sandbox_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_start_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_status_runtime_failure_degrades_gracefully()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_stop_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_unblocked_rewrite_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_update_engine_without_pull_support()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_update_pull_failure_still_restarts()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_update_pull_then_restart()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_update_restart_failure_returns_false()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[Fetch a single ledger entry by ID          Args             entry_id Entry UUI]] - rationale - gateway/ingest_api/ledger.py
-- [[Forget this' - permanently delete a ledger entry          Implements right to er]] - rationale - gateway/ingest_api/ledger.py
-- [[Get aggregate statistics          Returns             Dictionary with total ent]] - rationale - gateway/ingest_api/ledger.py
-- [[Pull latest AgentShroud, test, rebuild, restart. Auto-rollback on failure.]] - rationale - gateway/web/api.py
-- [[RuntimeError]] - code
-- [[TestFileSandboxStep]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestFilterOutboundResponse]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestLifecycleActions]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestPathIsolationStep]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestToolChainAnalyzer]] - code - gateway/tests/test_middleware_coverage.py
-- [[When the LLM raises in the 'direct' agent path       - the user message appende]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_tool_req()]] - code - gateway/tests/test_middleware_coverage.py
-- [[test_emergency_block_filter_raises_still_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - code - gateway/tests/test_voice_gateway.py
-- [[upgrade_agentshroud()]] - code - gateway/web/api.py
+- [[.__init__()_25]] - code - gateway/proxy/slack_socket_client.py
+- [[._connect_and_handle()]] - code - gateway/proxy/slack_socket_client.py
+- [[._get_wss_url()]] - code - gateway/proxy/slack_socket_client.py
+- [[.run()_1]] - code - gateway/proxy/slack_socket_client.py
+- [[.stop()_3]] - code - gateway/proxy/slack_socket_client.py
+- [[.test_capped_at_cap_for_large_attempts()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_events_api_envelope_dispatches_handle_event()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_first_attempt_uses_base()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_get_wss_url_raises_on_api_error()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_get_wss_url_returns_url_on_success()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_grows_exponentially_with_attempt()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_hello_message_not_dispatched()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_jitter_stays_within_half_to_full_ceiling()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_run_resets_backoff_after_successful_connect()]] - code - gateway/tests/test_slack_socket_client.py
+- [[.test_stop_sets_running_false()]] - code - gateway/tests/test_slack_socket_client.py
+- [[A successful WSS connection resets the attempt counter to 0.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[Attempt 0 waits at most the base interval (1s default).]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[Backoff never exceeds the cap, even for huge attempt counts.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[Call apps.connections.open to get a fresh WSS URL.]] - rationale - gateway/proxy/slack_socket_client.py
+- [[Capped exponential backoff with jitter for reconnect attempts. Returns a wait…]] - rationale - gateway/proxy/slack_socket_client.py
+- [[Jitter scales the wait between 50% and 100% of the ceiling.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[Main reconnect loop. Runs until stop() is called.]] - rationale - gateway/proxy/slack_socket_client.py
+- [[Maintains a persistent Socket Mode WebSocket connection to Slack. Call run() as…]] - rationale - gateway/proxy/slack_socket_client.py
+- [[Open the WebSocket and process events until Slack requests disconnect.]] - rationale - gateway/proxy/slack_socket_client.py
+- [[Signal the run loop to exit.]] - rationale - gateway/proxy/slack_socket_client.py
+- [[Slack API Proxy — secures outbound bot → Slack traffic. Outbound Bot Slack API…]] - rationale - gateway/proxy/slack_proxy.py
+- [[Slack Socket Mode client — receives Slack events via outbound WebSocket. No…]] - rationale - gateway/proxy/slack_socket_client.py
+- [[SlackSocketClient]] - code - gateway/proxy/slack_socket_client.py
+- [[TestComputeBackoff]] - code - gateway/tests/test_slack_socket_client.py
+- [[TestSlackSocketClient]] - code - gateway/tests/test_slack_socket_client.py
+- [[Tests for SlackSocketClient — gateway-side Slack Socket Mode listener. Verifies…]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[Unit tests for SlackSocketClient.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[Unit tests for the reconnect backoff calculation.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[With jitter pinned to max, backoff doubles per attempt until the cap.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[__aenter__()]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aenter__()_1]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aenter__()_2]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aenter__()_3]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aexit__()]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aexit__()_1]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aexit__()_2]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aexit__()_3]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aiter__()]] - code - gateway/tests/test_slack_socket_client.py
+- [[__aiter__()_1]] - code - gateway/tests/test_slack_socket_client.py
+- [[__anext__()]] - code - gateway/tests/test_slack_socket_client.py
+- [[__anext__()_1]] - code - gateway/tests/test_slack_socket_client.py
+- [[__init__()_2]] - code - gateway/tests/test_slack_socket_client.py
+- [[__init__()_3]] - code - gateway/tests/test_slack_socket_client.py
+- [[_get_wss_url raises RuntimeError when apps.connections.open fails.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[_get_wss_url returns the WSS URL from apps.connections.open.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[_make_client()]] - code - gateway/tests/test_slack_socket_client.py
+- [[asyncio_13]] - code
+- [[compute_backoff()]] - code - gateway/proxy/slack_socket_client.py
+- [[events_api envelopes call proxy.handle_event with the payload.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[fake_backoff()]] - code - gateway/tests/test_slack_socket_client.py
+- [[fake_connect_and_handle()]] - code - gateway/tests/test_slack_socket_client.py
+- [[fake_get_wss_url()]] - code - gateway/tests/test_slack_socket_client.py
+- [[fake_sleep()]] - code - gateway/tests/test_slack_socket_client.py
+- [[hello messages are silently consumed without calling handle_event.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[post()]] - code - gateway/tests/test_slack_socket_client.py
+- [[post()_1]] - code - gateway/tests/test_slack_socket_client.py
+- [[send()]] - code - gateway/tests/test_slack_socket_client.py
+- [[send()_1]] - code - gateway/tests/test_slack_socket_client.py
+- [[slack_proxy.py]] - code - gateway/proxy/slack_proxy.py
+- [[slack_socket_client.py]] - code - gateway/proxy/slack_socket_client.py
+- [[stop() signals the run loop to exit.]] - rationale - gateway/tests/test_slack_socket_client.py
+- [[test_slack_socket_client.py]] - code - gateway/tests/test_slack_socket_client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,68 +84,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 34]]
-- 16 edges to [[_COMMUNITY_Community 40]]
-- 11 edges to [[_COMMUNITY_Community 890]]
-- 9 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 37]]
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 155]]
-- 3 edges to [[_COMMUNITY_Community 156]]
-- 3 edges to [[_COMMUNITY_Community 254]]
-- 3 edges to [[_COMMUNITY_Community 160]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 238]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 382]]
-- 2 edges to [[_COMMUNITY_Community 492]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 1968]]
-- 1 edge to [[_COMMUNITY_Community 2043]]
-- 1 edge to [[_COMMUNITY_Community 307]]
-- 1 edge to [[_COMMUNITY_Community 965]]
-- 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 918]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 738]]
-- 1 edge to [[_COMMUNITY_Community 205]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 590]]
-- 1 edge to [[_COMMUNITY_Community 996]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 822]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 1209]]
-- 1 edge to [[_COMMUNITY_Community 1343]]
-- 1 edge to [[_COMMUNITY_Community 1192]]
-- 1 edge to [[_COMMUNITY_Community 660]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 1412]]
-- 1 edge to [[_COMMUNITY_Community 851]]
-- 1 edge to [[_COMMUNITY_Community 688]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 229]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 431]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[RuntimeError]] - degree 128, connects to 51 communities
-- [[TestToolChainAnalyzer]] - degree 9, connects to 4 communities
-- [[TestFileSandboxStep]] - degree 9, connects to 4 communities
-- [[TestFilterOutboundResponse]] - degree 9, connects to 4 communities
-- [[TestPathIsolationStep]] - degree 8, connects to 4 communities
+- [[slack_proxy.py]] - degree 7, connects to 5 communities
+- [[.test_events_api_envelope_dispatches_handle_event()]] - degree 11, connects to 1 community
+- [[.test_hello_message_not_dispatched()]] - degree 11, connects to 1 community
+- [[_make_client()]] - degree 9, connects to 1 community
+- [[slack_socket_client.py]] - degree 6, connects to 1 community

@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-devsecops.md
 
 ## Connections
-- [[Skill devsecops_6]] - `contains` [EXTRACTED]
+- [[Skill devsecops_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/opencode/agents/i-devsecopsmd

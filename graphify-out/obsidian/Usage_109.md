@@ -1,23 +1,23 @@
 ---
-source_file: "docs/integrations/voice-terminal-esp32-s3.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)"
-location: "L226"
+community: "Browser — Secure Browser Automation"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Voice_Terminal__ESP32-S3-BOX-3_Optional_AgentShroud_Add-On
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Usage
 
 ## Connections
-- [[Adding a future agent_1]] - `contains` [EXTRACTED]
-- [[Agent toggle (MUTE button — BSP_BUTTON_MUTE)]] - `contains` [EXTRACTED]
-- [[Physical button (top button — BSP_BUTTON_MAIN)]] - `contains` [EXTRACTED]
-- [[Tap to talk]] - `contains` [EXTRACTED]
-- [[Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)]] - `contains` [EXTRACTED]
-- [[Voice volume]] - `contains` [EXTRACTED]
-- [[Wake word]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
+- [[Click Element_8]] - `contains` [EXTRACTED]
+- [[Extract Data_8]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - `contains` [EXTRACTED]
+- [[Fill Form_7]] - `contains` [EXTRACTED]
+- [[Navigate to URL_8]] - `contains` [EXTRACTED]
+- [[Take Screenshot_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Voice_Terminal__ESP32-S3-BOX-3_Optional_AgentShroud_Add-On
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

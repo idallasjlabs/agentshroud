@@ -1,20 +1,21 @@
 ---
 source_file: "gateway/tests/test_check_benchmark_regression.py"
 type: "code"
-community: "Community 919"
+community: "Community 583"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_919
+  - community/Community_583
 ---
 
 # test_check_benchmark_regression.py
 
 ## Connections
+- [[Tests for scriptscheck_benchmark_regression.py (SCRUM-201). The checker used…]] - `rationale_for` [EXTRACTED]
 - [[_current()]] - `contains` [EXTRACTED]
 - [[_load_checker()]] - `contains` [EXTRACTED]
-- [[_run()_1]] - `contains` [EXTRACTED]
+- [[_run()_13]] - `contains` [EXTRACTED]
 - [[test_baseline_missing_mean_key_exits_nonzero()]] - `contains` [EXTRACTED]
 - [[test_batch_metric_regression_exits_nonzero()]] - `contains` [EXTRACTED]
 - [[test_empty_current_file_exits_nonzero()]] - `contains` [EXTRACTED]
@@ -30,4 +31,4 @@ tags:
 - [[test_regression_just_under_threshold_exits_zero()]] - `contains` [EXTRACTED]
 - [[test_within_threshold_exits_zero()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_919
+#graphify/code #graphify/EXTRACTED #community/Community_583

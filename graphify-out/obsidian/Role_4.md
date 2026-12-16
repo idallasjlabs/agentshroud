@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-production.md"
+source_file: ".agents/skills/i-release/SKILL.md"
 type: "document"
-community: "Phase 3: MITIGATE (Rollback First!)"
-location: "L9"
+community: "Steps"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_3_MITIGATE_Rollback_First
+  - community/Steps
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_1]] - `contains` [EXTRACTED]
+- [[Skill Release (i-release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First
+#graphify/document #graphify/EXTRACTED #community/Steps

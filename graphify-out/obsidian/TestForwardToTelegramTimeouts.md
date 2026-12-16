@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "TestReplayBufferOffsetParsing"
 location: "L4466"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/TestReplayBufferOffsetParsing
 ---
 
 # TestForwardToTelegramTimeouts
@@ -19,4 +19,4 @@ tags:
 - [[Tests that _forward_to_telegram uses correct urlopen timeouts. Regression guard…]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/TestReplayBufferOffsetParsing

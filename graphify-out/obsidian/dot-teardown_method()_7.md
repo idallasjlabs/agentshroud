@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestMemoryIntegrityMonitor"
-location: "L77"
+community: "test_security_audit.py"
+location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMemoryIntegrityMonitor
+  - community/test_security_auditpy
 ---
 
 # .teardown_method()
 
 ## Connections
-- [[Clean up test environment._1]] - `rationale_for` [EXTRACTED]
-- [[TestMemoryIntegrityMonitor]] - `method` [EXTRACTED]
+- [[TestDriftDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

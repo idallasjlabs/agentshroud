@@ -12,6 +12,6 @@ tags:
 # Add a comment to a card
 
 ## Connections
-- [[Usage_19]] - `contains` [EXTRACTED]
+- [[Usage]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Usage

@@ -1,29 +1,45 @@
 ---
 type: community
-members: 16
+members: 32
 ---
 
 # Community 287
 
-**Members:** 16 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Configuration_19]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[EgressFilter_3]] - concept - docker/config/hermes/SOUL.md
-- [[EgressFilter._is_private_ip(host)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[EgressFilter._record(agent_id, dest, port, action, rule)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[EgressFilter.check(agent_id, destination, port)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[EgressPolicy.matches_domain(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Function Details_35]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Key Classes  Functions_38]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Mode Enforce vs Monitor_6]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Purpose_156]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Related_42]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Responsibilities_40]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[Threat Model_11]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[egress_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
-- [[egress_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Action requires approval but none granted]] - document - skills/custom/securebrowser/SKILL.md
+- [[Browser timeout]] - document - skills/custom/securebrowser/SKILL.md
+- [[CAPTCHA detected]] - document - skills/custom/securebrowser/SKILL.md
+- [[Rate limit exceeded]] - document - skills/custom/securebrowser/SKILL.md
+- [[URL not in allowlist]] - document - skills/custom/securebrowser/SKILL.md
+- [[1. Always Specify Risk Level]] - document - skills/custom/securebrowser/SKILL.md
+- [[1Password Integration]] - document - skills/custom/securebrowser/SKILL.md
+- [[2. Use Allowlisting Liberally]] - document - skills/custom/securebrowser/SKILL.md
+- [[3. Take Screenshots for Audit Trail]] - document - skills/custom/securebrowser/SKILL.md
+- [[4. Handle CAPTCHAs Gracefully]] - document - skills/custom/securebrowser/SKILL.md
+- [[5. Never Extract Credentials]] - document - skills/custom/securebrowser/SKILL.md
+- [[Approval Integration]] - document - skills/custom/securebrowser/SKILL.md
+- [[Audit Logging]] - document - skills/custom/securebrowser/SKILL.md
+- [[Best Practices_1]] - document - skills/custom/securebrowser/SKILL.md
+- [[Click Element]] - document - skills/custom/securebrowser/SKILL.md
+- [[Core Security Principles]] - document - skills/custom/securebrowser/SKILL.md
+- [[Example Apple ID Creation (Semi-Automated)]] - document - skills/custom/securebrowser/SKILL.md
+- [[Extract Data]] - document - skills/custom/securebrowser/SKILL.md
+- [[Gateway Integration]] - document - skills/custom/securebrowser/SKILL.md
+- [[Integration with AgentShroud]] - document - skills/custom/securebrowser/SKILL.md
+- [[Limitations]] - document - skills/custom/securebrowser/SKILL.md
+- [[Navigate to URL]] - document - skills/custom/securebrowser/SKILL.md
+- [[Risk Levels]] - document - skills/custom/securebrowser/SKILL.md
+- [[SecureBrowser - Enterprise Secure Browser Automation]] - document - skills/custom/securebrowser/SKILL.md
+- [[Security Architecture_1]] - document - skills/custom/securebrowser/SKILL.md
+- [[Security Configuration]] - document - skills/custom/securebrowser/SKILL.md
+- [[Security Guarantees]] - document - skills/custom/securebrowser/SKILL.md
+- [[See Also]] - document - skills/custom/securebrowser/SKILL.md
+- [[Take Screenshot]] - document - skills/custom/securebrowser/SKILL.md
+- [[Troubleshooting_5]] - document - skills/custom/securebrowser/SKILL.md
+- [[Usage_26]] - document - skills/custom/securebrowser/SKILL.md
+- [[securebrowserSKILL]] - document - skills/custom/securebrowser/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +47,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_287
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 339]]
-- 1 edge to [[_COMMUNITY_Community 1219]]
-
-## Top bridge nodes
-- [[EgressFilter_3]] - degree 16, connects to 3 communities

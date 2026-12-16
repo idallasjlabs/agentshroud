@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolResultInjectionScanner"
+community: "ContextGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultInjectionScanner
+  - community/ContextGuard
 ---
 
 # fixture
 
 ## Connections
-- [[scanner()]] - `references` [EXTRACTED]
+- [[guard()]] - `references` [EXTRACTED]
+- [[scorer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

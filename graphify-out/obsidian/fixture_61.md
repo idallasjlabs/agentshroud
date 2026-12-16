@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/AgentTarget
 ---
 
 # fixture
 
 ## Connections
-- [[client()_12]] - `references` [EXTRACTED]
+- [[router()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

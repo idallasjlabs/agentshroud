@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-mm/SKILL.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
 community: "Skill: Mindmap Architect (MM)"
-location: "L254"
+location: "L256"
 tags:
   - graphify/document
   - graphify/EXTRACTED

@@ -12,6 +12,6 @@ tags:
 # Chain Architecture
 
 ## Connections
-- [[Hash Chain Structure_1]] - `contains` [EXTRACTED]
+- [[Hash Chain Structure]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Audit_Specification

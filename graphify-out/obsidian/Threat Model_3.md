@@ -1,17 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md"
+source_file: "docs/archive/SECURITY.md"
 type: "document"
-community: "Function Details"
-location: "L15"
+community: "Security Architecture"
+location: "L269"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/Security_Architecture
 ---
 
 # Threat Model
 
 ## Connections
-- [[subagent_monitor.py_1]] - `contains` [EXTRACTED]
+- [[Security Architecture_9]] - `contains` [EXTRACTED]
+- [[What We Don't Protect Against_1]] - `contains` [EXTRACTED]
+- [[What We Protect Against_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/Security_Architecture

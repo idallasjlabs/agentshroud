@@ -12,7 +12,7 @@ tags:
 # .test_read_alerts_missing_dir()
 
 ## Connections
-- [[TestFalcoSummary]] - `method` [EXTRACTED]
+- [[TestFalcoSummary_1]] - `method` [EXTRACTED]
 - [[read_alerts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

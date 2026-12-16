@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
 community: "_token"
-location: "L430"
+location: "L452"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestT9Abuse]] - `method` [EXTRACTED]
 - [[_text()]] - `calls` [EXTRACTED]
-- [[_token()]] - `calls` [EXTRACTED]
+- [[_token()_1]] - `calls` [EXTRACTED]
 - [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_token

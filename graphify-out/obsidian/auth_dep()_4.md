@@ -1,20 +1,23 @@
 ---
-source_file: "gateway/ingest_api/routes/dashboard.py"
+source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L385"
+community: "app"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/app
 ---
 
 # auth_dep()
 
 ## Connections
 - [[Auth dependency that uses the app state config._3]] - `rationale_for` [EXTRACTED]
-- [[Request_8]] - `references` [EXTRACTED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
-- [[dashboard.py]] - `contains` [EXTRACTED]
+- [[forward.py]] - `contains` [EXTRACTED]
+- [[test_channel_ownership.py]] - `imports` [EXTRACTED]
+- [[test_email_owner_bypasses_pii.py]] - `imports` [EXTRACTED]
+- [[test_forward_stream.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/app

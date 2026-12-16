@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_credential_injector.py"
+source_file: "gateway/tests/test_credential_isolation.py"
 type: "code"
-community: "TestLeakDetection"
-location: "L145"
+community: "TestCredentialLeakDetection"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLeakDetection
+  - community/TestCredentialLeakDetection
 ---
 
 # .test_clean_content_passes()
 
 ## Connections
-- [[TestLeakDetection]] - `method` [EXTRACTED]
+- [[TestCredentialLeakDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLeakDetection
+#graphify/code #graphify/EXTRACTED #community/TestCredentialLeakDetection

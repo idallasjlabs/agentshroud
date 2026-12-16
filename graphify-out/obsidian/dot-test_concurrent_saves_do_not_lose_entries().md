@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Concurrent add_conversation_message calls (each of which saves) must not drop…]] - `rationale_for` [EXTRACTED]
 - [[TestAtomicRegistryWrites]] - `method` [EXTRACTED]
-- [[worker()]] - `indirect_call` [INFERRED]
+- [[worker()_1]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAtomicRegistryWrites

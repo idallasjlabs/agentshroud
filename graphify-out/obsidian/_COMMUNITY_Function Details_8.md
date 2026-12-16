@@ -1,31 +1,27 @@
 ---
 type: community
-members: 18
+members: 14
 ---
 
 # Function Details
 
-**Members:** 18 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Configuration  Environment Variables_31]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Default Limits]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Function Details_50]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Key Classes  Functions_53]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Purpose_194]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Related_57]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.__init__(limits)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.add_alert_callback(callback)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.cleanup_temp_files(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.get_usage_stats(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[ResourceGuard.start_request_tracking(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Responsibilities_57]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[Threat Model_27]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[resource_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
-- [[resource_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Configuration  Environment Variables_27]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[ConnectionPool.get_or_create(server_name, config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Function Details_46]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Key Classes  Functions_49]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy._execute_tool_call(tool_call, sanitized_params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.check_approval_required(tool_call)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.process_tool_call(tool_call, execute)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[MCPProxy.process_tool_result(tool_result, agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Purpose_183]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Related_53]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Responsibilities_53]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[StdioConnection.send_request(method, params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[mcp_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +29,9 @@ members: 18
 TABLE source_file, type FROM #community/Function_Details
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+
+## Top bridge nodes
+- [[mcp_proxy.py_2]] - degree 7, connects to 1 community

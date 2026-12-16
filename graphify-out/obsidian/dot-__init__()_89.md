@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/security/rate_limit_guard.py"
+source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "RateLimitGuard"
-location: "L82"
+community: "EnhancedApprovalQueue"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/EnhancedApprovalQueue
 ---
 
 # .__init__()
 
 ## Connections
-- [[RateLimitConfig]] - `calls` [EXTRACTED]
-- [[RateLimitGuard]] - `method` [EXTRACTED]
+- [[EdgeApprovals]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `references` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `references` [EXTRACTED]
+- [[Notifier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

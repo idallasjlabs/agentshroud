@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-ab.md"
+source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
 type: "document"
-community: "Skill: Audit Branch (AB) — Merge Regression Detection"
-location: "L228"
+community: "AWS Cloud Management & FinOps Agent"
+location: "L388"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Guardrails
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_4]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

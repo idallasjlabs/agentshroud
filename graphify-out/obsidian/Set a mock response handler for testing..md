@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "rationale"
-community: "test_canary.py"
+community: "HTTPForwarder"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/HTTPForwarder
 ---
 
 # Set a mock response handler for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-set_response_handler()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_canarypy
+#graphify/rationale #graphify/EXTRACTED #community/HTTPForwarder

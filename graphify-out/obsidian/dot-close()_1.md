@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TokenValidator"
-location: "L151"
+community: "TrustManager"
+location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/TrustManager
 ---
 
 # .close()
 
 ## Connections
-- [[Close the audit-log database connection.]] - `rationale_for` [EXTRACTED]
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[TrustManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/TrustManager

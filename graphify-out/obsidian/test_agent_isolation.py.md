@@ -23,6 +23,6 @@ tags:
 - [[TestVolumeIsolation]] - `contains` [EXTRACTED]
 - [[Tests for gatewaysecurityagent_isolation.py — verify shared-nothing isolation.]] - `rationale_for` [EXTRACTED]
 - [[_make_config()]] - `contains` [EXTRACTED]
-- [[agent_isolation.py_2]] - `imports_from` [EXTRACTED]
+- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentRegistry

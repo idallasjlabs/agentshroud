@@ -22,7 +22,7 @@ members: 17
 - [[Simulate the _store_result keying logic from lifespan._startup_scanner. The…]] - rationale - gateway/tests/test_security_toolchain.py
 - [[Summary status is derived correctly for compound 'trivyimage...' keys.]] - rationale - gateway/tests/test_security_toolchain.py
 - [[TestStartupScannerKeying]] - code - gateway/tests/test_security_toolchain.py
-- [[_store_result()]] - code - gateway/tests/test_security_toolchain.py
+- [[_store_result()_1]] - code - gateway/tests/test_security_toolchain.py
 - [[trivy' key is always stored for backward compat (SOC scanners endpoint).]] - rationale - gateway/tests/test_security_toolchain.py
 - [[trivyfsapp' key is stored for per-target access.]] - rationale - gateway/tests/test_security_toolchain.py
 

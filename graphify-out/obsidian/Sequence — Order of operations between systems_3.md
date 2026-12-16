@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Community 892"
-location: "L116"
+community: "Community 530"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_892
+  - community/Community_530
 ---
 
 # Sequence — Order of operations between systems
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Diagram Types and Data Lakehouse Examples_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_892
+#graphify/document #graphify/EXTRACTED #community/Community_530

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-03.md"
 type: "document"
-community: "Community 1115"
+community: "Community 318"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1115
+  - community/Community_318
 ---
 
 # AgentShroud Phase Review — 2026-03-03
@@ -20,4 +20,4 @@ tags:
 - [[6. Go  No-Go Recommendation]] - `contains` [EXTRACTED]
 - [[phase-review-2026-03-03]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1115
+#graphify/document #graphify/EXTRACTED #community/Community_318

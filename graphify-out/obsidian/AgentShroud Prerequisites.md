@@ -12,9 +12,9 @@ tags:
 # AgentShroud Prerequisites
 
 ## Connections
-- [[Overview_13]] - `contains` [EXTRACTED]
-- [[PREREQUISITES_15]] - `contains` [EXTRACTED]
-- [[✅ Setup Checklist]] - `contains` [EXTRACTED]
+- [[Overview_29]] - `contains` [EXTRACTED]
+- [[PREREQUISITES_14]] - `contains` [EXTRACTED]
+- [[✅ Setup Checklist_1]] - `contains` [EXTRACTED]
 - [[✅ Your Current Setup Status]] - `contains` [EXTRACTED]
 - [[🆘 Troubleshooting_1]] - `contains` [EXTRACTED]
 - [[🎯 Philosophy Separation of Concerns]] - `contains` [EXTRACTED]

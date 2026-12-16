@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "docs/vault/06 - Containers & Services/agentshroud-gateway.md"
 type: "document"
-community: "Security Architecture"
-location: "L197"
+community: "agentshroud-gateway"
+location: "L79"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/agentshroud-gateway
 ---
 
 # Resource Limits
 
 ## Connections
-- [[Security Architecture_2]] - `contains` [EXTRACTED]
+- [[agentshroud-gateway_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/agentshroud-gateway

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_e2e_sdk.py"
+source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L68"
+community: "SOCWebSocketHandler"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/SOCWebSocketHandler
 ---
 
 # .__init__()
 
 ## Connections
-- [[MemoryTokenStorage]] - `method` [EXTRACTED]
+- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
+- [[WebSocket_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

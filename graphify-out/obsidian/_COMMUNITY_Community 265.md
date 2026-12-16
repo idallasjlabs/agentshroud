@@ -1,43 +1,45 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Community 265
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.__init__()_226]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[.confident()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[Any_84]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[Compute the per-entry rewrite plan and manual-review buckets.      Returns]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Counter]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[Fetch every published GitHub Security Advisory for repo (cursor-paginated).]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Import the current OpenClaw + Hermes registry lists (in file order).]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Lowercase alphanumericunderscore tokens, minus stopwords and short noise.]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Match a single registry entry to at most one advisory, honestly.      Returns]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[MatchResult]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[Namespace]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[Outcome of matching one registry entry to the advisory feed.]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Path_54]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[Render the manual-review markdown listing every unmatched entry.]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Return per-agent advisory lists from snapshot or live GitHub.]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[Rewrite every ``id old`` line and set ghsa_idcve_id right after it.]] - rationale - scripts/migrate-cve-registry-ghsa.py
-- [[_advisory_text_tokens()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[_py_literal()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[_tokens()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[build_id_plan()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[compute_stats()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[fetch_advisories()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[gather_advisories()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[load_registry()_1]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[load_snapshot()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[main()_27]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[match_entry()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[migrate-cve-registry-ghsa.py]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[render_manual_review()]] - code - scripts/migrate-cve-registry-ghsa.py
-- [[rewrite_registry_text()]] - code - scripts/migrate-cve-registry-ghsa.py
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Agent Interaction Protocol_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Architecture Context_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Confidence Scoring_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Critical Rules_7]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D0 — Planning & Scoping_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D1 — Team & Expertise Identification_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D2 — Problem Description (Data Collection & Characterization)_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D3 — Interim Containment Assessment_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D5 — Permanent Corrective Action Definition_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D6 — Implementation Verification_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D7 — Systemic Prevention_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[D8 — Documentation & Recognition_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Device Hierarchy_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[How to Collaborate with the AWS Agent_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[How to Interact with the Human Investigator_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Input Requirements_51]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Knowledge Base Schema_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Learning System (Continuous Improvement)_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Overview_9]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Pattern Matching for New Incidents_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Step 1 Collect the Error Event Data_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Step 2 Collect ALL Data in the Time Window_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Step 3 Collect Alarms and Events_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Step 4 Build the IS  IS NOT Matrix_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Step 5 Establish Baseline_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[The 8D Investigation Process_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[What to Extract_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Why This Matters_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[XML Configuration File Parsing_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[openclawskillsi-eightdSKILL]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,10 +47,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_265
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 329]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-
-## Top bridge nodes
-- [[Counter]] - degree 4, connects to 2 communities

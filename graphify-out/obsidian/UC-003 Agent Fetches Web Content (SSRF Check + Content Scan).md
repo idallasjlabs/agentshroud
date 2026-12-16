@@ -12,6 +12,6 @@ tags:
 # UC-003: Agent Fetches Web Content (SSRF Check + Content Scan)
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

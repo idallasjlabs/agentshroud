@@ -1,18 +1,18 @@
 ---
 source_file: "docker/config/openclaw/skills/i-kaizen/SKILL.md"
 type: "document"
-community: "Community 58"
+community: "Community 151"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_151
 ---
 
 # Skill: kaizen
 
 ## Connections
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[SKILL_164]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-kaizenSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_151

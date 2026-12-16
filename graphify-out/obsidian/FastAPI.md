@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "server.py"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/test_observatory_modepy
 ---
 
 # FastAPI
 
 ## Connections
-- [[_lifespan()]] - `references` [EXTRACTED]
-- [[server.py]] - `imports_from` [EXTRACTED]
+- [[_make_app()]] - `references` [EXTRACTED]
+- [[test_observatory_mode.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

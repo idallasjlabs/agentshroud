@@ -10,9 +10,9 @@ members: 17
 ## Members
 - [[All Dependencies_1]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[All Dependencies]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Authentication]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Authentication_3]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[Bot  Docker Container Dependencies]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Configuration_3]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Configuration_29]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[Core Framework]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[Data Storage]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[Dependency Notes]] - document - docs/vault/05 - Dependencies/All Dependencies.md
@@ -20,10 +20,10 @@ members: 17
 - [[Installed from External Sources]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[Networking]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[Node.js Packages (installed globally)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[PII Detection]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Related Notes]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[PII Detection_1]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Related Notes_64]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[System Packages (apt)]] - document - docs/vault/05 - Dependencies/All Dependencies.md
-- [[Testing]] - document - docs/vault/05 - Dependencies/All Dependencies.md
+- [[Testing_1]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 - [[Utilities]] - document - docs/vault/05 - Dependencies/All Dependencies.md
 
 ## Live Query (requires Dataview plugin)
@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[All Dependencies]] - degree 2, connects to 1 community

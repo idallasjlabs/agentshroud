@@ -10,7 +10,7 @@ members: 10
 ## Members
 - [[AgentShroud Threat Model (STRIDE Analysis)]] - document - docs/security/threat-model.md
 - [[Assets Under Protection]] - document - docs/security/threat-model.md
-- [[Executive Summary_16]] - document - docs/security/threat-model.md
+- [[Executive Summary_2]] - document - docs/security/threat-model.md
 - [[Mitigation Coverage Matrix]] - document - docs/security/threat-model.md
 - [[System Components in Scope]] - document - docs/security/threat-model.md
 - [[Threat Feeds]] - document - docs/security/threat-model.md
@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_TestLoadFromText]]
+- 1 edge to [[_COMMUNITY_A2A (Agent-to-Agent) Protocol Threat Analysis]]
 - 1 edge to [[_COMMUNITY_STRIDE Threat Analysis]]
 
 ## Top bridge nodes

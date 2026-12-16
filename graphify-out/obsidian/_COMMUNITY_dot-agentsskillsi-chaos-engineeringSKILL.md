@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsskillsi-chaos-engineeringSKILL]] - document - .agents/skills/i-chaos-engineering/SKILL.md
-- [[Skill chaos-engineering]] - document - .agents/skills/i-chaos-engineering/SKILL.md
+- [[Skill chaos-engineering_1]] - document - .agents/skills/i-chaos-engineering/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

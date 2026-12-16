@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_service_routes.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L68"
+community: "MCPToolCall"
+location: "L964"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_edge_service_routespy
+  - graphify/EXTRACTED
+  - community/MCPToolCall
 ---
 
 # emit()
 
 ## Connections
-- [[_app_state()_1]] - `indirect_call` [INFERRED]
+- [[dot-test_session_store_parameter_violation_blocks_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

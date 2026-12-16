@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Community 1444
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_3]] - document - .agents/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor]] - document - .agents/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark]] - document - .agents/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`]] - document - .agents/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`]] - document - .agents/agents/i-tdd.md
-- [[Role_30]] - document - .agents/agents/i-tdd.md
-- [[Rules_3]] - document - .agents/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)]] - document - .agents/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns]] - document - .agents/agents/i-tdd.md
-- [[Step Function Input Validation]] - document - .agents/agents/i-tdd.md
-- [[Test Structure]] - document - .agents/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`]] - document - .agents/agents/i-tdd.md
-- [[i-tdd]] - document - .agents/agents/i-tdd.md
+- [[Model-Specific Parameters]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[OpenAI Image Gen]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[Other Notable Differences]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[Output_7]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[Quality]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[Run]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[Size]] - document - skills/openclaw/openai-image-gen/SKILL.md
+- [[openai-image-genSKILL]] - document - skills/openclaw/openai-image-gen/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

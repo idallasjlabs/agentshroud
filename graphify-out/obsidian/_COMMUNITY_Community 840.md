@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 840
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[2. Findings]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[E1 YAML indentation error in `docker-compose.pi.yml`]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[E2 YAML indentation error in `docker-compose.trillian.yml`]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[I1 Pipeline encoding detector API change]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[I2 f-string in logger call]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[I3 Owner ID still hardcoded (improved)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[I4 Copyright headers added consistently]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[W1 `if True  keep indentation` anti-pattern in tests]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[W2 Stale compose snapshot committed to tree]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[W3 Empty test file placeholder]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[🔴 ERRORS (must fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[🟡 WARNINGS (should fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
-- [[🟢 INFO (nice to have)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[.cursoragentsi-ab]] - document - .cursor/agents/i-ab.md
+- [[Check A — Substantive change on the losing side_1]] - document - .cursor/agents/i-ab.md
+- [[Check B — Tied to a real ticket_1]] - document - .cursor/agents/i-ab.md
+- [[Check C — Still broken at HEAD (not self-healed)_1]] - document - .cursor/agents/i-ab.md
+- [[Guardrails_2]] - document - .cursor/agents/i-ab.md
+- [[Invocation Forms_1]] - document - .cursor/agents/i-ab.md
+- [[Jira  PR Comment Format_1]] - document - .cursor/agents/i-ab.md
+- [[Role_15]] - document - .cursor/agents/i-ab.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_1]] - document - .cursor/agents/i-ab.md
+- [[Step 1 — Verify the script exists_1]] - document - .cursor/agents/i-ab.md
+- [[Step 2 — Determine the target_1]] - document - .cursor/agents/i-ab.md
+- [[Step 3 — Run the audit script_1]] - document - .cursor/agents/i-ab.md
+- [[Step 4 — Triage each finding_1]] - document - .cursor/agents/i-ab.md
+- [[Step 5 — Classify findings_1]] - document - .cursor/agents/i-ab.md
+- [[Step 6 — Output the report_1]] - document - .cursor/agents/i-ab.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +30,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_840
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 153]]
-
-## Top bridge nodes
-- [[2. Findings]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "rationale"
-community: "Severity"
+community: "SecurityEvent"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Severity
+  - community/SecurityEvent
 ---
 
 # Convert AuditEvent (from AuditStore) to SecurityEvent. AuditEvent fields:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[from_audit_chain_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Severity
+#graphify/rationale #graphify/EXTRACTED #community/SecurityEvent

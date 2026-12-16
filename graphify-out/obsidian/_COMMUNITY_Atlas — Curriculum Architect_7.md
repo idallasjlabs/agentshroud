@@ -14,15 +14,15 @@ members: 17
 - [[Episode Closing_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 - [[Exam Weight Integration_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 - [[Gleim Unit Mapping_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Input Requirements_54]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Input Requirements_68]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 - [[Mandatory Acronym Expansion_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 - [[OKE Channel — CPA Exam Context_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Output Format_88]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Persona_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Quality Checklist_52]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Role_176]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[System Prompt_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[User Prompt Template_18]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Output Format_101]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Persona_60]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Quality Checklist_60]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Role_234]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[System Prompt_60]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[User Prompt Template_28]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 - [[User Prompt Template — OKE Channel_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 - [[openclawskillsi-atlasSKILL]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 

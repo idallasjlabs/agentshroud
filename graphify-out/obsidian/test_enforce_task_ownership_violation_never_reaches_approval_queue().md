@@ -16,8 +16,8 @@ tags:
 - [[A2APolicyAction]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
 - [[_StubApprovalQueue]] - `calls` [EXTRACTED]
-- [[_base_config()_1]] - `calls` [EXTRACTED]
-- [[asyncio_73]] - `references` [EXTRACTED]
+- [[_base_config()]] - `calls` [EXTRACTED]
+- [[asyncio_43]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

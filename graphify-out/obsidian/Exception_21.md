@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_patch_urlopen"
+community: "TokenService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/TokenService
 ---
 
 # Exception
 
 ## Connections
-- [[_patch_urlopen()]] - `references` [EXTRACTED]
+- [[TokenRejected]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/code #graphify/EXTRACTED #community/TokenService

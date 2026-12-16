@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 2037
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_all_mapped_layers_exist_in_registry()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[.test_proactive_only_layers_have_real_gateway_implementation()]] - code - gateway/tests/test_triage_cve_mitigations.py
-- [[Every layer the engine can emit must already be used by a mitigated         entr]] - rationale - gateway/tests/test_triage_cve_mitigations.py
-- [[Every name in _PROACTIVE_ONLY_LAYERS must be independently proven         wired]] - rationale - gateway/tests/test_triage_cve_mitigations.py
-- [[TestDefenseLayerVocabulary]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[Hermes — Reference Verifier Skill]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[Podcast Production Pipeline (multi-agent)]] - concept - docker/config/openclaw/skills/i-hermes/SKILL.md
+- [[i-hermes README (Podcast Production Orchestrator)]] - document - docker/config/openclaw/skills/i-hermes/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2037
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 792]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-
-## Top bridge nodes
-- [[TestDefenseLayerVocabulary]] - degree 4, connects to 2 communities
-- [[.test_all_mapped_layers_exist_in_registry()]] - degree 3, connects to 1 community

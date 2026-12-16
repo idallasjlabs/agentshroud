@@ -12,10 +12,10 @@ tags:
 # A2APolicyDecision
 
 ## Connections
-- [[dot-_decide()_1]] - `calls` [EXTRACTED]
-- [[dot-allowed()_1]] - `method` [EXTRACTED]
-- [[dot-enforce()_1]] - `calls` [EXTRACTED]
-- [[dot-evaluate()_1]] - `references` [EXTRACTED]
+- [[dot-_decide()]] - `calls` [EXTRACTED]
+- [[dot-allowed()]] - `method` [EXTRACTED]
+- [[dot-enforce()]] - `calls` [EXTRACTED]
+- [[dot-evaluate()]] - `references` [EXTRACTED]
 - [[The result of evaluating a single A2A request against the policy.]] - `rationale_for` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[test_a2a_policy.py]] - `imports` [EXTRACTED]

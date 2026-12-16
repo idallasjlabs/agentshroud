@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1773
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ws_ctrl_cb_t (server control frame callback type)]] - code - firmware/voice-terminal/main/ws_client.h
+- [[CVE Registry — Manual Review List]] - document - scripts/cve-registry-manual-review.md
+- [[Hermes — 7 entries]] - document - scripts/cve-registry-manual-review.md
+- [[Openclaw — 168 entries]] - document - scripts/cve-registry-manual-review.md
+- [[Summary_11]] - document - scripts/cve-registry-manual-review.md
+- [[cve-registry-manual-review]] - document - scripts/cve-registry-manual-review.md
 
 ## Live Query (requires Dataview plugin)
 

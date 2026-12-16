@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/vulcan.md"
+source_file: ".opencode/agents/oracle.md"
 type: "document"
-community: "Community 1961"
-location: "L22"
+community: "Community 1434"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1961
+  - community/Community_1434
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1961
+#graphify/document #graphify/EXTRACTED #community/Community_1434

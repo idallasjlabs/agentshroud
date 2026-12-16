@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/proxy/forwarder.py"
+source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "test_canary.py"
-location: "L57"
+community: "test_soc_realtime_coverage.py"
+location: "L605"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[ForwarderConfig]] - `calls` [EXTRACTED]
-- [[HTTPForwarder]] - `method` [EXTRACTED]
+- [[_FakeBus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

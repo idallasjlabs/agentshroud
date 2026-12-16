@@ -1,27 +1,19 @@
 ---
-source_file: "gateway/security/mfa_guard.py"
+source_file: "gateway/security/killswitch_config.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L144"
+community: "KillSwitchConfig"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/KillSwitchConfig
 ---
 
 # .from_env()
 
 ## Connections
-- [[dot-__init__()_108]] - `calls` [EXTRACTED]
-- [[dot-__init__()_92]] - `calls` [EXTRACTED]
-- [[Build an MFAGuard from environment variables  Docker secret file. Recognized…]] - `rationale_for` [EXTRACTED]
-- [[MFAGuard]] - `method` [EXTRACTED]
-- [[_truthy()]] - `calls` [EXTRACTED]
-- [[test_from_env_bad_window_defaults_to_one()]] - `calls` [EXTRACTED]
-- [[test_from_env_disabled_when_flag_unset()]] - `calls` [EXTRACTED]
-- [[test_from_env_enabled_no_secret_warns()]] - `calls` [EXTRACTED]
-- [[test_from_env_reads_secret_and_flag()]] - `calls` [EXTRACTED]
-- [[test_from_env_reads_secret_file()]] - `calls` [EXTRACTED]
-- [[test_from_env_unreadable_secret_file()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_80]] - `calls` [EXTRACTED]
+- [[KillSwitchConfig]] - `method` [EXTRACTED]
+- [[Load configuration from environment variables.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

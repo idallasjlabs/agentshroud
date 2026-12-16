@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[PII with Unicode characters nearby.]] - `rationale_for` [EXTRACTED]
-- [[TestPIIDetection_2]] - `method` [EXTRACTED]
-- [[asyncio_43]] - `references` [EXTRACTED]
+- [[TestPIIDetection]] - `method` [EXTRACTED]
+- [[asyncio_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

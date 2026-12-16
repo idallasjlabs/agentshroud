@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1468
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SKILL_135]] - document - docker/config/hermes/skills/i-value-stream-mapping/SKILL.md
-- [[Skill value-stream-mapping_6]] - document - docker/config/hermes/skills/i-value-stream-mapping/SKILL.md
+- [[Bot Container (agent decides reply + tool call)]] - concept - docs/diagrams/images/diagram-15-sequence-telegram.svg
+- [[Gateway (HMAC auth check, PII redaction via Presidio, route to agent)]] - concept - docs/diagrams/images/diagram-15-sequence-telegram.svg
+- [[Isaiah (Telegram)]] - concept - docs/diagrams/images/diagram-15-sequence-telegram.svg
+- [[MCP inspection (injection scan NONE, PII scan NONE, sensitive op NONE)]] - concept - docs/diagrams/images/diagram-15-sequence-telegram.svg
+- [[OpenAI API (POST v1chatcompletions)]] - concept - docs/diagrams/images/diagram-15-sequence-telegram.svg
+- [[Telegram API]] - concept - docs/diagrams/images/diagram-15-sequence-telegram.svg
+- [[ledger.db (INSERT INTO ledger)]] - concept - docs/diagrams/images/diagram-15-sequence-telegram.svg
 
 ## Live Query (requires Dataview plugin)
 

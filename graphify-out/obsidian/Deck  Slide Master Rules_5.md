@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-bs.md"
+source_file: ".github/agents/i-bs.agent.md"
 type: "document"
-community: "Community 1047"
-location: "L225"
+community: "Community 671"
+location: "L229"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Community_671
 ---
 
 # Deck / Slide Master Rules
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Community_671

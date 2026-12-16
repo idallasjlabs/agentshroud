@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/references/update.md"
+source_file: "docker/config/openclaw/skills/graphify/references/update.md"
 type: "document"
 community: "graphify reference: extra exports and benchmark"
 location: "L1"
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[For --cluster-only]] - `contains` [EXTRACTED]
 - [[For --update (incremental re-extraction)]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesupdate]] - `contains` [EXTRACTED]
+- [[openclawskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
+- [[openclawskillsgraphifyreferencesupdate]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

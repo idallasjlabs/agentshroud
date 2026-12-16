@@ -13,7 +13,7 @@ members: 27
 - [[Connection timeout_7]] - document - .github/agents/i-icloud.agent.md
 - [[Add Contact_5]] - document - .github/agents/i-icloud.agent.md
 - [[Calendar Operations_5]] - document - .github/agents/i-icloud.agent.md
-- [[Configuration_18]] - document - .github/agents/i-icloud.agent.md
+- [[Configuration_16]] - document - .github/agents/i-icloud.agent.md
 - [[Contact Operations_5]] - document - .github/agents/i-icloud.agent.md
 - [[Create Event_5]] - document - .github/agents/i-icloud.agent.md
 - [[Create Note_5]] - document - .github/agents/i-icloud.agent.md
@@ -27,10 +27,10 @@ members: 27
 - [[Search Contacts_5]] - document - .github/agents/i-icloud.agent.md
 - [[Search Mail_5]] - document - .github/agents/i-icloud.agent.md
 - [[Search Notes_5]] - document - .github/agents/i-icloud.agent.md
-- [[Security_27]] - document - .github/agents/i-icloud.agent.md
+- [[Security_24]] - document - .github/agents/i-icloud.agent.md
 - [[Send Email_5]] - document - .github/agents/i-icloud.agent.md
-- [[Setup_8]] - document - .github/agents/i-icloud.agent.md
-- [[Troubleshooting_51]] - document - .github/agents/i-icloud.agent.md
+- [[Setup_7]] - document - .github/agents/i-icloud.agent.md
+- [[Troubleshooting_48]] - document - .github/agents/i-icloud.agent.md
 - [[Update Contact_5]] - document - .github/agents/i-icloud.agent.md
 - [[Update Event_5]] - document - .github/agents/i-icloud.agent.md
 - [[i-icloud.agent]] - document - .github/agents/i-icloud.agent.md

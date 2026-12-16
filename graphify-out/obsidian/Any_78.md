@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AppleContainerEngine"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/ApprovalRequest
 ---
 
 # Any
 
 ## Connections
-- [[dot-inspect()_3]] - `references` [EXTRACTED]
+- [[dot-__init__()_208]] - `references` [EXTRACTED]
+- [[dot-_default_send()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

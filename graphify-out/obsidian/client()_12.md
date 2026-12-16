@@ -1,20 +1,21 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
+source_file: "gateway/tests/test_v1_models_synthetic.py"
 type: "code"
-community: "lifespan"
-location: "L21"
+community: "app"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/app
 ---
 
 # client()
 
 ## Connections
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_61]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
+- [[fixture_54]] - `references` [EXTRACTED]
+- [[test_v1_models_synthetic.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/app

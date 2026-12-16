@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 418
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[ADR-007 Zero-Config Security]] - concept - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[AgentShroud Deployment Architecture]] - document - docs/architecture/deployment-diagram.md
-- [[Apple Containers (macOS)]] - document - docs/architecture/deployment-diagram.md
-- [[Cloud Provider Secrets]] - document - docs/architecture/deployment-diagram.md
-- [[DNS Routing Configuration]] - document - docs/architecture/deployment-diagram.md
-- [[Default Port Allocation]] - document - docs/architecture/deployment-diagram.md
-- [[Deployment Validation]] - document - docs/architecture/deployment-diagram.md
-- [[Docker Runtime]] - document - docs/architecture/deployment-diagram.md
-- [[Docker Secrets]] - document - docs/architecture/deployment-diagram.md
-- [[HashiCorp Vault Integration]] - document - docs/architecture/deployment-diagram.md
-- [[Multi-Instance Support]] - document - docs/architecture/deployment-diagram.md
-- [[Multi-Runtime Support_1]] - document - docs/architecture/deployment-diagram.md
-- [[Network Topology]] - document - docs/architecture/deployment-diagram.md
-- [[Overview_11]] - document - docs/architecture/deployment-diagram.md
-- [[Persistent Storage Architecture]] - document - docs/architecture/deployment-diagram.md
-- [[Podman Support]] - document - docs/architecture/deployment-diagram.md
-- [[Port Mappings and Auto-Detection]] - document - docs/architecture/deployment-diagram.md
-- [[Secrets Management Integration]] - document - docs/architecture/deployment-diagram.md
-- [[Three-Network Architecture]] - document - docs/architecture/deployment-diagram.md
-- [[Volume Mounts and Secrets Management]] - document - docs/architecture/deployment-diagram.md
-- [[Zero-Configuration Deployment]] - document - docs/architecture/deployment-diagram.md
-- [[deployment-diagram]] - document - docs/architecture/deployment-diagram.md
+- [[.agentsagentsi-tw]] - document - .agents/agents/i-tw.md
+- [[API  Function Reference_2]] - document - .agents/agents/i-tw.md
+- [[Anti-Patterns to Flag_43]] - document - .agents/agents/i-tw.md
+- [[Architecture Decision Record (ADR)_2]] - document - .agents/agents/i-tw.md
+- [[Changelog Entry_2]] - document - .agents/agents/i-tw.md
+- [[Core Discipline Understand → Structure → Write → Validate_2]] - document - .agents/agents/i-tw.md
+- [[Dependencies_34]] - document - .agents/agents/i-tw.md
+- [[Document Structure_2]] - document - .agents/agents/i-tw.md
+- [[Document-Type Patterns_2]] - document - .agents/agents/i-tw.md
+- [[Expected output_2]] - document - .agents/agents/i-tw.md
+- [[Expected ok_2]] - document - .agents/agents/i-tw.md
+- [[Expected INFO Re-queued 3 jobs_2]] - document - .agents/agents/i-tw.md
+- [[Formatting_2]] - document - .agents/agents/i-tw.md
+- [[If not → escalate to field team via ops-alerts_2]] - document - .agents/agents/i-tw.md
+- [[Query the control DB_2]] - document - .agents/agents/i-tw.md
+- [[README — Entry Point for a Repo or Service_2]] - document - .agents/agents/i-tw.md
+- [[Role_199]] - document - .agents/agents/i-tw.md
+- [[Rules_45]] - document - .agents/agents/i-tw.md
+- [[Runbook — Operational Decision Tree_2]] - document - .agents/agents/i-tw.md
+- [[Skill Technical Writer (TW)_2]] - document - .agents/agents/i-tw.md
+- [[Validation Checklist_13]] - document - .agents/agents/i-tw.md
+- [[Voice & Tone_5]] - document - .agents/agents/i-tw.md
+- [[What Belongs Where_2]] - document - .agents/agents/i-tw.md
+- [[Writing Style Rules_2]] - document - .agents/agents/i-tw.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding..._2]] - document - .agents/agents/i-tw.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_2]] - document - .agents/agents/i-tw.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +41,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_418
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1066]]
-
-## Top bridge nodes
-- [[AgentShroud Deployment Architecture]] - degree 8, connects to 1 community

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "ApprovalQueueConfig"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/ApprovalQueueConfig
 ---
 
 # ApprovalQueueConfig
 
 ## Connections
-- [[dot-__init__()_108]] - `references` [EXTRACTED]
-- [[dot-__init__()_92]] - `references` [EXTRACTED]
+- [[dot-__init__()_188]] - `references` [EXTRACTED]
+- [[dot-__init__()_17]] - `references` [EXTRACTED]
 - [[dot-disabled_client()]] - `calls` [EXTRACTED]
 - [[dot-no_approval_client()]] - `calls` [EXTRACTED]
 - [[dot-test_enforce_mode_disabled()]] - `calls` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-test_restore_pending_items()]] - `calls` [EXTRACTED]
 - [[Approval queue configuration]] - `rationale_for` [EXTRACTED]
 - [[ApprovalQueue]] - `uses` [INFERRED]
-- [[BaseModel_5]] - `inherits` [EXTRACTED]
+- [[BaseModel_4]] - `inherits` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `uses` [INFERRED]
 - [[TestPersistence_2]] - `uses` [INFERRED]
 - [[TestSSHDisabledEndpoint]] - `uses` [INFERRED]
@@ -29,7 +29,7 @@ tags:
 - [[TestToolRiskClassification]] - `uses` [INFERRED]
 - [[_queue()]] - `calls` [EXTRACTED]
 - [[_real_queue()]] - `calls` [EXTRACTED]
-- [[approval_queue()_1]] - `uses` [INFERRED]
+- [[approval_queue()]] - `uses` [INFERRED]
 - [[conftest.py]] - `imports` [EXTRACTED]
 - [[edge()]] - `uses` [INFERRED]
 - [[enhanced_mfa_queue()]] - `uses` [INFERRED]
@@ -45,9 +45,9 @@ tags:
 - [[stack()]] - `uses` [INFERRED]
 - [[test_approval_queue.py]] - `imports` [EXTRACTED]
 - [[test_approval_stress.py]] - `imports` [EXTRACTED]
-- [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `uses` [INFERRED]
-- [[test_config()]] - `uses` [INFERRED]
+- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - `uses` [INFERRED]
 - [[test_config()_1]] - `uses` [INFERRED]
+- [[test_config()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()]] - `uses` [INFERRED]
 - [[test_config_with_ssh()_1]] - `uses` [INFERRED]
 - [[test_edge_approvals.py]] - `imports` [EXTRACTED]
@@ -60,7 +60,7 @@ tags:
 - [[test_security_integration.py]] - `imports` [EXTRACTED]
 - [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `uses` [INFERRED]
+- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `uses` [INFERRED]
 - [[test_websocket_notifications()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalQueueConfig

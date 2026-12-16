@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ws_e_rt2_inbound_encoding.py"
 type: "rationale"
-community: "test_ws_e_rt2_inbound_encoding.py"
+community: "SecurityPipeline"
 location: "L130"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/SecurityPipeline
 ---
 
 # A homoglyph-obfuscated injection is normalized-and-blocked inbound. The payload…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_inbound_unicode_homoglyph_injection_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline

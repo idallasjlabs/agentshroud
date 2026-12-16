@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/edge_jwt.py"
+source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L52"
+community: "AlertTelegramRelay"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/AlertTelegramRelay
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_170]] - `calls` [EXTRACTED]
-- [[TokenRejected]] - `method` [EXTRACTED]
+- [[AlertTelegramRelay]] - `method` [EXTRACTED]
+- [[Any_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

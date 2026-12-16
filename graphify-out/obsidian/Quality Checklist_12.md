@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L151"
+community: "Daedalus — Concept Illustrator"
+location: "L78"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[description of what this does_2]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

@@ -12,7 +12,7 @@ tags:
 # test-container-runtime.sh script
 
 ## Connections
-- [[check()_4]] - `calls` [EXTRACTED]
+- [[check()_3]] - `calls` [EXTRACTED]
 - [[make_fake_bin()]] - `calls` [EXTRACTED]
 - [[run_detect()]] - `calls` [EXTRACTED]
 - [[test-container-runtime.sh]] - `contains` [EXTRACTED]

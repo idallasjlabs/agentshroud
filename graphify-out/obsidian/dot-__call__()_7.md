@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L57"
+community: "test_edge_service_routes.py"
+location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/test_edge_service_routespy
 ---
 
 # .__call__()
 
 ## Connections
-- [[Clock]] - `method` [EXTRACTED]
+- [[dot-_send_plain()]] - `calls` [EXTRACTED]
+- [[EdgeGuard]] - `method` [EXTRACTED]
+- [[replay()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

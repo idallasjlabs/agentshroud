@@ -1,32 +1,35 @@
 ---
 type: community
-members: 19
+members: 22
 ---
 
 # Community 548
 
-**Members:** 19 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[10. Security Supply Chain Analysis]] - document - docs/papers/agentshroud-whitepaper.md
-- [[10.1 Core Runtime Dependencies]] - document - docs/papers/agentshroud-whitepaper.md
-- [[10.2 Security-Specific Dependencies]] - document - docs/papers/agentshroud-whitepaper.md
-- [[10.3 Container Security Tools]] - document - docs/papers/agentshroud-whitepaper.md
-- [[10.4 High-Risk Dependency Wazuh]] - document - docs/papers/agentshroud-whitepaper.md
-- [[10.5 Supply Chain Security Practices]] - document - docs/papers/agentshroud-whitepaper.md
-- [[10.6 Recommendations]] - document - docs/papers/agentshroud-whitepaper.md
-- [[6. Recommendations]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Cost & timeline (indicative)]] - document - docs/compliance/soc2-attestation-path.md
-- [[Immediate Actions (Pre-Merge)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Long-Term Strategic Items]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Next Phase Priorities]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
-- [[Readiness assessment — existing controls vs SOC 2 Common Criteria]] - document - docs/compliance/soc2-attestation-path.md
-- [[Recommendation_1]] - document - docs/compliance/soc2-attestation-path.md
-- [[SOC 2 Type II — Attestation Path & GoNo-Go Scoping]] - document - docs/compliance/soc2-attestation-path.md
-- [[Tracking]] - document - docs/compliance/soc2-attestation-path.md
-- [[What SOC 2 Type II actually requires]] - document - docs/compliance/soc2-attestation-path.md
-- [[Why this is on the board]] - document - docs/compliance/soc2-attestation-path.md
-- [[soc2-attestation-path]] - document - docs/compliance/soc2-attestation-path.md
+- [[.test_0_0_0_0_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_10_255_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_10_x_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_127_0_0_1_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_127_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_169_254_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_172_16_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_172_31_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_192_168_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_decimal_ip_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_hex_ip_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ip6_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv4_mapped_ipv6_blocked()_2]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv4_mapped_ipv6_private_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv6_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv6_loopback_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ipv6_ula_blocked()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_localhost_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
+- [[0x7f000001 = 127.0.0.1 in hex.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[2130706433 = 127.0.0.1 in decimal.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[SSRF blocking — the one hard block.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[TestSSRFDetection]] - code - gateway/tests/test_url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 331]]
-- 1 edge to [[_COMMUNITY_Community 357]]
-- 1 edge to [[_COMMUNITY_Community 429]]
+- 1 edge to [[_COMMUNITY_Community 1093]]
+- 1 edge to [[_COMMUNITY_Community 1248]]
 
 ## Top bridge nodes
-- [[Recommendation_1]] - degree 7, connects to 2 communities
-- [[10. Security Supply Chain Analysis]] - degree 8, connects to 1 community
-- [[6. Recommendations]] - degree 4, connects to 1 community
+- [[TestSSRFDetection]] - degree 21, connects to 2 communities

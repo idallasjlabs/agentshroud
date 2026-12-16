@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "._append_audit_event"
+community: ".submit"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_append_audit_event
+  - community/submit
 ---
 
 # Process an approval decision Args: request_id: Request UUID approved: Whether…
 
 ## Connections
-- [[dot-decide()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-decide()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_append_audit_event
+#graphify/rationale #graphify/EXTRACTED #community/submit

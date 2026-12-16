@@ -33,14 +33,14 @@ members: 34
 - [[Pausing is access-gating only, not a roleremoval change (constraint check).]] - rationale - gateway/tests/test_rbac.py
 - [[TestCollaboratorPersistence]] - code - gateway/tests/test_rbac.py
 - [[Writes to one exclusion set must not clobber the other persisted keys.]] - rationale - gateway/tests/test_rbac.py
+- [[boom()_4]] - code - gateway/tests/test_rbac.py
+- [[boom()_5]] - code - gateway/tests/test_rbac.py
 - [[boom()_6]] - code - gateway/tests/test_rbac.py
 - [[boom()_7]] - code - gateway/tests/test_rbac.py
 - [[boom()_8]] - code - gateway/tests/test_rbac.py
 - [[boom()_9]] - code - gateway/tests/test_rbac.py
 - [[boom()_10]] - code - gateway/tests/test_rbac.py
 - [[boom()_11]] - code - gateway/tests/test_rbac.py
-- [[boom()_12]] - code - gateway/tests/test_rbac.py
-- [[boom()_13]] - code - gateway/tests/test_rbac.py
 - [[removed_collaborator_ids  paused_collaborator_ids share…]] - rationale - gateway/tests/test_rbac.py
 
 ## Live Query (requires Dataview plugin)

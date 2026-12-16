@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/eightd-root-cause-analysis.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "The 8D Investigation Process"
-location: "L10"
+community: "5. Zabbix MCP Server"
+location: "L1360"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/5_Zabbix_MCP_Server
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_2]] - `contains` [EXTRACTED]
+- [[5. Zabbix MCP Server]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/document #graphify/EXTRACTED #community/5_Zabbix_MCP_Server

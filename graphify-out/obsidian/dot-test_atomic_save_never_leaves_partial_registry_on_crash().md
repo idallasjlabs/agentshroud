@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[If the write to the temp file fails mid-flight, the existing registry on disk…]] - `rationale_for` [EXTRACTED]
 - [[TestAtomicRegistryWrites]] - `method` [EXTRACTED]
-- [[boom()]] - `indirect_call` [INFERRED]
+- [[boom()_16]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestAtomicRegistryWrites

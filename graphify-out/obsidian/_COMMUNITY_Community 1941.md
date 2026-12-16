@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1941
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[1. GitHub MCP_5]] - document - .opencode/agents/i-mcpm.md
-- [[2. Atlassian MCP (Jira + Confluence)_5]] - document - .opencode/agents/i-mcpm.md
-- [[3. AWS API MCP_5]] - document - .opencode/agents/i-mcpm.md
-- [[Authentication Issues_6]] - document - .opencode/agents/i-mcpm.md
-- [[Available MCP Servers_5]] - document - .opencode/agents/i-mcpm.md
-- [[Common Errors_5]] - document - .opencode/agents/i-mcpm.md
-- [[MCP Troubleshooting_5]] - document - .opencode/agents/i-mcpm.md
-- [[Role_200]] - document - .opencode/agents/i-mcpm.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - document - .opencode/agents/i-mcpm.md
-- [[i-mcpm_3]] - document - .opencode/agents/i-mcpm.md
+- [[Notes_5]] - document - skills/openclaw/video-frames/SKILL.md
+- [[Quick start_3]] - document - skills/openclaw/video-frames/SKILL.md
+- [[Video Frames (ffmpeg)]] - document - skills/openclaw/video-frames/SKILL.md
+- [[video-framesSKILL]] - document - skills/openclaw/video-frames/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

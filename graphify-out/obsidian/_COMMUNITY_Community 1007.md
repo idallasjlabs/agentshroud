@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 1007
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Key Endpoints]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[Purpose_173]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[Pydantic Models]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[Related Notes_13]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[Responsibilities_57]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[Runtime Engine Integration]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[Security_25]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[api.py_2]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
-- [[api.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/api.py.md
+- [[Config Search Order]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[Purpose_57]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[Related Notes_10]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[Top-Level Sections]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[agentshroud.yaml_1]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[agentshroud.yaml]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[channels section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[gateway section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[mcp_proxy section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[proxy section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[security section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[security_modules section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[ssh section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
 
 ## Live Query (requires Dataview plugin)
 

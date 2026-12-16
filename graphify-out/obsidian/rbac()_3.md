@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[TeamsConfig]] - `uses` [INFERRED]
-- [[fixture_65]] - `references` [EXTRACTED]
+- [[fixture_87]] - `references` [EXTRACTED]
 - [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

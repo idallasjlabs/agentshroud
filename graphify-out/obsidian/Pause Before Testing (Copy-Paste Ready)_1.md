@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-ps/SKILL.md"
+source_file: ".agents/skills/i-ps/SKILL.md"
 type: "document"
 community: "Pre-Deployment Checklist"
-location: "L79"
+location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED

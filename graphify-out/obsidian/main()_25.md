@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/discover_upstream_versions.py"
+source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "discover_upstream_versions.py"
-location: "L349"
+community: "test_dns_canvas_coverage.py"
+location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/test_dns_canvas_coveragepy
 ---
 
 # main()
 
 ## Connections
-- [[discover()]] - `calls` [EXTRACTED]
-- [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
+- [[dns_forwarder.py]] - `contains` [EXTRACTED]
+- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

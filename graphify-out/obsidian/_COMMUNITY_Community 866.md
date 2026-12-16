@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 866
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. Pre-populate known_hosts]] - document - docs/ssh-security-review.md
-- [[2. Network Segmentation]] - document - docs/ssh-security-review.md
-- [[3. Key Rotation]] - document - docs/ssh-security-review.md
-- [[4. Rate Limiting]] - document - docs/ssh-security-review.md
-- [[5. Output Sanitization]] - document - docs/ssh-security-review.md
-- [[6. Least-Privilege SSH Users]] - document - docs/ssh-security-review.md
-- [[Comparison Direct SSH vs. AgentShroud SSH Proxy]] - document - docs/ssh-security-review.md
-- [[Recommendations for Production Deployment]] - document - docs/ssh-security-review.md
-- [[Risk Summary]] - document - docs/ssh-security-review.md
-- [[SSH Security Review]] - document - docs/ssh-security-review.md
-- [[ssh-security-review]] - document - docs/ssh-security-review.md
+- [[Configuration_5]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter._is_private_ip(host)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter._record(agent_id, dest, port, action, rule)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter.check(agent_id, destination, port)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressPolicy.matches_domain(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Environment Variables_6]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Function Details_20]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Key Classes  Functions_22]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Mode Enforce vs Monitor_4]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Purpose_23]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Related_22]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Responsibilities_22]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Threat Model_8]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[egress_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[egress_filter.py]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 971]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[SSH Security Review]] - degree 5, connects to 1 community
+- [[egress_filter.py]] - degree 2, connects to 1 community

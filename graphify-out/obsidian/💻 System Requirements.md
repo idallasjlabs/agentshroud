@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
-- [[Hardware_1]] - `contains` [EXTRACTED]
+- [[Hardware]] - `contains` [EXTRACTED]
 - [[Operating System]] - `contains` [EXTRACTED]
 - [[Required Software]] - `contains` [EXTRACTED]
 

@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-sre.md
 
 ## Connections
-- [[Skill sre_7]] - `contains` [EXTRACTED]
+- [[Skill sre_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/opencode/agents/i-sremd

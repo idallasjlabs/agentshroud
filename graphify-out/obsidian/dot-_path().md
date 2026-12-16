@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_persist()]] - `calls` [EXTRACTED]
 - [[dot-delete()]] - `calls` [EXTRACTED]
-- [[dot-get()_2]] - `calls` [EXTRACTED]
+- [[dot-get()]] - `calls` [EXTRACTED]
 - [[ReportStore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ReportStore

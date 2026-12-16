@@ -12,7 +12,7 @@ tags:
 # Phase 4: SSH Capability
 
 ## Connections
-- [[Added]] - `contains` [EXTRACTED]
-- [[Added_2]] - `contains` [EXTRACTED]
+- [[Added_6]] - `contains` [EXTRACTED]
+- [[Added_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

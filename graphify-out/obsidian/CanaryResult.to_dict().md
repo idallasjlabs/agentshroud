@@ -12,6 +12,6 @@ tags:
 # CanaryResult.to_dict()
 
 ## Connections
-- [[Function Details_28]] - `contains` [EXTRACTED]
+- [[Function Details_49]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/canarypy

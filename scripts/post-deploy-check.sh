@@ -200,11 +200,16 @@ if [[ -n "$HERMES_CONTAINER" ]]; then
     # answers 401 without credentials, so `curl -sf` fails on a perfectly
     # working server and would only ever mask the real signal.
     hermes_api_ok=false
-    if [[ -n "$HERMES_CONTAINER" ]] && \
-       docker exec "$HERMES_CONTAINER" curl -sf --max-time 5 \
-           "http://127.0.0.1:8642/health" > /dev/null 2>&1; then
-        hermes_api_ok=true
-    fi
+    deadline=$(( $(date +%s) + WAIT_SECS ))
+    while [[ -n "$HERMES_CONTAINER" ]]; do
+        if docker exec "$HERMES_CONTAINER" curl -sf --max-time 5 \
+               "http://127.0.0.1:8642/health" > /dev/null 2>&1; then
+            hermes_api_ok=true
+            break
+        fi
+        [[ $(date +%s) -lt $deadline ]] || break
+        sleep "${HERMES_API_POLL_SECS:-3}"
+    done
     check "Hermes API :8642 reachable" \
         "$([[ "$hermes_api_ok" == "true" ]] && echo true || echo false)"
 

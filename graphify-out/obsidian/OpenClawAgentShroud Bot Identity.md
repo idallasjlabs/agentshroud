@@ -12,7 +12,7 @@ tags:
 
 ## Connections
 - [[Agents Folder README]] - `references` [INFERRED]
-- [[Competitive Intelligence Protocol_2]] - `references` [EXTRACTED]
+- [[Competitive Intelligence Protocol_1]] - `references` [EXTRACTED]
 - [[Isaiah Jefferson (Owner)]] - `references` [EXTRACTED]
 - [[agentshroud-ssh-exec.sh helper]] - `references` [EXTRACTED]
 - [[marvin (dev host, per openclaw-identity.md)]] - `references` [EXTRACTED]

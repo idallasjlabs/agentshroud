@@ -12,6 +12,6 @@ tags:
 # Take Screenshot
 
 ## Connections
-- [[Usage_26]] - `contains` [EXTRACTED]
+- [[Usage_101]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automation

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
 type: "document"
-community: "models.py"
-location: "L21"
+community: "mcp_config.py"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/modelspy
+  - community/mcp_configpy
 ---
 
 # Key Classes / Functions
 
 ## Connections
-- [[models.py_1]] - `contains` [EXTRACTED]
+- [[mcp_config.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/modelspy
+#graphify/document #graphify/EXTRACTED #community/mcp_configpy

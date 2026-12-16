@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/security/a2a_policy.py"
+source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "A2APolicyEngine"
-location: "L165"
+community: "MCPPolicyEngine"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/MCPPolicyEngine
 ---
 
 # _norm()
 
 ## Connections
-- [[dot-__post_init__()_8]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_3]] - `calls` [EXTRACTED]
 - [[dot-enforce()_1]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_1]] - `calls` [EXTRACTED]
-- [[Normalize a peer-id reference for robust, evasion-resistant matching. Same…]] - `rationale_for` [EXTRACTED]
-- [[a2a_policy.py]] - `contains` [EXTRACTED]
+- [[Normalize a servertool reference for robust, evasion-resistant matching.…]] - `rationale_for` [EXTRACTED]
+- [[mcp_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

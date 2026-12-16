@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/graphify/references/add-watch.md
 
 ## Connections
-- [[graphify reference add a URL and watch a folder_1]] - `contains` [EXTRACTED]
+- [[graphify reference add a URL and watch a folder]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

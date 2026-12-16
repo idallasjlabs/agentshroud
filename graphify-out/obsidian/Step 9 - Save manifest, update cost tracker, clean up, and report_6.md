@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/SKILL.md"
+source_file: ".omp/agents/graphify.md"
 type: "document"
-community: "Community 374"
-location: "L486"
+community: "Community 593"
+location: "L288"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_593
 ---
 
 # Step 9 - Save manifest, update cost tracker, clean up, and report
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_374
+#graphify/document #graphify/EXTRACTED #community/Community_593

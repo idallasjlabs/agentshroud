@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/hermes/README.md"
+source_file: "docker/config/openclaw/skills/i-hermes/README.md"
 type: "document"
 community: "Hermes — Podcast Production Orchestrator"
 location: "L1"
@@ -12,9 +12,10 @@ tags:
 # Hermes — Podcast Production Orchestrator
 
 ## Connections
-- [[Purpose_100]] - `contains` [EXTRACTED]
-- [[Related Skills_30]] - `contains` [EXTRACTED]
-- [[Usage_41]] - `contains` [EXTRACTED]
-- [[hermesREADME]] - `contains` [EXTRACTED]
+- [[Purpose_101]] - `contains` [EXTRACTED]
+- [[Related Skills_64]] - `contains` [EXTRACTED]
+- [[Usage_71]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-hermesREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Hermes__Podcast_Production_Orchestrator

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
+source_file: "docs/architecture/adr/ADR-003-two-network-container-isolation.md"
 type: "document"
-community: "ADR-008-progressive-trust-levels.md"
-location: "L50"
+community: "ADR-003: Two-Network Container Isolation"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-008-progressive-trust-levelsmd
+  - community/ADR-003_Two-Network_Container_Isolation
 ---
 
 # Mitigation
 
 ## Connections
-- [[Consequences_7]] - `contains` [EXTRACTED]
+- [[Consequences_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-008-progressive-trust-levelsmd
+#graphify/document #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation

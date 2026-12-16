@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TestServiceManagerGetLogs"
+community: "ServiceManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestServiceManagerGetLogs
+  - community/ServiceManager
 ---
 
 # asyncio
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_get_logs_no_engine_returns_empty()]] - `references` [EXTRACTED]
 - [[dot-test_get_logs_no_filter_returns_tail()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

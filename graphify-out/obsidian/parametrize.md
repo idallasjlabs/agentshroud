@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "_stub_client"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/_stub_client
 ---
 
 # parametrize
 
 ## Connections
-- [[test_v1_models_get_returns_synthetic_200()]] - `references` [EXTRACTED]
+- [[dot-test_kill_each_scope()]] - `references` [EXTRACTED]
+- [[dot-test_simple_get_subcommands()]] - `references` [EXTRACTED]
+- [[test_convenience_methods_hit_expected_endpoints()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/_stub_client

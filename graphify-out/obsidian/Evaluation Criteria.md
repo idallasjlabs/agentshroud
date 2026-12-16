@@ -12,6 +12,6 @@ tags:
 # Evaluation Criteria
 
 ## Connections
-- [[Context_9]] - `contains` [EXTRACTED]
+- [[Context_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-002_Default-Allow_Security_Philosophy

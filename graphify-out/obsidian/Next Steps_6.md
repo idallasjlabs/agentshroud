@@ -1,17 +1,17 @@
 ---
-source_file: "docker/QUICKSTART.md"
+source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "AgentShroud Phase 3 - Quick Start Guide"
-location: "L314"
+community: "OpenClaw Setup Guide - agentshroud.ai Bot"
+location: "L445"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
 ---
 
 # Next Steps
 
 ## Connections
-- [[AgentShroud Phase 3 - Quick Start Guide]] - `contains` [EXTRACTED]
+- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot

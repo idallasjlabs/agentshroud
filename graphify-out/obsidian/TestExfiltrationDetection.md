@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "FileSandbox"
+community: "deep_security_test"
 location: "L576"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/deep_security_test
 ---
 
 # TestExfiltrationDetection
@@ -27,4 +27,4 @@ tags:
 - [[Test detection of data exfiltration patterns.]] - `rationale_for` [EXTRACTED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/deep_security_test

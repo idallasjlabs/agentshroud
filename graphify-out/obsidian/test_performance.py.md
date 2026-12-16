@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIISanitizer"
+community: "DataLedger"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/DataLedger
 ---
 
 # test_performance.py
@@ -29,8 +29,8 @@ tags:
 - [[TrustManager]] - `imports` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[ledger.py_2]] - `imports_from` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[trust_manager.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/DataLedger

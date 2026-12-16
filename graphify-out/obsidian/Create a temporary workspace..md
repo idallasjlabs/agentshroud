@@ -12,6 +12,6 @@ tags:
 # Create a temporary workspace.
 
 ## Connections
-- [[dot-temp_workspace()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-temp_workspace()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement

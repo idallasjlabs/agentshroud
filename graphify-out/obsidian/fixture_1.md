@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-xml_filter()]] - `references` [EXTRACTED]
+- [[ledger()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

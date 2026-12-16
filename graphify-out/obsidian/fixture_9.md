@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "TestRewriteRequestHeaders"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestRewriteRequestHeaders
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[bridge_module()]] - `references` [EXTRACTED]
-- [[relay_module()]] - `references` [EXTRACTED]
+- [[auth_headers()_3]] - `references` [EXTRACTED]
+- [[client()_2]] - `references` [EXTRACTED]
+- [[ssh_config()_2]] - `references` [EXTRACTED]
+- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestRewriteRequestHeaders
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

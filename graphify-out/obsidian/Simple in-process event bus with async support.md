@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: "EventBus"
+community: "make_event"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/make_event
 ---
 
 # Simple in-process event bus with async support
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EventBus]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EventBus
+#graphify/rationale #graphify/EXTRACTED #community/make_event

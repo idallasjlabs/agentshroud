@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/tests/test_e2e.py"
+source_file: "gateway/tests/test_version_routes.py"
 type: "code"
-community: "app"
-location: "L24"
+community: "ingest_api/main.py"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/ingest_api/mainpy
 ---
 
 # client()
 
 ## Connections
-- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_5]] - `references` [EXTRACTED]
-- [[lifespan()]] - `calls` [INFERRED]
-- [[test_e2e.py]] - `contains` [EXTRACTED]
+- [[fixture_11]] - `references` [EXTRACTED]
+- [[test_version_routes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

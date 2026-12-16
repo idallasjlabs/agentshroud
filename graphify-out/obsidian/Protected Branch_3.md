@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-gg.agent.md"
+source_file: ".omp/agents/i-gg.md"
 type: "document"
-community: "Community 1952"
-location: "L18"
+community: "Community 1338"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1952
+  - community/Community_1338
 ---
 
 # Protected Branch
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Git Workflow Guardian (GIT-GUARD)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1952
+#graphify/document #graphify/EXTRACTED #community/Community_1338

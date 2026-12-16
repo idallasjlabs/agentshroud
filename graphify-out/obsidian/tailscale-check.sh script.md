@@ -15,6 +15,6 @@ tags:
 - [[fail()_6]] - `calls` [EXTRACTED]
 - [[ok()_2]] - `calls` [EXTRACTED]
 - [[tailscale-check.sh]] - `contains` [EXTRACTED]
-- [[warn()_6]] - `calls` [EXTRACTED]
+- [[warn()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/verify-proxysh

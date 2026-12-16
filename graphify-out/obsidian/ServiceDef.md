@@ -16,7 +16,7 @@ tags:
 - [[dot-test_generate_custom_services()]] - `calls` [EXTRACTED]
 - [[Definition of a single service for compose generation.]] - `rationale_for` [EXTRACTED]
 - [[TestComposeGenerator]] - `uses` [INFERRED]
-- [[compose_generator.py]] - `contains` [EXTRACTED]
+- [[compose_generator.py_2]] - `contains` [EXTRACTED]
 - [[generate_apple_script()]] - `references` [EXTRACTED]
 - [[generate_compose()]] - `references` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]

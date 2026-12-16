@@ -1,16 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_agent_cve_registry.py"
+community: "AlertTelegramRelay"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_agent_cve_registrypy
+  - community/AlertTelegramRelay
 ---
 
 # Any
 
 ## Connections
-- [[get_agent_cve_summary()]] - `references` [EXTRACTED]
+- [[dot-__call__()_11]] - `references` [EXTRACTED]
+- [[dot-__init__()_164]] - `references` [EXTRACTED]
+- [[dot-_clean_tool()]] - `references` [EXTRACTED]
+- [[dot-_coerce()]] - `references` [EXTRACTED]
+- [[dot-_handle()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy
+#graphify/code #graphify/EXTRACTED #community/AlertTelegramRelay

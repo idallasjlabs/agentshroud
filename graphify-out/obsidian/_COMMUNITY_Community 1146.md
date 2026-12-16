@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1146
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[2) ⚠️ NO SECURITY THEATER (NON-NEGOTIABLE)]] - document - CLAUDE.md
-- [[RULE A — NO STUBS. NO PLACEHOLDERS. NO FAKE GREEN.]] - document - CLAUDE.md
-- [[RULE B — VERIFY BEFORE CLAIMING. CITE FILES AND LINES.]] - document - CLAUDE.md
-- [[RULE C — INTEGRATION PROOF FORMAT]] - document - CLAUDE.md
-- [[RULE D — TEST TABLE FORMAT FOR STATUS REPORTS]] - document - CLAUDE.md
-- [[RULE E — DEFINITION OF DONE]] - document - CLAUDE.md
+- [[Daedalus — Concept Illustrator_10]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Input Requirements_68]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Output Format_93]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Persona_52]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Quality Checklist_60]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Role_246]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[System Prompt_52]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[architecture.puml (PlantUML)_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[diagramsREADME_8]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[flow.mmd (Mermaid)_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[openclawskillsi-daedalusSKILL]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 695]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[2) ⚠️ NO SECURITY THEATER (NON-NEGOTIABLE)]] - degree 6, connects to 1 community
+- [[Daedalus — Concept Illustrator_10]] - degree 8, connects to 1 community

@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1459
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SKILL_93]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
-- [[Skill devsecops_6]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
+- [[.cursoragentsi-cicd]] - document - .cursor/agents/i-cicd.md
+- [[Deployment Matrix  (Direct to Prod)_3]] - document - .cursor/agents/i-cicd.md
+- [[GitHub Actions Best Practices_3]] - document - .cursor/agents/i-cicd.md
+- [[Quality Gates  (execution order)_3]] - document - .cursor/agents/i-cicd.md
+- [[Review Flags  (block the merge)_3]] - document - .cursor/agents/i-cicd.md
+- [[Role_119]] - document - .cursor/agents/i-cicd.md
+- [[Skill CICD Pipeline Advisor (CICD)_3]] - document - .cursor/agents/i-cicd.md
 
 ## Live Query (requires Dataview plugin)
 

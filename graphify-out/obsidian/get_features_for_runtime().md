@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "code"
-community: "installer.py"
+community: "TestSecurityFeatures"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/TestSecurityFeatures
 ---
 
 # get_features_for_runtime()
@@ -18,7 +18,7 @@ tags:
 - [[Return features available for a given runtime.]] - `rationale_for` [EXTRACTED]
 - [[SecurityFeature]] - `references` [EXTRACTED]
 - [[_validate_runtime()]] - `calls` [EXTRACTED]
-- [[security.py_2]] - `contains` [EXTRACTED]
+- [[security.py]] - `contains` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/TestSecurityFeatures

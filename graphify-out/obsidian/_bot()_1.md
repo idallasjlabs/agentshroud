@@ -1,22 +1,19 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "Community 1070"
-location: "L84"
+community: "Community 585"
+location: "L899"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1070
+  - community/Community_585
 ---
 
 # _bot()
 
 ## Connections
-- [[.test_derived_hosted_local()]] - `calls` [EXTRACTED]
-- [[.test_edge_disabled_local_only_derived()]] - `calls` [EXTRACTED]
-- [[.test_explicit_mode_filters_rows()]] - `calls` [EXTRACTED]
-- [[.test_health_timeout_reads_unknown()]] - `calls` [EXTRACTED]
-- [[.test_local_health_from_service_manager()]] - `calls` [EXTRACTED]
-- [[test_soc_edge.py]] - `contains` [EXTRACTED]
+- [[.test_default_bot_and_sanitizer_configured()]] - `calls` [EXTRACTED]
+- [[.test_non_default_bot_fallback()]] - `calls` [EXTRACTED]
+- [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1070
+#graphify/code #graphify/EXTRACTED #community/Community_585

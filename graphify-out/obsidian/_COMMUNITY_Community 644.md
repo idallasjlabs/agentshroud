@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 644
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[BOT_CONTAINER]] - code - scripts/update-bot-agents.sh
-- [[BOT_DEFAULTS_DIR]] - code - scripts/update-bot-agents.sh
-- [[BOT_LIVE_SKILLS_DIR]] - code - scripts/update-bot-agents.sh
-- [[How to start a task]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Monitoring progress]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Multi-LLM Review Loop (Codex+Gemini review, Claude fixer)]] - concept - docker/config/hermes/skills/i-hdev/SKILL.md
-- [[Source of truth_4]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Starting a Development Task via Hermes  OpenClaw]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Status ready to use, with 4 known gaps (see below)]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Things that will make a task halt and ask you, not fail silently]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[What happens automatically (confirmed real, in]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[What is not currently automated (the 4 gaps)]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[hermes-openclaw-dev-workflow]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[update-bot-agents.sh]] - code - scripts/update-bot-agents.sh
-- [[update-bot-agents.sh script]] - code - scripts/update-bot-agents.sh
+- [[.cursoragentsi-mcpm-doctor]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[1. Check MCP Configuration_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue Docker not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue npx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Issue uvx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Output Format_98]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Related Skills_116]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Role_254]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[When to Invoke_19]] - document - .cursor/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

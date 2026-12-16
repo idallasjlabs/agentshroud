@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "document"
-community: "TELEGRAM_ISSUES.md"
+community: "raspberry-pi.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TELEGRAM_ISSUESmd
+  - community/raspberry-pimd
 ---
 
 # raspberry-pi.md
@@ -20,4 +20,4 @@ tags:
 - [[Tailscale Remote Access (Pi)]] - `references` [EXTRACTED]
 - [[agentshroud.yaml Configuration File]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TELEGRAM_ISSUESmd
+#graphify/document #graphify/EXTRACTED #community/raspberry-pimd

@@ -1,76 +1,69 @@
 ---
 type: community
-members: 63
+members: 56
 ---
 
 # Community 95
 
-**Members:** 63 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[.test_chat_allows_valid_token()]] - code - chatbot/test_main.py
-- [[.test_chat_allows_when_no_token_configured()]] - code - chatbot/test_main.py
-- [[.test_chat_requires_auth_when_token_set()]] - code - chatbot/test_main.py
-- [[.test_chat_success_returns_parsed_response()]] - code - chatbot/test_main.py
-- [[.test_get_auth_token_falls_back_to_env_when_no_secret_file()]] - code - chatbot/test_main.py
-- [[.test_get_auth_token_reads_secret_file_over_env()]] - code - chatbot/test_main.py
-- [[.test_health_degraded_without_client()]] - code - chatbot/test_main.py
-- [[.test_health_healthy_with_client()]] - code - chatbot/test_main.py
-- [[.test_internal_error_not_leaked()]] - code - chatbot/test_main.py
-- [[.test_lifespan_logs_when_auth_token_configured()]] - code - chatbot/test_main.py
-- [[.test_lifespan_reads_api_key_from_secret_file()]] - code - chatbot/test_main.py
-- [[.test_lifespan_with_api_key_initializes_async_client()]] - code - chatbot/test_main.py
-- [[.test_lifespan_without_api_key_leaves_client_none()]] - code - chatbot/test_main.py
-- [[.test_openai_auth_error_returns_503()]] - code - chatbot/test_main.py
-- [[.test_openai_rate_limit_error_returns_429()]] - code - chatbot/test_main.py
-- [[.test_rate_limit_enforced()]] - code - chatbot/test_main.py
-- [[.test_uses_async_openai_client()]] - code - chatbot/test_main.py
-- [[A successful OpenAI completion returns 200 with the parsed fields         via th]] - rationale - chatbot/test_main.py
-- [[ChatRequest]] - code - chatbot/main.py
-- [[ChatResponse]] - code - chatbot/main.py
-- [[Exceeding the rate limit returns 429.]] - rationale - chatbot/test_main.py
-- [[FastAPI]] - code - chatbot/main.py
-- [[FastAPI lifespan - initialize OpenAI client and persona once.]] - rationale - chatbot/main.py
-- [[HTTPAuthorizationCredentials]] - code - chatbot/main.py
-- [[Health check endpoint for Docker.      Reports degraded status when the OpenAI c]] - rationale - chatbot/main.py
-- [[Health endpoint reports degraded when OpenAI client is not available.]] - rationale - chatbot/test_main.py
-- [[Health endpoint reports healthy when OpenAI client is available.]] - rationale - chatbot/test_main.py
-- [[Import chatbot.main with a fresh module state (no real OpenAI).]] - rationale - chatbot/test_main.py
-- [[Isaiah Chat Service - Phase 3 MVP Minimal chat service with Isaiah's personality]] - rationale - chatbot/main.py
-- [[Load Isaiah's persona from IDENTITY, SOUL, and USER files.]] - rationale - chatbot/main.py
-- [[OpenAI AuthenticationError returns 503 without leaking the key.]] - rationale - chatbot/test_main.py
-- [[OpenAI exceptions should not leak internal details to the client.]] - rationale - chatbot/test_main.py
-- [[OpenAI's own RateLimitError is translated to a 429 for the caller.]] - rationale - chatbot/test_main.py
-- [[Process chat message with Isaiah's personality.]] - rationale - chatbot/main.py
-- [[Raise 429 if the client has exceeded the rate limit.]] - rationale - chatbot/main.py
-- [[Read the expected auth token from env or secrets.]] - rationale - chatbot/main.py
-- [[Request]] - code - chatbot/main.py
-- [[Require valid Bearer token for chat endpoints.      When CHATBOT_AUTH_TOKEN is n]] - rationale - chatbot/main.py
-- [[TestAsyncClient]] - code - chatbot/test_main.py
-- [[TestAuth]] - code - chatbot/test_main.py
-- [[TestAuthTokenSource]] - code - chatbot/test_main.py
-- [[TestErrorSanitization]] - code - chatbot/test_main.py
-- [[TestHealthCheck]] - code - chatbot/test_main.py
-- [[TestLifespan]] - code - chatbot/test_main.py
-- [[TestRateLimit]] - code - chatbot/test_main.py
-- [[Tests for chatbotmain.py.  Covers the four SCRUM-109 fixes 1. Auth enforcement]] - rationale - chatbot/test_main.py
-- [[Verify the module uses AsyncOpenAI, not sync OpenAI.]] - rationale - chatbot/test_main.py
-- [[When CHATBOT_AUTH_TOKEN is not set, chat is open (backward compat).]] - rationale - chatbot/test_main.py
-- [[When CHATBOT_AUTH_TOKEN is set and correct token given, request proceeds.]] - rationale - chatbot/test_main.py
-- [[When CHATBOT_AUTH_TOKEN is set, chat without a token returns 401.]] - rationale - chatbot/test_main.py
-- [[When the Docker secret file exists, it wins over the env var.]] - rationale - chatbot/test_main.py
-- [[When the Docker secret file for the OpenAI key exists, it wins         over the]] - rationale - chatbot/test_main.py
-- [[_check_rate_limit()]] - code - chatbot/main.py
-- [[_get_auth_token()]] - code - chatbot/main.py
-- [[app()]] - code - chatbot/test_main.py
-- [[chat()]] - code - chatbot/main.py
-- [[client()]] - code - chatbot/test_main.py
-- [[health_check()]] - code - chatbot/main.py
-- [[lifespan()]] - code - chatbot/main.py
-- [[load_persona_files()]] - code - chatbot/main.py
-- [[main.py]] - code - chatbot/main.py
-- [[require_auth()]] - code - chatbot/main.py
-- [[test_main.py]] - code - chatbot/test_main.py
+- [[.__init__()_181]] - code - gateway/security/drift_detector.py
+- [[._init_db()_1]] - code - gateway/security/drift_detector.py
+- [[.acknowledge_alert()]] - code - gateway/security/drift_detector.py
+- [[.check_drift()]] - code - gateway/security/drift_detector.py
+- [[.close()_15]] - code - gateway/security/drift_detector.py
+- [[.config_hash()]] - code - gateway/security/drift_detector.py
+- [[.from_dict()_4]] - code - gateway/security/drift_detector.py
+- [[.get_alerts()]] - code - gateway/security/drift_detector.py
+- [[.get_baseline()]] - code - gateway/security/drift_detector.py
+- [[.set_baseline()]] - code - gateway/security/drift_detector.py
+- [[.setup_method()_12]] - code - gateway/tests/test_security_hardening.py
+- [[.teardown_method()_2]] - code - gateway/tests/test_security_hardening.py
+- [[.test_acknowledge_alert()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_alert_dispatcher_init()]] - code - gateway/tests/test_security_audit.py
+- [[.test_alert_dispatcher_write()]] - code - gateway/tests/test_security_audit.py
+- [[.test_alerts_persisted()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_canary_system_importable()]] - code - gateway/tests/test_security_audit.py
+- [[.test_config_hash_changes()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_config_hash_consistency()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_drift_detector_baseline()]] - code - gateway/tests/test_security_audit.py
+- [[.test_drift_detector_concurrent_writes()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_drift_detector_detects_change()]] - code - gateway/tests/test_security_audit.py
+- [[.test_drift_no_false_positive()]] - code - gateway/tests/test_security_audit.py
+- [[.test_health_report_importable()]] - code - gateway/tests/test_security_audit.py
+- [[.test_image_change()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_capability()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_env_var()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_mount()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_no_baseline_no_alerts()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_no_drift()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_privileged_escalation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_read_only_disabled()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_removed_capability()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_seccomp_drift()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_set_and_get_baseline()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_simultaneous_baseline_and_config_change()]] - code - gateway/tests/test_security_hardening.py
+- [[.to_dict()_5]] - code - gateway/security/drift_detector.py
+- [[Compare current config against baseline, return any drift alerts.]] - rationale - gateway/security/drift_detector.py
+- [[Concurrent baseline updates — SQLite is single-threaded by default. This…]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[ContainerSnapshot]] - code - gateway/security/drift_detector.py
+- [[Detect configuration drift from known-good baselines.]] - rationale - gateway/security/drift_detector.py
+- [[Drift detector catches container config changes during operation.]] - rationale - gateway/tests/test_security_integration.py
+- [[DriftAlert]] - code - gateway/security/drift_detector.py
+- [[DriftDetector]] - code - gateway/security/drift_detector.py
+- [[Mark an alert as acknowledged.]] - rationale - gateway/security/drift_detector.py
+- [[Retrieve baseline snapshot for a container.]] - rationale - gateway/security/drift_detector.py
+- [[Retrieve stored drift alerts.]] - rationale - gateway/security/drift_detector.py
+- [[SHA-256 hash of the config for quick comparison.]] - rationale - gateway/security/drift_detector.py
+- [[Store a known-good baseline configuration. Returns config hash.]] - rationale - gateway/security/drift_detector.py
+- [[Test audit chain integrity and tamper detection.]] - rationale - gateway/tests/test_security_audit.py
+- [[TestAuditTrail_2]] - code - gateway/tests/test_security_audit.py
+- [[TestDriftDetector]] - code - gateway/tests/test_security_hardening.py
+- [[TestDriftDetectorHardened]] - code - gateway/tests/test_security_hardening.py
+- [[Tests for drift detector hardening.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Verify drift is detected even with rapid changes.]] - rationale - gateway/tests/test_security_hardening.py
+- [[test_drift_detection_in_pipeline()]] - code - gateway/tests/test_security_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,14 +73,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 890]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 276]]
+- 5 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[.test_internal_error_not_leaked()]] - degree 4, connects to 2 communities
-- [[chat()]] - degree 10, connects to 1 community
-- [[require_auth()]] - degree 7, connects to 1 community
-- [[_check_rate_limit()]] - degree 5, connects to 1 community
-- [[ChatRequest]] - degree 3, connects to 1 community
+- [[DriftDetector]] - degree 29, connects to 8 communities
+- [[ContainerSnapshot]] - degree 37, connects to 5 communities
+- [[TestAuditTrail_2]] - degree 13, connects to 2 communities
+- [[TestDriftDetector]] - degree 20, connects to 1 community
+- [[TestDriftDetectorHardened]] - degree 5, connects to 1 community

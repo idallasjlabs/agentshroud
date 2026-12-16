@@ -12,6 +12,6 @@ tags:
 # update_virus_db(freshclam_bin, timeout)
 
 ## Connections
-- [[Function Details]] - `contains` [EXTRACTED]
+- [[Function Details_17]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/clamav_scannerpy

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_is_op_reference_allowed"
+community: "ServerConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/ServerConfig
 ---
 
 # fixture
 
 ## Connections
-- [[client()_17]] - `references` [EXTRACTED]
+- [[framework()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

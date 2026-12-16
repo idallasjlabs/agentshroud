@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/facades.py"
+source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "service.py"
-location: "L81"
+community: "test_progressive_lockdown.py"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/test_progressive_lockdownpy
 ---
 
 # .__init__()
 
 ## Connections
-- [[PkeStatus]] - `method` [EXTRACTED]
-- [[datetime_9]] - `references` [EXTRACTED]
+- [[FakeRBAC_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

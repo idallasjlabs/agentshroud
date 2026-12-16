@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[Alternate Compose Files]] - `contains` [EXTRACTED]
-- [[Networks_1]] - `contains` [EXTRACTED]
-- [[Related Notes_26]] - `contains` [EXTRACTED]
+- [[Networks]] - `contains` [EXTRACTED]
+- [[Related Notes_14]] - `contains` [EXTRACTED]
 - [[Secrets Files]] - `contains` [EXTRACTED]
 - [[Services]] - `contains` [EXTRACTED]
-- [[Volumes_3]] - `contains` [EXTRACTED]
+- [[Volumes_1]] - `contains` [EXTRACTED]
 - [[docker-compose.yml]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/docker-composeyml

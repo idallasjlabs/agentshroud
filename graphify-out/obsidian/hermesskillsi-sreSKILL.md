@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-sre/SKILL.md
 
 ## Connections
-- [[Skill sre_1]] - `contains` [EXTRACTED]
+- [[Skill sre]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

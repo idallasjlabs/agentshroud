@@ -12,7 +12,7 @@ tags:
 # _mock_missing_dir()
 
 ## Connections
-- [[dot-test_one_when_not_run()]] - `calls` [EXTRACTED]
+- [[dot-test_one_when_not_run()_2]] - `calls` [EXTRACTED]
 - [[dot-test_one_when_only_sbom_exists()]] - `calls` [EXTRACTED]
 - [[dot-test_returns_false_for_missing_dir()]] - `calls` [EXTRACTED]
 - [[dot-test_zero_when_nothing_present()]] - `calls` [EXTRACTED]

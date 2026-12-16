@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-tdd.md"
+source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 1537"
-location: "L38"
+community: "Community 382"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1537
+  - community/Community_382
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_4]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1537
+#graphify/document #graphify/EXTRACTED #community/Community_382

@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1212
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Purpose_51]] - document - docker/config/hermes/skills/i-mac/README.md
-- [[README_56]] - document - docker/config/hermes/skills/i-mac/README.md
-- [[Related Skills_69]] - document - docker/config/hermes/skills/i-mac/README.md
-- [[Usage_73]] - document - docker/config/hermes/skills/i-mac/README.md
-- [[macOS System Administrator (MAC)_1]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[CONFIG_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[args_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[createEvent()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[getCredentials()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[https_4]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[listEvents()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[makeRequest()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[openclawskillsi-icloudscriptscalendar.js]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[parseCalendarData()_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
+- [[{ execSync }_2]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1212
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-
-## Top bridge nodes
-- [[macOS System Administrator (MAC)_1]] - degree 5, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-socrates.agent.md"
+source_file: ".cursor/agents/oracle.md"
 type: "document"
-community: "Community 1076"
-location: "L39"
+community: "Community 1369"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1076
+  - community/Community_1369
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Socrates — Dialogue Architect_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1076
+#graphify/document #graphify/EXTRACTED #community/Community_1369

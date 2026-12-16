@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 379
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__init__()_98]] - code - gateway/security/heuristic_classifier.py
-- [[._classify_heuristic()]] - code - gateway/security/heuristic_classifier.py
-- [[._classify_ml()]] - code - gateway/security/heuristic_classifier.py
-- [[._compute_unicode_anomaly()]] - code - gateway/security/heuristic_classifier.py
-- [[._score_signal()]] - code - gateway/security/heuristic_classifier.py
-- [[._try_load_model()]] - code - gateway/security/heuristic_classifier.py
-- [[.classify()]] - code - gateway/security/heuristic_classifier.py
-- [[.setup_method()_6]] - code - gateway/tests/test_heuristic_classifier.py
-- [[.test_classifier_flags_payloads()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_high_confidence_payloads()]] - code - gateway/tests/test_adversarial_injection.py
-- [[Classify text for injection probability.          Args             text Input]] - rationale - gateway/security/heuristic_classifier.py
-- [[Detect unusual Unicode patterns that suggest evasion.]] - rationale - gateway/security/heuristic_classifier.py
-- [[Heuristic injection classifier using multi-signal analysis.      Scoring approac]] - rationale - gateway/security/heuristic_classifier.py
-- [[Heuristic-based classification using multi-signal analysis.]] - rationale - gateway/security/heuristic_classifier.py
-- [[HeuristicClassifier]] - code - gateway/security/heuristic_classifier.py
-- [[HeuristicClassifier returns injection or uncertain on known bad payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Pattern]] - code - gateway/security/heuristic_classifier.py
-- [[PromptGuard scans high-confidence classic payloads with non-zero score.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Score a single signal pattern. Returns 0.0–1.0.]] - rationale - gateway/security/heuristic_classifier.py
-- [[TestHeuristicClassifierDirectly]] - code - gateway/tests/test_adversarial_injection.py
-- [[TestPromptGuardDirectly]] - code - gateway/tests/test_adversarial_injection.py
-- [[EXPERIMENTAL Attempt to load a fine-tuned ML model. Returns True on success.]] - rationale - gateway/security/heuristic_classifier.py
-- [[EXPERIMENTAL ML model classification placeholder.]] - rationale - gateway/security/heuristic_classifier.py
+- [[Accessibility Requirements_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Anti-Patterns to Flag_17]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[BEM (Block Element Modifier)_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Breakpoints (mobile-first)_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Button_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[CSS Architecture Recommendations_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[CSS Modules (React  Next.js)_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Component Patterns_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Component contract rules_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Component file structure_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Container Query Pattern (preferred over breakpoints for components)_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Core Discipline Structure → Component → Layout → Validate_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Dark  Light Theme Implementation_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Dashboard Grid_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Data Table_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Dependencies_7]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Form Field_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Modal  Dialog_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Navigation_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[React  Next.js Component Architecture_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Responsive Layout System_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Role_135]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Rules_19]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Skill UI Expert (UI)_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[UI Validation Checklist_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[Utility-First (Tailwind  custom utilities)_1]] - document - docker/config/hermes/skills/i-ui/SKILL.md
+- [[hermesskillsi-uiSKILL]] - document - docker/config/hermes/skills/i-ui/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,18 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 187]]
-- 6 edges to [[_COMMUNITY_Community 434]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 2048]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 2051]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[HeuristicClassifier]] - degree 32, connects to 7 communities
-- [[TestPromptGuardDirectly]] - degree 5, connects to 2 communities
-- [[TestHeuristicClassifierDirectly]] - degree 5, connects to 2 communities
-- [[._classify_heuristic()]] - degree 7, connects to 1 community
-- [[.classify()]] - degree 5, connects to 1 community
+- [[Skill UI Expert (UI)_1]] - degree 14, connects to 1 community

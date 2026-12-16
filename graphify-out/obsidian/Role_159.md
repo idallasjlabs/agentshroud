@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-gg.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 1959"
-location: "L9"
+community: "Community 303"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1959
+  - community/Community_303
 ---
 
 # Role
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_4]] - `contains` [EXTRACTED]
+- [[Skill UX Expert (UX)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1959
+#graphify/document #graphify/EXTRACTED #community/Community_303

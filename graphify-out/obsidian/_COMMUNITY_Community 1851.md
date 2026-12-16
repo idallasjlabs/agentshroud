@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1851
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Mermaid Brand Theme Init Block]] - concept - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Current Status_5]] - document - docs/flows/README.md
+- [[Flows Documentation]] - document - docs/flows/README.md
+- [[Planned Documents_2]] - document - docs/flows/README.md
+- [[flowsREADME]] - document - docs/flows/README.md
 
 ## Live Query (requires Dataview plugin)
 

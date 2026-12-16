@@ -12,6 +12,6 @@ tags:
 # DriftDetector.acknowledge_alert(alert_id)
 
 ## Connections
-- [[Function Details_47]] - `contains` [EXTRACTED]
+- [[Function Details_12]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/drift_detectorpy

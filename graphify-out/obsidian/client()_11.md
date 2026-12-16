@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/tests/test_version_routes.py"
+source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "fixture"
-location: "L28"
+community: "app"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fixture
+  - community/app
 ---
 
 # client()
 
 ## Connections
-- [[fixture_55]] - `references` [EXTRACTED]
-- [[test_version_routes.py]] - `contains` [EXTRACTED]
+- [[app()]] - `indirect_call` [INFERRED]
+- [[fixture_53]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fixture
+#graphify/code #graphify/EXTRACTED #community/app

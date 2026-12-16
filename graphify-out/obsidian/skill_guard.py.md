@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Finding]] - `contains` [EXTRACTED]
 - [[Recommendation]] - `contains` [EXTRACTED]
-- [[ScanResult_1]] - `contains` [EXTRACTED]
-- [[Severity_1]] - `contains` [EXTRACTED]
+- [[ScanResult]] - `contains` [EXTRACTED]
+- [[Severity]] - `contains` [EXTRACTED]
 - [[SkillGuard]] - `contains` [EXTRACTED]
 - [[SkillGuard — skill supply-chain scanning (SCRUM-97). Agents in AgentShroud can…]] - `rationale_for` [EXTRACTED]
 - [[SkillScanError]] - `contains` [EXTRACTED]

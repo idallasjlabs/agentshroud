@@ -15,7 +15,7 @@ tags:
 - [[dot-mcp_proxy_with_approval()]] - `method` [EXTRACTED]
 - [[dot-test_critical_tool_requires_approval()]] - `method` [EXTRACTED]
 - [[dot-test_low_risk_tool_allowed()]] - `method` [EXTRACTED]
-- [[dot-test_owner_bypass()_1]] - `method` [EXTRACTED]
+- [[dot-test_owner_bypass()]] - `method` [EXTRACTED]
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[MCPToolCall]] - `uses` [INFERRED]
 - [[Test MCP proxy integration with approval queue.]] - `rationale_for` [EXTRACTED]

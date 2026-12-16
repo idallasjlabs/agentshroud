@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "context_guard.py"
+community: "_write"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/_write
 ---
 
 # fixture
 
 ## Connections
-- [[guard()]] - `references` [EXTRACTED]
-- [[scorer()]] - `references` [EXTRACTED]
+- [[_no_enable_env()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/_write

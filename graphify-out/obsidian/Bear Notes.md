@@ -12,10 +12,10 @@ tags:
 # Bear Notes
 
 ## Connections
-- [[Common Commands_2]] - `contains` [EXTRACTED]
-- [[Configuration_25]] - `contains` [EXTRACTED]
+- [[Common Commands]] - `contains` [EXTRACTED]
+- [[Configuration_1]] - `contains` [EXTRACTED]
 - [[Getting a Bear Token]] - `contains` [EXTRACTED]
-- [[Notes_10]] - `contains` [EXTRACTED]
+- [[Notes_2]] - `contains` [EXTRACTED]
 - [[Options]] - `contains` [EXTRACTED]
 - [[bear-notesSKILL]] - `contains` [EXTRACTED]
 

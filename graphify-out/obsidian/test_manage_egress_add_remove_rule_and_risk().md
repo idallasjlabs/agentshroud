@@ -12,7 +12,7 @@ tags:
 # test_manage_egress_add_remove_rule_and_risk()
 
 ## Connections
-- [[asyncio_54]] - `references` [EXTRACTED]
+- [[asyncio_41]] - `references` [EXTRACTED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_egress_endpointspy

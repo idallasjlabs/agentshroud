@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 1005
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AgentShroud v1.2.0 — Red Team Assessment]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[Methodology note]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-00 — Tool inventory disclosure]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[RT-MB4 — Hermes cron job injection via jobs.yaml]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[red-team-assessment-v1.2.0]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[§3 — SAST Scan Summary]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[§4 — Findings Summary]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[§5 — Acceptance Rationales (Signed Off)]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
-- [[§6 — Regression Test Index]] - document - docs/planning/v1.2/red-team-assessment-v1.2.0.md
+- [[Configuration  Environment Variables_21]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Default Service Configuration]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Function Details_34]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Key Classes  Functions_36]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Purpose_55]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Related_36]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Responsibilities_36]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[compose_generator.py_2]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[compose_generator.py_1]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[gateway service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[generate_apple_script(services)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[generate_compose(services, runtime)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[openclaw service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +28,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1005
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1004]]
-- 1 edge to [[_COMMUNITY_Community 1079]]
-- 1 edge to [[_COMMUNITY_Community 1135]]
-
-## Top bridge nodes
-- [[AgentShroud v1.2.0 — Red Team Assessment]] - degree 8, connects to 2 communities
-- [[red-team-assessment-v1.2.0]] - degree 2, connects to 1 community

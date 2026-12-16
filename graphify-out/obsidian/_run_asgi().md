@@ -26,7 +26,7 @@ tags:
 - [[Drive the canvas ASGI app with scripted receive events; collect sends.]] - `rationale_for` [EXTRACTED]
 - [[canvas_proxy_app()]] - `calls` [EXTRACTED]
 - [[receive()]] - `indirect_call` [INFERRED]
-- [[send()_4]] - `contains` [EXTRACTED]
+- [[send()_1]] - `contains` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run_asgi

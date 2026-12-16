@@ -12,6 +12,6 @@ tags:
 # Detect PII in content and apply the enforcement action Args: content: Text to…
 
 ## Connections
-- [[dot-sanitize()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-sanitize()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/PIIConfig

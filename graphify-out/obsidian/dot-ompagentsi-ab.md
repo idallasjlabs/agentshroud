@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-ab.md
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_3]] - `contains` [EXTRACTED]
+- [[Skill Audit Branch (AB) — Merge Regression Detection_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection

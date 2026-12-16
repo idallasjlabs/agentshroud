@@ -12,10 +12,10 @@ members: 41
 - [[Build a system message with the current datetime for voice context.]] - rationale - voice_gateway/server.py
 - [[Build the per-device OTA token allowlist (SCRUM-58). Owner-gated rollout only…]] - rationale - voice_gateway/server.py
 - [[Constant-time allowlist check for an OTA ``token=`` value. Returns True when…]] - rationale - voice_gateway/server.py
-- [[Enum_1]] - code
-- [[FastAPI]] - code
+- [[Enum_14]] - code
+- [[FastAPI_2]] - code
 - [[Parse a spoken usetellaskswitch to modelagent command. Returns (kind,…]] - rationale - voice_gateway/server.py
-- [[Request]] - code
+- [[Request_1]] - code
 - [[Response]] - code
 - [[Return the requested volume (0-100, clamped) for a spoken set the volume…]] - rationale - voice_gateway/server.py
 - [[Send a heartbeat every 4 s to keep Tailscale Funnel relay and hotspot NAT alive.]] - rationale - voice_gateway/server.py
@@ -23,7 +23,7 @@ members: 41
 - [[Spoken answer for a volume READ query the tracked level, or a calibration hint…]] - rationale - voice_gateway/server.py
 - [[True for a spoken READ of the current volume (what's the volume, current…]] - rationale - voice_gateway/server.py
 - [[Voice Gateway — FastAPI app exposing GET health and WebSocket voice. Per-…]] - rationale - voice_gateway/server.py
-- [[WebSocket]] - code
+- [[WebSocket_2]] - code
 - [[_State]] - code - voice_gateway/server.py
 - [[__main__.py]] - code - voice_gateway/__main__.py
 - [[_answer_volume_query()]] - code - voice_gateway/server.py
@@ -61,9 +61,9 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_test_voice_latency_guard.py]]
 - 3 edges to [[_COMMUNITY__call_llm_stream]]
 - 1 edge to [[_COMMUNITY_hermes_dashboard_ws_proxy]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 - 1 edge to [[_COMMUNITY_test_voice_stt_model_ab.py]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 - 1 edge to [[_COMMUNITY_tts.py]]
 
 ## Top bridge nodes

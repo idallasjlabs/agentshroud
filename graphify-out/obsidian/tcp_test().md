@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[container-net-diag.sh]] - `defines` [EXTRACTED]
 - [[container-net-diag.sh script]] - `calls` [EXTRACTED]
-- [[fail()_1]] - `calls` [EXTRACTED]
+- [[fail()_2]] - `calls` [EXTRACTED]
 - [[has()]] - `calls` [EXTRACTED]
-- [[pass()]] - `calls` [EXTRACTED]
+- [[pass()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/container-net-diagsh

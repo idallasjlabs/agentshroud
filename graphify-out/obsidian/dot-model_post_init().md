@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/group_config.py"
+source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "TeamsConfig"
-location: "L101"
+community: "lifespan.py"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/lifespanpy
 ---
 
 # .model_post_init()
 
 ## Connections
-- [[TeamsConfig]] - `method` [EXTRACTED]
-- [[_apply_persisted_overrides()]] - `calls` [EXTRACTED]
+- [[AuditExportConfig]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

@@ -12,10 +12,10 @@ tags:
 # SCLInterface
 
 ## Connections
-- [[Enum_38]] - `inherits` [EXTRACTED]
+- [[Enum_28]] - `inherits` [EXTRACTED]
 - [[_log_audit()]] - `uses` [INFERRED]
 - [[socmodels.py]] - `contains` [EXTRACTED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_21]] - `inherits` [EXTRACTED]
+- [[str_15]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/modelspy

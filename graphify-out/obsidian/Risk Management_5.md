@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-pm.md"
+source_file: ".github/agents/i-pm.agent.md"
 type: "document"
-community: "Community 1050"
-location: "L137"
+community: "Community 673"
+location: "L141"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1050
+  - community/Community_673
 ---
 
 # Risk Management
@@ -16,4 +16,4 @@ tags:
 - [[Known Risks_5]] - `contains` [EXTRACTED]
 - [[Skill Project Management (PM)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1050
+#graphify/document #graphify/EXTRACTED #community/Community_673

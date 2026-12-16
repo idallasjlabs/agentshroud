@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/i-sec.md"
+source_file: ".github/agents/i-sec.agent.md"
 type: "document"
 community: "Skill: Security Review (SEC)"
-location: "L53"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED

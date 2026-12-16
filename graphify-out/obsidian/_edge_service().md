@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 10"
+community: "Community 8"
 location: "L2016"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_8
 ---
 
 # _edge_service()
 
 ## Connections
 - [[_app_state()]] - `calls` [EXTRACTED]
-- [[edge_enroll()_1]] - `calls` [EXTRACTED]
-- [[edge_kill()_1]] - `calls` [EXTRACTED]
-- [[edge_unkill()_1]] - `calls` [EXTRACTED]
+- [[edge_enroll()]] - `calls` [EXTRACTED]
+- [[edge_kill()]] - `calls` [EXTRACTED]
+- [[edge_unkill()]] - `calls` [EXTRACTED]
 - [[get_edge_status()]] - `calls` [EXTRACTED]
-- [[list_agents()_1]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[list_agents()]] - `calls` [EXTRACTED]
+- [[socrouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_8

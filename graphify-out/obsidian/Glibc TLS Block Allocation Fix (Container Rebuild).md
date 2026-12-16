@@ -1,11 +1,11 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "rationale"
-community: "TELEGRAM_ISSUES.md"
+community: "AgentShroud Deployment & Troubleshooting Runbook"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TELEGRAM_ISSUESmd
+  - community/AgentShroud_Deployment__Troubleshooting_Runbook
 ---
 
 # Glibc TLS Block Allocation Fix (Container Rebuild)
@@ -14,4 +14,4 @@ tags:
 - [[Glibc TLS Incompatibility (Trillian)]] - `conceptually_related_to` [INFERRED]
 - [[RUNBOOK_1]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TELEGRAM_ISSUESmd
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

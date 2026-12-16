@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md"
+source_file: "docs/vault/05 - Dependencies/aiosqlite.md"
 type: "document"
-community: "AGENTSHROUD_CONFIG"
-location: "L34"
+community: "EdgeStore"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AGENTSHROUD_CONFIG
+  - community/EdgeStore
 ---
 
 # Related Notes
 
 ## Connections
-- [[AGENTSHROUD_CONFIG_1]] - `contains` [EXTRACTED]
+- [[aiosqlite_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AGENTSHROUD_CONFIG
+#graphify/document #graphify/EXTRACTED #community/EdgeStore

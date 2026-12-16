@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Container net-diag expected-failure baseline (step 5)]] - rationale - docker/scripts/colima-health-check.sh
+- [[C46 Signed Instruction Envelopes (HMAC-SHA256 tamper detection for system promptstool results)]] - concept - gateway/tests/test_instruction_envelope.py
 
 ## Live Query (requires Dataview plugin)
 

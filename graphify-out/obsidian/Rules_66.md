@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
+source_file: ".opencode/agents/i-bs.md"
 type: "document"
-community: "Community 269"
-location: "L29"
+community: "Community 678"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_678
 ---
 
 # Rules
 
 ## Connections
-- [[Skill UX Expert (UX)_7]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_269
+#graphify/document #graphify/EXTRACTED #community/Community_678

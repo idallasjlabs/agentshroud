@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "rationale"
-community: "test_canary.py"
+community: "HTTPForwarder"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/HTTPForwarder
 ---
 
 # Forward a request to the OpenClaw backend.
 
 ## Connections
-- [[dot-forward()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-forward()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_canarypy
+#graphify/rationale #graphify/EXTRACTED #community/HTTPForwarder

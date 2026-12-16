@@ -17,7 +17,7 @@ tags:
 - [[dot-delegate()]] - `references` [EXTRACTED]
 - [[dot-is_delegated()]] - `references` [EXTRACTED]
 - [[dot-revoke()]] - `references` [EXTRACTED]
-- [[Enum_5]] - `inherits` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
 - [[Subset of privileges that can be delegated by the owner.]] - `rationale_for` [EXTRACTED]
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[TestAccessControl]] - `uses` [INFERRED]
@@ -31,8 +31,8 @@ tags:
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[revoke_delegation()]] - `uses` [INFERRED]
 - [[socrouter.py]] - `imports` [EXTRACTED]
-- [[str_2]] - `inherits` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_delegation.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DelegationPrivilege

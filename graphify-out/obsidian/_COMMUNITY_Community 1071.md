@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1071
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Dialogue Adaptations]] - document - .agents/agents/socrates.md
-- [[Dialogue Techniques]] - document - .agents/agents/socrates.md
-- [[EXPERT]] - document - .agents/agents/socrates.md
-- [[ElevenLabs v3 Audio Tags]] - document - .agents/agents/socrates.md
-- [[Episode Closing (Mandatory for OKE)]] - document - .agents/agents/socrates.md
-- [[Expert Persona]] - document - .agents/agents/socrates.md
-- [[HOST]] - document - .agents/agents/socrates.md
-- [[Input Requirements_8]] - document - .agents/agents/socrates.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines]] - document - .agents/agents/socrates.md
-- [[Output Format_12]] - document - .agents/agents/socrates.md
-- [[Persona_6]] - document - .agents/agents/socrates.md
-- [[Quality Checklist_7]] - document - .agents/agents/socrates.md
-- [[Role_37]] - document - .agents/agents/socrates.md
-- [[Socrates — Dialogue Architect]] - document - .agents/agents/socrates.md
-- [[Speaker Definitions]] - document - .agents/agents/socrates.md
-- [[System Prompt_6]] - document - .agents/agents/socrates.md
-- [[User Prompt Template_2]] - document - .agents/agents/socrates.md
-- [[socrates]] - document - .agents/agents/socrates.md
+- [[Emergency Hotfix_12]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[GSDE&G Development Master Checklist_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Phase 3 · QA  → `qaSKILL.md`_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Quick Commands_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[Skill Index_7]] - document - docker/config/hermes/skills/i-mc/SKILL.md
+- [[hermesskillsi-mcSKILL]] - document - docker/config/hermes/skills/i-mc/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +27,9 @@ members: 18
 TABLE source_file, type FROM #community/Community_1071
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+
+## Top bridge nodes
+- [[GSDE&G Development Master Checklist_7]] - degree 12, connects to 1 community

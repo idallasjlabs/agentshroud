@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "ToolResultSanitizer"
+community: "._is_domain_allowed"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/_is_domain_allowed
 ---
 
 # ._url_has_blocked_patterns()
@@ -17,4 +17,4 @@ tags:
 - [[replace_image()]] - `calls` [EXTRACTED]
 - [[replace_link()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/_is_domain_allowed

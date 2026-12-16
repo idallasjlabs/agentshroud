@@ -12,8 +12,8 @@ tags:
 # AddCollaboratorRequest
 
 ## Connections
-- [[BaseModel]] - `inherits` [EXTRACTED]
-- [[add_collaborator()]] - `references` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
+- [[add_collaborator()_1]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

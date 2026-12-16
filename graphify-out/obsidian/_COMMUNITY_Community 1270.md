@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1270
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[agentshroud-manage.sh]] - code - scripts/agentshroud-manage.sh
-- [[agentshroud-manage.sh script]] - code - scripts/agentshroud-manage.sh
-- [[api_call()]] - code - scripts/agentshroud-manage.sh
-- [[usage()_3]] - code - scripts/agentshroud-manage.sh
-- [[validate_input()]] - code - scripts/agentshroud-manage.sh
+- [[AgentShroud v1.2.0 — Blue Team Security Assessment]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[Method]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[Previously FIXED findings — verification]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[Previously OPEN findings — current status]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[blue-team-assessment-v1.2.0]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[§1 — Re-audit of v0.8.0 Prior Findings]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[§2 — New v1.2.0 Findings (OpenClaw-specific)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[§6 — SAST (Semgrep) Status]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[§7 — Summary Table]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[§8 — Regression Tests]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,12 @@ members: 5
 TABLE source_file, type FROM #community/Community_1270
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1446]]
+- 1 edge to [[_COMMUNITY_Community 1535]]
+- 1 edge to [[_COMMUNITY_Community 1946]]
+- 1 edge to [[_COMMUNITY_Community 1354]]
+
+## Top bridge nodes
+- [[AgentShroud v1.2.0 — Blue Team Security Assessment]] - degree 11, connects to 4 communities

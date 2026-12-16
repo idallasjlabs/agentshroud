@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SECURITY.md"
+source_file: "docs/setup/IMESSAGE_STATUS.md"
 type: "document"
-community: "Security Architecture"
-location: "L30"
+community: "iMessage Integration Status"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Architecture
+  - community/iMessage_Integration_Status
 ---
 
 # What This Means
 
 ## Connections
-- [[Build Process Security]] - `contains` [EXTRACTED]
+- [[iMessage Integration Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/iMessage_Integration_Status

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A2A (Agent-to-Agent) Protocol Threat Analysis]] - `contains` [EXTRACTED]
-- [[Executive Summary_16]] - `contains` [EXTRACTED]
+- [[Executive Summary_2]] - `contains` [EXTRACTED]
 - [[Mitigation Coverage Matrix]] - `contains` [EXTRACTED]
 - [[STRIDE Threat Analysis]] - `contains` [EXTRACTED]
 - [[Threat Intelligence Integration]] - `contains` [EXTRACTED]

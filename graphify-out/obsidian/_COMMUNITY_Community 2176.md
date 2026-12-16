@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2176
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[fail()_6]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[pass()_4]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[rc_ctx()]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[test_sunday_prompt_unattended.sh]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
-- [[test_sunday_prompt_unattended.sh script]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[Hermes Cannot Force-Switch to Custom-Named Local Model (Gap 8)]] - rationale - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[Turbo Fieldflare Local Backend]] - concept - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
 
 ## Live Query (requires Dataview plugin)
 

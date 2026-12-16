@@ -12,6 +12,6 @@ tags:
 # Create a Service Account
 
 ## Connections
-- [[1Password Integration_1]] - `contains` [EXTRACTED]
+- [[1Password Integration]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/1Password_Integration

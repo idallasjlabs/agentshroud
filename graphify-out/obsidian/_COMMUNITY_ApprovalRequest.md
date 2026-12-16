@@ -8,14 +8,14 @@ members: 148
 **Members:** 148 nodes
 
 ## Members
-- [[dot-__init__()_18]] - code - gateway/approval_queue/group_router.py
+- [[dot-__init__()_213]] - code - gateway/approval_queue/group_router.py
 - [[dot-_build_group_reply_text()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_build_owner_dm_text()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_default_send()]] - code - gateway/approval_queue/group_router.py
 - [[dot-extract_group_chat_id()]] - code - gateway/approval_queue/group_router.py
 - [[dot-is_group_context()]] - code - gateway/approval_queue/group_router.py
 - [[dot-route_approval()]] - code - gateway/approval_queue/group_router.py
-- [[dot-send_json()]] - code - gateway/tests/test_approval_queue.py
+- [[dot-send_json()_1]] - code - gateway/tests/test_approval_queue.py
 - [[dot-test_100_concurrent_submissions()]] - code - gateway/tests/test_approval_stress.py
 - [[dot-test_both_owner_dm_and_group_notified()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_concurrent_submit_and_decide()]] - code - gateway/tests/test_approval_stress.py
@@ -39,7 +39,7 @@ members: 148
 - [[100 concurrent approval requests.]] - rationale - gateway/tests/test_approval_stress.py
 - [[A WebSocket stand-in whose send_json never returns — models a dead client…]] - rationale - gateway/tests/test_approval_queue.py
 - [[A single group-context approval triggers both owner DM AND group reply.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Any_8]] - code
+- [[Any_81]] - code
 - [[ApprovalRequest]] - code - gateway/ingest_api/models.py
 - [[Auto-expire old requests.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Build the group thread reply notification text.]] - rationale - gateway/approval_queue/group_router.py
@@ -73,7 +73,7 @@ members: 148
 - [[Routes approval notifications to owner DM and (optionally) group thread. Args…]] - rationale - gateway/approval_queue/group_router.py
 - [[SCRUM-110 cleanup_decided() must persist the removal, not just mutate the in-…]] - rationale - gateway/tests/test_approval_queue.py
 - [[SCRUM-110 writes go through a temp file + os.replace so a crash mid-write can…]] - rationale - gateway/tests/test_approval_queue.py
-- [[SCRUM-154 a dead WebSocket client must never wedge the approval lock.…]] - rationale - gateway/tests/test_approval_queue.py
+- [[SCRUM-154 a dead WebSocket client must never wedge the approval lock.…_1]] - rationale - gateway/tests/test_approval_queue.py
 - [[Submit 100 requests concurrently — all should succeed.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Submit and decide requests concurrently.]] - rationale - gateway/tests/test_approval_stress.py
 - [[TDD — Workstream A (v1.2.0) Group approval routing. Tests that - When an…]] - rationale - gateway/tests/test_group_approval_routing.py
@@ -103,14 +103,14 @@ members: 148
 - [[The originating group chat must receive a thread-reply notification.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Timeout handling for approval requests.]] - rationale - gateway/tests/test_approval_stress.py
 - [[When group_chat_id is None, only the owner receives a notification.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[_HangingWebSocket]] - code - gateway/tests/test_approval_queue.py
-- [[_send()]] - code - gateway/tests/test_group_approval_routing.py
+- [[_HangingWebSocket_1]] - code - gateway/tests/test_approval_queue.py
+- [[_send()_1]] - code - gateway/tests/test_group_approval_routing.py
 - [[agent_id starting with 'collab-' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[agent_id starting with 'group-' is recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[agent_id='default' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[approval_queue()]] - code - gateway/tests/test_approval_queue.py
-- [[asyncio_9]] - code
-- [[asyncio_10]] - code
+- [[approval_queue()_1]] - code - gateway/tests/test_approval_queue.py
+- [[asyncio_82]] - code
+- [[asyncio_83]] - code
 - [[broadcast() bounds each client's send with a timeout — defense in depth so an…]] - rationale - gateway/tests/test_approval_queue.py
 - [[cleanup_decided() must not remove pending items regardless of age.]] - rationale - gateway/tests/test_approval_queue.py
 - [[cleanup_decided() should not remove decided items newer than threshold.]] - rationale - gateway/tests/test_approval_queue.py
@@ -119,19 +119,19 @@ members: 148
 - [[decide_approve()]] - code - gateway/tests/test_approval_queue.py
 - [[decide_reject()]] - code - gateway/tests/test_approval_queue.py
 - [[extract_group_chat_id returns None for non-group agent IDs.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[fixture_25]] - code
-- [[fixture_26]] - code
+- [[fixture_133]] - code
+- [[fixture_134]] - code
 - [[get_pending should expire stale items.]] - rationale - gateway/tests/test_approval_stress.py
 - [[group_router.py]] - code - gateway/approval_queue/group_router.py
 - [[mock_send_message()]] - code - gateway/tests/test_group_approval_routing.py
 - [[owner_chat_id receives a DM notification for every group-context approval.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[queue_config()]] - code - gateway/tests/test_approval_queue.py
 - [[route_approval auto-detects group context when group_chat_id not explicitly…]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[router()]] - code - gateway/tests/test_group_approval_routing.py
+- [[router()_3]] - code - gateway/tests/test_group_approval_routing.py
 - [[router_with_sent()]] - code - gateway/tests/test_group_approval_routing.py
 - [[submit_one()]] - code - gateway/tests/test_approval_stress.py
 - [[test_approval_queue.py]] - code - gateway/tests/test_approval_queue.py
-- [[test_broadcast_does_not_hang_forever_on_dead_client()]] - code - gateway/tests/test_approval_queue.py
+- [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - code - gateway/tests/test_approval_queue.py
 - [[test_broadcast_with_failed_client()]] - code - gateway/tests/test_approval_queue.py
 - [[test_cleanup_decided_keeps_pending_items()]] - code - gateway/tests/test_approval_queue.py
 - [[test_cleanup_decided_keeps_recent_decided_items()]] - code - gateway/tests/test_approval_queue.py
@@ -153,7 +153,7 @@ members: 148
 - [[test_store_persists_submit_and_decision()]] - code - gateway/tests/test_approval_queue.py
 - [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
 - [[test_submit_approval_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - code - gateway/tests/test_approval_queue.py
+- [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - code - gateway/tests/test_approval_queue.py
 - [[test_websocket_connect()]] - code - gateway/tests/test_approval_queue.py
 - [[test_websocket_disconnect()]] - code - gateway/tests/test_approval_queue.py
 
@@ -165,17 +165,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_test_mfa_guard.py]]
-- 16 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 20 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 10 edges to [[_COMMUNITY_lifespan.py]]
 - 9 edges to [[_COMMUNITY_AgentTarget]]
-- 3 edges to [[_COMMUNITY_test_edge_pipeline.py]]
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 4 edges to [[_COMMUNITY_test_mfa_guard.py]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
-- 2 edges to [[_COMMUNITY_fastapi]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_dot-submit]]
+- 1 edge to [[_COMMUNITY_make_event]]
 
 ## Top bridge nodes
-- [[ApprovalRequest]] - degree 74, connects to 6 communities
-- [[test_approval_queue.py]] - degree 35, connects to 2 communities
+- [[ApprovalRequest]] - degree 74, connects to 8 communities
+- [[test_approval_queue.py]] - degree 35, connects to 3 communities
 - [[test_group_approval_routing.py]] - degree 12, connects to 1 community
 - [[TestApprovalTimeout]] - degree 5, connects to 1 community
 - [[TestConcurrentApprovalRequests]] - degree 5, connects to 1 community

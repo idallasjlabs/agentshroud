@@ -12,7 +12,7 @@ tags:
 # Typography in Practice
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Hierarchy]] - `contains` [EXTRACTED]
 - [[Readability]] - `contains` [EXTRACTED]
 

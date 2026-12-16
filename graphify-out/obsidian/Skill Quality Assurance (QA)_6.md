@@ -1,23 +1,22 @@
 ---
-source_file: "docker/config/hermes/skills/i-qa/SKILL.md"
+source_file: ".omp/agents/i-qa.md"
 type: "document"
-community: "Community 467"
-location: "L5"
+community: "Community 627"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_467
+  - community/Community_627
 ---
 
 # Skill: Quality Assurance (QA)
 
 ## Connections
-- [[Objective_13]] - `contains` [EXTRACTED]
-- [[Output Format_93]] - `contains` [EXTRACTED]
+- [[.ompagentsi-qa]] - `contains` [EXTRACTED]
+- [[Objective_12]] - `contains` [EXTRACTED]
+- [[Output Format_95]] - `contains` [EXTRACTED]
 - [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_6]] - `contains` [EXTRACTED]
-- [[Role_246]] - `contains` [EXTRACTED]
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_119]] - `contains` [EXTRACTED]
+- [[Role_248]] - `contains` [EXTRACTED]
 - [[Testing Hierarchy_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_467
+#graphify/document #graphify/EXTRACTED #community/Community_627

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 1973"
+community: "Community 1353"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1973
+  - community/Community_1353
 ---
 
 # AgentShroud v1.2.0 — Master Plan
@@ -24,4 +24,4 @@ tags:
 - [[Workstream E — Blue + red team security scan, both bots]] - `contains` [EXTRACTED]
 - [[v1.2.0-master-plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1973
+#graphify/document #graphify/EXTRACTED #community/Community_1353

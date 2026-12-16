@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-tdd.md"
+source_file: ".cursor/agents/i-hdev.md"
 type: "document"
-community: "Community 1541"
-location: "L11"
+community: "Community 477"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1541
+  - community/Community_477
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_5]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1541
+#graphify/document #graphify/EXTRACTED #community/Community_477

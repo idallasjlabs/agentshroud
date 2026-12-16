@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Community 504"
-location: "L87"
+community: "Community 312"
+location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/Community_312
 ---
 
 # Take Screenshot
 
 ## Connections
-- [[Usage_53]] - `contains` [EXTRACTED]
+- [[Usage_111]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/Community_312

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-007-zero-config-security.md"
+source_file: "docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md"
 type: "document"
-community: "ADR-007: Zero-Config Security (docker-compose up = fully secured)"
-location: "L44"
+community: "ADR-004: API Keys Never in Agent Container"
+location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-007_Zero-Config_Security_docker-compose_up__fully_secured
+  - community/ADR-004_API_Keys_Never_in_Agent_Container
 ---
 
 # Mitigation
 
 ## Connections
-- [[Consequences_6]] - `contains` [EXTRACTED]
+- [[Consequences_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-007_Zero-Config_Security_docker-compose_up__fully_secured
+#graphify/document #graphify/EXTRACTED #community/ADR-004_API_Keys_Never_in_Agent_Container

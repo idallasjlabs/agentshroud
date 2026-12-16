@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_env_guard_class.py"
+community: "test_dns_canvas_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_env_guard_classpy
+  - community/test_dns_canvas_coveragepy
 ---
 
 # fixture
 
 ## Connections
-- [[guard()_3]] - `references` [EXTRACTED]
+- [[fake_httpx_client()]] - `references` [EXTRACTED]
+- [[gateway_password()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy
+#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy

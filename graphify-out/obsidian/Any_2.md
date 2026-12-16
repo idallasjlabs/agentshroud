@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ContextGuard"
+community: "WebProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/WebProxyResult
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_2]] - `references` [EXTRACTED]
-- [[dot-get_protection_stats()]] - `references` [EXTRACTED]
+- [[dot-_audit()]] - `references` [EXTRACTED]
+- [[dot-get_stats()]] - `references` [EXTRACTED]
+- [[dot-to_dict()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/WebProxyResult

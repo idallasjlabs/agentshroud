@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "rationale"
-community: "ContextGuard"
+community: "SecurityPipeline"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/SecurityPipeline
 ---
 
 # Filter to remove sensitive XML and path information from outbound responses.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[XMLLeakFilter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContextGuard
+#graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline

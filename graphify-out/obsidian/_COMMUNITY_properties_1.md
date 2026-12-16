@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # properties
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[additionalProperties_1]] - code - config/inbound-edge/schema.json
-- [[auth]] - code - config/inbound-edge/schema.json
-- [[dynamic_registration]] - code - config/inbound-edge/schema.json
-- [[maxItems]] - code - config/inbound-edge/schema.json
-- [[oauth]] - code - config/inbound-edge/schema.json
+- [[connection_3]] - code - config/inbound-edge/schema.json
+- [[display_name]] - code - config/inbound-edge/schema.json
+- [[enabled_9]] - code - config/inbound-edge/schema.json
+- [[enum_37]] - code - config/inbound-edge/schema.json
+- [[enum_38]] - code - config/inbound-edge/schema.json
+- [[maxLength_1]] - code - config/inbound-edge/schema.json
+- [[minLength]] - code - config/inbound-edge/schema.json
+- [[monitor_ack]] - code - config/inbound-edge/schema.json
+- [[pattern_3]] - code - config/inbound-edge/schema.json
 - [[properties_2]] - code - config/inbound-edge/schema.json
-- [[redirect_uris]] - code - config/inbound-edge/schema.json
-- [[required_1]] - code - config/inbound-edge/schema.json
-- [[static_bearer]] - code - config/inbound-edge/schema.json
-- [[type_8]] - code - config/inbound-edge/schema.json
-- [[type_9]] - code - config/inbound-edge/schema.json
-- [[type_10]] - code - config/inbound-edge/schema.json
-- [[type_11]] - code - config/inbound-edge/schema.json
-- [[type_12]] - code - config/inbound-edge/schema.json
+- [[support_1]] - code - config/inbound-edge/schema.json
+- [[type_23]] - code - config/inbound-edge/schema.json
+- [[type_24]] - code - config/inbound-edge/schema.json
+- [[type_25]] - code - config/inbound-edge/schema.json
+- [[type_26]] - code - config/inbound-edge/schema.json
+- [[vendor]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_docs]]
+- 2 edges to [[_COMMUNITY_dlp]]
+- 1 edge to [[_COMMUNITY_schema.json]]
+- 1 edge to [[_COMMUNITY_tools]]
+- 1 edge to [[_COMMUNITY_max_response_bytes]]
 - 1 edge to [[_COMMUNITY_properties]]
-- 1 edge to [[_COMMUNITY_docs]]
+- 1 edge to [[_COMMUNITY_properties_2]]
+- 1 edge to [[_COMMUNITY_allowed_hours]]
 
 ## Top bridge nodes
-- [[auth]] - degree 5, connects to 1 community
-- [[redirect_uris]] - degree 4, connects to 1 community
+- [[properties_2]] - degree 16, connects to 8 communities

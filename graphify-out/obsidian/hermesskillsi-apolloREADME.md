@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-apollo/README.md
 
 ## Connections
-- [[Apollo — Audio Systems Producer_7]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer

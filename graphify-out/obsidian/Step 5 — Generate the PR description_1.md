@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-crpr.md"
+source_file: ".agents/skills/i-crpr/SKILL.md"
 type: "document"
 community: "Skill: Create PR with Pre-Flight Audit (CRPR)"
-location: "L200"
+location: "L198"
 tags:
   - graphify/document
   - graphify/EXTRACTED

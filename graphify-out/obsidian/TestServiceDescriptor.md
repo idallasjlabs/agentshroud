@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "ServiceManager"
+community: "soc/models.py"
 location: "L79"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ServiceManager
+  - community/soc/modelspy
 ---
 
 # TestServiceDescriptor
 
 ## Connections
-- [[dot-test_defaults()_2]] - `method` [EXTRACTED]
+- [[dot-test_defaults()_1]] - `method` [EXTRACTED]
 - [[dot-test_with_resource_usage()]] - `method` [EXTRACTED]
 - [[HealthStatus]] - `uses` [INFERRED]
-- [[ResourceUsage_1]] - `uses` [INFERRED]
+- [[ResourceUsage]] - `uses` [INFERRED]
 - [[ServiceDescriptor]] - `uses` [INFERRED]
 - [[ServiceStatus]] - `uses` [INFERRED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ServiceManager
+#graphify/code #graphify/INFERRED #community/soc/modelspy

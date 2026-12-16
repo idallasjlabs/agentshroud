@@ -12,7 +12,7 @@ tags:
 # .test_managed_when_no_criticals_but_high()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement_1]] - `method` [EXTRACTED]
+- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
 - [[_score_vulnerability_management()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "DataLedger"
 location: "L85"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/DataLedger
 ---
 
 # Create database, tables, and run initial cleanup Must be called before using…
 
 ## Connections
-- [[dot-initialize()]] - `rationale_for` [EXTRACTED]
+- [[dot-initialize()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/DataLedger

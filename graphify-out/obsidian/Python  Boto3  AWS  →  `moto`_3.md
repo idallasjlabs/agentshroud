@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-tdd.agent.md"
+source_file: ".omp/agents/i-tdd.md"
 type: "document"
-community: "Community 1495"
-location: "L52"
+community: "Community 1043"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1495
+  - community/Community_1043
 ---
 
 # Python / Boto3 / AWS  →  `moto`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Stack-Specific Testing Patterns_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1495
+#graphify/document #graphify/EXTRACTED #community/Community_1043

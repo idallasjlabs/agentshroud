@@ -17,7 +17,7 @@ members: 12
 - [[cmd_rm()]] - code - docker/scripts/workspace.sh
 - [[cmd_shell()]] - code - docker/scripts/workspace.sh
 - [[cmd_tree()]] - code - docker/scripts/workspace.sh
-- [[usage()_1]] - code - docker/scripts/workspace.sh
+- [[usage()]] - code - docker/scripts/workspace.sh
 - [[workspace.sh]] - code - docker/scripts/workspace.sh
 - [[workspace.sh script]] - code - docker/scripts/workspace.sh
 

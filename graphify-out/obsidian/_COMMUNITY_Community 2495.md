@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[S17 Hermes run-standalone.sh resource caps prod 3g1.5, dev 2g1.0, env override honoured]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[jobs.yaml (Hermes cron)]] - document - docker/config/hermes/cron/jobs.yaml
 
 ## Live Query (requires Dataview plugin)
 

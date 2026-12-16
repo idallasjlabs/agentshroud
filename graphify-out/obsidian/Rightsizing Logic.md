@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
 community: "AWS Cloud Management & FinOps Agent"
-location: "L119"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED

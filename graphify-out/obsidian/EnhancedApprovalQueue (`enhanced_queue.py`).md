@@ -12,12 +12,12 @@ tags:
 # EnhancedApprovalQueue (`enhanced_queue.py`)
 
 ## Connections
-- [[Environment Variables Used_9]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_2]] - `contains` [EXTRACTED]
 - [[Key Class `EnhancedApprovalQueue`]] - `contains` [EXTRACTED]
 - [[Persistence]] - `contains` [EXTRACTED]
-- [[Purpose_62]] - `contains` [EXTRACTED]
-- [[Related Notes_22]] - `contains` [EXTRACTED]
-- [[Responsibilities_41]] - `contains` [EXTRACTED]
+- [[Purpose_10]] - `contains` [EXTRACTED]
+- [[Related Notes_10]] - `contains` [EXTRACTED]
+- [[Responsibilities_8]] - `contains` [EXTRACTED]
 - [[Timeout Behavior]] - `contains` [EXTRACTED]
 - [[Tool Risk Tiers]] - `contains` [EXTRACTED]
 - [[WebSocket Notifications]] - `contains` [EXTRACTED]

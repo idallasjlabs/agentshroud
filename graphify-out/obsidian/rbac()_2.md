@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_group_isolation.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "SharedMemoryManager"
-location: "L76"
+community: "TeamsConfig"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/TeamsConfig
 ---
 
 # rbac()
 
 ## Connections
 - [[RBACConfig]] - `uses` [INFERRED]
-- [[fixture_64]] - `references` [EXTRACTED]
-- [[test_group_isolation.py]] - `contains` [EXTRACTED]
+- [[TeamsConfig]] - `uses` [INFERRED]
+- [[fixture_21]] - `references` [EXTRACTED]
+- [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/README.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Community 299"
-location: "L295"
+community: "Community 327"
+location: "L284"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_327
 ---
 
 # "URL not in allowlist"
 
 ## Connections
-- [[Troubleshooting_57]] - `contains` [EXTRACTED]
+- [[Troubleshooting_42]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_299
+#graphify/document #graphify/EXTRACTED #community/Community_327

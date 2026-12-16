@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-cicd.md"
+source_file: ".omp/agents/i-mm.md"
 type: "document"
-community: "Community 2027"
+community: "Community 407"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2027
+  - community/Community_407
 ---
 
 # Role
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_5]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2027
+#graphify/document #graphify/EXTRACTED #community/Community_407

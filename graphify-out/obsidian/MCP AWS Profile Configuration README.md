@@ -13,9 +13,9 @@ tags:
 ## Connections
 - [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[dot-agentsskillsi-mcpm-aws-profileREADME]] - `contains` [EXTRACTED]
-- [[MCP AWS Profile Configuration Skill_1]] - `references` [INFERRED]
-- [[Purpose_169]] - `contains` [EXTRACTED]
-- [[Related Skills_112]] - `contains` [EXTRACTED]
-- [[Usage_126]] - `contains` [EXTRACTED]
+- [[MCP AWS Profile Configuration Skill]] - `references` [INFERRED]
+- [[Purpose_28]] - `contains` [EXTRACTED]
+- [[Related Skills_1]] - `contains` [EXTRACTED]
+- [[Usage_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_AWS_Profile_Configuration_README

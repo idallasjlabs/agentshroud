@@ -12,6 +12,6 @@ tags:
 # get_fim_events(alerts) / get_rootkit_events(alerts)
 
 ## Connections
-- [[Function Details_13]] - `contains` [EXTRACTED]
+- [[Function Details_32]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/wazuh_clientpy

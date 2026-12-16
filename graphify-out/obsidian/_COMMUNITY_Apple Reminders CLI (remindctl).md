@@ -10,17 +10,17 @@ members: 15
 ## Members
 - [[Apple Reminders CLI (remindctl)]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Clawdbot cron tool as reminder alternative]] - rationale - skills/openclaw/apple-reminders/SKILL.md
-- [[Common Commands]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[Common Commands_2]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[CompleteDelete]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Create Reminders]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Date Formats]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Example Clarifying User Intent]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Manage Lists]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Output Formats_1]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Setup_11]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[Setup_13]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[View Reminders]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When NOT to Use_1]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When to Use_2]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[When NOT to Use_2]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[When to Use_3]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[apple-remindersSKILL]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[remindctl CLI]] - concept - skills/openclaw/apple-reminders/SKILL.md
 

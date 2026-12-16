@@ -17,7 +17,7 @@ tags:
 - [[CONNECTION-GUIDE]] - `references` [EXTRACTED]
 - [[FUTURE-FEATURES]] - `references` [EXTRACTED]
 - [[SECURITY-ANALYSIS]] - `references` [EXTRACTED]
-- [[SESSION-SUMMARY_1]] - `references` [EXTRACTED]
+- [[SESSION-SUMMARY]] - `references` [EXTRACTED]
 - [[docsREADME]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/archive/READMEmd

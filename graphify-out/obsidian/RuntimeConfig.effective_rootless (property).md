@@ -12,6 +12,6 @@ tags:
 # RuntimeConfig.effective_rootless (property)
 
 ## Connections
-- [[Function Details_35]] - `contains` [EXTRACTED]
+- [[Function Details_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/configpy

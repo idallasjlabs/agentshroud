@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/aws.md"
+source_file: ".github/agents/i-aws.agent.md"
 type: "document"
-community: "Community 272"
-location: "L110"
+community: "Community 280"
+location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_280
 ---
 
 # Decision Framework
@@ -17,4 +17,4 @@ tags:
 - [[EBS Performance Analysis (Critical Pattern)_4]] - `contains` [EXTRACTED]
 - [[Rightsizing Logic_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_272
+#graphify/document #graphify/EXTRACTED #community/Community_280

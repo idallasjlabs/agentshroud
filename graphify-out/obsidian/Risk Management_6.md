@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-pm/SKILL.md"
+source_file: ".omp/agents/i-pm.md"
 type: "document"
-community: "Community 497"
-location: "L135"
+community: "Community 677"
+location: "L137"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_497
+  - community/Community_677
 ---
 
 # Risk Management
@@ -16,4 +16,4 @@ tags:
 - [[Known Risks_6]] - `contains` [EXTRACTED]
 - [[Skill Project Management (PM)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_497
+#graphify/document #graphify/EXTRACTED #community/Community_677

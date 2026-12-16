@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-production/SKILL.md
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_4]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

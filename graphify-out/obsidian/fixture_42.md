@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "middleware.py"
+community: "TestSkillsReloadEndpoint"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TestSkillsReloadEndpoint
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()]] - `references` [EXTRACTED]
+- [[dot-client()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TestSkillsReloadEndpoint

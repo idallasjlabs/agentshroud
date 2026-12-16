@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[ADR-008 Progressive Trust Levels for Agents]] - `contains` [EXTRACTED]
-- [[Consequences_7]] - `contains` [EXTRACTED]
-- [[Context_11]] - `contains` [EXTRACTED]
-- [[Decision_10]] - `contains` [EXTRACTED]
-- [[Status_10]] - `contains` [EXTRACTED]
+- [[Consequences]] - `contains` [EXTRACTED]
+- [[Context]] - `contains` [EXTRACTED]
+- [[Decision_1]] - `contains` [EXTRACTED]
+- [[Status]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-008-progressive-trust-levelsmd

@@ -17,7 +17,7 @@ tags:
 - [[dot-_relay()]] - `calls` [EXTRACTED]
 - [[Copy bytes from reader to writer, sampling the first scan_limit bytes for…]] - `rationale_for` [EXTRACTED]
 - [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[StreamReader_2]] - `references` [EXTRACTED]
+- [[StreamReader_3]] - `references` [EXTRACTED]
 - [[StreamWriter_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_relay

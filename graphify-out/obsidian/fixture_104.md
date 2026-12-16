@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_file_sandbox_message_gate.py"
+community: "test_privilege_separation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/test_privilege_separationpy
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_2]] - `references` [EXTRACTED]
-- [[session_manager()_4]] - `references` [EXTRACTED]
-- [[temp_workspace()]] - `references` [EXTRACTED]
+- [[enforce_config()]] - `references` [EXTRACTED]
+- [[middleware_manager()]] - `references` [EXTRACTED]
+- [[strict_sandbox()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy

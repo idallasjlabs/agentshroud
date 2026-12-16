@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-opencodeagentsi-devsecops]] - document - .opencode/agents/i-devsecops.md
-- [[Skill devsecops_6]] - document - .opencode/agents/i-devsecops.md
+- [[Skill devsecops_7]] - document - .opencode/agents/i-devsecops.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1914
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[On-site Zabbix MySQL (200+ sites)]] - concept - docker/config/openclaw/skills/i-qa/SKILL.md
+- [[.ompagentsi-integration-qa]] - document - .omp/agents/i-integration-qa.md
+- [[Playbook_26]] - document - .omp/agents/i-integration-qa.md
+- [[Testing types owned (priority order)_26]] - document - .omp/agents/i-integration-qa.md
+- [[i-integration-qa — Integration and regression QA (PRCI)_3]] - document - .omp/agents/i-integration-qa.md
 
 ## Live Query (requires Dataview plugin)
 

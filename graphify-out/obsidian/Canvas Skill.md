@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[Actions]] - `contains` [EXTRACTED]
-- [[Configuration_14]] - `contains` [EXTRACTED]
-- [[Debugging_1]] - `contains` [EXTRACTED]
-- [[How It Works_2]] - `contains` [EXTRACTED]
-- [[Overview_14]] - `contains` [EXTRACTED]
-- [[Tips_3]] - `contains` [EXTRACTED]
+- [[Configuration_21]] - `contains` [EXTRACTED]
+- [[Debugging]] - `contains` [EXTRACTED]
+- [[How It Works]] - `contains` [EXTRACTED]
+- [[Overview_32]] - `contains` [EXTRACTED]
+- [[Tips_1]] - `contains` [EXTRACTED]
 - [[URL Path Structure]] - `contains` [EXTRACTED]
-- [[Workflow_3]] - `contains` [EXTRACTED]
+- [[Workflow_12]] - `contains` [EXTRACTED]
 - [[canvasSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Canvas_Skill

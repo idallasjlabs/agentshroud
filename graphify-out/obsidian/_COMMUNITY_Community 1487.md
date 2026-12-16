@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1487
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[LogSanitizer PII-Scrubbing Log Filter]] - code - gateway/security/log_sanitizer.py
-- [[Test Log Sanitizer PII Scrubbing]] - code - gateway/tests/test_log_sanitizer.py
+- [[DNS Resolution]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[Docker Networks]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[Network Architecture]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[Related Notes_62]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[agentshroud-internal]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[agentshroud-isolated]] - document - docs/vault/06 - Containers & Services/networks.md
+- [[networks]] - document - docs/vault/06 - Containers & Services/networks.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1487
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[networks]] - degree 2, connects to 1 community

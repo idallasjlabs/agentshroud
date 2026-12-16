@@ -12,6 +12,6 @@ tags:
 # .omp/agents/vulcan.md
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

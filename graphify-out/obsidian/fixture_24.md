@@ -1,21 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "PIISanitizer"
+community: "TestKeyRotationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/TestKeyRotationManager
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_2]] - `references` [EXTRACTED]
-- [[dot-ledger()_1]] - `references` [EXTRACTED]
-- [[dot-ledger()]] - `references` [EXTRACTED]
-- [[dot-pipeline()]] - `references` [EXTRACTED]
-- [[dot-pipeline()_1]] - `references` [EXTRACTED]
-- [[dot-sanitizer()]] - `references` [EXTRACTED]
+- [[dot-manager()]] - `references` [EXTRACTED]
+- [[dot-sample_credential()]] - `references` [EXTRACTED]
+- [[dot-setup_manager_with_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/TestKeyRotationManager

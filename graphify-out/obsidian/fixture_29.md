@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TestServiceManagerGetLogs"
+community: "TestMinimalConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestServiceManagerGetLogs
+  - community/TestMinimalConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mgr_with_engine()]] - `references` [EXTRACTED]
+- [[dot-config()]] - `references` [EXTRACTED]
+- [[dot-config()_1]] - `references` [EXTRACTED]
+- [[dot-config()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs
+#graphify/code #graphify/EXTRACTED #community/TestMinimalConfig

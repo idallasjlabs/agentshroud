@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 1248
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AsyncClient]] - code - gateway/proxy/collaborator_greeter.py
-- [[Fully initialized async client with lifespan.]] - rationale - gateway/tests/test_e2e.py
-- [[client()_4]] - code - gateway/tests/test_dashboard.py
-- [[client()_5]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[client()_6]] - code - gateway/tests/test_e2e.py
-- [[client()_9]] - code - gateway/tests/test_mcp_proxy_endpoint.py
-- [[client()_10]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[client()_13]] - code - gateway/tests/test_security_fixes.py
-- [[client()_14]] - code - gateway/tests/test_soc_edge.py
-- [[client()_15]] - code - gateway/tests/test_soc_egress_endpoints.py
-- [[client()_16]] - code - gateway/tests/test_soc_router_coverage.py
+- [[.test_credit_card_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_email_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_phone_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_ssn_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
+- [[PII detection in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[TestPIIInURLs]] - code - gateway/tests/test_url_analyzer.py
+- [[Tests for URL Analyzer — SSRF detection, PII in URLs, data exfiltration.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
+- [[fixture_14]] - code
+- [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,20 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 801]]
-- 1 edge to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 1093]]
+- 2 edges to [[_COMMUNITY_Community 1094]]
+- 2 edges to [[_COMMUNITY_Community 1396]]
+- 1 edge to [[_COMMUNITY_Community 1333]]
+- 1 edge to [[_COMMUNITY_Community 1332]]
+- 1 edge to [[_COMMUNITY_Community 1761]]
+- 1 edge to [[_COMMUNITY_Community 548]]
 
 ## Top bridge nodes
-- [[AsyncClient]] - degree 11, connects to 1 community
-- [[client()_6]] - degree 3, connects to 1 community
-- [[client()_4]] - degree 2, connects to 1 community
-- [[client()_5]] - degree 2, connects to 1 community
-- [[client()_9]] - degree 2, connects to 1 community
+- [[test_url_analyzer.py]] - degree 12, connects to 7 communities
+- [[TestPIIInURLs]] - degree 7, connects to 1 community
+- [[analyzer()]] - degree 3, connects to 1 community

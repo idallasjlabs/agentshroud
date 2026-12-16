@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[RBACConfig]] - `calls` [EXTRACTED]
-- [[Request_6]] - `references` [EXTRACTED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[Target resolution + P1 middleware + inbound security pipeline — shared by the…]] - `rationale_for` [EXTRACTED]
 - [[_InboundResult]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]

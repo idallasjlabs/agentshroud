@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/web/management.py"
+source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "management.py"
-location: "L243"
+community: "test_mcp_proxy.py"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/test_mcp_proxypy
 ---
 
 # audit()
 
 ## Connections
-- [[Serve the audit log page.]] - `rationale_for` [EXTRACTED]
-- [[get_4]] - `references` [EXTRACTED]
-- [[management.py]] - `contains` [EXTRACTED]
+- [[MCPAuditTrail]] - `uses` [INFERRED]
+- [[fixture_67]] - `references` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

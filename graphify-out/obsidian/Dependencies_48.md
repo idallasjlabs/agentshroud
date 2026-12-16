@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
+source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 406"
-location: "L177"
+community: "Community 675"
+location: "L299"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_406
+  - community/Community_675
 ---
 
 # Dependencies
 
 ## Connections
-- [[AgentShroud v0.8.0 — Release Plan]] - `contains` [EXTRACTED]
-- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_406
+#graphify/document #graphify/EXTRACTED #community/Community_675

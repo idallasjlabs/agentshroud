@@ -9,21 +9,21 @@ members: 16
 
 ## Members
 - [[ContainerConfig Defaults]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Environment Variables_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Function Details_11]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Function Details_30]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[Integration Notes]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.generate_compose()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.verify_network_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.verify_shared_nothing()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[IsolationVerifier.verify_volume_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Key Classes  Functions_13]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Mode Enforce vs Monitor_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Purpose_14]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Related_13]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Responsibilities_13]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Threat Model_4]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Key Classes  Functions_33]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Mode Enforce vs Monitor_7]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Purpose_154]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Related_37]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Responsibilities_37]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Threat Model_17]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[agent_isolation.py_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[agent_isolation.py_1]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[agent_isolation.py]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
-- [[agent_isolation.py]] - degree 2, connects to 1 community
+- [[agent_isolation.py_1]] - degree 2, connects to 1 community

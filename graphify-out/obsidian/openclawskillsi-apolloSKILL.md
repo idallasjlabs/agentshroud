@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-apollo/SKILL.md
 
 ## Connections
-- [[Apollo — Audio Systems Producer_10]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Specification

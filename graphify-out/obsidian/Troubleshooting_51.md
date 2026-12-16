@@ -1,20 +1,17 @@
 ---
-source_file: "docs/setup/PAIRING_INSTRUCTIONS.md"
+source_file: "shortcuts/README.md"
 type: "document"
-community: "Community 735"
-location: "L53"
+community: "Community 822"
+location: "L291"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_735
+  - community/Community_822
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Cannot save token]] - `contains` [EXTRACTED]
-- [[OpenClaw Control UI Pairing Instructions]] - `contains` [EXTRACTED]
-- [[Still shows pairing required]] - `contains` [EXTRACTED]
-- [[Token field not visible]] - `contains` [EXTRACTED]
+- [[iOS  macOS Shortcuts — Relay to AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_735
+#graphify/document #graphify/EXTRACTED #community/Community_822

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/apollo.md"
+source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 1405"
-location: "L133"
+community: "Community 694"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1405
+  - community/Community_694
 ---
 
 # Output
 
 ## Connections
-- [[Apollo — Audio Systems Producer_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1405
+#graphify/document #graphify/EXTRACTED #community/Community_694

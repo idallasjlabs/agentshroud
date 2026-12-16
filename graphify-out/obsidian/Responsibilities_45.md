@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/api.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/egress_config.py.md"
 type: "document"
-community: "api.py"
-location: "L20"
+community: "egress_config.py"
+location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/apipy
+  - community/egress_configpy
 ---
 
 # Responsibilities
 
 ## Connections
-- [[api.py_1]] - `contains` [EXTRACTED]
+- [[egress_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/apipy
+#graphify/document #graphify/EXTRACTED #community/egress_configpy

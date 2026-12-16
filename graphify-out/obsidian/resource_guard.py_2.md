@@ -12,14 +12,14 @@ tags:
 # resource_guard.py
 
 ## Connections
-- [[Configuration  Environment Variables_31]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_10]] - `contains` [EXTRACTED]
 - [[Default Limits]] - `contains` [EXTRACTED]
-- [[Function Details_50]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_53]] - `contains` [EXTRACTED]
-- [[Purpose_194]] - `contains` [EXTRACTED]
-- [[Related_57]] - `contains` [EXTRACTED]
-- [[Responsibilities_57]] - `contains` [EXTRACTED]
-- [[Threat Model_27]] - `contains` [EXTRACTED]
+- [[Function Details_15]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_16]] - `contains` [EXTRACTED]
+- [[Purpose_135]] - `contains` [EXTRACTED]
+- [[Related_20]] - `contains` [EXTRACTED]
+- [[Responsibilities_20]] - `contains` [EXTRACTED]
+- [[Threat Model_9]] - `contains` [EXTRACTED]
 - [[resource_guard.py_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

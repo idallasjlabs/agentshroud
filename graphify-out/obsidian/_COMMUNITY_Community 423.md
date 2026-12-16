@@ -1,35 +1,39 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 423
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[ASCII Art (fallback — no renderer available)_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Anti-Patterns to Flag_52]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Architecture (C4  block) — System boundaries and components_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Brand Theme Block (Mermaid)_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Core Discipline Understand → Diagram → Validate → Export_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Data Flow — How data moves and transforms_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Dependencies_38]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Diagram Types and Data Lakehouse Examples_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[ER Diagram — Table relationships and control schema_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[File and Directory Conventions_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Gantt — Daily pipeline schedule_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Online renderer_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Render locally with mmdc_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Rendering and Export_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Role_251]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Rules_54]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[SKILL_131]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Sequence — Order of operations between systems_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Skill Technical Illustrator (TI)_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[State Diagram — Job or process lifecycle_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Validate syntax without exporting_6]] - document - docker/config/hermes/skills/i-ti/SKILL.md
-- [[Validation Checklist_19]] - document - docker/config/hermes/skills/i-ti/SKILL.md
+- [[._check_request_rate()]] - code - gateway/security/killswitch_monitor.py
+- [[._check_system_resources()_1]] - code - gateway/security/killswitch_monitor.py
+- [[._check_token_usage()]] - code - gateway/security/killswitch_monitor.py
+- [[._check_tool_call_rate()]] - code - gateway/security/killswitch_monitor.py
+- [[._count_recent_events()]] - code - gateway/security/killswitch_monitor.py
+- [[._get_system_stats()]] - code - gateway/security/killswitch_monitor.py
+- [[._log_heartbeat_result()]] - code - gateway/security/killswitch_monitor.py
+- [[._send_anomaly_alert()]] - code - gateway/security/killswitch_monitor.py
+- [[._send_heartbeat_alert()]] - code - gateway/security/killswitch_monitor.py
+- [[.anomaly_detection()]] - code - gateway/security/killswitch_monitor.py
+- [[.get_status()_2]] - code - gateway/security/killswitch_monitor.py
+- [[.heartbeat_check()]] - code - gateway/security/killswitch_monitor.py
+- [[Any_84]] - code
+- [[Check if request rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if system resource usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if the agent is responding within expected parameters. Returns Dict…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if token usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if tool call rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Count events in the last N seconds.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Detect unusual patterns that might indicate rogue behavior. Args tool_calls…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Get current kill switch monitor status. Returns Dict containing current status…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Get current system statistics.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Log heartbeat result to file.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Send alert for anomaly detection.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Send alert for heartbeat failure.]] - rationale - gateway/security/killswitch_monitor.py
+- [[deque]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,7 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 13 edges to [[_COMMUNITY_Community 458]]
+- 8 edges to [[_COMMUNITY_Community 802]]
+- 1 edge to [[_COMMUNITY_Community 209]]
 
 ## Top bridge nodes
-- [[Skill Technical Illustrator (TI)_6]] - degree 12, connects to 1 community
+- [[Any_84]] - degree 20, connects to 2 communities
+- [[.anomaly_detection()]] - degree 11, connects to 1 community
+- [[._count_recent_events()]] - degree 7, connects to 1 community
+- [[._get_system_stats()]] - degree 7, connects to 1 community
+- [[.heartbeat_check()]] - degree 6, connects to 1 community

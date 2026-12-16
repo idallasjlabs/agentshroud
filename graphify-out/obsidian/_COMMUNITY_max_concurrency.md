@@ -11,7 +11,7 @@ members: 4
 - [[max_concurrency]] - code - config/inbound-edge/schema.json
 - [[maximum_1]] - code - config/inbound-edge/schema.json
 - [[minimum]] - code - config/inbound-edge/schema.json
-- [[type_29]] - code - config/inbound-edge/schema.json
+- [[type_16]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_properties_2]]
+- 1 edge to [[_COMMUNITY_properties]]
 
 ## Top bridge nodes
 - [[max_concurrency]] - degree 4, connects to 1 community

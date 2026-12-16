@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[CICD Pipeline Advisor (SKILL)]] - `references` [EXTRACTED]
-- [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_7]] - `contains` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_SKILL

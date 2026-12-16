@@ -33,7 +33,7 @@ members: 27
 - [[Tests for scriptssoak_status.py's classify() — the soak-period gate. This gate…]] - rationale - gateway/tests/test_soak_status.py
 - [[The benign skip alone proves nothing — still need a real success.]] - rationale - gateway/tests/test_soak_status.py
 - [[_job()]] - code - gateway/tests/test_soak_status.py
-- [[classify()_2]] - code - gateway/tools/multi_host_test.py
+- [[classify()_1]] - code - gateway/tools/multi_host_test.py
 - [[test_soak_status.py]] - code - gateway/tests/test_soak_status.py
 
 ## Live Query (requires Dataview plugin)
@@ -49,5 +49,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_run_multi_host]]
 
 ## Top bridge nodes
-- [[classify()_2]] - degree 19, connects to 3 communities
+- [[classify()_1]] - degree 19, connects to 3 communities
 - [[TestClassify_1]] - degree 5, connects to 2 communities

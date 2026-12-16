@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: "docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Community 183"
-location: "L195"
+community: "Community 204"
+location: "L193"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_204
 ---
 
 # Use SSO Profile with MCP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AWS SSO Configuration_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_183
+#graphify/document #graphify/EXTRACTED #community/Community_204

@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 614
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.test_minimal_construction()]] - code - gateway/tests/test_soc_models.py
-- [[.test_optional_fields_default_none()]] - code - gateway/tests/test_soc_models.py
-- [[.test_severity_ordering()_1]] - code - gateway/tests/test_soc_models.py
-- [[Any_72]] - code - gateway/soc/event_adapter.py
-- [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - rationale - gateway/soc/event_adapter.py
-- [[Collect recent SecurityEvents from AuditStore (async-safe read).]] - rationale - gateway/soc/event_adapter.py
-- [[Convert AuditEvent (from AuditStore) to SecurityEvent.      AuditEvent fields e]] - rationale - gateway/soc/event_adapter.py
-- [[Convert a PipelineResult to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
-- [[SecurityEvent]] - code - gateway/soc/event_adapter.py
-- [[SecurityEvent_1]] - code - gateway/soc/models.py
-- [[Severity_1]] - code - gateway/soc/event_adapter.py
-- [[TestSecurityEvent]] - code - gateway/tests/test_soc_models.py
-- [[_map_severity()]] - code - gateway/soc/event_adapter.py
-- [[collect_recent_events()]] - code - gateway/soc/event_adapter.py
-- [[event_adapter.py]] - code - gateway/soc/event_adapter.py
-- [[from_anomaly_alert()]] - code - gateway/soc/event_adapter.py
-- [[from_audit_chain_entry()]] - code - gateway/soc/event_adapter.py
-- [[from_dict()]] - code - gateway/soc/event_adapter.py
-- [[from_egress_attempt()]] - code - gateway/soc/event_adapter.py
-- [[from_pipeline_result()]] - code - gateway/soc/event_adapter.py
+- [[1. Anthropic API Credits Exhausted]] - document - docs/project/REPORTED_ISSUES.md
+- [[10. Colima VM Internet Connectivity Loss]] - document - docs/project/REPORTED_ISSUES.md
+- [[11. Missing Test Coverage for Core Modules]] - document - docs/project/REPORTED_ISSUES.md
+- [[12. PII Redaction Issues]] - document - docs/project/REPORTED_ISSUES.md
+- [[13. Duplicate Imports & Verbose Pydantic Init]] - document - docs/project/REPORTED_ISSUES.md
+- [[14. Hardcoded Database Paths]] - document - docs/project/REPORTED_ISSUES.md
+- [[15. Debug Artifacts in Production Code]] - document - docs/project/REPORTED_ISSUES.md
+- [[16. Missing Newlines]] - document - docs/project/REPORTED_ISSUES.md
+- [[17. Hardcoded JWT Metadata]] - document - docs/project/REPORTED_ISSUES.md
+- [[2. iMessage Integration Permission Denied]] - document - docs/project/REPORTED_ISSUES.md
+- [[3. Unpinned Base Image in Dockerfile]] - document - docs/project/REPORTED_ISSUES.md
+- [[9. Streaming Responses Bypass Outbound Filtering]] - document - docs/project/REPORTED_ISSUES.md
+- [[AgentShroud Consolidated Issues Report]] - document - docs/project/REPORTED_ISSUES.md
+- [[AgentShroud™ Consolidated Issues Report]] - document - docs/project/REPORTED_ISSUES.md
+- [[REPORTED_ISSUES]] - document - docs/project/REPORTED_ISSUES.md
+- [[📁 Infrastructure Limitations]] - document - docs/project/REPORTED_ISSUES.md
+- [[📝 General TODOs & Wishlist]] - document - docs/project/REPORTED_ISSUES.md
+- [[🔴 CRITICAL Operational Blockers]] - document - docs/project/REPORTED_ISSUES.md
+- [[🔵 LOW Improvements & Formatting]] - document - docs/project/REPORTED_ISSUES.md
+- [[🟡 MEDIUM Technical Debt & Bugs]] - document - docs/project/REPORTED_ISSUES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 890]]
-- 1 edge to [[_COMMUNITY_Community 2049]]
+- 2 edges to [[_COMMUNITY_Community 1260]]
+- 1 edge to [[_COMMUNITY_Community 1084]]
 
 ## Top bridge nodes
-- [[SecurityEvent_1]] - degree 20, connects to 5 communities
-- [[collect_recent_events()]] - degree 10, connects to 3 communities
-- [[event_adapter.py]] - degree 11, connects to 2 communities
-- [[Any_72]] - degree 9, connects to 1 community
-- [[SecurityEvent]] - degree 8, connects to 1 community
+- [[AgentShroud Consolidated Issues Report]] - degree 8, connects to 2 communities
+- [[AgentShroud™ Consolidated Issues Report]] - degree 7, connects to 1 community

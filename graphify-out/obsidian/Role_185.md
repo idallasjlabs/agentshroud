@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/athena.md"
+source_file: "docker/config/openclaw/skills/i-ui/SKILL.md"
 type: "document"
-community: "Community 1671"
-location: "L9"
+community: "Community 384"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1671
+  - community/Community_384
 ---
 
 # Role
 
 ## Connections
-- [[Athena — Knowledge Distiller_6]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1671
+#graphify/document #graphify/EXTRACTED #community/Community_384

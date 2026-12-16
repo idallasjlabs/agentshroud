@@ -1,38 +1,40 @@
 ---
 type: community
-members: 25
+members: 27
 ---
 
 # Community 376
 
-**Members:** 25 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Example 1 User Asks for Password (Chat)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Example 2 User Asks for Password (Console)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Example 3 User Wants Service Configured]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Example 4 User Insists on Seeing Password]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Quick-reference commands]] - document - firmware/voice-terminal/SETUP.md
-- [[Rule 1 Never Display in Chat (ANY CHAT)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Rule 2 Always Display in Console]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Rule 3 Always Use Internally]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[System Instructions Credential Security (Ultra-Conservative)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[The Problems with Trusted Chat]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Via Console]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Via Control UI]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Via Telegram]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Why This Rule]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[✅ Summary]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🎓 Why No Exceptions]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🎯 The Ultra-Conservative Approach]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[💬 Example Conversations]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[📊 Security Rules]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[📋 Quick Reference Card]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[📝 Implementation Checklist]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🔄 What Changed from Previous Version]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🔐 Core Security Principle]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🛡️ Security Benefits]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🧪 Decision Examples]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[401 Unauthorized]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[CalendarContacts not found]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Connection timeout]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Add Contact]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Calendar Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Configuration_10]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Contact Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Create Event]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Create Note]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Delete Event]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Contacts]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Events]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Messages]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Notes]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Mail Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Notes Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Search Contacts]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Search Mail]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Search Notes]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Security_13]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Send Email]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Setup_2]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Troubleshooting_18]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Update Contact]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Update Event]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[hermesskillsi-icloudSKILL]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[iCloud Services]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,11 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 805]]
-- 1 edge to [[_COMMUNITY_Community 807]]
-- 1 edge to [[_COMMUNITY_Community 764]]
-- 1 edge to [[_COMMUNITY_Community 367]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[System Instructions Credential Security (Ultra-Conservative)]] - degree 15, connects to 3 communities
-- [[Quick-reference commands]] - degree 2, connects to 1 community
+- [[iCloud Services]] - degree 10, connects to 1 community

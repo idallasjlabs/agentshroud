@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[OutputFormat]] - `references` [EXTRACTED]
-- [[Value_5]] - `references` [EXTRACTED]
-- [[main()_39]] - `calls` [EXTRACTED]
+- [[Value_3]] - `references` [EXTRACTED]
+- [[main()_40]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[render_output_lines()]] - `calls` [EXTRACTED]
 

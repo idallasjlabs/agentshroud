@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_middleware_coverage.py"
+community: "HTTPForwarder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/HTTPForwarder
 ---
 
 # fixture
 
 ## Connections
-- [[mm()]] - `references` [EXTRACTED]
-- [[temp_workspace()_1]] - `references` [EXTRACTED]
-- [[usm()]] - `references` [EXTRACTED]
+- [[canary_pipeline()]] - `references` [EXTRACTED]
+- [[healthy_forwarder()]] - `references` [EXTRACTED]
+- [[unhealthy_forwarder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/HTTPForwarder

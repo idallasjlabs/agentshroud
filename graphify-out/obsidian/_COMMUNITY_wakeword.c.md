@@ -19,7 +19,7 @@ members: 42
 - [[do_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[face_animation_pause()]] - code - firmware/voice-terminal/components/lvgl_kawaii_face/lvgl_kawaii_face.c
 - [[lv_event_t]] - code
-- [[main()_20]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
+- [[main()_17]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_clear_allows_fresh_tap()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_ptt_finish_ends_listening()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c
 - [[test_ptt_finish_noop_when_idle()]] - code - firmware/voice-terminal/test/test_wakeword_state/test_ptt_state.c

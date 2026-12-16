@@ -1,23 +1,17 @@
 ---
-source_file: "gateway/approval_queue/enhanced_queue.py"
+source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L47"
+community: "DraftEntry"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/DraftEntry
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-from_env()]] - `calls` [EXTRACTED]
-- [[ApprovalQueueConfig]] - `references` [EXTRACTED]
-- [[ApprovalStore]] - `references` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `method` [EXTRACTED]
-- [[Initialize enhanced approval queue. Args config Basic approval queue…]] - `rationale_for` [EXTRACTED]
-- [[MFAGuard]] - `references` [EXTRACTED]
-- [[ToolRiskConfig]] - `references` [EXTRACTED]
+- [[_FakeFetcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

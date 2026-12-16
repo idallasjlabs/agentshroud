@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/apollo.md"
+source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Technical Specification"
-location: "L133"
+community: "AgentShroud Red Team Adversarial Tester"
+location: "L354"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # Output
 
 ## Connections
-- [[Apollo — Audio Systems Producer_5]] - `contains` [EXTRACTED]
+- [[AgentShroud Red Team Adversarial Tester_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sec-offense/README.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Red Team Adversarial Tester (SEC-OFFENSE)"
-location: "L10"
+community: "1) PROJECT IDENTITY"
+location: "L589"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Red_Team_Adversarial_Tester_SEC-OFFENSE
+  - community/1_PROJECT_IDENTITY
 ---
 
 # Usage
 
 ## Connections
-- [[Red Team Adversarial Tester (SEC-OFFENSE)_1]] - `contains` [EXTRACTED]
+- [[1) PROJECT IDENTITY]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Red_Team_Adversarial_Tester_SEC-OFFENSE
+#graphify/document #graphify/EXTRACTED #community/1_PROJECT_IDENTITY

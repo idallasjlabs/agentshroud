@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1125
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_get_all_loaded_values_method()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_returns_empty_when_dir_missing()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_returns_values_meeting_min_len()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_strips_trailing_newline()]] - code - gateway/tests/test_credential_injector.py
-- [[CredentialInjector.get_all_loaded_values returns all loaded credential values.]] - rationale - gateway/tests/test_credential_injector.py
-- [[TestLoadAllSecretFileValues]] - code - gateway/tests/test_credential_injector.py
-- [[load_all_secret_file_values reads all Docker secret files for scrubbing.]] - rationale - gateway/tests/test_credential_injector.py
+- [[0. Pre-existing session context worth recording_1]] - document - reports/upgrade-2026-09-06.md
+- [[1. Environment mapping_1]] - document - reports/upgrade-2026-09-06.md
+- [[2. Upgrade table_1]] - document - reports/upgrade-2026-09-06.md
+- [[3. Security findings_1]] - document - reports/upgrade-2026-09-06.md
+- [[4. Verification evidence_1]] - document - reports/upgrade-2026-09-06.md
+- [[5. Breaking changes  manual follow-ups (human review needed)_1]] - document - reports/upgrade-2026-09-06.md
+- [[6. Rollback instructions_1]] - document - reports/upgrade-2026-09-06.md
+- [[7. Time spent_1]] - document - reports/upgrade-2026-09-06.md
+- [[8. Branch  commits_1]] - document - reports/upgrade-2026-09-06.md
+- [[AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]] - document - reports/upgrade-2026-09-06.md
+- [[Summary line_8]] - document - reports/upgrade-2026-09-06.md
+- [[upgrade-2026-09-06]] - document - reports/upgrade-2026-09-06.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 995]]
-- 1 edge to [[_COMMUNITY_Community 641]]
+- 1 edge to [[_COMMUNITY_Community 1188]]
+- 1 edge to [[_COMMUNITY_Community 414]]
 
 ## Top bridge nodes
-- [[TestLoadAllSecretFileValues]] - degree 6, connects to 1 community
-- [[.test_get_all_loaded_values_method()]] - degree 3, connects to 1 community
+- [[upgrade-2026-09-06]] - degree 3, connects to 2 communities

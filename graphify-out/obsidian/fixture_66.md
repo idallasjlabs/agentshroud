@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SharedMemoryManager"
+community: "test_mcp_proxy.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/test_mcp_proxypy
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_4]] - `references` [EXTRACTED]
-- [[session_manager()_3]] - `references` [EXTRACTED]
-- [[shared_memory()_2]] - `references` [EXTRACTED]
+- [[config()_1]] - `references` [EXTRACTED]
+- [[mgr()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

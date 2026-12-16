@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/vulcan.md"
+source_file: ".agents/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
-location: "L9"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Role
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

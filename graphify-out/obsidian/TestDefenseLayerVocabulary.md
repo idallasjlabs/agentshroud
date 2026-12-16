@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "code"
-community: "_t"
+community: "TestDefenseLayerVocabulary"
 location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_t
+  - community/TestDefenseLayerVocabulary
 ---
 
 # TestDefenseLayerVocabulary
@@ -17,4 +17,4 @@ tags:
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[test_triage_cve_mitigations.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_t
+#graphify/code #graphify/EXTRACTED #community/TestDefenseLayerVocabulary

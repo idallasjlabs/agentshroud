@@ -1,17 +1,18 @@
 ---
-source_file: "docs/archive/ANNOUNCEMENT.md"
+source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "One Shroud Over Every Wire: A Story About Trust, Isolation, and AI Assistants"
-location: "L406"
+community: "AgentShroud Security Value Proposition"
+location: "L289"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/One_Shroud_Over_Every_Wire_A_Story_About_Trust_Isolation_and_AI_Assistants
+  - community/AgentShroud_Security_Value_Proposition
 ---
 
 # The Bottom Line
 
 ## Connections
-- [[One Shroud Over Every Wire A Story About Trust, Isolation, and AI Assistants]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Value Proposition]] - `contains` [EXTRACTED]
+- [[Is AgentShroud worth the effort]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/One_Shroud_Over_Every_Wire_A_Story_About_Trust_Isolation_and_AI_Assistants
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Value_Proposition

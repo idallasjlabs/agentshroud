@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-hermes.agent.md"
+source_file: ".agents/skills/mnemosyne/SKILL.md"
 type: "document"
-community: "Community 1980"
-location: "L64"
+community: "Community 1361"
+location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1980
+  - community/Community_1361
 ---
 
 # System Prompt
 
 ## Connections
-- [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1980
+#graphify/document #graphify/EXTRACTED #community/Community_1361

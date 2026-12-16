@@ -24,6 +24,6 @@ tags:
 - [[TestSessionCleanup]] - `uses` [INFERRED]
 - [[TestSessionRotation]] - `uses` [INFERRED]
 - [[TestSessionValidation]] - `uses` [INFERRED]
-- [[session_security.py_2]] - `contains` [EXTRACTED]
+- [[session_security.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

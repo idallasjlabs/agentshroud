@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1448
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Control-Plane  Data-Plane Separation]] - rationale - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[HexStrike MCP Proxy Plan]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[Layer Reference]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
+- [[Monitor Mode]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
+- [[Overview_3]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
+- [[Related Notes_24]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
+- [[Security Pipeline Flow_1]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
+- [[Security Pipeline Flow]] - document - docs/vault/09 - Diagrams/Security Pipeline Flow.md
+- [[Security Pipeline Layer Order]] - concept - docs/vault/09 - Diagrams/Security Pipeline Flow.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_edge_fuzz.py"
 type: "code"
-community: "TestCollaboratorPersistence"
-location: "L726"
+community: "test_edge_service_routes.py"
+location: "L125"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestCollaboratorPersistence
+  - graphify/INFERRED
+  - community/test_edge_service_routespy
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_unpause_returns_false_on_inner_write_error()]] - `contains` [EXTRACTED]
+- [[no_exec()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPersistence
+#graphify/code #graphify/INFERRED #community/test_edge_service_routespy

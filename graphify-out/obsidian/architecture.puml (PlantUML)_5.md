@@ -1,17 +1,17 @@
 ---
 source_file: ".opencode/agents/daedalus.md"
 type: "document"
-community: "Community 1921"
+community: "Community 1183"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1921
+  - community/Community_1183
 ---
 
 # architecture.puml (PlantUML)
 
 ## Connections
-- [[Output Format_73]] - `contains` [EXTRACTED]
+- [[Output Format_35]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1921
+#graphify/document #graphify/EXTRACTED #community/Community_1183

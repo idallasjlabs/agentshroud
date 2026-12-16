@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_progressive_trust_integration.py"
+source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "ToolACLEnforcer"
-location: "L345"
+community: "test_observatory_mode.py"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/test_observatory_modepy
 ---
 
 # .test_default_mode_is_enforce()
 
 ## Connections
-- [[TestEnforcementMode]] - `method` [EXTRACTED]
+- [[TestGetMode]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

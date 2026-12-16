@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2160
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_29]] - document - .omp/agents/i-system-nfr.md
-- [[Testing types owned (priority order)_29]] - document - .omp/agents/i-system-nfr.md
-- [[i-system-nfr — System and non-functional tester (pre-release)_3]] - document - .omp/agents/i-system-nfr.md
-- [[i-system-nfr_2]] - document - .omp/agents/i-system-nfr.md
+- [[gateway-start.sh entrypoint]] - code - docker/scripts/gateway-start.sh
+- [[security-entrypoint.sh boot scan flow]] - code - docker/scripts/security-entrypoint.sh
 
 ## Live Query (requires Dataview plugin)
 

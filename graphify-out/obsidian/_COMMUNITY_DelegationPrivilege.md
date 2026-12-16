@@ -8,7 +8,7 @@ members: 70
 **Members:** 70 nodes
 
 ## Members
-- [[dot-__init__()_7]] - code - gateway/security/delegation.py
+- [[dot-__init__()_8]] - code - gateway/security/delegation.py
 - [[dot-_cleanup_expired()]] - code - gateway/security/delegation.py
 - [[dot-_load()]] - code - gateway/security/delegation.py
 - [[dot-_require_owner()]] - code - gateway/security/delegation.py
@@ -52,7 +52,7 @@ members: 70
 - [[DelegationError]] - code - gateway/security/delegation.py
 - [[DelegationManager]] - code - gateway/security/delegation.py
 - [[DelegationPrivilege]] - code - gateway/security/delegation.py
-- [[Enum_5]] - code
+- [[Enum]] - code
 - [[In-memory delegation manager (no disk IO).]] - rationale - gateway/tests/test_delegation.py
 - [[Manages owner-away privilege delegations. Thread-safe via file locking for…]] - rationale - gateway/security/delegation.py
 - [[Owner-Away Privilege Delegation (v0.9.0 Tranche 1) Owner can delegate specific…]] - rationale - gateway/security/delegation.py
@@ -76,7 +76,7 @@ members: 70
 - [[delegation.py]] - code - gateway/security/delegation.py
 - [[fixture_14]] - code
 - [[mgr()]] - code - gateway/tests/test_delegation.py
-- [[str_2]] - code
+- [[str]] - code
 - [[test_delegation.py]] - code - gateway/tests/test_delegation.py
 
 ## Live Query (requires Dataview plugin)

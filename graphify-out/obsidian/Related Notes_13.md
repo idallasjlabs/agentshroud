@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md"
+source_file: "docs/vault/03 - Configuration/Dockerfile.bot.md"
 type: "document"
-community: "Troubleshooting Matrix"
-location: "L143"
+community: "Dockerfile — Bot (OpenClaw)"
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Troubleshooting_Matrix
+  - community/Dockerfile__Bot_OpenClaw
 ---
 
 # Related Notes
 
 ## Connections
-- [[Troubleshooting Matrix_1]] - `contains` [EXTRACTED]
+- [[Dockerfile — Bot (OpenClaw)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Troubleshooting_Matrix
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Bot_OpenClaw

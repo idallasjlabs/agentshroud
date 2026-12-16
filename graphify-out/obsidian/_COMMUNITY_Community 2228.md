@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill agile_3]] - document - .github/agents/i-agile.agent.md
-- [[i-agile.agent]] - document - .github/agents/i-agile.agent.md
+- [[SharedMemoryManager Merged Memory Tests]] - code - gateway/tests/test_shared_memory.py
+- [[SharedMemoryManager Topic-Scoped Memory Tests]] - code - gateway/tests/test_shared_memory.py
 
 ## Live Query (requires Dataview plugin)
 

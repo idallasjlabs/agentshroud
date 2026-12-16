@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2132
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.fmt()]] - code - cli/src/main.rs
-- [[CollabMode]] - code - cli/src/main.rs
-- [[Display]] - code - cli/src/main.rs
-- [[Formatter]] - code - cli/src/main.rs
+- [[Skill kanban_1]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
+- [[hermesskillsi-kanbanSKILL]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,10 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2132
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 39]]
-
-## Top bridge nodes
-- [[CollabMode]] - degree 3, connects to 1 community
-- [[.fmt()]] - degree 3, connects to 1 community

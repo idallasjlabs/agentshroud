@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1673
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AGENTSHROUD_VERSION fallback to dockerversions.env]] - rationale - docker/bots/hermes/run-standalone.sh
+- [[MCP Doctor (MCPM-DOCTOR)_1]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Purpose_123]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Related Skills_53]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[Usage_63]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[hermesskillsi-mcpm-doctorREADME]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
 
 ## Live Query (requires Dataview plugin)
 

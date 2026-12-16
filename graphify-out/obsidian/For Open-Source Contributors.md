@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
-- [[Contributing]] - `contains` [EXTRACTED]
-- [[Project Goals]] - `contains` [EXTRACTED]
+- [[Contributing_2]] - `contains` [EXTRACTED]
+- [[Project Goals_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

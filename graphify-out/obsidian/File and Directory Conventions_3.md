@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ti.agent.md"
+source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Community 892"
-location: "L268"
+community: "Community 530"
+location: "L265"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_892
+  - community/Community_530
 ---
 
 # File and Directory Conventions
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_892
+#graphify/document #graphify/EXTRACTED #community/Community_530

@@ -15,6 +15,6 @@ tags:
 - [[ApprovalRequest]] - `calls` [EXTRACTED]
 - [[Expired request raises ValueError on decide.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalTimeout]] - `method` [EXTRACTED]
-- [[asyncio_48]] - `references` [EXTRACTED]
+- [[asyncio_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

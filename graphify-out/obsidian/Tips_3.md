@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/canvas/SKILL.md"
+source_file: "skills/openclaw/session-logs/SKILL.md"
 type: "document"
-community: "Canvas Skill"
-location: "L192"
+community: "Common Queries"
+location: "L104"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/Common_Queries
 ---
 
 # Tips
 
 ## Connections
-- [[Canvas Skill]] - `contains` [EXTRACTED]
+- [[session-logs]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/document #graphify/EXTRACTED #community/Common_Queries

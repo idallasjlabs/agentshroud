@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
 type: "document"
-community: "iCloud Services"
-location: "L142"
+community: "Troubleshooting"
+location: "L1807"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Troubleshooting
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[401 Unauthorized]] - `contains` [EXTRACTED]
-- [[CalendarContacts not found]] - `contains` [EXTRACTED]
-- [[Connection timeout_1]] - `contains` [EXTRACTED]
-- [[iCloud Services]] - `contains` [EXTRACTED]
+- [[Connection Issues]] - `contains` [EXTRACTED]
+- [[MCP Server Configuration for Additional Services]] - `contains` [EXTRACTED]
+- [[MCP Server Not Found]] - `contains` [EXTRACTED]
+- [[Permission Errors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

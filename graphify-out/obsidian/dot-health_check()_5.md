@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "test_canary.py"
+community: "HTTPForwarder"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/HTTPForwarder
 ---
 
 # .health_check()
 
 ## Connections
-- [[dot-forward()_3]] - `calls` [EXTRACTED]
+- [[dot-forward()_4]] - `calls` [EXTRACTED]
 - [[Check if the OpenClaw backend is healthy.]] - `rationale_for` [EXTRACTED]
 - [[HTTPForwarder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/HTTPForwarder

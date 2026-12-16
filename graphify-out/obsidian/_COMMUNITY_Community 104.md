@@ -1,67 +1,64 @@
 ---
 type: community
-members: 54
+members: 51
 ---
 
 # Community 104
 
-**Members:** 54 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[ASH-OCLAW-113 auth_bypass partially_mitigated (running 2026.9.8, fixed_in None)]] - concept - docs/security/cve-triage-gaps.md
-- [[ASH-OCLAW-230 dos under_review (running 2026.9.8, fixed_in None)]] - concept - docs/security/cve-triage-gaps.md
-- [[AgentShroud's stance on one vulnerability class.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Any_87]] - code - scripts/triage-cve-mitigations.py
-- [[Best-effort repo-relative path string for display (falls back to str).]] - rationale - scripts/triage-cve-mitigations.py
-- [[CLI entry point.      Args         argv Optional argv override (for tests).]] - rationale - scripts/triage-cve-mitigations.py
-- [[CVE Triage — Gaps & Development Plan (OpenClaw), 891 triaged]] - document - docs/security/cve-triage-gaps.md
-- [[CVE gap report built from invocation delta, not registry state]] - concept - reports/upgrade-2026-09-24.md
-- [[ClassProfile]] - code - scripts/triage-cve-mitigations.py
-- [[Classify an advisory into its vulnerability class from title+description.      D]] - rationale - scripts/triage-cve-mitigations.py
-- [[Compute resulting-status counts and gap themes from triage results.      Args]] - rationale - scripts/triage-cve-mitigations.py
-- [[Coverage]] - code - scripts/triage-cve-mitigations.py
-- [[Fixed taxonomy of advisory vulnerability classes.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Parse a dotted numeric version (e.g. ``2026.4.11`` or ``2026.7.1-2``)     to]] - rationale - scripts/triage-cve-mitigations.py
-- [[Path_56]] - code - scripts/triage-cve-mitigations.py
-- [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - rationale - scripts/triage-cve-mitigations.py
-- [[Produce an honest mitigation verdict for a single advisory entry.      Combines]] - rationale - scripts/triage-cve-mitigations.py
-- [[Re-derive a verdict for EVERY entry in agent_id's registry.      ``triage_agen]] - rationale - scripts/triage-cve-mitigations.py
-- [[Read the raw pinned ``OPENCLAW_VERSION`` string from dockerversions.env.      R]] - rationale - scripts/triage-cve-mitigations.py
-- [[Render a Python list-of-strings literal matching the file's style.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Render the gap report markdown (development plan).      Args         agent_id]] - rationale - scripts/triage-cve-mitigations.py
-- [[Return the index just past a field value that may span multiple lines.      Trac]] - rationale - scripts/triage-cve-mitigations.py
-- [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place.      For each]] - rationale - scripts/triage-cve-mitigations.py
-- [[The status that will actually be written for a result.      Unapplied verdicts f]] - rationale - scripts/triage-cve-mitigations.py
-- [[The verdict for one advisory.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Transitive-dependency security floors (pip-audit gate)]] - rationale - gateway/requirements.txt
-- [[Triage every ``under_review`` entry for agent_id (per-agent isolated).      Re]] - rationale - scripts/triage-cve-mitigations.py
-- [[TriageResult]] - code - scripts/triage-cve-mitigations.py
-- [[True when ``fixed_in`` version is = the running image (already patched).      A]] - rationale - scripts/triage-cve-mitigations.py
-- [[Two-arm CVE remediation (vendor fix + AgentShroud gateway control)]] - rationale - prompts/sunday-upgrade.md
-- [[VulnClass]] - code - scripts/triage-cve-mitigations.py
-- [[Why agent_id cannot be triaged, or None if it can.]] - rationale - scripts/triage-cve-mitigations.py
-- [[_AGENT_CVE_REGISTRIES]] - code - gateway/security/agent_cve_registry.py
-- [[_HERMES_CVE_REGISTRY]] - code - gateway/security/agent_cve_registry.py
-- [[_consume_field]] - code - scripts/triage-cve-mitigations.py
-- [[_consume_field()]] - code - scripts/triage-cve-mitigations.py
-- [[_py_list_literal()]] - code - scripts/triage-cve-mitigations.py
-- [[_read_running_version_str()]] - code - scripts/triage-cve-mitigations.py
-- [[_rel()]] - code - scripts/triage-cve-mitigations.py
-- [[classify()_2]] - code - scripts/triage-cve-mitigations.py
-- [[final_status()]] - code - scripts/triage-cve-mitigations.py
-- [[gap_report_path()]] - code - scripts/triage-cve-mitigations.py
-- [[is_source_fixed()]] - code - scripts/triage-cve-mitigations.py
-- [[main()_30]] - code - scripts/triage-cve-mitigations.py
-- [[parse_version()_1]] - code - scripts/triage-cve-mitigations.py
-- [[render_gap_report()]] - code - scripts/triage-cve-mitigations.py
-- [[rewrite_registry_text()_1]] - code - scripts/triage-cve-mitigations.py
-- [[scriptstriage-cve-mitigations.py (Coverage FULLPARTIALNONE)]] - code - prompts/sunday-upgrade.md
-- [[summarize()]] - code - scripts/triage-cve-mitigations.py
-- [[triage-cve-mitigations.py]] - code - scripts/triage-cve-mitigations.py
-- [[triage_agent()]] - code - scripts/triage-cve-mitigations.py
-- [[triage_agent_full()]] - code - scripts/triage-cve-mitigations.py
-- [[triage_entry()]] - code - scripts/triage-cve-mitigations.py
-- [[untriageable_reason()]] - code - scripts/triage-cve-mitigations.py
+- [[A HERMES_MAIN_MODEL naming the anchor model directly (not via the…]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[An unrecognized mode value is treated conservatively as cloud.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[CLI `resolve_model.py modelprovider`. Defaults to 'model'.]] - rationale - docker/bots/hermes/resolve_model.py
+- [[Mode comparison tolerates case and surrounding whitespace from env files.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[No arg → emit the model (start.sh convenience).]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[Resolve (model, provider) for Hermes from the container environment.…]] - rationale - docker/bots/hermes/resolve_model.py
+- [[Resolve the model + provider Hermes should use, honouring local-model parity.…]] - rationale - docker/bots/hermes/resolve_model.py
+- [[Return the Hermes provider key for a bare model name. Local models…]] - rationale - docker/bots/hermes/resolve_model.py
+- [[Strip a known provider prefix from a model ref, leaving the bare model name.…]] - rationale - docker/bots/hermes/resolve_model.py
+- [[Tests for the Hermes model resolver (SCRUM-70 — WS-C local-model parity). The…]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[_apply_stale_alias_correction()]] - code - docker/bots/hermes/resolve_model.py
+- [[_load_resolver()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[_resolve_from_env()]] - code - docker/bots/hermes/resolve_model.py
+- [[cloud mode with a Claude HERMES_MAIN_MODEL → that model + anthropic provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[cloud mode with an OpenAI HERMES_MAIN_MODEL → openai provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[cloud mode with everything unset → safe Anthropic default, never empty.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[cloud mode, HERMES_MAIN_MODEL empty → use AGENTSHROUD_CLOUD_MODEL_REF.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[local mode must not use a stale cloud HERMES_MAIN_MODEL. Guards against the…]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[local mode requested but neither HERMES_MAIN_MODEL nor local ref is local. Must…]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[local mode with HERMES_MAIN_MODEL set → bare local model + ollama provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[local mode, HERMES_MAIN_MODEL empty → use AGENTSHROUD_LOCAL_MODEL_REF.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[local-multi mode LM Studio dash-style anchor model → ollama provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
+- [[main()_6]] - code - docker/bots/hermes/resolve_model.py
+- [[parametrize_9]] - code
+- [[provider_for_model()]] - code - docker/bots/hermes/resolve_model.py
+- [[resolve_model()]] - code - docker/bots/hermes/resolve_model.py
+- [[resolve_model.py]] - code - docker/bots/hermes/resolve_model.py
+- [[strip_provider_prefix()]] - code - docker/bots/hermes/resolve_model.py
+- [[test_cli_default_key_is_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_cli_emits_model_line()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_cli_emits_provider_line()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_cli_unknown_key_returns_nonzero()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_cloud_mode_falls_back_to_cloud_ref_when_main_unset()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_cloud_mode_no_refs_returns_safe_default()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_cloud_mode_openai_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_cloud_mode_uses_hermes_main_model_when_claude()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_hermes_model_resolver.py]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_local_mode_empty_local_ref_falls_back_to_default_local_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_local_mode_falls_back_to_local_ref_when_main_unset()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_local_mode_ignores_stale_cloud_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_local_mode_recognizes_nemotron_as_local()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_local_mode_uses_hermes_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_local_multi_mode_uses_lmstudio_dash_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_mode_case_insensitive_and_whitespace_tolerant()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_provider_for_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_resolve_model_corrects_stale_alias_from_hermes_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_resolve_model_corrects_stale_alias_from_local_model_ref()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_stale_qwen3_rapid_alias_corrected_to_nemotron()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_strip_provider_prefix()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_unknown_mode_treated_as_cloud()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[test_unrelated_model_names_pass_through_uncorrected()]] - code - gateway/tests/test_hermes_model_resolver.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,19 +66,3 @@ members: 54
 TABLE source_file, type FROM #community/Community_104
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 420]]
-- 2 edges to [[_COMMUNITY_Community 227]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 1196]]
-
-## Top bridge nodes
-- [[triage-cve-mitigations.py]] - degree 25, connects to 3 communities
-- [[VulnClass]] - degree 5, connects to 2 communities
-- [[CVE gap report built from invocation delta, not registry state]] - degree 4, connects to 2 communities
-- [[Coverage]] - degree 3, connects to 2 communities
-- [[triage_agent_full()]] - degree 7, connects to 1 community

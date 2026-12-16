@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2133
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_hermes_snapshot_zero_new()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[.test_live_registry_is_idempotent_no_new_backlog()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[.test_openclaw_snapshot_registers_backlog_as_under_review()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[Re-running against the LIVE registry adds nothing (backlog already synced).]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[TestSnapshotSmoke]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[The committed snapshot yields a real backlog, all honest under_review.]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[i-mac README — macOS System Administrator (MAC)]] - document - docker/config/hermes/skills/i-mac/README.md
+- [[i-mac SKILL — Mac App Discovery]] - document - docker/config/hermes/skills/i-mac/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,13 +17,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_2133
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 1424]]
-
-## Top bridge nodes
-- [[TestSnapshotSmoke]] - degree 4, connects to 1 community
-- [[.test_openclaw_snapshot_registers_backlog_as_under_review()]] - degree 3, connects to 1 community
-- [[.test_live_registry_is_idempotent_no_new_backlog()]] - degree 3, connects to 1 community
-- [[.test_hermes_snapshot_zero_new()]] - degree 2, connects to 1 community

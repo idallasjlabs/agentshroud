@@ -12,6 +12,6 @@ tags:
 # R2-C1: RBAC Management Endpoints Missing Authentication
 
 ## Connections
-- [[CRITICAL Findings_2]] - `contains` [EXTRACTED]
+- [[CRITICAL Findings]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v080_Round_2

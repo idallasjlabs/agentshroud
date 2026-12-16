@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-atlas/SKILL.md"
+source_file: ".github/agents/i-bs.agent.md"
 type: "document"
-community: "Community 552"
-location: "L8"
+community: "Community 671"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_552
+  - community/Community_671
 ---
 
 # Role
 
 ## Connections
-- [[Atlas — Curriculum Architect_10]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_552
+#graphify/document #graphify/EXTRACTED #community/Community_671

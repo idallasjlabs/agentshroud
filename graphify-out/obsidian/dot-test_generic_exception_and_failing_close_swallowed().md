@@ -18,6 +18,6 @@ tags:
 - [[broken_connect()]] - `indirect_call` [INFERRED]
 - [[receive()_1]] - `contains` [EXTRACTED]
 - [[receive()]] - `indirect_call` [INFERRED]
-- [[send()_5]] - `contains` [EXTRACTED]
+- [[send()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run_asgi

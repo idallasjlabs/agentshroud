@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-tw.agent.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Community 724"
-location: "L56"
+community: "Community 422"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_724
+  - community/Community_422
 ---
 
 # Document-Type Patterns
@@ -15,4 +15,4 @@ tags:
 - [[README — Entry Point for a Repo or Service_3]] - `contains` [EXTRACTED]
 - [[Skill Technical Writer (TW)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_724
+#graphify/document #graphify/EXTRACTED #community/Community_422

@@ -1,24 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditChain"
+community: "GatewayBackedProvider"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditChain
+  - community/GatewayBackedProvider
 ---
 
 # Any
 
 ## Connections
-- [[dot-_process_inbound_core()]] - `references` [EXTRACTED]
-- [[dot-_process_outbound_core()]] - `references` [EXTRACTED]
-- [[dot-append()]] - `references` [EXTRACTED]
-- [[dot-append_block()]] - `references` [EXTRACTED]
-- [[dot-append_owner_bypass()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_15]] - `references` [EXTRACTED]
-- [[dot-process_inbound()_5]] - `references` [EXTRACTED]
-- [[dot-process_outbound()_6]] - `references` [EXTRACTED]
-- [[dot-to_dict()_8]] - `references` [EXTRACTED]
+- [[dot-__init__()_101]] - `references` [EXTRACTED]
+- [[dot-_token()]] - `references` [EXTRACTED]
+- [[dot-call()]] - `references` [EXTRACTED]
+- [[dot-exchange_identity_assertion()]] - `references` [EXTRACTED]
+- [[dot-revoke_token()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditChain
+#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider

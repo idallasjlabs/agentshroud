@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1789
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[_INJECTION_PATTERNS (prompt injection regex set)]] - code - gateway/proxy/web_content_scanner.py
+- [[fail()_3]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[pass()_2]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[rc_ctx()]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[test_sunday_prompt_unattended.sh]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[test_sunday_prompt_unattended.sh script]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
 
 ## Live Query (requires Dataview plugin)
 

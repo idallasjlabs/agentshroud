@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
 community: "Skill: Security Review (SEC)"
-location: "L22"
+location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED

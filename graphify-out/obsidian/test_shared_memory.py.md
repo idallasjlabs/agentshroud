@@ -28,7 +28,7 @@ tags:
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
 - [[session_mgr()]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
-- [[smm()_1]] - `contains` [EXTRACTED]
-- [[tmp_workspace()_2]] - `contains` [EXTRACTED]
+- [[smm()]] - `contains` [EXTRACTED]
+- [[tmp_workspace()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

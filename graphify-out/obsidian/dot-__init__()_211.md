@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/instruction_envelope.py"
+source_file: "gateway/proxy/dns_blocklist.py"
 type: "code"
-community: "service.py"
-location: "L52"
+community: "DNSBlocklist"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/DNSBlocklist
 ---
 
 # .__init__()
 
 ## Connections
-- [[EnvelopeSigner]] - `method` [EXTRACTED]
+- [[DNSBlocklist]] - `method` [EXTRACTED]
+- [[Path_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

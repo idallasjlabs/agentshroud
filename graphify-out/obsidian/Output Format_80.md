@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/oracle.md"
+source_file: "docker/config/openclaw/skills/i-atlas/SKILL.md"
 type: "document"
-community: "Community 2000"
-location: "L27"
+community: "Community 741"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2000
+  - community/Community_741
 ---
 
 # Output Format
 
 ## Connections
-- [[Oracle — Feedback Analyst_6]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2000
+#graphify/document #graphify/EXTRACTED #community/Community_741

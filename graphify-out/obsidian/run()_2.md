@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - `rationale_for` [EXTRACTED]
-- [[build_comment_payload()]] - `calls` [EXTRACTED]
+- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
 - [[build_weekly_summary()]] - `calls` [EXTRACTED]
 - [[extract_scrum_items()]] - `calls` [EXTRACTED]
-- [[fetch_op_secret()]] - `calls` [EXTRACTED]
+- [[fetch_op_secret()_1]] - `calls` [EXTRACTED]
 - [[jira_weekly_review.py]] - `contains` [EXTRACTED]
 - [[post_comment()]] - `calls` [EXTRACTED]
-- [[resolve_cloud_id()]] - `calls` [EXTRACTED]
+- [[resolve_cloud_id()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy

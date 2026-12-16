@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "context_guard.py"
+community: "KillSwitchConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/KillSwitchConfig
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_74]] - `references` [EXTRACTED]
+- [[dot-to_dict()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

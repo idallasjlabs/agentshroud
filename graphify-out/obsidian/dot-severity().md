@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Severity"
+community: "soc/models.py"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/soc/modelspy
 ---
 
 # .severity()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-_coerce()]] - `indirect_call` [INFERRED]
 - [[Highest severity across all findings (``NONE`` when clean).]] - `rationale_for` [EXTRACTED]
-- [[ScanResult_1]] - `method` [EXTRACTED]
-- [[Severity_1]] - `references` [EXTRACTED]
+- [[ScanResult]] - `method` [EXTRACTED]
+- [[Severity]] - `references` [EXTRACTED]
 - [[from_anomaly_alert()]] - `indirect_call` [INFERRED]
 - [[from_audit_chain_entry()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

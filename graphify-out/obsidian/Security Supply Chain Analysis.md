@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Detailed Profiles]] - `contains` [EXTRACTED]
-- [[Overview]] - `contains` [EXTRACTED]
-- [[Recommendations]] - `contains` [EXTRACTED]
+- [[Overview_46]] - `contains` [EXTRACTED]
+- [[Recommendations_2]] - `contains` [EXTRACTED]
 - [[Verdict Summary]] - `contains` [EXTRACTED]
 - [[security-supply-chain]] - `contains` [EXTRACTED]
 

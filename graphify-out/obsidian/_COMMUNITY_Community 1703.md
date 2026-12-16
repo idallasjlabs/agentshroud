@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1703
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[i-devsecops SKILL (stub)]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
+- [[Pull Request Generator (PR)_2]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Purpose_143]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Related Skills_73]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[Usage_83]] - document - docker/config/openclaw/skills/i-pr/README.md
+- [[openclawskillsi-prREADME]] - document - docker/config/openclaw/skills/i-pr/README.md
 
 ## Live Query (requires Dataview plugin)
 

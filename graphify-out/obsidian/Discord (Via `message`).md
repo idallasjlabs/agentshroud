@@ -15,7 +15,7 @@ tags:
 - [[Common Actions (Examples)]] - `contains` [EXTRACTED]
 - [[Guidelines]] - `contains` [EXTRACTED]
 - [[Musts]] - `contains` [EXTRACTED]
-- [[Targets]] - `contains` [EXTRACTED]
+- [[Targets_1]] - `contains` [EXTRACTED]
 - [[Writing Style (Discord)]] - `contains` [EXTRACTED]
 - [[discordSKILL]] - `contains` [EXTRACTED]
 

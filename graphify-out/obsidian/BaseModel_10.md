@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "CompetitiveIntelReport"
+community: "version_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/version_routespy
 ---
 
 # BaseModel
 
 ## Connections
-- [[Citation]] - `inherits` [EXTRACTED]
-- [[CompetitiveIntelReport]] - `inherits` [EXTRACTED]
-- [[CompetitorEntry]] - `inherits` [EXTRACTED]
+- [[RollbackRequest]] - `inherits` [EXTRACTED]
+- [[VersionRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/version_routespy

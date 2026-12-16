@@ -17,7 +17,7 @@ tags:
 - [[3. Update Dependencies (if changed)]] - `contains` [EXTRACTED]
 - [[4. Build Containers]] - `contains` [EXTRACTED]
 - [[5. Deploy]] - `contains` [EXTRACTED]
-- [[6. Verify]] - `contains` [EXTRACTED]
+- [[6. Verify_2]] - `contains` [EXTRACTED]
 - [[Deployment Runbook — AgentShroud]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Deployment_Runbook__AgentShroud

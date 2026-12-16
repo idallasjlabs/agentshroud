@@ -12,6 +12,6 @@ tags:
 # Header pass-through policy
 
 ## Connections
-- [[Configuration_23]] - `contains` [EXTRACTED]
+- [[Configuration_22]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/llm_proxypy

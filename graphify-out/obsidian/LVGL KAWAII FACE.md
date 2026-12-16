@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Adding to your project]] - `contains` [EXTRACTED]
 - [[Emotions]] - `contains` [EXTRACTED]
-- [[License_1]] - `contains` [EXTRACTED]
-- [[Requirements]] - `contains` [EXTRACTED]
+- [[License_4]] - `contains` [EXTRACTED]
+- [[Requirements_1]] - `contains` [EXTRACTED]
 - [[Thread safety]] - `contains` [EXTRACTED]
-- [[Usage_12]] - `contains` [EXTRACTED]
+- [[Usage_4]] - `contains` [EXTRACTED]
 - [[lvgl_kawaii_faceREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/LVGL_KAWAII_FACE

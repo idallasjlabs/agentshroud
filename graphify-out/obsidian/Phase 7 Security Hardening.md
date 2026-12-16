@@ -12,7 +12,7 @@ tags:
 # Phase 7: Security Hardening
 
 ## Connections
-- [[Added]] - `contains` [EXTRACTED]
-- [[Added_1]] - `contains` [EXTRACTED]
+- [[Added_6]] - `contains` [EXTRACTED]
+- [[Added_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

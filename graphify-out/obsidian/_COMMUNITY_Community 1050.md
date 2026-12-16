@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1050
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Assigning Work_5]] - document - .opencode/agents/i-pm.md
-- [[CHANGELOG.md Updates_5]] - document - .opencode/agents/i-pm.md
-- [[Continuity Files_5]] - document - .opencode/agents/i-pm.md
-- [[Definition of Done (from CLAUDE.md)_5]] - document - .opencode/agents/i-pm.md
-- [[Escalation_5]] - document - .opencode/agents/i-pm.md
-- [[Known Risks_5]] - document - .opencode/agents/i-pm.md
-- [[Project Roadmap_5]] - document - .opencode/agents/i-pm.md
-- [[Quick Status (for chatTelegram)_5]] - document - .opencode/agents/i-pm.md
-- [[README.md Updates_5]] - document - .opencode/agents/i-pm.md
-- [[Risk Management_5]] - document - .opencode/agents/i-pm.md
-- [[Role_204]] - document - .opencode/agents/i-pm.md
-- [[Skill Project Management (PM)_5]] - document - .opencode/agents/i-pm.md
-- [[Status Reporting_5]] - document - .opencode/agents/i-pm.md
-- [[Task Coordination_5]] - document - .opencode/agents/i-pm.md
-- [[Tracking Format_5]] - document - .opencode/agents/i-pm.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_5]] - document - .opencode/agents/i-pm.md
-- [[`session-notesCONTINUE.md` (always current)_5]] - document - .opencode/agents/i-pm.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_5]] - document - .opencode/agents/i-pm.md
-- [[i-pm_3]] - document - .opencode/agents/i-pm.md
+- [[AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)]] - document - reports/upgrade-2026-09-26.md
+- [[Summary line]] - document - reports/upgrade-2026-09-26.md
+- [[Wazuh advisory registry (via `scriptsdiscover_upstream_versions.py`  GHSA sync)]] - document - reports/upgrade-2026-09-26.md
+- [[§0 Preflight]] - document - reports/upgrade-2026-09-26.md
+- [[§1 Environment mapping]] - document - reports/upgrade-2026-09-26.md
+- [[§2 Inventory & versions checked]] - document - reports/upgrade-2026-09-26.md
+- [[§3 Bugs found and fixed this run (code changes, per owner directive — a needed fix is not grounds to skip)]] - document - reports/upgrade-2026-09-26.md
+- [[§4 Build  apply  verify (dev)]] - document - reports/upgrade-2026-09-26.md
+- [[§5 Security findings]] - document - reports/upgrade-2026-09-26.md
+- [[§6 Breaking changes  manual follow-ups]] - document - reports/upgrade-2026-09-26.md
+- [[§7 Rollback instructions]] - document - reports/upgrade-2026-09-26.md
+- [[§8 Time spent]] - document - reports/upgrade-2026-09-26.md
+- [[§9 0800 ET relaunch reconciliation (separate session)]] - document - reports/upgrade-2026-09-26.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +28,9 @@ members: 19
 TABLE source_file, type FROM #community/Community_1050
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 108]]
+
+## Top bridge nodes
+- [[AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)]] - degree 12, connects to 1 community

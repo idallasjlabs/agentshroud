@@ -1,8 +1,8 @@
 ---
-source_file: ".omp/agents/i-production.md"
+source_file: ".agents/skills/i-production/SKILL.md"
 type: "document"
 community: "Phase 3: MITIGATE (Rollback First!)"
-location: "L88"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED

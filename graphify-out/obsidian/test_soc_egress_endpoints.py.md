@@ -12,8 +12,8 @@ tags:
 # test_soc_egress_endpoints.py
 
 ## Connections
-- [[client()_16]] - `contains` [EXTRACTED]
-- [[event_bus.py_2]] - `imports_from` [EXTRACTED]
+- [[client()_14]] - `contains` [EXTRACTED]
+- [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[httpx_1]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]

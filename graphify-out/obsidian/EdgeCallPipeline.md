@@ -1,60 +1,44 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 2048"
-location: "L161"
+community: "Community 3"
+location: "L163"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_2048
+  - graphify/EXTRACTED
+  - community/Community_3
 ---
 
 # EdgeCallPipeline
 
 ## Connections
-- [[.__init__()_12]] - `method` [EXTRACTED]
+- [[.__init__()_121]] - `method` [EXTRACTED]
 - [[._alert()]] - `method` [EXTRACTED]
 - [[._authenticate()]] - `method` [EXTRACTED]
 - [[._check_limits()]] - `method` [EXTRACTED]
+- [[._count_denial()]] - `method` [EXTRACTED]
 - [[._p0()]] - `method` [EXTRACTED]
-- [[._record()]] - `method` [EXTRACTED]
+- [[._record()_1]] - `method` [EXTRACTED]
 - [[._scrub()]] - `method` [EXTRACTED]
 - [[._strike()]] - `method` [EXTRACTED]
 - [[._visible_tools()]] - `method` [EXTRACTED]
 - [[.call_tool()]] - `method` [EXTRACTED]
 - [[.list_tools()]] - `method` [EXTRACTED]
-- [[Any_13]] - `uses` [INFERRED]
+- [[.record_auth_denial()]] - `method` [EXTRACTED]
 - [[ApprovalContext]] - `uses` [INFERRED]
 - [[ApprovalDenied]] - `uses` [INFERRED]
 - [[ApprovalPending]] - `uses` [INFERRED]
-- [[Clock_1]] - `uses` [INFERRED]
-- [[EdgeApprovals]] - `uses` [INFERRED]
-- [[EdgePrincipal_1]] - `uses` [INFERRED]
+- [[EdgePrincipal]] - `uses` [INFERRED]
 - [[EdgeService]] - `uses` [INFERRED]
-- [[EdgeStore_3]] - `uses` [INFERRED]
-- [[Facade_1]] - `uses` [INFERRED]
-- [[FakeFacade]] - `uses` [INFERRED]
-- [[LockdownLevel_1]] - `uses` [INFERRED]
-- [[MemoryTokenStorage]] - `uses` [INFERRED]
-- [[TestAuditRecord]] - `uses` [INFERRED]
-- [[TestCommandCenterStats]] - `uses` [INFERRED]
-- [[TestMonitorMode]] - `uses` [INFERRED]
-- [[TestT1ToolAbuse]] - `uses` [INFERRED]
-- [[TestT2Exfiltration]] - `uses` [INFERRED]
-- [[TestT3Writes]] - `uses` [INFERRED]
-- [[TestT4AuthN]] - `uses` [INFERRED]
-- [[TestT9Abuse]] - `uses` [INFERRED]
-- [[TestToolListing]] - `uses` [INFERRED]
+- [[LockdownLevel]] - `uses` [INFERRED]
 - [[TokenRejected]] - `uses` [INFERRED]
-- [[TokenService]] - `uses` [INFERRED]
-- [[VendorProfile_3]] - `uses` [INFERRED]
-- [[VendorProfile_2]] - `uses` [INFERRED]
+- [[VendorProfile]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
-- [[edge()_1]] - `calls` [EXTRACTED]
+- [[edge()]] - `uses` [INFERRED]
 - [[service.py]] - `imports` [EXTRACTED]
-- [[stack()]] - `calls` [EXTRACTED]
+- [[stack()]] - `uses` [INFERRED]
 - [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_2048
+#graphify/code #graphify/EXTRACTED #community/Community_3

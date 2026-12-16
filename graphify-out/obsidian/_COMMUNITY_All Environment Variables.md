@@ -18,12 +18,12 @@ members: 16
 - [[Gateway Container (`agentshroud-gateway`)_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Loaded at Startup via 1Password op-proxy]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Optional  Runtime]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Related Notes_71]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Required_4]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Related Notes_65]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Required_3]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Required Secrets (as Docker secret files)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Security Notes_7]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Security Notes_8]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Set in `docker-compose.yml`]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Summary_41]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Summary_40]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,7 +34,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Dockerfile — Gateway]]
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 - 1 edge to [[_COMMUNITY_Local LLM Support — Implementation Review]]
 
 ## Top bridge nodes

@@ -1,21 +1,21 @@
 ---
 source_file: ".omp/agents/athena.md"
 type: "document"
-community: "Community 1659"
+community: "Community 1118"
 location: "L62"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1659
+  - community/Community_1118
 ---
 
 # <description of what this does>
 
 ## Connections
-- [[Quality Checklist_37]] - `contains` [EXTRACTED]
-- [[System Prompt_32]] - `contains` [EXTRACTED]
-- [[User Prompt Template_16]] - `contains` [EXTRACTED]
-- [[athena_2]] - `contains` [EXTRACTED]
+- [[.ompagentsathena]] - `contains` [EXTRACTED]
+- [[Quality Checklist_14]] - `contains` [EXTRACTED]
+- [[System Prompt_8]] - `contains` [EXTRACTED]
+- [[User Prompt Template_7]] - `contains` [EXTRACTED]
 - [[cheatsheet_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1659
+#graphify/document #graphify/EXTRACTED #community/Community_1118

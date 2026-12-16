@@ -1,47 +1,23 @@
 ---
 source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
 type: "document"
-community: "Architecture Overview.md"
-location: "L1"
+community: "Architecture Overview"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Architecture_Overview
 ---
 
-# Architecture Overview.md
+# Architecture Overview
 
 ## Connections
-- [[dot-agentsagentssav]] - `references` [EXTRACTED]
-- [[dot-cursoragentssav]] - `references` [EXTRACTED]
-- [[dot-ompagentssav]] - `references` [EXTRACTED]
-- [[dot-opencodeagentssav]] - `references` [EXTRACTED]
-- [[All Dependencies]] - `references` [EXTRACTED]
-- [[Architecture Overview_1]] - `contains` [EXTRACTED]
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[Full System Flowchart]] - `references` [EXTRACTED]
-- [[Home]] - `references` [EXTRACTED]
-- [[Startup Sequence_1]] - `references` [EXTRACTED]
-- [[agentshroud-gateway]] - `references` [EXTRACTED]
-- [[api.py]] - `references` [EXTRACTED]
-- [[auth.py]] - `references` [EXTRACTED]
-- [[event_bus.py]] - `references` [EXTRACTED]
-- [[falco-rules]] - `references` [EXTRACTED]
-- [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [EXTRACTED]
-- [[i-sav.agent]] - `references` [EXTRACTED]
-- [[ledger.py]] - `references` [EXTRACTED]
-- [[main.py]] - `references` [EXTRACTED]
-- [[mcp_proxy.py_1]] - `references` [EXTRACTED]
-- [[middleware.py]] - `references` [EXTRACTED]
-- [[networks_2]] - `references` [EXTRACTED]
-- [[openclawskillsi-savSKILL]] - `references` [EXTRACTED]
-- [[pipeline.py]] - `references` [EXTRACTED]
-- [[port_manager.py]] - `references` [EXTRACTED]
-- [[router.py_1]] - `references` [EXTRACTED]
-- [[sanitizer.py]] - `references` [EXTRACTED]
-- [[savSKILL]] - `references` [EXTRACTED]
-- [[seccomp-profiles]] - `references` [EXTRACTED]
-- [[ssh_config.py]] - `references` [EXTRACTED]
-- [[version_routes.py]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `contains` [EXTRACTED]
+- [[Container Architecture]] - `contains` [EXTRACTED]
+- [[Full System Diagram]] - `contains` [EXTRACTED]
+- [[Gateway Internal Layer Order]] - `contains` [EXTRACTED]
+- [[Network Topology]] - `contains` [EXTRACTED]
+- [[Related Notes_18]] - `contains` [EXTRACTED]
+- [[Summary_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overview

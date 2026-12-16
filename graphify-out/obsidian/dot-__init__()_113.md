@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/security/progressive_lockdown.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "ProgressiveLockdown"
-location: "L122"
+community: "make_httpx_fetcher"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/make_httpx_fetcher
 ---
 
 # .__init__()
 
 ## Connections
-- [[Args decay_window_seconds When set, only blocks recorded within this many…]] - `rationale_for` [EXTRACTED]
-- [[ProgressiveLockdown]] - `method` [EXTRACTED]
+- [[_StreamResp]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/make_httpx_fetcher

@@ -16,8 +16,8 @@ tags:
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[The engine wired into MCPProxy blocks a denied call before dispatch — the fake…]] - `rationale_for` [EXTRACTED]
-- [[_base_config()]] - `calls` [EXTRACTED]
-- [[_boom()_24]] - `indirect_call` [INFERRED]
+- [[_base_config()_1]] - `calls` [EXTRACTED]
+- [[_boom()_9]] - `indirect_call` [INFERRED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

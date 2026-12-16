@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2202
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[P3 Medium Priority Incidents]] - document - docs/operations/incident-response.md
-- [[Trust Level Anomaly]] - document - docs/operations/incident-response.md
-- [[Unauthorized SSH Access Attempt]] - document - docs/operations/incident-response.md
+- [[.test_operational_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that internal file paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 1410]]
 
 ## Top bridge nodes
-- [[P3 Medium Priority Incidents]] - degree 3, connects to 1 community
+- [[.test_operational_path_filtering()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-system-nfr.md"
 type: "document"
-community: "Community 2108"
+community: "Community 1798"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2108
+  - community/Community_1798
 ---
 
 # Testing types owned (priority order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-system-nfr — System and non-functional tester (pre-release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2108
+#graphify/document #graphify/EXTRACTED #community/Community_1798

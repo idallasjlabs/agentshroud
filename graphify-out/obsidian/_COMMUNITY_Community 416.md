@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 416
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Check your activity]] - document - skills/openclaw/xurl/SKILL.md
-- [[Common Workflows_2]] - document - skills/openclaw/xurl/SKILL.md
-- [[Error Handling_17]] - document - skills/openclaw/xurl/SKILL.md
-- [[Global Flags]] - document - skills/openclaw/xurl/SKILL.md
-- [[Go]] - document - skills/openclaw/xurl/SKILL.md
-- [[Homebrew (macOS)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Installation_3]] - document - skills/openclaw/xurl/SKILL.md
-- [[Notes_11]] - document - skills/openclaw/xurl/SKILL.md
-- [[Other auth methods]] - document - skills/openclaw/xurl/SKILL.md
-- [[Output Format_113]] - document - skills/openclaw/xurl/SKILL.md
-- [[Post with an image]] - document - skills/openclaw/xurl/SKILL.md
-- [[Prerequisites_15]] - document - skills/openclaw/xurl/SKILL.md
-- [[Quick Reference_15]] - document - skills/openclaw/xurl/SKILL.md
-- [[Raw API Access]] - document - skills/openclaw/xurl/SKILL.md
-- [[Register an app (recommended)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Reply to a conversation]] - document - skills/openclaw/xurl/SKILL.md
-- [[Search and engage]] - document - skills/openclaw/xurl/SKILL.md
-- [[Secret Safety (Mandatory)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Set up multiple apps]] - document - skills/openclaw/xurl/SKILL.md
-- [[Shell script]] - document - skills/openclaw/xurl/SKILL.md
-- [[Streaming_1]] - document - skills/openclaw/xurl/SKILL.md
-- [[npm]] - document - skills/openclaw/xurl/SKILL.md
-- [[xurl — Agent Skill Reference]] - document - skills/openclaw/xurl/SKILL.md
+- [[A. Steve Hay Requirements (14) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[A. Steve Hay Requirements — ALL Tiers (14 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[AgentShroud™ v0.8.0 Watchtower — Complete Feature List]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[B. Wire ALL Modules (14) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[B. Wire ALL Modules Into Request Path (14 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[C. Bug Fixes (9 items)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[C. Bug Fixes (9) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[D. Interactive Egress Firewall (7 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[D. Interactive Egress Firewall (7) — 🔴 BROKEN]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[E. Observatory Mode (6 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[E. Observatory Mode (6) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[F. Prompt Injection Hardening (8 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[F. Prompt Injection Hardening (8) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[G. Pi-hole DNS Stack (9 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[G. Pi-hole DNS Stack (9)]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[H. Enhanced Audit & Compliance (5 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[H. Enhanced Audit & Compliance (5)]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[I. E2E Verification (4 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[I. E2E Verification (4) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[J. Code Cleanup (5 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[J. Code Cleanup (5) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[K. Misc Quick Wins (11 features)]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[K. Misc Quick Wins (11) — ALL ✅]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Moved to v0.9.0 Sentinel]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[Summary_48]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[Updated v0.8.0 Feature List with Wiring Status]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[v0.8.0-feature-list-final]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,8 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 428]]
-- 1 edge to [[_COMMUNITY_Community 1008]]
+- 1 edge to [[_COMMUNITY_Community 468]]
+- 1 edge to [[_COMMUNITY_Community 600]]
 
 ## Top bridge nodes
-- [[xurl — Agent Skill Reference]] - degree 12, connects to 2 communities
+- [[Updated v0.8.0 Feature List with Wiring Status]] - degree 13, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Web & Dashboard/api.py.md"
+source_file: "docker/config/hermes/skills/i-browser/README.md"
 type: "document"
-community: "api.py"
-location: "L16"
+community: "Browser — Secure Browser Automation"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Purpose
 
 ## Connections
-- [[api.py_1]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/apipy
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

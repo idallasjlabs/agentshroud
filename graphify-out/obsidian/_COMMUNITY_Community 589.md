@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 589
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[03-data]] - document - docs/diagrams/03-data.md
-- [[10. Data Dictionary  Catalog Map]] - document - docs/diagrams/03-data.md
-- [[7. Data Flow Diagram — How Data Moves Through the System]] - document - docs/diagrams/03-data.md
-- [[8. Entity Relationship Diagram (ERD)]] - document - docs/diagrams/03-data.md
-- [[9. Data Lineage Diagram]] - document - docs/diagrams/03-data.md
-- [[AgentShroud — Data Diagrams]] - document - docs/diagrams/03-data.md
-- [[Current Status_2]] - document - docs/data/README.md
-- [[Data Dictionary  Catalog Map]] - concept - docs/diagrams/03-data.md
-- [[Data Documentation]] - document - docs/data/README.md
-- [[Data Flow Diagram]] - concept - docs/diagrams/03-data.md
-- [[Data Lineage Diagram]] - concept - docs/diagrams/03-data.md
-- [[Entity Relationship Diagram (ledger, approval_items)]] - concept - docs/diagrams/03-data.md
-- [[Planned Documents_1]] - document - docs/data/README.md
-- [[README_119]] - document - docs/data/README.md
-- [[Rendered Data Flow Diagram (PNG)]] - image - docs/diagrams/images/diagram-07-data-flow.png
-- [[Rendered ERD Diagram (PNG)]] - image - docs/diagrams/images/diagram-08-erd.png
+- [[.test_dashboard_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_bad_token_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_cookie_auth_serves_html()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_no_auth_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_token_sets_cookie_and_redirects()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_valid_cookie()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_without_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[Dashboard should set httpOnly cookie and redirect to clean URL]] - rationale - gateway/tests/test_security_fixes.py
+- [[Dashboard ws-token endpoint returns token only for cookie-authed sessions]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with invalid cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with no auth returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with valid cookie serves HTML_1]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token with bad cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token with valid cookie returns token]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token without cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=valid sets cookie and redirects to dashboard]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=wrong returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[TestDashboardCookieAuth]] - code - gateway/tests/test_security_fixes.py
+- [[TestDashboardWSToken]] - code - gateway/tests/test_security_fixes.py
+- [[asyncio_67]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 466]]
-- 1 edge to [[_COMMUNITY_Community 904]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 1602]]
+- 1 edge to [[_COMMUNITY_Community 1885]]
+- 1 edge to [[_COMMUNITY_Community 1887]]
+- 1 edge to [[_COMMUNITY_Community 1886]]
 
 ## Top bridge nodes
-- [[03-data]] - degree 6, connects to 1 community
-- [[Entity Relationship Diagram (ledger, approval_items)]] - degree 5, connects to 1 community
+- [[asyncio_67]] - degree 15, connects to 5 communities
+- [[TestDashboardCookieAuth]] - degree 7, connects to 1 community
+- [[TestDashboardWSToken]] - degree 5, connects to 1 community

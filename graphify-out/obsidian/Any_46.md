@@ -1,25 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeOAuthService"
+community: "daily_cve_report.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/daily_cve_reportpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_issue()]] - `references` [EXTRACTED]
-- [[dot-authorize()_1]] - `references` [EXTRACTED]
-- [[dot-consent_view()]] - `references` [EXTRACTED]
-- [[dot-exchange_authorization_code()_1]] - `references` [EXTRACTED]
-- [[dot-exchange_refresh_token()_1]] - `references` [EXTRACTED]
-- [[dot-get_client()_1]] - `references` [EXTRACTED]
-- [[dot-load_access_token()_1]] - `references` [EXTRACTED]
-- [[dot-load_authorization_code()_1]] - `references` [EXTRACTED]
-- [[dot-load_refresh_token()_1]] - `references` [EXTRACTED]
-- [[dot-register_client()_1]] - `references` [EXTRACTED]
+- [[check_upstream_cves()]] - `references` [EXTRACTED]
+- [[format_cve_report()]] - `references` [EXTRACTED]
+- [[format_upstream_cve_alert()]] - `references` [EXTRACTED]
+- [[run_and_send_cve_report()]] - `references` [EXTRACTED]
+- [[run_upstream_cve_check()]] - `references` [EXTRACTED]
+- [[run_upstream_cve_check_all_agents()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/daily_cve_reportpy

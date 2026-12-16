@@ -1,17 +1,20 @@
 ---
-source_file: ".opencode/agents/sf.md"
+source_file: ".opencode/agents/daedalus.md"
 type: "document"
-community: "Salesforce CLI (`sf`) Agent"
-location: "L130"
+community: "Daedalus — Concept Illustrator"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Salesforce_CLI_sf_Agent
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Output Format
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_5]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
+- [[architecture.puml (PlantUML)_7]] - `contains` [EXTRACTED]
+- [[diagramsREADME_7]] - `contains` [EXTRACTED]
+- [[flow.mmd (Mermaid)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Salesforce_CLI_sf_Agent
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

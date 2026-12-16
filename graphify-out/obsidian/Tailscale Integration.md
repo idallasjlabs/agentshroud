@@ -12,6 +12,6 @@ tags:
 # Tailscale Integration
 
 ## Connections
-- [[How It Works_2]] - `contains` [EXTRACTED]
+- [[How It Works]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Canvas_Skill

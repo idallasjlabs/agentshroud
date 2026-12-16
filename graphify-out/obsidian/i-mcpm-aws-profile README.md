@@ -11,6 +11,6 @@ tags:
 # i-mcpm-aws-profile README
 
 ## Connections
-- [[MCP AWS Profile Configuration Skill]] - `references` [EXTRACTED]
+- [[MCP AWS Profile Configuration Skill_1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/MCP_Auth_Reset_Skill

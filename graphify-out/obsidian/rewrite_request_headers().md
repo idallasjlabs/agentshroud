@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Rewrite the Host header to `new_host` and normalize Connection framing.…]] - `rationale_for` [EXTRACTED]
-- [[_handle()_4]] - `calls` [EXTRACTED]
+- [[_handle()]] - `calls` [EXTRACTED]
 - [[dashboard_bridge.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

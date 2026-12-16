@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "AgentTarget"
+community: "Request"
 location: "L115"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentTarget
+  - community/Request
 ---
 
 # disconnecting_stream()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_limit_request_body_client_disconnect_returns_clean_response()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/AgentTarget
+#graphify/code #graphify/INFERRED #community/Request

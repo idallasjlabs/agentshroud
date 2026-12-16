@@ -12,13 +12,13 @@ tags:
 # email_send_owner()
 
 ## Connections
-- [[AuthRequired_2]] - `references` [EXTRACTED]
+- [[AuthRequired_3]] - `references` [EXTRACTED]
 - [[EmailSendRequest]] - `uses` [INFERRED]
 - [[OwnerEmailRequest]] - `references` [EXTRACTED]
-- [[Request_6]] - `references` [EXTRACTED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[Send an email to the owner without exposing the recipient address in the…]] - `rationale_for` [EXTRACTED]
 - [[email_send()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
-- [[post_5]] - `references` [EXTRACTED]
+- [[post_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

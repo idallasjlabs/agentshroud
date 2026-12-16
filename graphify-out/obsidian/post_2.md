@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "installer.py"
+community: "management.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/managementpy
 ---
 
 # post
 
 ## Connections
-- [[start_install()]] - `references` [EXTRACTED]
+- [[rotate_credential()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/managementpy

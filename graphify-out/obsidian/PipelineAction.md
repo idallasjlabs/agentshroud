@@ -12,7 +12,7 @@ tags:
 # PipelineAction
 
 ## Connections
-- [[Enum_30]] - `inherits` [EXTRACTED]
+- [[Enum_15]] - `inherits` [EXTRACTED]
 - [[TestContextGuardInPipeline]] - `uses` [INFERRED]
 - [[TestContextIntegrityInPipeline]] - `uses` [INFERRED]
 - [[TestE2E01PromptGuardBlocking]] - `uses` [INFERRED]
@@ -22,7 +22,7 @@ tags:
 - [[TestPIIBlockModeInPipeline]] - `uses` [INFERRED]
 - [[_make_pipeline_result()]] - `uses` [INFERRED]
 - [[pipeline.py_1]] - `contains` [EXTRACTED]
-- [[str_13]] - `inherits` [EXTRACTED]
+- [[str_5]] - `inherits` [EXTRACTED]
 - [[test_approval_queue_enforced()]] - `uses` [INFERRED]
 - [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_clean_message_passes()]] - `uses` [INFERRED]

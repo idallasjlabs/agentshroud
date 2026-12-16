@@ -12,6 +12,6 @@ tags:
 # Is AgentShroud worth the effort?
 
 ## Connections
-- [[The Bottom Line]] - `contains` [EXTRACTED]
+- [[The Bottom Line_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Value_Proposition

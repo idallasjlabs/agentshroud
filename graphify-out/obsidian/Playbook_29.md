@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/i-system-nfr.md"
 type: "document"
-community: "Community 2160"
+community: "Community 1917"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2160
+  - community/Community_1917
 ---
 
 # Playbook
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-system-nfr — System and non-functional tester (pre-release)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2160
+#graphify/document #graphify/EXTRACTED #community/Community_1917

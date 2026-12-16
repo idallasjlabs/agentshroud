@@ -12,7 +12,7 @@ tags:
 # multi_host_test.py
 
 ## Connections
-- [[Enum_6]] - `imports_from` [EXTRACTED]
+- [[Enum_41]] - `imports_from` [EXTRACTED]
 - [[HostResult]] - `contains` [EXTRACTED]
 - [[HostStatus]] - `contains` [EXTRACTED]
 - [[MultiHostResult]] - `contains` [EXTRACTED]
@@ -20,8 +20,8 @@ tags:
 - [[_resolve_command()]] - `contains` [EXTRACTED]
 - [[build_parser()]] - `contains` [EXTRACTED]
 - [[build_ssh_argv()]] - `contains` [EXTRACTED]
-- [[classify()_2]] - `contains` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[classify()_1]] - `contains` [EXTRACTED]
+- [[main()_36]] - `contains` [EXTRACTED]
 - [[parse_hosts()]] - `contains` [EXTRACTED]
 - [[run_multi_host()]] - `contains` [EXTRACTED]
 - [[ssh_runner()]] - `contains` [EXTRACTED]

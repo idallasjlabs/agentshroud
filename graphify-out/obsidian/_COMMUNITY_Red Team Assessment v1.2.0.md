@@ -31,10 +31,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Workstream D — Sync agentsskillsMCP from `~.llm_settings` into both bots]]
 - 1 edge to [[_COMMUNITY_AgentShroud Consolidated Issues Report]]
-- 1 edge to [[_COMMUNITY_Voice Gateway Service (STTTTS WebSocket Bridge to Governed Path)]]
 - 1 edge to [[_COMMUNITY_AgentShroud v1.2.0 Master Plan]]
-- 1 edge to [[_COMMUNITY_Workstream B Security Features from Competitive Intel]]
+- 1 edge to [[_COMMUNITY_Voice Gateway Service (STTTTS WebSocket Bridge to Governed Path)]]
 - 1 edge to [[_COMMUNITY_SSH Capability Architecture Document]]
+- 1 edge to [[_COMMUNITY_Workstream B Security Features from Competitive Intel]]
 
 ## Top bridge nodes
 - [[PromptGuard Prompt Injection Defense (49 Patterns, 35+ Languages)]] - degree 5, connects to 2 communities

@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1382
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Claude Code Statusline Documentation]] - document - .claude/statusline.sh
-- [[statusline.sh]] - code - .claude/statusline.sh
-- [[statusline.sh script]] - code - .claude/statusline.sh
+- [[alert_if_critical()]] - code - docker/scripts/security-scan.sh
+- [[dockerscriptssecurity-scan.sh]] - code - docker/scripts/security-scan.sh
+- [[log()_4]] - code - docker/scripts/security-scan.sh
+- [[run_clamav()]] - code - docker/scripts/security-scan.sh
+- [[run_oscap()]] - code - docker/scripts/security-scan.sh
+- [[run_sbom()]] - code - docker/scripts/security-scan.sh
+- [[run_trivy()]] - code - docker/scripts/security-scan.sh
+- [[security-scan.sh script_1]] - code - docker/scripts/security-scan.sh
 
 ## Live Query (requires Dataview plugin)
 

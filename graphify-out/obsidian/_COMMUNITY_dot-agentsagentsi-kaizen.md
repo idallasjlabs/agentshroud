@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-kaizen]] - document - .agents/agents/i-kaizen.md
-- [[Skill kaizen_2]] - document - .agents/agents/i-kaizen.md
+- [[Skill kaizen_1]] - document - .agents/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

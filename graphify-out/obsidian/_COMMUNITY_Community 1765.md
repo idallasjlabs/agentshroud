@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1765
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[OTA API Header]] - code - firmware/voice-terminal/main/ota.h
+- [[Path Permissions]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Security & Permissions]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Tool Approval]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Trusted Folders]] - document - .github/COPILOT_CLI_SETUP.md
+- [[URL Access Control]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1765
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Security & Permissions]] - degree 5, connects to 1 community

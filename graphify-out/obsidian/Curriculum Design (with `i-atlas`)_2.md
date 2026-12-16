@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-mm.md"
+source_file: ".cursor/agents/i-mm.md"
 type: "document"
 community: "Skill: Mindmap Architect (MM)"
 location: "L256"

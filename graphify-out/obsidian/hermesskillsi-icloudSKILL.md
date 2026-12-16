@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-icloud/SKILL.md
 
 ## Connections
-- [[iCloud Services]] - `contains` [EXTRACTED]
+- [[iCloud Services_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services

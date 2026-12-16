@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1332
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_4]] - document - .omp/agents/sec-defense.md
-- [[Audit Procedure_4]] - document - .omp/agents/sec-defense.md
-- [[Critical Rules_13]] - document - .omp/agents/sec-defense.md
-- [[Heat Map Legend_4]] - document - .omp/agents/sec-defense.md
-- [[Infrastructure_8]] - document - .omp/agents/sec-defense.md
-- [[Loss Categories_4]] - document - .omp/agents/sec-defense.md
-- [[Methodology_4]] - document - .omp/agents/sec-defense.md
-- [[Output Format_67]] - document - .omp/agents/sec-defense.md
-- [[Phase 1 Code-Level Module Audit_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 2 Heat Map Reconstruction_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 3 Integration Gap Analysis_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 4 Configuration Audit_4]] - document - .omp/agents/sec-defense.md
-- [[Phase 5 Steve Hay's Specific Probes_4]] - document - .omp/agents/sec-defense.md
-- [[Unsafe Control Actions (UCAs)_4]] - document - .omp/agents/sec-defense.md
-- [[sec-defense_2]] - document - .omp/agents/sec-defense.md
+- [[.test_api_endpoint_allowed()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_docs_allowed()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_github_allowed()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_https_allowed()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_news_site_allowed()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_public_ip_allowed()]] - code - gateway/tests/test_url_analyzer.py
+- [[.test_stackoverflow_allowed()]] - code - gateway/tests/test_url_analyzer.py
+- [[Ensure normal browsing URLs pass through.]] - rationale - gateway/tests/test_url_analyzer.py
+- [[TestLegitimateURLsAllowed]] - code - gateway/tests/test_url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +24,10 @@ members: 15
 TABLE source_file, type FROM #community/Community_1332
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1093]]
+- 1 edge to [[_COMMUNITY_Community 1248]]
+
+## Top bridge nodes
+- [[TestLegitimateURLsAllowed]] - degree 10, connects to 2 communities

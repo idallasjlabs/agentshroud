@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 601
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[1. Clone the Repository]] - document - docs/operations/linux.md
-- [[2. Install Docker]] - document - docs/operations/linux.md
-- [[3. Set Up Secrets]] - document - docs/operations/linux.md
-- [[4. Configure AgentShroud]] - document - docs/operations/linux.md
-- [[5. Build and Start]] - document - docs/operations/linux.md
-- [[6. Verify]] - document - docs/operations/linux.md
-- [[Architecture Notes]] - document - docs/operations/linux.md
-- [[Deploying AgentShroud on Linux (x86_64  aarch64)]] - document - docs/operations/linux.md
-- [[Firewall]] - document - docs/operations/linux.md
-- [[Fresh Install]] - document - docs/operations/linux.md
-- [[Non-Root User]] - document - docs/operations/linux.md
-- [[Prerequisites_4]] - document - docs/operations/linux.md
-- [[Systemd Service for Auto-Start]] - document - docs/operations/linux.md
-- [[Updating to Latest Release]] - document - docs/operations/linux.md
-- [[VPS Deployment Notes]] - document - docs/operations/linux.md
-- [[linux]] - document - docs/operations/linux.md
+- [[.agentsagentsi-qa]] - document - .agents/agents/i-qa.md
+- [[A. AWS Glue Jobs_3]] - document - .agents/agents/i-qa.md
+- [[B. AWS Step Functions_3]] - document - .agents/agents/i-qa.md
+- [[C. AWS Athena_3]] - document - .agents/agents/i-qa.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_3]] - document - .agents/agents/i-qa.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_3]] - document - .agents/agents/i-qa.md
+- [[F. IAM Policies_3]] - document - .agents/agents/i-qa.md
+- [[G. Tailscale  Network_3]] - document - .agents/agents/i-qa.md
+- [[General Rules_3]] - document - .agents/agents/i-qa.md
+- [[H. Service Control for Production Testing_3]] - document - .agents/agents/i-qa.md
+- [[H.1 Pause Glue Jobs Before Testing_3]] - document - .agents/agents/i-qa.md
+- [[H.2 Pause Step Functions Before Testing_3]] - document - .agents/agents/i-qa.md
+- [[H.3 Database Tables for Test Data_3]] - document - .agents/agents/i-qa.md
+- [[H.4 Cleanup Verification Checklist_3]] - document - .agents/agents/i-qa.md
+- [[Objective_9]] - document - .agents/agents/i-qa.md
+- [[Output Format_90]] - document - .agents/agents/i-qa.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_3]] - document - .agents/agents/i-qa.md
+- [[Role_243]] - document - .agents/agents/i-qa.md
+- [[Skill Quality Assurance (QA)_3]] - document - .agents/agents/i-qa.md
+- [[Testing Hierarchy_3]] - document - .agents/agents/i-qa.md
 
 ## Live Query (requires Dataview plugin)
 

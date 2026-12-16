@@ -13,13 +13,13 @@ members: 25
 - [[__getattr__()]] - code - gateway/tests/test_edge_fuzz.py
 - [[_keys()]] - code - gateway/tests/test_edge_fuzz.py
 - [[boom()_15]] - code - gateway/tests/test_edge_fuzz.py
-- [[fixture_135]] - code
+- [[fixture_114]] - code
 - [[given]] - code
 - [[handler()_6]] - code - gateway/tests/test_edge_fuzz.py
 - [[inner()]] - code - gateway/tests/test_edge_fuzz.py
 - [[method()_1]] - code - gateway/tests/test_edge_fuzz.py
 - [[no_exec()]] - code - gateway/tests/test_edge_fuzz.py
-- [[parametrize_31]] - code
+- [[parametrize_28]] - code
 - [[permissive()]] - code - gateway/tests/test_edge_fuzz.py
 - [[test_control_characters_rejected_in_single_line_fields()]] - code - gateway/tests/test_edge_fuzz.py
 - [[test_control_characters_rejected_in_task()]] - code - gateway/tests/test_edge_fuzz.py
@@ -42,11 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_service.py]]
-- 3 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 1 edge to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 6 edges to [[_COMMUNITY_EnvelopeSigner]]
+- 3 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_descriptors.py]]
+- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 
 ## Top bridge nodes
 - [[test_edge_fuzz.py]] - degree 20, connects to 5 communities

@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1931
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[1. GitHub MCP_3]] - document - .github/agents/i-mcpm.agent.md
-- [[2. Atlassian MCP (Jira + Confluence)_3]] - document - .github/agents/i-mcpm.agent.md
-- [[3. AWS API MCP_3]] - document - .github/agents/i-mcpm.agent.md
-- [[Authentication Issues_4]] - document - .github/agents/i-mcpm.agent.md
-- [[Available MCP Servers_3]] - document - .github/agents/i-mcpm.agent.md
-- [[Common Errors_3]] - document - .github/agents/i-mcpm.agent.md
-- [[MCP Troubleshooting_3]] - document - .github/agents/i-mcpm.agent.md
-- [[Role_128]] - document - .github/agents/i-mcpm.agent.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - document - .github/agents/i-mcpm.agent.md
-- [[i-mcpm.agent]] - document - .github/agents/i-mcpm.agent.md
+- [[6. Competitive Landscape]] - document - docs/papers/agentshroud-whitepaper.md
+- [[6.1 Market Overview]] - document - docs/papers/agentshroud-whitepaper.md
+- [[6.2 Comparison Table]] - document - docs/papers/agentshroud-whitepaper.md
+- [[6.3 Key Differentiators]] - document - docs/papers/agentshroud-whitepaper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +19,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_1931
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 371]]
+
+## Top bridge nodes
+- [[6. Competitive Landscape]] - degree 4, connects to 1 community

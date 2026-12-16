@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_edge.py"
+community: "ScanResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/ScanResult
 ---
 
 # ValueError
 
 ## Connections
-- [[ProfileError]] - `inherits` [EXTRACTED]
+- [[SkillScanError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/ScanResult

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1723
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Gemini Semantic Extraction Backend]] - concept - docker/config/openclaw/skills/graphify/SKILL.md
+- [[ADR-001-proxy-layer-inversion]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
+- [[ADR-001 Proxy-layer inversion model]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
+- [[Alternatives rejected]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
+- [[Decision_4]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
+- [[Rationale]] - document - docs/adr/ADR-001-proxy-layer-inversion.md
 
 ## Live Query (requires Dataview plugin)
 

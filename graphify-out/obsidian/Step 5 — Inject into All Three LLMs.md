@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/i-session-prompt.md"
+source_file: ".github/agents/i-session-prompt.agent.md"
 type: "document"
 community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L120"
+location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED

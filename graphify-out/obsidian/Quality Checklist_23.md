@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/mnemosyne.md"
+source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
-community: "Community 1987"
-location: "L103"
+community: "Community 1279"
+location: "L127"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1987
+  - community/Community_1279
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1987
+#graphify/document #graphify/EXTRACTED #community/Community_1279

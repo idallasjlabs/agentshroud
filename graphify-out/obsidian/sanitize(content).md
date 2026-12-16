@@ -12,6 +12,6 @@ tags:
 # sanitize(content)
 
 ## Connections
-- [[Function Details_6]] - `contains` [EXTRACTED]
+- [[Function Details_25]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/sanitizerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "rationale"
-community: "Community 2048"
-location: "L75"
+community: "Community 3"
+location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2048
+  - community/Community_3
 ---
 
 # ``"read"``/``"write"`` when the vendor may call ``tool``, else ``None``.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.tool_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2048
+#graphify/rationale #graphify/EXTRACTED #community/Community_3

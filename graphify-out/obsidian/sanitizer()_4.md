@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_integration.py"
+source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L60"
+community: "test_e2e_watchtower.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/test_e2e_watchtowerpy
 ---
 
 # sanitizer()
 
 ## Connections
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_76]] - `references` [EXTRACTED]
-- [[test_security_integration.py]] - `contains` [EXTRACTED]
+- [[fixture_105]] - `references` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

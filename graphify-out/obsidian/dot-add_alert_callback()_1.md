@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Add a callback function for alerts.]] - `rationale_for` [EXTRACTED]
 - [[MultiTurnTracker]] - `method` [EXTRACTED]
-- [[callable]] - `references` [EXTRACTED]
+- [[callable_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

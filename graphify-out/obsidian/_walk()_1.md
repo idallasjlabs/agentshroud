@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/proxy/mcp_proxy.py"
+source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "._extract_egress_targets"
-location: "L279"
+community: "PermissionCheck"
+location: "L513"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_extract_egress_targets
+  - community/PermissionCheck
 ---
 
 # _walk()
 
 ## Connections
-- [[dot-_extract_egress_targets()]] - `contains` [EXTRACTED]
-- [[_add()]] - `calls` [EXTRACTED]
+- [[dot-check_tool_parameters()]] - `contains` [EXTRACTED]
 - [[_walk()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_extract_egress_targets
+#graphify/code #graphify/EXTRACTED #community/PermissionCheck

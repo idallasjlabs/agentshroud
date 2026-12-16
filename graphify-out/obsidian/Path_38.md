@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "get_trivy_image_summaries"
+community: "MCPPolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_trivy_image_summaries
+  - community/MCPPolicyEngine
 ---
 
 # Path
 
 ## Connections
-- [[_write_image_report()]] - `references` [EXTRACTED]
+- [[_write()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_trivy_image_summaries
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

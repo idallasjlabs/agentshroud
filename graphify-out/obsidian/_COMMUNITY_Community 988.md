@@ -1,33 +1,26 @@
 ---
 type: community
-members: 20
+members: 13
 ---
 
 # Community 988
 
-**Members:** 20 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[A. AWS Glue Jobs_4]] - document - .omp/agents/i-qa.md
-- [[B. AWS Step Functions_4]] - document - .omp/agents/i-qa.md
-- [[C. AWS Athena_4]] - document - .omp/agents/i-qa.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_4]] - document - .omp/agents/i-qa.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_4]] - document - .omp/agents/i-qa.md
-- [[F. IAM Policies_4]] - document - .omp/agents/i-qa.md
-- [[G. Tailscale  Network_4]] - document - .omp/agents/i-qa.md
-- [[General Rules_4]] - document - .omp/agents/i-qa.md
-- [[H. Service Control for Production Testing_4]] - document - .omp/agents/i-qa.md
-- [[H.1 Pause Glue Jobs Before Testing_4]] - document - .omp/agents/i-qa.md
-- [[H.2 Pause Step Functions Before Testing_4]] - document - .omp/agents/i-qa.md
-- [[H.3 Database Tables for Test Data_4]] - document - .omp/agents/i-qa.md
-- [[H.4 Cleanup Verification Checklist_4]] - document - .omp/agents/i-qa.md
-- [[Objective_9]] - document - .omp/agents/i-qa.md
-- [[Output Format_63]] - document - .omp/agents/i-qa.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_4]] - document - .omp/agents/i-qa.md
-- [[Role_172]] - document - .omp/agents/i-qa.md
-- [[Skill Quality Assurance (QA)_4]] - document - .omp/agents/i-qa.md
-- [[Testing Hierarchy_4]] - document - .omp/agents/i-qa.md
-- [[i-qa_2]] - document - .omp/agents/i-qa.md
+- [[.cursoragentsi-session-prompt]] - document - .cursor/agents/i-session-prompt.md
+- [[Re-injection Command (for reference)_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Role_38]] - document - .cursor/agents/i-session-prompt.md
+- [[Rules_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 1 — Survey the Repo_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 2 — Answer Six Questions_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 3 — Write SESSION_PROMPT_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 4 — Write the File_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 5 — Inject into All Three LLMs_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 6 — Confirm_1]] - document - .cursor/agents/i-session-prompt.md
+- [[Trigger_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Workflow Survey → Draft → Inject → Confirm_1]] - document - .cursor/agents/i-session-prompt.md
 
 ## Live Query (requires Dataview plugin)
 

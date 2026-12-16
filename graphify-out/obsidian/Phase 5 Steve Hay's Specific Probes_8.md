@@ -1,12 +1,12 @@
 ---
-source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 692"
+community: "Community 853"
 location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_692
+  - community/Community_853
 ---
 
 # Phase 5: Steve Hay's Specific Probes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_692
+#graphify/document #graphify/EXTRACTED #community/Community_853

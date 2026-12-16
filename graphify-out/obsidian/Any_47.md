@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeOAuthService"
+community: "test_agent_cve_registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/test_agent_cve_registrypy
 ---
 
 # Any
 
 ## Connections
-- [[_methods()]] - `references` [EXTRACTED]
+- [[get_agent_cve_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/test_agent_cve_registrypy

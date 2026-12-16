@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-value-stream-mapping/SKILL.md
 
 ## Connections
-- [[Skill value-stream-mapping_1]] - `contains` [EXTRACTED]
+- [[Skill value-stream-mapping_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/hermes/skills/i-value-stream-mapping/SKILLmd

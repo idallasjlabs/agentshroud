@@ -1,27 +1,34 @@
 ---
 type: community
-members: 14
+members: 21
 ---
 
 # AgentShroud™ Brand Guidelines
 
-**Members:** 14 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AgentShroud™ Brand Guidelines]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Brand Identity]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Colors]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Communication Templates]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Elevator pitch]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Key Messaging]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[License]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Logo Usage_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[One-liner]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Social Handles]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Trademark]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Voice & Tone]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[What it is NOT]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[workspaceBRAND]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[AgentShroud Transparent Logo (SVG)]] - image - branding/logos/svg/logo-transparent.svg
+- [[AgentShroud™ Brand Guidelines]] - document - BRAND.md
+- [[BRAND]] - document - BRAND.md
+- [[Brand Identity_1]] - document - BRAND.md
+- [[Colors]] - document - BRAND.md
+- [[Communication Templates]] - document - BRAND.md
+- [[Contact_2]] - document - docs/project/legal/TRADEMARK.md
+- [[Elevator pitch]] - document - BRAND.md
+- [[Key Messaging]] - document - BRAND.md
+- [[License_8]] - document - BRAND.md
+- [[Logo Usage_1]] - document - BRAND.md
+- [[One-liner]] - document - BRAND.md
+- [[Social Handles]] - document - BRAND.md
+- [[Standard Footer]] - document - docs/project/legal/TRADEMARK.md
+- [[TRADEMARK_1]] - document - docs/project/legal/TRADEMARK.md
+- [[Trademark]] - document - BRAND.md
+- [[Trademark Details]] - document - docs/project/legal/TRADEMARK.md
+- [[Trademark Notice_3]] - document - docs/project/legal/TRADEMARK.md
+- [[Usage Guidelines_1]] - document - docs/project/legal/TRADEMARK.md
+- [[Voice & Tone_9]] - document - BRAND.md
+- [[What it is NOT]] - document - BRAND.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +36,11 @@ members: 14
 TABLE source_file, type FROM #community/AgentShroud_Brand_Guidelines
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_README]]
+- 1 edge to [[_COMMUNITY_AgentShroud™ Security Policy]]
+
+## Top bridge nodes
+- [[TRADEMARK_1]] - degree 3, connects to 1 community
+- [[Trademark]] - degree 2, connects to 1 community

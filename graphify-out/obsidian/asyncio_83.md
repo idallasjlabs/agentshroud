@@ -1,26 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "HTTPConnectProxy"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/ApprovalRequest
 ---
 
 # asyncio
 
 ## Connections
-- [[test_blocked_domain_is_tracked_in_recent()]] - `references` [EXTRACTED]
-- [[test_connect_blocked_domain_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_denied_by_egress_filter_returns_403()]] - `references` [EXTRACTED]
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - `references` [EXTRACTED]
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `references` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports` [EXTRACTED]
-- [[test_malformed_request_line_returns_400()]] - `references` [EXTRACTED]
-- [[test_non_connect_method_returns_405()]] - `references` [EXTRACTED]
-- [[test_ssrf_attempt_returns_403()]] - `references` [EXTRACTED]
-- [[test_system_bypass_domain_logs_external_decision()]] - `references` [EXTRACTED]
-- [[test_system_bypass_without_egress_filter()]] - `references` [EXTRACTED]
+- [[dot-test_both_owner_dm_and_group_notified()]] - `references` [EXTRACTED]
+- [[dot-test_default_send_stub_returns_ok()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_no_group_side_effect()]] - `references` [EXTRACTED]
+- [[dot-test_dm_approval_routes_only_to_owner()]] - `references` [EXTRACTED]
+- [[dot-test_group_chat_receives_thread_reply()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_contains_action_type()]] - `references` [EXTRACTED]
+- [[dot-test_owner_dm_references_group_chat_id()]] - `references` [EXTRACTED]
+- [[dot-test_owner_receives_dm_for_group_approval()]] - `references` [EXTRACTED]
+- [[dot-test_route_approval_auto_detects_group_context()]] - `references` [EXTRACTED]
+- [[dot-test_router_works_without_send_fn()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

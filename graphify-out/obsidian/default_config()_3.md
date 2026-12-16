@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_file_sandbox.py"
+source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "FileSandbox"
-location: "L19"
+community: "DifferentialPIIDetector"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/DifferentialPIIDetector
 ---
 
 # default_config()
 
 ## Connections
-- [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[fixture_49]] - `references` [EXTRACTED]
-- [[test_file_sandbox.py]] - `contains` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `uses` [INFERRED]
+- [[fixture_118]] - `references` [EXTRACTED]
+- [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

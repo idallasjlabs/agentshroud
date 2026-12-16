@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "code"
-community: "TestServiceManagerGetLogs"
+community: "ServiceManager"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestServiceManagerGetLogs
+  - community/ServiceManager
 ---
 
 # .test_get_logs_module_filter_case_insensitive()
@@ -15,4 +15,4 @@ tags:
 - [[TestServiceManagerGetLogs]] - `method` [EXTRACTED]
 - [[asyncio_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestServiceManagerGetLogs
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

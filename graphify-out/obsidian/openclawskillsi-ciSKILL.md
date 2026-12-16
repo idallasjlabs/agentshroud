@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-ci/SKILL.md
 
 ## Connections
-- [[Skill ci_7]] - `contains` [EXTRACTED]
+- [[Skill ci_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

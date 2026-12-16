@@ -12,12 +12,12 @@ tags:
 # Hermes — Reference Verifier
 
 ## Connections
-- [[Input Requirements_32]] - `contains` [EXTRACTED]
-- [[Output Format_47]] - `contains` [EXTRACTED]
-- [[Persona_26]] - `contains` [EXTRACTED]
-- [[Quality Checklist_32]] - `contains` [EXTRACTED]
-- [[Role_98]] - `contains` [EXTRACTED]
-- [[System Prompt_26]] - `contains` [EXTRACTED]
+- [[Input Requirements_27]] - `contains` [EXTRACTED]
+- [[Output Format_35]] - `contains` [EXTRACTED]
+- [[Persona_27]] - `contains` [EXTRACTED]
+- [[Quality Checklist_27]] - `contains` [EXTRACTED]
+- [[Role_72]] - `contains` [EXTRACTED]
+- [[System Prompt_27]] - `contains` [EXTRACTED]
 - [[hermesSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

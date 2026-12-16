@@ -12,6 +12,6 @@ tags:
 # hermes/agents/openclaw-identity.md
 
 ## Connections
-- [[IDENTITY.md - Who I Am_1]] - `contains` [EXTRACTED]
+- [[IDENTITY.md - Who I Am]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/IDENTITYmd_-_Who_I_Am

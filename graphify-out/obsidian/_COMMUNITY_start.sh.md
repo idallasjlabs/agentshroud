@@ -13,7 +13,7 @@ members: 32
 - [[Env-split cron reconciliation (AGENTSHROUD_PROD_CRON_KEEP)]] - rationale - docker/bots/hermes/init-config.sh
 - [[First-boot gateway-default s6 service auto-start]] - rationale - docker/bots/hermes/init-config.sh
 - [[HERMES_HOME]] - code - docker/bots/hermes/start.sh
-- [[HOME_1]] - code - docker/bots/hermes/start.sh
+- [[HOME]] - code - docker/bots/hermes/start.sh
 - [[Hermes cron garbled output — nemotron exhausted budget on monologue; pinned to gemma-4-26b-a4b-it]] - rationale - CHANGELOG.md
 - [[MCP servers reconciliation from mcpservers.json into config.yaml]] - rationale - docker/bots/hermes/init-config.sh
 - [[Missing-secret visibility banner (expected secrets loop)]] - rationale - docker/bots/hermes/start.sh

@@ -1,25 +1,30 @@
 ---
 source_file: ""
 type: "code"
-community: "ProxyResult"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/AgentTarget
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_body_agent_id_used_when_header_missing()]] - `references` [EXTRACTED]
-- [[dot-test_clean_tool_call_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_empty_parameters_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_header_user_id_overrides_body_agent_id()]] - `references` [EXTRACTED]
-- [[dot-test_injection_in_parameters_blocked()]] - `references` [EXTRACTED]
-- [[dot-test_invalid_header_identity_rejected()]] - `references` [EXTRACTED]
-- [[dot-test_missing_required_fields_returns_422()]] - `references` [EXTRACTED]
-- [[dot-test_owner_body_identity_rejected_without_header()]] - `references` [EXTRACTED]
-- [[dot-test_requires_auth()_1]] - `references` [EXTRACTED]
-- [[dot-test_response_includes_processing_time()]] - `references` [EXTRACTED]
+- [[test_approval_decision_valid()]] - `references` [EXTRACTED]
+- [[test_approval_request_valid()]] - `references` [EXTRACTED]
+- [[test_forward_request_valid()]] - `references` [EXTRACTED]
+- [[test_forward_request_validation_empty_content()]] - `references` [EXTRACTED]
+- [[test_forward_request_validation_invalid_source()]] - `references` [EXTRACTED]
+- [[test_global_exception_handler()]] - `references` [EXTRACTED]
+- [[test_global_exception_handler_http_exception()]] - `references` [EXTRACTED]
+- [[test_lifespan_initialization()]] - `references` [EXTRACTED]
+- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - `references` [EXTRACTED]
+- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - `references` [EXTRACTED]
+- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - `references` [EXTRACTED]
+- [[test_log_requests_middleware()]] - `references` [EXTRACTED]
+- [[test_security_headers_middleware_catches_exception_group()]] - `references` [EXTRACTED]
+- [[test_security_headers_middleware_normal_response()]] - `references` [EXTRACTED]
+- [[test_security_headers_middleware_reraises_non_group()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

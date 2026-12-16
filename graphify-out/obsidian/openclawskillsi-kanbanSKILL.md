@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-kanban/SKILL.md
 
 ## Connections
-- [[Skill kanban_7]] - `contains` [EXTRACTED]
+- [[Skill kanban]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

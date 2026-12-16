@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/i-mcpm-aws-profile.md"
+source_file: ".agents/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
 community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
-location: "L145"
+location: "L143"
 tags:
   - graphify/document
   - graphify/EXTRACTED

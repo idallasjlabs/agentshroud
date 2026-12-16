@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "lifespan.py"
 location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/lifespanpy
 ---
 
 # TestMCPProxyConfigLoading
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_proxy_allowed_domains_parsed_from_yaml()]] - `method` [EXTRACTED]
 - [[test_mcp_result_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

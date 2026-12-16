@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 822
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[.__init__()_180]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.__init__()_181]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.close()_19]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.close()_20]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.drain()_3]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.readline()_1]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.write()_3]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[First readline returns the request line; the next stalls.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[_CloseRaisesTargetWriter]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_DummyTargetWriter_1]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_HeaderTimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[start() binds a real loopback server; a client gets a parsed response;     stop(]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[test_start_serves_and_stop_closes_loopback()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[Canonical request (copy-paste `curl` to validate before building Shortcuts)]] - document - shortcuts/README.md
+- [[Content-type quick reference]] - document - shortcuts/README.md
+- [[Contract verification (automated)]] - document - shortcuts/README.md
+- [[One-time setup (do this first)]] - document - shortcuts/README.md
+- [[Recipe A — Share Sheet text  URL]] - document - shortcuts/README.md
+- [[Recipe B — Siri voice capture (Hey Siri, send to AgentShroud)]] - document - shortcuts/README.md
+- [[Recipe C — Screenshot relay (OCR text)]] - document - shortcuts/README.md
+- [[Recipe D — Clipboard relay (macOS menu bar  iOS)]] - document - shortcuts/README.md
+- [[Recipe E — Share Sheet photo relay]] - document - shortcuts/README.md
+- [[Request body — `ForwardRequest`]] - document - shortcuts/README.md
+- [[Response body — `ForwardResponse`]] - document - shortcuts/README.md
+- [[Status_5]] - document - shortcuts/README.md
+- [[The `forward` contract (authoritative)]] - document - shortcuts/README.md
+- [[Troubleshooting_51]] - document - shortcuts/README.md
+- [[iOS  macOS Shortcuts — Relay to AgentShroud]] - document - shortcuts/README.md
+- [[shortcutsREADME]] - document - shortcuts/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +31,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_822
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 120]]
-- 6 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-
-## Top bridge nodes
-- [[_DummyTargetWriter_1]] - degree 9, connects to 3 communities
-- [[_HeaderTimeoutReader]] - degree 8, connects to 3 communities
-- [[_CloseRaisesTargetWriter]] - degree 6, connects to 3 communities
-- [[test_start_serves_and_stop_closes_loopback()]] - degree 8, connects to 2 communities
-- [[.close()_20]] - degree 3, connects to 1 community

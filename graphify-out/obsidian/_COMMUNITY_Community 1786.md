@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1786
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Gateway OpenAPI Spec]] - document - gateway/openapi.json
+- [[check()_6]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[run_block()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[test_hermes_edge_delegate_profile.sh]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[test_hermes_edge_delegate_profile.sh script]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[yaml_get()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
 
 ## Live Query (requires Dataview plugin)
 

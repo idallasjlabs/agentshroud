@@ -1,43 +1,36 @@
 ---
 type: community
-members: 30
+members: 23
 ---
 
 # Community 504
 
-**Members:** 30 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Action requires approval but none granted_5]] - document - .opencode/agents/browser.md
-- [[Browser timeout_5]] - document - .opencode/agents/browser.md
-- [[CAPTCHA detected_5]] - document - .opencode/agents/browser.md
-- [[Rate limit exceeded_5]] - document - .opencode/agents/browser.md
-- [[URL not in allowlist_5]] - document - .opencode/agents/browser.md
-- [[1. Always Specify Risk Level_5]] - document - .opencode/agents/browser.md
-- [[2. Use Allowlisting Liberally_5]] - document - .opencode/agents/browser.md
-- [[3. Take Screenshots for Audit Trail_5]] - document - .opencode/agents/browser.md
-- [[4. Handle CAPTCHAs Gracefully_5]] - document - .opencode/agents/browser.md
-- [[5. Never Extract Credentials_5]] - document - .opencode/agents/browser.md
-- [[Approval Integration_5]] - document - .opencode/agents/browser.md
-- [[Audit Logging_5]] - document - .opencode/agents/browser.md
-- [[Best Practices_10]] - document - .opencode/agents/browser.md
-- [[Browser — Secure Browser Automation_6]] - document - .opencode/agents/browser.md
-- [[Click Element_5]] - document - .opencode/agents/browser.md
-- [[Core Security Principles_5]] - document - .opencode/agents/browser.md
-- [[Example Apple ID Creation (Semi-Automated)_5]] - document - .opencode/agents/browser.md
-- [[Extract Data_5]] - document - .opencode/agents/browser.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_5]] - document - .opencode/agents/browser.md
-- [[Fill Form_5]] - document - .opencode/agents/browser.md
-- [[Limitations_5]] - document - .opencode/agents/browser.md
-- [[Navigate to URL_5]] - document - .opencode/agents/browser.md
-- [[Risk Levels_5]] - document - .opencode/agents/browser.md
-- [[Security Architecture_5]] - document - .opencode/agents/browser.md
-- [[Security Configuration_5]] - document - .opencode/agents/browser.md
-- [[Security Guarantees_5]] - document - .opencode/agents/browser.md
-- [[Take Screenshot_5]] - document - .opencode/agents/browser.md
-- [[Troubleshooting_21]] - document - .opencode/agents/browser.md
-- [[Usage_53]] - document - .opencode/agents/browser.md
-- [[browser_3]] - document - .opencode/agents/browser.md
+- [[1. Install Dependencies]] - document - gateway/README.md
+- [[2. Configure]] - document - gateway/README.md
+- [[3. Run]] - document - gateway/README.md
+- [[4. Test]] - document - gateway/README.md
+- [[Approval Queue_1]] - document - gateway/README.md
+- [[Authentication_3]] - document - gateway/README.md
+- [[Data Ledger]] - document - gateway/README.md
+- [[Dependency Graph_1]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Dependency Graph]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Features_5]] - document - gateway/README.md
+- [[Gateway Layer]] - document - gateway/README.md
+- [[Gateway Module Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Gateway Startup Initialization Order]] - concept - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Implementation Status_3]] - document - gateway/README.md
+- [[Ingest API]] - document - gateway/README.md
+- [[Key Initialization Order (main.py lifespan)]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[PII Sanitizer]] - document - gateway/README.md
+- [[Python Package Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Related Notes_69]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Setup_11]] - document - gateway/README.md
+- [[Structure_2]] - document - gateway/README.md
+- [[Tech Stack_1]] - document - gateway/README.md
+- [[gatewayREADME]] - document - gateway/README.md
 
 ## Live Query (requires Dataview plugin)
 

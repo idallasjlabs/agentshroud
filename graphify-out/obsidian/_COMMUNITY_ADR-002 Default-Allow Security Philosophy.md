@@ -10,15 +10,15 @@ members: 11
 ## Members
 - [[ADR-002-default-allow-security-philosophy]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
 - [[ADR-002 Default-Allow Security Philosophy]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Consequences_5]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Context_9]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Decision_8]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Consequences_2]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Context_2]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Decision_3]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
 - [[Evaluation Criteria]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
 - [[Implementation Approach]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Mitigation Strategies_1]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Negative Consequences_4]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Positive Consequences_4]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Status_8]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Mitigation Strategies]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Negative Consequences_2]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Positive Consequences_2]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Status_2]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
 
 ## Live Query (requires Dataview plugin)
 

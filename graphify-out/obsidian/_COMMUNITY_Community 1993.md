@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1993
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Hermes — Reference Verifier_1]] - document - .agents/skills/hermes/SKILL.md
-- [[Input Requirements_15]] - document - .agents/skills/hermes/SKILL.md
-- [[Output Format_17]] - document - .agents/skills/hermes/SKILL.md
-- [[Persona_11]] - document - .agents/skills/hermes/SKILL.md
-- [[Quality Checklist_13]] - document - .agents/skills/hermes/SKILL.md
-- [[Role_43]] - document - .agents/skills/hermes/SKILL.md
-- [[SKILL_8]] - document - .agents/skills/hermes/SKILL.md
-- [[System Prompt_11]] - document - .agents/skills/hermes/SKILL.md
+- [[.test_form_outbound_pipeline_called_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form-encoded sendMessage bodies must also be scanned by the pipeline.…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_11]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +18,11 @@ members: 8
 TABLE source_file, type FROM #community/Community_1993
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_form_outbound_pipeline_called_when_available()]] - degree 5, connects to 3 communities

@@ -16,9 +16,9 @@ tags:
 - [[Operator-ready risk summary with plain-English bullets and per-user risk map…]] - `rationale_for` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[build_correlation_summary()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

@@ -28,7 +28,7 @@ members: 25
 - [[Root cause of dev-side instability, found 0653 EDT lazydocker connection leak]] - document - INCIDENT_2026-10-16_conduit-outage.md
 - [[Root cause of the broken chat since Sunday Nemotron + the Qwen-only `no_think` suffix (prod, 0710 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
 - [[Still open for Sunday (not changed today)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Trigger_9]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Trigger_3]] - document - INCIDENT_2026-10-16_conduit-outage.md
 - [[Verified working (dev side)]] - document - INCIDENT_2026-10-16_conduit-outage.md
 - [[What prod should document separately]] - document - INCIDENT_2026-10-16_conduit-outage.md
 - [[Why a blanket revert to Oct 10 was not done (for the record)]] - document - INCIDENT_2026-10-16_conduit-outage.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "TestGroupMemoryWriteACL"
+community: "test_shared_memory_write_acl.py"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestGroupMemoryWriteACL
+  - community/test_shared_memory_write_aclpy
 ---
 
 # .test_owner_write_succeeds()
@@ -15,4 +15,4 @@ tags:
 - [[TestGroupMemoryWriteACL]] - `method` [EXTRACTED]
 - [[The owner may write into any group's memory.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestGroupMemoryWriteACL
+#graphify/code #graphify/EXTRACTED #community/test_shared_memory_write_aclpy

@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/hermes/skills/i-production/README.md"
+source_file: ".agents/skills/i-production/README.md"
 type: "document"
 community: "Incident Response (INCIDENT)"
 location: "L1"
@@ -12,9 +12,9 @@ tags:
 # Incident Response (INCIDENT)
 
 ## Connections
-- [[Purpose_43]] - `contains` [EXTRACTED]
-- [[Related Skills_9]] - `contains` [EXTRACTED]
-- [[Usage_10]] - `contains` [EXTRACTED]
-- [[hermesskillsi-productionREADME]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-productionREADME]] - `contains` [EXTRACTED]
+- [[Purpose_58]] - `contains` [EXTRACTED]
+- [[Related Skills_21]] - `contains` [EXTRACTED]
+- [[Usage_28]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Incident_Response_INCIDENT

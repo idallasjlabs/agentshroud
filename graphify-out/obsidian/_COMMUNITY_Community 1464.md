@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1464
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SKILL_102]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
-- [[Skill kanban_6]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
+- [[Deployment Matrix  (Direct to Prod)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[GitHub Actions Best Practices]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Quality Gates  (execution order)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Review Flags  (block the merge)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Role_18]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[Skill CICD Pipeline Advisor (CICD)]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
+- [[openclawskillsi-cicdSKILL]] - document - docker/config/openclaw/skills/i-cicd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1464
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 151]]
+
+## Top bridge nodes
+- [[Skill CICD Pipeline Advisor (CICD)]] - degree 7, connects to 1 community

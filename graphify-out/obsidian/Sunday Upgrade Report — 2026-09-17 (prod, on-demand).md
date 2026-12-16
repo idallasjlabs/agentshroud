@@ -11,7 +11,7 @@ tags:
 # Sunday Upgrade Report — 2026-09-17 (prod, on-demand)
 
 ## Connections
-- [[1. Summary line_8]] - `contains` [EXTRACTED]
+- [[1. Summary line_7]] - `contains` [EXTRACTED]
 - [[10. Jira — unavailable this run]] - `contains` [EXTRACTED]
 - [[11. Verification evidence]] - `contains` [EXTRACTED]
 - [[12. Breaking changes  manual follow-ups]] - `contains` [EXTRACTED]

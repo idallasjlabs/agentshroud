@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustConfig"
+community: "ApprovalRequest"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/ApprovalRequest
 ---
 
 # fixture
 
 ## Connections
-- [[manager()_4]] - `references` [EXTRACTED]
-- [[strict_config()_3]] - `references` [EXTRACTED]
-- [[strict_manager()]] - `references` [EXTRACTED]
-- [[trust_db()]] - `references` [EXTRACTED]
+- [[mock_send_message()]] - `references` [EXTRACTED]
+- [[router()_3]] - `references` [EXTRACTED]
+- [[router_with_sent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustConfig
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest

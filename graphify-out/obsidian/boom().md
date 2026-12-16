@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_session_manager.py"
+source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "TestAtomicRegistryWrites"
-location: "L384"
+community: "TestIsContainerRunning"
+location: "L861"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/TestAtomicRegistryWrites
+  - graphify/EXTRACTED
+  - community/TestIsContainerRunning
 ---
 
 # boom()
 
 ## Connections
-- [[dot-test_atomic_save_never_leaves_partial_registry_on_crash()]] - `indirect_call` [INFERRED]
+- [[dot-test_containerized_fallback_evidence()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestAtomicRegistryWrites
+#graphify/code #graphify/EXTRACTED #community/TestIsContainerRunning

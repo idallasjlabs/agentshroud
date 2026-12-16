@@ -1,42 +1,44 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Community 291
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[For --cluster-only_1]] - document - docker/config/hermes/skills/graphify/references/update.md
-- [[For --update (incremental re-extraction)_1]] - document - docker/config/hermes/skills/graphify/references/update.md
-- [[For --watch_1]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
-- [[For graphify add_1]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
-- [[For graphify explain_1]] - document - docker/config/hermes/skills/graphify/references/query.md
-- [[For graphify path_1]] - document - docker/config/hermes/skills/graphify/references/query.md
-- [[For git commit hook_1]] - document - docker/config/hermes/skills/graphify/references/hooks.md
-- [[For native CLAUDE.md integration_1]] - document - docker/config/hermes/skills/graphify/references/hooks.md
-- [[Step 0 — Constrained query expansion (REQUIRED before traversal)_1]] - document - docker/config/hermes/skills/graphify/references/query.md
-- [[Step 1 — Traversal_1]] - document - docker/config/hermes/skills/graphify/references/query.md
-- [[Step 2.5 - Transcribe video  audio files (only if video files detected)_1]] - document - docker/config/hermes/skills/graphify/references/transcribe.md
-- [[Step 6b - Wiki (only if --wiki flag)_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag)_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[Step 7b - SVG export (only if --svg flag)_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[Step 7c - GraphML export (only if --graphml flag)_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[Step 7d - MCP server (only if --mcp flag)_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[Step 8 - Token reduction benchmark (only if total_words  5000)_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[add-watch_1]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
-- [[exports_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[graphify reference add a URL and watch a folder_1]] - document - docker/config/hermes/skills/graphify/references/add-watch.md
-- [[graphify reference commit hook and native CLAUDE.md integration_1]] - document - docker/config/hermes/skills/graphify/references/hooks.md
-- [[graphify reference extra exports and benchmark_1]] - document - docker/config/hermes/skills/graphify/references/exports.md
-- [[graphify reference incremental update and cluster-only_1]] - document - docker/config/hermes/skills/graphify/references/update.md
-- [[graphify reference query, path, explain_1]] - document - docker/config/hermes/skills/graphify/references/query.md
-- [[graphify reference transcribe video and audio_1]] - document - docker/config/hermes/skills/graphify/references/transcribe.md
-- [[hooks_1]] - document - docker/config/hermes/skills/graphify/references/hooks.md
-- [[query_1]] - document - docker/config/hermes/skills/graphify/references/query.md
-- [[transcribe_1]] - document - docker/config/hermes/skills/graphify/references/transcribe.md
-- [[update_1]] - document - docker/config/hermes/skills/graphify/references/update.md
+- [[Missing auth for API providers]] - document - docker/scripts/README.md
+- [[API Keys]] - document - docker/scripts/README.md
+- [[Changing AI Model]] - document - docker/scripts/README.md
+- [[Common Tasks]] - document - docker/scripts/README.md
+- [[Container Management]] - document - docker/scripts/README.md
+- [[Container unhealthy]] - document - docker/scripts/README.md
+- [[Debugging Issues]] - document - docker/scripts/README.md
+- [[Direct Docker Commands]] - document - docker/scripts/README.md
+- [[File Locations_1]] - document - docker/scripts/README.md
+- [[Initial Setup]] - document - docker/scripts/README.md
+- [[OpenClaw CLI]] - document - docker/scripts/README.md
+- [[OpenClaw Management Scripts]] - document - docker/scripts/README.md
+- [[Quick Reference_13]] - document - docker/scripts/README.md
+- [[Security Notes_3]] - document - docker/scripts/README.md
+- [[Telegram bot not responding]] - document - docker/scripts/README.md
+- [[Troubleshooting_38]] - document - docker/scripts/README.md
+- [[Updating Telegram Bot Token]] - document - docker/scripts/README.md
+- [[check-status.sh_1]] - document - docker/scripts/README.md
+- [[devices.sh_1]] - document - docker/scripts/README.md
+- [[dockerscripts README]] - document - docker/scripts/README.md
+- [[dockerscriptsREADME]] - document - docker/scripts/README.md
+- [[drift-detector.sh (planned)]] - concept - scripts/README.md
+- [[logs.sh_1]] - document - docker/scripts/README.md
+- [[memory-scrubber.py (planned)]] - concept - scripts/README.md
+- [[restart.sh_1]] - document - docker/scripts/README.md
+- [[security-audit.sh (planned)]] - concept - scripts/README.md
+- [[set-model.sh_1]] - document - docker/scripts/README.md
+- [[skill-scanner.sh (planned)]] - concept - scripts/README.md
+- [[telegram.sh_1]] - document - docker/scripts/README.md
+- [[test-network-isolation.sh (planned)]] - concept - scripts/README.md
+- [[test-pii-sanitization.sh (planned)]] - concept - scripts/README.md
 
 ## Live Query (requires Dataview plugin)
 

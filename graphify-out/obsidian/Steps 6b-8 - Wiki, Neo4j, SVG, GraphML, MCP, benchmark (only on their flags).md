@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/graphify/SKILL.md"
+source_file: "docker/config/hermes/skills/graphify/SKILL.md"
 type: "document"
 community: "What You Must Do When Invoked"
-location: "L281"
+location: "L480"
 tags:
   - graphify/document
   - graphify/EXTRACTED

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "KeyVault"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/KeyVault
 ---
 
 # fixture
 
 ## Connections
-- [[router()_3]] - `references` [EXTRACTED]
+- [[config()_3]] - `references` [EXTRACTED]
+- [[vault()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/KeyVault

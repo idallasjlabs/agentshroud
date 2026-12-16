@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2163
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_32]] - document - .opencode/agents/i-code-reviewer.md
-- [[Testing types owned (priority order)_32]] - document - .opencode/agents/i-code-reviewer.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_4]] - document - .opencode/agents/i-code-reviewer.md
-- [[i-code-reviewer_3]] - document - .opencode/agents/i-code-reviewer.md
+- [[patch-anthropic-sdk.sh]] - code - docker/scripts/patch-anthropic-sdk.sh
+- [[patch-anthropic-sdk.sh script]] - code - docker/scripts/patch-anthropic-sdk.sh
 
 ## Live Query (requires Dataview plugin)
 

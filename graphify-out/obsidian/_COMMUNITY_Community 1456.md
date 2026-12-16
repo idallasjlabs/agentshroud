@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1456
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SKILL_78]] - document - docker/config/hermes/skills/i-architecture-review/SKILL.md
-- [[Skill architecture-review_6]] - document - docker/config/hermes/skills/i-architecture-review/SKILL.md
+- [[Accessibility]] - document - branding/guidelines/brand-guidelines.md
+- [[Animation Guidelines]] - document - branding/guidelines/brand-guidelines.md
+- [[CSS Reference]] - document - branding/guidelines/brand-guidelines.md
+- [[Logo Animation Constraints]] - document - branding/guidelines/brand-guidelines.md
+- [[Motion Principles]] - document - branding/guidelines/brand-guidelines.md
+- [[Status & Feedback Animations]] - document - branding/guidelines/brand-guidelines.md
+- [[Timing & Easing]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1456
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1284]]
+
+## Top bridge nodes
+- [[Animation Guidelines]] - degree 7, connects to 1 community

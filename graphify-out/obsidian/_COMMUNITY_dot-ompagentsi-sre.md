@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-ompagentsi-sre]] - document - .omp/agents/i-sre.md
-- [[Skill sre_6]] - document - .omp/agents/i-sre.md
+- [[Skill sre_5]] - document - .omp/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 

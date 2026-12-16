@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "api.py"
+community: "RuntimeConfig"
 location: "L394"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/RuntimeConfig
 ---
 
 # Restart a specific service container.
 
 ## Connections
-- [[restart_service()_2]] - `rationale_for` [EXTRACTED]
+- [[restart_service()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig

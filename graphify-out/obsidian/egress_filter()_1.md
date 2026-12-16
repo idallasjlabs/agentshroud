@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "EgressFilter"
+community: "EgressPolicy"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressFilter
+  - community/EgressPolicy
 ---
 
 # egress_filter()
@@ -15,7 +15,7 @@ tags:
 - [[EgressFilter]] - `uses` [INFERRED]
 - [[EgressFilterConfig]] - `uses` [INFERRED]
 - [[EgressPolicy]] - `uses` [INFERRED]
-- [[fixture_76]] - `references` [EXTRACTED]
+- [[fixture_6]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressFilter
+#graphify/code #graphify/INFERRED #community/EgressPolicy

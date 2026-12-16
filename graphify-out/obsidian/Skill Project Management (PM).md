@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-pm/SKILL.md"
+source_file: ".agents/agents/i-pm.md"
 type: "document"
 community: "Skill: Project Management (PM)"
-location: "L6"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,12 +12,11 @@ tags:
 # Skill: Project Management (PM)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-pmSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-pm]] - `contains` [EXTRACTED]
 - [[Continuity Files]] - `contains` [EXTRACTED]
 - [[Project Roadmap]] - `contains` [EXTRACTED]
 - [[Risk Management]] - `contains` [EXTRACTED]
-- [[Role_168]] - `contains` [EXTRACTED]
+- [[Role_197]] - `contains` [EXTRACTED]
 - [[Status Reporting]] - `contains` [EXTRACTED]
 - [[Task Coordination]] - `contains` [EXTRACTED]
 

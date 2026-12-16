@@ -1,73 +1,26 @@
 ---
 type: community
-members: 60
+members: 13
 ---
 
 # Community 1000
 
-**Members:** 60 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.__init__()_55]] - code - gateway/proxy/url_analyzer.py
-- [[._check_base64()]] - code - gateway/proxy/url_analyzer.py
-- [[._is_private_ip()]] - code - gateway/proxy/url_analyzer.py
-- [[._is_ssrf()]] - code - gateway/proxy/url_analyzer.py
-- [[._resolve_host()]] - code - gateway/proxy/url_analyzer.py
-- [[.analyze()]] - code - gateway/proxy/url_analyzer.py
-- [[.flagged()]] - code - gateway/proxy/url_analyzer.py
-- [[.test_actual_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_all_lowercase_not_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_api_endpoint_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_base64_in_path_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_base64_in_query_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_credit_card_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_docs_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_email_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_empty_url()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_github_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_https_allowed()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_long_query_string_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_many_params_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_news_site_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_no_scheme()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_non_base64_chars()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_normal_query_not_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_phone_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_public_ip_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_short_base64_not_flagged()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_short_string_not_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ssn_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_stackoverflow_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_weird_scheme()]] - code - gateway/tests/test_url_analyzer.py
-- [[A single finding from URL analysis.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Analyze URLs for SSRF, data exfiltration, and suspicious patterns.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Analyze a URL for security issues.          Returns URLAnalysisResult with verdi]] - rationale - gateway/proxy/url_analyzer.py
-- [[Args             resolve_dns If True, resolve hostnames to IPs and check those]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check for base64-encoded data in URL path and query values.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check if an IP address is privatereservedloopback.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check if hostname is a privatereserved address (SSRF attempt).]] - rationale - gateway/proxy/url_analyzer.py
-- [[Data exfiltration patterns in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Edge cases and malformed URLs.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Ensure normal browsing URLs pass through.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Heuristic does this string look like base64-encoded data]] - rationale - gateway/proxy/url_analyzer.py
-- [[PII detection in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Resolve hostname to IP. Returns None on failure.          NOTE DNS rebinding at]] - rationale - gateway/proxy/url_analyzer.py
-- [[Result of analyzing a URL.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Short base64 strings are normal (e.g., API tokens in URLs).]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Test the _looks_like_base64 helper.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestBase64Heuristic]] - code - gateway/tests/test_url_analyzer.py
-- [[TestDataExfiltration]] - code - gateway/tests/test_url_analyzer.py
-- [[TestLegitimateURLsAllowed]] - code - gateway/tests/test_url_analyzer.py
-- [[TestMalformedURLs]] - code - gateway/tests/test_url_analyzer.py
-- [[TestPIIInURLs]] - code - gateway/tests/test_url_analyzer.py
-- [[URLAnalysisResult]] - code - gateway/proxy/url_analyzer.py
-- [[URLAnalyzer]] - code - gateway/proxy/url_analyzer.py
-- [[URLFinding]] - code - gateway/proxy/url_analyzer.py
-- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
-- [[_looks_like_base64()]] - code - gateway/proxy/url_analyzer.py
-- [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
-- [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
-- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
+- [[Dashboard Access]] - document - docs/setup/setup-guide.md
+- [[Development (local testing)]] - document - docs/setup/setup-guide.md
+- [[Health Check_2]] - document - docs/setup/setup-guide.md
+- [[Production (background daemon)]] - document - docs/setup/setup-guide.md
+- [[Production with Restart Policy]] - document - docs/setup/setup-guide.md
+- [[Proxy Mode (Default)]] - document - docs/setup/setup-guide.md
+- [[Sidecar Mode]] - document - docs/setup/setup-guide.md
+- [[Step 1 Clone the Repository]] - document - docs/setup/setup-guide.md
+- [[Step 4 Choose Security Mode]] - document - docs/setup/setup-guide.md
+- [[Step 6 Deploy AgentShroud]] - document - docs/setup/setup-guide.md
+- [[Step 7 Verify Installation]] - document - docs/setup/setup-guide.md
+- [[Step-by-Step Installation]] - document - docs/setup/setup-guide.md
+- [[Test a Message]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,18 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 437]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 1305]]
+- 1 edge to [[_COMMUNITY_Community 1860]]
+- 1 edge to [[_COMMUNITY_Community 1562]]
+- 1 edge to [[_COMMUNITY_Community 1859]]
 
 ## Top bridge nodes
-- [[URLAnalyzer]] - degree 26, connects to 6 communities
-- [[URLVerdict]] - degree 10, connects to 3 communities
-- [[url_analyzer.py]] - degree 8, connects to 3 communities
-- [[TestDataExfiltration]] - degree 11, connects to 1 community
-- [[test_url_analyzer.py]] - degree 10, connects to 1 community
+- [[Step-by-Step Installation]] - degree 8, connects to 4 communities

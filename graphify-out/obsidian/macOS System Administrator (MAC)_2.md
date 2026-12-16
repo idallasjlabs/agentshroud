@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mac/README.md"
+source_file: "docker/config/hermes/skills/i-mac/README.md"
 type: "document"
-community: "Community 58"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_83
 ---
 
 # macOS System Administrator (MAC)
 
 ## Connections
-- [[Purpose_88]] - `contains` [EXTRACTED]
-- [[README_93]] - `contains` [EXTRACTED]
-- [[Related Skills_109]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[Usage_113]] - `contains` [EXTRACTED]
+- [[Purpose_183]] - `contains` [EXTRACTED]
+- [[Related Skills_125]] - `contains` [EXTRACTED]
+- [[Usage_141]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-macREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_83

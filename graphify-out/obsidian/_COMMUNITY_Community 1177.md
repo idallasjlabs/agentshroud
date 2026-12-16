@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1177
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[8. Common Troubleshooting Scenarios]] - document - docs/operations/runbook.md
-- [[Database Locked Errors]] - document - docs/operations/runbook.md
-- [[High Memory Usage]] - document - docs/operations/runbook.md
-- [[Performance Issues]] - document - docs/operations/runbook.md
-- [[SSLTLS Certificate Issues]] - document - docs/operations/runbook.md
-- [[Service Won't Start]] - document - docs/operations/runbook.md
+- [[._mock_app_state_with_registry()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_empty_registry_fails_closed()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_unknown_token_rejected()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_valid_hermes_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_valid_openclaw_token_accepted()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[A request bearing the Hermes token resolves to 'hermes' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[A request bearing the OpenClaw token resolves to 'openclaw' bot_id.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[An unregistered token must not be matched — fail-closed.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[If no tokens are registered, any token must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Integration tests for the telegram-api{path} route with multi-bot registry.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramProxyRouteMultiBot]] - code - gateway/tests/test_telegram_proxy_multibot.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 709]]
 
 ## Top bridge nodes
-- [[8. Common Troubleshooting Scenarios]] - degree 6, connects to 1 community
+- [[TestTelegramProxyRouteMultiBot]] - degree 7, connects to 1 community

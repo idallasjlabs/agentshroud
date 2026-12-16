@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 451
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[1. Clone the Repository_2]] - document - docs/operations/raspberry-pi.md
-- [[2. Install Docker_1]] - document - docs/operations/raspberry-pi.md
-- [[3. Set Up Secrets_2]] - document - docs/operations/raspberry-pi.md
-- [[4. Configure AgentShroud_2]] - document - docs/operations/raspberry-pi.md
-- [[5. Build and Start_2]] - document - docs/operations/raspberry-pi.md
-- [[6. Verify_2]] - document - docs/operations/raspberry-pi.md
-- [[ARM64 Builds]] - document - docs/operations/raspberry-pi.md
-- [[Container Won't Start_2]] - document - docs/operations/raspberry-pi.md
-- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - document - docs/operations/raspberry-pi.md
-- [[Fresh Install_2]] - document - docs/operations/raspberry-pi.md
-- [[From Git (tracking main)]] - document - docs/operations/raspberry-pi.md
-- [[From a Tagged Release]] - document - docs/operations/raspberry-pi.md
-- [[Memory and Swap]] - document - docs/operations/raspberry-pi.md
-- [[Out-of-Memory (OOM) Kills]] - document - docs/operations/raspberry-pi.md
-- [[Pi-Specific Notes]] - document - docs/operations/raspberry-pi.md
-- [[Prerequisites_6]] - document - docs/operations/raspberry-pi.md
-- [[Slow Builds]] - document - docs/operations/raspberry-pi.md
-- [[Tailscale Remote Access (Optional)]] - document - docs/operations/raspberry-pi.md
-- [[Troubleshooting_39]] - document - docs/operations/raspberry-pi.md
-- [[Updating to Latest Release_2]] - document - docs/operations/raspberry-pi.md
-- [[seccomp on ARM64]] - document - docs/operations/raspberry-pi.md
+- [[After Phase 3A3B]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Before Phase 3A]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Container Status]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Created (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Deployment Readiness]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Development Environment_1]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Disconnect Mode]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Files ModifiedCreated]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Freeze Mode]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Kill Switch Testing]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Manual Testing (Next Session)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Modified (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Next Steps (Not in Phase 3A3B)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[OpenClaw Bot Logs (Recent)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3A Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3A.8 Note DM Policy]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3A3B Implementation Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3B.1 Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Production Environment]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Remaining Work]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Security Improvements Delivered]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Security Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Shutdown Mode]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Testing Recommendations]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[VERIFICATION_RESULTS]] - document - docs/security/VERIFICATION_RESULTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +42,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 726]]
+- 1 edge to [[_COMMUNITY_Community 508]]
 
 ## Top bridge nodes
-- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - degree 7, connects to 1 community
+- [[VERIFICATION_RESULTS]] - degree 2, connects to 1 community

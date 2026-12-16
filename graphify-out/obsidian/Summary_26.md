@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/planning/v0.8/v0.8.0-feature-list-final.md"
 type: "document"
-community: "[Unreleased] — feat/http-connect-proxy + feat/credential-isolation"
-location: "L946"
+community: "AgentShroud™ v0.8.0 \"Watchtower\" — Complete Feature List"
+location: "L157"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+  - community/AgentShroud_v080_Watchtower__Complete_Feature_List
 ---
 
 # Summary
 
 ## Connections
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
+- [[AgentShroud™ v0.8.0 Watchtower — Complete Feature List]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Unreleased__feat/http-connect-proxy__feat/credential-isolation
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower__Complete_Feature_List

@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Integration_1]] - `contains` [EXTRACTED]
-- [[Purpose_84]] - `contains` [EXTRACTED]
-- [[Related Notes_56]] - `contains` [EXTRACTED]
-- [[Usage_28]] - `contains` [EXTRACTED]
-- [[What It Checks]] - `contains` [EXTRACTED]
+- [[Purpose_31]] - `contains` [EXTRACTED]
+- [[Related Notes_45]] - `contains` [EXTRACTED]
+- [[Usage_7]] - `contains` [EXTRACTED]
+- [[What It Checks_1]] - `contains` [EXTRACTED]
 - [[gitleaks.toml]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/gitleakstoml

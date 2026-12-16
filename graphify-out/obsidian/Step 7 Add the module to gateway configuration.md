@@ -12,6 +12,6 @@ tags:
 # Step 7: Add the module to gateway configuration
 
 ## Connections
-- [[Remediation_1]] - `contains` [EXTRACTED]
+- [[Remediation_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module

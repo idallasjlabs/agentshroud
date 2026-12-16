@@ -12,6 +12,6 @@ tags:
 # Key Changes (2026-04-08)
 
 ## Connections
-- [[Summary_32]] - `contains` [EXTRACTED]
+- [[Summary_20]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Summary

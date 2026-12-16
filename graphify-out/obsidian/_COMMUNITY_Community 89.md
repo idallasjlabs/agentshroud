@@ -1,78 +1,72 @@
 ---
 type: community
-members: 65
+members: 59
 ---
 
 # Community 89
 
-**Members:** 65 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[.__init__()_83]] - code - gateway/security/delegation.py
-- [[._load()]] - code - gateway/security/delegation.py
-- [[._require_owner()]] - code - gateway/security/delegation.py
-- [[._revoke_by_user_privilege()]] - code - gateway/security/delegation.py
-- [[._save()]] - code - gateway/security/delegation.py
-- [[.cleanup_expired()_1]] - code - gateway/security/delegation.py
-- [[.delegate()]] - code - gateway/security/delegation.py
-- [[.from_dict()_4]] - code - gateway/security/delegation.py
-- [[.get_active_delegations()]] - code - gateway/security/delegation.py
-- [[.get_delegations_for_user()]] - code - gateway/security/delegation.py
-- [[.is_active()]] - code - gateway/security/delegation.py
-- [[.is_delegated()]] - code - gateway/security/delegation.py
-- [[.revoke()]] - code - gateway/security/delegation.py
-- [[.revoke_all_for_user()]] - code - gateway/security/delegation.py
-- [[.test_cleanup_expired_removes_and_returns_count()]] - code - gateway/tests/test_delegation.py
-- [[.test_create_egress_delegation()]] - code - gateway/tests/test_delegation.py
-- [[.test_create_user_management_delegation()]] - code - gateway/tests/test_delegation.py
-- [[.test_delegation_expires_correctly()]] - code - gateway/tests/test_delegation.py
-- [[.test_delegation_has_unique_id()]] - code - gateway/tests/test_delegation.py
-- [[.test_delegation_to_dict_and_back()]] - code - gateway/tests/test_delegation.py
-- [[.test_duration_over_max_rejected()]] - code - gateway/tests/test_delegation.py
-- [[.test_duration_zero_rejected()]] - code - gateway/tests/test_delegation.py
-- [[.test_get_active_delegations_excludes_expired()]] - code - gateway/tests/test_delegation.py
-- [[.test_get_delegations_for_user()]] - code - gateway/tests/test_delegation.py
-- [[.test_is_delegated_returns_false_after_expiry()]] - code - gateway/tests/test_delegation.py
-- [[.test_is_delegated_returns_false_for_other_privilege()]] - code - gateway/tests/test_delegation.py
-- [[.test_is_delegated_returns_false_for_other_user()]] - code - gateway/tests/test_delegation.py
-- [[.test_is_delegated_returns_true_for_active()]] - code - gateway/tests/test_delegation.py
-- [[.test_no_active_delegations_initially()]] - code - gateway/tests/test_delegation.py
-- [[.test_non_owner_cannot_delegate()]] - code - gateway/tests/test_delegation.py
-- [[.test_non_owner_cannot_revoke()]] - code - gateway/tests/test_delegation.py
-- [[.test_owner_cannot_self_delegate()]] - code - gateway/tests/test_delegation.py
-- [[.test_redelegate_replaces_existing()]] - code - gateway/tests/test_delegation.py
-- [[.test_revoke_all_for_user()]] - code - gateway/tests/test_delegation.py
-- [[.test_revoke_removes_delegation()]] - code - gateway/tests/test_delegation.py
-- [[.test_revoke_returns_false_when_nothing_to_revoke()]] - code - gateway/tests/test_delegation.py
-- [[.to_dict()_6]] - code - gateway/security/delegation.py
-- [[A single time-bounded privilege delegation record.]] - rationale - gateway/security/delegation.py
-- [[Create a time-bounded delegation.          Args             owner_id Must matc]] - rationale - gateway/security/delegation.py
-- [[Delegation]] - code - gateway/security/delegation.py
-- [[DelegationError]] - code - gateway/security/delegation.py
-- [[DelegationManager]] - code - gateway/security/delegation.py
-- [[DelegationManager_1]] - code - gateway/tests/test_delegation.py
-- [[DelegationPrivilege]] - code - gateway/security/delegation.py
-- [[FR2 Use Control]] - concept - docs/compliance/iec-62443-matrix.md
-- [[In-memory delegation manager (no disk IO).]] - rationale - gateway/tests/test_delegation.py
-- [[Manages owner-away privilege delegations.      Thread-safe via file locking for]] - rationale - gateway/security/delegation.py
-- [[Raised when a delegation operation is invalid.]] - rationale - gateway/security/delegation.py
-- [[Remove expired delegations, persist result. Returns count removed.]] - rationale - gateway/security/delegation.py
-- [[Return True if the user currently holds the delegated privilege.]] - rationale - gateway/security/delegation.py
-- [[Return all active delegations held by a specific user.]] - rationale - gateway/security/delegation.py
-- [[Return all currently active (non-expired) delegations.]] - rationale - gateway/security/delegation.py
-- [[Revoke all delegations for a specific user. Returns count removed.]] - rationale - gateway/security/delegation.py
-- [[Revoke an active delegation.          Returns True if a matching active delegati]] - rationale - gateway/security/delegation.py
-- [[Subset of privileges that can be delegated by the owner.]] - rationale - gateway/security/delegation.py
-- [[TestAccessControl]] - code - gateway/tests/test_delegation.py
-- [[TestDelegateBasic]] - code - gateway/tests/test_delegation.py
-- [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
-- [[TestListAndCleanup]] - code - gateway/tests/test_delegation.py
-- [[TestRedelegation]] - code - gateway/tests/test_delegation.py
-- [[TestRevoke]] - code - gateway/tests/test_delegation.py
-- [[TestSerialization]] - code - gateway/tests/test_delegation.py
-- [[delegation.py]] - code - gateway/security/delegation.py
-- [[mgr()]] - code - gateway/tests/test_delegation.py
-- [[test_delegation.py]] - code - gateway/tests/test_delegation.py
+- [[.emit()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[.test_critical_logged_when_setting_non_enforce()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_default_mode_is_enforce()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_get_module_mode_pinned_modules()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_get_module_mode_respect_global_override()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_invalid_token_raises_401()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_module_mode_resolution()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_no_critical_when_setting_enforce()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_observatory_mode_validation()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_pinned_modules_validation()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_response_includes_timestamp()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_returns_monitor_when_set()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_returns_observatory_when_set()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_security_pipeline_set_global_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_security_pipeline_set_global_mode_missing_components()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_valid_token_authenticates()]] - code - gateway/tests/test_web_api_coverage.py
+- [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
+- [[Dashboard API endpoints for proxy status, alerts, SSH hosts, and logs. These…]] - rationale - gateway/web/dashboard_endpoints.py
+- [[FastAPI_1]] - code
+- [[HTTPAuthorizationCredentials]] - code
+- [[LogRecord_2]] - code
+- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Minimal FastAPI app that mounts the management router with auth bypassed.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Recent securityaudit log entries. Optional ``bot=`` query parameter restricts…]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
+- [[Reset AGENTSHROUD_MODE and cancel any revert task between tests.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[TDD tests for D1 Observatory Mode apimode endpoint (v0.8.0). Tests 1. GET…]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test Observatory Mode configuration and endpoints.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test SecurityPipeline.set_global_mode method.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test module mode resolution with pinned modules.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test set_global_mode handles missing components gracefully.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test that get_module_mode respects AGENTSHROUD_MODE env var.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test that pinned modules always return enforce even in monitor mode.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test validation of observatory mode parameters.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test validation of pinned module names.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[TestCriticalLogging]] - code - gateway/tests/test_observatory_mode.py
+- [[TestGetMode]] - code - gateway/tests/test_observatory_mode.py
+- [[TestObservatoryMode]] - code - gateway/tests/test_observatory_mode.py
+- [[TestRequireAuth]] - code - gateway/tests/test_web_api_coverage.py
+- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
+- [[_make_app()]] - code - gateway/tests/test_observatory_mode.py
+- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
+- [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
+- [[client()_3]] - code - gateway/tests/test_observatory_mode.py
+- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
+- [[fixture_16]] - code
+- [[get_10]] - code
+- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
+- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[require_auth()]] - code - gateway/web/api.py
+- [[reset_env_and_task()]] - code - gateway/tests/test_observatory_mode.py
+- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[test_observatory_mode.py]] - code - gateway/tests/test_observatory_mode.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,24 +76,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 437]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 1171]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 549]]
+- 1 edge to [[_COMMUNITY_Community 458]]
+- 1 edge to [[_COMMUNITY_Community 1104]]
+- 1 edge to [[_COMMUNITY_Community 1105]]
+- 1 edge to [[_COMMUNITY_Community 209]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 393]]
-- 1 edge to [[_COMMUNITY_Community 904]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 275]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[FR2 Use Control]] - degree 7, connects to 6 communities
-- [[DelegationPrivilege]] - degree 25, connects to 5 communities
-- [[DelegationManager]] - degree 26, connects to 2 communities
-- [[DelegationError]] - degree 14, connects to 1 community
-- [[delegation.py]] - degree 6, connects to 1 community
+- [[require_auth()]] - degree 16, connects to 10 communities
+- [[test_observatory_mode.py]] - degree 24, connects to 9 communities
+- [[dashboard_endpoints.py]] - degree 18, connects to 4 communities
+- [[TestObservatoryMode]] - degree 12, connects to 2 communities
+- [[install_log_handler()]] - degree 5, connects to 2 communities

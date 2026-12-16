@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mcp_proxy.py"
+community: "soc_correlation.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - community/soc_correlationpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-from_dict()_6]] - `references` [EXTRACTED]
+- [[dot-to_dict()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/EXTRACTED #community/soc_correlationpy

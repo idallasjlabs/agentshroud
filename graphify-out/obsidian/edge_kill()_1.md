@@ -1,28 +1,25 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 10"
-location: "L2344"
+community: "Community 72"
+location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_72
 ---
 
 # edge_kill()
 
 ## Connections
-- [[EdgeKillRequest]] - `references` [EXTRACTED]
-- [[HTTPException]] - `calls` [EXTRACTED]
-- [[Revoke a vendor, client or token. The store is read on every edge call, so     t]] - `rationale_for` [EXTRACTED]
-- [[SCLCaller_1]] - `references` [EXTRACTED]
-- [[_confirmation_required()]] - `calls` [EXTRACTED]
-- [[_edge_service()]] - `calls` [EXTRACTED]
-- [[_kill_present()]] - `calls` [EXTRACTED]
-- [[_log_audit()]] - `calls` [EXTRACTED]
-- [[_not_found()]] - `calls` [EXTRACTED]
-- [[_require_edge()]] - `calls` [EXTRACTED]
-- [[_require_edge_owner()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `contains` [EXTRACTED]
+- [[Revoke a vendor, client or token (takes effect on the next request).]] - `rationale_for` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
+- [[_edge_result()]] - `calls` [EXTRACTED]
+- [[_edge_target()]] - `calls` [EXTRACTED]
+- [[_edge_target_options()]] - `references` [EXTRACTED]
+- [[climain.py]] - `contains` [EXTRACTED]
+- [[command_9]] - `references` [EXTRACTED]
+- [[option]] - `references` [EXTRACTED]
+- [[pass_context]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_72

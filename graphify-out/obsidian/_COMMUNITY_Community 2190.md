@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2190
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Authentication]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Option 1 GitHub Login]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Option 2 Personal Access Token]] - document - .github/COPILOT_CLI_SETUP.md
+- [[.check_resource()]] - code - gateway/security/resource_guard.py
+- [[Check if resource usage is allowed for an agent. Args agent_id Unique agent…]] - rationale - gateway/security/resource_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1992]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[Authentication]] - degree 3, connects to 1 community
+- [[.check_resource()]] - degree 2, connects to 1 community

@@ -1,46 +1,43 @@
 ---
 type: community
-members: 33
+members: 30
 ---
 
 # Community 317
 
-**Members:** 33 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Access Denied_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Token expired (SSO)_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Unable to locate credentials_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[AWS Profile Basics_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[AWS SSO Configuration_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Best Practices_13]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Configuration Files_7]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Configure New Profile_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Default Profile vs Named Profiles_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Initial SSO Setup_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Login to SSO_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP Not Using Profile_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP-Specific_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 1 Set Environment Variable (Session)_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 2 Set Permanently (Shell Config)_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Method 3 Configure in .mcp.json_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Multi-Account AWS Access_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Option 1 Interactive Configuration_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Option 2 Manual Configuration_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Organization_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Quick Reference_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Related Skills_74]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Role_234]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[SKILL_106]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Scenario Development → Production_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Security_22]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Switch AWS Profile for MCP_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Troubleshooting_31]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Use SSO Profile with MCP_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[Using AssumeRole for Cross-Account Access_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[What is an AWS Profile_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
-- [[When to Invoke_19]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[1. Accomplishments This Phase — Delivered Security Infrastructure]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[2. Security Value Audit — Real Protection vs. Theater Assessment]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[3. Remaining Work — Prioritized by Security Value]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[4. Risks & Gaps — Critical Security Concerns]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[5. Strategic Recommendations]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[6. Conclusion — Mission-Critical Security Infrastructure Delivered]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[AgentShroud Phase Review — 2026-02-24-final]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[phase-review-2026-02-24-final]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[⚠️ MEDIUM-VALUE COMPONENTS (Good Intent, Implementation Gaps)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[⚡ Next Phase Focus]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[✅ HIGH-VALUE SECURITY COMPONENTS (Real Protection)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[✅ Key Achievements]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[✅ OVERALL ASSESSMENT GENUINE SECURITY FRAMEWORK]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🎛️ Production-Ready Control Centers]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🎯 Complete Security Module Pipeline — 3333 Modules Active]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🎯 Immediate Actions (Next 2 Weeks)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🎯 Strategic Position]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🏗️ Robust Infrastructure & Architecture]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[📊 P2 — Operational Excellence (Medium Value)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[📋 Architecture Evolution (Next Quarter)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🔍 Enhanced PII Detection & Compliance]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🔍 NEEDS STRENGTHENING (Risk of Security Theater)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🔧 P1 — Enhanced Security Capabilities (High Value)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🔧 Phase Planning (Next 4-8 Weeks)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🔬 P3 — Advanced Features (Lower Priority)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🔴 HIGH RISK — Immediate Attention Required]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🚨 P0 — Critical Security Gaps (Immediate)]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🟡 MEDIUM RISK — Address in Next Phase]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🟢 LOW RISK — Future Enhancement]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
+- [[🧪 Enhanced Testing Infrastructure — 1547 Tests + 125 Security Audits]] - document - docs/planning/reviews/phase-review-2026-02-24-final.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,11 +45,3 @@ members: 33
 TABLE source_file, type FROM #community/Community_317
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 582]]
-- 1 edge to [[_COMMUNITY_Community 897]]
-
-## Top bridge nodes
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - degree 14, connects to 1 community
-- [[SKILL_106]] - degree 2, connects to 1 community

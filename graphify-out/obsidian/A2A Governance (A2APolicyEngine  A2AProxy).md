@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AgentShroud Changelog]] - `references` [EXTRACTED]
-- [[Hermes Bot_1]] - `references` [EXTRACTED]
+- [[Hermes Bot]] - `references` [EXTRACTED]
 - [[TrustManager Progressive-Trust Ladder]] - `conceptually_related_to` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/AgentShroud_Changelog

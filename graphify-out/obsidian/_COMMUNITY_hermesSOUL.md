@@ -15,7 +15,7 @@ members: 19
 - [[Isaiah Jefferson (Owner)]] - concept - docker/config/hermes/SOUL.md
 - [[OpenClaw_3]] - concept - docker/config/hermes/SOUL.md
 - [[OpenClawAgentShroud Bot Identity]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[PII Sanitizer_1]] - concept - docker/config/hermes/SOUL.md
+- [[PII Sanitizer_2]] - concept - docker/config/hermes/SOUL.md
 - [[Security Reviewer Agent]] - document - docker/config/hermes/agents/i-security-reviewer.md
 - [[agentshroud-gateway MCP proxy entry (disabled)]] - concept - docker/config/hermes/mcp/servers.json
 - [[agentshroud-ssh-exec.sh helper]] - concept - docker/config/hermes/SOUL.md
@@ -36,10 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_IDENTITY.md - Who I Am]]
 - 1 edge to [[_COMMUNITY_AgentShroud Hermes — System Identity_2]]
 - 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
 - 1 edge to [[_COMMUNITY_TrustManager_1]]
-- 1 edge to [[_COMMUNITY_IDENTITY.md - Who I Am_1]]
 
 ## Top bridge nodes
 - [[hermesSOUL]] - degree 13, connects to 3 communities

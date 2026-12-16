@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/runtime/podman_engine.py"
 type: "code"
-community: "api.py"
-location: "L964"
+community: "PodmanEngine"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/PodmanEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_149]] - `calls` [EXTRACTED]
-- [[dot-__init__()_150]] - `calls` [EXTRACTED]
-- [[SkillGuardBlocked]] - `method` [EXTRACTED]
+- [[dot-_detect_compose()]] - `calls` [EXTRACTED]
+- [[PodmanEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/PodmanEngine

@@ -11,7 +11,7 @@ tags:
 # Task
 
 ## Connections
-- [[dot-start()]] - `references` [EXTRACTED]
+- [[dot-start()_2]] - `references` [EXTRACTED]
 - [[app_main.c]] - `imports` [EXTRACTED]
 - [[main.c]] - `imports` [EXTRACTED]
 - [[wakeword.c]] - `imports` [EXTRACTED]

@@ -16,6 +16,5 @@ tags:
 - [[Wazuh-Agent Sidecar Split (SIDECAR-GAP-001 resolution)]] - `references` [EXTRACTED]
 - [[phase_preflight()]] - `references` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `references` [EXTRACTED]
-- [[sunday-upgrade.sh (remote-control launcher)]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/check-vendor-compatsh

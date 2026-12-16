@@ -12,12 +12,12 @@ tags:
 # HTTP_PROXY / HTTPS_PROXY
 
 ## Connections
-- [[Current Status_3]] - `contains` [EXTRACTED]
-- [[Description_11]] - `contains` [EXTRACTED]
+- [[Current Status_2]] - `contains` [EXTRACTED]
+- [[Description_6]] - `contains` [EXTRACTED]
 - [[Gateway Proxy Port]] - `contains` [EXTRACTED]
 - [[HTTP_PROXY]] - `contains` [EXTRACTED]
-- [[Related Notes_46]] - `contains` [EXTRACTED]
-- [[Value_3]] - `contains` [EXTRACTED]
+- [[Related Notes_32]] - `contains` [EXTRACTED]
+- [[Value_1]] - `contains` [EXTRACTED]
 - [[When Enabled]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/HTTP_PROXY_/_HTTPS_PROXY

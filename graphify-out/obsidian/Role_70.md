@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: ".agents/agents/mnemosyne.md"
 type: "document"
-community: "pick_latest_stable"
-location: "L7"
+community: "Mnemosyne — Retention Engineer"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pick_latest_stable
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pick_latest_stable
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

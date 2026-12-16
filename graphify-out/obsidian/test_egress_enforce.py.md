@@ -18,8 +18,8 @@ tags:
 - [[TestEgressFilterConfig]] - `contains` [EXTRACTED]
 - [[TestEgressFilterEnforcement]] - `contains` [EXTRACTED]
 - [[TestEgressManagementAPI]] - `contains` [EXTRACTED]
-- [[egress_config.py_2]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports_from` [EXTRACTED]
+- [[egress_config.py]] - `imports_from` [EXTRACTED]
+- [[egress_filter.py]] - `imports_from` [EXTRACTED]
 - [[get_egress_config()]] - `imports` [EXTRACTED]
 - [[set_egress_config()]] - `imports` [EXTRACTED]
 

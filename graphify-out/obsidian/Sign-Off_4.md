@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ps.md"
+source_file: "docker/config/openclaw/skills/i-ps/SKILL.md"
 type: "document"
-community: "Community 953"
-location: "L169"
+community: "Community 567"
+location: "L167"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_953
+  - community/Community_567
 ---
 
 # Sign-Off
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Deployment Verification_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_953
+#graphify/document #graphify/EXTRACTED #community/Community_567

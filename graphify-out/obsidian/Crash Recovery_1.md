@@ -1,26 +1,25 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
 type: "document"
-community: "Architecture Overview.md"
-location: "L1"
+community: "Crash Recovery"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Crash_Recovery
 ---
 
-# Crash Recovery.md
+# Crash Recovery
 
 ## Connections
-- [[dot-agentsagentssav]] - `references` [EXTRACTED]
-- [[dot-cursoragentssav]] - `references` [EXTRACTED]
-- [[dot-ompagentssav]] - `references` [EXTRACTED]
-- [[dot-opencodeagentssav]] - `references` [EXTRACTED]
-- [[Crash Recovery_2]] - `contains` [EXTRACTED]
-- [[Shutdown & Recovery_1]] - `references` [EXTRACTED]
-- [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [EXTRACTED]
-- [[i-sav.agent]] - `references` [EXTRACTED]
-- [[openclawskillsi-savSKILL]] - `references` [EXTRACTED]
-- [[savSKILL]] - `references` [EXTRACTED]
+- [[Auto-Restart]] - `contains` [EXTRACTED]
+- [[Crash Diagnosis]] - `contains` [EXTRACTED]
+- [[Crash Recovery]] - `contains` [EXTRACTED]
+- [[Data Recovery]] - `contains` [EXTRACTED]
+- [[Immediate Assessment]] - `contains` [EXTRACTED]
+- [[Post-Recovery Verification]] - `contains` [EXTRACTED]
+- [[Recovery Procedures]] - `contains` [EXTRACTED]
+- [[Recurring Crashes]] - `contains` [EXTRACTED]
+- [[Related Notes_60]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Crash_Recovery

@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/archive/README.md"
 type: "document"
-community: "Changed"
-location: "L702"
+community: "Quick Navigation"
+location: "L25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changed
+  - community/Quick_Navigation
 ---
 
 # Security
 
 ## Connections
-- [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
+- [[Quick Navigation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changed
+#graphify/document #graphify/EXTRACTED #community/Quick_Navigation

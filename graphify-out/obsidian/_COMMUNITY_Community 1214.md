@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 1214
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.client()_1]] - code - gateway/tests/test_report_store.py
-- [[.test_create_list_get_roundtrip()]] - code - gateway/tests/test_report_store.py
-- [[.test_cross_bot_visibility()]] - code - gateway/tests/test_report_store.py
-- [[.test_missing_content_422()]] - code - gateway/tests/test_report_store.py
-- [[.test_traversal_id_rejected_not_500()]] - code - gateway/tests/test_report_store.py
-- [[.test_unknown_report_404()]] - code - gateway/tests/test_report_store.py
-- [[Route-level POSTGET apireports through the FastAPI app (SCRUM-79).]] - rationale - gateway/tests/test_report_store.py
-- [[TestReportAPI]] - code - gateway/tests/test_report_store.py
+- [[ANTI-HALLUCINATION CHECKLIST_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[CRITICAL RULES — READ BEFORE DOING ANYTHING_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[Competitive Intelligence Report — Standard Prompt]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[OUTPUT REQUIREMENTS_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[REPORT STRUCTURE_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[SECTION 1 MARKET ANALYSIS_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[SECTION 2 COMPETITIVE ANALYSIS — AGENT SECURITY TOOLS_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[SECTION 3 AUTONOMOUS AGENT ECOSYSTEM UPDATE_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[SECTION 4 NEXT STEPS TO STAY AHEAD_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[openclawworkspacecompetitive-analysis]] - document - docker/config/openclaw/workspace/competitive-analysis.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +25,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1214
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 110]]
-
-## Top bridge nodes
-- [[TestReportAPI]] - degree 9, connects to 1 community
-- [[.client()_1]] - degree 2, connects to 1 community

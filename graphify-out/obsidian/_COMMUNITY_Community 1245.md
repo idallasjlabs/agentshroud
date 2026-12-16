@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1245
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Purpose_108]] - document - docker/config/openclaw/skills/i-ti/README.md
-- [[README_113]] - document - docker/config/openclaw/skills/i-ti/README.md
-- [[Related Skills_132]] - document - docker/config/openclaw/skills/i-ti/README.md
-- [[Technical Illustrator (TI)_2]] - document - docker/config/openclaw/skills/i-ti/README.md
-- [[Usage_134]] - document - docker/config/openclaw/skills/i-ti/README.md
+- [[.test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
+- [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
+- [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
+- [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[Technical Illustrator (TI)_2]] - degree 5, connects to 1 community
+- [[TestManagementWSTokenScoping]] - degree 6, connects to 1 community
+- [[.test_scoped_ws_token_is_single_use()]] - degree 3, connects to 1 community
+- [[.test_ws_activity_accepts_scoped_token()]] - degree 3, connects to 1 community

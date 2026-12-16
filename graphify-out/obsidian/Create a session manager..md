@@ -12,6 +12,6 @@ tags:
 # Create a session manager.
 
 ## Connections
-- [[dot-session_manager()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-session_manager()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement

@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-_check_impl()]] - `references` [EXTRACTED]
 - [[dot-_record()_2]] - `calls` [EXTRACTED]
-- [[dot-check()_6]] - `references` [EXTRACTED]
+- [[dot-check()_4]] - `references` [EXTRACTED]
 - [[dot-check_async()]] - `references` [EXTRACTED]
 - [[dot-get_log()]] - `references` [EXTRACTED]
 - [[TestEgressAttempt]] - `uses` [INFERRED]
-- [[egress_filter.py_2]] - `contains` [EXTRACTED]
+- [[egress_filter.py]] - `contains` [EXTRACTED]
 - [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressFilter

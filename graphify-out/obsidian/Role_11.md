@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-pca.md"
+source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Output Sections (ALL required)"
-location: "L9"
+community: "Athena — Knowledge Distiller"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Output_Sections_ALL_required
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_3]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

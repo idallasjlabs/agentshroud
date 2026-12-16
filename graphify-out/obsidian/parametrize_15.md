@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TestProductionCompose"
+community: "test_edge_e2e_sdk.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProductionCompose
+  - community/test_edge_e2e_sdkpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_has_services_key()]] - `references` [EXTRACTED]
-- [[dot-test_valid_yaml()]] - `references` [EXTRACTED]
+- [[test_rpc_error_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProductionCompose
+#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy

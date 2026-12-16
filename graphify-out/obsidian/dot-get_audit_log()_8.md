@@ -1,18 +1,18 @@
 ---
-source_file: "skills/custom/securebrowser/scripts/browse.py"
+source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "SecureBrowser"
-location: "L399"
+community: "SubagentMonitor"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/SubagentMonitor
 ---
 
 # .get_audit_log()
 
 ## Connections
-- [[Return complete audit log_3]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser_3]] - `method` [EXTRACTED]
+- [[SubagentEvent]] - `references` [EXTRACTED]
+- [[SubagentMonitor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/SubagentMonitor

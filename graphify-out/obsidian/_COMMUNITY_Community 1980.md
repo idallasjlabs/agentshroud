@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1980
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Hermes — Reference Verifier_3]] - document - .github/agents/i-hermes.agent.md
-- [[Input Requirements_35]] - document - .github/agents/i-hermes.agent.md
-- [[Output Format_47]] - document - .github/agents/i-hermes.agent.md
-- [[Persona_27]] - document - .github/agents/i-hermes.agent.md
-- [[Quality Checklist_31]] - document - .github/agents/i-hermes.agent.md
-- [[Role_124]] - document - .github/agents/i-hermes.agent.md
-- [[System Prompt_27]] - document - .github/agents/i-hermes.agent.md
-- [[i-hermes.agent]] - document - .github/agents/i-hermes.agent.md
+- [[Diagram 08 Entity Relationship Diagram]] - image - docs/diagrams/images/diagram-08-erd.svg
+- [[Diagram 09 Data Lineage]] - image - docs/diagrams/images/diagram-09-data-lineage.svg
+- [[Diagram 10 Data Dictionary (Mindmap)]] - image - docs/diagrams/images/diagram-10-data-dictionary.svg
 
 ## Live Query (requires Dataview plugin)
 

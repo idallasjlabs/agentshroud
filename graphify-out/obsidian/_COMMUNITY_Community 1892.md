@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1892
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[CodexBar Model Cost Usage CLI Summarizer]] - code - skills/openclaw/model-usage/scripts/model_usage.py
+- [[Playbook_16]] - document - .github/agents/i-code-reviewer.agent.md
+- [[Testing types owned (priority order)_16]] - document - .github/agents/i-code-reviewer.agent.md
+- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_2]] - document - .github/agents/i-code-reviewer.agent.md
+- [[i-code-reviewer.agent]] - document - .github/agents/i-code-reviewer.agent.md
 
 ## Live Query (requires Dataview plugin)
 

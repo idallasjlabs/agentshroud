@@ -12,7 +12,7 @@ members: 30
 - [[Linking_4]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
 - [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_4]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_4]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
-- [[OUTPUT FORMAT_81]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
+- [[OUTPUT FORMAT_67]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_4]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
 - [[System Audit Vault (Obsidian)_4]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
 - [[Tags_4]] - document - docker/config/openclaw/skills/i-sav/SKILL.md
@@ -47,7 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[System Audit Vault (Obsidian)_4]] - degree 5, connects to 1 community

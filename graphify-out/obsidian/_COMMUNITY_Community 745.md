@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 745
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Role_66]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Rules_10]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[SKILL_52]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 1 — Survey the Repo_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 2 — Answer Six Questions_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 3 — Write SESSION_PROMPT_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 4 — Write the File_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 5 — Inject into All Three LLMs_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 6 — Confirm_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Trigger_1]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Workflow Survey → Draft → Inject → Confirm_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[AgentTarget_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Config Keys Read_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[EmailSendRequest_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Environment Variables Used_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[ForwardRequest_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[ForwardResponse_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Imports From  Exports To_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Key Classes  Functions_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Known Issues  Notes_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Model Details]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Purpose_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[RedactionDetail_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Related_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Responsibilities_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[SSHExecRequest  SSHExecResponse]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[models.py_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[models.py]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 
 ## Live Query (requires Dataview plugin)
 

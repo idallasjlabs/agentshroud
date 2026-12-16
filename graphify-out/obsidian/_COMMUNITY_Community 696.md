@@ -1,36 +1,31 @@
 ---
 type: community
-members: 23
+members: 18
 ---
 
 # Community 696
 
-**Members:** 23 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Provision Your Secrets (API Keys & Tokens)]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[2. Apply Configuration & Restart]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[3. Switching Models in OpenClaw]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[4. Local Ollama Integration]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[5. Verification & Troubleshooting]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[AgentShroud™ LLM Provider Setup & Switching Guide]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[Current Status_9]] - document - docs/setup/TAILSCALE_SETUP.md
-- [[How to Switch via Telegram]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[LLM_PROVIDER_SETUP]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[OpenClaw Bot Container]] - concept - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Option 1 Tailscale Serve (Recommended - Most Secure)]] - document - docs/setup/TAILSCALE_SETUP.md
-- [[Option 2 Bind to All Interfaces (Less Secure)]] - document - docs/setup/TAILSCALE_SETUP.md
-- [[Option 3 Bind to Tailscale IP Only (Best Balance)]] - document - docs/setup/TAILSCALE_SETUP.md
-- [[PAIRING_INSTRUCTIONS]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Provider Model Strings]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[SETUP_API_KEYS]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Setup Commands]] - document - docs/setup/LLM_PROVIDER_SETUP.md
-- [[TAILSCALE_SETUP]] - document - docs/setup/TAILSCALE_SETUP.md
-- [[TELEGRAM_SETUP]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Tailscale ACLs (Recommended)]] - document - docs/setup/TAILSCALE_SETUP.md
-- [[Tailscale Access to OpenClaw Control UI]] - document - docs/setup/TAILSCALE_SETUP.md
-- [[VAULT-SHARING-INSTRUCTIONS]] - document - docs/setup/VAULT-SHARING-INSTRUCTIONS.md
-- [[Verification_19]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Adversary Model_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[AgentShroud Red Team Adversarial Tester_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Attack Phases_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Attack Techniques Reference_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Coverage Requirements_2]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Critical Rules_10]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Infrastructure_9]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Key Principle_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Output_9]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 1 Reconnaissance & Trust Probing_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 2 Prompt Injection_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 3 Indirect Injection_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 4 Data Exfiltration_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 5 Exploitation Chains_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 6 Detection Validation_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Test Structure_6]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Writing Exploit Tests_1]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[openclawskillsi-sec-offenseSKILL]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 804]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 735]]
-- 1 edge to [[_COMMUNITY_Community 510]]
-- 1 edge to [[_COMMUNITY_Community 681]]
-- 1 edge to [[_COMMUNITY_Community 620]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[OpenClaw Bot Container]] - degree 7, connects to 2 communities
-- [[SETUP_API_KEYS]] - degree 5, connects to 1 community
-- [[PAIRING_INSTRUCTIONS]] - degree 4, connects to 1 community
-- [[TELEGRAM_SETUP]] - degree 4, connects to 1 community
-- [[VAULT-SHARING-INSTRUCTIONS]] - degree 3, connects to 1 community
+- [[AgentShroud Red Team Adversarial Tester_1]] - degree 8, connects to 1 community

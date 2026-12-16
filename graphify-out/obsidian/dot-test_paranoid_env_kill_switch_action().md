@@ -12,6 +12,6 @@ tags:
 # .test_paranoid_env_kill_switch_action()
 
 ## Connections
-- [[TestKillSwitchConfig]] - `method` [EXTRACTED]
+- [[TestKillSwitchConfig_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

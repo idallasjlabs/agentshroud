@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "service.py"
+community: "test_edge_service_routes.py"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/test_edge_service_routespy
 ---
 
 # ._parse()
 
 ## Connections
-- [[dot-run()_11]] - `calls` [EXTRACTED]
-- [[Any_80]] - `references` [EXTRACTED]
+- [[dot-run()_5]] - `calls` [EXTRACTED]
+- [[Any_33]] - `references` [EXTRACTED]
 - [[PkeStatus]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

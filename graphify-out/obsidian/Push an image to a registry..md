@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "DockerEngine"
+community: "ContainerEngine"
 location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/ContainerEngine
 ---
 
 # Push an image to a registry.
 
 ## Connections
-- [[dot-push()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-push()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/ContainerEngine

@@ -1,21 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "A2APolicyConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/A2APolicyConfig
 ---
 
 # fixture
 
 ## Connections
-- [[dot-allowlist_config()]] - `references` [EXTRACTED]
-- [[dot-allowlist_proxy()]] - `references` [EXTRACTED]
-- [[audit_chain()]] - `references` [EXTRACTED]
-- [[config()_2]] - `references` [EXTRACTED]
-- [[passthrough_proxy()_1]] - `references` [EXTRACTED]
-- [[proxy()_2]] - `references` [EXTRACTED]
+- [[test_double_peer()]] - `references` [EXTRACTED]
+- [[trust_manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

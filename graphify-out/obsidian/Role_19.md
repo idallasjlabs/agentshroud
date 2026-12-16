@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ab.agent.md"
+source_file: ".agents/agents/daedalus.md"
 type: "document"
-community: "Skill: Audit Branch (AB) — Merge Regression Detection"
-location: "L13"
+community: "Daedalus — Concept Illustrator"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+  - community/Daedalus__Concept_Illustrator
 ---
 
 # Role
 
 ## Connections
-- [[Skill Audit Branch (AB) — Merge Regression Detection_2]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Detection
+#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-defense.agent.md"
+source_file: "docker/config/hermes/skills/i-hermes/SKILL.md"
 type: "document"
-community: "Community 1295"
-location: "L134"
+community: "Community 1373"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1295
+  - community/Community_1373
 ---
 
 # Output Format
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_3]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1295
+#graphify/document #graphify/EXTRACTED #community/Community_1373

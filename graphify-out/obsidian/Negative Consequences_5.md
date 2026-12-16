@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-007-zero-config-security.md"
+source_file: "docs/architecture/adr/ADR-003-two-network-container-isolation.md"
 type: "document"
-community: "ADR-007: Zero-Config Security (docker-compose up = fully secured)"
-location: "L40"
+community: "ADR-003: Two-Network Container Isolation"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-007_Zero-Config_Security_docker-compose_up__fully_secured
+  - community/ADR-003_Two-Network_Container_Isolation
 ---
 
 # Negative Consequences
 
 ## Connections
-- [[Consequences_6]] - `contains` [EXTRACTED]
+- [[Consequences_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-007_Zero-Config_Security_docker-compose_up__fully_secured
+#graphify/document #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation

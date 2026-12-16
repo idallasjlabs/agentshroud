@@ -15,7 +15,7 @@ tags:
 - [[A2AMethod]] - `uses` [INFERRED]
 - [[A2APolicyAction]] - `uses` [INFERRED]
 - [[A2APolicyEngine]] - `uses` [INFERRED]
-- [[asyncio_73]] - `references` [EXTRACTED]
+- [[asyncio_43]] - `references` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/A2APolicyEngine

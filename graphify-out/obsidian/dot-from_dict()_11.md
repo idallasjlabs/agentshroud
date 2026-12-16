@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/security/agent_isolation.py"
+source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "AgentRegistry"
-location: "L79"
+community: "test_security_audit.py"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/test_security_auditpy
 ---
 
 # .from_dict()
 
 ## Connections
-- [[dot-test_serialization()]] - `calls` [EXTRACTED]
-- [[dot-test_serialization_roundtrip()]] - `calls` [EXTRACTED]
-- [[AgentRegistry]] - `method` [EXTRACTED]
-- [[ContainerConfig]] - `calls` [EXTRACTED]
-- [[Deserialize registry from dict.]] - `rationale_for` [EXTRACTED]
+- [[dot-get_baseline()]] - `calls` [EXTRACTED]
+- [[ContainerSnapshot]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentRegistry
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

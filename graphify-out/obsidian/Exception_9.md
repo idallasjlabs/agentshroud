@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SecureBrowser"
+community: "test_edge_pipeline.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/test_edge_pipelinepy
 ---
 
 # Exception
 
 ## Connections
-- [[SecurityError_3]] - `inherits` [EXTRACTED]
+- [[ApprovalDenied]] - `inherits` [EXTRACTED]
+- [[ApprovalPending]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy

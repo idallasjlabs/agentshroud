@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "TestAuth"
+community: "OAuthSecurityValidator"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/OAuthSecurityValidator
 ---
 
 # .check_state_reuse()
@@ -15,4 +15,4 @@ tags:
 - [[OAuthError]] - `calls` [EXTRACTED]
 - [[OAuthSecurityValidator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

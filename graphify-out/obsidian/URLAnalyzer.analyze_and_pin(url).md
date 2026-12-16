@@ -12,6 +12,6 @@ tags:
 # URLAnalyzer.analyze_and_pin(url)
 
 ## Connections
-- [[Function Details_26]] - `contains` [EXTRACTED]
+- [[Function Details_47]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/url_analyzerpy

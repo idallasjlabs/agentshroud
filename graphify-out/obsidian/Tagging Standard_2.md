@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/aws.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 259"
-location: "L87"
+community: "Community 256"
+location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_256
 ---
 
 # Tagging Standard
@@ -16,4 +16,4 @@ tags:
 - [[Required Tags (All Resources)_2]] - `contains` [EXTRACTED]
 - [[Tag Audit Process_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_259
+#graphify/document #graphify/EXTRACTED #community/Community_256

@@ -12,12 +12,12 @@ tags:
 # AlertTelegramRelay
 
 ## Connections
-- [[dot-__call__()_10]] - `method` [EXTRACTED]
-- [[dot-__init__()_166]] - `method` [EXTRACTED]
+- [[dot-__call__()_11]] - `method` [EXTRACTED]
+- [[dot-__init__()_164]] - `method` [EXTRACTED]
 - [[dot-_clean_tool()]] - `method` [EXTRACTED]
 - [[dot-_coerce()]] - `method` [EXTRACTED]
 - [[dot-_dedup_key()]] - `method` [EXTRACTED]
-- [[dot-_handle()]] - `method` [EXTRACTED]
+- [[dot-_handle()_1]] - `method` [EXTRACTED]
 - [[dot-_spawn_send()]] - `method` [EXTRACTED]
 - [[dot-flush()]] - `method` [EXTRACTED]
 - [[Subscribe to the gateway EventBus; relay security alerts to Telegram.]] - `rationale_for` [EXTRACTED]

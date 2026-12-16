@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_pipeline.py"
+community: "PathIsolationManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/PathIsolationManager
 ---
 
 # fixture
 
 ## Connections
-- [[edge()]] - `references` [EXTRACTED]
+- [[dot-config()_4]] - `references` [EXTRACTED]
+- [[dot-manager()_1]] - `references` [EXTRACTED]
+- [[dot-temp_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

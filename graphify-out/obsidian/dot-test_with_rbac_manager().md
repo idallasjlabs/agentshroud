@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[TestIsOwner]] - `method` [EXTRACTED]
-- [[_FakeRBAC]] - `calls` [EXTRACTED]
+- [[_FakeRBAC_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy

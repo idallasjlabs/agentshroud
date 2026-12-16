@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Community 1858
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator]] - document - .agents/agents/daedalus.md
-- [[Input Requirements_3]] - document - .agents/agents/daedalus.md
-- [[Output Format_2]] - document - .agents/agents/daedalus.md
-- [[Persona_2]] - document - .agents/agents/daedalus.md
-- [[Quality Checklist_3]] - document - .agents/agents/daedalus.md
-- [[Role_6]] - document - .agents/agents/daedalus.md
-- [[System Prompt_2]] - document - .agents/agents/daedalus.md
-- [[architecture.puml (PlantUML)]] - document - .agents/agents/daedalus.md
-- [[daedalus]] - document - .agents/agents/daedalus.md
-- [[diagramsREADME]] - document - .agents/agents/daedalus.md
-- [[flow.mmd (Mermaid)]] - document - .agents/agents/daedalus.md
+- [[Competitive Analysis Reports Archive]] - document - docs/security/competitive-analysis-reports-archive.md
+- [[Default Selection Notes]] - document - docs/security/competitive-analysis-reports-archive.md
+- [[Reports]] - document - docs/security/competitive-analysis-reports-archive.md
+- [[competitive-analysis-reports-archive]] - document - docs/security/competitive-analysis-reports-archive.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 844
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Guardrails_15]] - document - .cursor/agents/i-odev.md
-- [[Invocation_9]] - document - .cursor/agents/i-odev.md
-- [[Jira ticket — every development batch gets one_5]] - document - .cursor/agents/i-odev.md
-- [[Mode A — Single task_5]] - document - .cursor/agents/i-odev.md
-- [[Mode B — Comprehensive review sweep_7]] - document - .cursor/agents/i-odev.md
-- [[Reviewers and fixer available to you_5]] - document - .cursor/agents/i-odev.md
-- [[Role_94]] - document - .cursor/agents/i-odev.md
-- [[Skill OpenClaw Dev Workflow (ODEV)_2]] - document - .cursor/agents/i-odev.md
-- [[Step 1 — Sync and confirm clean state_5]] - document - .cursor/agents/i-odev.md
-- [[Step 10 — Notify the owner_5]] - document - .cursor/agents/i-odev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_5]] - document - .cursor/agents/i-odev.md
-- [[Step 12 — Clean up_5]] - document - .cursor/agents/i-odev.md
-- [[Step 2 — Create a branch + worktree_5]] - document - .cursor/agents/i-odev.md
-- [[Step 2b — Create the Jira ticket_5]] - document - .cursor/agents/i-odev.md
-- [[Step 3 — Write and edit code_5]] - document - .cursor/agents/i-odev.md
-- [[Step 4 — Test and lint_5]] - document - .cursor/agents/i-odev.md
-- [[Step 5 — Multi-LLM review_5]] - document - .cursor/agents/i-odev.md
-- [[Step 6 — Build and validate containers_5]] - document - .cursor/agents/i-odev.md
-- [[Step 7 — Update documentation and website_5]] - document - .cursor/agents/i-odev.md
-- [[Step 8 — Update the knowledge graph_5]] - document - .cursor/agents/i-odev.md
-- [[Step 9 — Push and open the PR_5]] - document - .cursor/agents/i-odev.md
-- [[Step 9b — Update the Jira ticket with the PR link_5]] - document - .cursor/agents/i-odev.md
-- [[Tools you have for this workflow_5]] - document - .cursor/agents/i-odev.md
-- [[i-odev_1]] - document - .cursor/agents/i-odev.md
+- [[Action Feed]] - document - dashboard/README.md
+- [[AgentShroud Dashboard]] - document - dashboard/README.md
+- [[Components (to be implemented in Week 2)]] - document - dashboard/README.md
+- [[Data Ledger Viewer]] - document - dashboard/README.md
+- [[Features]] - document - dashboard/README.md
+- [[Implementation Status_1]] - document - dashboard/README.md
+- [[Kill Switch]] - document - dashboard/README.md
+- [[Memory Browser]] - document - dashboard/README.md
+- [[Network Inspector]] - document - dashboard/README.md
+- [[Read-Only Filesystem (Planned)]] - concept - docs/security/container-policy.md
+- [[Secret Management Hierarchy (1Password → Docker Secrets → Env)]] - rationale - docs/security/container-policy.md
+- [[Tech Stack]] - document - dashboard/README.md
+- [[Wazuh CVE-2025-24016 (CVSS 9.9)]] - concept - docs/security/security-supply-chain.md
+- [[container-policy]] - document - docs/security/container-policy.md
+- [[security-supply-chain]] - document - docs/security/security-supply-chain.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +30,17 @@ members: 24
 TABLE source_file, type FROM #community/Community_844
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 598]]
+- 1 edge to [[_COMMUNITY_Community 773]]
+- 1 edge to [[_COMMUNITY_Community 999]]
+- 1 edge to [[_COMMUNITY_Community 480]]
+
+## Top bridge nodes
+- [[container-policy]] - degree 5, connects to 1 community
+- [[AgentShroud Dashboard]] - degree 5, connects to 1 community
+- [[Kill Switch]] - degree 3, connects to 1 community
+- [[security-supply-chain]] - degree 3, connects to 1 community
+- [[Read-Only Filesystem (Planned)]] - degree 2, connects to 1 community

@@ -16,7 +16,7 @@ tags:
 - [[TestPlanRemediation]] - `contains` [EXTRACTED]
 - [[TestVersionPinIO]] - `contains` [EXTRACTED]
 - [[Tests for scriptsauto_remediate_cves.py — automated CVE remediation planning.…]] - `rationale_for` [EXTRACTED]
-- [[_entry()_1]] - `contains` [EXTRACTED]
+- [[_entry()]] - `contains` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/plan_remediation

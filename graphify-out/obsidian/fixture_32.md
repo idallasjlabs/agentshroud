@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_differential_pii_detector.py"
+community: "fixture"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/fixture
 ---
 
 # fixture
 
 ## Connections
-- [[default_config()]] - `references` [EXTRACTED]
-- [[detector()]] - `references` [EXTRACTED]
+- [[dot-approval_queue()]] - `references` [EXTRACTED]
+- [[dot-mock_app_state()]] - `references` [EXTRACTED]
+- [[dot-mock_auth()]] - `references` [EXTRACTED]
+- [[dot-temp_rules_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/fixture

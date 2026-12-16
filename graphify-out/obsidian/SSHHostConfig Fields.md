@@ -12,6 +12,6 @@ tags:
 # SSHHostConfig Fields
 
 ## Connections
-- [[ssh_config.py_1]] - `contains` [EXTRACTED]
+- [[ssh_config.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ssh_configpy

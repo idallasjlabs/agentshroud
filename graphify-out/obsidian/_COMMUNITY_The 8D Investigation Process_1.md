@@ -12,7 +12,7 @@ members: 32
 - [[Agent Interaction Protocol_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[Architecture Context_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[Confidence Scoring_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
-- [[Critical Rules_7]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Critical Rules_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[D0 — Planning & Scoping_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[D1 — Team & Expertise Identification_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[D2 — Problem Description (Data Collection & Characterization)_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
@@ -25,10 +25,10 @@ members: 32
 - [[Device Hierarchy_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[How to Collaborate with the AWS Agent_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[How to Interact with the Human Investigator_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
-- [[Input Requirements_51]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Input Requirements_49]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[Knowledge Base Schema_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[Learning System (Continuous Improvement)_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
-- [[Overview_9]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
+- [[Overview_24]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[Pattern Matching for New Incidents_2]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[Step 1 Collect the Error Event Data_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
 - [[Step 2 Collect ALL Data in the Time Window_1]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[DOCKER-USER iptables reapply + verify (step 3)]] - rationale - docker/scripts/colima-health-check.sh
+- [[Sliding-window sentinel-joined security filter for streaming voice pipeline]] - concept - gateway/tests/test_forward_stream.py
 
 ## Live Query (requires Dataview plugin)
 

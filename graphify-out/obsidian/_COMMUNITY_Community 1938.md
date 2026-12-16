@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Community 1938
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[1. Schema Validation_4]] - document - .omp/agents/i-data.md
-- [[2. Partition Coverage_4]] - document - .omp/agents/i-data.md
-- [[3. Data Quality Checks_4]] - document - .omp/agents/i-data.md
-- [[4. Cross-Site Comparison_4]] - document - .omp/agents/i-data.md
-- [[Critical Cost Control_4]] - document - .omp/agents/i-data.md
-- [[Role_158]] - document - .omp/agents/i-data.md
-- [[Skill Data Validation (DATA-VAL)_4]] - document - .omp/agents/i-data.md
-- [[Test Data Validation Pattern_4]] - document - .omp/agents/i-data.md
-- [[Validation Layers_4]] - document - .omp/agents/i-data.md
-- [[i-data_2]] - document - .omp/agents/i-data.md
+- [[E - Elevation of Privilege]] - document - docs/security/threat-model.md
+- [[Threat Container Escape]] - document - docs/security/threat-model.md
+- [[Threat Docker Socket Access]] - document - docs/security/threat-model.md
+- [[Threat Prompt Injection Attacks]] - document - docs/security/threat-model.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +19,9 @@ members: 10
 TABLE source_file, type FROM #community/Community_1938
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1351]]
+
+## Top bridge nodes
+- [[E - Elevation of Privilege]] - degree 4, connects to 1 community

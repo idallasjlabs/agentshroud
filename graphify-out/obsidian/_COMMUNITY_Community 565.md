@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 565
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Configuration_17]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Environment Variables_8]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Error Handling_16]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Function Details_30]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Key Classes  Functions_33]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Mode Enforce vs Monitor_3]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Purpose_151]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Related_37]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Responsibilities_35]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Threat Model_6]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[clamav_scanner.py_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[clamav_scanner.py_1]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[generate_summary(report)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[parse_clamscan_output(output, returncode)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[save_report(report, log_dir)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[update_virus_db(freshclam_bin, timeout)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[.cursoragentsi-ps]] - document - .cursor/agents/i-ps.md
+- [[1. Change Documentation_3]] - document - .cursor/agents/i-ps.md
+- [[2. Testing Evidence_3]] - document - .cursor/agents/i-ps.md
+- [[3. Backups & Rollback_3]] - document - .cursor/agents/i-ps.md
+- [[4. Blast Radius_10]] - document - .cursor/agents/i-ps.md
+- [[5. Observability_3]] - document - .cursor/agents/i-ps.md
+- [[6. Security_3]] - document - .cursor/agents/i-ps.md
+- [[7. Communication_3]] - document - .cursor/agents/i-ps.md
+- [[8. Service Control Commands_3]] - document - .cursor/agents/i-ps.md
+- [[Emergency Stop (P1 Incidents Only)_3]] - document - .cursor/agents/i-ps.md
+- [[If Something Goes Wrong_3]] - document - .cursor/agents/i-ps.md
+- [[Immediate (0–15 min)_3]] - document - .cursor/agents/i-ps.md
+- [[Invoke Before_3]] - document - .cursor/agents/i-ps.md
+- [[Pause Before Testing (Copy-Paste Ready)_3]] - document - .cursor/agents/i-ps.md
+- [[Post-Deployment Verification_3]] - document - .cursor/agents/i-ps.md
+- [[Pre-Deployment Checklist_3]] - document - .cursor/agents/i-ps.md
+- [[Resume After Testing (MANDATORY)_3]] - document - .cursor/agents/i-ps.md
+- [[Role_236]] - document - .cursor/agents/i-ps.md
+- [[Short-Term (15 min – 24 hr)_3]] - document - .cursor/agents/i-ps.md
+- [[Sign-Off_3]] - document - .cursor/agents/i-ps.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_3]] - document - .cursor/agents/i-ps.md
 
 ## Live Query (requires Dataview plugin)
 

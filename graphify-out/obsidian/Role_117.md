@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-cicd.agent.md"
+source_file: ".agents/agents/i-cr.md"
 type: "document"
-community: "Community 2014"
-location: "L13"
+community: "Community 1450"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2014
+  - community/Community_1450
 ---
 
 # Role
 
 ## Connections
-- [[Skill CICD Pipeline Advisor (CICD)_3]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2014
+#graphify/document #graphify/EXTRACTED #community/Community_1450

@@ -1,21 +1,23 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "pick_latest_stable"
-location: "L246"
+community: "Troubleshooting"
+location: "L787"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pick_latest_stable
+  - community/Troubleshooting
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - `contains` [EXTRACTED]
+- [[1Password Authentication Failed]] - `contains` [EXTRACTED]
+- [[AgentShroud Setup Guide]] - `contains` [EXTRACTED]
+- [[Container Unhealthy]] - `contains` [EXTRACTED]
+- [[Gmail Connection Issues]] - `contains` [EXTRACTED]
+- [[Performance Issues]] - `contains` [EXTRACTED]
+- [[Port Already in Use_2]] - `contains` [EXTRACTED]
+- [[Tests Failing]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pick_latest_stable
+#graphify/document #graphify/EXTRACTED #community/Troubleshooting

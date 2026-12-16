@@ -1,12 +1,11 @@
 ---
-source_file: "gateway/tools/agentshroud_manager.py"
+source_file: ""
 type: "code"
-community: "Community 66"
-location: "L45"
+community: "Community 1323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_1323
 ---
 
 # Connection
@@ -14,4 +13,4 @@ tags:
 ## Connections
 - [[_get_db()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_1323

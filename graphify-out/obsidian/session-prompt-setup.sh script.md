@@ -12,7 +12,7 @@ tags:
 # session-prompt-setup.sh script
 
 ## Connections
-- [[main()_40]] - `calls` [EXTRACTED]
+- [[main()_39]] - `calls` [EXTRACTED]
 - [[session-prompt-setup.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh

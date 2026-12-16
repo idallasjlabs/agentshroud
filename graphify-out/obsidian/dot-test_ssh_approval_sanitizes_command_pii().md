@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "lifespan.py"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/lifespanpy
 ---
 
 # .test_ssh_approval_sanitizes_command_pii()
@@ -17,6 +17,6 @@ tags:
 - [[SSHHostConfig]] - `calls` [EXTRACTED]
 - [[SSHProxy]] - `calls` [EXTRACTED]
 - [[TestApprovalQueuePIISanitization]] - `method` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
+- [[asyncio_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

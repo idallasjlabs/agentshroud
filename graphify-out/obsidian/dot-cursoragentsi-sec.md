@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-sec.md
 
 ## Connections
-- [[Skill Security Review (SEC)_1]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

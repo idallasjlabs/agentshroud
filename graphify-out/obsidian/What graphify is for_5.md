@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/graphify.md"
+source_file: ".github/agents/graphify.agent.md"
 type: "document"
-community: "Community 955"
-location: "L44"
+community: "Community 591"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_955
+  - community/Community_591
 ---
 
 # What graphify is for
 
 ## Connections
-- [[graphify_9]] - `contains` [EXTRACTED]
+- [[graphify_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_955
+#graphify/document #graphify/EXTRACTED #community/Community_591

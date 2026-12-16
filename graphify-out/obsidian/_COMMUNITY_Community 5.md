@@ -1,179 +1,255 @@
 ---
 type: community
-members: 166
+members: 242
 ---
 
 # Community 5
 
-**Members:** 166 nodes
+**Members:** 242 nodes
 
 ## Members
-- [[.__aenter__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__aenter__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__aexit__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__aexit__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__del__()]] - code - gateway/security/resource_guard.py
-- [[.__init__()_127]] - code - gateway/security/resource_guard.py
-- [[.__init__()_192]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__init__()_193]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[._alert_high_usage()]] - code - gateway/security/resource_guard.py
-- [[._build_bridge()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[._check_system_resources()_1]] - code - gateway/security/resource_guard.py
-- [[._cleanup_expired_usage()]] - code - gateway/security/resource_guard.py
-- [[._get_disk_io_stats()]] - code - gateway/security/resource_guard.py
-- [[._monitor_resources()]] - code - gateway/security/resource_guard.py
-- [[._start_monitoring_task()]] - code - gateway/security/resource_guard.py
-- [[.add_alert_callback()_1]] - code - gateway/security/resource_guard.py
-- [[.aiter_bytes()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.aread()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.block_credentials()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.check_cpu_limit()]] - code - gateway/security/resource_guard.py
-- [[.check_disk_write_limit()]] - code - gateway/security/resource_guard.py
-- [[.check_memory_limit()]] - code - gateway/security/resource_guard.py
-- [[.check_resource()]] - code - gateway/security/resource_guard.py
-- [[.check_vram_headroom()]] - code - gateway/security/resource_guard.py
-- [[.cleanup_temp_files()]] - code - gateway/security/resource_guard.py
-- [[.filter_xml_blocks()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.get_usage_stats()]] - code - gateway/security/resource_guard.py
-- [[.register_temp_file()]] - code - gateway/security/resource_guard.py
-- [[.sanitize()_4]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.setup_method()_22]] - code - gateway/tests/test_resource_guard.py
-- [[.start_request_tracking()]] - code - gateway/security/resource_guard.py
-- [[.stop()_11]] - code - gateway/security/resource_guard.py
-- [[.stop_monitoring()]] - code - gateway/security/resource_guard.py
-- [[.stream()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.teardown_method()_5]] - code - gateway/tests/test_resource_guard.py
-- [[.test_bridge_registered_via_add_alert_callback_fires_through()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_brief_spike_below_debounce_does_not_alert()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_check_cpu_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_check_disk_write_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_check_memory_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
-- [[.test_check_resource_over_limit_blocked()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_check_resource_temp_files_limit()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_check_resource_under_limit_passes()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_cleanup_keeps_fresh_agents()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cleanup_removes_stale_agents()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cleanup_tolerates_missing_file()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cleanup_unlinks_existing_and_clears_registry()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cpu_limit_check()]] - code - gateway/tests/test_security_audit.py
-- [[.test_cpu_limit_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cpu_limit_fails_closed_on_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cpu_limit_ok_when_under()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disabled_when_threshold_zero()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disk_write_limit()]] - code - gateway/tests/test_security_audit.py
-- [[.test_disk_write_limit_allows_when_no_baseline()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disk_write_limit_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disk_write_limit_under_threshold()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_get_resource_guard_is_lazy_singleton()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_get_usage_stats_for_agent()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_get_usage_stats_system_wide()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_invalid_resource_type()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_memory_limit_check()]] - code - gateway/tests/test_security_audit.py
-- [[.test_memory_limit_fails_closed_on_error()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_memory_limit_ok_and_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_missing_timestamp_falls_back_to_zero()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_multiple_agents_isolated()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_non_spike_alert_dispatched_with_medium_severity()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_passes_with_sufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_register_blocks_over_limit()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_register_under_limit()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_rejects_insufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_request_count_limiting()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_resource_guard_config()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_resource_guard_init()]] - code - gateway/tests/test_security_audit.py
-- [[.test_session_rate_limit()]] - code - gateway/tests/test_security_audit.py
-- [[.test_setup_resource_guard_returns_real_guard_with_default_limits()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_setup_with_custom_limits_overrides_defaults()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_spike_alert_dispatched_with_high_severity()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_start_request_tracking_records_baseline()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_start_request_tracking_survives_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_stop_cancels_monitor_task()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_stop_cancels_monitor_task_and_idempotent()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_subagent_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
-- [[.test_system_resource_monitoring_alerts_after_debounce()]] - code - gateway/tests/test_resource_guard.py
-- [[.test_usage_stats()]] - code - gateway/tests/test_security_audit.py
-- [[.test_window_expiry_resets_usage()]] - code - gateway/tests/test_resource_guard.py
-- [[128k token request at 4 bytestoken KV cache triggers rejection at 4096 MB headr]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[A single over-threshold sample followed by an under-threshold sample is suppress]] - rationale - gateway/tests/test_resource_guard.py
-- [[Add a callback function to be called when resource alerts are triggered.]] - rationale - gateway/security/resource_guard.py
-- [[Any_63]] - code - gateway/security/resource_guard.py
-- [[Any_76]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[Background task to monitor resource usage and trigger alerts.]] - rationale - gateway/security/resource_guard.py
-- [[Best-effort cleanup for test contexts that don't call stop().]] - rationale - gateway/security/resource_guard.py
-- [[Check if agent has exceeded CPU time limit.]] - rationale - gateway/security/resource_guard.py
-- [[Check if agent has exceeded disk write limit.]] - rationale - gateway/security/resource_guard.py
-- [[Check if agent has exceeded memory limit.]] - rationale - gateway/security/resource_guard.py
-- [[Check if resource usage is allowed for an agent.          Args             agen]] - rationale - gateway/security/resource_guard.py
-- [[Check system-wide resource usage for anomalies (synchronous).]] - rationale - gateway/security/resource_guard.py
-- [[Clean up old usage data (older than 5 minutes).]] - rationale - gateway/security/resource_guard.py
-- [[Clean up temporary files for an agent.]] - rationale - gateway/security/resource_guard.py
-- [[Configuration for resource limits.]] - rationale - gateway/security/resource_guard.py
-- [[Current resource usage metrics.]] - rationale - gateway/security/resource_guard.py
-- [[End-to-end register the bridge on a real ResourceGuard, trigger         its ale]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[Get current disk IO statistics.]] - rationale - gateway/security/resource_guard.py
-- [[Get current usage statistics.]] - rationale - gateway/security/resource_guard.py
-- [[Get the global resource guard instance, creating it lazily on first call.]] - rationale - gateway/security/resource_guard.py
-- [[LLMProxy_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[Monitor and limit resource usage per agentrequest.]] - rationale - gateway/security/resource_guard.py
-- [[Pre-flight VRAM headroom check before dispatching a long-context local-model cal]] - rationale - gateway/security/resource_guard.py
-- [[Raised when a local-model call is rejected because estimated VRAM usage     woul]] - rationale - gateway/security/resource_guard.py
-- [[Recreate the lifespan bridge closure verbatim from gatewayingest_apilifespan.p]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[Register a temporary file for tracking.]] - rationale - gateway/security/resource_guard.py
-- [[ResourceGuard]] - code - gateway/security/resource_guard.py
-- [[ResourceGuard is instantiated at startup and reachable on app_state.]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[ResourceLimits]] - code - gateway/security/resource_guard.py
-- [[ResourceUsage]] - code - gateway/security/resource_guard.py
-- [[Setup resource guard with custom limits.]] - rationale - gateway/security/resource_guard.py
-- [[Small context request passes VRAM headroom check.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Stands in for httpx.AsyncClient inside LLMProxy._stream().]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Start background monitoring task.]] - rationale - gateway/security/resource_guard.py
-- [[Start tracking resources for a specific agentrequest.]] - rationale - gateway/security/resource_guard.py
-- [[Stop background monitoring task cleanly.]] - rationale - gateway/security/resource_guard.py
-- [[Stop background monitoring.]] - rationale - gateway/security/resource_guard.py
-- [[Sustained high CPU fires the alert after debounce samples are crossed.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test ResourceGuardConfig dataclass.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test handling of invalid resource types.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test request count per minute limiting.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test resource limits and DoS prevention.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test temp file count limiting.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that different agents have isolated resource tracking.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that resource usage over limits is blocked.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that resource usage resets after time window.]] - rationale - gateway/tests/test_resource_guard.py
-- [[Test that resource usage under limits passes.]] - rationale - gateway/tests/test_resource_guard.py
-- [[TestCpuMemoryDiskLimits]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestExpiredUsageCleanup]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestGlobalAccessor]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestResourceGuard]] - code - gateway/tests/test_resource_guard.py
-- [[TestResourceGuardAlertBridge]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[TestResourceGuardFailClosed]] - code - gateway/tests/test_round2_hardening.py
-- [[TestResourceGuardLifecycle]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[TestResourceGuardWiring]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[TestResourceProtection]] - code - gateway/tests/test_security_audit.py
-- [[TestTempFiles]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestUsageStatsAndTracking]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestVramHeadroom]] - code - gateway/tests/test_resource_guard_limits.py
-- [[The lifespan bridges ResourceGuard's native callback payload to AlertDispatcher.]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[The lifespan must stop the background monitor task on shutdown.]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[Trigger a resource usage alert synchronously.]] - rationale - gateway/security/resource_guard.py
-- [[VRAM check is skipped when max_vram_headroom_mb=0 (disabled).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[VRAMHeadroomError]] - code - gateway/security/resource_guard.py
-- [[Verify resource check methods return False (deny) on exception.]] - rationale - gateway/tests/test_round2_hardening.py
-- [[_FakeSanitizer_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_FakeStreamClient]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_FakeStreamResponse_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[check_vram_headroom raises VRAMHeadroomError when estimated VRAM exceeds budget.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[get_resource_guard()]] - code - gateway/security/resource_guard.py
-- [[guard()_3]] - code - gateway/tests/test_resource_guard_limits.py
-- [[resource_guard.py]] - code - gateway/security/resource_guard.py
-- [[setup_resource_guard()]] - code - gateway/security/resource_guard.py
-- [[stop() should cancel background monitor cleanly.]] - rationale - gateway/tests/test_resource_guard.py
-- [[test_resource_guard.py]] - code - gateway/tests/test_resource_guard.py
-- [[test_resource_guard_limits.py]] - code - gateway/tests/test_resource_guard_limits.py
-- [[test_resource_guard_vram_estimate_128k_tokens_triggers_rejection()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_resource_guard_vram_headroom_check_allows_small_context()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_resource_guard_vram_headroom_check_disabled_when_threshold_zero()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_resource_guard_wiring.py]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[.__init__()_30]] - code - gateway/security/rbac.py
+- [[.__init__()_31]] - code - gateway/soc/auth.py
+- [[.__init__()_108]] - code - gateway/proxy/telegram_proxy.py
+- [[.__init__()_177]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.__init__()_184]] - code - gateway/security/tool_acl.py
+- [[.__post_init__()_3]] - code - gateway/security/rbac_config.py
+- [[._build_permission_matrix()]] - code - gateway/security/rbac.py
+- [[._build_tool_permissions()]] - code - gateway/security/rbac.py
+- [[.audit_privilege_change()]] - code - gateway/security/rbac.py
+- [[.can_user_manage_user()]] - code - gateway/security/rbac.py
+- [[.check_permission()_1]] - code - gateway/security/rbac.py
+- [[.check_permission()_2]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.check_tool_permission()_1]] - code - gateway/security/rbac.py
+- [[.effective_admin()]] - code - gateway/security/tool_acl.py
+- [[.effective_collaborator_allowed()]] - code - gateway/security/tool_acl.py
+- [[.effective_private()]] - code - gateway/security/tool_acl.py
+- [[.enforcer()]] - code - gateway/tests/test_tool_acl.py
+- [[.get_role_hierarchy()]] - code - gateway/security/rbac.py
+- [[.get_user_permissions_summary()]] - code - gateway/security/rbac.py
+- [[.get_user_role()_1]] - code - gateway/security/rbac_config.py
+- [[.get_user_role()_2]] - code - gateway/security/rbac.py
+- [[.get_users_by_role()]] - code - gateway/security/rbac_config.py
+- [[.is_admin_or_higher()]] - code - gateway/security/rbac_config.py
+- [[.is_collaborator_or_higher()]] - code - gateway/security/rbac_config.py
+- [[.is_privilege_escalation()]] - code - gateway/security/rbac.py
+- [[.list_users_and_roles()]] - code - gateway/security/rbac.py
+- [[.set_user_role()]] - code - gateway/security/rbac_config.py
+- [[.set_user_role()_1]] - code - gateway/security/rbac.py
+- [[.setup_method()_10]] - code - gateway/tests/test_rbac.py
+- [[.teardown_method()_1]] - code - gateway/tests/test_rbac.py
+- [[.test_admin_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_admin_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_admin_can_use_collaborator_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_admin_denied_tools_contains_private()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_bearer_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_collaborator_can_use_unknown_tool_when_not_denied()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_conversion_error_path()_4]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_cookie_raw_bearer_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_default_config_initialization()]] - code - gateway/tests/test_rbac.py
+- [[.test_empty_token_or_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_full_dict()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_get_caller_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_get_rbac_manager_builds_real_manager()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_get_users_by_role()]] - code - gateway/tests/test_rbac.py
+- [[.test_group_allowlist_grants_extra_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_invalid_action_resource_combinations()]] - code - gateway/tests/test_rbac.py
+- [[.test_invalid_user_id()]] - code - gateway/tests/test_rbac.py
+- [[.test_is_group_admin_with_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_is_group_admin_without_teams_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_is_owner_delegates_to_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_list_users_and_roles()]] - code - gateway/tests/test_rbac.py
+- [[.test_match()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_minimal_dict_uses_fallbacks()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_mismatch()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_no_credentials_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_owner_and_collaborators_can_be_overridden_from_env()]] - code - gateway/tests/test_rbac.py
+- [[.test_owner_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_can_use_any_unknown_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_can_use_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_denied_tools_is_empty()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_per_minute_limit_exceeded_blocks()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_per_user_isolation()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_permission_check_with_context()]] - code - gateway/tests/test_rbac.py
+- [[.test_permission_matrix_admin()]] - code - gateway/tests/test_rbac.py
+- [[.test_permission_matrix_collaborator()]] - code - gateway/tests/test_rbac.py
+- [[.test_permission_matrix_owner()]] - code - gateway/tests/test_rbac.py
+- [[.test_permission_matrix_viewer()]] - code - gateway/tests/test_rbac.py
+- [[.test_private_and_admin_do_not_overlap()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_private_and_admin_do_not_overlap_with_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_private_tool_still_blocked_even_when_deny_unknown_false()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_project_allowed_tools_grant_access()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_rbac_allows_authorized_access()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_blocks_unauthorized_access()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_handles_missing_user_id()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_initialization_in_middleware()]] - code - gateway/tests/test_rbac.py
+- [[.test_rbac_manager_without_config()]] - code - gateway/tests/test_rbac.py
+- [[.test_require_allowed_does_not_raise()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_require_denied_raises_403_with_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_require_denied_without_reason_uses_forbidden()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_role_assignment()]] - code - gateway/tests/test_rbac.py
+- [[.test_role_hierarchy_checks()]] - code - gateway/tests/test_rbac.py
+- [[.test_role_hierarchy_levels()]] - code - gateway/tests/test_rbac.py
+- [[.test_session_cookie_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_set_user_role()]] - code - gateway/tests/test_rbac.py
+- [[.test_tool_tier_permissions()]] - code - gateway/tests/test_rbac.py
+- [[.test_under_threshold_passes()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_unlisted_tool_always_passes()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_user_management_hierarchy()]] - code - gateway/tests/test_rbac.py
+- [[.test_user_permissions_summary()]] - code - gateway/tests/test_rbac.py
+- [[.test_viewer_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_viewer_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_wrong_bearer_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_x_soc_token_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.wire_teams_config()]] - code - gateway/security/rbac_config.py
+- [[Any_14]] - code
+- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[Build the permission matrix for all roles.]] - rationale - gateway/security/rbac.py
+- [[Build tool tier permissions for each role.]] - rationale - gateway/security/rbac.py
+- [[Calls within limits should pass.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Check if a user can use tools of a specific tier.]] - rationale - gateway/security/rbac.py
+- [[Check if a user has permission to perform an action on a resource.]] - rationale - gateway/security/rbac.py
+- [[Check if one user can manage another user.]] - rationale - gateway/security/rbac.py
+- [[Check if user has admin privileges or higher.]] - rationale - gateway/security/rbac_config.py
+- [[Check if user has collaborator privileges or higher.]] - rationale - gateway/security/rbac_config.py
+- [[Close sqlite-holding sub-modules so Python 3.13's GC does not finalize them…]] - rationale - gateway/tests/test_rbac.py
+- [[Configuration for Role-Based Access Control.]] - rationale - gateway/security/rbac_config.py
+- [[Constant-time comparison against the gateway shared secret.]] - rationale - gateway/soc/auth.py
+- [[Coverage tests for gatewaysocwebsocket.py, event_adapter.py and auth.py.…]] - rationale - gateway/tests/test_soc_realtime_coverage.py
+- [[Ensure the persistence store's parent directory exists. Returns False on…]] - rationale - gateway/security/rbac_config.py
+- [[Enum_10]] - code
+- [[Env overrides should drive runtime ownercollaborator identity.]] - rationale - gateway/tests/test_rbac.py
+- [[Exceeding per-minute limit should return False.]] - rationale - gateway/tests/test_tool_acl.py
+- [[FastAPI dependency resolve Bearercookie token → user_id → role.]] - rationale - gateway/soc/auth.py
+- [[Get a summary of permissions for a user.]] - rationale - gateway/security/rbac.py
+- [[Get all users with a specific role.]] - rationale - gateway/security/rbac_config.py
+- [[Get role for a user ID.]] - rationale - gateway/security/rbac_config.py
+- [[Get role hierarchy levels (higher number = more privileges).]] - rationale - gateway/security/rbac.py
+- [[Get the role for a user.]] - rationale - gateway/security/rbac.py
+- [[Group Shared Memory Manager (v0.9.0 Tranche 1) Provides a high-level API for…]] - rationale - gateway/security/shared_memory.py
+- [[Group workspace manager — SCRUM-67 WS-A. Turns a Telegram GROUP into a shared…]] - rationale - gateway/security/group_workspace.py
+- [[Initialize RBAC manager with configuration.]] - rationale - gateway/security/rbac.py
+- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
+- [[List all users and their roles (admin+ only).]] - rationale - gateway/security/rbac.py
+- [[Log privilege changes; emit WARNING for escalations (unusual patterns).]] - rationale - gateway/security/rbac.py
+- [[Merge group membership and admin IDs from TeamsConfig into RBAC. Called from…]] - rationale - gateway/security/rbac_config.py
+- [[Minimal RBAC stand-in with controllable check_permission results.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
+- [[Pause a collaborator's bot access without removing their record (file-locked).…]] - rationale - gateway/security/rbac_config.py
+- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
+- [[PermissionResult]] - code - gateway/security/rbac.py
+- [[Policy configuration for tool ACL enforcement. Loaded from agentshroud.yaml…]] - rationale - gateway/security/tool_acl.py
+- [[Public FastAPI dependency injected by SCL route handlers.]] - rationale - gateway/soc/auth.py
+- [[RBAC Configuration - Role-Based Access Control Configuration Defines user roles…]] - rationale - gateway/security/rbac_config.py
+- [[RBAC Manager - Role-Based Access Control Core Implements role-based access…]] - rationale - gateway/security/rbac.py
+- [[RBAC Tests - Role-Based Access Control Tests Tests for the AgentShroud RBAC…]] - rationale - gateway/tests/test_rbac.py
+- [[RBACConfig]] - code - gateway/security/rbac_config.py
+- [[RBACManager]] - code - gateway/security/rbac.py
+- [[Rate limits are tracked independently per user.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix). Applies…]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted paused-collaborator IDs from disk. Owner-initiated manual pause…]] - rationale - gateway/security/rbac_config.py
+- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Remove a collaborator from effective access (file-locked). Strips the UID from…]] - rationale - gateway/security/rbac_config.py
+- [[Remove all gateway-password env vars and clear token stores.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
+- [[Result of permission check.]] - rationale - gateway/security/rbac.py
+- [[Resume a paused collaborator's bot access (file-locked). Removes the UID from…]] - rationale - gateway/security/rbac_config.py
+- [[Return True if changing from_role → to_role represents an escalation.]] - rationale - gateway/security/rbac.py
+- [[Role]] - code - gateway/security/rbac_config.py
+- [[Role-Based Access Control Manager.]] - rationale - gateway/security/rbac.py
+- [[SCL authentication and authorization helpers. Supports three auth methods for…]] - rationale - gateway/soc/auth.py
+- [[Set a user's role (owner-only operation).]] - rationale - gateway/security/rbac.py
+- [[Set role for a user ID (owner-only operation).]] - rationale - gateway/security/rbac_config.py
+- [[Set up test environment._1]] - rationale - gateway/tests/test_rbac.py
+- [[TDD — Workstream A (v1.2.0) Per-member RBAC in group context. Tests that -…]] - rationale - gateway/tests/test_group_rbac.py
+- [[Test RBAC configuration.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC error handling and edge cases.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC handling when user ID is missing.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC integration with middleware.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC manager functionality.]] - rationale - gateway/tests/test_rbac.py
+- [[Test RBAC manager initialization without explicit config.]] - rationale - gateway/tests/test_rbac.py
+- [[Test admin role permissions.]] - rationale - gateway/tests/test_rbac.py
+- [[Test collaborator role permissions.]] - rationale - gateway/tests/test_rbac.py
+- [[Test default RBAC configuration initialization.]] - rationale - gateway/tests/test_rbac.py
+- [[Test dynamic role assignment.]] - rationale - gateway/tests/test_rbac.py
+- [[Test getting user permissions summary.]] - rationale - gateway/tests/test_rbac.py
+- [[Test getting users by role.]] - rationale - gateway/tests/test_rbac.py
+- [[Test handling of invalid actionresource combinations.]] - rationale - gateway/tests/test_rbac.py
+- [[Test handling of invalid user IDs.]] - rationale - gateway/tests/test_rbac.py
+- [[Test listing users and roles.]] - rationale - gateway/tests/test_rbac.py
+- [[Test owner role permissions.]] - rationale - gateway/tests/test_rbac.py
+- [[Test permission checks with additional context.]] - rationale - gateway/tests/test_rbac.py
+- [[Test role hierarchy helper methods.]] - rationale - gateway/tests/test_rbac.py
+- [[Test role hierarchy levels.]] - rationale - gateway/tests/test_rbac.py
+- [[Test setting user roles.]] - rationale - gateway/tests/test_rbac.py
+- [[Test that RBAC allows authorized access.]] - rationale - gateway/tests/test_rbac.py
+- [[Test that RBAC blocks unauthorized access attempts.]] - rationale - gateway/tests/test_rbac.py
+- [[Test that RBAC is properly initialized in middleware.]] - rationale - gateway/tests/test_rbac.py
+- [[Test tool tier access permissions.]] - rationale - gateway/tests/test_rbac.py
+- [[Test user management hierarchy.]] - rationale - gateway/tests/test_rbac.py
+- [[Test viewer role permissions.]] - rationale - gateway/tests/test_rbac.py
+- [[TestAdminAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestClassificationSets]] - code - gateway/tests/test_tool_acl.py
+- [[TestDenyUnknownFalse]] - code - gateway/tests/test_tool_acl.py
+- [[TestFromDict]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestGroupToolAllowlist]] - code - gateway/tests/test_tool_acl.py
+- [[TestOwnerAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestRBACConfig]] - code - gateway/tests/test_rbac.py
+- [[TestRBACErrorHandling]] - code - gateway/tests/test_rbac.py
+- [[TestRBACIntegration]] - code - gateway/tests/test_rbac.py
+- [[TestRBACManager]] - code - gateway/tests/test_rbac.py
+- [[TestResolveCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestSCLCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestToolRateLimiting]] - code - gateway/tests/test_tool_acl.py
+- [[TestVerifyBearer]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestViewerAccess]] - code - gateway/tests/test_tool_acl.py
+- [[Tests for gatewaysecuritytool_acl.py — V9-T2 Tool-level access control.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Tool security tiers for RBAC permissions.]] - rationale - gateway/security/rbac_config.py
+- [[Tool-Level Access Control (v0.9.0 Tranche 2) Enforces per-user, per-group tool…]] - rationale - gateway/security/tool_acl.py
+- [[ToolACLConfig]] - code - gateway/security/tool_acl.py
+- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
+- [[ToolTier]] - code - gateway/security/rbac_config.py
+- [[Tools not in the rate-limit map should always pass.]] - rationale - gateway/tests/test_tool_acl.py
+- [[User roles in AgentShroud RBAC system. Hierarchy (highest to lowest) OWNER …]] - rationale - gateway/security/rbac_config.py
+- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
+- [[_FakeRBAC_2]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
+- [[_get_rbac_manager()]] - code - gateway/soc/auth.py
+- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
+- [[_make_rbac()_1]] - code - gateway/tests/test_tool_acl.py
+- [[_resolve_caller()]] - code - gateway/soc/auth.py
+- [[_verify_bearer()]] - code - gateway/soc/auth.py
+- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
+- [[acl_config()]] - code - gateway/tests/test_group_rbac.py
+- [[asyncio_20]] - code
+- [[clean_auth_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[enforcer()_1]] - code - gateway/tests/test_group_rbac.py
+- [[enforcer()_3]] - code - gateway/tests/test_tool_acl.py
+- [[fixture_86]] - code
+- [[fixture_116]] - code
+- [[fixture_123]] - code
+- [[get_caller()]] - code - gateway/soc/auth.py
+- [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
+- [[group_workspace.py]] - code - gateway/security/group_workspace.py
+- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
+- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
+- [[rbac()_5]] - code - gateway/tests/test_group_rbac.py
+- [[rbac()_6]] - code - gateway/tests/test_tool_acl.py
+- [[rbac.py]] - code - gateway/security/rbac.py
+- [[rbac_config.py]] - code - gateway/security/rbac_config.py
+- [[revoke_approved_collaborator()]] - code - gateway/security/rbac_config.py
+- [[shared_memory.py]] - code - gateway/security/shared_memory.py
+- [[socauth.py]] - code - gateway/soc/auth.py
+- [[str_7]] - code
+- [[teams()_4]] - code - gateway/tests/test_group_rbac.py
+- [[test_group_rbac.py]] - code - gateway/tests/test_group_rbac.py
+- [[test_rbac.py]] - code - gateway/tests/test_rbac.py
+- [[test_soc_realtime_coverage.py]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[test_tool_acl.py]] - code - gateway/tests/test_tool_acl.py
+- [[tool_acl.py]] - code - gateway/security/tool_acl.py
+- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -183,35 +259,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 60 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 208]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 1278]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 684]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 2048]]
+- 55 edges to [[_COMMUNITY_Community 8]]
+- 22 edges to [[_COMMUNITY_Community 92]]
+- 18 edges to [[_COMMUNITY_Community 58]]
+- 17 edges to [[_COMMUNITY_Community 13]]
+- 16 edges to [[_COMMUNITY_Community 31]]
+- 14 edges to [[_COMMUNITY_Community 47]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 71]]
+- 8 edges to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 301]]
+- 8 edges to [[_COMMUNITY_Community 232]]
+- 8 edges to [[_COMMUNITY_Community 101]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 944]]
+- 4 edges to [[_COMMUNITY_Community 395]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 235]]
+- 2 edges to [[_COMMUNITY_Community 432]]
+- 1 edge to [[_COMMUNITY_Community 883]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 2005]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 668]]
+- 1 edge to [[_COMMUNITY_Community 1418]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 1589]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 1507]]
+- 1 edge to [[_COMMUNITY_Community 1331]]
+- 1 edge to [[_COMMUNITY_Community 665]]
+- 1 edge to [[_COMMUNITY_Community 1103]]
+- 1 edge to [[_COMMUNITY_Community 949]]
+- 1 edge to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 347]]
 
 ## Top bridge nodes
-- [[TestResourceProtection]] - degree 43, connects to 13 communities
-- [[ResourceGuard]] - degree 95, connects to 5 communities
-- [[ResourceLimits]] - degree 51, connects to 4 communities
-- [[_FakeStreamResponse_1]] - degree 11, connects to 3 communities
-- [[TestResourceGuardFailClosed]] - degree 11, connects to 3 communities
+- [[RBACConfig]] - degree 85, connects to 27 communities
+- [[Role]] - degree 56, connects to 14 communities
+- [[rbac_config.py]] - degree 45, connects to 14 communities
+- [[test_group_rbac.py]] - degree 21, connects to 8 communities
+- [[test_soc_realtime_coverage.py]] - degree 54, connects to 7 communities

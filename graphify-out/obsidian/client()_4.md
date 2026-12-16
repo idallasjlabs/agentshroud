@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_email_owner_bypasses_pii.py"
+source_file: "gateway/tests/test_e2e.py"
 type: "code"
-community: "app"
-location: "L38"
+community: "test_e2e.py"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/test_e2epy
 ---
 
 # client()
 
 ## Connections
+- [[Fully initialized async client with lifespan.]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_6]] - `references` [EXTRACTED]
-- [[test_email_owner_bypasses_pii.py]] - `contains` [EXTRACTED]
+- [[fixture_19]] - `references` [EXTRACTED]
+- [[lifespan()]] - `calls` [INFERRED]
+- [[test_e2e.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1449
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Competitive Intelligence Report Standard Prompt (Hermes)]] - document - docker/config/hermes/workspace/competitive-analysis.md
-- [[Gateway-Enforced Intel Verification (SCRUM-75)]] - concept - docker/config/hermes/workspace/competitive-analysis.md
+- [[.agentsagentsi-cicd]] - document - .agents/agents/i-cicd.md
+- [[Deployment Matrix  (Direct to Prod)_1]] - document - .agents/agents/i-cicd.md
+- [[GitHub Actions Best Practices_1]] - document - .agents/agents/i-cicd.md
+- [[Quality Gates  (execution order)_1]] - document - .agents/agents/i-cicd.md
+- [[Review Flags  (block the merge)_1]] - document - .agents/agents/i-cicd.md
+- [[Role_116]] - document - .agents/agents/i-cicd.md
+- [[Skill CICD Pipeline Advisor (CICD)_1]] - document - .agents/agents/i-cicd.md
 
 ## Live Query (requires Dataview plugin)
 

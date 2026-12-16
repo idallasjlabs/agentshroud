@@ -12,9 +12,9 @@ tags:
 # Deploying AgentShroud on Linux (x86_64 / aarch64)
 
 ## Connections
-- [[Architecture Notes]] - `contains` [EXTRACTED]
+- [[Architecture Notes_1]] - `contains` [EXTRACTED]
 - [[Fresh Install_1]] - `contains` [EXTRACTED]
-- [[Prerequisites_13]] - `contains` [EXTRACTED]
+- [[Prerequisites_16]] - `contains` [EXTRACTED]
 - [[Systemd Service for Auto-Start]] - `contains` [EXTRACTED]
 - [[Updating to Latest Release_1]] - `contains` [EXTRACTED]
 - [[VPS Deployment Notes]] - `contains` [EXTRACTED]

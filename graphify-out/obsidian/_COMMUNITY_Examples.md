@@ -13,7 +13,7 @@ members: 16
 - [[Common capture parameters]] - document - skills/openclaw/peekaboo/SKILL.md
 - [[Common motiontyping parameters]] - document - skills/openclaw/peekaboo/SKILL.md
 - [[Common targeting parameters (most interaction commands)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Examples]] - document - skills/openclaw/peekaboo/SKILL.md
+- [[Examples_2]] - document - skills/openclaw/peekaboo/SKILL.md
 - [[Features (all CLI capabilities, excluding agentMCP)]] - document - skills/openclaw/peekaboo/SKILL.md
 - [[Keyboard input]] - document - skills/openclaw/peekaboo/SKILL.md
 - [[Live capture (motion-aware)]] - document - skills/openclaw/peekaboo/SKILL.md

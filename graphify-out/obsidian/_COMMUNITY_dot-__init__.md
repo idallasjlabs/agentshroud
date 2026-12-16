@@ -8,10 +8,10 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-__init__()_56]] - code - gateway/security/outbound_filter.py
+- [[dot-__init__()_54]] - code - gateway/security/outbound_filter.py
 - [[dot-_compile_patterns()]] - code - gateway/security/outbound_filter.py
-- [[dot-get_stats()_2]] - code - gateway/security/outbound_filter.py
-- [[Any_25]] - code
+- [[dot-get_stats()_5]] - code - gateway/security/outbound_filter.py
+- [[Any_16]] - code
 - [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
 - [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
 - [[Initialize the outbound information filter. Args config Configuration…]] - rationale - gateway/security/outbound_filter.py
@@ -28,6 +28,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_outbound_filter.py]]
 
 ## Top bridge nodes
-- [[dot-__init__()_56]] - degree 5, connects to 2 communities
+- [[dot-__init__()_54]] - degree 5, connects to 2 communities
 - [[dot-_compile_patterns()]] - degree 4, connects to 1 community
-- [[dot-get_stats()_2]] - degree 3, connects to 1 community
+- [[dot-get_stats()_5]] - degree 3, connects to 1 community

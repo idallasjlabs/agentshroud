@@ -18,9 +18,9 @@ tags:
 - [[Resource]] - `uses` [INFERRED]
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[Unified scanner aggregation Trivy, Falco, ClamAV, Wazuh, OpenSCAP. Returns…]] - `rationale_for` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[aggregate_results()]] - `calls` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 

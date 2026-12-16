@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_http_proxy_coverage.py"
+source_file: "gateway/tests/test_slack_socket_client.py"
 type: "code"
-community: "test_http_proxy_coverage.py"
-location: "L695"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_proxy_coveragepy
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # __init__()
 
 ## Connections
-- [[test_relay_and_scan_read_error_scans_partial_buffer()]] - `contains` [EXTRACTED]
+- [[dot-test_events_api_envelope_dispatches_handle_event()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

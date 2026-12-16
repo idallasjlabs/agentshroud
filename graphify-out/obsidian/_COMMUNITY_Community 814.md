@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 814
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[_stamp_read()]] - code - docker/scripts/security-scheduler.sh
-- [[_stamp_write()]] - code - docker/scripts/security-scheduler.sh
-- [[gateway-seccomp.json (Docker seccomp profile)]] - code - docker/seccomp/gateway-seccomp.json
-- [[log()_2]] - code - docker/scripts/security-report-retention.sh
-- [[log()_3]] - code - docker/scripts/security-report.sh
-- [[log()_5]] - code - docker/scripts/security-scheduler.sh
-- [[security-report-retention.sh]] - code - docker/scripts/security-report-retention.sh
-- [[security-report-retention.sh script]] - code - docker/scripts/security-report-retention.sh
-- [[security-report.sh]] - code - docker/scripts/security-report.sh
-- [[security-report.sh script]] - code - docker/scripts/security-report.sh
-- [[security-scheduler.sh]] - code - docker/scripts/security-scheduler.sh
-- [[security-scheduler.sh script]] - code - docker/scripts/security-scheduler.sh
+- [[3. Security Controls]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.1 PII Sanitizer]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.10 Egress Filtering — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.11 Drift Detection — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.12 Container Hardening]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.13 MCP Proxy Layer — Phase 9]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.14 Web Traffic Proxy — Phase 10]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.15 Full Egress Control — Phase 11]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.2 Audit Ledger]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.3 Approval Queue]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.4 Kill Switch]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.5 SSH Proxy]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.6 Live Security Dashboard]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.7 Encrypted Memory (AES-256-GCM) — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.8 Prompt Injection Defense — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.9 Progressive Trust System — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +31,9 @@ members: 12
 TABLE source_file, type FROM #community/Community_814
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 371]]
+
+## Top bridge nodes
+- [[3. Security Controls]] - degree 16, connects to 1 community

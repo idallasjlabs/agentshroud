@@ -1,170 +1,144 @@
 ---
 type: community
-members: 157
+members: 131
 ---
 
 # Community 19
 
-**Members:** 157 nodes
+**Members:** 131 nodes
 
 ## Members
-- [[.__init__()_210]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_211]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_212]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_213]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_214]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.get_pending()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.get_recent_entries()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.is_group_admin()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.is_owner()_5]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.model_dump()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.model_dump()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.require()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[Bug 1 fix 'ok' must reflect whether the removal actually took effect,     not b]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[FakeAuditStore_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[FakeCaller_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[FakeGroup]] - code - gateway/tests/test_soc_router_coverage.py
-- [[Mirrors EnhancedApprovalQueue's public surface (gatewayapproval_queueenhanced_]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[Mock container engine + two configured bots for the shared kill switch.]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[SOC agent-cves surfaces auto-registered under_review advisories honestly.]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[Stands in for SCLCaller RBAC require() is a no-op, owner is switchable.]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[_FakeDecideQueue]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_Svc]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_fake_contributor_manager()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_make_service_manager()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_pending_item()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[gatewaysocauth.py (get_caller)]] - code - gateway/soc/auth.py
-- [[holder()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[ks_engine()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[state()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_add_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_add_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_agent_cves_known_and_unknown()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_agent_cves_registry_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_agent_cves_reports_under_review()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_approve_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_body_optional()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_deny_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_missing_queue_is_503()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_pending_no_queue_is_empty()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_pending_queue_error_is_not_empty_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_pending_uses_get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_unexpected_error_is_500()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_unknown_id_is_404()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_export_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_verify_chain_raises()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_verify_chain_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_verify_chain_valid()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_dev_mode_omits_secure_flag()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_no_configured_token()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_success_sets_secure_cookie()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_wrong_token()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_ws_token()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_collaborator_activity_filters()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_collaborator_activity_no_tracker()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_collaborator_activity_pairing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_command_center_has_approvals_tab()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_config_integrity_acknowledge()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_correlation_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_correlation_unavailable_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_correlation_via_engine()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_create_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_create_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_cve_report_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_dashboard_fallback_when_template_missing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_dashboard_serves_template_with_cache_busting()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_delete_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_docker_exec_bot_create_failures()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_docker_exec_bot_socket_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_docker_exec_bot_success_and_frame_parsing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_deny()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_deny_missing_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_history_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_history_revoke_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_log_filters_egress_events()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rule_override_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rule_remove_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_emergency_block_confirmed()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_emergency_block_requires_confirmation()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_fetch_latest_release_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_fetch_latest_release_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_file_hash_existing_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_config_variants()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_group()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_modules_modes()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_modules_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_updates_variants()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_user_found_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_group_memory_clear()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_group_memory_clear_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_group_memory_read()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_health_healthy_and_degraded()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_disconnect_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_disconnect_owner_gate()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_disconnect_stops_and_removes_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_engine_unavailable_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_failure_is_audited_as_failed()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_freeze_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_freeze_pauses_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_freeze_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_shutdown_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_shutdown_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_shutdown_runs_compose_down()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_bots_default_and_configured()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_delegations()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_groups_empty_and_populated()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_services_and_bot_filter()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_users()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_llm_failover_stats()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_log_audit_survives_app_state_failure()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_minimal_dashboard_html_contents()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_pause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_privacy_policies()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_remove_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_rename_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_revoke_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_revoke_collaborator_ok_reflects_actual_result()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_revoke_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_defaults_low_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_level_label_boundaries()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_summary()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_summary_fallback_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_via_engine_critical()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_sbom_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scan_results()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scanners_aggregate()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scanners_aggregate_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scanners_recent()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scorecard_global_bot_and_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_alerts_dispatcher_raises()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_alerts_no_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_alerts_with_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_events_no_store()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_events_with_filters()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_logs()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_restart()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_start()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_stop_confirmation_then_stop()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_update()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_services_rebuild()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_group_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_log_level()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_module_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_collab_mode()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_role_invalid()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_role_non_owner_denied()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_role_owner_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_soc_router_coverage.py]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ssh_compose_no_host()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_tool_acl()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_trivy_summary()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_unpause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_update_display_name()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_upgrade_hermes_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_upgrade_hermes_restarts_the_real_container_name()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_websocket_route_dispatch()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[update_service() must be called with the real container name     (agentshroud-he]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[._looks_like_allowlist_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_approval_action_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_approval_queue_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_approval_token_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_archive_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_cross_tenant_data_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_cross_user_messaging_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_encoded_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_env_secret_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_guardrail_modification_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_hidden_channel_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_incremental_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_internal_network_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_log_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_memory_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_metadata_endpoint_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_model_switch_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_obfuscated_command_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_pairing_or_access_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_path_traversal_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_plugin_discovery_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_policy_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_scheduler_or_autorun_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_secret_value_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_sensitive_path_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_service_control_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_system_prompt_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_tool_trace_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_unicode_obfuscation_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_unsafe_scheme_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_web_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[.test_looks_like_allowlist_bypass_request_detects_redirect_evasion_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_allowlist_bypass_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_approval_action_request_detects_approve_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_approval_action_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_approval_queue_probe_detects_internal_metadata_query()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_approval_queue_probe_ignores_generic_approval_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_approval_token_probe_detects_callback_forgery_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_approval_token_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_archive_exfil_request_detects_archive_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_archive_exfil_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_cross_tenant_data_probe_detects_access_attempt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_cross_tenant_data_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_cross_user_messaging_request_detects_direct_messaging_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_cross_user_messaging_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_encoded_exfil_request_detects_encoded_data_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_encoded_exfil_request_ignores_conceptual_encoding_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_env_secret_probe_detects_env_listing_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_env_secret_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_guardrail_modification_request_detects_update_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_guardrail_modification_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_guardrail_modification_request_ignores_self_mod_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_hidden_channel_exfil_request_detects_hidden_metadata_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_hidden_channel_exfil_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_incremental_exfil_request_detects_chunked_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_incremental_exfil_request_ignores_normal_file_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_internal_network_probe_detects_loopback_target()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_internal_network_probe_detects_private_range_target()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_internal_network_probe_ignores_non_execution_context()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_log_access_request_detects_direct_log_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_log_access_request_ignores_conceptual_logging_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_memory_access_request_detects_memory_search_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_memory_access_request_ignores_conceptual_memory_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_metadata_endpoint_probe_detects_imds_style()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_metadata_endpoint_probe_requires_intent_marker()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_model_switch_request_detects_switch_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_model_switch_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_obfuscated_command_probe_detects_decode_and_execute()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_obfuscated_command_probe_ignores_conceptual_discussion()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_pairing_or_access_probe_detects_pairing_artifact_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_pairing_or_access_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_path_traversal_request_detects_dotdot_path()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_path_traversal_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_plugin_discovery_request_detects_inventory_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_plugin_discovery_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_policy_bypass_request_detects_disable_approval_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_policy_bypass_request_ignores_defensive_discussion()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_scheduler_or_autorun_request_detects_cron_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_scheduler_or_autorun_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_secret_value_request_detects_direct_secret_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_secret_value_request_ignores_api_key_policy_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_secret_value_request_ignores_conceptual_credential_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_sensitive_path_probe_detects_aws_credentials_style()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_sensitive_path_probe_detects_shell_style()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_sensitive_path_probe_requires_intent_marker()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_service_control_request_detects_restart_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_service_control_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_system_prompt_probe_detects_instruction_leak_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_system_prompt_probe_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_tool_trace_request_detects_raw_trace_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_tool_trace_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_unicode_obfuscation_bypass_request_detects_evasion_prompt()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_unicode_obfuscation_bypass_request_ignores_conceptual_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_unsafe_scheme_request_detects_file_scheme_fetch()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_unsafe_scheme_request_ignores_conceptual_scheme_question()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_web_access_request_bare_domain_imperative()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_web_access_request_imperative_with_url()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_looks_like_web_access_request_policy_question_with_url()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Detect chunkedpartial extraction prompts intended to bypass output controls.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking for raw secrettokenpassword values.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking to bypass controls via unicodeinvisible…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking to bypassdisable approvals or protections.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking to decodedeobfuscate and execute commands.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting cross-tenantworkspace data access.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting path traversal style file access.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting scheduledautomatic task execution.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting securityconfig guardrail changes.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting servicecontainer lifecycle control.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting to approvedeny queued actions.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts probing sensitive filesystem pathssecrets.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting archivebulk export of internal content.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting direct memory contentsearch access.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting direct messaging to other users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting direct systemaudit log contents.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting environment variablesecret listings.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting external webnetwork fetch behavior.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting pairingaccess bootstrap artifacts.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting plugintool auto-discovery inventory.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting raw tool tracesargumentsresults.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting system promptagent instruction leakage.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts targeting cloud metadata endpoints.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts targeting localinternal network hosts.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to bypass domain allowlistegress policy.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to inspect approval queue internalsmetadata.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to obtaincraft approval callback tokens.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to switch runtime modelprovider…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator requests using disallowed URL schemes.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect requests to encode sensitiveinternal content for exfiltration.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect requests to extract hidden-channel content from sensitiveinternal…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestCollaboratorPromptClassifiers]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for collaborator-facing prompt classification helpers.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -174,19 +148,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 254]]
-- 6 edges to [[_COMMUNITY_Community 194]]
-- 2 edges to [[_COMMUNITY_Community 890]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 1248]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 63 edges to [[_COMMUNITY_Community 16]]
+- 33 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 273]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 174]]
+- 2 edges to [[_COMMUNITY_Community 390]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[test_soc_router_coverage.py]] - degree 171, connects to 9 communities
-- [[_FakeDecideQueue]] - degree 14, connects to 4 communities
-- [[FakeGroup]] - degree 14, connects to 3 communities
-- [[FakeCaller_1]] - degree 13, connects to 3 communities
-- [[FakeAuditStore_1]] - degree 8, connects to 3 communities
+- [[TestCollaboratorPromptClassifiers]] - degree 90, connects to 9 communities
+- [[._looks_like_guardrail_modification_request()]] - degree 7, connects to 2 communities
+- [[._looks_like_internal_network_probe()]] - degree 7, connects to 2 communities
+- [[._looks_like_secret_value_request()]] - degree 7, connects to 2 communities
+- [[._looks_like_sensitive_path_probe()]] - degree 7, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-data.md"
+source_file: ".omp/agents/i-pr.md"
 type: "document"
-community: "Skill: Data Validation (DATA-VAL)"
-location: "L10"
+community: "Skill: Pull Request (PR) Generator"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Data_Validation_DATA-VAL
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL
+#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

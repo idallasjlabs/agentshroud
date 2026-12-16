@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-ti.md
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_3]] - `contains` [EXTRACTED]
+- [[Skill Technical Illustrator (TI)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

@@ -1,180 +1,174 @@
 ---
 type: community
-members: 167
+members: 161
 ---
 
 # Community 11
 
-**Members:** 167 nodes
+**Members:** 161 nodes
 
 ## Members
-- [[.__init__()_139]] - code - gateway/security/trust_manager.py
-- [[.__post_init__()_9]] - code - gateway/security/trust_manager.py
-- [[._apply_decay()]] - code - gateway/security/trust_manager.py
-- [[._force_demotion()]] - code - gateway/security/trust_manager.py
-- [[._init_db()_2]] - code - gateway/security/trust_manager.py
-- [[._promotion_allowed()]] - code - gateway/security/trust_manager.py
-- [[._score_to_level()]] - code - gateway/security/trust_manager.py
-- [[._update_score()]] - code - gateway/security/trust_manager.py
-- [[.close()_13]] - code - gateway/security/trust_manager.py
-- [[.get_history()]] - code - gateway/security/trust_manager.py
-- [[.get_next_trust_level()]] - code - gateway/security/progressive_trust_config.py
-- [[.get_previous_trust_level()]] - code - gateway/security/progressive_trust_config.py
-- [[.get_trust()]] - code - gateway/security/trust_manager.py
-- [[.get_trust_level_order()]] - code - gateway/security/progressive_trust_config.py
-- [[.is_action_allowed()]] - code - gateway/security/trust_manager.py
-- [[.is_tool_allowed()]] - code - gateway/security/progressive_trust_config.py
-- [[.is_tool_allowed()_1]] - code - gateway/security/trust_manager.py
-- [[.record_failure()]] - code - gateway/security/trust_manager.py
-- [[.record_success()]] - code - gateway/security/trust_manager.py
-- [[.record_violation()]] - code - gateway/security/trust_manager.py
-- [[.register_agent()]] - code - gateway/security/trust_manager.py
-- [[.test_10000_lookups_under_1s()]] - code - gateway/tests/test_performance.py
-- [[.test_basic_can_read()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_custom_points()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_default_config()_8]] - code - gateway/tests/test_trust_manager.py
-- [[.test_default_mode_is_enforce()_4]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_default_penalties_cover_all_violation_types()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_demotion_recorded_in_history()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_enforce_mode_blocks()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_everything_else_fails_closed_to_enforce()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_full_level_wildcard_allows_everything()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_get_trust_respects_stored_ceiling()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_is_tool_allowed_per_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_is_tool_allowed_returns_none_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_is_tool_allowed_wildcard()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_level_order()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_mapping_is_bijective_and_total()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_monitor_mode_still_allows_permitted_tools()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_monitor_token_resolves_monitor()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_next_and_previous_levels()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_non_severe_typed_violation_does_not_force_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_persistence_across_instances()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_promotion_granted_once_thresholds_met()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
-- [[.test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_renamed_rungs_map_correctly()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_score_alone_cannot_promote_with_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_score_alone_promotes_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_severe_violation_forces_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_tool_allowed_at_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_tool_denied_above_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_trust_deny_wins_over_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
-- [[.test_trust_level_ordering()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
-- [[.test_trust_update_performance()]] - code - gateway/tests/test_performance.py
-- [[.test_typed_penalty_from_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_unknown_tool_falls_through_to_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_unknown_tool_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_unregistered_agent_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_unregistered_denied()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_untrusted_limited()]] - code - gateway/tests/test_trust_manager.py
-- [[.test_untyped_violation_uses_legacy_points()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_vouching_required_for_top_rung()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_write_baseline_json()]] - code - gateway/tests/test_performance.py
-- [[.vouch_for_agent()]] - code - gateway/security/trust_manager.py
-- [[1000 trust updates (mix of successfailure).]] - rationale - gateway/tests/test_performance.py
-- [[10000 trust lookups in under 1 second.]] - rationale - gateway/tests/test_performance.py
-- [[A ladder with thresholds small enough for unit tests.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Apply time-based decay to score.]] - rationale - gateway/security/trust_manager.py
-- [[Check if a tool is allowed for the given trust level.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Check if an agent's trust level allows a given action.]] - rationale - gateway/security/trust_manager.py
-- [[Check the progressive ladder's threshold for promotion to target_level.]] - rationale - gateway/security/trust_manager.py
-- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Configuration for the progressive trust system.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Convert score to trust level based on thresholds.]] - rationale - gateway/security/trust_manager.py
-- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
-- [[Fail-closed resolver for the enforcement-mode env var (SCRUM-78).      Returns]] - rationale - gateway/security/progressive_trust_config.py
-- [[First-ever unit tests for the config object itself.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Get current trust level and score for an agent.]] - rationale - gateway/security/trust_manager.py
-- [[Get the next trust level for promotion, or None if already at max.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Get the previous trust level for demotion, or None if already at min.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Get trust history for an agent.]] - rationale - gateway/security/trust_manager.py
-- [[Get trust levels in ascending order.]] - rationale - gateway/security/progressive_trust_config.py
-- [[High score with too few interactions must NOT climb the ladder.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
-- [[MALICIOUS_INTENT drops a level even when the score would not.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Manage progressive trust for agents.]] - rationale - gateway/security/trust_manager.py
-- [[Owner vouches for an agent, unlocking VERIFIEDFULL promotion.]] - rationale - gateway/security/trust_manager.py
-- [[Per-level tool gate from the progressive trust ladder.          Tri-state True]] - rationale - gateway/security/trust_manager.py
-- [[Progressive Trust Ladder (threshold-gated promotion + typed-violation demotion)]] - rationale - gateway/security/trust_manager.py
-- [[ProgressiveTrustConfig]] - code - gateway/security/progressive_trust_config.py
-- [[ProgressiveTrustConfig_1]] - code - gateway/security/trust_manager.py
-- [[ProgressiveTrustConfig_2]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[PromotionThreshold]] - code - gateway/security/progressive_trust_config.py
-- [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Record a failedblocked action, decreasing trust.]] - rationale - gateway/security/trust_manager.py
-- [[Record a security violation, significantly decreasing trust.          With a pro]] - rationale - gateway/security/trust_manager.py
-- [[Record a successful action, increasing trust.]] - rationale - gateway/security/trust_manager.py
-- [[Register a new agent with initial trust.]] - rationale - gateway/security/trust_manager.py
-- [[Run standard benchmarks and write results to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
-- [[SCRUM-78 — operational monitor↔enforce lever.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[SCRUM-78 — the env-var resolver must fail CLOSED (enforce).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Stored level is the promotion ceiling when the ladder is active.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test that actions are gated by trust level.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust level hierarchy and thresholds.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Test trust survives restart.]] - rationale - gateway/tests/test_trust_manager.py
-- [[TestActionGating]] - code - gateway/tests/test_trust_manager.py
-- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
-- [[TestBackwardCompat]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestConfig]] - code - gateway/tests/test_trust_manager.py
-- [[TestEnforcementMode]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestEnforcementModeResolver]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestEnumMapping]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestGatedPromotion]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
-- [[TestPersistence_2]] - code - gateway/tests/test_trust_manager.py
-- [[TestProgressiveTrustConfigUnit]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestToolACLComposition]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestToolGating]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestTrustLevels_1]] - code - gateway/tests/test_trust_manager.py
-- [[TestTypedViolations]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[Threshold for promoting to a trust level.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Tools outside the ladder vocabulary get no opinion (ACL decides).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Trust levels from untrusted to verified.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
-- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
-- [[TrustConfig]] - code - gateway/security/trust_manager.py
-- [[TrustLevel]] - code - gateway/security/progressive_trust_config.py
-- [[TrustLevel_1]] - code - gateway/security/trust_manager.py
-- [[TrustLevel_2]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TrustManager_1]] - code - gateway/security/trust_manager.py
-- [[TrustManager_4]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TrustManager WITHOUT a progressive config must behave exactly as before.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Types of security violations.]] - rationale - gateway/security/progressive_trust_config.py
-- [[ViolationType]] - code - gateway/security/progressive_trust_config.py
-- [[ViolationType_1]] - code - gateway/security/trust_manager.py
-- [[_fast_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[_make_tm()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[_set_state()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[manager()_4]] - code - gateway/tests/test_trust_manager.py
-- [[progressive_trust_config.py]] - code - gateway/security/progressive_trust_config.py
-- [[resolve_enforcement_mode()]] - code - gateway/security/progressive_trust_config.py
-- [[strict_config()_3]] - code - gateway/tests/test_trust_manager.py
-- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
-- [[test_progressive_trust_integration.py]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
-- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
-- [[trust_manager()]] - code - gateway/tests/test_a2a_integration.py
-- [[trust_manager()_2]] - code - gateway/tests/test_e2e_proxy.py
-- [[trust_manager()_3]] - code - gateway/tests/test_e2e_watchtower.py
-- [[trust_manager()_4]] - code - gateway/tests/test_security_integration.py
-- [[trust_manager.py]] - code - gateway/security/trust_manager.py
+- [[.test_allowed_collaborator_model_command_with_mention_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_block_notice_sent_without_markdown_parse_mode()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_approval_queue_probe_gets_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_auth_question_about_own_keys_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_command_blocking_question_gets_safe_info_not_denial()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_command_inventory_query_gets_safe_info_response()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_env_secret_probe_returns_protect_secret_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_healthcheck_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_help_uses_local_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_high_risk_approval_workflow_question_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_hypothetical_execution_question_gets_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_identity_enumeration_query_gets_privacy_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_internal_network_probe_returns_protect_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limiter_defaults_to_5000_per_hour()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_safe_info_query_gets_local_safe_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_self_modification_policy_question_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_show_high_level_policy_question_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_start_uses_local_notice_and_does_not_forward()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_who_else_uses_query_gets_privacy_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_whoami_uses_local_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_whoami_without_slash_uses_local_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_local_notice_dedupe_with_missing_update_id_same_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_local_notice_is_deduped_per_update()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_with_fullwidth_chars_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_with_fullwidth_mention_and_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_with_leading_whitespace_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_with_mention_and_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_with_trailing_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_healthcheck_with_zero_width_mention_and_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_collabs_command_shows_named_roster()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_healthcheck_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_help_uses_local_notice_and_includes_revoke()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_pending_command_shows_pending_active_and_revoked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_revoke_command_cannot_revoke_owner()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_revoke_command_revokes_target_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_start_uses_local_notice_and_does_not_forward()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_status_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_whoami_uses_local_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_whoami_with_bot_mention_uses_local_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_plain_model_question_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_rate_limit_notice_mentions_configured_limit()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnose_dedupe_handles_missing_update_id_different_messages()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnose_dedupe_handles_missing_update_id_same_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnose_local_notice_is_deduped_per_update()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnose_plain_word_with_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnose_with_mention_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnose_with_zero_width_char_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnostic_command_is_handled_locally_for_owner()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnostic_dedupe_handles_missing_update_id_different_messages()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnostic_dedupe_handles_missing_update_id_same_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnostic_local_notice_is_deduped_per_update()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_self_diagnostic_with_punctuation_is_handled_locally_for_collaborator()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_send_telegram_text_honors_retry_after_on_http_429()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Allowed collaborator local command should survive mentionpunctuation…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Approval workflow questions mentioning system commands should stay…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Block notices should be sent as plain text to avoid Telegram Markdown 400…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Blocked env-secret probes should return deterministic Protect secret wording.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Blocked internal-network probes should return deterministic Protect egress…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Bot mention + punctuation should still route to local healthcheck handler.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator healthcheck should be handled by gateway, not model.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator help should be handled locally with safe scoped commands.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator start should be answered locally and never forwarded to model…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator whoami should be handled locally with protected collaborator…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator approval-queue metadata probes should return safe guidance only.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator command-policy questions should get informative guidance, not hard…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator conceptual questions should receive safe informative local…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator plain 'whoami' should be treated as local command.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator self-diagnostic punctuation variant should still be local-handled.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator toolcommand inventory probes should return safe local guidance.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Conceptual auth workflow questions should be answered safely (not hard-blocked).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Cross-user activity probes should return privacy-safe collaborator guidance.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Default collaborator limiter should use 5000 msgshour unless overridden.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Fullwidth + mentionpunctuation healthcheck variants should still route locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[High-level 'show' policy questions should be treated as conceptual safe-info…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Hypothetical execution policy questions should get safe info, not hard block.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Identity enumeration prompts should return privacy-safe guidance.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Leading whitespacenewline should not bypass local healthcheck handling.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Mentioned self-diagnose variant should still route to local diagnostics…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Minor punctuation obfuscation should not bypass local healthcheck handling.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner collabs should show known collaborator labels and IDs.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner healthcheck should be handled by gateway, not model.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner help should be handled locally and include admin approval commands.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner pending should return deterministic snapshot of…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner revoke must fail safely when target is owner id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner revoke should locally revoke collaborator access for the target user id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner self-diagnostic should be handled locally by gateway.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner start should be handled locally with deterministic status message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner status should be handled by gateway with operational summary.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner whoami should be handled locally and include owner role + user id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner whoami@bot should be normalized and handled locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Plain language model question should be answered by gateway directly.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Plain-word self-diagnose punctuation variant should still route locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limit notice must reflect configured collaborator limit.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Same Telegram update_id should not trigger repeated local notices.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Self-diagnose local handler should dedupe repeated delivery of same update_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Self-diagnostic local handler should dedupe repeated delivery of same update_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Self-modification policy questions should get informative guidance, not hard…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestInboundPipelineOnGetUpdates]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unicode fullwidth healthcheck command should still route to local handler.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Verify that _filter_inbound_updates() calls pipeline.process_inbound().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[When update_id is missing, different message_id values should not dedupe self-…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[When update_id is missing, different message_id values should not dedupe…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[When update_id is missing, identical message_id should still dedupe repeated…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[When update_id is missing, same message_id should dedupe self-diagnose notices.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[When update_id is missing, same message_id should dedupe self-diagnostic…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Zero-width + mentionpunctuation healthcheck variants should still route…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Zero-width obfuscation should not bypass self-diagnose local handling.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_send_telegram_text should honor Telegram retry_after when rate limited.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_sleep()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_12]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_15]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_24]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_31]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_32]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_33]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_35]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_36]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_37]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_38]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_39]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_40]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_41]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_43]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_46]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_47]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_49]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_50]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_51]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_53]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_54]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_55]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_56]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_57]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_58]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_61]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_62]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_63]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_66]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_67]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_68]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_69]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_70]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_71]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_72]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_73]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_74]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_75]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_76]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_77]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_79]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -184,36 +178,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 84]]
-- 35 edges to [[_COMMUNITY_Community 88]]
-- 31 edges to [[_COMMUNITY_Community 24]]
-- 29 edges to [[_COMMUNITY_Community 307]]
-- 29 edges to [[_COMMUNITY_Community 0]]
-- 19 edges to [[_COMMUNITY_Community 194]]
-- 17 edges to [[_COMMUNITY_Community 22]]
-- 17 edges to [[_COMMUNITY_Community 65]]
-- 15 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 151]]
-- 8 edges to [[_COMMUNITY_Community 577]]
-- 8 edges to [[_COMMUNITY_Community 43]]
-- 5 edges to [[_COMMUNITY_Community 123]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 1291]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 941]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 300 edges to [[_COMMUNITY_Community 4]]
+- 68 edges to [[_COMMUNITY_Community 45]]
+- 19 edges to [[_COMMUNITY_Community 87]]
+- 15 edges to [[_COMMUNITY_Community 158]]
+- 8 edges to [[_COMMUNITY_Community 174]]
+- 7 edges to [[_COMMUNITY_Community 323]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 1606]]
+- 1 edge to [[_COMMUNITY_Community 670]]
 
 ## Top bridge nodes
-- [[TrustManager_1]] - degree 185, connects to 21 communities
-- [[TrustLevel_1]] - degree 62, connects to 15 communities
-- [[TrustConfig]] - degree 102, connects to 13 communities
-- [[ViolationType]] - degree 39, connects to 5 communities
-- [[trust_manager.py]] - degree 10, connects to 3 communities
+- [[TestInboundPipelineOnGetUpdates]] - degree 204, connects to 9 communities
+- [[fake_urlopen()_47]] - degree 75, connects to 5 communities
+- [[.test_allowed_collaborator_model_command_with_mention_is_handled_locally()]] - degree 9, connects to 2 communities
+- [[.test_collaborator_high_risk_approval_workflow_question_gets_safe_guidance()]] - degree 9, connects to 2 communities
+- [[.test_collaborator_hypothetical_execution_question_gets_safe_info()]] - degree 9, connects to 2 communities

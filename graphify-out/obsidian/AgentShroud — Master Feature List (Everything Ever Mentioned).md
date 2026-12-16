@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Apple Reminders — Items Recovered]] - `contains` [EXTRACTED]
 - [[Collaborators_2]] - `contains` [EXTRACTED]
-- [[Infrastructure_10]] - `contains` [EXTRACTED]
+- [[Infrastructure_12]] - `contains` [EXTRACTED]
 - [[MASTER-FEATURE-LIST]] - `contains` [EXTRACTED]
 - [[Post-v1.0.0 — Deferred]] - `contains` [EXTRACTED]
-- [[Summary_38]] - `contains` [EXTRACTED]
+- [[Summary_41]] - `contains` [EXTRACTED]
 - [[v0.8.0 — Watchtower (Complete Security + Everything We Know Today)]] - `contains` [EXTRACTED]
 - [[v0.9.0 — Sentinel (Blue Team Remediation + Data Isolation + SOC)]] - `contains` [EXTRACTED]
 - [[v1.0.0 — Fortress (Polish + Public Release)]] - `contains` [EXTRACTED]

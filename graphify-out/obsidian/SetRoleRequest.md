@@ -12,8 +12,8 @@ tags:
 # SetRoleRequest
 
 ## Connections
-- [[BaseModel]] - `inherits` [EXTRACTED]
-- [[set_user_role()]] - `references` [EXTRACTED]
+- [[BaseModel_14]] - `inherits` [EXTRACTED]
+- [[set_user_role()_1]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

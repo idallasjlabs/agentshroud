@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "lifespan.py"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/lifespanpy
 ---
 
 # load_config()
@@ -31,10 +31,10 @@ tags:
 - [[LedgerConfig]] - `calls` [EXTRACTED]
 - [[Load and validate configuration from agentshroud.yaml Search order 1. Explicit…]] - `rationale_for` [EXTRACTED]
 - [[PIIConfig]] - `calls` [EXTRACTED]
-- [[Path_15]] - `references` [EXTRACTED]
+- [[Path_27]] - `references` [EXTRACTED]
 - [[RouterConfig]] - `calls` [EXTRACTED]
 - [[SSHConfig]] - `calls` [EXTRACTED]
-- [[SecurityConfig_1]] - `calls` [EXTRACTED]
+- [[SecurityConfig_4]] - `calls` [EXTRACTED]
 - [[TeamsConfig]] - `calls` [EXTRACTED]
 - [[ToolRiskConfig]] - `calls` [EXTRACTED]
 - [[_bot_service_names()]] - `calls` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[_entity_type_mapping()]] - `calls` [EXTRACTED]
 - [[_get_default_bot_dockerfile()]] - `calls` [EXTRACTED]
 - [[_known_services()]] - `calls` [EXTRACTED]
-- [[_load()_1]] - `calls` [EXTRACTED]
+- [[_load()]] - `calls` [EXTRACTED]
 - [[_load_config()]] - `calls` [EXTRACTED]
 - [[_resolve_bot_container()]] - `calls` [EXTRACTED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
@@ -64,4 +64,4 @@ tags:
 - [[upgrade_agentshroud()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

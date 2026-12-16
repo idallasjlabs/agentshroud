@@ -1,8 +1,8 @@
 ---
-source_file: ".omp/agents/atlas.md"
+source_file: ".agents/agents/atlas.md"
 type: "document"
 community: "Atlas — Curriculum Architect"
-location: "L129"
+location: "L130"
 tags:
   - graphify/document
   - graphify/EXTRACTED

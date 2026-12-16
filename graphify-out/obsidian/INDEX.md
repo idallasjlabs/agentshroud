@@ -15,6 +15,6 @@ tags:
 - [[AgentShroud Blue — 1583f0]] - `references` [EXTRACTED]
 - [[AgentShroud Branding Assets Index]] - `contains` [EXTRACTED]
 - [[QUICK-REFERENCE]] - `references` [EXTRACTED]
-- [[typography_1]] - `references` [EXTRACTED]
+- [[typography_2]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Primary_Logo

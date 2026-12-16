@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
+source_file: "docs/vault/02 - Modules/Other/approval_queue.py.md"
 type: "document"
-community: "auth.py"
-location: "L56"
+community: "EnhancedApprovalQueue (`enhanced_queue.py`)"
+location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/authpy
+  - community/EnhancedApprovalQueue_enhanced_queuepy
 ---
 
 # Environment Variables Used
 
 ## Connections
-- [[auth.py_1]] - `contains` [EXTRACTED]
+- [[EnhancedApprovalQueue (`enhanced_queue.py`)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/authpy
+#graphify/document #graphify/EXTRACTED #community/EnhancedApprovalQueue_enhanced_queuepy

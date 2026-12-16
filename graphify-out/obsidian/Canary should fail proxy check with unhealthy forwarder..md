@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canary.py"
 type: "rationale"
-community: "Community 43"
+community: "Community 17"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_17
 ---
 
 # Canary should fail proxy check with unhealthy forwarder.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_canary_with_unhealthy_forwarder()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_17

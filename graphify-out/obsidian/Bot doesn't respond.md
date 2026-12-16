@@ -12,6 +12,6 @@ tags:
 # Bot doesn't respond
 
 ## Connections
-- [[Troubleshooting_1]] - `contains` [EXTRACTED]
+- [[Troubleshooting_62]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Telegram_Bot_Setup_for_OpenClaw

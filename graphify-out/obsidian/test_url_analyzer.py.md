@@ -23,6 +23,6 @@ tags:
 - [[URLVerdict]] - `imports` [EXTRACTED]
 - [[_looks_like_base64()]] - `imports` [EXTRACTED]
 - [[analyzer()]] - `contains` [EXTRACTED]
-- [[url_analyzer.py_2]] - `imports_from` [EXTRACTED]
+- [[url_analyzer.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_url_analyzerpy

@@ -12,6 +12,6 @@ tags:
 # use-cases.md
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

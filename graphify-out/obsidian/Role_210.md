@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-session-prompt.md"
+source_file: ".agents/agents/i-odev.md"
 type: "document"
-community: "Community 1540"
-location: "L9"
+community: "Community 473"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1540
+  - community/Community_473
 ---
 
 # Role
 
 ## Connections
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_5]] - `contains` [EXTRACTED]
+- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1540
+#graphify/document #graphify/EXTRACTED #community/Community_473

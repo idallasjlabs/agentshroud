@@ -1,52 +1,49 @@
 ---
 type: community
-members: 39
+members: 36
 ---
 
 # Community 204
 
-**Members:** 39 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Admin (admin)]] - document - docs/security/access-control-matrix.md
-- [[Administrative Roles]] - document - docs/security/access-control-matrix.md
-- [[Agent Management]] - document - docs/security/access-control-matrix.md
-- [[Agent Operational Permissions]] - document - docs/security/access-control-matrix.md
-- [[Agent Trust Levels]] - document - docs/security/access-control-matrix.md
-- [[AgentShroud Access Control Matrix]] - document - docs/security/access-control-matrix.md
-- [[Approval Queue Management]] - document - docs/security/access-control-matrix.md
-- [[Automatic Progression Criteria]] - document - docs/security/access-control-matrix.md
-- [[Category A Safe Operations (All Levels)]] - document - docs/security/access-control-matrix.md
-- [[Category B Standard Operations (L1+)]] - document - docs/security/access-control-matrix.md
-- [[Category C Privileged Operations (L2+)]] - document - docs/security/access-control-matrix.md
-- [[Category D Administrative Operations (L3+)]] - document - docs/security/access-control-matrix.md
-- [[Category E Critical Operations (L4 + Manual Approval)]] - document - docs/security/access-control-matrix.md
-- [[Data Handling Permissions]] - document - docs/security/access-control-matrix.md
-- [[Dynamic Permission Adjustment]] - document - docs/security/access-control-matrix.md
-- [[External Service Access]] - document - docs/security/access-control-matrix.md
-- [[Level 0 → Level 1]] - document - docs/security/access-control-matrix.md
-- [[Level 1 → Level 2]] - document - docs/security/access-control-matrix.md
-- [[Level 2 → Level 3]] - document - docs/security/access-control-matrix.md
-- [[Level 3 → Level 4]] - document - docs/security/access-control-matrix.md
-- [[MCP Proxy Tool Authorization]] - document - docs/security/access-control-matrix.md
-- [[Monitoring and Audit]] - document - docs/security/access-control-matrix.md
-- [[Operator (operator)]] - document - docs/security/access-control-matrix.md
-- [[Overview_17]] - document - docs/security/access-control-matrix.md
-- [[Permission Matrix]] - document - docs/security/access-control-matrix.md
-- [[RBAC Role Definitions]] - document - docs/security/access-control-matrix.md
-- [[Recovery Timeframes]] - document - docs/security/access-control-matrix.md
-- [[Security Violation Penalties]] - document - docs/security/access-control-matrix.md
-- [[System Administration]] - document - docs/security/access-control-matrix.md
-- [[Tool Categories and Trust Requirements]] - document - docs/security/access-control-matrix.md
-- [[Tool and Capability Access]] - document - docs/security/access-control-matrix.md
-- [[Trust Degradation Rules]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 0 (agent_l0)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 1 (agent_l1)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 2 (agent_l2)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 3 (agent_l3)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 4 (agent_l4)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level Progression Rules]] - document - docs/security/access-control-matrix.md
-- [[Viewer (viewer)]] - document - docs/security/access-control-matrix.md
+- [[Access Denied_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Token expired (SSO)_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Unable to locate credentials_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[AWS Profile Basics_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[AWS SSO Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Best Practices_7]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Check Current Profile_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Configuration Files_6]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Configure New Profile_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Default Profile vs Named Profiles_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Initial SSO Setup_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[List Available Profiles_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Login to SSO_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[MCP Not Using Profile_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[MCP-Specific_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 1 Set Environment Variable (Session)_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 2 Set Permanently (Shell Config)_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Method 3 Configure in .mcp.json_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Multi-Account AWS Access_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Option 1 Interactive Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Option 2 Manual Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Organization_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Quick Reference_8]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Related Skills_90]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Role_138]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Scenario Development → Production_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Security_17]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Switch AWS Profile for MCP_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Troubleshooting_23]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Use SSO Profile with MCP_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[Using AssumeRole for Cross-Account Access_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[View Configured Profiles_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[What is an AWS Profile_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[When to Invoke_4]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
+- [[hermesskillsi-mcpm-aws-profileSKILL]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,9 +51,3 @@ members: 39
 TABLE source_file, type FROM #community/Community_204
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 91]]
-
-## Top bridge nodes
-- [[AgentShroud Access Control Matrix]] - degree 7, connects to 1 community

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_proxy.py"
+community: "ProgressiveTrustConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/ProgressiveTrustConfig
 ---
 
 # Enum
 
 ## Connections
-- [[PipelineAction]] - `inherits` [EXTRACTED]
-- [[pipeline.py_1]] - `imports_from` [EXTRACTED]
+- [[TrustLevel_1]] - `inherits` [EXTRACTED]
+- [[ViolationType]] - `inherits` [EXTRACTED]
+- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/ProgressiveTrustConfig

@@ -12,6 +12,6 @@ tags:
 # TrustManager.get_history(agent_id, limit)
 
 ## Connections
-- [[Function Details_51]] - `contains` [EXTRACTED]
+- [[Function Details_16]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/trust_managerpy

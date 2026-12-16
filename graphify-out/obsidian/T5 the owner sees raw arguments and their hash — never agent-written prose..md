@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_approvals.py"
 type: "rationale"
-community: "Community 2048"
+community: "Community 218"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2048
+  - community/Community_218
 ---
 
 # T5: the owner sees raw arguments and their hash — never agent-written prose.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestApprovalCard]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2048
+#graphify/rationale #graphify/EXTRACTED #community/Community_218

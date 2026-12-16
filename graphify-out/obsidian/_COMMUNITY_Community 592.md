@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 592
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Config Keys Read_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Environment Variables Used_4]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Extended v0.8.0 Modules]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[FileSandbox Configuration (hardcoded in __init__)]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Imports From  Exports To_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Key Classes  Functions_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Known Issues  Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Memory Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[P1 Core Guards]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Purpose_114]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Related_5]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Responsibilities_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Security Modules Initialized]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Tool Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[middleware.py_2]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[process_request Flow]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[1. Change Documentation_5]] - document - .github/agents/i-ps.agent.md
+- [[2. Testing Evidence_5]] - document - .github/agents/i-ps.agent.md
+- [[3. Backups & Rollback_5]] - document - .github/agents/i-ps.agent.md
+- [[4. Blast Radius_12]] - document - .github/agents/i-ps.agent.md
+- [[5. Observability_5]] - document - .github/agents/i-ps.agent.md
+- [[6. Security_5]] - document - .github/agents/i-ps.agent.md
+- [[7. Communication_5]] - document - .github/agents/i-ps.agent.md
+- [[8. Service Control Commands_5]] - document - .github/agents/i-ps.agent.md
+- [[Emergency Stop (P1 Incidents Only)_5]] - document - .github/agents/i-ps.agent.md
+- [[If Something Goes Wrong_5]] - document - .github/agents/i-ps.agent.md
+- [[Immediate (0–15 min)_5]] - document - .github/agents/i-ps.agent.md
+- [[Invoke Before_5]] - document - .github/agents/i-ps.agent.md
+- [[Pause Before Testing (Copy-Paste Ready)_5]] - document - .github/agents/i-ps.agent.md
+- [[Post-Deployment Verification_5]] - document - .github/agents/i-ps.agent.md
+- [[Pre-Deployment Checklist_5]] - document - .github/agents/i-ps.agent.md
+- [[Resume After Testing (MANDATORY)_5]] - document - .github/agents/i-ps.agent.md
+- [[Role_240]] - document - .github/agents/i-ps.agent.md
+- [[Short-Term (15 min – 24 hr)_5]] - document - .github/agents/i-ps.agent.md
+- [[Sign-Off_5]] - document - .github/agents/i-ps.agent.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_5]] - document - .github/agents/i-ps.agent.md
+- [[i-ps.agent]] - document - .github/agents/i-ps.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +36,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_592
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 31]]
-
-## Top bridge nodes
-- [[middleware.py_2]] - degree 12, connects to 1 community

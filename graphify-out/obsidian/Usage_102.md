@@ -1,17 +1,23 @@
 ---
-source_file: ".agents/skills/graphify/SKILL.md"
+source_file: ".agents/agents/browser.md"
 type: "document"
-community: "What You Must Do When Invoked"
-location: "L10"
+community: "Browser — Secure Browser Automation"
+location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/What_You_Must_Do_When_Invoked
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Usage
 
 ## Connections
-- [[graphify]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_3]] - `contains` [EXTRACTED]
+- [[Click Element_1]] - `contains` [EXTRACTED]
+- [[Extract Data_1]] - `contains` [EXTRACTED]
+- [[Fetch JavaScript-Heavy Page (Node.js)]] - `contains` [EXTRACTED]
+- [[Fill Form]] - `contains` [EXTRACTED]
+- [[Navigate to URL_1]] - `contains` [EXTRACTED]
+- [[Take Screenshot_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

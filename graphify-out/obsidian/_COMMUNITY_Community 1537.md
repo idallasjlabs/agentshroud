@@ -1,26 +1,19 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 1537
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_35]] - document - .omp/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor_4]] - document - .omp/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark_4]] - document - .omp/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_4]] - document - .omp/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`_4]] - document - .omp/agents/i-tdd.md
-- [[Role_175]] - document - .omp/agents/i-tdd.md
-- [[Rules_35]] - document - .omp/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)_4]] - document - .omp/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns_4]] - document - .omp/agents/i-tdd.md
-- [[Step Function Input Validation_4]] - document - .omp/agents/i-tdd.md
-- [[Test Structure_8]] - document - .omp/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`_4]] - document - .omp/agents/i-tdd.md
-- [[i-tdd_2]] - document - .omp/agents/i-tdd.md
+- [[Claude Code — Primary development agent]] - concept - docs/TEAM.md
+- [[Codex Prime Directive Not Primary Developer]] - rationale - AGENTS.md
+- [[Gemini CLI + Codex — Embedded QATest Engineers]] - concept - docs/TEAM.md
+- [[Git Worktrees — parallel branch development]] - concept - docs/TEAM.md
+- [[Product Owner — Isaiah Jefferson]] - concept - docs/TEAM.md
+- [[Scrum Master  Agile Coach — AgentShroud Bot (OpenClaw)]] - concept - docs/TEAM.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +21,11 @@ members: 13
 TABLE source_file, type FROM #community/Community_1537
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1253]]
+- 1 edge to [[_COMMUNITY_Community 1357]]
+
+## Top bridge nodes
+- [[Claude Code — Primary development agent]] - degree 5, connects to 1 community
+- [[Codex Prime Directive Not Primary Developer]] - degree 2, connects to 1 community

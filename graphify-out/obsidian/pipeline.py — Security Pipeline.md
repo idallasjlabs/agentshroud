@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[CVE Mitigations]] - `contains` [EXTRACTED]
-- [[Configuration_24]] - `contains` [EXTRACTED]
+- [[Configuration_23]] - `contains` [EXTRACTED]
 - [[Important Behaviors]] - `contains` [EXTRACTED]
 - [[Key Classes_1]] - `contains` [EXTRACTED]
-- [[Overview_31]] - `contains` [EXTRACTED]
+- [[Overview_39]] - `contains` [EXTRACTED]
 - [[Pipeline Stages]] - `contains` [EXTRACTED]
-- [[Related_51]] - `contains` [EXTRACTED]
+- [[Related_14]] - `contains` [EXTRACTED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/pipelinepy__Security_Pipeline

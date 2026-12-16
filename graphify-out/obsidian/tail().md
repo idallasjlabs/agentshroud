@@ -16,7 +16,7 @@ tags:
 - [[dot-test_keeps_last_n_lines()]] - `calls` [EXTRACTED]
 - [[dot-test_only_newlines()]] - `calls` [EXTRACTED]
 - [[dot-test_shorter_than_n()]] - `calls` [EXTRACTED]
-- [[dot-test_strips_trailing_newline()_1]] - `calls` [EXTRACTED]
+- [[dot-test_strips_trailing_newline()]] - `calls` [EXTRACTED]
 - [[Return the last ``lines`` non-trailing-empty lines of ``text``.]] - `rationale_for` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[run_multi_host()]] - `calls` [EXTRACTED]

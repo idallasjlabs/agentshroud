@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Dashboard Access]] - `contains` [EXTRACTED]
-- [[Health Check_2]] - `contains` [EXTRACTED]
+- [[Health Check]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
 - [[Test a Message]] - `contains` [EXTRACTED]
 

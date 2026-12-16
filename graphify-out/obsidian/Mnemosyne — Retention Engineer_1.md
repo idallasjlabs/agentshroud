@@ -12,12 +12,12 @@ tags:
 # Mnemosyne — Retention Engineer
 
 ## Connections
-- [[Input Requirements_33]] - `contains` [EXTRACTED]
-- [[Output Format_48]] - `contains` [EXTRACTED]
-- [[Persona_27]] - `contains` [EXTRACTED]
-- [[Quality Checklist_33]] - `contains` [EXTRACTED]
-- [[Role_99]] - `contains` [EXTRACTED]
-- [[System Prompt_27]] - `contains` [EXTRACTED]
+- [[Input Requirements_28]] - `contains` [EXTRACTED]
+- [[Output Format_36]] - `contains` [EXTRACTED]
+- [[Persona_28]] - `contains` [EXTRACTED]
+- [[Quality Checklist_28]] - `contains` [EXTRACTED]
+- [[Role_73]] - `contains` [EXTRACTED]
+- [[System Prompt_28]] - `contains` [EXTRACTED]
 - [[mnemosyneSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

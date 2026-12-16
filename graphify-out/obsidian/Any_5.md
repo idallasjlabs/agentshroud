@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "P2 High Priority Incidents"
+community: "DockerEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/P2_High_Priority_Incidents
+  - community/DockerEngine
 ---
 
 # Any
 
 ## Connections
-- [[_stub_summary()]] - `references` [EXTRACTED]
+- [[dot-inspect()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/P2_High_Priority_Incidents
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

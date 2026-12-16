@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-value-stream-mapping.agent.md"
+source_file: ".cursor/agents/i-value-stream-mapping.md"
 type: "document"
-community: "Community 2245"
-location: "L11"
+community: "Community 2116"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2245
+  - community/Community_2116
 ---
 
 # Skill: value-stream-mapping
 
 ## Connections
-- [[i-value-stream-mapping.agent]] - `contains` [EXTRACTED]
+- [[.cursoragentsi-value-stream-mapping]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2245
+#graphify/document #graphify/EXTRACTED #community/Community_2116

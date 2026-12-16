@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2083
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Hermes — Podcast Production Orchestrator]] - document - .agents/skills/hermes/README.md
-- [[Purpose_7]] - document - .agents/skills/hermes/README.md
-- [[README_7]] - document - .agents/skills/hermes/README.md
-- [[Related Skills_10]] - document - .agents/skills/hermes/README.md
-- [[Usage_12]] - document - .agents/skills/hermes/README.md
+- [[MCP Auth Reset README]] - document - .agents/skills/i-mcpm-auth-reset/README.md
+- [[MCP Auth Reset Skill_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

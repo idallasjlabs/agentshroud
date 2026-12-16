@@ -12,7 +12,7 @@ tags:
 # GroupApprovalRouter
 
 ## Connections
-- [[dot-__init__()_18]] - `method` [EXTRACTED]
+- [[dot-__init__()_208]] - `method` [EXTRACTED]
 - [[dot-_build_group_reply_text()]] - `method` [EXTRACTED]
 - [[dot-_build_owner_dm_text()]] - `method` [EXTRACTED]
 - [[dot-_default_send()]] - `method` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[TestGroupApprovalRouterContextDetection]] - `uses` [INFERRED]
 - [[TestGroupApprovalRouterDefaultSend]] - `uses` [INFERRED]
 - [[group_router.py]] - `contains` [EXTRACTED]
-- [[router()]] - `uses` [INFERRED]
+- [[router()_3]] - `uses` [INFERRED]
 - [[router_with_sent()]] - `uses` [INFERRED]
 - [[test_group_approval_routing.py]] - `imports` [EXTRACTED]
 

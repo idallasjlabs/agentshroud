@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 213
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[AgentShroud Docker Configuration]] - document - docker/README.md
-- [[Architecture_1]] - document - docker/README.md
-- [[Check Status_1]] - document - docker/README.md
-- [[Container Runtime Support (SCRUM-92)]] - document - docker/README.md
-- [[Container Stack]] - document - docker/README.md
-- [[Core Configuration]] - document - docker/README.md
-- [[Cron Failure Alerting (SCRUM-61)]] - document - docker/README.md
-- [[Detection contract]] - document - docker/README.md
-- [[Development_1]] - document - docker/README.md
-- [[Documentation_4]] - document - docker/README.md
-- [[Exec into Container]] - document - docker/README.md
-- [[Files]] - document - docker/README.md
-- [[Hermes  HCI]] - document - docker/README.md
-- [[MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)]] - concept - docker/README.md
-- [[MFA for High-Risk Approvals — IEC 62443 FR1 · SCRUM-93]] - document - docker/README.md
-- [[Multi-Bot Shared Report Store (SCRUM-79)]] - document - docker/README.md
-- [[Network DMZ — IEC 62443 FR5 (Restricted Data Flow) · SCRUM-93]] - document - docker/README.md
-- [[Network DMZ — IEC 62443 FR5 (SCRUM-93)]] - concept - docker/README.md
-- [[Next Steps (Phase 4+)]] - document - docker/README.md
-- [[Port Reference]] - document - docker/README.md
-- [[Progressive-Trust Enforcement Mode (SCRUM-78)]] - document - docker/README.md
-- [[Quick Start_1]] - document - docker/README.md
-- [[README_41]] - document - docker/README.md
-- [[Rebuild Containers]] - document - docker/README.md
-- [[Reference]] - document - docker/README.md
-- [[Reproducible dev shell (Nix flake)]] - document - docker/README.md
-- [[SOC Per-Module Enforcement Heat-Map (SCRUM-80)]] - document - docker/README.md
-- [[Secrets_1]] - document - docker/README.md
-- [[Security Features (Deferred to Phase 5+)]] - document - docker/README.md
-- [[Security Features (Implemented)]] - document - docker/README.md
-- [[Start the Stack]] - document - docker/README.md
-- [[Startup Warnings Reference]] - document - docker/README.md
-- [[Stop the Stack_1]] - document - docker/README.md
-- [[Test Chat]] - document - docker/README.md
-- [[Troubleshooting_26]] - document - docker/README.md
-- [[Usage_56]] - document - docker/README.md
-- [[Verify Security]] - document - docker/README.md
-- [[View Logs]] - document - docker/README.md
+- [[.test_check_bot_updates_npm_failure_and_exec_failure()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_check_bot_updates_npm_missing_binary()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_check_bot_updates_update_available()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_disconnect_reports_failure_on_engine_errors()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_disconnect_stops_and_removes_bot()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_freeze_reports_failure_when_pause_fails()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_logs_combined_handles_partial_failure()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_logs_for_service()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_logs_service_not_found_returns_404()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_logs_unknown_service_rejected()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_invalid_mode_rejected()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_invalid_service_name_rejected()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_killswitch_action_default_unconfirmed()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_rebuild_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_rebuild_success()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_report_with_healthy_runtime()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_report_with_unhealthy_runtime_falls_back_to_docker()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_requires_confirmation()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_restart_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_restart_service_success()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_rollback_bot()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_shutdown_brings_stack_down()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_shutdown_failure_reports_error()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_start_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_start_service_success()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_stop_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_stop_service_success()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_upgrade_bot_failure_reports_error_step()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_upgrade_bot_success()]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestBotUpdates]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestKillSwitch]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestLogs]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestRebuild]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestSecurityReport]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestServiceControl]] - code - gateway/tests/test_web_api_coverage.py
+- [[_engine()]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,9 +53,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 221]]
+- 9 edges to [[_COMMUNITY_Community 549]]
+- 4 edges to [[_COMMUNITY_Community 808]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 1891]]
 
 ## Top bridge nodes
-- [[MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)]] - degree 3, connects to 1 community
-- [[SOC Per-Module Enforcement Heat-Map (SCRUM-80)]] - degree 2, connects to 1 community
+- [[_engine()]] - degree 33, connects to 3 communities
+- [[TestKillSwitch]] - degree 10, connects to 2 communities
+- [[TestServiceControl]] - degree 8, connects to 1 community
+- [[TestBotUpdates]] - degree 7, connects to 1 community
+- [[TestLogs]] - degree 5, connects to 1 community

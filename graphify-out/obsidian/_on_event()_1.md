@@ -12,7 +12,7 @@ tags:
 # _on_event()
 
 ## Connections
-- [[esp_event_base_t]] - `references` [EXTRACTED]
+- [[esp_event_base_t_1]] - `references` [EXTRACTED]
 - [[vt_remote_log()]] - `calls` [INFERRED]
 - [[ws_client.c]] - `contains` [EXTRACTED]
 

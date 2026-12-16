@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "ApprovalQueueConfig"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/ApprovalQueueConfig
 ---
 
 # Initialize approval queue Args: config: Approval queue configuration mfa_guard:…
 
 ## Connections
-- [[dot-__init__()_92]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_17]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalQueueConfig

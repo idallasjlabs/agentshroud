@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1983
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_17]] - document - .agents/skills/oracle/SKILL.md
-- [[Oracle — Feedback Analyst_2]] - document - .agents/skills/oracle/SKILL.md
-- [[Output Format_23]] - document - .agents/skills/oracle/SKILL.md
-- [[Persona_13]] - document - .agents/skills/oracle/SKILL.md
-- [[Quality Checklist_15]] - document - .agents/skills/oracle/SKILL.md
-- [[Role_73]] - document - .agents/skills/oracle/SKILL.md
-- [[SKILL_66]] - document - .agents/skills/oracle/SKILL.md
-- [[System Prompt_13]] - document - .agents/skills/oracle/SKILL.md
+- [[playback_logic.h (pure END-gateresume math, extracted for host testing)]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[stubsaudio.h (host-test stub replacing audio.h constants)]] - code - firmware/voice-terminal/test/test_playback_state/stubs/audio.h
+- [[test_playback_state.c (host-native unit tests, SCRUM-59)]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
 
 ## Live Query (requires Dataview plugin)
 

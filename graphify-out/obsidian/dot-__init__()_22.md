@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_mcp_proxy_coverage.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "make_proxy"
-location: "L125"
+community: "EnvelopeSigner"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_proxy
+  - community/EnvelopeSigner
 ---
 
 # .__init__()
 
 ## Connections
-- [[Exception]] - `references` [EXTRACTED]
-- [[FakeConn]] - `method` [EXTRACTED]
+- [[EnvelopeSigner]] - `references` [EXTRACTED]
+- [[HermesDelegate]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_proxy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

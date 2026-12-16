@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L77"
+community: "test_edge_service_routes.py"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/test_edge_service_routespy
 ---
 
 # .run()
 
 ## Connections
-- [[Any_50]] - `references` [EXTRACTED]
-- [[Facade]] - `method` [EXTRACTED]
+- [[Any_33]] - `references` [EXTRACTED]
+- [[LabSearch]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

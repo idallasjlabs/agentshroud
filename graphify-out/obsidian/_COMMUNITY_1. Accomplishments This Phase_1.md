@@ -19,7 +19,7 @@ members: 21
 - [[3. Remaining Work — Prioritized by Value_2]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
 - [[4. Risks & Gaps_2]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
 - [[AgentShroud Phase Review — 2026-02-24-b]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
-- [[Summary_45]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[Summary_31]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
 - [[phase-review-2026-02-24-b]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
 - [[⚠️ Potential Security Theater Risks]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
 - [[✅ Genuine Security Value Delivered]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md

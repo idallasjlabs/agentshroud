@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: ".agents/agents/i-cr.md"
 type: "document"
-community: "Skill: Pull Request (PR) Generator"
-location: "L9"
+community: "Skill: Code Review (CR)"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Pull_Request_PR_Generator
+  - community/Skill_Code_Review_CR
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator
+#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR

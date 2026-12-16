@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1328
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[5. API Key Rotation]] - document - docs/operations/runbook.md
-- [[Admin API Token]] - document - docs/operations/runbook.md
-- [[OpenClaw API Key]] - document - docs/operations/runbook.md
-- [[SSL Certificates]] - document - docs/operations/runbook.md
+- [[.test_critical_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_delete_action()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_execute_action_medium_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_high_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_question_defaults_to_read_system()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_read_action_low_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_unknown_defaults_to_tool_use()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_write_action_no_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestAnalyzeRequestForRBAC]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 585]]
 
 ## Top bridge nodes
-- [[5. API Key Rotation]] - degree 4, connects to 1 community
+- [[TestAnalyzeRequestForRBAC]] - degree 9, connects to 1 community

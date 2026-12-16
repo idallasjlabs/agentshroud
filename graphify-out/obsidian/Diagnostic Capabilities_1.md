@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md"
+source_file: ".agents/skills/i-mcpm-doctor/SKILL.md"
 type: "document"
 community: "Skill: MCP Doctor (MCPM-DOCTOR)"
-location: "L18"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED

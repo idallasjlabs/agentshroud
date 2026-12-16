@@ -12,14 +12,14 @@ tags:
 # AgentShroud Setup Guide
 
 ## Connections
-- [[1Password Integration_1]] - `contains` [EXTRACTED]
+- [[1Password Integration]] - `contains` [EXTRACTED]
 - [[Configuration Reference]] - `contains` [EXTRACTED]
 - [[Multi-Instance Setup]] - `contains` [EXTRACTED]
-- [[Prerequisites_5]] - `contains` [EXTRACTED]
+- [[Prerequisites_6]] - `contains` [EXTRACTED]
 - [[Quick Start (5 minutes)]] - `contains` [EXTRACTED]
 - [[Security Verification]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
-- [[Troubleshooting_7]] - `contains` [EXTRACTED]
+- [[Troubleshooting_4]] - `contains` [EXTRACTED]
 - [[Updating]] - `contains` [EXTRACTED]
 - [[What is AgentShroud]] - `contains` [EXTRACTED]
 - [[What's Next]] - `contains` [EXTRACTED]

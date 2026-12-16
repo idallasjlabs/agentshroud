@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-ompagentsi-kanban]] - document - .omp/agents/i-kanban.md
-- [[Skill kanban_5]] - document - .omp/agents/i-kanban.md
+- [[Skill kanban_6]] - document - .omp/agents/i-kanban.md
 
 ## Live Query (requires Dataview plugin)
 

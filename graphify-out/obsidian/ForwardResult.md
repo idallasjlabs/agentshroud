@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "test_canary.py"
+community: "HTTPForwarder"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_canarypy
+  - community/HTTPForwarder
 ---
 
 # ForwardResult
 
 ## Connections
-- [[dot-forward()_3]] - `calls` [EXTRACTED]
+- [[dot-forward()_4]] - `calls` [EXTRACTED]
 - [[Result of forwarding a request.]] - `rationale_for` [EXTRACTED]
 - [[forwarder.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_canarypy
+#graphify/code #graphify/EXTRACTED #community/HTTPForwarder

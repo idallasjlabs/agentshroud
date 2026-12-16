@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Monthly Chaos Engineering Drill (Hermes Prompt)]] - document - docker/config/hermes/cron/prompts/monthly-chaos-engineering-drill.txt
+- [[gateway LLM proxy local-model routing (llm_proxy.py)]] - concept - docker/bots/hermes/resolve_model.py
 
 ## Live Query (requires Dataview plugin)
 

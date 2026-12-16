@@ -1,22 +1,20 @@
 ---
-source_file: ".agents/skills/apollo/SKILL.md"
+source_file: "docker/config/hermes/skills/i-apollo/README.md"
 type: "document"
-community: "Technical Specification"
-location: "L6"
+community: "Apollo — Audio Systems Producer"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Apollo__Audio_Systems_Producer
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Input Requirements_5]] - `contains` [EXTRACTED]
-- [[Output_1]] - `contains` [EXTRACTED]
-- [[Quality Checklist_5]] - `contains` [EXTRACTED]
-- [[Role_27]] - `contains` [EXTRACTED]
-- [[Technical Specification_1]] - `contains` [EXTRACTED]
-- [[apolloSKILL]] - `contains` [EXTRACTED]
+- [[Purpose_70]] - `contains` [EXTRACTED]
+- [[Related Skills_33]] - `contains` [EXTRACTED]
+- [[Usage_40]] - `contains` [EXTRACTED]
+- [[hermesskillsi-apolloREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer

@@ -1,32 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "AgentTarget"
+community: "_is_op_reference_allowed"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/_is_op_reference_allowed
 ---
 
 # BaseModel
 
 ## Connections
-- [[AgentTarget]] - `inherits` [EXTRACTED]
-- [[ApprovalDecision]] - `inherits` [EXTRACTED]
-- [[ApprovalQueueItem]] - `inherits` [EXTRACTED]
-- [[ApprovalRequest]] - `inherits` [EXTRACTED]
-- [[EmailSendRequest]] - `inherits` [EXTRACTED]
-- [[EmailSendResponse]] - `inherits` [EXTRACTED]
-- [[ForwardRequest]] - `inherits` [EXTRACTED]
-- [[ForwardResponse]] - `inherits` [EXTRACTED]
-- [[LedgerEntry]] - `inherits` [EXTRACTED]
-- [[LedgerQueryResponse]] - `inherits` [EXTRACTED]
-- [[RedactionDetail]] - `inherits` [EXTRACTED]
-- [[RedactionResult_1]] - `inherits` [EXTRACTED]
-- [[SSHExecRequest]] - `inherits` [EXTRACTED]
-- [[SSHExecResponse]] - `inherits` [EXTRACTED]
-- [[SSHWriteFileRequest]] - `inherits` [EXTRACTED]
-- [[SSHWriteFileResponse]] - `inherits` [EXTRACTED]
-- [[StatusResponse]] - `inherits` [EXTRACTED]
+- [[MCPProxyRequest]] - `inherits` [EXTRACTED]
+- [[MCPResultRequest]] - `inherits` [EXTRACTED]
+- [[OpProxyRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

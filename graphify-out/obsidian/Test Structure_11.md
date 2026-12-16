@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/sec-offense.md"
+source_file: ".agents/skills/sec-offense/SKILL.md"
 type: "document"
-community: "Community 1101"
-location: "L281"
+community: "Community 686"
+location: "L280"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1101
+  - community/Community_686
 ---
 
 # Test Structure
 
 ## Connections
-- [[Writing Exploit Tests_5]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1101
+#graphify/document #graphify/EXTRACTED #community/Community_686

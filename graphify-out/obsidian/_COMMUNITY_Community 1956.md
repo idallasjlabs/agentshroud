@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1956
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Branch Naming_2]] - document - .cursor/agents/i-gg.md
-- [[Commit Messages  (Conventional Commits)_2]] - document - .cursor/agents/i-gg.md
-- [[Emergency Hotfix_4]] - document - .cursor/agents/i-gg.md
-- [[Mandatory Workflow  (10 steps)_2]] - document - .cursor/agents/i-gg.md
-- [[Protected Branch_2]] - document - .cursor/agents/i-gg.md
-- [[REFUSE These_2]] - document - .cursor/agents/i-gg.md
-- [[Role_87]] - document - .cursor/agents/i-gg.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)_2]] - document - .cursor/agents/i-gg.md
-- [[i-gg_1]] - document - .cursor/agents/i-gg.md
+- [[agentshroud-gateway service (sidecar mode, optional scan)]] - code - docker-compose.sidecar.yml
+- [[openclaw service (sidecar mode, exposed normally)]] - code - docker-compose.sidecar.yml
+- [[shared network (sidecar mode bridge)]] - code - docker-compose.sidecar.yml
 
 ## Live Query (requires Dataview plugin)
 

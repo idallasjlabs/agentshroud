@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1030
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Guardrails_39]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Invocation_23]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Jira ticket — every development batch gets one_14]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Reviewers and fixer available to you_14]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Role_267]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[SKILL_160]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Skill Hermes Dev Workflow (HDEV)_7]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Tools you have for this workflow_14]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
+- [[._make_dispatcher()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_cleanup_seen()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_critical_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_dedup()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_get_digest()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_get_stats()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_high_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_log_to_jsonl()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_low_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_medium_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_notify_failure()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_rate_limiting()]] - code - gateway/tests/test_security_toolchain.py
+- [[TestAlertDispatcher]] - code - gateway/tests/test_security_toolchain.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1033]]
-- 1 edge to [[_COMMUNITY_Community 650]]
-- 1 edge to [[_COMMUNITY_Community 1306]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 177]]
 
 ## Top bridge nodes
-- [[Skill Hermes Dev Workflow (HDEV)_7]] - degree 9, connects to 2 communities
-- [[SKILL_160]] - degree 2, connects to 1 community
+- [[TestAlertDispatcher]] - degree 14, connects to 2 communities
+- [[._make_dispatcher()]] - degree 13, connects to 1 community

@@ -1,34 +1,39 @@
 ---
 type: community
-members: 21
+members: 26
 ---
 
 # Community 439
 
-**Members:** 21 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[._append_audit_event()]] - code - gateway/approval_queue/queue.py
-- [[._expire_stale()]] - code - gateway/approval_queue/queue.py
-- [[._persist_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[.broadcast()_1]] - code - gateway/approval_queue/queue.py
-- [[.cleanup_decided()]] - code - gateway/approval_queue/queue.py
-- [[.decide()_1]] - code - gateway/approval_queue/queue.py
-- [[.get_item()_1]] - code - gateway/approval_queue/queue.py
-- [[.get_pending()_1]] - code - gateway/approval_queue/queue.py
-- [[.submit()_1]] - code - gateway/approval_queue/queue.py
-- [[Add an action to the approval queue          Args             request Approval]] - rationale - gateway/approval_queue/queue.py
-- [[Any_2]] - code - gateway/approval_queue/queue.py
-- [[ApprovalQueueItem_1]] - code - gateway/approval_queue/queue.py
-- [[ApprovalRequest_2]] - code - gateway/approval_queue/queue.py
-- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
-- [[Check all pending items and expire those past timeout          Returns]] - rationale - gateway/approval_queue/queue.py
-- [[Fetch a single queue item by ID          Args             request_id Request U]] - rationale - gateway/approval_queue/queue.py
-- [[Get all pending (not expired, not decided) items          First expires any stal]] - rationale - gateway/approval_queue/queue.py
-- [[Persist queue items to disk for restart durability (best effort).          Uses]] - rationale - gateway/approval_queue/queue.py
-- [[Process an approval decision          Args             request_id Request UUID]] - rationale - gateway/approval_queue/queue.py
-- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.]] - rationale - gateway/approval_queue/queue.py
-- [[Send a JSON message to all connected WebSocket clients          Silently removes]] - rationale - gateway/approval_queue/queue.py
+- [[.ompagentsi-tw]] - document - .omp/agents/i-tw.md
+- [[API  Function Reference_6]] - document - .omp/agents/i-tw.md
+- [[Anti-Patterns to Flag_47]] - document - .omp/agents/i-tw.md
+- [[Architecture Decision Record (ADR)_6]] - document - .omp/agents/i-tw.md
+- [[Changelog Entry_6]] - document - .omp/agents/i-tw.md
+- [[Core Discipline Understand → Structure → Write → Validate_6]] - document - .omp/agents/i-tw.md
+- [[Dependencies_38]] - document - .omp/agents/i-tw.md
+- [[Document Structure_6]] - document - .omp/agents/i-tw.md
+- [[Document-Type Patterns_6]] - document - .omp/agents/i-tw.md
+- [[Expected output_6]] - document - .omp/agents/i-tw.md
+- [[Expected ok_6]] - document - .omp/agents/i-tw.md
+- [[Expected INFO Re-queued 3 jobs_6]] - document - .omp/agents/i-tw.md
+- [[Formatting_6]] - document - .omp/agents/i-tw.md
+- [[If not → escalate to field team via ops-alerts_6]] - document - .omp/agents/i-tw.md
+- [[Query the control DB_6]] - document - .omp/agents/i-tw.md
+- [[README — Entry Point for a Repo or Service_6]] - document - .omp/agents/i-tw.md
+- [[Role_207]] - document - .omp/agents/i-tw.md
+- [[Rules_49]] - document - .omp/agents/i-tw.md
+- [[Runbook — Operational Decision Tree_6]] - document - .omp/agents/i-tw.md
+- [[Skill Technical Writer (TW)_6]] - document - .omp/agents/i-tw.md
+- [[Validation Checklist_17]] - document - .omp/agents/i-tw.md
+- [[Voice & Tone_9]] - document - .omp/agents/i-tw.md
+- [[What Belongs Where_6]] - document - .omp/agents/i-tw.md
+- [[Writing Style Rules_6]] - document - .omp/agents/i-tw.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding..._6]] - document - .omp/agents/i-tw.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_6]] - document - .omp/agents/i-tw.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,14 +41,3 @@ members: 21
 TABLE source_file, type FROM #community/Community_439
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-
-## Top bridge nodes
-- [[.decide()_1]] - degree 7, connects to 2 communities
-- [[.submit()_1]] - degree 7, connects to 1 community
-- [[._expire_stale()]] - degree 6, connects to 1 community
-- [[.broadcast()_1]] - degree 6, connects to 1 community
-- [[._append_audit_event()]] - degree 6, connects to 1 community

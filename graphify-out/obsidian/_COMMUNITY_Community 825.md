@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 825
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Check gateway and bot status]] - rationale - src/interfaces/chat_console.py
-- [[Display chat console banner]] - rationale - src/interfaces/chat_console.py
-- [[Read gateway password from secrets file or environment.]] - rationale - src/interfaces/chat_console.py
-- [[Send message to OpenClaw via gateway]] - rationale - src/interfaces/chat_console.py
-- [[_read_auth_token()]] - code - src/interfaces/chat_console.py
-- [[chat-console launcher]] - code - scripts/chat-console
-- [[chat_console.py]] - code - src/interfaces/chat_console.py
-- [[check_status()]] - code - src/interfaces/chat_console.py
-- [[main()_37]] - code - src/interfaces/chat_console.py
-- [[print_banner()]] - code - src/interfaces/chat_console.py
-- [[print_help()]] - code - src/interfaces/chat_console.py
-- [[send_message()]] - code - src/interfaces/chat_console.py
+- [[API Response]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Architecture (high-level)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Concept]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Concept_1]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Console Management]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Design]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Estimated Effort]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Feature Global Monitor-Only Mode (Observatory Mode)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Implementation Priority]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Key Behaviors]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Open Questions (for v0.8.0 planning)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Risk Assessment Heuristic]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Use Cases_3]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[User Experience]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[v0.8.0 Feature Interactive Egress Firewall (Little Snitch for Agents)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[v0.8.0-egress-firewall]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
 
 ## Live Query (requires Dataview plugin)
 

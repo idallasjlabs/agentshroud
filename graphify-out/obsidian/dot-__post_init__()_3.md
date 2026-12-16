@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/security/differential_pii_detector.py"
+source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "test_differential_pii_detector.py"
-location: "L279"
+community: "MCPPolicyEngine"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/MCPPolicyEngine
 ---
 
 # .__post_init__()
 
 ## Connections
-- [[DifferentialPIIConfig]] - `method` [EXTRACTED]
+- [[MCPPolicyConfig]] - `method` [EXTRACTED]
+- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[_norm()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

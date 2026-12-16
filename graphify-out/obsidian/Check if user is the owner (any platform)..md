@@ -12,6 +12,6 @@ tags:
 # Check if user is the owner (any platform).
 
 ## Connections
-- [[dot-is_owner()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-is_owner()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/SharedMemoryManager

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/soc/services.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
 community: "ServiceManager"
-location: "L410"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # connect()
 
 ## Connections
-- [[dot-_logs_via_socket()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_socket()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

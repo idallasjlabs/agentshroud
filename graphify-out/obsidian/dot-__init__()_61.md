@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "ReportIntegrityError"
-location: "L205"
+community: "CanaryTripwire"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/CanaryTripwire
 ---
 
 # .__init__()
 
 ## Connections
-- [[IntelReportStore]] - `method` [EXTRACTED]
-- [[Path_23]] - `references` [EXTRACTED]
+- [[CanaryConfig_1]] - `calls` [EXTRACTED]
+- [[CanaryTripwire]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

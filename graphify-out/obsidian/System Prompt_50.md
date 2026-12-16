@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
 type: "document"
-community: "Community 863"
-location: "L66"
+community: "Community 1074"
+location: "L118"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_863
+  - community/Community_1074
 ---
 
 # System Prompt
 
 ## Connections
-- [[Daedalus — Concept Illustrator_8]] - `contains` [EXTRACTED]
+- [[description of what this does_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_863
+#graphify/document #graphify/EXTRACTED #community/Community_1074

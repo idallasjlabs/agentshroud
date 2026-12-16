@@ -12,6 +12,6 @@ tags:
 # EventBus.emit(event)
 
 ## Connections
-- [[Function Details_24]] - `contains` [EXTRACTED]
+- [[Function Details_45]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/event_buspy

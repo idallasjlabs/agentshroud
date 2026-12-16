@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "DockerEngine"
+community: "ContainerEngine"
 location: "L158"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/ContainerEngine
 ---
 
 # Return True if the runtime is available and responsive.
 
 ## Connections
-- [[dot-health_check()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-health_check()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/ContainerEngine

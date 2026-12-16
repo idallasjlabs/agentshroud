@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_voice_gateway.py"
+community: "_build_image_targets"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/_build_image_targets
 ---
 
 # fixture
 
 ## Connections
-- [[_reset_reply_resume()]] - `references` [EXTRACTED]
+- [[dot-_no_docker()_1]] - `references` [EXTRACTED]
+- [[dot-_no_docker()]] - `references` [EXTRACTED]
+- [[_isolated_alert_state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/code #graphify/EXTRACTED #community/_build_image_targets

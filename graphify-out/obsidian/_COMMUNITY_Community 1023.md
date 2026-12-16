@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Community 1023
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_default_format_for_pipe()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_is_tty_and_default_format_for_tty()]] - code - gateway/tests/test_cli_coverage.py
-- [[AgentShroud SOC CLI — Shared Command Layer.]] - rationale - gateway/cli/main.py
-- [[_default_format()]] - code - gateway/cli/main.py
-- [[_is_tty()]] - code - gateway/cli/main.py
-- [[cli()]] - code - gateway/cli/main.py
-- [[main()_11]] - code - gateway/cli/main.py
+- [[.test_write_file_remote_failure_returns_200_with_success_false()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_success_and_denial_both_create_distinct_ledger_entries()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_success_creates_matching_ledger_entry()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_valid_round_trip()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.write_file()]] - code - gateway/ssh_proxy/proxy.py
+- [[Both outcomes append to the SAME audit trail — a denial is not silently dropped…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Gap coverage confirm a real audit-ledger row is created for BOTH a successful…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Mirrors sshexec a nonzero remote exit code is surfaced in the 200 response…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Result of a structured SSH file-write operation (SSHProxy.write_file())]] - rationale - gateway/ssh_proxy/proxy.py
+- [[SSHWriteResult]] - code - gateway/ssh_proxy/proxy.py
+- [[TestSSHWriteFileLedgerAudit]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Valid request SSHProxy.write_file() is invoked with decoded pathcontent…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Write file content to a remote host via structured (non-shell-string)…]] - rationale - gateway/ssh_proxy/proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 488]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 7 edges to [[_COMMUNITY_Community 211]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 131]]
 
 ## Top bridge nodes
-- [[cli()]] - degree 7, connects to 3 communities
-- [[_default_format()]] - degree 6, connects to 2 communities
-- [[_is_tty()]] - degree 5, connects to 2 communities
-- [[.test_is_tty_and_default_format_for_tty()]] - degree 3, connects to 1 community
-- [[.test_default_format_for_pipe()]] - degree 3, connects to 1 community
+- [[SSHWriteResult]] - degree 10, connects to 2 communities
+- [[TestSSHWriteFileLedgerAudit]] - degree 5, connects to 1 community
+- [[.test_write_file_remote_failure_returns_200_with_success_false()]] - degree 4, connects to 1 community
+- [[.test_write_file_valid_round_trip()]] - degree 4, connects to 1 community
+- [[.test_write_file_success_and_denial_both_create_distinct_ledger_entries()]] - degree 4, connects to 1 community

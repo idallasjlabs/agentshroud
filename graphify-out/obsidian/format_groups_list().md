@@ -17,7 +17,7 @@ tags:
 - [[dot-test_no_groups_for_unknown_user()]] - `calls` [EXTRACTED]
 - [[Format a user's group memberships for display.]] - `rationale_for` [EXTRACTED]
 - [[collaborator_responses.py]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TeamsConfig

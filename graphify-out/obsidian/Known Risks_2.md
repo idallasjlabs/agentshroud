@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-pm.md"
+source_file: ".cursor/agents/i-pm.md"
 type: "document"
 community: "Skill: Project Management (PM)"
 location: "L140"

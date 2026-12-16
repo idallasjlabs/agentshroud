@@ -12,6 +12,6 @@ tags:
 # vulcan/README.md
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_7]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

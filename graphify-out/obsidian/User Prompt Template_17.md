@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/atlas.md"
+source_file: "docker/config/hermes/skills/i-socrates/SKILL.md"
 type: "document"
-community: "Community 1184"
-location: "L155"
+community: "Community 695"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1184
+  - community/Community_695
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1184
+#graphify/document #graphify/EXTRACTED #community/Community_695

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "test_dashboard.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_dashboardpy
 ---
 
 # test_dashboard.py
@@ -19,10 +19,10 @@ tags:
 - [[_create_ws_token()]] - `imports` [EXTRACTED]
 - [[_load_contributor_logs()]] - `imports` [EXTRACTED]
 - [[_parse_collaborator_log_dirs()]] - `imports` [EXTRACTED]
-- [[asyncio_69]] - `imports` [EXTRACTED]
-- [[client()_2]] - `contains` [EXTRACTED]
+- [[asyncio_25]] - `imports` [EXTRACTED]
+- [[client()_6]] - `contains` [EXTRACTED]
 - [[dashboard.py]] - `imports_from` [EXTRACTED]
-- [[event_bus.py_2]] - `imports_from` [EXTRACTED]
+- [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[httpx_1]] - `imports_from` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - `contains` [EXTRACTED]
 - [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - `contains` [EXTRACTED]
 - [[test_dashboard_has_csp_header()]] - `contains` [EXTRACTED]
-- [[test_dashboard_requires_auth()]] - `contains` [EXTRACTED]
+- [[test_dashboard_requires_auth()_1]] - `contains` [EXTRACTED]
 - [[test_dashboard_serves_html()]] - `contains` [EXTRACTED]
 - [[test_dashboard_stats_endpoint()]] - `contains` [EXTRACTED]
 - [[test_dashboard_stats_requires_auth()]] - `contains` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[test_ws_egress_receives_privacy_event()]] - `contains` [EXTRACTED]
 - [[test_ws_egress_receives_scanner_event()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

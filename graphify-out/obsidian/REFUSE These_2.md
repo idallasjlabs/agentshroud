@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-gg.agent.md"
+source_file: ".cursor/agents/i-gg.md"
 type: "document"
 community: "Skill: Git Workflow Guardian (GIT-GUARD)"
-location: "L67"
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED

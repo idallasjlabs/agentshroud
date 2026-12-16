@@ -12,7 +12,7 @@ members: 25
 - [[8D Root Cause Analysis — Data-Driven Control System Investigation_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[Agent Interaction Protocol_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[Architecture Context_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Critical Rules_18]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Critical Rules_8]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[D0 — Planning & Scoping_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[D1 — Team & Expertise Identification_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[D2 — Problem Description (Data Collection & Characterization)_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
@@ -24,9 +24,9 @@ members: 25
 - [[D8 — Documentation & Recognition_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[How to Collaborate with the AWS Agent_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[How to Interact with the Human Investigator_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Input Requirements_61]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Input Requirements_56]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[Learning System and XML Configuration Parsing_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Overview_26]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[Overview_36]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[Step 1 Collect the Error Event Data_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[Step 2 Collect ALL Data in the Time Window_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
 - [[Step 3 Collect Alarms and Events_7]] - document - .opencode/agents/eightd-root-cause-analysis.md

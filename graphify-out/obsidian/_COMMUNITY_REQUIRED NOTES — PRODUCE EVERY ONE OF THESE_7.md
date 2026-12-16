@@ -12,7 +12,7 @@ members: 30
 - [[Linking_7]] - document - .opencode/agents/sav.md
 - [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_7]] - document - .opencode/agents/sav.md
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_7]] - document - .opencode/agents/sav.md
-- [[OUTPUT FORMAT_86]] - document - .opencode/agents/sav.md
+- [[OUTPUT FORMAT_70]] - document - .opencode/agents/sav.md
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_7]] - document - .opencode/agents/sav.md
 - [[System Audit Vault (Obsidian)_7]] - document - .opencode/agents/sav.md
 - [[Tags_7]] - document - .opencode/agents/sav.md
@@ -47,7 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[System Audit Vault (Obsidian)_7]] - degree 5, connects to 1 community

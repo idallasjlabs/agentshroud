@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "GatewayBackedProvider"
-location: "L133"
+community: "EgressFilterConfig"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/EgressFilterConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[EdgeSettings]] - `references` [EXTRACTED]
-- [[GatewayBackedProvider]] - `method` [EXTRACTED]
-- [[GatewayClient]] - `references` [EXTRACTED]
+- [[EgressFilter]] - `method` [EXTRACTED]
+- [[EgressFilterConfig]] - `references` [EXTRACTED]
+- [[EgressPolicy]] - `calls` [EXTRACTED]
+- [[get_egress_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

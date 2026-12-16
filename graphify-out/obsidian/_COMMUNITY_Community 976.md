@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 976
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Accessibility_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Accessibility_2]] - document - branding/guidelines/brand-guidelines.md
-- [[Animation Guidelines]] - document - branding/guidelines/brand-guidelines.md
-- [[CSS Reference]] - document - branding/guidelines/brand-guidelines.md
-- [[Color Usage]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Animation Constraints]] - document - branding/guidelines/brand-guidelines.md
-- [[Motion Principles]] - document - branding/guidelines/brand-guidelines.md
-- [[Primary Color Application]] - document - branding/guidelines/brand-guidelines.md
-- [[Status & Feedback Animations]] - document - branding/guidelines/brand-guidelines.md
-- [[Timing & Easing]] - document - branding/guidelines/brand-guidelines.md
+- [[Codex CLI (codex exec  Codex -p)]] - concept - .agents/skills/i-hdev/SKILL.md
+- [[GIT-GUARD Skill]] - document - .agents/skills/i-gg/SKILL.md
+- [[GSDE&G SDLC Lifecycle (Plan-TDD-QA-CR-PR-CI-Deploy)]] - concept - .agents/skills/i-mc/SKILL.md
+- [[Gemini CLI (--skip-trust)]] - concept - .agents/skills/i-hdev/SKILL.md
+- [[Git Workflow Guardian (GIT-GUARD) README]] - document - .agents/skills/i-gg/README.md
+- [[Hermes Dev Workflow (HDEV) Skill]] - document - .agents/skills/i-hdev/SKILL.md
+- [[LM Studio local model (Qwen3-14B)]] - concept - .agents/skills/i-hdev/SKILL.md
+- [[OpenClaw Dev Workflow (ODEV)]] - document - .agents/skills/i-odev/SKILL.md
+- [[agentshroud-ssh-exec.sh (gateway SSH wrapper)]] - code - .agents/skills/i-hdev/SKILL.md
+- [[agentshroud-ssh-write-file.sh (gateway SSH wrapper)]] - code - .agents/skills/i-hdev/SKILL.md
+- [[gitops Skill (stub)]] - document - .agents/skills/i-gitops/SKILL.md
+- [[omlx DeepSeek-R1-Qwen3-8B (local model)]] - concept - .agents/skills/i-odev/SKILL.md
+- [[omlx local model (DeepSeek-R1-0528-Qwen3-8B)]] - concept - .agents/skills/i-hdev/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 192]]
-- 2 edges to [[_COMMUNITY_Community 231]]
+- 2 edges to [[_COMMUNITY_Community 908]]
+- 1 edge to [[_COMMUNITY_Community 533]]
+- 1 edge to [[_COMMUNITY_Community 602]]
 
 ## Top bridge nodes
-- [[Animation Guidelines]] - degree 9, connects to 2 communities
-- [[Color Usage]] - degree 4, connects to 2 communities
+- [[OpenClaw Dev Workflow (ODEV)]] - degree 4, connects to 2 communities
+- [[Hermes Dev Workflow (HDEV) Skill]] - degree 8, connects to 1 community
+- [[GSDE&G SDLC Lifecycle (Plan-TDD-QA-CR-PR-CI-Deploy)]] - degree 2, connects to 1 community

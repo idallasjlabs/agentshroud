@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_prepare_session_payload()]] - `calls` [EXTRACTED]
 - [[dot-process_webhook()]] - `calls` [EXTRACTED]
-- [[Any_68]] - `references` [EXTRACTED]
+- [[Any_55]] - `references` [EXTRACTED]
 - [[Replace message text in payload with sanitized version.]] - `rationale_for` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]
 

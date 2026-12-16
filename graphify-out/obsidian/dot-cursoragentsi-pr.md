@@ -12,6 +12,6 @@ tags:
 # .cursor/agents/i-pr.md
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_1]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

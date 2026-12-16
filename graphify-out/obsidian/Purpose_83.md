@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/ci-workflows.md"
+source_file: "docker/config/hermes/skills/i-pr/README.md"
 type: "document"
-community: "CI Workflows"
-location: "L15"
+community: "Pull Request Generator (PR)"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CI_Workflows
+  - community/Pull_Request_Generator_PR
 ---
 
 # Purpose
 
 ## Connections
-- [[CI Workflows]] - `contains` [EXTRACTED]
+- [[Pull Request Generator (PR)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CI_Workflows
+#graphify/document #graphify/EXTRACTED #community/Pull_Request_Generator_PR

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "TestAuth"
+community: "OAuthSecurityValidator"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/OAuthSecurityValidator
 ---
 
 # OAuthSecurityValidator
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_159]] - `calls` [EXTRACTED]
-- [[dot-__init__()_202]] - `method` [EXTRACTED]
+- [[dot-__init__()_208]] - `calls` [EXTRACTED]
+- [[dot-__init__()_187]] - `calls` [EXTRACTED]
+- [[dot-__init__()_11]] - `method` [EXTRACTED]
 - [[dot-check_state_reuse()]] - `method` [EXTRACTED]
 - [[dot-create_consent_cookie()]] - `method` [EXTRACTED]
 - [[dot-record_state_used()]] - `method` [EXTRACTED]
@@ -29,9 +29,9 @@ tags:
 - [[TestConsentCookieBinding]] - `uses` [INFERRED]
 - [[TestRedirectURI]] - `uses` [INFERRED]
 - [[WebProxy]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
-- [[oauth_security.py_2]] - `contains` [EXTRACTED]
-- [[validator()_1]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[oauth_security.py]] - `contains` [EXTRACTED]
+- [[validator()]] - `uses` [INFERRED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

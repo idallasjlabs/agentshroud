@@ -12,7 +12,7 @@ tags:
 # Update Strategy
 
 ## Connections
-- [[Security Architecture_2]] - `contains` [EXTRACTED]
+- [[Security Architecture_9]] - `contains` [EXTRACTED]
 - [[Security Updates]] - `contains` [EXTRACTED]
 - [[Verify Updates]] - `contains` [EXTRACTED]
 

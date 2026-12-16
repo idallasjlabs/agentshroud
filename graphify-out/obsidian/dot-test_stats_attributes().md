@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[DNSBlocklist]] - `calls` [EXTRACTED]
-- [[TestStats_1]] - `method` [EXTRACTED]
+- [[TestStats]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSBlocklist

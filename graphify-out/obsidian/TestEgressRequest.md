@@ -12,7 +12,7 @@ tags:
 # TestEgressRequest
 
 ## Connections
-- [[dot-test_construction()_2]] - `method` [EXTRACTED]
+- [[dot-test_construction()_1]] - `method` [EXTRACTED]
 - [[EgressRequest_1]] - `uses` [INFERRED]
 - [[EgressStatus]] - `uses` [INFERRED]
 - [[RiskLevel_5]] - `uses` [INFERRED]

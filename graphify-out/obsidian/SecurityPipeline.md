@@ -1,29 +1,29 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "PIISanitizer"
+community: "lifespan.py"
 location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/lifespanpy
 ---
 
 # SecurityPipeline
 
 ## Connections
-- [[dot-__init__()_180]] - `method` [EXTRACTED]
+- [[dot-__init__()_118]] - `method` [EXTRACTED]
 - [[dot-_make_vault_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-_maybe_record_trust_violation()]] - `method` [EXTRACTED]
 - [[dot-_pipeline()]] - `calls` [EXTRACTED]
 - [[dot-_pipeline_with_trust()]] - `calls` [EXTRACTED]
 - [[dot-_process_inbound_core()]] - `method` [EXTRACTED]
 - [[dot-_process_outbound_core()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_15]] - `method` [EXTRACTED]
+- [[dot-get_stats()_16]] - `method` [EXTRACTED]
 - [[dot-pipeline()]] - `calls` [EXTRACTED]
 - [[dot-pipeline()_1]] - `calls` [EXTRACTED]
-- [[dot-process_inbound()_5]] - `method` [EXTRACTED]
-- [[dot-process_outbound()_6]] - `method` [EXTRACTED]
+- [[dot-process_inbound()_6]] - `method` [EXTRACTED]
+- [[dot-process_outbound()_3]] - `method` [EXTRACTED]
 - [[dot-set_global_mode()]] - `method` [EXTRACTED]
 - [[dot-test_detector_failure_fails_closed_for_non_owner()]] - `calls` [EXTRACTED]
 - [[dot-test_full_trust_tool_result_injection_audited_not_blocked()]] - `calls` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[TestContextGuardInPipeline]] - `uses` [INFERRED]
 - [[TestE2E10FailClosed]] - `uses` [INFERRED]
 - [[TestInboundPIIOwnerExemption]] - `uses` [INFERRED]
-- [[TestKeyLeakDetection_1]] - `uses` [INFERRED]
+- [[TestKeyLeakDetection]] - `uses` [INFERRED]
 - [[TestLifespanWiresEveryPipelineModule]] - `uses` [INFERRED]
 - [[TestManageModulesEndpointAccuracy]] - `uses` [INFERRED]
 - [[TestObservatoryMode]] - `uses` [INFERRED]
@@ -72,10 +72,10 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[list_security_modules()]] - `uses` [INFERRED]
-- [[pipeline()_2]] - `uses` [INFERRED]
 - [[pipeline()]] - `uses` [INFERRED]
+- [[pipeline()_1]] - `uses` [INFERRED]
 - [[pipeline.py_1]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `imports` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[test_redteam_probes.py]] - `imports` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

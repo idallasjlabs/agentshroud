@@ -12,6 +12,6 @@ tags:
 # OpenClaw Bot Logs (Recent)
 
 ## Connections
-- [[Container Status_1]] - `contains` [EXTRACTED]
+- [[Container Status]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_3A/3B_Implementation_Verification_Results

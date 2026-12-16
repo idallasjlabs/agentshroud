@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "test_config_hot_reload.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/test_config_hot_reloadpy
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_109]] - `references` [EXTRACTED]
+- [[_load()]] - `references` [EXTRACTED]
+- [[_write()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "_coerce_to_ws_event"
+community: "TestProductionCompose"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/TestProductionCompose
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
-- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_has_services_key()]] - `references` [EXTRACTED]
+- [[dot-test_valid_yaml()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/TestProductionCompose

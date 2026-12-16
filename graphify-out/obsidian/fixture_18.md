@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PrivacyPolicyEnforcer"
+community: "URLAnalyzer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/URLAnalyzer
 ---
 
 # fixture
 
 ## Connections
-- [[default_policy()]] - `references` [EXTRACTED]
-- [[enforcer()]] - `references` [EXTRACTED]
-- [[rbac()]] - `references` [EXTRACTED]
+- [[analyzer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

@@ -1,43 +1,45 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Community 281
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[._run_sync()]] - code - gateway/tests/test_skill_guard.py
-- [[.client()_6]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_allows_clean_tree_zero()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_blocks_dangerous_tree_nonzero()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_cli_missing_source_nonzero()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_clean_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_dangerous_tree_returns_blocked()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_empty_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_flag_only_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_missing_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_main_unreadable_file_fails_closed()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reload_allows_clean_skill()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reload_blocks_dangerous_skill()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_reload_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_sync_aborts_on_dangerous_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_sync_allows_clean_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[.test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
-- [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
-- [[Path_42]] - code - gateway/tests/test_skill_guard.py
-- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
-- [[SkillScanError]] - code - gateway/security/skill_guard.py
-- [[TestClient]] - code - gateway/tests/test_skill_guard.py
-- [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
-- [[TestScanEntrypoint]] - code - gateway/tests/test_skill_guard.py
-- [[TestScanEntrypointInProcess]] - code - gateway/tests/test_skill_guard.py
-- [[TestSyncScriptPreflight]] - code - gateway/tests/test_skill_guard.py
-- [[The parallel bash sync path must invoke SkillGuard before copying.]] - rationale - gateway/tests/test_skill_guard.py
-- [[_run_scan_cli()]] - code - gateway/tests/test_skill_guard.py
-- [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
+- [[1. GitHub MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[2. Atlassian MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[3. AWS API MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[AWS Credentials_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[AWS Token expired (SSO)_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[AWS Unable to locate credentials_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Atlassian OAuth_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Atlassian OAuth flow failed_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Authentication Reset Procedures_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[GitHub PAT_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[GitHub Bad credentials_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[GitHub Docker image not found_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[If Using SSO_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Manual Re-authentication_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Option A Default AWS Profile_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Option B Named Profile_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Related Skills_97]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Role_147]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Security Best Practices_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 1 Generate New Personal Access Token_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 2 Update .env File_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 3 Verify Authentication_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 4 Restart Claude Code_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Troubleshooting_31]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Usage_104]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Verification Checklist_4]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Verify Authentication_6]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Verify Authentication_7]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[When Authentication Expires_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[When to Invoke_11]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[i-mcpm-auth-reset.agent]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,15 +47,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_281
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 133]]
-- 20 edges to [[_COMMUNITY_Community 924]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-
-## Top bridge nodes
-- [[SkillScanError]] - degree 24, connects to 3 communities
-- [[Path_42]] - degree 24, connects to 2 communities
-- [[TestScanEntrypointInProcess]] - degree 13, connects to 2 communities
-- [[TestSyncScriptPreflight]] - degree 11, connects to 2 communities
-- [[TestReloadIntegration]] - degree 10, connects to 2 communities

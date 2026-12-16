@@ -1,20 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PromptGuard"
+community: "test_intel_endpoint.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/test_intel_endpointpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-guard()_3]] - `references` [EXTRACTED]
-- [[dot-guard()_4]] - `references` [EXTRACTED]
-- [[dot-pg()]] - `references` [EXTRACTED]
-- [[dot-pg()_1]] - `references` [EXTRACTED]
-- [[prompt_guard()_2]] - `references` [EXTRACTED]
+- [[client()_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PromptGuard
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

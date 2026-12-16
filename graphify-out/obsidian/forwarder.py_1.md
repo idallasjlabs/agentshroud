@@ -12,12 +12,12 @@ tags:
 # forwarder.py
 
 ## Connections
-- [[Configuration  Environment Variables_23]] - `contains` [EXTRACTED]
-- [[Function Details_36]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_39]] - `contains` [EXTRACTED]
-- [[Purpose_60]] - `contains` [EXTRACTED]
-- [[Related_40]] - `contains` [EXTRACTED]
-- [[Responsibilities_39]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_4]] - `contains` [EXTRACTED]
+- [[Function Details_5]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_6]] - `contains` [EXTRACTED]
+- [[Purpose_10]] - `contains` [EXTRACTED]
+- [[Related_7]] - `contains` [EXTRACTED]
+- [[Responsibilities_6]] - `contains` [EXTRACTED]
 - [[forwarder.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/forwarderpy

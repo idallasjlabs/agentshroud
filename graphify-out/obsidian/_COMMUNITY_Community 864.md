@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 864
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_10]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Input Requirements_73]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Output Format_101]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Persona_58]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Quality Checklist_66]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[Role_264]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[SKILL_154]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[System Prompt_58]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[architecture.puml (PlantUML)_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[diagramsREADME_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
-- [[flow.mmd (Mermaid)_7]] - document - docker/config/openclaw/skills/i-daedalus/SKILL.md
+- [[Configuration  Environment Variables_10]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[Docker Security Options Used]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[DockerEngine._cmd(args, kwargs)]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[DockerEngine.compose_up(file, detach)]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[DockerEngine.health_check()]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[DockerEngine.inspect(name)]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[DockerEngine.ps(all)]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[DockerEngine.run(image, name, , ports, volumes, networks, env, privileged, caps, seccomp, detach, read_only, no_new_privileges)]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[Function Details_18]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[Key Classes  Functions_20]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[Purpose_21]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[Related_20]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[Responsibilities_20]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[docker_engine.py_1]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
+- [[docker_engine.py]] - document - docs/vault/02 - Modules/Runtime/docker_engine.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_864
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Daedalus — Concept Illustrator_10]] - degree 8, connects to 1 community

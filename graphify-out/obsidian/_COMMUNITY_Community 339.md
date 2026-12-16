@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 339
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[AgentShroud Gateway]] - concept - docker/config/hermes/SOUL.md
-- [[AgentShroud Hermes System Identity (agentshermes-soul.md)]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[AgentShroud Hermes — System Identity]] - document - docker/config/hermes/SOUL.md
-- [[Agents Folder README]] - document - docker/config/hermes/agents/_README.txt
-- [[Capabilities]] - document - docker/config/hermes/SOUL.md
-- [[Core Behaviors]] - document - docker/config/hermes/SOUL.md
-- [[Hermes MCP Servers Config]] - document - docker/config/hermes/mcp/servers.json
-- [[Isaiah Jefferson (Owner)]] - concept - docker/config/hermes/SOUL.md
-- [[OpenClaw_1]] - concept - docker/config/hermes/SOUL.md
-- [[OpenClawAgentShroud Bot Identity]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[Owner]] - document - docker/config/hermes/SOUL.md
-- [[PII Sanitizer_1]] - concept - docker/config/hermes/SOUL.md
-- [[Remote Hosts (SSH via gateway)]] - document - docker/config/hermes/SOUL.md
-- [[SOUL_2]] - document - docker/config/hermes/SOUL.md
-- [[Security Reviewer Agent]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[Trademark Notice]] - document - docker/config/hermes/SOUL.md
-- [[Your Role]] - document - docker/config/hermes/SOUL.md
-- [[agentshroud-gateway MCP proxy entry (disabled)]] - concept - docker/config/hermes/mcp/servers.json
-- [[agentshroud-ssh-exec.sh helper]] - concept - docker/config/hermes/SOUL.md
-- [[marvin (dev host, per openclaw-identity.md)]] - concept - docker/config/hermes/agents/openclaw-identity.md
-- [[marvin (lab host)]] - concept - docker/config/hermes/SOUL.md
-- [[raspberrypi (lab host)]] - concept - docker/config/hermes/SOUL.md
-- [[raspberrypi (per openclaw-identity.md)]] - concept - docker/config/hermes/agents/openclaw-identity.md
-- [[tirith command-safety scanner]] - concept - docker/config/hermes/SOUL.md
-- [[trillian (lab host)]] - concept - docker/config/hermes/SOUL.md
-- [[trillian (per openclaw-identity.md)]] - concept - docker/config/hermes/agents/openclaw-identity.md
+- [[For --cluster-only_1]] - document - docker/config/openclaw/skills/graphify/references/update.md
+- [[For --update (incremental re-extraction)_1]] - document - docker/config/openclaw/skills/graphify/references/update.md
+- [[For --watch_1]] - document - docker/config/openclaw/skills/graphify/references/add-watch.md
+- [[For graphify add_1]] - document - docker/config/openclaw/skills/graphify/references/add-watch.md
+- [[For graphify explain_1]] - document - docker/config/openclaw/skills/graphify/references/query.md
+- [[For graphify path_1]] - document - docker/config/openclaw/skills/graphify/references/query.md
+- [[For git commit hook_1]] - document - docker/config/openclaw/skills/graphify/references/hooks.md
+- [[For native CLAUDE.md integration_1]] - document - docker/config/openclaw/skills/graphify/references/hooks.md
+- [[Step 0 — Constrained query expansion (REQUIRED before traversal)_1]] - document - docker/config/openclaw/skills/graphify/references/query.md
+- [[Step 1 — Traversal_1]] - document - docker/config/openclaw/skills/graphify/references/query.md
+- [[Step 2.5 - Transcribe video  audio files (only if video files detected)_2]] - document - docker/config/openclaw/skills/graphify/references/transcribe.md
+- [[Step 6b - Wiki (only if --wiki flag)_1]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag)_1]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[Step 7b - SVG export (only if --svg flag)_1]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[Step 7c - GraphML export (only if --graphml flag)_1]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[Step 7d - MCP server (only if --mcp flag)_1]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[Step 8 - Token reduction benchmark (only if total_words  5000)_1]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[graphify reference add a URL and watch a folder_1]] - document - docker/config/openclaw/skills/graphify/references/add-watch.md
+- [[graphify reference commit hook and native CLAUDE.md integration_1]] - document - docker/config/openclaw/skills/graphify/references/hooks.md
+- [[graphify reference extra exports and benchmark_1]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[graphify reference incremental update and cluster-only_1]] - document - docker/config/openclaw/skills/graphify/references/update.md
+- [[graphify reference query, path, explain_1]] - document - docker/config/openclaw/skills/graphify/references/query.md
+- [[graphify reference transcribe video and audio_2]] - document - docker/config/openclaw/skills/graphify/references/transcribe.md
+- [[openclawskillsgraphifyreferencesadd-watch]] - document - docker/config/openclaw/skills/graphify/references/add-watch.md
+- [[openclawskillsgraphifyreferencesexports]] - document - docker/config/openclaw/skills/graphify/references/exports.md
+- [[openclawskillsgraphifyreferenceshooks]] - document - docker/config/openclaw/skills/graphify/references/hooks.md
+- [[openclawskillsgraphifyreferencesquery]] - document - docker/config/openclaw/skills/graphify/references/query.md
+- [[openclawskillsgraphifyreferencestranscribe]] - document - docker/config/openclaw/skills/graphify/references/transcribe.md
+- [[openclawskillsgraphifyreferencesupdate]] - document - docker/config/openclaw/skills/graphify/references/update.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,14 +44,3 @@ members: 26
 TABLE source_file, type FROM #community/Community_339
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 287]]
-- 1 edge to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 1219]]
-- 1 edge to [[_COMMUNITY_Community 617]]
-- 1 edge to [[_COMMUNITY_Community 766]]
-
-## Top bridge nodes
-- [[SOUL_2]] - degree 15, connects to 4 communities
-- [[OpenClawAgentShroud Bot Identity]] - degree 7, connects to 1 community

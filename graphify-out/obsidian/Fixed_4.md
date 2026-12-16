@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 2123"
+community: "Community 839"
 location: "L226"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2123
+  - community/Community_839
 ---
 
 # Fixed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.5.1 A2A Governance (2026-08-22)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2123
+#graphify/document #graphify/EXTRACTED #community/Community_839

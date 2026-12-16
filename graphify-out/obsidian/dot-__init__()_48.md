@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/security/token_validation.py"
+source_file: "gateway/security/rate_limit_guard.py"
 type: "code"
-community: "TokenValidator"
-location: "L52"
+community: "RateLimitGuard"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TokenValidator
+  - community/RateLimitGuard
 ---
 
 # .__init__()
 
 ## Connections
-- [[TokenValidator]] - `method` [EXTRACTED]
+- [[RateLimitConfig]] - `calls` [EXTRACTED]
+- [[RateLimitGuard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TokenValidator
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

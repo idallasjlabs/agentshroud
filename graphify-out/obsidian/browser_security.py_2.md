@@ -12,13 +12,13 @@ tags:
 # browser_security.py
 
 ## Connections
-- [[Function Details_42]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_45]] - `contains` [EXTRACTED]
-- [[Purpose_171]] - `contains` [EXTRACTED]
-- [[Related_46]] - `contains` [EXTRACTED]
-- [[Responsibilities_49]] - `contains` [EXTRACTED]
+- [[Function Details_43]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_46]] - `contains` [EXTRACTED]
+- [[Purpose_179]] - `contains` [EXTRACTED]
+- [[Related_50]] - `contains` [EXTRACTED]
+- [[Responsibilities_50]] - `contains` [EXTRACTED]
 - [[Social Engineering Patterns]] - `contains` [EXTRACTED]
-- [[Threat Model_20]] - `contains` [EXTRACTED]
+- [[Threat Model_25]] - `contains` [EXTRACTED]
 - [[URL Reputation Signals]] - `contains` [EXTRACTED]
 - [[browser_security.py_1]] - `contains` [EXTRACTED]
 

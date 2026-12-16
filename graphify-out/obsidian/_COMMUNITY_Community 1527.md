@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1527
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[export-openapi.sh]] - code - scripts/export-openapi.sh
-- [[export-openapi.sh script]] - code - scripts/export-openapi.sh
+- [[canary-deploy.sh]] - code - scripts/canary-deploy.sh
+- [[canary-deploy.sh script]] - code - scripts/canary-deploy.sh
+- [[deploy_ref()]] - code - scripts/canary-deploy.sh
+- [[die()]] - code - scripts/canary-deploy.sh
+- [[log()]] - code - scripts/canary-deploy.sh
+- [[run()_7]] - code - scripts/canary-deploy.sh
+- [[run_in_repo()]] - code - scripts/canary-deploy.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,24 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_pipeline.py"
+community: "A2AProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/A2AProxy
 ---
 
 # Any
 
 ## Connections
-- [[dot-_count_denial()]] - `references` [EXTRACTED]
-- [[dot-_p0()]] - `references` [EXTRACTED]
-- [[dot-_record()_1]] - `references` [EXTRACTED]
-- [[dot-_scrub()]] - `references` [EXTRACTED]
-- [[dot-call_tool()]] - `references` [EXTRACTED]
-- [[dot-list_tools()]] - `references` [EXTRACTED]
-- [[dot-run()_4]] - `references` [EXTRACTED]
-- [[_result()]] - `references` [EXTRACTED]
-- [[_string_leaves()]] - `references` [EXTRACTED]
+- [[dot-__init__()_151]] - `references` [EXTRACTED]
+- [[dot-extract_text_for_pii_scan()]] - `references` [EXTRACTED]
+- [[dot-parse_jsonrpc_request()]] - `references` [EXTRACTED]
+- [[dot-process_inbound_request()]] - `references` [EXTRACTED]
+- [[_redact_message_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/A2AProxy

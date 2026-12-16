@@ -17,9 +17,9 @@ tags:
 - [[SCLCaller]] - `uses` [INFERRED]
 - [[SetModuleModeRequest]] - `references` [EXTRACTED]
 - [[Switch a security module between enforcemonitordisabled modes at runtime…]] - `rationale_for` [EXTRACTED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[put]] - `references` [EXTRACTED]
+- [[put_3]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

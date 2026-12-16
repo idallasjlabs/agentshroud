@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1045
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1. Check MCP Configuration_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue Docker not found_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue npx not found_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Issue uvx not found_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Output Format_62]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Related Skills_51]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Role_163]] - document - .omp/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - document - .omp/agents/i-mcpm-doctor.md
-- [[When to Invoke_14]] - document - .omp/agents/i-mcpm-doctor.md
-- [[i-mcpm-doctor_2]] - document - .omp/agents/i-mcpm-doctor.md
+- [[.opencodeagentsi-sec]] - document - .opencode/agents/i-sec.md
+- [[Anti-Patterns to Flag_9]] - document - .opencode/agents/i-sec.md
+- [[Core Principle_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 1 Application Security_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 2 Container Security_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 3 Network Security_5]] - document - .opencode/agents/i-sec.md
+- [[Layer 4 Data Flow Security_5]] - document - .opencode/agents/i-sec.md
+- [[Output Format_21]] - document - .opencode/agents/i-sec.md
+- [[Review Layers_5]] - document - .opencode/agents/i-sec.md
+- [[Role_48]] - document - .opencode/agents/i-sec.md
+- [[SecureClaw-Specific Threat Model_5]] - document - .opencode/agents/i-sec.md
+- [[Skill Security Review (SEC)_5]] - document - .opencode/agents/i-sec.md
+- [[Verification Commands_5]] - document - .opencode/agents/i-sec.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "TestScoreVulnerabilityManagement"
-location: "L215"
+community: "TestScoreRuntimeProtection"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScoreVulnerabilityManagement
+  - community/TestScoreRuntimeProtection
 ---
 
 # .test_one_when_not_run()
 
 ## Connections
-- [[TestScoreVulnerabilityManagement]] - `method` [EXTRACTED]
+- [[TestScoreRuntimeProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScoreVulnerabilityManagement
+#graphify/code #graphify/EXTRACTED #community/TestScoreRuntimeProtection

@@ -20,7 +20,7 @@ members: 16
 - [[Need More Details]] - document - branding/QUICK-REFERENCE.md
 - [[Primary Brand Color]] - document - branding/QUICK-REFERENCE.md
 - [[Quick Color Palette]] - document - branding/QUICK-REFERENCE.md
-- [[Typography_2]] - document - branding/QUICK-REFERENCE.md
+- [[Typography]] - document - branding/QUICK-REFERENCE.md
 - [[Website Header]] - document - branding/QUICK-REFERENCE.md
 - [[✅ Do]] - document - branding/QUICK-REFERENCE.md
 - [[❌ Don't]] - document - branding/QUICK-REFERENCE.md

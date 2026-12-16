@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: ".agents/skills/i-qa/SKILL.md"
 type: "document"
-community: "Community 183"
-location: "L9"
+community: "Community 603"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_603
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_183
+#graphify/document #graphify/EXTRACTED #community/Community_603

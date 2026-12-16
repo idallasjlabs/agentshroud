@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_soc_edge.py"
+community: "TestEdgeKill"
 location: "L542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/TestEdgeKill
 ---
 
 # .test_bad_scope_422()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEdgeKill]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/TestEdgeKill

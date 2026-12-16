@@ -12,6 +12,6 @@ tags:
 # **High Risk**
 
 ## Connections
-- [[4. Risks & Gaps_1]] - `contains` [EXTRACTED]
+- [[4. Risks & Gaps]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

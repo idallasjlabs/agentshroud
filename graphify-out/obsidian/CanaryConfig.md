@@ -1,24 +1,23 @@
 ---
-source_file: "gateway/security/output_canary.py"
+source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
-location: "L47"
+community: "CanaryTripwire"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/CanaryTripwire
 ---
 
 # CanaryConfig
 
 ## Connections
-- [[dot-__init__()_86]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_14]] - `calls` [EXTRACTED]
-- [[dot-test_incident_logging()]] - `calls` [EXTRACTED]
-- [[dot-test_partial_canary_match_handling()]] - `calls` [EXTRACTED]
-- [[Configuration for the Output Canary System.]] - `rationale_for` [EXTRACTED]
-- [[TestOutputCanary]] - `uses` [INFERRED]
-- [[output_canary.py]] - `contains` [EXTRACTED]
-- [[test_output_canary.py]] - `imports` [EXTRACTED]
+- [[dot-__init__()_66]] - `calls` [EXTRACTED]
+- [[dot-test_custom_config()_2]] - `calls` [EXTRACTED]
+- [[dot-test_no_canaries()]] - `calls` [EXTRACTED]
+- [[dot-test_scan_response_no_block_when_block_disabled()]] - `calls` [EXTRACTED]
+- [[TestCanaryTripwire]] - `uses` [INFERRED]
+- [[canary_tripwire.py]] - `contains` [EXTRACTED]
+- [[test_canary_tripwire.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/CanaryTripwire

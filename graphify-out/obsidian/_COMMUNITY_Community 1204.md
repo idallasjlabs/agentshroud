@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1204
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[7) AGENTSHROUD-SPECIFIC CONSTRAINTS]] - document - CLAUDE.md
-- [[75 Active Security Modules — No Stubs]] - document - CLAUDE.md
-- [[Development commands]] - document - CLAUDE.md
-- [[Hard constraints]] - document - CLAUDE.md
-- [[Key source directories]] - document - CLAUDE.md
+- [[.cursoragentsi-mcpm]] - document - .cursor/agents/i-mcpm.md
+- [[1. GitHub MCP_2]] - document - .cursor/agents/i-mcpm.md
+- [[2. Atlassian MCP (Jira + Confluence)_2]] - document - .cursor/agents/i-mcpm.md
+- [[3. AWS API MCP_2]] - document - .cursor/agents/i-mcpm.md
+- [[Authentication Issues_1]] - document - .cursor/agents/i-mcpm.md
+- [[Available MCP Servers_2]] - document - .cursor/agents/i-mcpm.md
+- [[Common Errors_1]] - document - .cursor/agents/i-mcpm.md
+- [[MCP Troubleshooting_1]] - document - .cursor/agents/i-mcpm.md
+- [[Role_66]] - document - .cursor/agents/i-mcpm.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_2]] - document - .cursor/agents/i-mcpm.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +25,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_1204
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 695]]
-
-## Top bridge nodes
-- [[7) AGENTSHROUD-SPECIFIC CONSTRAINTS]] - degree 5, connects to 1 community

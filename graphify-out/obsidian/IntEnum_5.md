@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustLevel"
+community: "DifferentialPIIDetector"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/DifferentialPIIDetector
 ---
 
 # IntEnum
 
 ## Connections
-- [[TrustLevel_1]] - `inherits` [EXTRACTED]
+- [[PIIHitSeverity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

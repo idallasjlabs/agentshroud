@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_ledger.py"
+source_file: "gateway/tests/test_approval_store.py"
 type: "rationale"
-community: "ingest_api/config.py"
-location: "L217"
+community: "EnhancedApprovalQueue"
+location: "L137"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/EnhancedApprovalQueue
 ---
 
 # Re-initializing must not orphan the first aiosqlite connection. aiosqlite…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_initialize_is_idempotent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/EnhancedApprovalQueue

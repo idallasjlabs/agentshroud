@@ -28,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY__make_proxy_1]]
+- 2 edges to [[_COMMUNITY__make_proxy]]
 - 1 edge to [[_COMMUNITY_test_progressive_lockdown.py]]
 
 ## Top bridge nodes

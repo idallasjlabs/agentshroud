@@ -1,17 +1,17 @@
 ---
-source_file: "docs/api/api-reference.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Integration Guide"
-location: "L28"
+community: "Features"
+location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Integration_Guide
+  - community/Features
 ---
 
 # Authentication
 
 ## Connections
-- [[API Reference]] - `contains` [EXTRACTED]
+- [[Features_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Integration_Guide
+#graphify/document #graphify/EXTRACTED #community/Features

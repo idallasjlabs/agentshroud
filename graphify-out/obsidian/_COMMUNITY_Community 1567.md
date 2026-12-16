@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Community 1567
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Emergency Hotfix_7]] - document - .github/agents/i-mc.agent.md
-- [[GSDE&G Development Master Checklist_3]] - document - .github/agents/i-mc.agent.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
-- [[Phase 3 · QA  → `qaSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_3]] - document - .github/agents/i-mc.agent.md
-- [[Quick Commands_3]] - document - .github/agents/i-mc.agent.md
-- [[Skill Index_3]] - document - .github/agents/i-mc.agent.md
-- [[i-mc.agent]] - document - .github/agents/i-mc.agent.md
+- [[Key Operations (Inferred)]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[Purpose_91]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[Related Notes_64]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[Relationship to Web API]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[text_control_center.py  agentshroud_manager.py]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[text_control_center.py]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
 
 ## Live Query (requires Dataview plugin)
 

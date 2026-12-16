@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm-aws-profile.md"
+source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
 type: "document"
-community: "Community 202"
-location: "L313"
+community: "Community 214"
+location: "L317"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_214
 ---
 
 # MCP-Specific
 
 ## Connections
-- [[Best Practices_11]] - `contains` [EXTRACTED]
+- [[Best Practices_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_202
+#graphify/document #graphify/EXTRACTED #community/Community_214

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1833
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[GSDE&G Team (concept)]] - concept - docker/config/hermes/skills/i-mc/SKILL.md
+- [[For git commit hook]] - document - docker/config/hermes/skills/graphify/references/hooks.md
+- [[For native CLAUDE.md integration]] - document - docker/config/hermes/skills/graphify/references/hooks.md
+- [[graphify reference commit hook and native CLAUDE.md integration]] - document - docker/config/hermes/skills/graphify/references/hooks.md
+- [[hermesskillsgraphifyreferenceshooks]] - document - docker/config/hermes/skills/graphify/references/hooks.md
 
 ## Live Query (requires Dataview plugin)
 

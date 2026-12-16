@@ -12,6 +12,6 @@ tags:
 # RECOVERY_PLAN_PARTIAL.md
 
 ## Connections
-- [[AgentShroud Recovery Plan v0.4.0_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

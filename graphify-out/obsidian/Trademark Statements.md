@@ -16,7 +16,7 @@ tags:
 - [[Option 1 — Professional (email, formal)]] - `contains` [EXTRACTED]
 - [[Option 2 — Compact (Telegram, Slack — default)]] - `contains` [EXTRACTED]
 - [[Option 3 — Full Collaborator Notice (first contact only)]] - `contains` [EXTRACTED]
-- [[Rules_61]] - `contains` [EXTRACTED]
+- [[Rules_6]] - `contains` [EXTRACTED]
 - [[Which statement to use]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Trademark_Statements

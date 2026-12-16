@@ -1,20 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "GatewayBackedProvider"
+community: "MultiTurnTracker"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/MultiTurnTracker
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_141]] - `references` [EXTRACTED]
-- [[dot-_token()]] - `references` [EXTRACTED]
-- [[dot-call()]] - `references` [EXTRACTED]
-- [[dot-exchange_identity_assertion()]] - `references` [EXTRACTED]
-- [[dot-revoke_token()]] - `references` [EXTRACTED]
+- [[dot-__init__()_46]] - `references` [EXTRACTED]
+- [[dot-get_global_stats()_1]] - `references` [EXTRACTED]
+- [[dot-get_session_stats()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

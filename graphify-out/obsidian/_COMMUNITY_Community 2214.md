@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill chaos-engineering]] - document - .agents/agents/i-chaos-engineering.md
-- [[i-chaos-engineering]] - document - .agents/agents/i-chaos-engineering.md
+- [[.test_edge_cases()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[Test edge cases and boundary conditions.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_2214
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1410]]
+
+## Top bridge nodes
+- [[.test_edge_cases()_1]] - degree 2, connects to 1 community

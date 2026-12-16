@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "Session"
+community: "SessionManager"
 location: "L420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Session
+  - community/SessionManager
 ---
 
 # .test_session_different_fingerprints()
@@ -16,4 +16,4 @@ tags:
 - [[Session]] - `calls` [EXTRACTED]
 - [[TestAuth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Session
+#graphify/code #graphify/EXTRACTED #community/SessionManager

@@ -12,9 +12,8 @@ tags:
 # process_ghsa_advisories()
 
 ## Connections
-- [[Any_76]] - `references` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
 - [[Diff advisories against an agent's OWN registry and build under_review…]] - `rationale_for` [EXTRACTED]
-- [[Prove the Outcome, Never the Steps]] - `rationale_for` [EXTRACTED]
 - [[_ghsa_cvss_score()]] - `calls` [EXTRACTED]
 - [[_ghsa_patched_version()]] - `calls` [EXTRACTED]
 - [[_next_ash_number()]] - `calls` [EXTRACTED]

@@ -16,10 +16,10 @@ tags:
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[Unknown non-owner users should still be tracked at gateway level.]] - `rationale_for` [EXTRACTED]
-- [[__init__()_1]] - `contains` [EXTRACTED]
+- [[__init__()_15]] - `contains` [EXTRACTED]
 - [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_19]] - `references` [EXTRACTED]
+- [[asyncio_58]] - `references` [EXTRACTED]
 - [[record_activity()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

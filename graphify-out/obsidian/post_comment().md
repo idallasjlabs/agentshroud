@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[POST the ADF comment to Jira with Basic auth. Returns (status, text).]] - `rationale_for` [EXTRACTED]
-- [[build_basic_auth_header()]] - `calls` [EXTRACTED]
-- [[build_comment_url()]] - `calls` [EXTRACTED]
+- [[build_basic_auth_header()_1]] - `calls` [EXTRACTED]
+- [[build_comment_url()_1]] - `calls` [EXTRACTED]
 - [[jira_weekly_review.py]] - `contains` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 

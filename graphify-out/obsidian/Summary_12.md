@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
 type: "document"
-community: "[1.3.0] \"Reliability\" (2026-07-21)"
-location: "L1170"
+community: "AgentShroud Session Issue Register — 2026-03-14"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/130_Reliability_2026-07-21
+  - community/AgentShroud_Session_Issue_Register__2026-03-14
 ---
 
 # Summary
 
 ## Connections
-- [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
+- [[AgentShroud Session Issue Register — 2026-03-14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/130_Reliability_2026-07-21
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Session_Issue_Register__2026-03-14

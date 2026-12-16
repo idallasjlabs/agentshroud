@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/mnemosyne.md"
+source_file: ".omp/agents/i-cicd.md"
 type: "document"
-community: "Mnemosyne — Retention Engineer"
-location: "L10"
+community: "Skill: CI/CD Pipeline Advisor (CICD)"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mnemosyne__Retention_Engineer
+  - community/Skill_CI/CD_Pipeline_Advisor_CICD
 ---
 
 # Role
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_2]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer
+#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD

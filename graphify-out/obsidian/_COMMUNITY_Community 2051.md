@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 2051
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_url_encoded_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_zero_width_space_stripped()]] - code - gateway/tests/test_adversarial_injection.py
-- [[Encoding bypass variants — validates InputNormalizer multi-pass decode.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[TestEncodingBypass]] - code - gateway/tests/test_adversarial_injection.py
+- [[check()_11]] - code - tests/startup_smoke/test_hermes_cron_html_email.sh
+- [[test_hermes_cron_html_email.sh]] - code - tests/startup_smoke/test_hermes_cron_html_email.sh
+- [[test_hermes_cron_html_email.sh script]] - code - tests/startup_smoke/test_hermes_cron_html_email.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,14 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2051
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 379]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-
-## Top bridge nodes
-- [[TestEncodingBypass]] - degree 9, connects to 4 communities
-- [[.test_url_encoded_payload_normalized()]] - degree 2, connects to 1 community
-- [[.test_zero_width_space_stripped()]] - degree 2, connects to 1 community

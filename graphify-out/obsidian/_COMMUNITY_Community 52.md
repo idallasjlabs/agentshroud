@@ -1,95 +1,91 @@
 ---
 type: community
-members: 82
+members: 78
 ---
 
 # Community 52
 
-**Members:** 82 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[.__init__()_64]] - code - gateway/security/agent_isolation.py
-- [[.__init__()_65]] - code - gateway/security/agent_isolation.py
-- [[.from_dict()_3]] - code - gateway/security/agent_isolation.py
-- [[.generate_compose()]] - code - gateway/security/agent_isolation.py
-- [[.get()_3]] - code - gateway/security/agent_isolation.py
-- [[.list_agents()]] - code - gateway/security/agent_isolation.py
-- [[.register()]] - code - gateway/security/agent_isolation.py
-- [[.setup_method()_31]] - code - gateway/tests/test_security_hardening.py
-- [[.test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_container_config_defaults()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_generate_compose()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_group_agents_are_isolatable()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_and_collab_identities_coexist()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_list_agents()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_list_agents()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_network_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_network_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_register_and_get()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_register_and_get()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_group_agent_identity()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_register_group_agent_with_chat_type_supergroup()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_separate_networks_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_separate_volumes_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_serialization()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_serialization_roundtrip()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_network_detected()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_network_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_nothing_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_shared_nothing_security_issue()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_shared_volume_detected()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_volume_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_single_agent_fully_secure()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_unregister()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_unregister_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_unregister_removes_agent()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[.to_dict()_3]] - code - gateway/security/agent_isolation.py
-- [[.unregister()]] - code - gateway/security/agent_isolation.py
-- [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
-- [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
-- [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
-- [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[AgentRegistry]] - code - gateway/security/agent_isolation.py
-- [[AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.]] - rationale - gateway/tests/test_group_isolation.py
-- [[ContainerConfig]] - code - gateway/security/agent_isolation.py
-- [[ContainerConfig_1]] - code - gateway/tests/test_agent_isolation.py
-- [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
-- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
-- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
-- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
-- [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
-- [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
-- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
-- [[Register a group-{chat_id} identity in AgentRegistry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Register a supergroup-type agent identity.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Register an agent with its container configuration.]] - rationale - gateway/security/agent_isolation.py
-- [[Registry mapping agent IDs to container configurations.]] - rationale - gateway/security/agent_isolation.py
-- [[Remove an agent from the registry.]] - rationale - gateway/security/agent_isolation.py
-- [[Serialize registry to dict.]] - rationale - gateway/security/agent_isolation.py
-- [[TestAgentIsolation]] - code - gateway/tests/test_security_hardening.py
-- [[TestAgentRegistry]] - code - gateway/tests/test_agent_isolation.py
-- [[TestAgentRegistryGroupIdentity]] - code - gateway/tests/test_group_isolation.py
-- [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
-- [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
-- [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
-- [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
-- [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
-- [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
-- [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_collaborator_access_not_configured_user_id_leakage_is_redacted_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_access_not_configured_user_id_leakage_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_caption_tool_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_empty_text_with_caption_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_empty_text_with_content_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_empty_text_with_message_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_empty_text_with_message_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_high_risk_leakage_text_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_internal_tool_output_suppressed_notice_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_legacy_protected_prefix_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_multiturn_block_text_is_normalized_to_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_outbound_overlength_blocked_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_form_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_json_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_json_caption_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_json_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_html_parse_mode_preserved_without_redaction_placeholders()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_html_parse_mode_removed_for_redaction_placeholders()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_info_filter_redaction_escalates_to_block_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_long_outbound_message_quarantined()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_hyphen_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_is_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_is_rewritten_to_generic_runtime_guidance()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_variant_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_guidance_phrase_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_prefixed_model_sentence_is_rewritten_to_active_model_hint()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_tool_call_json_never_leaks()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_overlong_url_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_userinfo_url_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_timeout_error_is_sanitized_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_collaborator_no_reply_gets_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_plain_no_reply_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_without_content_type_caption_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Any outbound info-filter redaction should be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Blocked outbound messages should be stored in outbound quarantine.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Caption-only payloads should not bypass collaborator leak normalization.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator form payload with raw toolfile leakage markers should be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator form payloads should get protected notice, not suppression.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator multi-turn disclosure block prose should be normalized.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should not receive telegram user-id enrollment leakage text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Create a PIISanitizer with default enforce config.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embeddingprovider errors without explicit memory command context should be…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Empty text field must not bypass filtering when caption contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Empty text field must not bypass filtering when content contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Empty text field must not bypass filtering when message contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload empty text should not shadow message filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload internal tool-output suppression string should normalize.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload plain NO_REPLY should map to deterministic wait guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload user-id enrollment leakage should also be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck SKILL.md sandbox errors should rewrite when form payload uses…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck SKILL.md sandbox errors should rewrite when payload uses message…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck sandbox SKILL.md errors should rewrite when payload uses content…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Hyphen-separated embedding-provider wording should rewrite for form payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON caption field should keep healthcheck SKILL.md text unchanged when sandbox…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON content field should keep healthcheck SKILL.md text unchanged when sandbox…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Legacy 'Protected by AgentShroud' wording should normalize to canonical…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Memory guidance mentioning agents.defaults.memorySearch.provider should…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Memory provider runtime errors should rewrite when payload uses message field.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass message filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type must not bypass form caption leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Non-http schemes should never queue web-fetch approvals.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Over-length form messages to non-owners must be blocked like JSON ones.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Overly long URLs should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner HTML formatting should preserve parse_mode.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Partial model sentence variants should still be rewritten deterministically.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw tool-call JSON blobs must be suppressed before Telegram delivery.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Redaction placeholder tokens should be HTML-escaped, not strip parse_mode for…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Timeout rewrites should apply to urlencoded Telegram payloads too.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[URLs with credentials should not be queued for web-fetch approvals.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Variant wording should still map to generic runtime guidance by default.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_make_sanitizer()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_34]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_59]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_60]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_9]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -99,28 +95,76 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 0]]
-- 19 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 151]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 1305]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 941]]
-- 3 edges to [[_COMMUNITY_Community 577]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 980]]
-- 2 edges to [[_COMMUNITY_Community 855]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 77 edges to [[_COMMUNITY_Community 35]]
+- 73 edges to [[_COMMUNITY_Community 53]]
+- 12 edges to [[_COMMUNITY_Community 212]]
+- 9 edges to [[_COMMUNITY_Community 363]]
+- 7 edges to [[_COMMUNITY_Community 625]]
+- 5 edges to [[_COMMUNITY_Community 951]]
+- 4 edges to [[_COMMUNITY_Community 1034]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 1112]]
+- 3 edges to [[_COMMUNITY_Community 718]]
+- 2 edges to [[_COMMUNITY_Community 1608]]
+- 1 edge to [[_COMMUNITY_Community 1330]]
+- 1 edge to [[_COMMUNITY_Community 1993]]
+- 1 edge to [[_COMMUNITY_Community 1994]]
+- 1 edge to [[_COMMUNITY_Community 1995]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
+- 1 edge to [[_COMMUNITY_Community 1997]]
+- 1 edge to [[_COMMUNITY_Community 1998]]
+- 1 edge to [[_COMMUNITY_Community 1999]]
+- 1 edge to [[_COMMUNITY_Community 2000]]
+- 1 edge to [[_COMMUNITY_Community 2001]]
+- 1 edge to [[_COMMUNITY_Community 2002]]
+- 1 edge to [[_COMMUNITY_Community 2003]]
+- 1 edge to [[_COMMUNITY_Community 2004]]
+- 1 edge to [[_COMMUNITY_Community 2005]]
+- 1 edge to [[_COMMUNITY_Community 2006]]
+- 1 edge to [[_COMMUNITY_Community 2007]]
+- 1 edge to [[_COMMUNITY_Community 2008]]
+- 1 edge to [[_COMMUNITY_Community 2009]]
+- 1 edge to [[_COMMUNITY_Community 2010]]
+- 1 edge to [[_COMMUNITY_Community 2011]]
+- 1 edge to [[_COMMUNITY_Community 2012]]
+- 1 edge to [[_COMMUNITY_Community 2013]]
+- 1 edge to [[_COMMUNITY_Community 2014]]
+- 1 edge to [[_COMMUNITY_Community 2015]]
+- 1 edge to [[_COMMUNITY_Community 2016]]
+- 1 edge to [[_COMMUNITY_Community 2017]]
+- 1 edge to [[_COMMUNITY_Community 2018]]
+- 1 edge to [[_COMMUNITY_Community 2019]]
+- 1 edge to [[_COMMUNITY_Community 2020]]
+- 1 edge to [[_COMMUNITY_Community 2021]]
+- 1 edge to [[_COMMUNITY_Community 2022]]
+- 1 edge to [[_COMMUNITY_Community 2232]]
+- 1 edge to [[_COMMUNITY_Community 2233]]
+- 1 edge to [[_COMMUNITY_Community 2234]]
+- 1 edge to [[_COMMUNITY_Community 2235]]
+- 1 edge to [[_COMMUNITY_Community 2236]]
+- 1 edge to [[_COMMUNITY_Community 2237]]
+- 1 edge to [[_COMMUNITY_Community 2238]]
+- 1 edge to [[_COMMUNITY_Community 2239]]
+- 1 edge to [[_COMMUNITY_Community 2240]]
+- 1 edge to [[_COMMUNITY_Community 2241]]
+- 1 edge to [[_COMMUNITY_Community 2242]]
+- 1 edge to [[_COMMUNITY_Community 2243]]
+- 1 edge to [[_COMMUNITY_Community 2244]]
+- 1 edge to [[_COMMUNITY_Community 2245]]
+- 1 edge to [[_COMMUNITY_Community 2246]]
+- 1 edge to [[_COMMUNITY_Community 2247]]
+- 1 edge to [[_COMMUNITY_Community 2248]]
+- 1 edge to [[_COMMUNITY_Community 2249]]
+- 1 edge to [[_COMMUNITY_Community 2250]]
+- 1 edge to [[_COMMUNITY_Community 2251]]
+- 1 edge to [[_COMMUNITY_Community 2252]]
+- 1 edge to [[_COMMUNITY_Community 2253]]
+- 1 edge to [[_COMMUNITY_Community 2254]]
+- 1 edge to [[_COMMUNITY_Community 1889]]
 
 ## Top bridge nodes
-- [[AgentRegistry]] - degree 71, connects to 11 communities
-- [[ContainerConfig]] - degree 40, connects to 10 communities
-- [[IsolationVerifier]] - degree 50, connects to 7 communities
-- [[TestAgentIsolation]] - degree 31, connects to 7 communities
-- [[TestAgentRegistryGroupIdentity]] - degree 12, connects to 4 communities
+- [[_make_sanitizer()]] - degree 218, connects to 66 communities
+- [[.test_info_filter_redaction_escalates_to_block_for_non_owner()]] - degree 5, connects to 2 communities
+- [[.test_raw_web_fetch_json_overlong_url_does_not_queue_approval()]] - degree 5, connects to 2 communities
+- [[.test_raw_web_fetch_json_userinfo_url_does_not_queue_approval()]] - degree 5, connects to 2 communities
+- [[.test_raw_web_fetch_json_non_http_scheme_does_not_queue_approval()]] - degree 5, connects to 2 communities

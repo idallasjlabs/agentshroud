@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[TestEventInjection]] - `contains` [EXTRACTED]
 - [[TestInstructionNonce]] - `contains` [EXTRACTED]
-- [[TestRateLimiting_3]] - `contains` [EXTRACTED]
+- [[TestRateLimiting_1]] - `contains` [EXTRACTED]
 - [[TestSessionCleanup]] - `contains` [EXTRACTED]
 - [[TestSessionCreation]] - `contains` [EXTRACTED]
 - [[TestSessionRotation]] - `contains` [EXTRACTED]

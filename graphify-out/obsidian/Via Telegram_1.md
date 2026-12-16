@@ -1,17 +1,17 @@
 ---
-source_file: "docker/SYSTEM-INSTRUCTIONS-SECURITY.md"
+source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "System Instructions: Credential Security (Ultra-Conservative)"
-location: "L304"
+community: "OpenClaw Workspace Usage Guide"
+location: "L316"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/System_Instructions_Credential_Security_Ultra-Conservative
+  - community/OpenClaw_Workspace_Usage_Guide
 ---
 
 # Via Telegram
 
 ## Connections
-- [[💬 Example Conversations]] - `contains` [EXTRACTED]
+- [[Integration with Bot]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/System_Instructions_Credential_Security_Ultra-Conservative
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide

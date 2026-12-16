@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
+source_file: ".agents/skills/i-hdev/SKILL.md"
 type: "document"
 community: "Mode A — Single task"
 location: "L344"

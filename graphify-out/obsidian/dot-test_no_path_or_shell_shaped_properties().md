@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "TestManifest"
-location: "L46"
+community: "FakeKeychain"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestManifest
+  - community/FakeKeychain
 ---
 
 # .test_no_path_or_shell_shaped_properties()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDescriptorShape]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestManifest
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

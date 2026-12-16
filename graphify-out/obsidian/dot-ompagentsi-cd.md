@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-cd.md
 
 ## Connections
-- [[Skill cd_5]] - `contains` [EXTRACTED]
+- [[Skill cd_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/omp/agents/i-cdmd

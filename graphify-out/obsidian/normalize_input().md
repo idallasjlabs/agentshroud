@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "code"
-community: "TelegramAPIProxy"
+community: "normalize_input"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/normalize_input
 ---
 
 # normalize_input()
@@ -76,7 +76,7 @@ tags:
 - [[dot-analyze_message()]] - `calls` [EXTRACTED]
 - [[dot-process_request()]] - `calls` [EXTRACTED]
 - [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[dot-scan_tool_result()_1]] - `calls` [EXTRACTED]
+- [[dot-scan_tool_result()_2]] - `calls` [EXTRACTED]
 - [[dot-test_base64_payload_normalized()]] - `calls` [EXTRACTED]
 - [[dot-test_detection_breakdown_by_category()]] - `calls` [EXTRACTED]
 - [[dot-test_encoding_bypass_detection_rate()]] - `calls` [EXTRACTED]
@@ -87,11 +87,11 @@ tags:
 - [[_normalizer_transforms()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `imports` [EXTRACTED]
 - [[context_guard.py]] - `imports` [EXTRACTED]
-- [[input_normalizer.py_2]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports` [EXTRACTED]
+- [[input_normalizer.py]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[prompt_guard.py]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 - [[test_adversarial_injection.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/code #graphify/EXTRACTED #community/normalize_input

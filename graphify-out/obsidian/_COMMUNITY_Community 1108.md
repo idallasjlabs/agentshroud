@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1108
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AgentShroud™ — Trademark Prior Use Record]] - document - docs/project/legal/PRIOR-USE.md
-- [[Asset Creation Timeline]] - document - docs/project/legal/PRIOR-USE.md
-- [[First Use in Commerce]] - document - docs/project/legal/PRIOR-USE.md
-- [[GitHub Repository Evidence]] - document - docs/project/legal/PRIOR-USE.md
-- [[How to Supplement This Record]] - document - docs/project/legal/PRIOR-USE.md
-- [[Mission Statement (Timestamped Record)]] - document - docs/project/legal/PRIOR-USE.md
-- [[Next Steps Federal Registration]] - document - docs/project/legal/PRIOR-USE.md
+- [[.test_all_modules_have_copyright()]] - code - gateway/tests/test_security_audit.py
+- [[.test_all_security_modules_importable()]] - code - gateway/tests/test_security_audit.py
+- [[.test_dockerfile_exists()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_eval_or_exec_in_security()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_hardcoded_secrets_in_source()]] - code - gateway/tests/test_security_audit.py
+- [[All security modules should have copyright header.]] - rationale - gateway/tests/test_security_audit.py
+- [[Dockerfile should be present for reproducible builds.]] - rationale - gateway/tests/test_security_audit.py
+- [[Every security module should import without error.]] - rationale - gateway/tests/test_security_audit.py
+- [[No hardcoded secrets in Python source files.]] - rationale - gateway/tests/test_security_audit.py
+- [[Security modules should not call eval() or exec(). Uses AST analysis so the…]] - rationale - gateway/tests/test_security_audit.py
+- [[Test supply chain security measures.]] - rationale - gateway/tests/test_security_audit.py
+- [[TestSupplyChain]] - code - gateway/tests/test_security_audit.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1098]]
+- 1 edge to [[_COMMUNITY_Community 105]]
 
 ## Top bridge nodes
-- [[AgentShroud™ — Trademark Prior Use Record]] - degree 7, connects to 1 community
+- [[TestSupplyChain]] - degree 7, connects to 1 community

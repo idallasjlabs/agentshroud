@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
+source_file: ".github/agents/i-socrates.agent.md"
 type: "document"
-community: "Community 864"
-location: "L66"
+community: "Community 721"
+location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_864
+  - community/Community_721
 ---
 
 # System Prompt
 
 ## Connections
-- [[Daedalus — Concept Illustrator_10]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_864
+#graphify/document #graphify/EXTRACTED #community/Community_721

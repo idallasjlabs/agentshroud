@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-opencodeagentsi-ci]] - document - .opencode/agents/i-ci.md
-- [[Skill ci_6]] - document - .opencode/agents/i-ci.md
+- [[Skill ci_7]] - document - .opencode/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

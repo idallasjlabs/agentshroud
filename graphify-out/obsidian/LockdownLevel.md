@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "LockdownLevel"
+community: "test_soc_edge.py"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/test_soc_edgepy
 ---
 
 # LockdownLevel
@@ -18,7 +18,7 @@ tags:
 - [[dot-escalate_to()]] - `calls` [EXTRACTED]
 - [[dot-level_of()]] - `references` [EXTRACTED]
 - [[EdgeCallPipeline]] - `uses` [INFERRED]
-- [[Enum_39]] - `inherits` [EXTRACTED]
+- [[Enum_16]] - `inherits` [EXTRACTED]
 - [[TestAgentsRegistry]] - `uses` [INFERRED]
 - [[TestDecay]] - `uses` [INFERRED]
 - [[TestEscalateTo]] - `uses` [INFERRED]
@@ -31,9 +31,9 @@ tags:
 - [[_rank()]] - `uses` [INFERRED]
 - [[call_pipeline.py]] - `imports` [EXTRACTED]
 - [[progressive_lockdown.py]] - `contains` [EXTRACTED]
-- [[str_22]] - `inherits` [EXTRACTED]
+- [[str_6]] - `inherits` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

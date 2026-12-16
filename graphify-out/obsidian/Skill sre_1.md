@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-sre/SKILL.md"
+source_file: ".agents/agents/i-sre.md"
 type: "document"
-community: "hermes/skills/i-cr/SKILL.md"
-location: "L5"
+community: ".agents/agents/i-sre.md"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-cr/SKILLmd
+  - community/agents/agents/i-sremd
 ---
 
 # Skill: sre
 
 ## Connections
-- [[hermesskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[hermesskillsi-sreSKILL]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-sre]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-sremd

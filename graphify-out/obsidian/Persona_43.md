@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/hermes.md"
+source_file: ".opencode/agents/oracle.md"
 type: "document"
-community: "Community 1998"
+community: "Community 1434"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1998
+  - community/Community_1434
 ---
 
 # Persona
 
 ## Connections
-- [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1998
+#graphify/document #graphify/EXTRACTED #community/Community_1434

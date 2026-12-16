@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_multipart_body"
-location: "L5102"
+community: ".test_form_outbound_pipeline_block_non_owner"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_multipart_body
+  - community/test_form_outbound_pipeline_block_non_owner
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_multipart_fails_closed_for_non_owner()]] - `contains` [EXTRACTED]
+- [[dot-test_form_outbound_pipeline_block_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_multipart_body
+#graphify/code #graphify/EXTRACTED #community/test_form_outbound_pipeline_block_non_owner

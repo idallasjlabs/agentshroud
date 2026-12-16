@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1038
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Drawing Preparation Checklist]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 1 — System Context Diagram]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 2 — Security Pipeline Flow Diagram]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 3 — Approval Queue Flow Diagram]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 4 — Trust-Differentiated Processing]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 5 — Multi-Agent Governance with Isolation]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 6 — Delegated Authority Model]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 3 DRAWINGS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)_3]] - document - .github/agents/i-sf.agent.md
+- [[Command Map_3]] - document - .github/agents/i-sf.agent.md
+- [[Data investigation_3]] - document - .github/agents/i-sf.agent.md
+- [[Failed deploy triage_3]] - document - .github/agents/i-sf.agent.md
+- [[Identity_3]] - document - .github/agents/i-sf.agent.md
+- [[Operating Rules (non-negotiable)_3]] - document - .github/agents/i-sf.agent.md
+- [[Output Format_18]] - document - .github/agents/i-sf.agent.md
+- [[Risks_3]] - document - .github/agents/i-sf.agent.md
+- [[Safe deploy_3]] - document - .github/agents/i-sf.agent.md
+- [[Salesforce CLI (`sf`) Agent_3]] - document - .github/agents/i-sf.agent.md
+- [[Verify the Environment_3]] - document - .github/agents/i-sf.agent.md
+- [[Workflows_3]] - document - .github/agents/i-sf.agent.md
+- [[i-sf.agent]] - document - .github/agents/i-sf.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +28,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1038
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 867]]
-
-## Top bridge nodes
-- [[SECTION 3 DRAWINGS]] - degree 8, connects to 1 community

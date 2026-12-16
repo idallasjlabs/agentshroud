@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm.md"
+source_file: ".agents/skills/oracle/SKILL.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L9"
+community: "Oracle — Feedback Analyst"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Oracle__Feedback_Analyst
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

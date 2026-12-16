@@ -1,29 +1,23 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # Community 1265
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[1. Summary line_7]] - document - reports/upgrade-2026-10-18.md
-- [[2. Environment mapping_7]] - document - reports/upgrade-2026-10-18.md
-- [[3. Upgrade table_5]] - document - reports/upgrade-2026-10-18.md
-- [[3a. Per-component change report]] - document - reports/upgrade-2026-10-18.md
-- [[3b. Not updated this run — plan for the week]] - document - reports/upgrade-2026-10-18.md
-- [[4. Security findings_7]] - document - reports/upgrade-2026-10-18.md
-- [[5. Verification evidence_8]] - document - reports/upgrade-2026-10-18.md
-- [[6. Breaking changes  needs human_1]] - document - reports/upgrade-2026-10-18.md
-- [[7. Rollback instructions_6]] - document - reports/upgrade-2026-10-18.md
-- [[8. Time spent_6]] - document - reports/upgrade-2026-10-18.md
-- [[Hermes — stays on 0.21.5, wanted v0.22.2]] - document - reports/upgrade-2026-10-18.md
-- [[Host trivy cannot reach registries]] - document - reports/upgrade-2026-10-18.md
-- [[OpenClaw — 2026.10.2 → 2026.10.4 (dev)]] - document - reports/upgrade-2026-10-18.md
-- [[Progress log (dev run, whoami=agentshroud-bot)]] - document - reports/upgrade-2026-10-18.md
-- [[Rest of the inventory — not checked against upstream]] - document - reports/upgrade-2026-10-18.md
-- [[Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]] - document - reports/upgrade-2026-10-18.md
+- [[AgentShroud Module Inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[AgentShroud Module Inventory_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
+- [[Original 33 Modules (v0.6.0)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[Original 33 Modules (v0.6.0)_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
+- [[Pipeline Integration Points]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[Pipeline Integration Points_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
+- [[agentshroud-blueteamreferencesmodule-inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[agentshroud-redteamreferencesmodule-inventory]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
+- [[v0.7.0 New Modules (Tier 2+3 + Hardening)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[v0.7.0 New Modules (Tier 2+3 + Hardening)_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +25,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_1265
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 139]]
-
-## Top bridge nodes
-- [[Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]] - degree 10, connects to 1 community

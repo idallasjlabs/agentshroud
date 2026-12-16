@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestSuspendedDropNotice]] - `method` [EXTRACTED]
-- [[_make_proxy()_2]] - `calls` [EXTRACTED]
+- [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[_make_update()_1]] - `calls` [EXTRACTED]
 - [[_wrap()]] - `calls` [EXTRACTED]
 - [[capture()_1]] - `contains` [EXTRACTED]

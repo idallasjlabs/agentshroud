@@ -12,13 +12,13 @@ tags:
 # hermes/skills/i-browser/package.json
 
 ## Connections
-- [[author_2]] - `contains` [EXTRACTED]
-- [[description_6]] - `contains` [EXTRACTED]
-- [[keywords_2]] - `contains` [EXTRACTED]
-- [[license_3]] - `contains` [EXTRACTED]
+- [[author_1]] - `contains` [EXTRACTED]
+- [[description_1]] - `contains` [EXTRACTED]
+- [[keywords_1]] - `contains` [EXTRACTED]
+- [[license_1]] - `contains` [EXTRACTED]
 - [[main_1]] - `contains` [EXTRACTED]
-- [[name_2]] - `contains` [EXTRACTED]
+- [[name_1]] - `contains` [EXTRACTED]
 - [[scripts_1]] - `contains` [EXTRACTED]
-- [[version_2]] - `contains` [EXTRACTED]
+- [[version_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/packagejson

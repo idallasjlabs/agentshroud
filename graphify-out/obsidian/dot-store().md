@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_intel_pipeline.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "IntelReportStore"
-location: "L229"
+community: "EncryptedStore"
+location: "L693"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IntelReportStore
+  - community/EncryptedStore
 ---
 
 # .store()
 
 ## Connections
-- [[IntelReportStore]] - `references` [EXTRACTED]
-- [[Path_58]] - `references` [EXTRACTED]
-- [[TestIntelReportStore]] - `method` [EXTRACTED]
-- [[fixture_111]] - `references` [EXTRACTED]
+- [[EncryptedStore]] - `calls` [EXTRACTED]
+- [[TestCryptography]] - `method` [EXTRACTED]
+- [[fixture_91]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IntelReportStore
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

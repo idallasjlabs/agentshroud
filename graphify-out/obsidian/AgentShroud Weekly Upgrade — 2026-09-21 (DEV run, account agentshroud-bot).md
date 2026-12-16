@@ -1,19 +1,19 @@
 ---
 source_file: "reports/upgrade-2026-09-21.md"
 type: "document"
-community: "Community 1261"
+community: "Community 819"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1261
+  - community/Community_819
 ---
 
 # AgentShroud Weekly Upgrade — 2026-09-21 (DEV run, account: agentshroud-bot)
 
 ## Connections
 - [[0. Identity, timeline, and environment reality (discovered, not assumed)]] - `contains` [EXTRACTED]
-- [[1. Summary line_3]] - `contains` [EXTRACTED]
+- [[1. Summary line_2]] - `contains` [EXTRACTED]
 - [[10. Verification evidence]] - `contains` [EXTRACTED]
 - [[11. Rollback instructions]] - `contains` [EXTRACTED]
 - [[12. Time spent]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[9. Breaking changes  manual follow-ups]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-21]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1261
+#graphify/document #graphify/EXTRACTED #community/Community_819

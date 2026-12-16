@@ -1,97 +1,99 @@
 ---
 type: community
-members: 84
+members: 86
 ---
 
 # Community 38
 
-**Members:** 84 nodes
+**Members:** 86 nodes
 
 ## Members
-- [[.__init__()_143]] - code - gateway/soc/services.py
-- [[._build_record()]] - code - gateway/soc/contributors.py
-- [[._describe_service()]] - code - gateway/soc/services.py
-- [[._ensure_rbac()]] - code - gateway/soc/contributors.py
-- [[._ensure_teams()]] - code - gateway/soc/contributors.py
-- [[._get_engine()]] - code - gateway/soc/services.py
-- [[._load_paused_ids()]] - code - gateway/soc/contributors.py
-- [[.get_contributor()]] - code - gateway/soc/contributors.py
-- [[.get_service()]] - code - gateway/soc/services.py
-- [[.list_contributors()]] - code - gateway/soc/contributors.py
-- [[.list_services()]] - code - gateway/soc/services.py
-- [[.restart_service()_1]] - code - gateway/soc/services.py
-- [[.start_service()]] - code - gateway/soc/services.py
-- [[.stop_service()_1]] - code - gateway/soc/services.py
-- [[.test_approved_status()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
-- [[.test_construction()]] - code - gateway/tests/test_soc_models.py
-- [[.test_construction()_1]] - code - gateway/tests/test_soc_models.py
-- [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
-- [[.test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_error_model()]] - code - gateway/tests/test_soc_models.py
-- [[.test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
-- [[.update_service()]] - code - gateway/soc/services.py
-- [[Any_74]] - code - gateway/soc/services.py
-- [[ContributorRecord]] - code - gateway/soc/contributors.py
-- [[ContributorRecord_1]] - code - gateway/soc/models.py
-- [[EgressRequest_1]] - code - gateway/soc/models.py
-- [[EgressStatus]] - code - gateway/soc/models.py
-- [[HealthStatus]] - code - gateway/soc/models.py
-- [[HealthStatus_1]] - code - gateway/soc/services.py
-- [[Platform]] - code - gateway/soc/models.py
-- [[Pull the latest image then restart the container.]] - rationale - gateway/soc/services.py
-- [[Query Docker daemon directly via Unix socket — no CLI needed.]] - rationale - gateway/soc/services.py
-- [[ResourceUsage_1]] - code - gateway/soc/models.py
-- [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return ServiceDescriptor for each known container plus internal gateway services]] - rationale - gateway/soc/services.py
-- [[Return the container engine from app_state if not injected.]] - rationale - gateway/soc/services.py
-- [[Return the gateway's own container plus each configured bot's real     container]] - rationale - gateway/soc/services.py
-- [[RiskLevel_5]] - code - gateway/soc/models.py
-- [[SCLError]] - code - gateway/soc/models.py
-- [[STANDBY = binary installed but cannot run in this environment; should be healthy]] - rationale - gateway/tests/test_soc_services.py
-- [[ServiceDescriptor]] - code - gateway/soc/models.py
-- [[ServiceDescriptor_1]] - code - gateway/soc/services.py
-- [[ServiceStatus]] - code - gateway/soc/models.py
-- [[ServiceStatus_1]] - code - gateway/soc/services.py
-- [[TestConfirmationModel]] - code - gateway/tests/test_soc_egress.py
-- [[TestContributorRecord]] - code - gateway/tests/test_soc_models.py
-- [[TestEgressRequest]] - code - gateway/tests/test_soc_models.py
-- [[TestEgressRequestModel]] - code - gateway/tests/test_soc_egress.py
-- [[TestSCLError]] - code - gateway/tests/test_soc_models.py
-- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
-- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
-- [[UserRole]] - code - gateway/soc/contributors.py
-- [[UserRole_1]] - code - gateway/soc/models.py
-- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
-- [[_INTERNAL_SERVICE_ATTRS (internal gateway service table)]] - code - gateway/soc/services.py
-- [[_check_clamd()]] - code - gateway/soc/services.py
-- [[_check_fluent_bit()]] - code - gateway/soc/services.py
-- [[_check_openscap()]] - code - gateway/soc/services.py
-- [[_check_wazuh_agent()]] - code - gateway/soc/services.py
-- [[_engine_health_to_health()]] - code - gateway/soc/services.py
-- [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
-- [[_inspect_via_socket()]] - code - gateway/soc/services.py
-- [[_known_services()]] - code - gateway/soc/services.py
-- [[_new_uuid()]] - code - gateway/soc/models.py
-- [[_now_iso()]] - code - gateway/soc/models.py
-- [[_role_enum()]] - code - gateway/soc/contributors.py
-- [[contributors.py]] - code - gateway/soc/contributors.py
-- [[models.py_1]] - code - gateway/soc/models.py
-- [[services.py]] - code - gateway/soc/services.py
-- [[str]] - code
-- [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
-- [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
-- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
+- [[.__init__()_192]] - code - gateway/security/agent_isolation.py
+- [[.__init__()_193]] - code - gateway/security/agent_isolation.py
+- [[.from_dict()_10]] - code - gateway/security/agent_isolation.py
+- [[.generate_compose()]] - code - gateway/security/agent_isolation.py
+- [[.get()_1]] - code - gateway/security/agent_isolation.py
+- [[.list_agents()]] - code - gateway/security/agent_isolation.py
+- [[.register()]] - code - gateway/security/agent_isolation.py
+- [[.setup_method()_35]] - code - gateway/tests/test_security_hardening.py
+- [[.test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_container_config_defaults()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_generate_compose()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_missing_returns_none()_1]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_group_agents_are_isolatable()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_and_collab_identities_coexist()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_list_agents()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_list_agents()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_network_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_network_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_register_and_get()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_register_and_get()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_group_agent_identity()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_register_group_agent_with_chat_type_supergroup()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_separate_networks_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_separate_volumes_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_serialization()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_serialization_roundtrip()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_network_detected()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_network_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_nothing_ok()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_shared_nothing_security_issue()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_shared_volume_detected()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_volume_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_single_agent_fully_secure()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_unregister()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_unregister_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_unregister_removes_agent()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.to_dict()_11]] - code - gateway/security/agent_isolation.py
+- [[.unregister()]] - code - gateway/security/agent_isolation.py
+- [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
+- [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
+- [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
+- [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[AgentRegistry]] - code - gateway/security/agent_isolation.py
+- [[AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.]] - rationale - gateway/tests/test_group_isolation.py
+- [[ContainerConfig]] - code - gateway/security/agent_isolation.py
+- [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
+- [[Enum_36]] - code
+- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
+- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
+- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
+- [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
+- [[IsolationStatus]] - code - gateway/security/agent_isolation.py
+- [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
+- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
+- [[Register a group-{chat_id} identity in AgentRegistry.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Register a supergroup-type agent identity.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Register an agent with its container configuration.]] - rationale - gateway/security/agent_isolation.py
+- [[Registry mapping agent IDs to container configurations.]] - rationale - gateway/security/agent_isolation.py
+- [[Remove an agent from the registry.]] - rationale - gateway/security/agent_isolation.py
+- [[Serialize registry to dict.]] - rationale - gateway/security/agent_isolation.py
+- [[TestAgentIsolation]] - code - gateway/tests/test_security_hardening.py
+- [[TestAgentRegistry]] - code - gateway/tests/test_agent_isolation.py
+- [[TestAgentRegistryGroupIdentity]] - code - gateway/tests/test_group_isolation.py
+- [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
+- [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
+- [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[Tests for gatewaysecurityagent_isolation.py — verify shared-nothing isolation.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
+- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
+- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
+- [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
+- [[agent_isolation.py_2]] - code - gateway/security/agent_isolation.py
+- [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
+- [[str_24]] - code
+- [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,47 +103,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_Community 890]]
-- 22 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 614]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 1281]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 1000]]
-- 1 edge to [[_COMMUNITY_Community 647]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 307]]
-- 1 edge to [[_COMMUNITY_Community 947]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 1072]]
-- 1 edge to [[_COMMUNITY_Community 918]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 2334]]
-- 1 edge to [[_COMMUNITY_Community 917]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 454]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 105]]
 
 ## Top bridge nodes
-- [[str]] - degree 43, connects to 26 communities
-- [[models.py_1]] - degree 27, connects to 4 communities
-- [[ServiceStatus]] - degree 13, connects to 4 communities
-- [[test_soc_models.py]] - degree 22, connects to 3 communities
-- [[ServiceDescriptor]] - degree 20, connects to 3 communities
+- [[AgentRegistry]] - degree 50, connects to 7 communities
+- [[ContainerConfig]] - degree 22, connects to 4 communities
+- [[agent_isolation.py_2]] - degree 11, connects to 4 communities
+- [[IsolationVerifier]] - degree 37, connects to 3 communities
+- [[IsolationStatus]] - degree 11, connects to 3 communities

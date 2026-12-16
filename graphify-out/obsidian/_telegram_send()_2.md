@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/service.py"
+source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
-community: "Community 80"
-location: "L87"
+community: "Community 655"
+location: "L639"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_655
 ---
 
 # _telegram_send()
 
 ## Connections
-- [[service.py]] - `contains` [EXTRACTED]
+- [[_telegram_bot_token()_1]] - `calls` [EXTRACTED]
+- [[start-agentshroud.sh]] - `defines` [EXTRACTED]
+- [[start-agentshroud.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_655

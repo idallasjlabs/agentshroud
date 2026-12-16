@@ -1,14 +1,19 @@
 ---
 type: community
-members: 1
+members: 6
 ---
 
 # Community 1616
 
-**Members:** 1 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[SCRUM-154 Fix submit()decide() held the approval lock while broadcasting to a hung WebSocket client, deadlocking indefinitely — fixed with a bounded per-client broadcast timeout]] - rationale - gateway/tests/test_approval_queue.py
+- [[1.1 The Problem]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[1.2 Root Cause Analysis]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[1.3 Solution Options]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[1.5 Testing Strategy]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[1.6 Success Criteria]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[PHASE 1 SECURITY FIX (CURRENT PRIORITY)]] - document - docs/planning/recovery/RECOVERY_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +21,10 @@ members: 1
 TABLE source_file, type FROM #community/Community_1616
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 768]]
+- 1 edge to [[_COMMUNITY_Community 1199]]
+
+## Top bridge nodes
+- [[PHASE 1 SECURITY FIX (CURRENT PRIORITY)]] - degree 7, connects to 2 communities

@@ -1,17 +1,21 @@
 ---
-source_file: "branding/README.md"
+source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "AgentShroud Brand Guidelines"
-location: "L31"
+community: "Logo Usage"
+location: "L51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/Logo_Usage
 ---
 
 # Logo Usage
 
 ## Connections
-- [[Logos]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[Backgrounds]] - `contains` [EXTRACTED]
+- [[Clear Space]] - `contains` [EXTRACTED]
+- [[Minimum Size]] - `contains` [EXTRACTED]
+- [[Prohibited Uses_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Logo_Usage

@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1327
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[4. Handling Alerts]] - document - docs/operations/runbook.md
-- [[Alert Severity Levels]] - document - docs/operations/runbook.md
-- [[Critical Alert Response]] - document - docs/operations/runbook.md
-- [[High Alert Response]] - document - docs/operations/runbook.md
+- [[.test_mcp_proxy_data_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_mcp_proxy_data_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_proxy_allowed_domains_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[TestMCPProxyConfigLoading]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[mcp_proxy_data is an empty dict when section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[mcp_proxy_data is populated from the mcp_proxy YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[proxy_allowed_domains is empty list when proxy section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[proxy_allowed_domains is populated from the proxy.allowed_domains YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[4. Handling Alerts]] - degree 4, connects to 1 community
+- [[TestMCPProxyConfigLoading]] - degree 5, connects to 1 community
+- [[.test_mcp_proxy_data_defaults_to_empty_when_absent()]] - degree 3, connects to 1 community
+- [[.test_mcp_proxy_data_parsed_from_yaml()]] - degree 3, connects to 1 community
+- [[.test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - degree 3, connects to 1 community
+- [[.test_proxy_allowed_domains_parsed_from_yaml()]] - degree 3, connects to 1 community

@@ -12,15 +12,15 @@ tags:
 # forward_content()
 
 ## Connections
-- [[AuthRequired_2]] - `references` [EXTRACTED]
+- [[AuthRequired_3]] - `references` [EXTRACTED]
 - [[ForwardError]] - `uses` [INFERRED]
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[Main ingest endpoint Receives data from iOS Shortcuts, browser extension, or…]] - `rationale_for` [EXTRACTED]
-- [[Request_6]] - `references` [EXTRACTED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[_process_inbound()]] - `calls` [EXTRACTED]
 - [[_resolve_user_trust_level()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
-- [[post_5]] - `references` [EXTRACTED]
+- [[post_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "DNSBlocklist"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/DNSBlocklist
 ---
 
 # Path
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[dot-__init__()_211]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

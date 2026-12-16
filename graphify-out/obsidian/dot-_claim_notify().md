@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "LockdownLevel"
+community: ".escalate_to"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LockdownLevel
+  - community/escalate_to
 ---
 
 # ._claim_notify()
@@ -19,4 +19,4 @@ tags:
 - [[Return True the first time `level` is reached; mark it as notified.]] - `rationale_for` [EXTRACTED]
 - [[UserLockdownState]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LockdownLevel
+#graphify/code #graphify/EXTRACTED #community/escalate_to

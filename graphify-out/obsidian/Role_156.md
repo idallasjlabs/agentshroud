@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-cr.md"
+source_file: "docker/config/hermes/skills/i-ps/SKILL.md"
 type: "document"
-community: "Community 2026"
-location: "L11"
+community: "Community 566"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2026
+  - community/Community_566
 ---
 
 # Role
 
 ## Connections
-- [[Skill Code Review (CR)_4]] - `contains` [EXTRACTED]
+- [[Skill Production Safety Checklist (PROD-SAFETY)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2026
+#graphify/document #graphify/EXTRACTED #community/Community_566

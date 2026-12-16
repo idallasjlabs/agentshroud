@@ -12,7 +12,7 @@ tags:
 # ._burst_limit()
 
 ## Connections
-- [[dot-check()_4]] - `calls` [EXTRACTED]
+- [[dot-check()]] - `calls` [EXTRACTED]
 - [[RateLimitGuard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimitGuard

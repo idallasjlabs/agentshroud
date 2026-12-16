@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
 community: "soc/models.py"
-location: "L105"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .test_construction()
 
 ## Connections
-- [[ContributorRecord]] - `calls` [EXTRACTED]
-- [[TestContributorRecord]] - `method` [EXTRACTED]
+- [[EgressRequest_1]] - `calls` [EXTRACTED]
+- [[TestEgressRequest]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/modelspy

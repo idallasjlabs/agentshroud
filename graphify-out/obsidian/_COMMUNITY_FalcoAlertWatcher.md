@@ -8,19 +8,19 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-__init__()_219]] - code - gateway/security/falco_monitor.py
+- [[dot-__init__()_199]] - code - gateway/security/falco_monitor.py
 - [[dot-_handle_critical()]] - code - gateway/security/falco_monitor.py
 - [[dot-_process_new_alerts()]] - code - gateway/security/falco_monitor.py
-- [[dot-run()_12]] - code - gateway/security/falco_monitor.py
-- [[dot-stop()_11]] - code - gateway/security/falco_monitor.py
+- [[dot-run()_11]] - code - gateway/security/falco_monitor.py
+- [[dot-stop()_8]] - code - gateway/security/falco_monitor.py
 - [[FalcoAlertWatcher]] - code - gateway/security/falco_monitor.py
-- [[Path_73]] - code
+- [[Path_62]] - code
 - [[Poll Falco alert files until stopped.]] - rationale - gateway/security/falco_monitor.py
 - [[Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.…]] - rationale - gateway/security/falco_monitor.py
 - [[Tests for FalcoAlertWatcher — enforcement bridge from Falco alerts to…]] - rationale - gateway/tests/test_falco_watcher.py
 - [[Watcher works without a lockdown module — only logs.]] - rationale - gateway/tests/test_falco_watcher.py
 - [[_make_alert()]] - code - gateway/tests/test_falco_watcher.py
-- [[asyncio_82]] - code
+- [[asyncio_73]] - code
 - [[counting_poll()]] - code - gateway/tests/test_falco_watcher.py
 - [[test_critical_alert_triggers_lockdown()]] - code - gateway/tests/test_falco_watcher.py
 - [[test_deduplication_same_alert_twice()]] - code - gateway/tests/test_falco_watcher.py

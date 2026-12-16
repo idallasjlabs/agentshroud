@@ -18,7 +18,7 @@ members: 13
 - [[OpenClaw Dev Workflow (ODEV)]] - document - .agents/skills/i-odev/SKILL.md
 - [[agentshroud-ssh-exec.sh (gateway SSH wrapper)]] - code - .agents/skills/i-hdev/SKILL.md
 - [[agentshroud-ssh-write-file.sh (gateway SSH wrapper)]] - code - .agents/skills/i-hdev/SKILL.md
-- [[gitops Skill (stub)]] - document - .agents/skills/i-gitops/SKILL.md
+- [[gitops Skill (stub)_1]] - document - .agents/skills/i-gitops/SKILL.md
 - [[omlx DeepSeek-R1-Qwen3-8B (local model)]] - concept - .agents/skills/i-odev/SKILL.md
 - [[omlx local model (DeepSeek-R1-0528-Qwen3-8B)]] - concept - .agents/skills/i-hdev/SKILL.md
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_GIT-GUARD Skill Definition]]
 - 1 edge to [[_COMMUNITY_Coding Agent (bash-first)]]
-- 1 edge to [[_COMMUNITY_sunday-scan.sh_1]]
+- 1 edge to [[_COMMUNITY_graphify Skill]]
 
 ## Top bridge nodes
 - [[OpenClaw Dev Workflow (ODEV)]] - degree 4, connects to 2 communities

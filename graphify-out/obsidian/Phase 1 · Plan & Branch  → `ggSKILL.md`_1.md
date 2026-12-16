@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-mc.md"
+source_file: ".cursor/agents/i-mc.md"
 type: "document"
 community: "GSDE&G Development Master Checklist"
 location: "L15"

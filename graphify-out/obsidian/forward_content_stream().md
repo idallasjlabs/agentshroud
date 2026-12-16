@@ -12,15 +12,15 @@ tags:
 # forward_content_stream()
 
 ## Connections
-- [[AuthRequired_2]] - `references` [EXTRACTED]
+- [[AuthRequired_3]] - `references` [EXTRACTED]
 - [[ForwardError]] - `uses` [INFERRED]
 - [[ForwardRequest]] - `uses` [INFERRED]
-- [[Request_6]] - `references` [EXTRACTED]
+- [[Request_5]] - `references` [EXTRACTED]
 - [[Streaming variant of forward for OpenAI-compat agents (Hermes). Same inbound…]] - `rationale_for` [EXTRACTED]
 - [[_event_stream()]] - `contains` [EXTRACTED]
 - [[_process_inbound()]] - `calls` [EXTRACTED]
 - [[_resolve_user_trust_level()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
-- [[post_5]] - `references` [EXTRACTED]
+- [[post_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

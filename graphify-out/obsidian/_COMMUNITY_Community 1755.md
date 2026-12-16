@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1755
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Obsidian core-plugins.json]] - document - docs/vault/.obsidian/core-plugins.json
+- [[.test_five_running_zero_findings()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_four_running_with_noncritical_findings()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_one_when_not_run()_2]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_two_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreRuntimeProtection]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1755
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1174]]
+
+## Top bridge nodes
+- [[TestScoreRuntimeProtection]] - degree 5, connects to 1 community

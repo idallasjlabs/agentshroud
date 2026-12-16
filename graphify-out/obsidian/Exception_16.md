@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "api.py"
+community: "ServerConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/ServerConfig
 ---
 
 # Exception
 
 ## Connections
-- [[SkillGuardBlocked]] - `inherits` [EXTRACTED]
+- [[ConfigValidationError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/ServerConfig

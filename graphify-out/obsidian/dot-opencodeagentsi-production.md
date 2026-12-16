@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-production.md
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_2]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

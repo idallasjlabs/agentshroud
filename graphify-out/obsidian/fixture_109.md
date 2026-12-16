@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_e2e_sdk.py"
+community: "SessionManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/SessionManager
 ---
 
 # fixture
 
 ## Connections
-- [[Clock_1]] - `references` [EXTRACTED]
-- [[store()_3]] - `references` [EXTRACTED]
-- [[svc()]] - `references` [EXTRACTED]
+- [[dot-manager()_2]] - `references` [EXTRACTED]
+- [[manager()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/SessionManager

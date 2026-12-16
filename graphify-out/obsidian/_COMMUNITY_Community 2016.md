@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2016
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Added_12]] - document - CHANGELOG.md
-- [[Changed_7]] - document - CHANGELOG.md
-- [[Fixed_15]] - document - CHANGELOG.md
-- [[Security_16]] - document - CHANGELOG.md
-- [[Summary_18]] - document - CHANGELOG.md
-- [[Tests_4]] - document - CHANGELOG.md
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - document - CHANGELOG.md
+- [[.test_raw_web_fetch_json_numeric_tld_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Domains with numeric TLDs should not enter approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_54]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 773]]
-- 1 edge to [[_COMMUNITY_Community 1255]]
-- 1 edge to [[_COMMUNITY_Community 1386]]
-- 1 edge to [[_COMMUNITY_Community 1380]]
-- 1 edge to [[_COMMUNITY_Community 1984]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - degree 14, connects to 6 communities
+- [[.test_raw_web_fetch_json_numeric_tld_does_not_queue_approval()]] - degree 5, connects to 3 communities

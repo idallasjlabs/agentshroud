@@ -12,7 +12,7 @@ tags:
 # pipeline.py.md
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 - [[Data Flow]] - `references` [EXTRACTED]
 - [[pipeline.py — Security Pipeline]] - `contains` [EXTRACTED]
 

@@ -12,11 +12,11 @@ tags:
 # TestIsBlocked
 
 ## Connections
-- [[dot-setup_method()_31]] - `method` [EXTRACTED]
+- [[dot-setup_method()_32]] - `method` [EXTRACTED]
 - [[dot-test_allowlist_overrides_blocklist()]] - `method` [EXTRACTED]
 - [[dot-test_case_normalization()]] - `method` [EXTRACTED]
-- [[dot-test_custom_denylist()_1]] - `method` [EXTRACTED]
-- [[dot-test_exact_match()_1]] - `method` [EXTRACTED]
+- [[dot-test_custom_denylist()]] - `method` [EXTRACTED]
+- [[dot-test_exact_match()]] - `method` [EXTRACTED]
 - [[dot-test_not_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_parent_domain_wildcard()]] - `method` [EXTRACTED]
 - [[dot-test_system_allowlist()]] - `method` [EXTRACTED]

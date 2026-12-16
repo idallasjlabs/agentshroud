@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-sec-defense.agent.md"
 type: "document"
-community: "Community 1295"
+community: "Community 887"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1295
+  - community/Community_887
 ---
 
 # Methodology
@@ -17,4 +17,4 @@ tags:
 - [[Loss Categories_3]] - `contains` [EXTRACTED]
 - [[Unsafe Control Actions (UCAs)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1295
+#graphify/document #graphify/EXTRACTED #community/Community_887

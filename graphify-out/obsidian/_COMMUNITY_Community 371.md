@@ -1,27 +1,40 @@
 ---
 type: community
-members: 14
+members: 27
 ---
 
 # Community 371
 
-**Members:** 14 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[2026-08-24 incident history (for context, not action items)]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[CVE Triage 3-Job Pipeline]] - rationale - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[How to recreate a job_1]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[JOBS-REFERENCE_1]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[Job index_1]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[Known drift from `dockerconfigopenclawcronjobs.json`]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[Monthly Journal File (optdatamemoriesjournal-YYYY-MM.md)]] - concept - docker/config/hermes/cron/prompts/daily-memory-journal.txt
-- [[NO_REPLY Suppression Token]] - concept - docker/config/openclaw/cron/prompts/cve-triage-report.txt
-- [[OpenClaw Cron Jobs Reference & Recreation Guide]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[OpenClaw Cron Jobs — Reference & Recreation Guide]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[Prompt Daily Memory Journal]] - document - docker/config/hermes/cron/prompts/daily-memory-journal.txt
-- [[Shared dependencies (must exist before dependent jobs run)]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[Stdin-Pipe Deploy Pattern (never docker cp)]] - rationale - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[cve_prefetch.py (CVE fetch-and-diff)]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[11. Competitive Security Comparison Matrix]] - document - docs/papers/agentshroud-whitepaper.md
+- [[11.1 Complete 26-Module Security Matrix]] - document - docs/papers/agentshroud-whitepaper.md
+- [[11.2 Unique AgentShroud Modules (No Competitor Implementation)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[11.3 Competitor Analysis Details]] - document - docs/papers/agentshroud-whitepaper.md
+- [[11.4 Security Coverage Gap Analysis]] - document - docs/papers/agentshroud-whitepaper.md
+- [[11.5 Security Score Evolution]] - document - docs/papers/agentshroud-whitepaper.md
+- [[11.6 Industry Implications]] - document - docs/papers/agentshroud-whitepaper.md
+- [[12. Roadmap]] - document - docs/papers/agentshroud-whitepaper.md
+- [[13. Conclusion]] - document - docs/papers/agentshroud-whitepaper.md
+- [[2. Architecture Overview]] - document - docs/papers/agentshroud-whitepaper.md
+- [[2.1 Design Principle Transparent Proxy]] - document - docs/papers/agentshroud-whitepaper.md
+- [[2.2 Why Transparent Proxy]] - document - docs/papers/agentshroud-whitepaper.md
+- [[2.3 Data Flow]] - document - docs/papers/agentshroud-whitepaper.md
+- [[7. Deployment]] - document - docs/papers/agentshroud-whitepaper.md
+- [[7.1 Supported Platforms]] - document - docs/papers/agentshroud-whitepaper.md
+- [[7.2 Quick Start]] - document - docs/papers/agentshroud-whitepaper.md
+- [[7.3 Configuration]] - document - docs/papers/agentshroud-whitepaper.md
+- [[8. Performance & Testing]] - document - docs/papers/agentshroud-whitepaper.md
+- [[8.1 Test Coverage]] - document - docs/papers/agentshroud-whitepaper.md
+- [[8.2 Resource Footprint]] - document - docs/papers/agentshroud-whitepaper.md
+- [[8.3 Latency]] - document - docs/papers/agentshroud-whitepaper.md
+- [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Architecture Overview_3]] - document - docs/api/integration-guide.md
+- [[Completed Phases]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Executive Summary_7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Future Phases (Planned)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[agentshroud-whitepaper]] - document - docs/papers/agentshroud-whitepaper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +44,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 1184]]
+- 1 edge to [[_COMMUNITY_Community 1930]]
+- 1 edge to [[_COMMUNITY_Community 1931]]
+- 1 edge to [[_COMMUNITY_Community 417]]
+- 1 edge to [[_COMMUNITY_Community 970]]
+- 1 edge to [[_COMMUNITY_Community 642]]
+- 1 edge to [[_COMMUNITY_Community 814]]
+- 1 edge to [[_COMMUNITY_Community 1344]]
+- 1 edge to [[_COMMUNITY_Community 1258]]
 
 ## Top bridge nodes
-- [[OpenClaw Cron Jobs Reference & Recreation Guide]] - degree 12, connects to 2 communities
-- [[Prompt Daily Memory Journal]] - degree 4, connects to 1 community
+- [[AgentShroud Enterprise Governance for Autonomous AI Agents]] - degree 17, connects to 7 communities
+- [[Architecture Overview_3]] - degree 6, connects to 2 communities

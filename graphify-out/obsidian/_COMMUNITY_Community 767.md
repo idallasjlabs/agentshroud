@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 767
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Config Keys Read_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Environment Variables Used_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Event Types Emitted by main.py]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[EventBus.emit(event)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Function Details_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Imports From  Exports To_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Key Classes  Functions_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Known Issues  Notes_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Purpose_112]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Related_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Responsibilities_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[event_bus.py_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[make_event(event_type, summary, details, severity)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[A. One-Click Install & Updates]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[AgentShroud Shared Tasks]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[AgentShroud Tasks (all overdue, added to v0.8.0)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Apple Reminders — Items Recovered]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[B. Professional Branded Web Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[C. TextCLI Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Collaborators_2]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[D. SSH Chat Interface]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[E. Full Documentation]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[F. Final Hardening + Release]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[G. Trademark  IP]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Infrastructure_10]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[MASTER-FEATURE-LIST]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[Summary_38]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[v1.0.0 — Fortress (Polish + Public Release)]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[⚠️ STATUS UPDATE — 2026-07-09 (read before the per-item marks below)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 229]]
+- 1 edge to [[_COMMUNITY_Community 468]]
+- 1 edge to [[_COMMUNITY_Community 1259]]
+- 1 edge to [[_COMMUNITY_Community 1122]]
 
 ## Top bridge nodes
-- [[event_bus.py_2]] - degree 11, connects to 1 community
+- [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - degree 10, connects to 3 communities

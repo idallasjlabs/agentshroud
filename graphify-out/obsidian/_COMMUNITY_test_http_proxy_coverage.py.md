@@ -1,21 +1,21 @@
 ---
 type: community
-members: 95
+members: 96
 ---
 
 # test_http_proxy_coverage.py
 
-**Members:** 95 nodes
+**Members:** 96 nodes
 
 ## Members
-- [[dot-__init__()_213]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-__init__()_214]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-__init__()_215]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-__init__()_216]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-close()_18]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-close()_19]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-close()_20]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[dot-close()_21]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_134]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_135]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_136]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-__init__()_137]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-close()_13]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-close()_14]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-close()_15]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[dot-close()_16]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-drain()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-drain()_1]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[dot-get_extra_info()]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -34,7 +34,7 @@ members: 95
 - [[Port-443 tunnel bytes are TLS ciphertext — clamscan can never match a signature…]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Port-80 downloads are plaintext — malware sampling must keep working.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Real-world regression (2026-07-29) uvloop (the active event loop under uvicorn…]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[StreamReader_3]] - code
+- [[StreamReader_2]] - code
 - [[Transport without an underlying socket (None) is skipped cleanly.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Writer exposing a .transport whose socket records setsockopt calls.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[_CloseRaisesTargetWriter]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -44,9 +44,10 @@ members: 95
 - [[_MockWriter]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_SocketTransportWriter]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_TimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[__init__()_20]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[__init__()_12]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_allowlist_proxy()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_always_fail()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_boom()_28]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_boom()_13]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_capture_open()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_capture_scans()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_eof_target_connection()]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -55,7 +56,7 @@ members: 95
 - [[_fake_sleep()_1]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_flaky_open()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_make_stream()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_ok()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[_ok()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_open_conn()]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_open_conn()_1]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_open_conn()_2]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -66,10 +67,10 @@ members: 95
 - [[get_extra_info raising must not break the established tunnel.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[log_external_decision raising must not break the CONNECT.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[log_external_decision()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_8]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_9]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_10]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[read()_11]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_2]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_3]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_4]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[read()_5]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[readline() always raises TimeoutError — simulates a stalled client.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[target_writer.close() raising after relay completes must not propagate.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[test_bypass_logging_failure_does_not_block_tunnel()]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -112,13 +113,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 8 edges to [[_COMMUNITY_lifespan.py]]
+- 37 edges to [[_COMMUNITY_HTTPConnectProxy]]
 - 5 edges to [[_COMMUNITY_dot-_relay]]
+- 5 edges to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
+- 1 edge to [[_COMMUNITY_web_proxy.py]]
 
 ## Top bridge nodes
-- [[test_http_proxy_coverage.py]] - degree 55, connects to 3 communities
+- [[test_http_proxy_coverage.py]] - degree 55, connects to 5 communities
+- [[_allowlist_proxy()]] - degree 6, connects to 2 communities
 - [[test_relay_idle_timeout_closes_writer()]] - degree 5, connects to 2 communities
 - [[test_relay_swallows_read_errors()]] - degree 5, connects to 2 communities
 - [[test_relay_swallows_writer_close_failure()]] - degree 4, connects to 2 communities
-- [[_MockWriter]] - degree 33, connects to 1 community

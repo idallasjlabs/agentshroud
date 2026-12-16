@@ -1,20 +1,25 @@
 ---
-source_file: "gateway/tests/test_chat_completions_alias.py"
+source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "app"
-location: "L27"
+community: "lifespan.py"
+location: "L79"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/app
+  - graphify/INFERRED
+  - community/lifespanpy
 ---
 
 # client()
 
 ## Connections
-- [[AsyncMock]] - `calls` [INFERRED]
+- [[ApprovalQueue]] - `uses` [INFERRED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[MultiAgentRouter]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[SSHProxy]] - `uses` [INFERRED]
+- [[Set up app state and provide TestClient.]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_3]] - `references` [EXTRACTED]
-- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
+- [[fixture_7]] - `references` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/INFERRED #community/lifespanpy

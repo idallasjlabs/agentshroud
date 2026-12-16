@@ -12,7 +12,7 @@ tags:
 # API Documentation
 
 ## Connections
-- [[Current Status]] - `contains` [EXTRACTED]
+- [[Current Status_3]] - `contains` [EXTRACTED]
 - [[Planned Documents]] - `contains` [EXTRACTED]
 - [[apiREADME]] - `contains` [EXTRACTED]
 

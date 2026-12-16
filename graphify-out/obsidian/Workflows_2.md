@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sf/SKILL.md"
+source_file: ".cursor/agents/sf.md"
 type: "document"
-community: "Community 1553"
-location: "L111"
+community: "Community 990"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1553
+  - community/Community_990
 ---
 
 # Workflows
@@ -17,4 +17,4 @@ tags:
 - [[Safe deploy_2]] - `contains` [EXTRACTED]
 - [[Salesforce CLI (`sf`) Agent_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1553
+#graphify/document #graphify/EXTRACTED #community/Community_990

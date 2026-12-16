@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1381
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[4) TEST-DRIVEN DEVELOPMENT (DEFAULT)]] - document - CLAUDE.md
-- [[Red → Green → Refactor]] - document - CLAUDE.md
-- [[Test quality rules]] - document - CLAUDE.md
+- [[cmd_buildkit()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_diagnose()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_nuclear()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_restart()]] - code - docker/scripts/docker-cleanup.sh
+- [[cmd_safe_prune()]] - code - docker/scripts/docker-cleanup.sh
+- [[docker-cleanup.sh]] - code - docker/scripts/docker-cleanup.sh
+- [[docker-cleanup.sh script]] - code - docker/scripts/docker-cleanup.sh
+- [[usage()_2]] - code - docker/scripts/docker-cleanup.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +23,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1381
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 695]]
-
-## Top bridge nodes
-- [[4) TEST-DRIVEN DEVELOPMENT (DEFAULT)]] - degree 3, connects to 1 community

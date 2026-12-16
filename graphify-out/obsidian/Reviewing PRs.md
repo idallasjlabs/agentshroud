@@ -12,6 +12,6 @@ tags:
 # Reviewing PRs
 
 ## Connections
-- [[Codex CLI]] - `contains` [EXTRACTED]
+- [[Codex CLI_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Coding_Agent_bash-first

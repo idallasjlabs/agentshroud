@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_router_coverage.py"
+source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "test_soc_router_coverage.py"
-location: "L334"
+community: "TestFailsLoudly"
+location: "L450"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - graphify/INFERRED
+  - community/TestFailsLoudly
 ---
 
 # _boom()
 
 ## Connections
-- [[test_correlation_unavailable_on_error()]] - `contains` [EXTRACTED]
+- [[dot-test_main_exits_nonzero_when_an_agent_fails()]] - `indirect_call` [INFERRED]
+- [[dot-test_nvd_layout_failure_exits_nonzero()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/INFERRED #community/TestFailsLoudly

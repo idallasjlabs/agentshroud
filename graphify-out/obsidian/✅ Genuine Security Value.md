@@ -12,6 +12,6 @@ tags:
 # ✅ **Genuine Security Value**
 
 ## Connections
-- [[2. Security Value Audit_1]] - `contains` [EXTRACTED]
+- [[2. Security Value Audit]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

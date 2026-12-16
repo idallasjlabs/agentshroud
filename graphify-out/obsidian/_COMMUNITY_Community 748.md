@@ -1,27 +1,30 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Community 748
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AgentShroud System Architecture Document (SAD)]] - document - docs/architecture/system-architecture.md
-- [[Component Architecture]] - document - docs/architecture/system-architecture.md
-- [[Core Technologies]] - document - docs/architecture/system-architecture.md
-- [[Executive Overview]] - document - docs/architecture/system-architecture.md
-- [[Metrics to Track]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Monitoring & Observability]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Monitoring and Observability]] - document - docs/architecture/system-architecture.md
-- [[Network Isolation Benefits]] - document - docs/architecture/system-architecture.md
-- [[Security Technologies]] - document - docs/architecture/system-architecture.md
-- [[System Context]] - document - docs/architecture/system-architecture.md
-- [[System Traffic Flow]] - document - docs/architecture/system-architecture.md
-- [[Technology Stack_1]] - document - docs/architecture/system-architecture.md
-- [[Two-Network Docker Architecture]] - document - docs/architecture/system-architecture.md
-- [[system-architecture]] - document - docs/architecture/system-architecture.md
+- [[Configuration_2]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Dependencies]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Environment Variables_1]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Function Details_2]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Key Classes  Functions_4]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Mode Enforce vs Monitor_1]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Pattern Categories and Weights]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[PromptGuard.__init__(block_threshold, warn_threshold, custom_patterns)]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[PromptGuard._check_encoded_content(text)]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[PromptGuard._check_unicode_tricks(text)]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[PromptGuard.scan(text)]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Purpose_4]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Related_4]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Responsibilities_4]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Threat Model_2]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[prompt_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[prompt_guard.py]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 463]]
-- 1 edge to [[_COMMUNITY_Community 857]]
-- 1 edge to [[_COMMUNITY_Community 750]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[Two-Network Docker Architecture]] - degree 3, connects to 1 community
-- [[Monitoring and Observability]] - degree 3, connects to 1 community
-- [[Monitoring & Observability]] - degree 2, connects to 1 community
-- [[Component Architecture]] - degree 2, connects to 1 community
+- [[prompt_guard.py]] - degree 2, connects to 1 community

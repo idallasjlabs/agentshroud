@@ -12,7 +12,7 @@ tags:
 # ReportStore
 
 ## Connections
-- [[dot-__init__()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_50]] - `method` [EXTRACTED]
 - [[dot-_check_size()]] - `method` [EXTRACTED]
 - [[dot-_enforce_count_cap()]] - `method` [EXTRACTED]
 - [[dot-_path()]] - `method` [EXTRACTED]
@@ -20,11 +20,11 @@ tags:
 - [[dot-_sanitize_async()]] - `method` [EXTRACTED]
 - [[dot-_sanitize_sync()]] - `method` [EXTRACTED]
 - [[dot-_valid_id()]] - `method` [EXTRACTED]
-- [[dot-client()_4]] - `calls` [EXTRACTED]
+- [[dot-client()]] - `calls` [EXTRACTED]
 - [[dot-delete()]] - `method` [EXTRACTED]
-- [[dot-get()_2]] - `method` [EXTRACTED]
+- [[dot-get()]] - `method` [EXTRACTED]
 - [[dot-list()]] - `method` [EXTRACTED]
-- [[dot-save()]] - `method` [EXTRACTED]
+- [[dot-save()_1]] - `method` [EXTRACTED]
 - [[dot-save_async()]] - `method` [EXTRACTED]
 - [[dot-test_async_sanitizer_refused_on_sync_save()]] - `calls` [EXTRACTED]
 - [[dot-test_content_cap_default_is_1mb()]] - `calls` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[dot-test_title_and_tags_sanitized_sync()]] - `calls` [EXTRACTED]
 - [[Filesystem-backed shared report store on the gateway-data volume.]] - `rationale_for` [EXTRACTED]
 - [[TestAsyncSave]] - `uses` [INFERRED]
-- [[TestPersistence]] - `uses` [INFERRED]
+- [[TestPersistence_1]] - `uses` [INFERRED]
 - [[TestReportAPI]] - `uses` [INFERRED]
 - [[TestReviewHardening]] - `uses` [INFERRED]
 - [[TestSecurity]] - `uses` [INFERRED]

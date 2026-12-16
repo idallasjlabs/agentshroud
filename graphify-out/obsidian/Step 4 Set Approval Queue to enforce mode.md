@@ -12,6 +12,6 @@ tags:
 # Step 4: Set Approval Queue to enforce mode
 
 ## Connections
-- [[Remediation_2]] - `contains` [EXTRACTED]
+- [[Remediation_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

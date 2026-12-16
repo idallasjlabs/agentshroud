@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-ux.agent.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
-community: "Community 332"
-location: "L48"
+community: "Community 365"
+location: "L45"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_332
+  - community/Community_365
 ---
 
 # Anti-Patterns to Flag
 
 ## Connections
-- [[Skill UX Expert (UX)_3]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_332
+#graphify/document #graphify/EXTRACTED #community/Community_365

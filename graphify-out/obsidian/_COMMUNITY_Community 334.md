@@ -1,45 +1,42 @@
 ---
 type: community
-members: 32
+members: 29
 ---
 
 # Community 334
 
-**Members:** 32 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[AgentShroud Minimal Docker Compose]] - document - examples/docker-compose.minimal.yml
-- [[AgentShroud Production Docker Compose]] - document - examples/docker-compose.production.yml
-- [[Approval Queue Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Connectivity Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Container Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Container Errors.md
-- [[Container Stability Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Crash Recovery_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Database Files]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Debugging Commands]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Egress  Network Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[First Time Setup]] - document - docs/vault/08 - Runbooks/First Time Setup.md
-- [[Health Checks_1]] - document - docs/vault/08 - Runbooks/Health Checks.md
-- [[Kill Switch Won't Deactivate Troubleshooting]] - concept - docs/runbooks/troubleshooting.md
-- [[PII  Sanitization Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Prompt Injection Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Purpose_184]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Quick Diagnosis Flow]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Related Notes_39]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Related Notes_64]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Restart Procedure_1]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Security Module Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Startup Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Startup Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Troubleshooting Matrix_1]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[Troubleshooting Matrix]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
-- [[WAL Mode]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Where Used]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[aiosqlite_1]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[aiosqlite]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[docker-commands]] - document - examples/docker-commands.md
-- [[store.py]] - code - gateway/approval_queue/store.py
-- [[troubleshooting]] - document - docs/runbooks/troubleshooting.md
+- [[AgentShroud Blue Team Security Auditor_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[AgentShroud Module Inventory (Blue Team)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[AgentShroud Module Inventory (Red Team)]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
+- [[AgentShroud Skills Library]] - document - skills/README.md
+- [[Audit Procedure_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Critical Rules_8]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Custom Skills]] - document - skills/README.md
+- [[Directory Structure_2]] - document - skills/README.md
+- [[Enterprise Security Feature Priorities (Steve Hay Assessment, Red Team copy)]] - document - skills/custom/agentshroud-redteam/references/steve-hay-assessment.md
+- [[Heat Map Legend_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Infrastructure_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Loss Categories_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Methodology_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Module Coverage Heat Map Legend (EMAC—)]] - concept - skills/custom/agentshroud-blueteam/SKILL.md
+- [[OpenClaw Built-in Skills]] - document - skills/README.md
+- [[Output Format_72]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Phase 1 Code-Level Module Audit_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Phase 2 Heat Map Reconstruction_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Phase 3 Integration Gap Analysis_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Phase 4 Configuration Audit_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Phase 5 Steve Hay's Specific Probes_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Red Team Assessment Plan (Steve Hay Plan, Red Team copy)]] - document - skills/custom/agentshroud-redteam/references/steve-hay-plan.md
+- [[STPA-Sec Loss Categories (L-1 Data Disclosure, L-2 Unauthorized Actions, L-3 Agent Integrity, L-4 Audit Integrity)]] - concept - skills/custom/agentshroud-blueteam/references/steve-hay-assessment.md
+- [[STPA-Sec Methodology]] - concept - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Unsafe Control Actions (UCA-1 through UCA-17)]] - concept - skills/custom/agentshroud-blueteam/references/steve-hay-assessment.md
+- [[Unsafe Control Actions (UCAs)_6]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[Usage_107]] - document - skills/README.md
+- [[agentshroud-blueteamSKILL]] - document - skills/custom/agentshroud-blueteam/SKILL.md
+- [[skillsREADME]] - document - skills/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,31 +44,3 @@ members: 32
 TABLE source_file, type FROM #community/Community_334
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 535]]
-- 2 edges to [[_COMMUNITY_Community 389]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 764]]
-- 1 edge to [[_COMMUNITY_Community 726]]
-- 1 edge to [[_COMMUNITY_Community 702]]
-- 1 edge to [[_COMMUNITY_Community 253]]
-- 1 edge to [[_COMMUNITY_Community 1191]]
-- 1 edge to [[_COMMUNITY_Community 740]]
-- 1 edge to [[_COMMUNITY_Community 741]]
-- 1 edge to [[_COMMUNITY_Community 482]]
-- 1 edge to [[_COMMUNITY_Community 816]]
-- 1 edge to [[_COMMUNITY_Community 1193]]
-- 1 edge to [[_COMMUNITY_Community 333]]
-- 1 edge to [[_COMMUNITY_Community 656]]
-
-## Top bridge nodes
-- [[troubleshooting]] - degree 18, connects to 4 communities
-- [[Troubleshooting Matrix]] - degree 9, connects to 3 communities
-- [[store.py]] - degree 7, connects to 3 communities
-- [[aiosqlite]] - degree 5, connects to 3 communities
-- [[Container Errors]] - degree 4, connects to 2 communities

@@ -1,25 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "ApprovalRequest"
+community: "ProxyResult"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/ProxyResult
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_both_owner_dm_and_group_notified()]] - `references` [EXTRACTED]
-- [[dot-test_default_send_stub_returns_ok()]] - `references` [EXTRACTED]
-- [[dot-test_dm_approval_no_group_side_effect()]] - `references` [EXTRACTED]
-- [[dot-test_dm_approval_routes_only_to_owner()]] - `references` [EXTRACTED]
-- [[dot-test_group_chat_receives_thread_reply()]] - `references` [EXTRACTED]
-- [[dot-test_owner_dm_contains_action_type()]] - `references` [EXTRACTED]
-- [[dot-test_owner_dm_references_group_chat_id()]] - `references` [EXTRACTED]
-- [[dot-test_owner_receives_dm_for_group_approval()]] - `references` [EXTRACTED]
-- [[dot-test_route_approval_auto_detects_group_context()]] - `references` [EXTRACTED]
-- [[dot-test_router_works_without_send_fn()]] - `references` [EXTRACTED]
+- [[dot-test_body_agent_id_used_without_header()]] - `references` [EXTRACTED]
+- [[dot-test_clean_result_accepted()]] - `references` [EXTRACTED]
+- [[dot-test_header_user_id_overrides_body_agent_id()_1]] - `references` [EXTRACTED]
+- [[dot-test_invalid_header_identity_rejected()_1]] - `references` [EXTRACTED]
+- [[dot-test_owner_body_identity_rejected_without_header()_1]] - `references` [EXTRACTED]
+- [[dot-test_result_missing_server_name_rejected()]] - `references` [EXTRACTED]
+- [[dot-test_result_requires_auth()]] - `references` [EXTRACTED]
+- [[dot-test_result_returns_processing_time()]] - `references` [EXTRACTED]
+- [[dot-test_result_with_null_content()]] - `references` [EXTRACTED]
+- [[dot-test_result_with_pii_is_audited_not_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

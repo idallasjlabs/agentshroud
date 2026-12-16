@@ -12,6 +12,6 @@ tags:
 # PARTIAL PROTECTION (real logic, but gaps or dependencies)
 
 ## Connections
-- [[2. Security Value Audit_2]] - `contains` [EXTRACTED]
+- [[2. Security Value Audit_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment

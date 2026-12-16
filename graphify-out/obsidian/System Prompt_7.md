@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".opencode/agents/athena.md"
 type: "document"
 community: "Athena — Knowledge Distiller"
-location: "L123"
+location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # System Prompt
 
 ## Connections
-- [[description of what this does_3]] - `contains` [EXTRACTED]
+- [[description of what this does_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

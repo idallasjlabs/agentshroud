@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_utils_secrets.py"
 type: "rationale"
-community: "secrets.py"
+community: "read_secret"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/secretspy
+  - community/read_secret
 ---
 
 # Single-line value with trailing newline is stripped.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_trailing_newline_stripped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/secretspy
+#graphify/rationale #graphify/EXTRACTED #community/read_secret

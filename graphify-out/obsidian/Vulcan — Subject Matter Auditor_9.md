@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-vulcan/README.md"
+source_file: "docker/config/hermes/skills/i-vulcan/README.md"
 type: "document"
-community: "Community 1247"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1247
+  - community/Community_83
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Purpose_110]] - `contains` [EXTRACTED]
-- [[README_115]] - `contains` [EXTRACTED]
-- [[Related Skills_134]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[Usage_136]] - `contains` [EXTRACTED]
+- [[Purpose_189]] - `contains` [EXTRACTED]
+- [[Related Skills_131]] - `contains` [EXTRACTED]
+- [[Usage_147]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-vulcanREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1247
+#graphify/document #graphify/EXTRACTED #community/Community_83

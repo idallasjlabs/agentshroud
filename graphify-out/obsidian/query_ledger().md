@@ -12,9 +12,9 @@ tags:
 # query_ledger()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired]] - `references` [EXTRACTED]
 - [[Query the data ledger Returns paginated results with optional filters.…]] - `rationale_for` [EXTRACTED]
-- [[get_6]] - `references` [EXTRACTED]
+- [[get]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

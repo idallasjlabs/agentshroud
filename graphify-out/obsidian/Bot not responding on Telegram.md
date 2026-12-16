@@ -12,6 +12,6 @@ tags:
 # Bot not responding on Telegram
 
 ## Connections
-- [[Troubleshooting_45]] - `contains` [EXTRACTED]
+- [[Troubleshooting_41]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/API_Keys_Setup_Guide

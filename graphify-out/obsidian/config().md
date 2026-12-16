@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_key_vault.py"
+source_file: "gateway/tests/test_killswitch_monitor_behavior.py"
 type: "code"
-community: "KeyVault"
-location: "L20"
+community: "KillSwitchConfig"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/KillSwitchConfig
 ---
 
 # config()
 
 ## Connections
-- [[KeyVaultConfig]] - `uses` [INFERRED]
-- [[fixture_30]] - `references` [EXTRACTED]
-- [[test_key_vault.py]] - `contains` [EXTRACTED]
+- [[KillSwitchConfig]] - `uses` [INFERRED]
+- [[fixture_65]] - `references` [EXTRACTED]
+- [[test_killswitch_monitor_behavior.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KeyVault
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

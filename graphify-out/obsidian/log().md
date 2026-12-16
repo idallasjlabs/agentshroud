@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/canary-deploy.sh"
+source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
-community: "canary-deploy.sh"
-location: "L47"
+community: "colima-health-check.sh"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/canary-deploysh
+  - community/colima-health-checksh
 ---
 
 # log()
 
 ## Connections
-- [[canary-deploy.sh]] - `defines` [EXTRACTED]
-- [[canary-deploy.sh script]] - `calls` [EXTRACTED]
+- [[colima-health-check.sh]] - `defines` [EXTRACTED]
+- [[colima-health-check.sh script]] - `calls` [EXTRACTED]
+- [[notify()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/canary-deploysh
+#graphify/code #graphify/EXTRACTED #community/colima-health-checksh

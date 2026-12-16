@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_security_integration.py"
+source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L70"
+community: "test_security_regressions_v1_2.py"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/test_security_regressions_v1_2py
 ---
 
 # trust_manager()
 
 ## Connections
 - [[TrustManager]] - `uses` [INFERRED]
-- [[fixture_76]] - `references` [EXTRACTED]
-- [[test_security_integration.py]] - `contains` [EXTRACTED]
+- [[fixture_91]] - `references` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py

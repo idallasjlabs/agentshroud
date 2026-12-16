@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sre/SKILL.md"
+source_file: ".opencode/agents/i-sre.md"
 type: "document"
-community: "Community 58"
-location: "L5"
+community: "Community 2317"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_2317
 ---
 
 # Skill: sre
 
 ## Connections
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[SKILL_192]] - `contains` [EXTRACTED]
+- [[.opencodeagentsi-sre]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_2317

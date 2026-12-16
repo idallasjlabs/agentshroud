@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "soc_dashboard"
+community: "test_dashboard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_dashboard
+  - community/test_dashboardpy
 ---
 
 # Request
 
 ## Connections
-- [[soc_dashboard()]] - `references` [EXTRACTED]
+- [[auth_dep()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_dashboard
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

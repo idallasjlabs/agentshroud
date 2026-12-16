@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 641
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.injector()]] - code - gateway/tests/test_credential_isolation.py
-- [[.injector()_1]] - code - gateway/tests/test_credential_isolation.py
-- [[.injector_with_secrets()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_has_credential()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_inject_anthropic_key()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_inject_openai_key()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_leak_detection_disabled()_1]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_no_injection_unknown_domain()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_no_injection_when_disabled()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_no_secrets_loaded_from_empty_dir()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_status_report()]] - code - gateway/tests/test_credential_isolation.py
-- [[Agent container should have no secrets.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[CredentialInjector]] - code - gateway/tests/test_credential_injector.py
-- [[Test the CredentialInjector module.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[TestCredentialInjector]] - code - gateway/tests/test_credential_isolation.py
+- [[.agentsskillsi-qaREADME]] - document - .agents/skills/i-qa/README.md
+- [[Incident Response (SKILL)]] - document - .agents/skills/i-production/SKILL.md
+- [[Production Safety Checklist (PROD-SAFETY)]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Production Safety Checklist (SKILL)]] - document - .agents/skills/i-ps/SKILL.md
+- [[Purpose_68]] - document - .agents/skills/i-qa/README.md
+- [[Purpose_69]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Purpose_70]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Quality Assurance (QA)]] - document - .agents/skills/i-qa/README.md
+- [[Quality Assurance (QA)_1]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Quality Assurance (README)]] - document - .agents/skills/i-qa/README.md
+- [[Quality Assurance (SKILL)]] - document - .agents/skills/i-qa/SKILL.md
+- [[Related Skills_20]] - document - .agents/skills/i-qa/README.md
+- [[Related Skills_21]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Related Skills_22]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Usage_22]] - document - .agents/skills/i-qa/README.md
+- [[Usage_23]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Usage_24]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[hermesskillsi-psREADME]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[hermesskillsi-qaREADME]] - document - docker/config/hermes/skills/i-qa/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 939]]
-- 2 edges to [[_COMMUNITY_Community 940]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 995]]
-- 1 edge to [[_COMMUNITY_Community 1068]]
-- 1 edge to [[_COMMUNITY_Community 596]]
-- 1 edge to [[_COMMUNITY_Community 1125]]
-- 1 edge to [[_COMMUNITY_Community 1126]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 685]]
 
 ## Top bridge nodes
-- [[CredentialInjector]] - degree 13, connects to 6 communities
-- [[TestCredentialInjector]] - degree 12, connects to 2 communities
-- [[.injector()_1]] - degree 2, connects to 1 community
-- [[.test_leak_detection_disabled()_1]] - degree 2, connects to 1 community
+- [[Quality Assurance (SKILL)]] - degree 12, connects to 3 communities
+- [[Production Safety Checklist (SKILL)]] - degree 6, connects to 1 community

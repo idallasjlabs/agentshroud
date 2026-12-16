@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2075
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Employment IP Considerations]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Entity Status Small Entity (Confirmed)]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 5 IMPORTANT NOTES]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[What is NOT in this application (by design)]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[What you MUST file within 12 months]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[.agentsskillsi-agileSKILL]] - document - .agents/skills/i-agile/SKILL.md
+- [[Skill agile]] - document - .agents/skills/i-agile/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2075
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 867]]
-
-## Top bridge nodes
-- [[SECTION 5 IMPORTANT NOTES]] - degree 5, connects to 1 community

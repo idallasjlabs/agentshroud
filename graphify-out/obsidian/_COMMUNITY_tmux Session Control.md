@@ -13,7 +13,7 @@ members: 18
 - [[Check All Sessions Status]] - document - skills/openclaw/tmux/SKILL.md
 - [[Check if Session Needs Input]] - document - skills/openclaw/tmux/SKILL.md
 - [[Claude Code Session Patterns]] - document - skills/openclaw/tmux/SKILL.md
-- [[Common Commands_3]] - document - skills/openclaw/tmux/SKILL.md
+- [[Common Commands_1]] - document - skills/openclaw/tmux/SKILL.md
 - [[Example Sessions]] - document - skills/openclaw/tmux/SKILL.md
 - [[List Sessions]] - document - skills/openclaw/tmux/SKILL.md
 - [[Notes_11]] - document - skills/openclaw/tmux/SKILL.md
@@ -21,8 +21,8 @@ members: 18
 - [[Send Task to Session]] - document - skills/openclaw/tmux/SKILL.md
 - [[Sending Input Safely]] - document - skills/openclaw/tmux/SKILL.md
 - [[Session Management]] - document - skills/openclaw/tmux/SKILL.md
-- [[When NOT to Use_3]] - document - skills/openclaw/tmux/SKILL.md
-- [[When to Use_4]] - document - skills/openclaw/tmux/SKILL.md
+- [[When NOT to Use_1]] - document - skills/openclaw/tmux/SKILL.md
+- [[When to Use_2]] - document - skills/openclaw/tmux/SKILL.md
 - [[WindowPane Navigation]] - document - skills/openclaw/tmux/SKILL.md
 - [[tmux Session Control]] - document - skills/openclaw/tmux/SKILL.md
 - [[tmuxSKILL]] - document - skills/openclaw/tmux/SKILL.md

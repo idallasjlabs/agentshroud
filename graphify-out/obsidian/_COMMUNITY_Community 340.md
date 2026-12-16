@@ -1,40 +1,42 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # Community 340
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[Athena — Knowledge Distiller (SKILL)]] - document - docker/config/hermes/skills/i-athena/SKILL.md
-- [[Atlas — Curriculum Architect_8]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Atlas — Curriculum Architect (README)]] - document - docker/config/hermes/skills/i-atlas/README.md
-- [[Atlas — Curriculum Architect (SKILL)]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Bloom's Taxonomy]] - concept - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[CPA Curriculum Frontmatter Addition_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Coverage Types_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Episode Closing_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Exam Weight Integration_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Gleim CPA Review Study Unit Mapping]] - concept - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Gleim CPA Review Study Unit Mapping_1]] - concept - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Gleim Unit Mapping_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Input Requirements_62]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Mandatory Acronym Expansion_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_8]] - concept - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Output Format_86]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Persona_49]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Quality Checklist_56]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[Role_223]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[SKILL_80]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[System Prompt_49]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[User Prompt Template_25]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[User Prompt Template — OKE Channel_6]] - document - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[cheatsheet.md Output Template]] - concept - docker/config/hermes/skills/i-athena/SKILL.md
-- [[curriculum.md Output Template]] - concept - docker/config/hermes/skills/i-atlas/SKILL.md
-- [[show_notes.md Output Template]] - concept - docker/config/hermes/skills/i-athena/SKILL.md
+- [[1. Branch Creation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[2. Development (TDD)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[3. Production Testing (if needed)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[4. Pull Request_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[5. Pre-Merge_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Cloud & FinOps_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Common Commands Quick Reference_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Content & Communication_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Core Development_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Data Operations_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Emergency Contacts_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Emergency Procedures_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[GSDE&G Skills Reference_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[GitHub Workflow Integration_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Investigation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[MCP Tools_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[P1 Incident Response_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Production Safety_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Production Testing Guidelines_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Quick Reference When to Use Each Skill_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Reference_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Related Documentation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[SecureClaw (Project-Specific)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Skill Directory Structure_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Skill Invocation Examples_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Skills by Category_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[System Utilities_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Workflow_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[openclawskillsi-referenceSKILLS_GUIDE]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +46,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 242]]
 
 ## Top bridge nodes
-- [[Atlas — Curriculum Architect_8]] - degree 12, connects to 1 community
+- [[GSDE&G Skills Reference_1]] - degree 11, connects to 1 community

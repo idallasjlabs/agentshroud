@@ -12,6 +12,6 @@ tags:
 # i-odev/references/mode-b-sweep.md
 
 ## Connections
-- [[Mode B — Comprehensive review sweep_1]] - `contains` [EXTRACTED]
+- [[Mode B — Comprehensive review sweep_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Mode_B__Comprehensive_review_sweep

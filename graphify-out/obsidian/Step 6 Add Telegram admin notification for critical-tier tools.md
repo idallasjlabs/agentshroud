@@ -12,6 +12,6 @@ tags:
 # Step 6: Add Telegram admin notification for critical-tier tools
 
 ## Connections
-- [[Remediation_2]] - `contains` [EXTRACTED]
+- [[Remediation_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

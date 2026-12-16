@@ -15,6 +15,6 @@ tags:
 - [[Decision]] - `uses` [INFERRED]
 - [[ModuleStatsCollector]] - `calls` [EXTRACTED]
 - [[test_module_stats.py]] - `contains` [EXTRACTED]
-- [[worker()_1]] - `indirect_call` [INFERRED]
+- [[worker()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/test_module_statspy

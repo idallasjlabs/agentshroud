@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 867
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AgentShroud -- USPTO Provisional Patent Application]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Combined Filing Costs (Patent + Trademark)]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Filing Reference]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Patent Center Filing Steps]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Post-Filing]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Pre-Filing Preparation]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 2 WRITTEN DESCRIPTION OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 4 FILING CHECKLIST]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 6 ESTIMATED COSTS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 7 FILING CHECKLIST]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[USPTO_PROVISIONAL_PATENT_APPLICATION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[Alert Actions]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Configuration  Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Default Thresholds]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.check_anomalies(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.daily_summary(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.get_events(agent_id, channel)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.record(event)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Function Details_21]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Key Classes  Functions_23]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Purpose_24]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Related_23]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Responsibilities_23]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Threat Model_9]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[egress_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[egress_monitor.py]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +30,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_867
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1037]]
-- 1 edge to [[_COMMUNITY_Community 1038]]
-- 1 edge to [[_COMMUNITY_Community 2075]]
-- 1 edge to [[_COMMUNITY_Community 868]]
-- 1 edge to [[_COMMUNITY_Community 704]]
-
-## Top bridge nodes
-- [[AgentShroud -- USPTO Provisional Patent Application]] - degree 9, connects to 3 communities
-- [[SECTION 7 FILING CHECKLIST]] - degree 5, connects to 1 community
-- [[SECTION 2 WRITTEN DESCRIPTION OF THE INVENTION]] - degree 2, connects to 1 community

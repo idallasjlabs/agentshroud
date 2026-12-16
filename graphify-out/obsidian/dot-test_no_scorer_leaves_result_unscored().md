@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestContextIntegrityInPipeline]] - `method` [EXTRACTED]
 - [[_make_pipeline()_1]] - `calls` [EXTRACTED]
-- [[asyncio_36]] - `references` [EXTRACTED]
+- [[asyncio_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

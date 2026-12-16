@@ -12,6 +12,6 @@ tags:
 # Version Router — `gateway/ingest_api/version_routes.py` (prefix `/api/v1/versions`)
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mainpy

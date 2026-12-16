@@ -1,24 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "soc/router.py"
+community: "SecurityEvent"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/SecurityEvent
 ---
 
 # Any
 
 ## Connections
-- [[_deployment_state()]] - `references` [EXTRACTED]
-- [[_edge_snapshot()]] - `references` [EXTRACTED]
-- [[_hosted_edge_rows()]] - `references` [EXTRACTED]
-- [[_hosted_status()]] - `references` [EXTRACTED]
-- [[_log_audit()]] - `references` [EXTRACTED]
-- [[_profile_catalog()]] - `references` [EXTRACTED]
-- [[_run_killswitch()]] - `references` [EXTRACTED]
-- [[_unhooked_hosted_rows()]] - `references` [EXTRACTED]
-- [[auth_ws_token()]] - `references` [EXTRACTED]
+- [[_map_severity()]] - `references` [EXTRACTED]
+- [[collect_recent_events()]] - `references` [EXTRACTED]
+- [[from_anomaly_alert()]] - `references` [EXTRACTED]
+- [[from_audit_chain_entry()]] - `references` [EXTRACTED]
+- [[from_dict()]] - `references` [EXTRACTED]
+- [[from_egress_attempt()]] - `references` [EXTRACTED]
+- [[from_pipeline_result()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/SecurityEvent

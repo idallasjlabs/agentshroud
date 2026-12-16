@@ -1,39 +1,31 @@
 ---
 type: community
-members: 26
+members: 18
 ---
 
 # Community 712
 
-**Members:** 26 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[API  Function Reference]] - document - .agents/agents/i-tw.md
-- [[Anti-Patterns to Flag_5]] - document - .agents/agents/i-tw.md
-- [[Architecture Decision Record (ADR)]] - document - .agents/agents/i-tw.md
-- [[Changelog Entry]] - document - .agents/agents/i-tw.md
-- [[Core Discipline Understand → Structure → Write → Validate]] - document - .agents/agents/i-tw.md
-- [[Dependencies_3]] - document - .agents/agents/i-tw.md
-- [[Document Structure]] - document - .agents/agents/i-tw.md
-- [[Document-Type Patterns]] - document - .agents/agents/i-tw.md
-- [[Expected output]] - document - .agents/agents/i-tw.md
-- [[Expected ok]] - document - .agents/agents/i-tw.md
-- [[Expected INFO Re-queued 3 jobs]] - document - .agents/agents/i-tw.md
-- [[Formatting]] - document - .agents/agents/i-tw.md
-- [[If not → escalate to field team via ops-alerts]] - document - .agents/agents/i-tw.md
-- [[Query the control DB]] - document - .agents/agents/i-tw.md
-- [[README — Entry Point for a Repo or Service]] - document - .agents/agents/i-tw.md
-- [[Role_32]] - document - .agents/agents/i-tw.md
-- [[Rules_5]] - document - .agents/agents/i-tw.md
-- [[Runbook — Operational Decision Tree]] - document - .agents/agents/i-tw.md
-- [[Skill Technical Writer (TW)]] - document - .agents/agents/i-tw.md
-- [[Validation Checklist_2]] - document - .agents/agents/i-tw.md
-- [[Voice & Tone]] - document - .agents/agents/i-tw.md
-- [[What Belongs Where]] - document - .agents/agents/i-tw.md
-- [[Writing Style Rules]] - document - .agents/agents/i-tw.md
-- [[INFO Extracted 1,204 records → s3my-bucketlanding...]] - document - .agents/agents/i-tw.md
-- [[i-tw]] - document - .agents/agents/i-tw.md
-- [[→ {site site1, test_mode True, output_prefix _testsite1}]] - document - .agents/agents/i-tw.md
+- [[._load_custom_patterns()]] - code - gateway/security/tool_chain_analyzer.py
+- [[A detected suspicious chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Actions to take on suspicious chains.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ChainAction]] - code - gateway/security/tool_chain_analyzer.py
+- [[ChainMatch]] - code - gateway/security/tool_chain_analyzer.py
+- [[Enum_37]] - code
+- [[How reversible an action is (1.0 = fully reversible, 0.0 = irreversible).]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Load custom patterns from configuration.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ParamScanResult]] - code - gateway/security/tool_chain_analyzer.py
+- [[Result of scanning tool parameters for injection patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ReversibilityScore]] - code - gateway/security/tool_chain_analyzer.py
+- [[Risk levels for tool call chains.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[RiskLevel_6]] - code - gateway/security/tool_chain_analyzer.py
+- [[Tests for Tool Chain Analyzer module.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Tool Chain Analysis for AgentShroud Gateway Analyzes sequences of tool calls to…]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[str_25]] - code
+- [[test_tool_chain_analyzer.py]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[tool_chain_analyzer.py]] - code - gateway/security/tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,3 +33,20 @@ members: 26
 TABLE source_file, type FROM #community/Community_712
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 713]]
+- 6 edges to [[_COMMUNITY_Community 490]]
+- 4 edges to [[_COMMUNITY_Community 192]]
+- 3 edges to [[_COMMUNITY_Community 1022]]
+- 2 edges to [[_COMMUNITY_Community 1508]]
+- 2 edges to [[_COMMUNITY_Community 1758]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+
+## Top bridge nodes
+- [[tool_chain_analyzer.py]] - degree 14, connects to 4 communities
+- [[test_tool_chain_analyzer.py]] - degree 14, connects to 4 communities
+- [[._load_custom_patterns()]] - degree 6, connects to 3 communities
+- [[ChainMatch]] - degree 7, connects to 2 communities
+- [[ParamScanResult]] - degree 5, connects to 2 communities

@@ -11,6 +11,6 @@ tags:
 # Gleim CPA Review Study Unit Mapping
 
 ## Connections
-- [[OKE Channel — CPA Exam Context_3]] - `implements` [EXTRACTED]
+- [[OKE Channel — CPA Exam Context]] - `implements` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/inbound_edge/oauth_service.py"
+source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "EdgeOAuthService"
-location: "L53"
+community: "WebContentScanner"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeOAuthService
+  - community/WebContentScanner
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_118]] - `calls` [EXTRACTED]
-- [[OAuthFailure]] - `method` [EXTRACTED]
+- [[WebContentScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

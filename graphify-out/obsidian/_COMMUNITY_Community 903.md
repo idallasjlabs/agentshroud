@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 903
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[01-architecture]] - document - docs/diagrams/01-architecture.md
-- [[1. C4 Level 0 — Context Diagram (Executive View)]] - document - docs/diagrams/01-architecture.md
-- [[2. C4 Level 1 — Container Diagram]] - document - docs/diagrams/01-architecture.md
-- [[3. Architecture Component Diagram — Gateway internals]] - document - docs/diagrams/01-architecture.md
-- [[AgentShroud — Architecture Diagrams]] - document - docs/diagrams/01-architecture.md
-- [[C4 Level 0 — System Context Diagram]] - concept - docs/diagrams/01-architecture.md
-- [[C4 Level 1 — Container Diagram]] - concept - docs/diagrams/01-architecture.md
-- [[Gateway Internals Component Diagram]] - concept - docs/diagrams/01-architecture.md
-- [[Rendered C4 Context Diagram (PNG)]] - image - docs/diagrams/images/diagram-01-c4-context.png
-- [[Rendered Gateway Components Diagram (PNG)]] - image - docs/diagrams/images/diagram-03-gateway-components.png
+- [[BrowserSecurityGuard.analyze_content(content)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[BrowserSecurityGuard.analyze_screenshot(image_data)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[BrowserSecurityGuard.can_enter_credentials(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[BrowserSecurityGuard.check_url_reputation(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[BrowserSecurityGuard.register_screenshot_hook(hook)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Function Details_42]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Key Classes  Functions_45]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Purpose_169]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Related_46]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Responsibilities_49]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Social Engineering Patterns]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Threat Model_19]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[URL Reputation Signals]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[browser_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[browser_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +30,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_903
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 466]]
-
-## Top bridge nodes
-- [[01-architecture]] - degree 5, connects to 1 community

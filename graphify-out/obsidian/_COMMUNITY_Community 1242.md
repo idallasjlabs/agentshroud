@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1242
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Purpose_104]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[README_109]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Red Team Adversarial Tester (SEC-OFFENSE)_2]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Related Skills_128]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
-- [[Usage_130]] - document - docker/config/openclaw/skills/i-sec-offense/README.md
+- [[.client()_4]] - code - gateway/tests/test_report_store.py
+- [[.test_create_list_get_roundtrip()]] - code - gateway/tests/test_report_store.py
+- [[.test_cross_bot_visibility()]] - code - gateway/tests/test_report_store.py
+- [[.test_missing_content_422()]] - code - gateway/tests/test_report_store.py
+- [[.test_traversal_id_rejected_not_500()]] - code - gateway/tests/test_report_store.py
+- [[.test_unknown_report_404()]] - code - gateway/tests/test_report_store.py
+- [[Route-level POSTGET apireports through the FastAPI app (SCRUM-79).]] - rationale - gateway/tests/test_report_store.py
+- [[TestReportAPI]] - code - gateway/tests/test_report_store.py
+- [[fixture_37]] - code
+- [[store()]] - code - gateway/tests/test_report_store.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 1162]]
+- 2 edges to [[_COMMUNITY_Community 1491]]
 
 ## Top bridge nodes
-- [[Red Team Adversarial Tester (SEC-OFFENSE)_2]] - degree 5, connects to 1 community
+- [[TestReportAPI]] - degree 9, connects to 2 communities
+- [[store()]] - degree 3, connects to 2 communities
+- [[.client()_4]] - degree 3, connects to 1 community

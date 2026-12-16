@@ -12,6 +12,6 @@ tags:
 # Container Properties
 
 ## Connections
-- [[agentshroud-gateway_1]] - `contains` [EXTRACTED]
+- [[agentshroud-gateway_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agentshroud-gateway

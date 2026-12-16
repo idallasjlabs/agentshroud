@@ -12,8 +12,8 @@ tags:
 # test_correlation_unavailable_on_error()
 
 ## Connections
-- [[_boom()_4]] - `contains` [EXTRACTED]
-- [[_boom()_7]] - `indirect_call` [INFERRED]
+- [[_boom()_18]] - `contains` [EXTRACTED]
+- [[_boom()_21]] - `indirect_call` [INFERRED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

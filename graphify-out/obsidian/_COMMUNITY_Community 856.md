@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 856
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ADR-002-default-allow-security-philosophy]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[ADR-002 Default-Allow Security Philosophy]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Consequences_1]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Context_2]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Decision_3]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Evaluation Criteria]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Implementation Approach]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Mitigation Strategies_1]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Negative Consequences_1]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Positive Consequences_1]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
-- [[Status_1]] - document - docs/architecture/adr/ADR-002-default-allow-security-philosophy.md
+- [[Advanced Telegram Commands]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Bot doesn't respond]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Cannot find bot]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[How Messages Flow]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Important Notes]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Messages delayed]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Multi-Device Access]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Next Steps]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Optional Restrict Bot Access]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Security Considerations]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Step 1 Create a Telegram Bot]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Step 2 Configure OpenClaw to Use Telegram]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Step 3 Start Chatting]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Telegram Bot Setup for OpenClaw]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Troubleshooting_1]] - document - docs/setup/TELEGRAM_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +30,9 @@ members: 11
 TABLE source_file, type FROM #community/Community_856
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 508]]
+
+## Top bridge nodes
+- [[Telegram Bot Setup for OpenClaw]] - degree 10, connects to 1 community

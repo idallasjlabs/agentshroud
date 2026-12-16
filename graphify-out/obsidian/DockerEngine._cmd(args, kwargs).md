@@ -12,6 +12,6 @@ tags:
 # DockerEngine._cmd(*args, **kwargs)
 
 ## Connections
-- [[Function Details_18]] - `contains` [EXTRACTED]
+- [[Function Details_37]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/docker_enginepy

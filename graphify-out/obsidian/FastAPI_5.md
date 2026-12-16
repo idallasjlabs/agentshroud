@@ -1,17 +1,21 @@
 ---
-source_file: ""
-type: "code"
-community: "chatbot/main.py"
+source_file: "docs/vault/05 - Dependencies/fastapi.md"
+type: "document"
+community: "test_soc_realtime_coverage.py"
+location: "L9"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # FastAPI
 
 ## Connections
-- [[chatbotmain.py]] - `imports_from` [EXTRACTED]
-- [[lifespan()_1]] - `references` [EXTRACTED]
+- [[Key FastAPI Features Used]] - `contains` [EXTRACTED]
+- [[Purpose_180]] - `contains` [EXTRACTED]
+- [[Related Notes_72]] - `contains` [EXTRACTED]
+- [[Where Used_5]] - `contains` [EXTRACTED]
+- [[fastapi_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/document #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

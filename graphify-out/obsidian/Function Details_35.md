@@ -1,20 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md"
 type: "document"
-community: "config.py"
-location: "L27"
+community: "telegram_proxy.py"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/configpy
+  - community/telegram_proxypy
 ---
 
 # Function Details
 
 ## Connections
-- [[RuntimeConfig.effective_rootless (property)]] - `contains` [EXTRACTED]
-- [[RuntimeConfig.from_dict(data)]] - `contains` [EXTRACTED]
-- [[RuntimeConfig.from_env()]] - `contains` [EXTRACTED]
-- [[config.py_1]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._filter_outbound(body, content_type)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy._forward_to_telegram(url, body, content_type)]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy.get_stats()]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy.proxy_request(bot_token, method, body, content_type)]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/document #graphify/EXTRACTED #community/telegram_proxypy

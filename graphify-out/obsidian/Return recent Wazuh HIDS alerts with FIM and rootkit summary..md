@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "generate_summary"
+community: "get_wazuh_summary"
 location: "L1840"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/generate_summary
+  - community/get_wazuh_summary
 ---
 
 # Return recent Wazuh HIDS alerts with FIM and rootkit summary.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[wazuh_alerts()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/generate_summary
+#graphify/rationale #graphify/EXTRACTED #community/get_wazuh_summary

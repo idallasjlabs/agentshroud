@@ -1,15 +1,5 @@
 {
   "mcp": {
-    "github": {
-      "type": "stdio",
-      "command": ".llm_settings/mcp-servers/github/default/github-mcp-wrapper.sh",
-      "args": []
-    },
-    "github-idallasj": {
-      "type": "stdio",
-      "command": ".llm_settings/mcp-servers/github/idallasj/github-mcp-wrapper.sh",
-      "args": []
-    },
     "github-agentshroud": {
       "type": "stdio",
       "command": ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh",
@@ -18,11 +8,6 @@
     "atlassian-agentshroud": {
       "type": "stdio",
       "command": ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh",
-      "args": []
-    },
-    "atlassian-idallasj": {
-      "type": "stdio",
-      "command": ".llm_settings/mcp-servers/atlassian/idallasj/mcp-atlassian.sh",
       "args": []
     },
     "xmind": {

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 839
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[0. Pre-existing session context worth recording_1]] - document - reports/upgrade-2026-09-06.md
-- [[1. Environment mapping_1]] - document - reports/upgrade-2026-09-06.md
-- [[2. Upgrade table_1]] - document - reports/upgrade-2026-09-06.md
-- [[3. Security findings_1]] - document - reports/upgrade-2026-09-06.md
-- [[4. Verification evidence_1]] - document - reports/upgrade-2026-09-06.md
-- [[5. Breaking changes  manual follow-ups (human review needed)_1]] - document - reports/upgrade-2026-09-06.md
-- [[6. Rollback instructions_1]] - document - reports/upgrade-2026-09-06.md
-- [[7. Time spent_1]] - document - reports/upgrade-2026-09-06.md
-- [[8. Branch  commits_1]] - document - reports/upgrade-2026-09-06.md
-- [[AgentShroud Sunday Upgrade — 2026-09-06 (dev-only, read-only inventory → scoped fixes)_1]] - document - reports/upgrade-2026-09-06.md
-- [[Summary line_1]] - document - reports/upgrade-2026-09-06.md
-- [[upgrade-2026-09-06]] - document - reports/upgrade-2026-09-06.md
+- [[Added_6]] - document - CHANGELOG.md
+- [[Added_7]] - document - CHANGELOG.md
+- [[Added_16]] - document - CHANGELOG.md
+- [[Agent Routing (P0)]] - document - CHANGELOG.md
+- [[Fixed_1]] - document - CHANGELOG.md
+- [[Fixed_4]] - document - CHANGELOG.md
+- [[Fixed_15]] - document - CHANGELOG.md
+- [[Fixed_16]] - document - CHANGELOG.md
+- [[Security_28]] - document - CHANGELOG.md
+- [[Summary_7]] - document - CHANGELOG.md
+- [[Summary_10]] - document - CHANGELOG.md
+- [[Summary_42]] - document - CHANGELOG.md
+- [[0.5.0 - 2026-02-21]] - document - CHANGELOG.md
+- [[0.6.0 - 2026-02-23]] - document - CHANGELOG.md
+- [[1.5.1 A2A Governance (2026-08-22)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1780]]
-- 1 edge to [[_COMMUNITY_Community 671]]
+- 6 edges to [[_COMMUNITY_Community 986]]
+- 4 edges to [[_COMMUNITY_Community 838]]
+- 3 edges to [[_COMMUNITY_Community 532]]
+- 3 edges to [[_COMMUNITY_Community 1137]]
+- 2 edges to [[_COMMUNITY_Community 912]]
+- 2 edges to [[_COMMUNITY_Community 688]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
+- 1 edge to [[_COMMUNITY_Community 1063]]
+- 1 edge to [[_COMMUNITY_Community 1457]]
+- 1 edge to [[_COMMUNITY_Community 1543]]
+- 1 edge to [[_COMMUNITY_Community 1817]]
 
 ## Top bridge nodes
-- [[upgrade-2026-09-06]] - degree 3, connects to 2 communities
+- [[Fixed_15]] - degree 20, connects to 10 communities
+- [[0.6.0 - 2026-02-23]] - degree 7, connects to 3 communities
+- [[1.5.1 A2A Governance (2026-08-22)]] - degree 7, connects to 3 communities
+- [[0.5.0 - 2026-02-21]] - degree 7, connects to 3 communities

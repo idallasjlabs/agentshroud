@@ -16,17 +16,17 @@ members: 27
 - [[Request body must carry the configured model, max_tokens=150, and streamtrue…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Stream conversation history through the gateway's OpenAI-compat endpoint,…]] - rationale - voice_gateway/server.py
 - [[The full messages history (system + prior turns) is sent in the request body.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_aiter_lines()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[_aiter_lines()_3]] - code - gateway/tests/test_voice_gateway.py
 - [[_call_llm_stream posts to v1chatcompletions with streamtrue and yields each…]] - rationale - gateway/tests/test_voice_gateway.py
 - [[_call_llm_stream()]] - code - voice_gateway/server.py
 - [[_drain()]] - code - gateway/tests/test_voice_gateway.py
 - [[_mock_llm_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
 - [[_openai_delta_lines()]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_19]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_20]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_21]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_22]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_23]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_24]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_25]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_26]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_27]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_28]] - code - gateway/tests/test_voice_gateway.py
 - [[omlx-keepwarm.sh]] - code - scripts/omlx-keepwarm.sh
 - [[omlx-keepwarm.sh script]] - code - scripts/omlx-keepwarm.sh
 - [[test_call_llm_stream_flushes_trailing_fragment()]] - code - gateway/tests/test_voice_gateway.py
@@ -46,7 +46,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_test_voice_gateway.py]]
 - 8 edges to [[_COMMUNITY_mock_stream]]
-- 5 edges to [[_COMMUNITY_asyncio_8]]
+- 5 edges to [[_COMMUNITY_asyncio_10]]
 - 3 edges to [[_COMMUNITY_server.py]]
 
 ## Top bridge nodes

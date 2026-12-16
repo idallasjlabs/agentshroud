@@ -1,17 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/health_report.py.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Function Details"
-location: "L15"
+community: "AgentShroud Security Architecture"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Threat Model
 
 ## Connections
-- [[health_report.py_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
+- [[What AgentShroud Does]] - `contains` [EXTRACTED]
+- [[What We're Protecting Against]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Function_Details
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

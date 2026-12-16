@@ -20,7 +20,7 @@ tags:
 - [[approvals_list_empty()]] - `calls` [EXTRACTED]
 - [[approvals_list_formats_rows()]] - `calls` [EXTRACTED]
 - [[format_approvals()]] - `calls` [EXTRACTED]
-- [[main()_39]] - `calls` [EXTRACTED]
+- [[main()_40]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainrs

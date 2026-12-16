@@ -12,6 +12,6 @@ tags:
 # Run a Trivy scan and return parsed results. Args: target: Scan target…
 
 ## Connections
-- [[run_trivy_scan()]] - `rationale_for` [EXTRACTED]
+- [[run_trivy_scan()_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/run_trivy_scan

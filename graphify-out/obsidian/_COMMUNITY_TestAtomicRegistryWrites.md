@@ -22,9 +22,9 @@ members: 17
 - [[Registry writes must be atomic (os.replace) and serialized (lock). The session…]] - rationale - gateway/tests/test_session_manager.py
 - [[TestAtomicRegistryWrites]] - code - gateway/tests/test_session_manager.py
 - [[_save_sessions must go through os.replace(tmp, final), never a partial in-place…]] - rationale - gateway/tests/test_session_manager.py
-- [[boom()]] - code - gateway/tests/test_session_manager.py
+- [[boom()_16]] - code - gateway/tests/test_session_manager.py
 - [[spy_replace()]] - code - gateway/tests/test_session_manager.py
-- [[worker()]] - code - gateway/tests/test_session_manager.py
+- [[worker()_1]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 

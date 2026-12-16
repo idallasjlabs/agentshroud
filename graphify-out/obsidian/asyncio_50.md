@@ -1,30 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "asyncio"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/asyncio
 ---
 
 # asyncio
 
 ## Connections
-- [[test_decide_mfa_disabled_approves_without_code()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_invalid_code_denied()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_missing_code_denied()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_replayed_code_denied()]] - `references` [EXTRACTED]
-- [[test_decide_mfa_enabled_valid_code_approves()]] - `references` [EXTRACTED]
-- [[test_decide_reject_never_requires_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_missing_code_denied()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_missing_item_fail_closed()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_reject_no_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_decide_valid_code_approves()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - `references` [EXTRACTED]
-- [[test_enhanced_tool_call_medium_not_gated()]] - `references` [EXTRACTED]
+- [[dot-test_allow_is_not_persisted_to_audit_store()]] - `references` [EXTRACTED]
+- [[dot-test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - `references` [EXTRACTED]
+- [[dot-test_deny_is_persisted_to_audit_store()]] - `references` [EXTRACTED]
+- [[dot-test_emits_egress_event_to_event_bus()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_domain_allowed_when_approved()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_domain_denied_when_denied()]] - `references` [EXTRACTED]
+- [[test_egress_filter_flush_without_notifier()]] - `references` [EXTRACTED]
+- [[test_egress_filter_no_notification_on_allow()]] - `references` [EXTRACTED]
+- [[test_egress_filter_notifies_on_deny()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/asyncio

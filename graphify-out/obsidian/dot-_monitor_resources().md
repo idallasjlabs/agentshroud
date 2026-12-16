@@ -12,7 +12,7 @@ tags:
 # ._monitor_resources()
 
 ## Connections
-- [[dot-_check_system_resources()]] - `calls` [EXTRACTED]
+- [[dot-_check_system_resources()_1]] - `calls` [EXTRACTED]
 - [[dot-_cleanup_expired_usage()]] - `calls` [EXTRACTED]
 - [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
 - [[Background task to monitor resource usage and trigger alerts.]] - `rationale_for` [EXTRACTED]

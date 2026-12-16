@@ -1,49 +1,53 @@
 ---
 type: community
-members: 36
+members: 40
 ---
 
 # Community 171
 
-**Members:** 36 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[Access Denied]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Token expired (SSO)]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Unable to locate credentials]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[AWS Profile Basics]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[AWS SSO Configuration]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Best Practices_1]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Check Current Profile]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Configuration Files]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Configure New Profile]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Default Profile vs Named Profiles]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Initial SSO Setup]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[List Available Profiles]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Login to SSO]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[MCP Not Using Profile]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[MCP-Specific]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Method 1 Set Environment Variable (Session)]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Method 2 Set Permanently (Shell Config)]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Method 3 Configure in .mcp.json]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Multi-Account AWS Access]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Option 1 Interactive Configuration]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Option 2 Manual Configuration]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Organization]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Quick Reference]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Related Skills_1]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Role_17]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Scenario Development → Production]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Security]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Switch AWS Profile for MCP]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_2]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Use SSO Profile with MCP]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[Using AssumeRole for Cross-Account Access]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[View Configured Profiles]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[What is an AWS Profile]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[When to Invoke_1]] - document - .agents/agents/i-mcpm-aws-profile.md
-- [[i-mcpm-aws-profile]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[AgentShroud Security Architecture]] - document - docs/security/security-architecture.md
+- [[Architecture Diagram]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Audit Ledger (SQLite)]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
+- [[Audit Log Encryption]] - document - docs/security/security-architecture.md
+- [[Bot Identity Separation (Separate Accounts)]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
+- [[CVE Mitigation Details]] - document - docs/security/security-architecture.md
+- [[CVE-2026-22708 AI Agent Container Escape via Prompt Injection]] - document - docs/security/security-architecture.md
+- [[CVE-2026-25253 PII Exfiltration via DNS Tunneling]] - document - docs/security/security-architecture.md
+- [[Contributing]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[DNS Filtering]] - concept - docs/project/glossary.md
+- [[Data Entry Points (All User-Controlled)]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Data Flow Control]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Defense-in-Depth]] - concept - docs/project/glossary.md
+- [[Defense-in-Depth Architecture]] - document - docs/security/security-architecture.md
+- [[Deployment Security]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Detection Locations]] - document - docs/security/security-architecture.md
+- [[Detection Patterns_1]] - document - docs/security/security-architecture.md
+- [[Docker Network Isolation (agentshroud-isolated)]] - concept - docs/security/SECURITY_ARCHITECTURE.md
+- [[Effectiveness Metrics]] - document - docs/security/security-architecture.md
+- [[Emergency Procedures]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Encryption and Cryptographic Controls]] - document - docs/security/security-architecture.md
+- [[Executive Summary_2]] - document - docs/security/security-architecture.md
+- [[For Open-Source Contributors]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Known Issues (Accepted Risks)]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Limitations & Residual Risks]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Memory Encryption]] - document - docs/security/security-architecture.md
+- [[PII Detection System]] - document - docs/security/security-architecture.md
+- [[PII Sanitization at Gateway Boundary]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
+- [[Principle You Decide What The Agent Sees]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Project Goals]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Prompt Guard System (Module 25)]] - concept - docs/security/security-architecture.md
+- [[Quick Reference_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Recommended Production Setup]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Security Checklist]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Threat Model_15]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Transport Encryption]] - document - docs/security/security-architecture.md
+- [[What AgentShroud DOES NOT Protect Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[What AgentShroud Does]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[What We're Protecting Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[security-architecture]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,3 +55,16 @@ members: 36
 TABLE source_file, type FROM #community/Community_171
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 482]]
+- 1 edge to [[_COMMUNITY_Community 844]]
+- 1 edge to [[_COMMUNITY_Community 787]]
+- 1 edge to [[_COMMUNITY_Community 999]]
+- 1 edge to [[_COMMUNITY_Community 1937]]
+- 1 edge to [[_COMMUNITY_Community 1782]]
+- 1 edge to [[_COMMUNITY_Community 726]]
+- 1 edge to [[_COMMUNITY_Community 352]]
+
+## Top bridge nodes
+- [[AgentShroud Security Architecture]] - degree 32, connects to 8 communities

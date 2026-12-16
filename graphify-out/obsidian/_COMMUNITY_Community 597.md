@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 597
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Bootstrap cron copy must also exclude short UIDs.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
-- [[Bootstrap cron copy must also have denial-token avoidance — except the     Daily]] - rationale - gateway/tests/test_cron_jobs_prompts.py
-- [[Every collaborator report prompt must instruct LLM to exclude short UIDs.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
-- [[Every collaborator report prompt must instruct the LLM to avoid 'denied' —     e]] - rationale - gateway/tests/test_cron_jobs_prompts.py
-- [[Path_31]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[SSH config must have a Host .tail240ea8.ts.net block BEFORE Host  block.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
-- [[Tailnet Host block must route through the gateway CONNECT proxy.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
-- [[_collab_jobs()]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[_load_jobs()]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[test_bots_cron_prompts_exclude_short_uids()]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[test_bots_cron_prompts_warn_against_denied_token()]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[test_cron_jobs_prompts.py]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[test_cron_prompts_exclude_short_uids()]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[test_cron_prompts_warn_against_denied_token()]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[test_ssh_config_routes_tailnet_fqdn()]] - code - gateway/tests/test_cron_jobs_prompts.py
-- [[test_ssh_tailnet_block_has_proxy_command()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[1. Clone the Repository]] - document - docs/operations/raspberry-pi.md
+- [[2. Install Docker]] - document - docs/operations/raspberry-pi.md
+- [[3. Set Up Secrets]] - document - docs/operations/raspberry-pi.md
+- [[4. Configure AgentShroud]] - document - docs/operations/raspberry-pi.md
+- [[5. Build and Start]] - document - docs/operations/raspberry-pi.md
+- [[6. Verify_1]] - document - docs/operations/raspberry-pi.md
+- [[ARM64 Builds]] - document - docs/operations/raspberry-pi.md
+- [[Container Won't Start_2]] - document - docs/operations/raspberry-pi.md
+- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - document - docs/operations/raspberry-pi.md
+- [[Fresh Install]] - document - docs/operations/raspberry-pi.md
+- [[From Git (tracking main)]] - document - docs/operations/raspberry-pi.md
+- [[From a Tagged Release]] - document - docs/operations/raspberry-pi.md
+- [[Memory and Swap]] - document - docs/operations/raspberry-pi.md
+- [[Out-of-Memory (OOM) Kills]] - document - docs/operations/raspberry-pi.md
+- [[Pi-Specific Notes]] - document - docs/operations/raspberry-pi.md
+- [[Prerequisites_11]] - document - docs/operations/raspberry-pi.md
+- [[Slow Builds_1]] - document - docs/operations/raspberry-pi.md
+- [[Tailscale Remote Access (Optional)]] - document - docs/operations/raspberry-pi.md
+- [[Troubleshooting_36]] - document - docs/operations/raspberry-pi.md
+- [[Updating to Latest Release]] - document - docs/operations/raspberry-pi.md
+- [[seccomp on ARM64]] - document - docs/operations/raspberry-pi.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 568]]
 
 ## Top bridge nodes
-- [[test_cron_jobs_prompts.py]] - degree 9, connects to 1 community
+- [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - degree 7, connects to 1 community

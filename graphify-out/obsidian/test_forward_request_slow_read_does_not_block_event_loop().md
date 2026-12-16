@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[A real production incident a stalled chunked response from a local model…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_20]] - `references` [EXTRACTED]
+- [[asyncio_86]] - `references` [EXTRACTED]
 - [[canary()_1]] - `contains` [EXTRACTED]
-- [[close()]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_18]] - `contains` [EXTRACTED]
-- [[fake_urlopen()_16]] - `indirect_call` [INFERRED]
+- [[close()_5]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_82]] - `contains` [EXTRACTED]
+- [[fake_urlopen()_80]] - `indirect_call` [INFERRED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
-- [[read()_2]] - `contains` [EXTRACTED]
+- [[read()_11]] - `contains` [EXTRACTED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

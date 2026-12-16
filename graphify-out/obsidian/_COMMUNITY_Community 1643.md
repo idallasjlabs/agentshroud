@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1643
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Presentation Content Slide Template]] - image - branding/presentation/content-slide-template-1920x1080.png
+- [[.agentsskillsi-productionREADME]] - document - .agents/skills/i-production/README.md
+- [[Incident Response (INCIDENT)_1]] - document - .agents/skills/i-production/README.md
+- [[Purpose_106]] - document - .agents/skills/i-production/README.md
+- [[Related Skills_36]] - document - .agents/skills/i-production/README.md
+- [[Usage_46]] - document - .agents/skills/i-production/README.md
 
 ## Live Query (requires Dataview plugin)
 

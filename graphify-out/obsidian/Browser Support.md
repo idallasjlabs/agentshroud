@@ -12,6 +12,6 @@ tags:
 # Browser Support
 
 ## Connections
-- [[Browser Extension]] - `contains` [EXTRACTED]
+- [[Browser Extension_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser_Extension

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2419
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_collaborator_internal_tool_output_suppressed_notice_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload internal tool-output suppression string should normalize.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Apple Touch Icon (AgentShroud logo mark)]] - image - branding/favicons/apple-touch-icon.png
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2419
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 845]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 626]]
-
-## Top bridge nodes
-- [[.test_collaborator_internal_tool_output_suppressed_notice_is_normalized_form()]] - degree 4, connects to 3 communities

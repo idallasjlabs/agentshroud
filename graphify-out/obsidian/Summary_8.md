@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "Summary"
-location: "L404"
+community: "MCP / OAuth Environment Configuration Guide"
+location: "L559"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Summary
+  - community/MCP_/_OAuth_Environment_Configuration_Guide
 ---
 
 # Summary
 
 ## Connections
-- [[1.2.4 — releasev1.2.4 (2026-06-29)]] - `contains` [EXTRACTED]
+- [[MCP  OAuth Environment Configuration Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Summary
+#graphify/document #graphify/EXTRACTED #community/MCP_/_OAuth_Environment_Configuration_Guide

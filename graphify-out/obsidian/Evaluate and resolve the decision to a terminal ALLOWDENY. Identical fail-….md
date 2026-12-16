@@ -12,6 +12,6 @@ tags:
 # Evaluate and resolve the decision to a terminal ALLOW/DENY. Identical fail-…
 
 ## Connections
-- [[dot-enforce()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-enforce()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine

@@ -18,7 +18,7 @@ tags:
 - [[TDD — WS-E finding RT-11 (HIGH, deploy) MCP policy engine ships DORMANT.…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `contains` [EXTRACTED]
 - [[TestDefaultPolicyNoMcpServers]] - `contains` [EXTRACTED]
-- [[_write()_1]] - `contains` [EXTRACTED]
+- [[_write()_2]] - `contains` [EXTRACTED]
 - [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
 - [[load_config()]] - `imports` [EXTRACTED]
 - [[mcp_policy.py]] - `imports_from` [EXTRACTED]

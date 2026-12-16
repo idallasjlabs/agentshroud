@@ -12,7 +12,7 @@ tags:
 # seccomp-profiles.md
 
 ## Connections
-- [[Architecture Overview]] - `references` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
 - [[Seccomp Profiles]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Seccomp_Profiles

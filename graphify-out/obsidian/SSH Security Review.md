@@ -15,7 +15,7 @@ tags:
 - [[Comparison Direct SSH vs. AgentShroud SSH Proxy]] - `contains` [EXTRACTED]
 - [[Recommendations for Production Deployment]] - `contains` [EXTRACTED]
 - [[Risk Summary]] - `contains` [EXTRACTED]
-- [[Threat Model_29]] - `contains` [EXTRACTED]
+- [[Threat Model]] - `contains` [EXTRACTED]
 - [[ssh-security-review]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Recommendations_for_Production_Deployment

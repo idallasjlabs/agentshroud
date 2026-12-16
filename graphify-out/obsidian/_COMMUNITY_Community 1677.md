@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1677
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Cron Monthly Chaos Engineering Drill]] - document - docker/bots/openclaw/config/cron/jobs.json
+- [[Project Management (PM)]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Purpose_127]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Related Skills_57]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Usage_67]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[hermesskillsi-pmREADME]] - document - docker/config/hermes/skills/i-pm/README.md
 
 ## Live Query (requires Dataview plugin)
 

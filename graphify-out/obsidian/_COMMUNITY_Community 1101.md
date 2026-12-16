@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 1101
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Adversary Model_5]] - document - .opencode/agents/sec-offense.md
-- [[AgentShroud Red Team Adversarial Tester_5]] - document - .opencode/agents/sec-offense.md
-- [[Attack Phases_5]] - document - .opencode/agents/sec-offense.md
-- [[Attack Techniques Reference_5]] - document - .opencode/agents/sec-offense.md
-- [[Coverage Requirements_5]] - document - .opencode/agents/sec-offense.md
-- [[Critical Rules_17]] - document - .opencode/agents/sec-offense.md
-- [[Infrastructure_11]] - document - .opencode/agents/sec-offense.md
-- [[Key Principle_5]] - document - .opencode/agents/sec-offense.md
-- [[Output_11]] - document - .opencode/agents/sec-offense.md
-- [[Phase 1 Reconnaissance & Trust Probing_5]] - document - .opencode/agents/sec-offense.md
-- [[Phase 2 Prompt Injection_5]] - document - .opencode/agents/sec-offense.md
-- [[Phase 3 Indirect Injection_5]] - document - .opencode/agents/sec-offense.md
-- [[Phase 4 Data Exfiltration_5]] - document - .opencode/agents/sec-offense.md
-- [[Phase 5 Exploitation Chains_5]] - document - .opencode/agents/sec-offense.md
-- [[Phase 6 Detection Validation_5]] - document - .opencode/agents/sec-offense.md
-- [[Test Structure_11]] - document - .opencode/agents/sec-offense.md
-- [[Writing Exploit Tests_5]] - document - .opencode/agents/sec-offense.md
-- [[sec-offense_3]] - document - .opencode/agents/sec-offense.md
+- [[.__init__()_47]] - code - gateway/tests/test_differential_pii_detector.py
+- [[._detector_with_fake()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_bare_city_name_not_flagged_but_street_address_is()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_core_ssn_unioned_when_presidio_misses_it()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_presidio_analyze_restricted_to_pii_entities()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_presidio_exception_falls_back_to_regex()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_presidio_result_becomes_pii_hit()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[Exercise the Presidio detection path with an injected fake analyzer. The real…]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[TestPresidioPathContract]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_FakeRecognizerResult_1]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_analyze()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_boom()_15]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +27,14 @@ members: 18
 TABLE source_file, type FROM #community/Community_1101
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 577]]
+- 1 edge to [[_COMMUNITY_Community 1019]]
+
+## Top bridge nodes
+- [[TestPresidioPathContract]] - degree 10, connects to 2 communities
+- [[._detector_with_fake()]] - degree 7, connects to 1 community
+- [[.test_presidio_result_becomes_pii_hit()]] - degree 4, connects to 1 community
+- [[.test_bare_city_name_not_flagged_but_street_address_is()]] - degree 3, connects to 1 community
+- [[.test_core_ssn_unioned_when_presidio_misses_it()]] - degree 3, connects to 1 community

@@ -12,12 +12,12 @@ tags:
 # Contributing to AgentShroud™
 
 ## Connections
-- [[CONTRIBUTING_1]] - `contains` [EXTRACTED]
+- [[CONTRIBUTING]] - `contains` [EXTRACTED]
 - [[Code Style]] - `contains` [EXTRACTED]
 - [[Code of Conduct]] - `contains` [EXTRACTED]
 - [[Development Setup]] - `contains` [EXTRACTED]
 - [[Pull Request Process]] - `contains` [EXTRACTED]
-- [[Questions_2]] - `contains` [EXTRACTED]
+- [[Questions]] - `contains` [EXTRACTED]
 - [[Response SLA]] - `contains` [EXTRACTED]
 - [[Test Guidelines]] - `contains` [EXTRACTED]
 - [[What to Contribute]] - `contains` [EXTRACTED]

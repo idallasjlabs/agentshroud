@@ -12,16 +12,16 @@ tags:
 # ledger.py
 
 ## Connections
-- [[Config Keys Read_3]] - `contains` [EXTRACTED]
-- [[Database Schema]] - `contains` [EXTRACTED]
-- [[Environment Variables Used_3]] - `contains` [EXTRACTED]
-- [[Function Details_5]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To_3]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_7]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes_3]] - `contains` [EXTRACTED]
-- [[Purpose_8]] - `contains` [EXTRACTED]
-- [[Related_7]] - `contains` [EXTRACTED]
-- [[Responsibilities_7]] - `contains` [EXTRACTED]
+- [[Config Keys Read_5]] - `contains` [EXTRACTED]
+- [[Database Schema_2]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_7]] - `contains` [EXTRACTED]
+- [[Function Details_24]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_5]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_27]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_6]] - `contains` [EXTRACTED]
+- [[Purpose_147]] - `contains` [EXTRACTED]
+- [[Related_31]] - `contains` [EXTRACTED]
+- [[Responsibilities_31]] - `contains` [EXTRACTED]
 - [[ledger.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ledgerpy

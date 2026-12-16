@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "TeamsConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/TeamsConfig
 ---
 
 # field_validator
 
 ## Connections
-- [[dot-expand_key_path()]] - `references` [EXTRACTED]
-- [[dot-expand_known_hosts()]] - `references` [EXTRACTED]
+- [[dot-coerce_members()]] - `references` [EXTRACTED]
+- [[dot-normalise_topics()]] - `references` [EXTRACTED]
+- [[dot-validate_mode()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

@@ -12,7 +12,7 @@ tags:
 # update-conduit-push.sh script
 
 ## Connections
-- [[die()_3]] - `calls` [EXTRACTED]
+- [[die()]] - `calls` [EXTRACTED]
 - [[install_ref()]] - `calls` [EXTRACTED]
 - [[installed_ref()]] - `calls` [EXTRACTED]
 - [[installed_status()]] - `calls` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[pulse_state()]] - `calls` [EXTRACTED]
 - [[restart_and_wait()]] - `calls` [EXTRACTED]
 - [[rollback()_1]] - `calls` [EXTRACTED]
-- [[say()_1]] - `calls` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
 - [[update-conduit-push.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/update-conduit-pushsh

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2182
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Hermes — Podcast Production Orchestrator_1]] - document - docker/config/hermes/skills/i-hermes/README.md
-- [[Purpose_49]] - document - docker/config/hermes/skills/i-hermes/README.md
-- [[README_54]] - document - docker/config/hermes/skills/i-hermes/README.md
-- [[Related Skills_67]] - document - docker/config/hermes/skills/i-hermes/README.md
-- [[Usage_71]] - document - docker/config/hermes/skills/i-hermes/README.md
+- [[AgentShroud Secure Chat Interface (static HTMLJS)]] - code - gateway/ingest_api/static/chat.html
+- [[sendMessage() JS — POST forward from browser chat UI]] - code - gateway/ingest_api/static/chat.html
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2182
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-
-## Top bridge nodes
-- [[Hermes — Podcast Production Orchestrator_1]] - degree 5, connects to 1 community

@@ -1,43 +1,38 @@
 ---
 type: community
-members: 30
+members: 25
 ---
 
 # Community 450
 
-**Members:** 30 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Action requires approval but none granted_1]] - document - .agents/skills/browser/SKILL.md
-- [[Browser timeout_1]] - document - .agents/skills/browser/SKILL.md
-- [[CAPTCHA detected_1]] - document - .agents/skills/browser/SKILL.md
-- [[Rate limit exceeded_1]] - document - .agents/skills/browser/SKILL.md
-- [[URL not in allowlist_1]] - document - .agents/skills/browser/SKILL.md
-- [[1. Always Specify Risk Level_1]] - document - .agents/skills/browser/SKILL.md
-- [[2. Use Allowlisting Liberally_1]] - document - .agents/skills/browser/SKILL.md
-- [[3. Take Screenshots for Audit Trail_1]] - document - .agents/skills/browser/SKILL.md
-- [[4. Handle CAPTCHAs Gracefully_1]] - document - .agents/skills/browser/SKILL.md
-- [[5. Never Extract Credentials_1]] - document - .agents/skills/browser/SKILL.md
-- [[Approval Integration_1]] - document - .agents/skills/browser/SKILL.md
-- [[Audit Logging_1]] - document - .agents/skills/browser/SKILL.md
-- [[Best Practices_2]] - document - .agents/skills/browser/SKILL.md
-- [[Browser — Secure Browser Automation_2]] - document - .agents/skills/browser/SKILL.md
-- [[Click Element_1]] - document - .agents/skills/browser/SKILL.md
-- [[Core Security Principles_1]] - document - .agents/skills/browser/SKILL.md
-- [[Example Apple ID Creation (Semi-Automated)_1]] - document - .agents/skills/browser/SKILL.md
-- [[Extract Data_1]] - document - .agents/skills/browser/SKILL.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_1]] - document - .agents/skills/browser/SKILL.md
-- [[Fill Form_1]] - document - .agents/skills/browser/SKILL.md
-- [[Limitations_1]] - document - .agents/skills/browser/SKILL.md
-- [[Navigate to URL_1]] - document - .agents/skills/browser/SKILL.md
-- [[Risk Levels_1]] - document - .agents/skills/browser/SKILL.md
-- [[SKILL_4]] - document - .agents/skills/browser/SKILL.md
-- [[Security Architecture_1]] - document - .agents/skills/browser/SKILL.md
-- [[Security Configuration_1]] - document - .agents/skills/browser/SKILL.md
-- [[Security Guarantees_1]] - document - .agents/skills/browser/SKILL.md
-- [[Take Screenshot_1]] - document - .agents/skills/browser/SKILL.md
-- [[Troubleshooting_4]] - document - .agents/skills/browser/SKILL.md
-- [[Usage_8]] - document - .agents/skills/browser/SKILL.md
+- [[1) v0.8.0 Baseline Delivery (Documented)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[2) Additional v0.8.0 Stabilization Work (Current Execution Cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[3) Verification Evidence (Current Cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[4) v0.8.0 Done Gate — 2026-03-14 Status]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[5) Items Still Remaining (Tracked Separately)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[5) Notes]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[6) Owner Readout — Daily Telegram Validation Checklist]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[A. Startup + baseline]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[AgentShroud v0.8.0 Watchtower — Execution Summary (Draft)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Assessmentquality loop support delivered]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[B. Collaborator onboarding]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Bot container verification (2026-03-14)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[C. Command contract (role split)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[D. Egress behavior]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Delivered capability groups (baseline)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[E. Leak-safety checks]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Executive Summary_10]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[F. Rate-limit UX]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[G. Daily evidence capture]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Gateway regression suites]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[P0P1 Fixes Applied (2026-03-14 cycle)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Security assessment (V8-7 quality loop pass — 2026-03-14)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Targeted stabilization tests addedexercised]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[Telegram securityUX hardening delivered]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[v0.8.0-execution-summary-draft]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
 
 ## Live Query (requires Dataview plugin)
 

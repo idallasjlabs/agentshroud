@@ -16,6 +16,6 @@ tags:
 - [[3.2 Test from Container]] - `contains` [EXTRACTED]
 - [[3.3 Test via OpenClaw chat Endpoint]] - `contains` [EXTRACTED]
 - [[3.4 Verify End-to-End Message Flow]] - `contains` [EXTRACTED]
-- [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
+- [[AgentShroud Recovery Plan v0.4.0_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/PHASE_3_iMESSAGE_INTEGRATION_TEST

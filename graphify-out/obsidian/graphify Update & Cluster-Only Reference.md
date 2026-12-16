@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/graphify/references/update.md"
 type: "document"
-community: "sunday-scan.sh"
+community: "graphify Skill"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/sunday-scansh
+  - community/graphify_Skill
 ---
 
 # graphify Update & Cluster-Only Reference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[graphify Skill]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/sunday-scansh
+#graphify/document #graphify/EXTRACTED #community/graphify_Skill

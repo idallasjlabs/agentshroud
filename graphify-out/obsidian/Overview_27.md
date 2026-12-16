@@ -1,18 +1,17 @@
 ---
-source_file: "docs/ssh-capability.md"
+source_file: "docs/api/api-reference.md"
 type: "document"
-community: "SSH Capability Architecture Document"
-location: "L3"
+community: "Integration Guide"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SSH_Capability_Architecture_Document
+  - community/Integration_Guide
 ---
 
 # Overview
 
 ## Connections
-- [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
-- [[SSH Capability — Architecture Document]] - `contains` [EXTRACTED]
+- [[AgentShroud v1.3.0_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SSH_Capability_Architecture_Document
+#graphify/document #graphify/EXTRACTED #community/Integration_Guide

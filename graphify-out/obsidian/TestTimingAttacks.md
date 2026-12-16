@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "TestHTTPSecurity"
+community: "lifespan.py"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHTTPSecurity
+  - community/lifespanpy
 ---
 
 # TestTimingAttacks
@@ -24,4 +24,4 @@ tags:
 - [[TokenValidator]] - `uses` [INFERRED]
 - [[test_security_audit_advanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHTTPSecurity
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

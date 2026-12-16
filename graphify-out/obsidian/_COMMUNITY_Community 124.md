@@ -1,65 +1,59 @@
 ---
 type: community
-members: 52
+members: 46
 ---
 
 # Community 124
 
-**Members:** 52 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[.__init__()_4]] - code - gateway/approval_queue/group_router.py
-- [[._build_group_reply_text()]] - code - gateway/approval_queue/group_router.py
-- [[._build_owner_dm_text()]] - code - gateway/approval_queue/group_router.py
-- [[._default_send()]] - code - gateway/approval_queue/group_router.py
-- [[.extract_group_chat_id()]] - code - gateway/approval_queue/group_router.py
-- [[.is_group_context()]] - code - gateway/approval_queue/group_router.py
-- [[.route_approval()]] - code - gateway/approval_queue/group_router.py
-- [[.test_default_send_stub_returns_ok()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_dm_approval_no_group_side_effect()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_dm_approval_routes_only_to_owner()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_extract_chat_id_from_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_extract_chat_id_returns_none_for_non_group()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_is_group_context_false_for_collab_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_is_group_context_false_for_default()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_is_group_context_true_for_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_route_approval_auto_detects_group_context()]] - code - gateway/tests/test_group_approval_routing.py
-- [[.test_router_works_without_send_fn()]] - code - gateway/tests/test_group_approval_routing.py
-- [[Any_1]] - code - gateway/approval_queue/group_router.py
-- [[ApprovalRequest_1]] - code - gateway/approval_queue/group_router.py
-- [[Build the group thread reply notification text.]] - rationale - gateway/approval_queue/group_router.py
-- [[Build the owner DM notification text.]] - rationale - gateway/approval_queue/group_router.py
-- [[Cover the no-op _default_send stub used when no transport is injected.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[DM approval must not send any message to a group chat ID.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[DM-context approvals must not trigger group notifications.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Extract the raw chat_id from a group-{chat_id} agent_id.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Extract the raw chat_id from a group-{chat_id} agent_id.          Returns None i]] - rationale - gateway/approval_queue/group_router.py
-- [[GroupApprovalRouter]] - code - gateway/approval_queue/group_router.py
-- [[GroupApprovalRouter must correctly distinguish group vs DM context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[GroupApprovalRouter wired with a mock Telegram send function.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[GroupApprovalRouter._default_send returns {ok True} without raising.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Mock async Telegram sendMessage to capture DM and group notifications.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[No-op send stub — used when no transport is injected.]] - rationale - gateway/approval_queue/group_router.py
-- [[Return (router, sent_list) tuple for assertion convenience.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Return True if agent_id represents a Telegram group workspace.]] - rationale - gateway/approval_queue/group_router.py
-- [[Route an approval notification to the appropriate recipients.          Routing l]] - rationale - gateway/approval_queue/group_router.py
-- [[Router with no send_message_fn uses the default stub (no network calls).]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Routes approval notifications to owner DM and (optionally) group thread.      Ar]] - rationale - gateway/approval_queue/group_router.py
-- [[TestDMApprovalOwnerOnly]] - code - gateway/tests/test_group_approval_routing.py
-- [[TestGroupApprovalRouterContextDetection]] - code - gateway/tests/test_group_approval_routing.py
-- [[TestGroupApprovalRouterDefaultSend]] - code - gateway/tests/test_group_approval_routing.py
-- [[When group_chat_id is None, only the owner receives a notification.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[agent_id starting with 'collab-' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[agent_id starting with 'group-' is recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[agent_id='default' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[extract_group_chat_id returns None for non-group agent IDs.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[gatewayapproval_queuegroup_router.py (group-{chatId} agent-id scheme, referenced)]] - code - gateway/approval_queue/group_router.py
-- [[group_router.py (GroupApprovalRouter)]] - code - gateway/approval_queue/group_router.py
-- [[mock_send_message()]] - code - gateway/tests/test_group_approval_routing.py
-- [[route_approval auto-detects group context when group_chat_id not explicitly pass]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[router()]] - code - gateway/tests/test_group_approval_routing.py
-- [[router_with_sent()]] - code - gateway/tests/test_group_approval_routing.py
-- [[test_group_approval_routing.py]] - code - gateway/tests/test_group_approval_routing.py
+- [[A non-400 HTTP error (e.g. 500) is a real failure, not the OpenClaw no-…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A single corrupted SSE line logs a warning and is skipped — it must not abort…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A stream that goes straight to 'done' with no sentence events (e.g. everything…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Agents with no streaming-compatible chat_path (OpenClaw) get a 400 from the…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build a mock httpx.Response usable as the yield value of a mocked…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[LISTEN → binary PCM → END → STT → forwardstream → TTS → PCM + END → idle.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Regression a single-sentence reply still produces exactly one synthesize call.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[SSE keepalive comments (' ...') and blank lines are ignored, not treated as…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Sentence-chunked TTS synthesize() is called once per sentence; all PCM arrives…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[__aenter__()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[__aexit__()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[__init__()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[_aiter_lines()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream POSTs to forwardstream and yields each sentence event as…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream must POST to forwardstream with streamtrue, not the old…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream must yield a spoken fallback string and log a WARNING when…]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_mock_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_synthesize()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_synthesize()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[_sse_body()]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_1]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_2]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_3]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_4]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_5]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_6]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_7]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_12]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_14]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_15]] - code - gateway/tests/test_voice_gateway.py
+- [[mock_stream()_16]] - code - gateway/tests/test_voice_gateway.py
+- [[stream()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_read_timeout_returns_fallback()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_empty_stream_yields_nothing()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_non_400_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_non_streaming_agent_returns_telegram_notice()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_posts_to_forward_stream_endpoint()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_yields_sentences_in_order()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_uses_structured_timeout()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_full_utterance_state_sequence()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_one_sentence_reply_unchanged()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_sentence_chunked_tts_calls_synthesize_per_sentence()]] - code - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,11 +63,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 30]]
+- 14 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 33]]
+- 8 edges to [[_COMMUNITY_Community 403]]
+- 7 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[GroupApprovalRouter]] - degree 23, connects to 1 community
-- [[test_group_approval_routing.py]] - degree 11, connects to 1 community
-- [[TestGroupApprovalRouterContextDetection]] - degree 10, connects to 1 community
-- [[TestDMApprovalOwnerOnly]] - degree 6, connects to 1 community
-- [[TestGroupApprovalRouterDefaultSend]] - degree 6, connects to 1 community
+- [[test_ws_one_sentence_reply_unchanged()]] - degree 8, connects to 3 communities
+- [[test_call_agent_stream_empty_stream_yields_nothing()]] - degree 7, connects to 3 communities
+- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - degree 7, connects to 3 communities
+- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - degree 7, connects to 3 communities
+- [[test_call_agent_stream_yields_sentences_in_order()]] - degree 7, connects to 3 communities

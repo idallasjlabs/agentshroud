@@ -12,10 +12,10 @@ tags:
 # render_output_lines()
 
 ## Connections
-- [[dot-new()_2]] - `calls` [EXTRACTED]
+- [[dot-new()]] - `calls` [EXTRACTED]
 - [[OutputFormat]] - `references` [EXTRACTED]
 - [[String]] - `references` [EXTRACTED]
-- [[Value_5]] - `references` [EXTRACTED]
+- [[Value_3]] - `references` [EXTRACTED]
 - [[Vec]] - `references` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[print_output()]] - `calls` [EXTRACTED]

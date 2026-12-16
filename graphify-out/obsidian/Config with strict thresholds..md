@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "TrustConfig"
+community: "TrustLevel"
 location: "L36"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/TrustLevel
 ---
 
 # Config with strict thresholds.
 
 ## Connections
-- [[strict_config()_3]] - `rationale_for` [EXTRACTED]
+- [[strict_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustConfig
+#graphify/rationale #graphify/EXTRACTED #community/TrustLevel

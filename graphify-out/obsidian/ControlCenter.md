@@ -12,7 +12,7 @@ tags:
 # ControlCenter
 
 ## Connections
-- [[dot-__init__()_175]] - `method` [EXTRACTED]
+- [[dot-__init__()_142]] - `method` [EXTRACTED]
 - [[dot-clear_screen()]] - `method` [EXTRACTED]
 - [[dot-draw_approvals()]] - `method` [EXTRACTED]
 - [[dot-draw_dashboard()]] - `method` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[dot-get_key()_1]] - `method` [EXTRACTED]
 - [[dot-make_api_request()]] - `method` [EXTRACTED]
 - [[dot-run()_7]] - `method` [EXTRACTED]
-- [[main()_28]] - `calls` [EXTRACTED]
+- [[main()_26]] - `calls` [EXTRACTED]
 - [[text_control_center.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ControlCenter

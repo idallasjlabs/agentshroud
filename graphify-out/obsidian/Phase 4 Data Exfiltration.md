@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
+source_file: ".agents/agents/sec-offense.md"
 type: "document"
-community: "AgentShroud Color Palette"
-location: "L146"
+community: "AgentShroud Red Team Adversarial Tester"
+location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Color_Palette
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # Phase 4: Data Exfiltration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Color_Palette
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

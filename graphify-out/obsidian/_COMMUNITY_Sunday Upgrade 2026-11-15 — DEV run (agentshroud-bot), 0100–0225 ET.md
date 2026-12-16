@@ -8,23 +8,23 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[1. Summary line_9]] - document - reports/upgrade-2026-11-15.md
-- [[2. Environment mapping_9]] - document - reports/upgrade-2026-11-15.md
+- [[1. Summary line_6]] - document - reports/upgrade-2026-11-15.md
+- [[2. Environment mapping_7]] - document - reports/upgrade-2026-11-15.md
 - [[3. Upgrade table (latest via scriptsdiscover_upstream_versions.py, 2026-11-15 ~0105 ET)]] - document - reports/upgrade-2026-11-15.md
 - [[3a. Per-component change report_2]] - document - reports/upgrade-2026-11-15.md
 - [[3a. Per-component change report_3]] - document - reports/upgrade-2026-11-15.md
 - [[3b. Not updated this run — plan]] - document - reports/upgrade-2026-11-15.md
-- [[3b. Not updated this run — plan for the week_3]] - document - reports/upgrade-2026-11-15.md
+- [[3b. Not updated this run — plan for the week_1]] - document - reports/upgrade-2026-11-15.md
+- [[4. Security findings_6]] - document - reports/upgrade-2026-11-15.md
 - [[4. Security findings_7]] - document - reports/upgrade-2026-11-15.md
-- [[4. Security findings_8]] - document - reports/upgrade-2026-11-15.md
-- [[5. Verification evidence_8]] - document - reports/upgrade-2026-11-15.md
+- [[5. Verification evidence_6]] - document - reports/upgrade-2026-11-15.md
 - [[5. Verification evidence (trimmed)]] - document - reports/upgrade-2026-11-15.md
-- [[6. Breaking changes  needs human_3]] - document - reports/upgrade-2026-11-15.md
+- [[6. Breaking changes  needs human_2]] - document - reports/upgrade-2026-11-15.md
 - [[6. Needs human  follow-ups]] - document - reports/upgrade-2026-11-15.md
-- [[7. Rollback_3]] - document - reports/upgrade-2026-11-15.md
-- [[7. Rollback_4]] - document - reports/upgrade-2026-11-15.md
-- [[8. Time_2]] - document - reports/upgrade-2026-11-15.md
-- [[8. Time_3]] - document - reports/upgrade-2026-11-15.md
+- [[7. Rollback_5]] - document - reports/upgrade-2026-11-15.md
+- [[7. Rollback_6]] - document - reports/upgrade-2026-11-15.md
+- [[8. Time_4]] - document - reports/upgrade-2026-11-15.md
+- [[8. Time_5]] - document - reports/upgrade-2026-11-15.md
 - [[ADDENDUM — second DEV session, 0400 ET onward (written mid-run; superseded by final summary if one follows)]] - document - reports/upgrade-2026-11-15.md
 - [[Arm-2 CVE triage (`triage-cve-mitigations.py --apply`) and WazuhSOC alert review — NOT RUN. Target Mon 2026-11-16.]] - document - reports/upgrade-2026-11-15.md
 - [[Attempt 4 (0401–0517) — exit FAIL, auto-rolled back]] - document - reports/upgrade-2026-11-15.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "test_edge_pipeline.py"
+community: "test_soc_edge.py"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/test_soc_edgepy
 ---
 
 # ._visible_tools()
@@ -17,4 +17,4 @@ tags:
 - [[EdgeCallPipeline]] - `method` [EXTRACTED]
 - [[VendorProfile]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

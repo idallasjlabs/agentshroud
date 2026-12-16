@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-ui/SKILL.md"
+source_file: ".omp/agents/i-ui.md"
 type: "document"
-community: "Community 320"
-location: "L217"
+community: "Community 408"
+location: "L219"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_408
 ---
 
 # Breakpoints (mobile-first)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Responsive Layout System_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_320
+#graphify/document #graphify/EXTRACTED #community/Community_408

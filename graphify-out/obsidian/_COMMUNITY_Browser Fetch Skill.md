@@ -9,10 +9,10 @@ members: 6
 
 ## Members
 - [[Browser Fetch Skill]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Features_1]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Security_14]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Usage_32]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Use Cases_1]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Features]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Security_8]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Usage_15]] - document - skills/custom/browser-fetch/SKILL.md
+- [[Use Cases_2]] - document - skills/custom/browser-fetch/SKILL.md
 - [[browser-fetchSKILL]] - document - skills/custom/browser-fetch/SKILL.md
 
 ## Live Query (requires Dataview plugin)

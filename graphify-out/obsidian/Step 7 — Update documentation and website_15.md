@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
+source_file: ".opencode/agents/i-odev.md"
 type: "document"
-community: "Community 651"
-location: "L250"
+community: "Community 500"
+location: "L251"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_651
+  - community/Community_500
 ---
 
 # Step 7 — Update documentation and website
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_15]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_651
+#graphify/document #graphify/EXTRACTED #community/Community_500

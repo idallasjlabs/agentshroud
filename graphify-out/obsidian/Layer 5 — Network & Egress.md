@@ -12,6 +12,6 @@ tags:
 # Layer 5 — Network & Egress
 
 ## Connections
-- [[Security Architecture]] - `contains` [EXTRACTED]
+- [[Security Architecture_11]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Policy

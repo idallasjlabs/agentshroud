@@ -14,6 +14,5 @@ tags:
 - [[check_hermes()]] - `references` [EXTRACTED]
 - [[check_openclaw()]] - `references` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `references` [EXTRACTED]
-- [[sunday-upgrade.sh (remote-control launcher)]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/check-vendor-compatsh

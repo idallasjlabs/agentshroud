@@ -8,44 +8,44 @@ members: 38
 **Members:** 38 nodes
 
 ## Members
-- [[AgentShroud Brand Guidelines]] - document - branding/README.md
-- [[AgentShroud Transparent Logo (SVG)]] - image - branding/logos/svg/logo-transparent.svg
-- [[AgentShroud™ Brand Guidelines]] - document - BRAND.md
-- [[AgentShroud™ Brand Guidelines_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Available Formats]] - document - branding/README.md
-- [[BRAND]] - document - BRAND.md
-- [[BRAND_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Brand Colors]] - document - branding/README.md
-- [[Brand Identity]] - document - BRAND.md
-- [[Brand Identity_2]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Color Palette]] - document - branding/README.md
-- [[Colors]] - document - BRAND.md
-- [[Colors_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Communication Templates_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Directory Structure]] - document - branding/README.md
-- [[Do's]] - document - branding/README.md
-- [[Don'ts]] - document - branding/README.md
-- [[Elevator pitch]] - document - BRAND.md
-- [[File Formats]] - document - branding/README.md
-- [[Key Messaging]] - document - BRAND.md
-- [[License]] - document - BRAND.md
-- [[License_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Logo Usage]] - document - BRAND.md
-- [[Logo Usage_1]] - document - branding/README.md
-- [[Logo Usage_3]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Logos]] - document - branding/README.md
-- [[Need Help]] - document - branding/README.md
-- [[One-liner]] - document - BRAND.md
-- [[Primary Color]] - document - branding/README.md
-- [[Social Handles]] - document - BRAND.md
-- [[Social Handles_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Trademark]] - document - BRAND.md
-- [[Trademark_1]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[Typography_1]] - document - branding/README.md
-- [[Usage Guidelines]] - document - branding/README.md
-- [[Voice & Tone_6]] - document - BRAND.md
-- [[Voice & Tone_10]] - document - docker/config/openclaw/workspace/BRAND.md
-- [[What it is NOT]] - document - BRAND.md
+- [[.test_alert_callbacks()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_approval_system()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_basic_tool_call_tracking()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_global_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_initialization()_5]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_normal_tool_sequences_allowed()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_pattern_configuration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_rapid_file_enumeration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_to_http_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_read_to_message_exfiltration()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_risk_score_calculation()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_session_cleanup()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_session_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_time_window_expiry()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[Test alert callback functionality._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test approval system interface.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test basic tool call tracking functionality.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test cases for ToolChainAnalyzer class.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test cleanup of old sessions._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of config file access → outbound pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of exec → network communication pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of rapid file enumeration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of read → HTTP exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test detection of read → message exfiltration pattern.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test getting global statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test getting session statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test proper initialization of ToolChainAnalyzer.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test risk score calculation for detected chains.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that chain length limits are respected.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that credential access → outbound tools are blocked.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
+- [[TestToolChainAnalyzer_1]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,17 +55,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 231]]
-- 3 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 615]]
-- 2 edges to [[_COMMUNITY_Community 976]]
-- 1 edge to [[_COMMUNITY_Community 195]]
-- 1 edge to [[_COMMUNITY_Community 1260]]
-- 1 edge to [[_COMMUNITY_Community 547]]
-- 1 edge to [[_COMMUNITY_Community 1365]]
+- 4 edges to [[_COMMUNITY_Community 712]]
+- 3 edges to [[_COMMUNITY_Community 490]]
+- 1 edge to [[_COMMUNITY_Community 1890]]
 
 ## Top bridge nodes
-- [[AgentShroud™ Brand Guidelines]] - degree 31, connects to 4 communities
-- [[AgentShroud™ Brand Guidelines_1]] - degree 29, connects to 4 communities
-- [[Trademark]] - degree 4, connects to 2 communities
-- [[AgentShroud Brand Guidelines]] - degree 8, connects to 1 community
+- [[TestToolChainAnalyzer_1]] - degree 27, connects to 3 communities

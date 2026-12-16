@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2027
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Deployment Matrix  (Direct to Prod)_5]] - document - .opencode/agents/i-cicd.md
-- [[GitHub Actions Best Practices_5]] - document - .opencode/agents/i-cicd.md
-- [[Quality Gates  (execution order)_5]] - document - .opencode/agents/i-cicd.md
-- [[Review Flags  (block the merge)_5]] - document - .opencode/agents/i-cicd.md
-- [[Role_191]] - document - .opencode/agents/i-cicd.md
-- [[Skill CICD Pipeline Advisor (CICD)_5]] - document - .opencode/agents/i-cicd.md
-- [[i-cicd_3]] - document - .opencode/agents/i-cicd.md
+- [[Auto-Compaction]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Context Management]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Manual Controls]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +18,9 @@ members: 7
 TABLE source_file, type FROM #community/Community_2027
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1427]]
+
+## Top bridge nodes
+- [[Context Management]] - degree 3, connects to 1 community

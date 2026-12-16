@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/browser_security.py"
+source_file: "gateway/tests/test_gateway_email_service.py"
 type: "code"
-community: "BrowserSecurityGuard"
-location: "L96"
+community: "GatewayEmailService"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BrowserSecurityGuard
+  - community/GatewayEmailService
 ---
 
 # .__init__()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `method` [EXTRACTED]
+- [[_FakeSmtp]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard
+#graphify/code #graphify/EXTRACTED #community/GatewayEmailService

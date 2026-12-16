@@ -22,7 +22,7 @@ members: 47
 - [[Docker Test]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 - [[Git Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 - [[GitHub Integration Test]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Important Notes_1]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Important Notes]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 - [[Next Steps After Setup]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 - [[Node.js (for OpenClaw & AgentShroud)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 - [[Performance Test]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
@@ -67,7 +67,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_docsREADME]]
 - 1 edge to [[_COMMUNITY_Performance Considerations]]
 - 1 edge to [[_COMMUNITY_Important Notes]]
-- 1 edge to [[_COMMUNITY_Troubleshooting_3]]
+- 1 edge to [[_COMMUNITY_Troubleshooting_1]]
 - 1 edge to [[_COMMUNITY_Phase 2 Development Tools]]
 
 ## Top bridge nodes

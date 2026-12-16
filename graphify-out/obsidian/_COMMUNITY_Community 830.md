@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 830
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AGENTS_2]] - document - docker/config/openclaw/AGENTS.md
-- [[AgentShroud™ — OpenClaw Local-Model Tool-Use Instructions]] - document - docker/config/openclaw/AGENTS.md
-- [[Approved Tools and Their Arguments]] - document - docker/config/openclaw/AGENTS.md
-- [[Critical Rules for Local Models]] - document - docker/config/openclaw/AGENTS.md
-- [[Example Multi-Step Tool Use]] - document - docker/config/openclaw/AGENTS.md
-- [[Failover Behaviour (Local Mode)]] - document - docker/config/openclaw/AGENTS.md
-- [[Tool Invocation Format]] - document - docker/config/openclaw/AGENTS.md
-- [[bash]] - document - docker/config/openclaw/AGENTS.md
-- [[file_read]] - document - docker/config/openclaw/AGENTS.md
-- [[file_write]] - document - docker/config/openclaw/AGENTS.md
-- [[send_message]] - document - docker/config/openclaw/AGENTS.md
-- [[web_search]] - document - docker/config/openclaw/AGENTS.md
+- [[.agentsagentssec-defense]] - document - .agents/agents/sec-defense.md
+- [[AgentShroud Blue Team Security Auditor]] - document - .agents/agents/sec-defense.md
+- [[Audit Procedure]] - document - .agents/agents/sec-defense.md
+- [[Critical Rules]] - document - .agents/agents/sec-defense.md
+- [[Heat Map Legend]] - document - .agents/agents/sec-defense.md
+- [[Infrastructure]] - document - .agents/agents/sec-defense.md
+- [[Loss Categories]] - document - .agents/agents/sec-defense.md
+- [[Methodology]] - document - .agents/agents/sec-defense.md
+- [[Output Format_4]] - document - .agents/agents/sec-defense.md
+- [[Phase 1 Code-Level Module Audit]] - document - .agents/agents/sec-defense.md
+- [[Phase 2 Heat Map Reconstruction]] - document - .agents/agents/sec-defense.md
+- [[Phase 3 Integration Gap Analysis]] - document - .agents/agents/sec-defense.md
+- [[Phase 4 Configuration Audit]] - document - .agents/agents/sec-defense.md
+- [[Phase 5 Steve Hay's Specific Probes]] - document - .agents/agents/sec-defense.md
+- [[Unsafe Control Actions (UCAs)]] - document - .agents/agents/sec-defense.md
 
 ## Live Query (requires Dataview plugin)
 

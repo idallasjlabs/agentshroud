@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 1136
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Endpoints (Inferred)]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[Key Features]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[Purpose_174]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[Related Notes_14]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[When Used]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[installer.py_2]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
-- [[installer.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[Apple Notes CLI]] - document - skills/openclaw/apple-notes/SKILL.md
+- [[Bear Notes]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Common Commands_2]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Configuration_24]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Getting a Bear Token]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Notes_10]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[Options]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[apple-notesSKILL]] - document - skills/openclaw/apple-notes/SKILL.md
+- [[bear-notesSKILL]] - document - skills/openclaw/bear-notes/SKILL.md
+- [[grizzly CLI (Bear notes)]] - concept - skills/openclaw/bear-notes/SKILL.md
+- [[memo CLI (antoniorodrmemo)]] - concept - skills/openclaw/apple-notes/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "server.py"
+community: "soc_dashboard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/soc_dashboard
 ---
 
 # Request
 
 ## Connections
-- [[firmware_bin()]] - `references` [EXTRACTED]
+- [[soc_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/soc_dashboard

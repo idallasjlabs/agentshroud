@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 2070"
-location: "L151"
+community: "Community 284"
+location: "L152"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2070
+  - community/Community_284
 ---
 
 # FY26 Cost Reduction Context
@@ -19,4 +19,4 @@ tags:
 - [[Savings Levers (Ranked by Impact)_6]] - `contains` [EXTRACTED]
 - [[Target 40% Full-Year Reduction on Global Services Resources_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2070
+#graphify/document #graphify/EXTRACTED #community/Community_284

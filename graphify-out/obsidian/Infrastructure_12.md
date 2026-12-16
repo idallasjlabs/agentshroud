@@ -1,17 +1,17 @@
 ---
-source_file: "docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md"
+source_file: "docker/config/hermes/skills/i-sec-defense/SKILL.md"
 type: "document"
-community: "Community 521"
-location: "L98"
+community: "Community 849"
+location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_521
+  - community/Community_849
 ---
 
 # Infrastructure
 
 ## Connections
-- [[Architecture_2]] - `contains` [EXTRACTED]
+- [[AgentShroud Blue Team Security Auditor_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_521
+#graphify/document #graphify/EXTRACTED #community/Community_849

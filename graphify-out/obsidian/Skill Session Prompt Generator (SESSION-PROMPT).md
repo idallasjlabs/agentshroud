@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/i-session-prompt.md"
+source_file: ".github/agents/i-session-prompt.agent.md"
 type: "document"
 community: "Workflow: Survey → Draft → Inject → Confirm"
-location: "L8"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,11 +12,11 @@ tags:
 # Skill: Session Prompt Generator (SESSION-PROMPT)
 
 ## Connections
-- [[dot-agentsagentsi-session-prompt]] - `contains` [EXTRACTED]
 - [[Re-injection Command (for reference)]] - `contains` [EXTRACTED]
-- [[Role_36]] - `contains` [EXTRACTED]
+- [[Role_2]] - `contains` [EXTRACTED]
 - [[Rules]] - `contains` [EXTRACTED]
-- [[Trigger_1]] - `contains` [EXTRACTED]
+- [[Trigger]] - `contains` [EXTRACTED]
 - [[Workflow Survey → Draft → Inject → Confirm]] - `contains` [EXTRACTED]
+- [[i-session-prompt.agent]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

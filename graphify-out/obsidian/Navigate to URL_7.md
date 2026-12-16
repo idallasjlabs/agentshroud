@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
+source_file: ".omp/agents/browser.md"
 type: "document"
-community: "Community 277"
-location: "L57"
+community: "Community 327"
+location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_327
 ---
 
 # Navigate to URL
 
 ## Connections
-- [[Usage_103]] - `contains` [EXTRACTED]
+- [[Usage_113]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_277
+#graphify/document #graphify/EXTRACTED #community/Community_327

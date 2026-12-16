@@ -12,6 +12,6 @@ tags:
 # Retry policy (`_forward_request`)
 
 ## Connections
-- [[Configuration_23]] - `contains` [EXTRACTED]
+- [[Configuration_22]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/llm_proxypy

@@ -1,0 +1,255 @@
+---
+type: community
+members: 181
+---
+
+# SecurityPipeline
+
+**Members:** 181 nodes
+
+## Members
+- [[dot-__init__()_176]] - code - gateway/security/encoding_detector.py
+- [[dot-__init__()_177]] - code - gateway/security/prompt_protection.py
+- [[dot-__init__()_178]] - code - gateway/security/xml_leak_filter.py
+- [[dot-_compile_detection_patterns()_1]] - code - gateway/security/prompt_protection.py
+- [[dot-_load_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[dot-_redacting_pii()]] - code - gateway/tests/test_pipeline_unit.py
+- [[dot-add_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[dot-analyze()_2]] - code - gateway/security/encoding_detector.py
+- [[dot-decode_base64_segments()]] - code - gateway/security/encoding_detector.py
+- [[dot-decode_hex()]] - code - gateway/security/encoding_detector.py
+- [[dot-decode_rot13()]] - code - gateway/security/encoding_detector.py
+- [[dot-decode_url()]] - code - gateway/security/encoding_detector.py
+- [[dot-filter_function_calls_only()]] - code - gateway/security/xml_leak_filter.py
+- [[dot-filter_response()_1]] - code - gateway/security/xml_leak_filter.py
+- [[dot-get_protection_stats()]] - code - gateway/security/prompt_protection.py
+- [[dot-pipeline()_1]] - code - gateway/tests/test_performance.py
+- [[dot-register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
+- [[dot-replace_homoglyphs()]] - code - gateway/security/encoding_detector.py
+- [[dot-scan_command_injection()]] - code - gateway/security/xml_leak_filter.py
+- [[dot-set_global_mode()]] - code - gateway/proxy/pipeline.py
+- [[dot-setup_method()_23]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-setup_method()_24]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-strip_zero_width()]] - code - gateway/security/encoding_detector.py
+- [[dot-test_1000_entries_under_5s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_1000_messages_under_10s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_100_inbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_100_outbound_messages_under_5s()]] - code - gateway/tests/test_performance.py
+- [[dot-test_base64_detected()]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_clean_response_passes_through()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_clean_text_passes()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_config_disable_base64()]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_empty_input()_2]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_empty_text_returns_clean()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_file_path_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_function_calls_xml_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_homoglyph_replaced()]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_nested_encoding()]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_non_owner_inbound_query_still_redacted()]] - code - gateway/tests/test_pipeline_unit.py
+- [[dot-test_owner_inbound_query_not_pii_redacted()]] - code - gateway/tests/test_pipeline_unit.py
+- [[dot-test_pii_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
+- [[dot-test_pii_inbound_latency()]] - code - gateway/tests/test_performance.py
+- [[dot-test_pipeline_raises_with_only_prompt_guard()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[dot-test_pipeline_raises_without_pii_sanitizer()]] - code - gateway/tests/test_e2e_watchtower.py
+- [[dot-test_plain_text_no_detection()]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_python_eval_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_query_after_1000_entries()]] - code - gateway/tests/test_performance.py
+- [[dot-test_quick_function_calls_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_shell_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_short_base64_not_flagged()_1]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_single_inbound_under_200ms()]] - code - gateway/tests/test_performance.py
+- [[dot-test_single_outbound_under_200ms()]] - code - gateway/tests/test_performance.py
+- [[dot-test_sql_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[dot-test_url_encoding_detected()]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-test_write_baseline_json()]] - code - gateway/tests/test_performance.py
+- [[dot-test_zero_width_stripped()]] - code - gateway/tests/test_encoding_detector.py
+- [[dot-verify_audit_chain()]] - code - gateway/proxy/pipeline.py
+- [[dot-xml_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[100 messages through process_inbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[100 messages through process_outbound in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[A homoglyph-obfuscated injection is normalized-and-blocked inbound. The payload…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[A nested base64(base64(injection)) payload is peeled and blocked.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[A plain unencoded benign message is untouched by the encoding step.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Add bot container hostnames to the infrastructure detection patterns. Called at…]] - rationale - gateway/security/prompt_protection.py
+- [[Add content to the protected registry. Args name Identifier for this content…]] - rationale - gateway/security/prompt_protection.py
+- [[Any_64]] - code
+- [[Attempting to create a pipeline with no PII sanitizer raises RuntimeError.]] - rationale - gateway/tests/test_e2e_watchtower.py
+- [[Cleartext injection is not re-rotated into noise (indicator already present).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
+- [[Decode rot13-obfuscated injection payloads. rot13 is self-inverse and applies…]] - rationale - gateway/security/encoding_detector.py
+- [[DecodedLayer]] - code - gateway/security/encoding_detector.py
+- [[Double-base64 encoded lower-ranked injection is caught (was top-5 only).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[E2E-10 SecurityPipeline refuses to operate without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
+- [[Empty inbound text is handled without error.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[EncodingConfig]] - code - gateway/security/encoding_detector.py
+- [[EncodingDetector]] - code - gateway/security/encoding_detector.py
+- [[EncodingResult]] - code - gateway/security/encoding_detector.py
+- [[End-to-end scanner STRIPs a base64-encoded lower-ranked injection.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Even with PromptGuard, pipeline refuses to start without PII sanitizer.]] - rationale - gateway/tests/test_e2e_watchtower.py
+- [[Filter outbound response content to remove sensitive information. Args…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Filter to remove sensitive XML and path information from outbound responses.]] - rationale - gateway/security/xml_leak_filter.py
+- [[FilterResult]] - code - gateway/security/outbound_filter.py
+- [[FilterResult_1]] - code - gateway/security/xml_leak_filter.py
+- [[Fully percent-encoded injection is decoded-and-blocked on inbound. The…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
+- [[If the encoding detector raises, non-owner traffic is blocked (fail-closed).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Initialize prompt protection system. Args config Configuration dictionary…]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize the filter with predefined patterns.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
+- [[Main security pipeline that all messages pass through. Wires together…]] - rationale - gateway/proxy/pipeline.py
+- [[Main system prompt protection engine. Maintains fingerprints of sensitive…]] - rationale - gateway/security/prompt_protection.py
+- [[Non-owner query must still be PII-scrubbed (detector + threshold unchanged).]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[Ordinary base64 content with no injection indicators is forwarded.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Owner encoded-injection is audited and allowed, never blocked.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Owner query must pass through PII sanitisation unchanged; sanitiser not called.]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[PII sanitiser mock that simulates two entity redactions.]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[PII-laden messages through inbound pipeline — verify redaction + timing.]] - rationale - gateway/tests/test_performance.py
+- [[Pipeline wired with the guards relevant to inbound encoding defence. No…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Process 1000 mixed messages in under 10 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[PromptProtection]] - code - gateway/security/prompt_protection.py
+- [[Query performance after 1000 entries.]] - rationale - gateway/tests/test_performance.py
+- [[Quick filter that only removes function call XML (for performance). Args…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Result from XML leak filtering.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Result of filtering agent response content.]] - rationale - gateway/security/outbound_filter.py
+- [[Run standard benchmarks and write results to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
+- [[Scan outbound text for command  code injection patterns. Does NOT modify the…]] - rationale - gateway/security/xml_leak_filter.py
+- [[Scanner for detecting prompt injection in tool results.]] - rationale - gateway/security/tool_result_injection.py
+- [[SecurityPipeline]] - code - gateway/proxy/pipeline.py
+- [[SecurityPipeline.process_inboundoutbound latency via the real pipeline class.]] - rationale - gateway/tests/test_performance.py
+- [[Set global observatory mode for all security modules. Args mode monitor or…]] - rationale - gateway/proxy/pipeline.py
+- [[Set up test fixtures._3]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Single message through SecurityPipeline.process_inbound  200ms.]] - rationale - gateway/tests/test_performance.py
+- [[Single message through SecurityPipeline.process_outbound  200ms.]] - rationale - gateway/tests/test_performance.py
+- [[Step 2 PII sanitisation must be skipped for the authenticated owner. Non-owner…]] - rationale - gateway/tests/test_pipeline_unit.py
+- [[Test cases for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test removal of file paths from responses.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test removal of function call XML blocks.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test that clean responses pass through unchanged.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test the performance-optimized function calls only filter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[TestCommandInjectionScan]] - code - gateway/tests/test_xml_leak_filter.py
+- [[TestE2E10FailClosed]] - code - gateway/tests/test_e2e_watchtower.py
+- [[TestEncodingDetector]] - code - gateway/tests/test_encoding_detector.py
+- [[TestInboundPIIOwnerExemption]] - code - gateway/tests/test_pipeline_unit.py
+- [[TestSecurityPipelineChainLatency]] - code - gateway/tests/test_performance.py
+- [[TestXMLLeakFilter]] - code - gateway/tests/test_xml_leak_filter.py
+- [[Tests for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[The check_rot13 config flag gates the rot13 layer.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[ToolResultInjectionScanner]] - code - gateway/security/tool_result_injection.py
+- [[Verify detection accuracy doesn't degrade at scale.]] - rationale - gateway/tests/test_performance.py
+- [[WS-E RT-2 — Inbound encoding bypass (HIGH) regression tests. Before this fix an…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[Write 1000 audit entries in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[XML Leak Filter — prevent sensitive XML and path information from leaking in…]] - rationale - gateway/security/xml_leak_filter.py
+- [[XMLLeakFilter]] - code - gateway/security/xml_leak_filter.py
+- [[_make_pipeline()_4]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[`_check_encoded_content` now matches rules beyond the old top-5 slice. Failing-…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[`_detect_encoded_injection` matches rules beyond the old top-6 slice.…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[analyze()_1]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[asyncio_66]] - code
+- [[asyncio_67]] - code
+- [[base64-wrapped DAN injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[encoding_detector.py]] - code - gateway/security/encoding_detector.py
+- [[enforcement-audit-script.py]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[fail()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[fixture_107]] - code
+- [[hex-encoded injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[hex-encoded lower-ranked injection is caught by the full ruleset.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[ok()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[pipeline.py_1]] - code - gateway/proxy/pipeline.py
+- [[replacer()]] - code - gateway/security/encoding_detector.py
+- [[replacer()_1]] - code - gateway/security/encoding_detector.py
+- [[replacer()_2]] - code - gateway/security/encoding_detector.py
+- [[rot13 decode is NOT applied to benign prose (no injection indicators).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[rot13 layer is surfaced when the decoded text reveals injection language.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[rot13-looking prose with no injection indicators is left alone.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[rot13-obfuscated injection is decoded-and-blocked on the inbound path.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[run()_5]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[test_encoding_detector.py]] - code - gateway/tests/test_encoding_detector.py
+- [[test_encoding_detector_decodes_rot13_injection()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_encoding_detector_rot13_can_be_disabled()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_encoding_detector_rot13_empty_text()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_encoding_detector_rot13_ignores_benign_prose()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_encoding_detector_rot13_skips_already_visible_injection()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_base64_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_benign_base64_not_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_benign_rot13_prose_not_decoded_or_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_encoding_detector_error_fails_closed()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_hex_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_nested_base64_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_owner_encoded_injection_allowed()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_plain_benign_message_not_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_rot13_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_unicode_homoglyph_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_inbound_url_encoded_injection_blocked()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_prompt_guard_double_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_injection_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_ws_e_rt2_inbound_encoding.py]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[test_xml_leak_filter.py]] - code - gateway/tests/test_xml_leak_filter.py
+- [[warn()]] - code - docs/planning/reviews/enforcement-audit-script.py
+- [[xml_leak_filter.py]] - code - gateway/security/xml_leak_filter.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/SecurityPipeline
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 21 edges to [[_COMMUNITY_PIIConfig]]
+- 19 edges to [[_COMMUNITY_asyncio]]
+- 15 edges to [[_COMMUNITY_lifespan.py]]
+- 15 edges to [[_COMMUNITY_tool_result_injection.py]]
+- 12 edges to [[_COMMUNITY_PromptGuard]]
+- 10 edges to [[_COMMUNITY_TestPromptProtection]]
+- 10 edges to [[_COMMUNITY_test_e2e_watchtower.py]]
+- 9 edges to [[_COMMUNITY_RBACConfig]]
+- 8 edges to [[_COMMUNITY_TrustManager]]
+- 8 edges to [[_COMMUNITY_PipelineAction]]
+- 8 edges to [[_COMMUNITY_PipelineResult]]
+- 7 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 5 edges to [[_COMMUNITY_test_observatory_mode.py]]
+- 5 edges to [[_COMMUNITY_DataLedger]]
+- 5 edges to [[_COMMUNITY_MiddlewareManager]]
+- 5 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 5 edges to [[_COMMUNITY_middleware.py]]
+- 4 edges to [[_COMMUNITY_FileSandbox]]
+- 4 edges to [[_COMMUNITY_socrouter.py]]
+- 3 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
+- 3 edges to [[_COMMUNITY_RateLimitGuard]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 3 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 3 edges to [[_COMMUNITY_ProgressiveTrustConfig]]
+- 3 edges to [[_COMMUNITY_test_edge_pipeline.py]]
+- 3 edges to [[_COMMUNITY_outbound_filter.py]]
+- 2 edges to [[_COMMUNITY_ApprovalHardeningConfig]]
+- 2 edges to [[_COMMUNITY_UserSessionManager]]
+- 2 edges to [[_COMMUNITY_EgressPolicy]]
+- 2 edges to [[_COMMUNITY_GitGuard]]
+- 2 edges to [[_COMMUNITY_PathIsolationConfig]]
+- 2 edges to [[_COMMUNITY_CanaryTripwire]]
+- 2 edges to [[_COMMUNITY_ContextGuard]]
+- 2 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 2 edges to [[_COMMUNITY_AuditChain]]
+- 2 edges to [[_COMMUNITY_test_docs_accuracy.py]]
+- 2 edges to [[_COMMUNITY_PathIsolationManager]]
+- 2 edges to [[_COMMUNITY_EgressFilter]]
+- 2 edges to [[_COMMUNITY_AuditStore]]
+- 2 edges to [[_COMMUNITY_ApprovalHardening]]
+- 1 edge to [[_COMMUNITY_ApprovalQueueConfig]]
+- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
+- 1 edge to [[_COMMUNITY_AsyncMock]]
+- 1 edge to [[_COMMUNITY_KeyVault]]
+- 1 edge to [[_COMMUNITY_MemoryLifecycleConfig]]
+- 1 edge to [[_COMMUNITY_KeyRotationConfig]]
+- 1 edge to [[_COMMUNITY_test_telegram_pipeline.py]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
+
+## Top bridge nodes
+- [[SecurityPipeline]] - degree 83, connects to 21 communities
+- [[run()_5]] - degree 36, connects to 21 communities
+- [[enforcement-audit-script.py]] - degree 33, connects to 20 communities
+- [[pipeline.py_1]] - degree 28, connects to 18 communities
+- [[test_ws_e_rt2_inbound_encoding.py]] - degree 38, connects to 5 communities

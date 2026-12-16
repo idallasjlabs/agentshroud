@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PathIsolationManager"
+community: "make_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PathIsolationManager
+  - community/make_event
 ---
 
 # fixture
 
 ## Connections
-- [[dot-config()]] - `references` [EXTRACTED]
-- [[dot-manager()]] - `references` [EXTRACTED]
-- [[dot-temp_dir()]] - `references` [EXTRACTED]
+- [[bus()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/make_event

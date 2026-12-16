@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2146
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types]] - document - .agents/skills/i-code-reviewer/SKILL.md
-- [[SKILL_18]] - document - .agents/skills/i-code-reviewer/SKILL.md
-- [[Skill Code review and impact analysis (Pre-commit)]] - document - .agents/skills/i-code-reviewer/SKILL.md
-- [[Steps]] - document - .agents/skills/i-code-reviewer/SKILL.md
+- [[Skill bdd_4]] - document - docker/config/openclaw/skills/i-bdd/SKILL.md
+- [[openclawskillsi-bddSKILL]] - document - docker/config/openclaw/skills/i-bdd/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

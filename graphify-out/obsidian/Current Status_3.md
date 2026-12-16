@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/HTTP_PROXY.md"
+source_file: "docs/api/README.md"
 type: "document"
-community: "HTTP_PROXY / HTTPS_PROXY"
-location: "L22"
+community: "API Documentation"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HTTP_PROXY_/_HTTPS_PROXY
+  - community/API_Documentation
 ---
 
 # Current Status
 
 ## Connections
-- [[HTTP_PROXY  HTTPS_PROXY]] - `contains` [EXTRACTED]
+- [[API Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HTTP_PROXY_/_HTTPS_PROXY
+#graphify/document #graphify/EXTRACTED #community/API_Documentation

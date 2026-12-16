@@ -12,6 +12,6 @@ tags:
 # MCPPermissionManager.get_trust_level(agent_id)
 
 ## Connections
-- [[Function Details_8]] - `contains` [EXTRACTED]
+- [[Function Details_27]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

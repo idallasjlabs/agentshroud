@@ -1,21 +1,20 @@
 ---
 source_file: "docker/config/hermes/skills/i-athena/README.md"
 type: "document"
-community: "Community 2178"
+community: "Community 1665"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2178
+  - community/Community_1665
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[Purpose_38]] - `contains` [EXTRACTED]
-- [[README_43]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[Related Skills_56]] - `contains` [EXTRACTED]
+- [[Purpose_119]] - `contains` [EXTRACTED]
+- [[Related Skills_49]] - `contains` [EXTRACTED]
 - [[Usage_59]] - `contains` [EXTRACTED]
+- [[hermesskillsi-athenaREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2178
+#graphify/document #graphify/EXTRACTED #community/Community_1665

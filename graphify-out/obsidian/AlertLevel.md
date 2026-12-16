@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-_trigger_alert()]] - `references` [EXTRACTED]
 - [[Alert severity levels.]] - `rationale_for` [EXTRACTED]
-- [[Enum_19]] - `inherits` [EXTRACTED]
+- [[Enum_14]] - `inherits` [EXTRACTED]
 - [[TestMultiTurnTracker]] - `uses` [INFERRED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
-- [[str_10]] - `inherits` [EXTRACTED]
+- [[str_6]] - `inherits` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

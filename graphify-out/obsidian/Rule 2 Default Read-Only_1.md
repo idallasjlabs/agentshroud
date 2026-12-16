@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/aws.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
 community: "AWS Cloud Management & FinOps Agent"
-location: "L43"
+location: "L41"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Rule 2: Default Read-Only
 
 ## Connections
-- [[Operating Rules (Non-Negotiable)_8]] - `contains` [EXTRACTED]
+- [[Operating Rules (Non-Negotiable)_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 698
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[API Call Structure_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Apollo — Audio Systems Producer_10]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Audio Quality Settings_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Error Handling_14]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Input Requirements_70]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Output_14]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Primary API Text-to-Dialogue_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Quality Checklist_63]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Quick Mode Create Podcast API_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Role_257]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[SKILL_140]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Script Parsing_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Technical Specification_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
-- [[Voice Configuration_7]] - document - docker/config/openclaw/skills/i-apollo/SKILL.md
+- [[4 Architectural Gaps (No Existing Module)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[AgentShroud v0.7.0 — Red Team Remediation Plan]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Critical Finding]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Implementation Notes_1]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Loss Categories_9]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Red Team Engagement Plan (Pending)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Source]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Sprint 1 Enforce-by-Default (R-02, R-03)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Sprint 2 Outbound Information Filter (R-01)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Sprint 3 Human-in-the-Loop (R-08, R-09)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Sprint 4 Per-User Session Isolation (R-04, R-05)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Sprint 5 Separation of Privilege (R-06, R-07)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Sprint 6 Credential Isolation (R-10, R-11, R-12)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Tier 1 Must-Have (Deployment Blockers) — v0.7.0 Scope]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Tier 2 Should-Have (Compliance Enablers) — v0.7.x or v0.8.0]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Tier 3 Nice-to-Have — v0.9.0+]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[v0.6.0 → v0.7.0 Delta]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[v0.7.0-remediation-plan]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +33,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_698
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Apollo — Audio Systems Producer_10]] - degree 7, connects to 1 community

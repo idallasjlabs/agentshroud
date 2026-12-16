@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 543
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Architecture_7]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Audit Methodology]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Colima VM Networking]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Container Security Audit — AgentShroud v0.8.0]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Controls Summary]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Findings & Mitigations]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Items Pending Image Rebuild]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[container-security-audit-v0.8.0]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🔴 C1 SSH Config Bypass (`-F devnull`)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🔴 C2 Raw TCP to Host Port 22]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🔴 C3 PID1 Environment Readable (`proc1environ`)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H1 Writable `~.ssh` Directory]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H2 Secrets in Environment Variables]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H3 `resolv.conf` Leaks DNS Architecture]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H4 All Internal Container Ports Reachable]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟡 M1 `apt` Available (Permissions Blocked)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟡 M2 `perl` and `bash` Available as Interpreters]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟡 M3 `proc1ns` Namespace Files Visible]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[._add_disclosure_event()]] - code - gateway/security/multi_turn_tracker.py
+- [[._analyze_agent_response()]] - code - gateway/security/multi_turn_tracker.py
+- [[._analyze_user_message()]] - code - gateway/security/multi_turn_tracker.py
+- [[._check_thresholds()]] - code - gateway/security/multi_turn_tracker.py
+- [[._normalize_query()]] - code - gateway/security/multi_turn_tracker.py
+- [[._score_message_patterns()]] - code - gateway/security/multi_turn_tracker.py
+- [[._score_response_patterns()]] - code - gateway/security/multi_turn_tracker.py
+- [[._trigger_alert()]] - code - gateway/security/multi_turn_tracker.py
+- [[.track_message()]] - code - gateway/security/multi_turn_tracker.py
+- [[A single disclosure event in a session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Add a disclosure event to the session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Analyze agent response for potential information leaks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Analyze user message for disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Check session score against thresholds and take action.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Context tracking for a single session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[DisclosureEvent]] - code - gateway/security/multi_turn_tracker.py
+- [[Normalize query for repeated query detection.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Score agent response for potential leaks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Score message based on disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[SessionContext_1]] - code - gateway/security/multi_turn_tracker.py
+- [[Track a message and response pair for disclosure analysis. Args session_id…]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Trigger alert callbacks.]] - rationale - gateway/security/multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,8 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 357]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 10 edges to [[_COMMUNITY_Community 544]]
+- 4 edges to [[_COMMUNITY_Community 1233]]
 
 ## Top bridge nodes
-- [[Container Security Audit — AgentShroud v0.8.0]] - degree 9, connects to 2 communities
+- [[._add_disclosure_event()]] - degree 8, connects to 2 communities
+- [[._trigger_alert()]] - degree 5, connects to 2 communities
+- [[SessionContext_1]] - degree 10, connects to 1 community
+- [[._analyze_user_message()]] - degree 7, connects to 1 community
+- [[.track_message()]] - degree 7, connects to 1 community

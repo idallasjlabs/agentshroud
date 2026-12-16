@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditStore"
+community: "generate_branding_assets.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditStore
+  - community/generate_branding_assetspy
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_177]] - `references` [EXTRACTED]
+- [[ensure()]] - `references` [EXTRACTED]
+- [[save()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditStore
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_proxy_gemini_translation_failure_falls_through_gracefully"
+community: "test_dashboard.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_proxy_gemini_translation_failure_falls_through_gracefully
+  - community/test_dashboardpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_proxy_gemini_translation_failure_falls_through_gracefully()]] - `references` [EXTRACTED]
-- [[test_proxy_rewrites_gemini_via_openai_path()]] - `references` [EXTRACTED]
+- [[test_auth_dependency_invalid_scheme()]] - `references` [EXTRACTED]
+- [[test_auth_dependency_invalid_token()]] - `references` [EXTRACTED]
+- [[test_auth_dependency_missing_header()]] - `references` [EXTRACTED]
+- [[test_auth_dependency_valid_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_proxy_gemini_translation_failure_falls_through_gracefully
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

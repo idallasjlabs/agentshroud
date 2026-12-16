@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-mc.md"
+source_file: ".cursor/agents/i-mc.md"
 type: "document"
 community: "GSDE&G Development Master Checklist"
 location: "L8"
@@ -12,7 +12,7 @@ tags:
 # GSDE&G Development Master Checklist
 
 ## Connections
-- [[dot-agentsagentsi-mc]] - `contains` [EXTRACTED]
+- [[dot-cursoragentsi-mc]] - `contains` [EXTRACTED]
 - [[Emergency Hotfix_1]] - `contains` [EXTRACTED]
 - [[Phase 1 · Plan & Branch  → `ggSKILL.md`_1]] - `contains` [EXTRACTED]
 - [[Phase 2 · TDD  → `tddSKILL.md`_1]] - `contains` [EXTRACTED]

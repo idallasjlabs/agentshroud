@@ -12,6 +12,6 @@ tags:
 # Management Dashboard Router — `gateway/web/management.py` (prefix `/manage`)
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mainpy

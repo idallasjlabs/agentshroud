@@ -12,6 +12,6 @@ tags:
 # List boards
 
 ## Connections
-- [[Usage_19]] - `contains` [EXTRACTED]
+- [[Usage]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Usage

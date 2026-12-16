@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-production.agent.md"
+source_file: ".agents/agents/i-production.md"
 type: "document"
 community: "Phase 3: MITIGATE (Rollback First!)"
-location: "L11"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,10 +12,10 @@ tags:
 # Skill: Incident Response (INCIDENT)
 
 ## Connections
+- [[dot-agentsagentsi-production]] - `contains` [EXTRACTED]
 - [[Incident Response Workflow]] - `contains` [EXTRACTED]
 - [[Post-Incident]] - `contains` [EXTRACTED]
-- [[Role_2]] - `contains` [EXTRACTED]
+- [[Role_228]] - `contains` [EXTRACTED]
 - [[Severity Matrix]] - `contains` [EXTRACTED]
-- [[i-production.agent]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 539
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Configuration  Environment Variables_24]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Function Details_42]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Generic Key Patterns Detected]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Key Classes  Functions_45]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyLeakDetector.scan_outbound(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.check_value_match(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.get_audit_log()]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.get_key(name, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.redact(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.rotate_key(name, new_value)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.store_key(name, value, scopes)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Purpose_163]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Related_49]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Responsibilities_47]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Threat Model_18]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[key_vault.py_2]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[key_vault.py_1]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[AgentShroud Security Scripts Reference]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Alerting]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Automation Examples]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Best Practices_17]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[CICD Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Daily Security Check (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Logging]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 1 freeze]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 2 shutdown]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 3 disconnect (⚠️ DANGEROUS)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Monitoring Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[PrometheusGrafana]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[SECURITY_SCRIPTS_REFERENCE]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Script Permissions]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Troubleshooting_56]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Weekly Compliance Scan (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[killswitch.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[killswitch.sh doesn't confirm]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[scan.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[scan.sh reports missing OpenSCAP]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[verify-security.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[verify-security.sh fails]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +37,9 @@ members: 18
 TABLE source_file, type FROM #community/Community_539
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 508]]
+
+## Top bridge nodes
+- [[SECURITY_SCRIPTS_REFERENCE]] - degree 2, connects to 1 community

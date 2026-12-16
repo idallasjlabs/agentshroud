@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
 community: "asyncio"
-location: "L1752"
+location: "L840"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # _fake_send()
 
 ## Connections
-- [[dot-test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - `contains` [EXTRACTED]
+- [[dot-test_openclaw_zero_stays_silent()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

@@ -26,8 +26,8 @@ tags:
 - [[TestWorkspaceAccessPreserved]] - `contains` [EXTRACTED]
 - [[enforce_config()]] - `contains` [EXTRACTED]
 - [[file_sandbox.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[middleware_manager()]] - `contains` [EXTRACTED]
-- [[strict_sandbox()]] - `contains` [EXTRACTED]
+- [[strict_sandbox()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_privilege_separationpy

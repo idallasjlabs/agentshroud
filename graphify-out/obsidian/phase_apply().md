@@ -2,7 +2,7 @@
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
 community: "sunday-upgrade-apply.sh"
-location: "L999"
+location: "L1111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -25,17 +25,20 @@ tags:
 - [[_container_is_up()]] - `calls` [EXTRACTED]
 - [[_dirty_build_files()]] - `calls` [EXTRACTED]
 - [[_ensure_build_space()]] - `calls` [EXTRACTED]
+- [[_guard_docker_connections()]] - `calls` [EXTRACTED]
 - [[_hermes_container()]] - `calls` [EXTRACTED]
+- [[_mark_phase()]] - `calls` [EXTRACTED]
 - [[_mutating()]] - `calls` [EXTRACTED]
 - [[_wait_for_docker()]] - `calls` [EXTRACTED]
 - [[asb up fullhermes]] - `references` [EXTRACTED]
-- [[err()]] - `calls` [EXTRACTED]
-- [[log()_1]] - `calls` [EXTRACTED]
+- [[err()_2]] - `calls` [EXTRACTED]
+- [[log()_11]] - `calls` [EXTRACTED]
 - [[phase_apply build loop calls the guard every iteration]] - `references` [EXTRACTED]
 - [[sunday-upgrade-apply main sequence]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 - [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
 - [[sunday_dev_handoff_gate()]] - `calls` [EXTRACTED]
-- [[warn()_2]] - `calls` [EXTRACTED]
+- [[sunday_run_built_image_gate()]] - `calls` [EXTRACTED]
+- [[warn()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sunday-upgrade-applysh

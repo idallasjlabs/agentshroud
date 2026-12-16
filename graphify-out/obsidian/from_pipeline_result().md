@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "Severity"
+community: "soc/models.py"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/soc/modelspy
 ---
 
 # from_pipeline_result()
 
 ## Connections
 - [[dot-blocked()]] - `indirect_call` [INFERRED]
-- [[Any_35]] - `references` [EXTRACTED]
+- [[Any_64]] - `references` [EXTRACTED]
 - [[Convert a PipelineResult to SecurityEvent.]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `calls` [EXTRACTED]
-- [[Severity]] - `uses` [INFERRED]
+- [[Severity_1]] - `uses` [INFERRED]
 - [[event_adapter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

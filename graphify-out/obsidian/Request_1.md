@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "fastapi.md"
+community: "server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/serverpy
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()_1]] - `references` [EXTRACTED]
-- [[decide_approval()]] - `references` [EXTRACTED]
-- [[list_pending_approvals()_1]] - `references` [EXTRACTED]
-- [[submit_approval_request()]] - `references` [EXTRACTED]
+- [[firmware_bin()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fastapimd
+#graphify/code #graphify/EXTRACTED #community/serverpy

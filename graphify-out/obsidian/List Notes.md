@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/SKILL.md"
+source_file: ".agents/agents/icloud.md"
 type: "document"
 community: "iCloud Services"
-location: "L105"
+location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED

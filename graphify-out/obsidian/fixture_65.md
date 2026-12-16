@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SharedMemoryManager"
+community: "KillSwitchConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/KillSwitchConfig
 ---
 
 # fixture
 
 ## Connections
-- [[rbac()_3]] - `references` [EXTRACTED]
-- [[session_mgr()]] - `references` [EXTRACTED]
-- [[smm()_1]] - `references` [EXTRACTED]
-- [[tmp_workspace()_2]] - `references` [EXTRACTED]
+- [[config()]] - `references` [EXTRACTED]
+- [[dispatcher()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig

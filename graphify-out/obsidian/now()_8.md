@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_audit_archive.py"
+source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "archive_old_events"
-location: "L50"
+community: ".test_gives_up_and_marks_sent_after_max_retries"
+location: "L1826"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/archive_old_events
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
 # now()
 
 ## Connections
-- [[fixture_102]] - `references` [EXTRACTED]
-- [[test_audit_archive.py]] - `contains` [EXTRACTED]
+- [[dot-test_gives_up_and_marks_sent_after_max_retries()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

@@ -1,135 +1,126 @@
 ---
 type: community
-members: 122
+members: 113
 ---
 
 # Community 23
 
-**Members:** 122 nodes
+**Members:** 113 nodes
 
 ## Members
-- [[.__init__()_87]] - code - gateway/security/egress_approval.py
-- [[._append_decision()]] - code - gateway/security/egress_approval.py
-- [[._assess_risk()]] - code - gateway/security/egress_approval.py
-- [[._check_existing_rule()]] - code - gateway/security/egress_approval.py
-- [[._load_rules()]] - code - gateway/security/egress_approval.py
-- [[._rule_to_dict()]] - code - gateway/security/egress_approval.py
-- [[._save_rules()]] - code - gateway/security/egress_approval.py
-- [[.add_rule()]] - code - gateway/security/egress_approval.py
-- [[.approval_queue()]] - code - gateway/tests/test_egress_approval.py
-- [[.approve()]] - code - gateway/security/egress_approval.py
-- [[.cleanup_expired()_2]] - code - gateway/security/egress_approval.py
-- [[.deny()]] - code - gateway/security/egress_approval.py
-- [[.from_dict()_6]] - code - gateway/security/egress_approval.py
-- [[.get_all_rules()]] - code - gateway/security/egress_approval.py
-- [[.get_decision_log()]] - code - gateway/security/egress_approval.py
-- [[.get_emergency_status()]] - code - gateway/security/egress_approval.py
-- [[.get_pending_requests()]] - code - gateway/security/egress_approval.py
-- [[.log_external_decision()]] - code - gateway/security/egress_approval.py
-- [[.matches()]] - code - gateway/security/egress_approval.py
-- [[.mock_app_state()]] - code - gateway/tests/test_egress_approval.py
-- [[.mock_auth()]] - code - gateway/tests/test_egress_approval.py
-- [[.preload_permanent_rules()]] - code - gateway/security/egress_approval.py
-- [[.remove_rule()]] - code - gateway/security/egress_approval.py
-- [[.request_approval()]] - code - gateway/security/egress_approval.py
-- [[.revoke_decision()]] - code - gateway/security/egress_approval.py
-- [[.set_emergency_block_all()]] - code - gateway/security/egress_approval.py
-- [[.set_event_bus()_1]] - code - gateway/security/egress_approval.py
-- [[.temp_rules_file()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_add_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_allowlist_persistence()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approval_flow_once()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approval_flow_permanent()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approval_flow_session()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approve_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_denial_flow()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_deny_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_denylist_persistence()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_emergency_block_all_denies_requests()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_existing_rule_bypass()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_get_egress_rules_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_basic()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_cap()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_different_agent_same_domain()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_log_external_decision_throttle_same_agent_domain()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_pending_requests_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_remove_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_risk_assessment_green()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_risk_assessment_red()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_risk_assessment_yellow()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_rule_management()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_session_rules_not_persisted()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_timeout_behavior()]] - code - gateway/tests/test_egress_approval.py
-- [[.to_dict()_8]] - code - gateway/security/egress_approval.py
-- [[Add or modify an egress rule.          Args             domain Target domain]] - rationale - gateway/security/egress_approval.py
-- [[Append an entry to the capped decision audit log (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Approve a pending egress request.          Args             request_id ID of r]] - rationale - gateway/security/egress_approval.py
-- [[Assess risk level for a domainport combination.          Returns             R]] - rationale - gateway/security/egress_approval.py
-- [[Check if domain matches an existing rule.]] - rationale - gateway/security/egress_approval.py
-- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Create temporary rules file for testing.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Decision log is capped at 500 entries.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Defines who an egress rule applies to.      kind values       all   — applies]] - rationale - gateway/security/egress_approval.py
-- [[Deny a pending egress request.          Args             request_id ID of requ]] - rationale - gateway/security/egress_approval.py
-- [[Different agent_ids for the same domain each produce their own log entry.]] - rationale - gateway/tests/test_egress_approval.py
-- [[EgressApprovalQueue]] - code - gateway/security/egress_approval.py
-- [[EgressRequest]] - code - gateway/security/egress_approval.py
-- [[EgressRule]] - code - gateway/security/egress_approval.py
-- [[EgressScope]] - code - gateway/security/egress_approval.py
-- [[Emergency block-all should deny all new approval requests.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Enabledisable emergency global egress deny.]] - rationale - gateway/security/egress_approval.py
-- [[Get all rules (permanent and session) with scope information.]] - rationale - gateway/security/egress_approval.py
-- [[Get emergency block-all state.]] - rationale - gateway/security/egress_approval.py
-- [[Get list of pending approval requests.]] - rationale - gateway/security/egress_approval.py
-- [[Initialize the approval queue.          Args             rules_file Path to pe]] - rationale - gateway/security/egress_approval.py
-- [[Load rules from persistent storage.]] - rationale - gateway/security/egress_approval.py
-- [[Log an automatic allowdeny from EgressFilter.check() (non-interactive).]] - rationale - gateway/security/egress_approval.py
-- [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Mock authentication dependency.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Pre-approve known service domains at startup without interactive prompts.]] - rationale - gateway/security/egress_approval.py
-- [[Public risk assessment helper for managementAPI surfaces.]] - rationale - gateway/security/egress_approval.py
-- [[Remove an egress rule.          Args             domain Domain to remove rule]] - rationale - gateway/security/egress_approval.py
-- [[Remove expired session rules and timed-out requests.]] - rationale - gateway/security/egress_approval.py
-- [[Represents a pending egress approval request.]] - rationale - gateway/security/egress_approval.py
-- [[Represents an egress allowdeny rule.]] - rationale - gateway/security/egress_approval.py
-- [[Request approval for egress to a domainport.          Args             domain]] - rationale - gateway/security/egress_approval.py
-- [[Return True if this scope applies to the given user context.]] - rationale - gateway/security/egress_approval.py
-- [[Return recent approvaldenial decisions (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Revoke an active rule associated with a decision log entry (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Risk assessment levels for egress requests.]] - rationale - gateway/security/egress_approval.py
-- [[RiskLevel_3]] - code - gateway/security/egress_approval.py
-- [[Save rules to persistent storage.]] - rationale - gateway/security/egress_approval.py
-- [[Second call within 1 hour for the same (agent_id, domain) is suppressed.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Set optional event bus for approval telemetry.]] - rationale - gateway/security/egress_approval.py
-- [[Test DELETE manageegressrules{domain} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test GET manageegresspending endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test GET manageegressrules endpoint.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test POST manageegressapprove{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test POST manageegressdeny{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test POST manageegressrules endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test adding and removing rules.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with one-time approval.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with permanent rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with session rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test cleanup of expired pending requests.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test denial flow with rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test request timeout behavior.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for high-risk targets.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for known-safe domains.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for unknown domains on standard ports.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test suite for EgressApprovalQueue functionality.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test suite for egress approval API endpoints.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that allowlist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that denylist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that existing rules bypass the approval queue.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that session rules are not persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
-- [[TestEgressApprovalAPI]] - code - gateway/tests/test_egress_approval.py
-- [[TestEgressApprovalQueue]] - code - gateway/tests/test_egress_approval.py
-- [[Thread-safe asyncio queue for managing egress approval requests.      Features]] - rationale - gateway/security/egress_approval.py
-- [[egress_approval.py]] - code - gateway/security/egress_approval.py
-- [[log_external_decision appends an entry to the decision log.]] - rationale - gateway/tests/test_egress_approval.py
-- [[test_egress_approval.py]] - code - gateway/tests/test_egress_approval.py
+- [[.__init__()_16]] - code - gateway/security/key_rotation.py
+- [[.__init__()_126]] - code - gateway/tests/test_key_rotation.py
+- [[._read_credential_from_1password()]] - code - gateway/security/key_rotation.py
+- [[.add_custom_policy()]] - code - gateway/security/key_rotation_config.py
+- [[.age_days()]] - code - gateway/security/key_rotation.py
+- [[.get_op_reference()]] - code - gateway/security/key_rotation_config.py
+- [[.get_policy()]] - code - gateway/security/key_rotation_config.py
+- [[.is_emergency_trigger_enabled()]] - code - gateway/security/key_rotation_config.py
+- [[.is_in_grace_period()]] - code - gateway/security/key_rotation.py
+- [[.manager()_2]] - code - gateway/tests/test_key_rotation.py
+- [[.register_credential()]] - code - gateway/security/key_rotation.py
+- [[.register_validator()]] - code - gateway/security/key_rotation.py
+- [[.sample_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.should_rotate()]] - code - gateway/security/key_rotation.py
+- [[.should_warn()]] - code - gateway/security/key_rotation.py
+- [[.test_add_custom_policy()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_default_config_has_common_policies()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_default_policy_values()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_credential_status()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_health_score_all_healthy()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_health_score_mixed_states()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_op_reference_builds_correctly()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_get_policy_returns_default_for_unknown_type()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_grace_period_tracking()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_register_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_register_validator()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_should_rotate()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_should_warn()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
+- [[.validate()_1]] - code - gateway/tests/test_key_rotation.py
+- [[Add or update a rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
+- [[Age of credential in days.]] - rationale - gateway/security/key_rotation.py
+- [[Base class for credential validators.]] - rationale - gateway/security/key_rotation.py
+- [[Behavior tests for KeyRotationManager internals and guard branches. The…]] - rationale - gateway/tests/test_key_rotation_internals.py
+- [[Build a complete op reference for a credential.]] - rationale - gateway/security/key_rotation_config.py
+- [[Check if a specific emergency trigger is enabled.]] - rationale - gateway/security/key_rotation_config.py
+- [[Configuration for key rotation policies and schedules.]] - rationale - gateway/security/key_rotation_config.py
+- [[Create a manager with test configuration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Create a sample credential for testing.]] - rationale - gateway/tests/test_key_rotation.py
+- [[CredentialInfo]] - code - gateway/security/key_rotation.py
+- [[CredentialRotationPolicy]] - code - gateway/security/key_rotation_config.py
+- [[CredentialValidator]] - code - gateway/security/key_rotation.py
+- [[Enum_38]] - code
+- [[Get rotation policy for a credential type, falling back to api_key default.]] - rationale - gateway/security/key_rotation_config.py
+- [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
+- [[Initialize the key rotation manager.]] - rationale - gateway/security/key_rotation.py
+- [[KeyRotationConfig]] - code - gateway/security/key_rotation_config.py
+- [[KeyRotationManager]] - code - gateway/security/key_rotation.py
+- [[Manages automated rotation of credentials with zero downtime.]] - rationale - gateway/security/key_rotation.py
+- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
+- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
+- [[Register a credential for rotation management.]] - rationale - gateway/security/key_rotation.py
+- [[Register a validator for a credential type.]] - rationale - gateway/security/key_rotation.py
+- [[Rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
+- [[RotationStatus]] - code - gateway/security/key_rotation.py
+- [[Safely read a credential from 1Password using op CLI.]] - rationale - gateway/security/key_rotation.py
+- [[Set up manager with a credential that needs rotation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Status of a credential rotation.]] - rationale - gateway/security/key_rotation.py
+- [[Test adding custom policy for new credential type.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential information tracking.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential registration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential rotation policy configuration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test credential status reporting.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test default config includes policies for common credential types.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test default policy has reasonable values.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test get_policy falls back to api_key for unknown types.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test grace period status tracking.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test health score calculation with all healthy credentials.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test health score with mixed credential states.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test key rotation configuration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test key rotation manager functionality.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test op reference building.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test rotation requirement calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the managecredentialshealth endpoint.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the managecredentialsstatus endpoint.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the POST managecredentialsrotate{credential_id} endpoint.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test warning threshold calculation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestCredentialInfo]] - code - gateway/tests/test_key_rotation.py
+- [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationConfig]] - code - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationManager]] - code - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
+- [[Tests for automated key rotation (R-22)]] - rationale - gateway/tests/test_key_rotation.py
+- [[Whether credential age warrants a warning.]] - rationale - gateway/security/key_rotation.py
+- [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
+- [[Whether credential needs rotation based on age.]] - rationale - gateway/security/key_rotation.py
+- [[asyncio_52]] - code
+- [[datetime_9]] - code
+- [[fixture_15]] - code
+- [[fixture_135]] - code
+- [[key_rotation.py]] - code - gateway/security/key_rotation.py
+- [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
+- [[manager()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[test_credentials_health_endpoint()]] - code - gateway/tests/test_key_rotation.py
+- [[test_credentials_status_endpoint()]] - code - gateway/tests/test_key_rotation.py
+- [[test_key_rotation.py]] - code - gateway/tests/test_key_rotation.py
+- [[test_key_rotation_internals.py]] - code - gateway/tests/test_key_rotation_internals.py
+- [[test_rotate_credential_endpoint()]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -139,21 +130,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 254]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 457]]
+- 13 edges to [[_COMMUNITY_Community 248]]
+- 8 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[egress_approval.py]] - degree 11, connects to 5 communities
-- [[EgressApprovalQueue]] - degree 34, connects to 3 communities
-- [[TestEgressApprovalQueue]] - degree 29, connects to 2 communities
-- [[TestEgressApprovalAPI]] - degree 15, connects to 2 communities
-- [[.request_approval()]] - degree 7, connects to 2 communities
+- [[KeyRotationManager]] - degree 33, connects to 5 communities
+- [[key_rotation.py]] - degree 13, connects to 2 communities
+- [[CredentialValidator]] - degree 8, connects to 2 communities
+- [[KeyRotationConfig]] - degree 26, connects to 1 community
+- [[CredentialInfo]] - degree 25, connects to 1 community

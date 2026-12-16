@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-odev.agent.md"
+source_file: ".agents/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 832"
-location: "L13"
+community: "Community 368"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_832
+  - community/Community_368
 ---
 
 # Role
 
 ## Connections
-- [[Skill OpenClaw Dev Workflow (ODEV)_3]] - `contains` [EXTRACTED]
+- [[Skill Mindmap Architect (MM)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_832
+#graphify/document #graphify/EXTRACTED #community/Community_368

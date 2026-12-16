@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "MetadataGuard"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/MetadataGuard
 ---
 
 # fixture
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[dot-guard()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

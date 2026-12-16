@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 779
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AgentShroud Security Proxy]] - document - docs/requirements/use-cases.md
-- [[Overview_16]] - document - docs/requirements/use-cases.md
-- [[UC-001 User Sends Message to Agent (PII Sanitization Flow)]] - document - docs/requirements/use-cases.md
-- [[UC-002 Agent Calls MCP Tool (Inspection + Permission Check)]] - document - docs/requirements/use-cases.md
-- [[UC-003 Agent Fetches Web Content (SSRF Check + Content Scan)]] - document - docs/requirements/use-cases.md
-- [[UC-004 Admin Activates Kill Switch]] - document - docs/requirements/use-cases.md
-- [[UC-005 Agent Requests SSH Access (Approval Queue)]] - document - docs/requirements/use-cases.md
-- [[UC-006 Security Alert Triggers Notification]] - document - docs/requirements/use-cases.md
-- [[UC-007 New Agent Onboarding (Trust Level 0)]] - document - docs/requirements/use-cases.md
-- [[UC-008 Operator Reviews Audit Trail]] - document - docs/requirements/use-cases.md
-- [[UC-009 System Detects Prompt Injection]] - document - docs/requirements/use-cases.md
-- [[UC-010 Multi-Instance Deployment with Port Auto-Detection]] - document - docs/requirements/use-cases.md
-- [[Use Cases_2]] - document - docs/requirements/use-cases.md
+- [[ADR-001-transparent-proxy-vs-agent-modification]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[ADR-001 Transparent Proxy vs Agent Modification]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Agent Modification Cons]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Agent Modification Pros]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Consequences_4]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Context_6]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Decision_7]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Implementation Strategy_1]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Key Considerations]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Mitigation Strategies]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Negative Consequences_3]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Positive Consequences_3]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Risk Assessment]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Status_7]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Transparent Proxy Cons]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
+- [[Transparent Proxy Pros]] - document - docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 421]]
 
 ## Top bridge nodes
-- [[Use Cases_2]] - degree 12, connects to 1 community
+- [[Decision_7]] - degree 3, connects to 1 community

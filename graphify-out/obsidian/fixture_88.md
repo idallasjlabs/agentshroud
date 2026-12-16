@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "EdgeStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/EdgeStore
 ---
 
 # fixture
 
 ## Connections
-- [[dot-mcp_proxy_with_approval()]] - `references` [EXTRACTED]
-- [[enhanced_queue()]] - `references` [EXTRACTED]
-- [[temp_store()]] - `references` [EXTRACTED]
-- [[tool_risk_config()]] - `references` [EXTRACTED]
+- [[Clock_1]] - `references` [EXTRACTED]
+- [[store()_3]] - `references` [EXTRACTED]
+- [[svc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

@@ -12,6 +12,6 @@ tags:
 # Dashboard API Router — `gateway/web/dashboard_endpoints.py` (prefix `/api`)
 
 ## Connections
-- [[Endpoints_1]] - `contains` [EXTRACTED]
+- [[Endpoints]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/mainpy

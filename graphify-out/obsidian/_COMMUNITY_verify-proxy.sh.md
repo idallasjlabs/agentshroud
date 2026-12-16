@@ -27,7 +27,7 @@ members: 20
 - [[tailscale-check.sh script]] - code - scripts/tailscale-check.sh
 - [[verify-proxy.sh]] - code - scripts/verify-proxy.sh
 - [[verify-proxy.sh script]] - code - scripts/verify-proxy.sh
-- [[warn()_6]] - code - scripts/tailscale-check.sh
+- [[warn()_5]] - code - scripts/tailscale-check.sh
 
 ## Live Query (requires Dataview plugin)
 

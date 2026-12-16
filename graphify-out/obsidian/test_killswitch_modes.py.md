@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Kill Switch Tests — verify freeze, shutdown, disconnect modes.]] - `rationale_for` [EXTRACTED]
-- [[TestKillSwitchConfig]] - `contains` [EXTRACTED]
+- [[TestKillSwitchConfig_1]] - `contains` [EXTRACTED]
 - [[TestKillSwitchScript]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

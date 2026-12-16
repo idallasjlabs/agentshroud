@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[container-net-diag.sh]] - `contains` [EXTRACTED]
-- [[fail()_1]] - `calls` [EXTRACTED]
+- [[fail()_2]] - `calls` [EXTRACTED]
 - [[has()]] - `calls` [EXTRACTED]
 - [[header()]] - `calls` [EXTRACTED]
 - [[http_test()]] - `calls` [EXTRACTED]
-- [[info()_1]] - `calls` [EXTRACTED]
-- [[pass()]] - `calls` [EXTRACTED]
+- [[info()]] - `calls` [EXTRACTED]
+- [[pass()_1]] - `calls` [EXTRACTED]
 - [[tcp_test()]] - `calls` [EXTRACTED]
-- [[warn()_3]] - `calls` [EXTRACTED]
+- [[warn()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/container-net-diagsh

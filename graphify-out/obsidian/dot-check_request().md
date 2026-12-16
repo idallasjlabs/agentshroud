@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "TestWebProxySecurityIntegration"
+community: "WebProxyResult"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestWebProxySecurityIntegration
+  - community/WebProxyResult
 ---
 
 # .check_request()
@@ -17,4 +17,4 @@ tags:
 - [[WebProxy]] - `method` [EXTRACTED]
 - [[WebProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestWebProxySecurityIntegration
+#graphify/code #graphify/EXTRACTED #community/WebProxyResult

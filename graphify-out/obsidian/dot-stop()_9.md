@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/proxy/dns_blocklist.py"
+source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "DNSBlocklist"
-location: "L273"
+community: ".test_events_api_envelope_dispatches_handle_event"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/test_events_api_envelope_dispatches_handle_event
 ---
 
 # .stop()
 
 ## Connections
-- [[DNSBlocklist]] - `method` [EXTRACTED]
-- [[Stop periodic updates.]] - `rationale_for` [EXTRACTED]
+- [[Signal the run loop to exit.]] - `rationale_for` [EXTRACTED]
+- [[SlackSocketClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/test_events_api_envelope_dispatches_handle_event

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_heartbeat_egress.py"
 type: "rationale"
-community: "lifespan.py"
+community: "WebProxy"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/WebProxy
 ---
 
 # Verify hc-ping.com (Healthchecks.io) is on the egress allowlist. Without this…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_heartbeat_egress.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/WebProxy

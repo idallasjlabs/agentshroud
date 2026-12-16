@@ -19,7 +19,7 @@ tags:
 - [[Resource]] - `uses` [INFERRED]
 - [[Return the tracked advisory registry for the wrapped AI agent. When bot_id is…]] - `rationale_for` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[get]] - `references` [EXTRACTED]
+- [[get_10]] - `references` [EXTRACTED]
 - [[get_agent_cve_summary()]] - `calls` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]

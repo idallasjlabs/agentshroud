@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Path"
+community: "test_skill_guard.py"
 location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/test_skill_guardpy
 ---
 
 # TestScanEntrypoint
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_cli_missing_source_nonzero()]] - `method` [EXTRACTED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

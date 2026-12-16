@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/i-ps/SKILL.md"
+source_file: ".omp/agents/i-ps.md"
 type: "document"
-community: "Community 443"
-location: "L79"
+community: "Community 594"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_443
+  - community/Community_594
 ---
 
 # Pause Before Testing (Copy-Paste Ready)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Service Control Commands_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_443
+#graphify/document #graphify/EXTRACTED #community/Community_594

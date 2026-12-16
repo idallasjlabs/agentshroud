@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1648
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Open Graph Preview Image]] - image - branding/social/open-graph-1200x630.png
+- [[Oracle — Feedback Analyst_8]] - document - .agents/skills/oracle/README.md
+- [[Purpose_111]] - document - .agents/skills/oracle/README.md
+- [[Related Skills_41]] - document - .agents/skills/oracle/README.md
+- [[Usage_51]] - document - .agents/skills/oracle/README.md
+- [[oracleREADME]] - document - .agents/skills/oracle/README.md
 
 ## Live Query (requires Dataview plugin)
 

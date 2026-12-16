@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1627
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Favicon 16x16 (AgentShroud logo mark)]] - image - branding/favicons/favicon-16x16.png
+- [[Apollo — Audio Systems Producer_6]] - document - .agents/skills/apollo/README.md
+- [[Purpose_94]] - document - .agents/skills/apollo/README.md
+- [[Related Skills_24]] - document - .agents/skills/apollo/README.md
+- [[Usage_33]] - document - .agents/skills/apollo/README.md
+- [[apolloREADME]] - document - .agents/skills/apollo/README.md
 
 ## Live Query (requires Dataview plugin)
 

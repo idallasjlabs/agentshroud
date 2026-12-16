@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Community 1445
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Auth Preflight (run FIRST, before any other `sf` command)]] - document - .agents/agents/sf.md
-- [[Command Map]] - document - .agents/agents/sf.md
-- [[Data investigation]] - document - .agents/agents/sf.md
-- [[Failed deploy triage]] - document - .agents/agents/sf.md
-- [[Identity_1]] - document - .agents/agents/sf.md
-- [[Operating Rules (non-negotiable)]] - document - .agents/agents/sf.md
-- [[Output Format_11]] - document - .agents/agents/sf.md
-- [[Risks]] - document - .agents/agents/sf.md
-- [[Safe deploy]] - document - .agents/agents/sf.md
-- [[Salesforce CLI (`sf`) Agent]] - document - .agents/agents/sf.md
-- [[Verify the Environment]] - document - .agents/agents/sf.md
-- [[Workflows]] - document - .agents/agents/sf.md
-- [[sf]] - document - .agents/agents/sf.md
+- [[Config]] - document - skills/openclaw/summarize/SKILL.md
+- [[Model + keys]] - document - skills/openclaw/summarize/SKILL.md
+- [[Quick start_1]] - document - skills/openclaw/summarize/SKILL.md
+- [[Summarize]] - document - skills/openclaw/summarize/SKILL.md
+- [[Useful flags]] - document - skills/openclaw/summarize/SKILL.md
+- [[When to use (trigger phrases)]] - document - skills/openclaw/summarize/SKILL.md
+- [[YouTube summary vs transcript]] - document - skills/openclaw/summarize/SKILL.md
+- [[summarizeSKILL]] - document - skills/openclaw/summarize/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

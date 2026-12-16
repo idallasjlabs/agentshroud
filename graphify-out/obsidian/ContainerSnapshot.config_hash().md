@@ -12,6 +12,6 @@ tags:
 # ContainerSnapshot.config_hash()
 
 ## Connections
-- [[Function Details_47]] - `contains` [EXTRACTED]
+- [[Function Details_12]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/drift_detectorpy

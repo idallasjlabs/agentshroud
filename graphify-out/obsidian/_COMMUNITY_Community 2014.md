@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2014
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Deployment Matrix  (Direct to Prod)_3]] - document - .github/agents/i-cicd.agent.md
-- [[GitHub Actions Best Practices_3]] - document - .github/agents/i-cicd.agent.md
-- [[Quality Gates  (execution order)_3]] - document - .github/agents/i-cicd.agent.md
-- [[Review Flags  (block the merge)_3]] - document - .github/agents/i-cicd.agent.md
-- [[Role_117]] - document - .github/agents/i-cicd.agent.md
-- [[Skill CICD Pipeline Advisor (CICD)_3]] - document - .github/agents/i-cicd.agent.md
-- [[i-cicd.agent]] - document - .github/agents/i-cicd.agent.md
+- [[.test_raw_web_fetch_json_non_standard_port_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_52]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[web_fetch approvals should not queue for non-standard destination ports.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +18,11 @@ members: 7
 TABLE source_file, type FROM #community/Community_2014
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_raw_web_fetch_json_non_standard_port_does_not_queue_approval()]] - degree 5, connects to 3 communities

@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-ui.md"
+source_file: ".cursor/agents/i-ui.md"
 type: "document"
 community: "Skill: UI Expert (UI)"
 location: "L364"

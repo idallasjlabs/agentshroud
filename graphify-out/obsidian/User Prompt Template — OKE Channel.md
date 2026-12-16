@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-atlas.agent.md"
+source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
 type: "document"
 community: "Atlas — Curriculum Architect"
-location: "L178"
+location: "L173"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # User Prompt Template — OKE Channel
 
 ## Connections
-- [[Atlas — Curriculum Architect]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

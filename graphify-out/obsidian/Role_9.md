@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-pca.md"
+source_file: ".opencode/agents/i-session-prompt.md"
 type: "document"
-community: "Output Sections (ALL required)"
-location: "L10"
+community: "Workflow: Survey → Draft → Inject → Confirm"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Output_Sections_ALL_required
+  - community/Workflow_Survey__Draft__Inject__Confirm
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_1]] - `contains` [EXTRACTED]
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required
+#graphify/document #graphify/EXTRACTED #community/Workflow_Survey__Draft__Inject__Confirm

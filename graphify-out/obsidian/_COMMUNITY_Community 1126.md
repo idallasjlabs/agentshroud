@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1126
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_compose_agent_no_gateway_secrets()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_compose_gateway_has_secrets()]] - code - gateway/tests/test_credential_isolation.py
-- [[Agent (agentshroud) service should not have credential secrets.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[Gateway service should have secrets configured.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[TestDockerSecretIsolation]] - code - gateway/tests/test_credential_isolation.py
-- [[Verify Docker Compose configuration isolates secrets correctly.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[test_credential_isolation.py]] - code - gateway/tests/test_credential_isolation.py
+- [[1. Summary line_6]] - document - reports/upgrade-2026-10-11.md
+- [[2. Environment mapping_5]] - document - reports/upgrade-2026-10-11.md
+- [[3. Upgrade table (discovery 2026-10-11 ~0301 EDT, `scriptsdiscover_upstream_versions.py --json`)]] - document - reports/upgrade-2026-10-11.md
+- [[4. Security findings_5]] - document - reports/upgrade-2026-10-11.md
+- [[5. Verification evidence_5]] - document - reports/upgrade-2026-10-11.md
+- [[6. Breaking changes  manual follow-ups_2]] - document - reports/upgrade-2026-10-11.md
+- [[7. Rollback_1]] - document - reports/upgrade-2026-10-11.md
+- [[8. Time]] - document - reports/upgrade-2026-10-11.md
+- [[Apply attempt 1 (0301–0335 EDT) — FAILED, exit 50 (rollback script reported failure)]] - document - reports/upgrade-2026-10-11.md
+- [[Apply attempt 2 (0346–0451 EDT) — exit 0]] - document - reports/upgrade-2026-10-11.md
+- [[Base images (registry API digests, 2026-10-11 ~0310 EDT; `docker buildx` absent so queried registry-1.docker.io manifests directly)]] - document - reports/upgrade-2026-10-11.md
+- [[Sunday Upgrade 2026-10-11 — DEV run (agentshroud-bot, 0300 ET)]] - document - reports/upgrade-2026-10-11.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 641]]
-- 1 edge to [[_COMMUNITY_Community 940]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[test_credential_isolation.py]] - degree 3, connects to 2 communities
+- [[Sunday Upgrade 2026-10-11 — DEV run (agentshroud-bot, 0300 ET)]] - degree 11, connects to 1 community

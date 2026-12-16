@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-gitops/SKILL.md
 
 ## Connections
-- [[Skill gitops_7]] - `contains` [EXTRACTED]
+- [[Skill gitops_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

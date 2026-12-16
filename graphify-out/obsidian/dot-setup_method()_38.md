@@ -1,20 +1,19 @@
 ---
-source_file: "gateway/tests/test_memory_lifecycle.py"
+source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestMemoryIntegrityMonitor"
-location: "L70"
+community: "test_security_audit.py"
+location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMemoryIntegrityMonitor
+  - community/test_security_auditpy
 ---
 
 # .setup_method()
 
 ## Connections
-- [[MemoryIntegrityConfig]] - `calls` [EXTRACTED]
-- [[MemoryIntegrityMonitor]] - `calls` [EXTRACTED]
-- [[Set up test environment._3]] - `rationale_for` [EXTRACTED]
-- [[TestMemoryIntegrityMonitor]] - `method` [EXTRACTED]
+- [[ContainerSnapshot]] - `calls` [EXTRACTED]
+- [[DriftDetector]] - `calls` [EXTRACTED]
+- [[TestDriftDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "chatbot/test_main.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L135"
+community: "chatbot/main.py"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/chatbot/mainpy
 ---
 
 # client()
 
 ## Connections
-- [[fixture_127]] - `references` [EXTRACTED]
-- [[test_soc_edge.py]] - `contains` [EXTRACTED]
+- [[fixture_125]] - `references` [EXTRACTED]
+- [[test_main.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1264
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Browser Skill README (OpenClaw)]] - document - docker/config/openclaw/skills/i-browser/README.md
-- [[Browser — Secure Browser Automation SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-browser/SKILL.md
-- [[SecureBrowser Security Configuration (config.yaml, OpenClaw)]] - code - docker/config/openclaw/skills/i-browser/config.yaml
-- [[browse.py — SecureBrowser CLI (OpenClaw)]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
-- [[browser-fetch package.json]] - code - docker/config/openclaw/skills/i-browser/package.json
+- [[AgentShroud Threat Model (STRIDE Analysis)]] - document - docs/security/threat-model.md
+- [[Assets Under Protection]] - document - docs/security/threat-model.md
+- [[Executive Summary_14]] - document - docs/security/threat-model.md
+- [[Mitigation Coverage Matrix]] - document - docs/security/threat-model.md
+- [[System Components in Scope]] - document - docs/security/threat-model.md
+- [[Threat Feeds]] - document - docs/security/threat-model.md
+- [[Threat Intelligence Integration]] - document - docs/security/threat-model.md
+- [[Threat Modeling Scope]] - document - docs/security/threat-model.md
+- [[Threat Scoring Matrix]] - document - docs/security/threat-model.md
+- [[threat-model]] - document - docs/security/threat-model.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,10 @@ members: 5
 TABLE source_file, type FROM #community/Community_1264
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1441]]
+- 1 edge to [[_COMMUNITY_Community 1351]]
+
+## Top bridge nodes
+- [[AgentShroud Threat Model (STRIDE Analysis)]] - degree 7, connects to 2 communities

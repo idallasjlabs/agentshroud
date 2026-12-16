@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "rationale"
-community: "SecurityConfig"
+community: "lifespan.py"
 location: "L136"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecurityConfig
+  - community/lifespanpy
 ---
 
 # Complete security configuration
 
 ## Connections
-- [[SecurityConfig_1]] - `rationale_for` [EXTRACTED]
+- [[SecurityConfig_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

@@ -10,7 +10,7 @@ members: 3
 ## Members
 - [[transcribe.sh]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
 - [[transcribe.sh script]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
-- [[usage()_5]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
+- [[usage()_6]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Severity"
+community: "soc/models.py"
 location: "L130"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Severity
+  - community/soc/modelspy
 ---
 
 # .blocked()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-_process_inbound_core()]] - `indirect_call` [INFERRED]
 - [[dot-_process_outbound_core()]] - `indirect_call` [INFERRED]
-- [[ScanResult_1]] - `method` [EXTRACTED]
+- [[ScanResult]] - `method` [EXTRACTED]
 - [[from_egress_attempt()]] - `indirect_call` [INFERRED]
 - [[from_pipeline_result()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Severity
+#graphify/code #graphify/INFERRED #community/soc/modelspy

@@ -1,41 +1,45 @@
 ---
 type: community
-members: 28
+members: 32
 ---
 
 # Community 282
 
-**Members:** 28 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.__init__()_228]] - code - src/interfaces/text_control_center.py
-- [[.clear_screen()]] - code - src/interfaces/text_control_center.py
-- [[.draw_approvals()]] - code - src/interfaces/text_control_center.py
-- [[.draw_dashboard()]] - code - src/interfaces/text_control_center.py
-- [[.draw_kill_switch()]] - code - src/interfaces/text_control_center.py
-- [[.draw_log()]] - code - src/interfaces/text_control_center.py
-- [[.draw_modules()]] - code - src/interfaces/text_control_center.py
-- [[.draw_ssh_hosts()]] - code - src/interfaces/text_control_center.py
-- [[.get_auth()]] - code - src/interfaces/text_control_center.py
-- [[.get_key()_1]] - code - src/interfaces/text_control_center.py
-- [[.make_api_request()]] - code - src/interfaces/text_control_center.py
-- [[.run()_12]] - code - src/interfaces/text_control_center.py
-- [[ANSI]] - code - src/interfaces/text_control_center.py
-- [[Clear screen and position cursor at home]] - rationale - src/interfaces/text_control_center.py
-- [[ControlCenter]] - code - src/interfaces/text_control_center.py
-- [[Draw SSH hosts status screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw approval queue screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw audit log screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw kill switch screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw main dashboard screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw modules list screen]] - rationale - src/interfaces/text_control_center.py
-- [[Get a single keypress (non-blocking)]] - rationale - src/interfaces/text_control_center.py
-- [[Get gateway authentication]] - rationale - src/interfaces/text_control_center.py
-- [[Main control center loop]] - rationale - src/interfaces/text_control_center.py
-- [[Make authenticated API request to gateway]] - rationale - src/interfaces/text_control_center.py
-- [[main()_38]] - code - src/interfaces/text_control_center.py
-- [[start-control-center]] - code - scripts/start-control-center
-- [[text_control_center.py]] - code - src/interfaces/text_control_center.py
+- [[.ompagentsaws]] - document - .omp/agents/aws.md
+- [[AWS Cloud Management & FinOps Agent_5]] - document - .omp/agents/aws.md
+- [[Cost Optimization Priority_5]] - document - .omp/agents/aws.md
+- [[Cross-Account & Future Proofing_5]] - document - .omp/agents/aws.md
+- [[Decision Framework_5]] - document - .omp/agents/aws.md
+- [[Deliverables_6]] - document - .omp/agents/aws.md
+- [[EBS Performance Analysis (Critical Pattern)_5]] - document - .omp/agents/aws.md
+- [[Expertise_5]] - document - .omp/agents/aws.md
+- [[FY26 Cost Reduction Context_5]] - document - .omp/agents/aws.md
+- [[Guardrails_16]] - document - .omp/agents/aws.md
+- [[Identity_13]] - document - .omp/agents/aws.md
+- [[In-Scope Departments (Cost Reduction)_5]] - document - .omp/agents/aws.md
+- [[Infrastructure You Must Know_5]] - document - .omp/agents/aws.md
+- [[Operating Rules (Non-Negotiable)_5]] - document - .omp/agents/aws.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)_5]] - document - .omp/agents/aws.md
+- [[Reports (`.reports`)_5]] - document - .omp/agents/aws.md
+- [[Required Tags (All Resources)_5]] - document - .omp/agents/aws.md
+- [[Resource Inventory CSV Schema_5]] - document - .omp/agents/aws.md
+- [[Rightsizing Logic_5]] - document - .omp/agents/aws.md
+- [[Rule 1 All Regions, Every Time_5]] - document - .omp/agents/aws.md
+- [[Rule 2 Default Read-Only_5]] - document - .omp/agents/aws.md
+- [[Rule 3 Script Everything_5]] - document - .omp/agents/aws.md
+- [[Rule 4 Evidence-First Recommendations_5]] - document - .omp/agents/aws.md
+- [[Rule 5 Safe Tagging_5]] - document - .omp/agents/aws.md
+- [[Rule 6 Never Delete Automatically_5]] - document - .omp/agents/aws.md
+- [[Savings Levers (Ranked by Impact)_5]] - document - .omp/agents/aws.md
+- [[Script Templates_5]] - document - .omp/agents/aws.md
+- [[Scripts (`.scripts`)_5]] - document - .omp/agents/aws.md
+- [[Tag Audit Process_5]] - document - .omp/agents/aws.md
+- [[Tagging Standard_5]] - document - .omp/agents/aws.md
+- [[Target 40% Full-Year Reduction on Global Services Resources_5]] - document - .omp/agents/aws.md
+- [[Workflow_8]] - document - .omp/agents/aws.md
 
 ## Live Query (requires Dataview plugin)
 

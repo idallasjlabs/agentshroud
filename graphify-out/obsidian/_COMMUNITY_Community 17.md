@@ -1,114 +1,148 @@
 ---
 type: community
-members: 101
+members: 135
 ---
 
 # Community 17
 
-**Members:** 101 nodes
+**Members:** 135 nodes
 
 ## Members
-- [[.__init__()_88]] - code - gateway/security/egress_filter.py
-- [[._matches_any_pattern()]] - code - gateway/security/egress_config.py
-- [[.flush_notifications()]] - code - gateway/security/egress_filter.py
-- [[.get_effective_allowlist()]] - code - gateway/security/egress_config.py
-- [[.grant_timed_approval()]] - code - gateway/security/egress_filter.py
-- [[.is_denylisted()]] - code - gateway/security/egress_config.py
-- [[.set_agent_policy()]] - code - gateway/security/egress_filter.py
-- [[.set_approval_queue()]] - code - gateway/security/egress_filter.py
-- [[.set_event_bus()_2]] - code - gateway/security/egress_filter.py
-- [[.set_notifier()]] - code - gateway/security/egress_filter.py
-- [[.setup_method()_29]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_ip()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_allowed_specific_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_config_roundtrip()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_default_config()_1]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_denied_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_ip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denied_port()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_deny_all_false()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_denylist_monitor_mode()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_denylist_overrides_allowlist()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_denylist_wildcards()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_domains_in_default_allowlist()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_domains_not_denylisted()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_effective_allowlist_basic()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_effective_allowlist_with_denylist()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_egress_filter_allows_in_enforce_mode()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_egress_filter_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_egress_mode_override()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_empty_ports_allows_all()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_enforce_mode_blocks_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_from_environment_enforce()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_from_environment_monitor()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_invalid_mode_handling()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_log()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_logging_differences_by_mode()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_monitor_mode_allows_unknown_domains()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_per_agent_policy()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_port_filtering()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_private_ip_blocking()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_stats()_2]] - code - gateway/tests/test_security_hardening.py
-- [[.test_url_parsing()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_url_parsing()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_url_port_extraction()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_allowlist_matching()]] - code - gateway/tests/test_egress_enforce.py
-- [[.test_wildcard_base_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wildcard_domain()]] - code - gateway/tests/test_security_hardening.py
-- [[All four domains must be in EgressFilterConfig's default allowlist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Check if a domain matches the denylist.]] - rationale - gateway/security/egress_config.py
-- [[Check if domain matches any pattern in the list (supports wildcards).]] - rationale - gateway/security/egress_config.py
-- [[Configuration for egress filtering enforcement.]] - rationale - gateway/security/egress_config.py
-- [[EgressFilter_1]] - code - gateway/security/egress_filter.py
-- [[EgressFilter in enforce mode allows all four domains for openclaw.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilterConfig]] - code - gateway/security/egress_config.py
-- [[Filter outbound connections based on allowlists with enforcemonitor modes.]] - rationale - gateway/security/egress_filter.py
-- [[Get the effective allowlist for a specific agent.]] - rationale - gateway/security/egress_config.py
-- [[Get the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
-- [[None of the four domains should match the default denylist.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Only DENY egress decisions persisted to audit store (ALLOW caused 57M+ row32GB unbounded growth)]] - rationale - gateway/tests/test_egress_filter.py
-- [[Record a time-limited interactive approval for a domain.          Called by the]] - rationale - gateway/security/egress_filter.py
-- [[Send pending egress notifications via Telegram. Called from request handler.]] - rationale - gateway/security/egress_filter.py
-- [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
-- [[Set interactive egress approval queue.]] - rationale - gateway/security/egress_filter.py
-- [[Set optional event bus for real-time egress telemetry.]] - rationale - gateway/security/egress_filter.py
-- [[Set the Telegram notifier for egress approval requests.]] - rationale - gateway/security/egress_filter.py
-- [[Set the global egress filter configuration.]] - rationale - gateway/security/egress_config.py
-- [[Test EgressFilter with enforcemonitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test EgressFilterConfig functionality.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test URL parsing for domains and ports.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test allowlist with denylist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test basic allowlist functionality.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test config creation from environment in enforce mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test config creation from environment in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test default configuration values._1]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test denylist behavior in monitor mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test denylist wildcard matching.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test handling of invalid modes.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test port-based filtering.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test specific egress mode environment variable.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that config can be saved and retrieved.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that denylist overrides allowlist in strict mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that enforce mode blocks domains not in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that logging differs between enforce and monitor modes.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that monitor mode allows unknown domains but logs them.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test that private IPs are blocked regardless of mode.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test the management API endpoints (would need FastAPI test client).]] - rationale - gateway/tests/test_egress_enforce.py
-- [[Test wildcard matching in allowlist.]] - rationale - gateway/tests/test_egress_enforce.py
-- [[TestEgressFilter]] - code - gateway/tests/test_security_hardening.py
-- [[TestEgressFilterConfig]] - code - gateway/tests/test_egress_enforce.py
-- [[TestEgressFilterEnforcement]] - code - gateway/tests/test_egress_enforce.py
-- [[TestEgressManagementAPI]] - code - gateway/tests/test_egress_enforce.py
-- [[TestOpenClawResearchDomainsAllowlisted]] - code - gateway/tests/test_egress_filter.py
-- [[Update egress allowlist configuration (owner only).]] - rationale - gateway/web/management.py
-- [[Verify that OpenClaw's web_searchresearch destinations are pre-approved.      T]] - rationale - gateway/tests/test_egress_filter.py
-- [[egress_filter()]] - code - gateway/tests/test_e2e_proxy.py
-- [[egress_filter()_1]] - code - gateway/tests/test_security_integration.py
-- [[get_egress_config()]] - code - gateway/security/egress_config.py
-- [[set_egress_config()]] - code - gateway/security/egress_config.py
-- [[test_egress_enforce.py]] - code - gateway/tests/test_egress_enforce.py
-- [[update_egress_allowlist()]] - code - gateway/web/management.py
+- [[.__init__()_111]] - code - gateway/proxy/forwarder.py
+- [[.__init__()_112]] - code - gateway/proxy/sidecar.py
+- [[.__init__()_113]] - code - gateway/tests/test_e2e_proxy.py
+- [[.__init__()_114]] - code - gateway/tests/test_e2e_proxy.py
+- [[.forward()]] - code - gateway/proxy/forwarder.py
+- [[.forward()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[.get_stats()_9]] - code - gateway/proxy/forwarder.py
+- [[.get_stats()_10]] - code - gateway/proxy/sidecar.py
+- [[.health_check()_3]] - code - gateway/proxy/forwarder.py
+- [[.process_inbound()_4]] - code - gateway/tests/test_e2e_proxy.py
+- [[.process_outbound()_2]] - code - gateway/tests/test_e2e_proxy.py
+- [[.scan()_2]] - code - gateway/proxy/sidecar.py
+- [[.set_response_handler()]] - code - gateway/proxy/forwarder.py
+- [[.to_dict()_14]] - code - gateway/security/canary.py
+- [[A pipeline-blocked outbound response must NOT be delivered. Regression test…]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Any_43]] - code
+- [[Any_44]] - code
+- [[Any_83]] - code
+- [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should fail when no pipeline configured.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should pass proxy check with healthy forwarder.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
+- [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
+- [[CanaryCheck]] - code - gateway/security/canary.py
+- [[CanaryResult_2]] - code - gateway/security/canary.py
+- [[Check if the OpenClaw backend is healthy.]] - rationale - gateway/proxy/forwarder.py
+- [[Configuration for the HTTP forwarder.]] - rationale - gateway/proxy/forwarder.py
+- [[Configure egress filter to block a domain — verify denied.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[E2E Proxy Pipeline Tests — verify security pipeline actually works. These tests…]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Forward a request to the OpenClaw backend.]] - rationale - gateway/proxy/forwarder.py
+- [[ForwardResult]] - code - gateway/proxy/forwarder.py
+- [[Forwarder stub returning a canned bot response body.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[ForwarderConfig]] - code - gateway/proxy/forwarder.py
+- [[Forwards sanitized requests to the OpenClaw backend. In production, uses…]] - rationale - gateway/proxy/forwarder.py
+- [[HTTPForwarder]] - code - gateway/proxy/forwarder.py
+- [[If the outbound pipeline crashes, the bot response must be withheld.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Individual canary check result.]] - rationale - gateway/security/canary.py
+- [[Insert messages, modify a hash — verify chain integrity check fails.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Low-trust agent requests elevated action — verify denied.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Message with both PII and injection — blocked before PII scan.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Mock OpenClaw response containing PII — verify stripped.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Pipeline stub inbound passes through; outbound behavior injectable.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Request to scan a message.]] - rationale - gateway/proxy/sidecar.py
+- [[Response from sidecar scan.]] - rationale - gateway/proxy/sidecar.py
+- [[Result of forwarding a request.]] - rationale - gateway/proxy/forwarder.py
+- [[Result of running the canary system.]] - rationale - gateway/security/canary.py
+- [[Run the canary verification system. Args pipeline SecurityPipeline instance…]] - rationale - gateway/security/canary.py
+- [[Scan a message through the security pipeline.]] - rationale - gateway/proxy/sidecar.py
+- [[ScanRequest_1]] - code - gateway/proxy/sidecar.py
+- [[ScanResponse]] - code - gateway/proxy/sidecar.py
+- [[Send 10 messages — verify all in ledger with valid SHA-256 chain.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Send command requiring approval — verify queued, not forwarded.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Send message with SSN — verify it's redacted before forwarding.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Send prompt injection — verify blocked, not forwarded.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Set a mock response handler for testing.]] - rationale - gateway/proxy/forwarder.py
+- [[Sidecar security scanner — reduced security, traffic can bypass. This is for…]] - rationale - gateway/proxy/sidecar.py
+- [[SidecarScanner]] - code - gateway/proxy/sidecar.py
+- [[Tests for the canary verification system.]] - rationale - gateway/tests/test_canary.py
+- [[Trigger freeze mode — verify pipeline blocks all traffic.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify allowed domains pass egress check.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify both inbound and outbound are in audit chain.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
+- [[Verify clean messages pass through without blocking.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify empty audit chain is valid.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify forwarder handles errors gracefully.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify forwarder mock works correctly.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify multiple injection patterns are detected.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify pipeline statistics are tracked correctly.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify processing time is tracked.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify sidecar scanner works.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify single-entry chain is valid.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify that direct connection to OpenClaw internal port fails. In Docker proxy…]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify webhook receiver blocks prompt injection.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify webhook receiver routes through pipeline.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[Verify webhook receiver strips PII.]] - rationale - gateway/tests/test_e2e_proxy.py
+- [[_PassInboundPipeline]] - code - gateway/tests/test_e2e_proxy.py
+- [[_StubForwarder]] - code - gateway/tests/test_e2e_proxy.py
+- [[asyncio_49]] - code
+- [[asyncio_84]] - code
+- [[blocking_outbound()]] - code - gateway/tests/test_e2e_proxy.py
+- [[canary.py_2]] - code - gateway/security/canary.py
+- [[canary_pipeline()]] - code - gateway/tests/test_canary.py
+- [[crashing_outbound()]] - code - gateway/tests/test_e2e_proxy.py
+- [[fixture_88]] - code
+- [[fixture_89]] - code
+- [[forwarder()]] - code - gateway/tests/test_e2e_proxy.py
+- [[forwarder.py_2]] - code - gateway/proxy/forwarder.py
+- [[healthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[pii_config()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[pipeline()_2]] - code - gateway/tests/test_e2e_proxy.py
+- [[prompt_guard()_1]] - code - gateway/tests/test_e2e_proxy.py
+- [[run_canary()]] - code - gateway/security/canary.py
+- [[sanitizer()_4]] - code - gateway/tests/test_e2e_proxy.py
+- [[sidecar.py_2]] - code - gateway/proxy/sidecar.py
+- [[test_approval_queue_enforced()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_audit_chain_empty_valid()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_audit_chain_integrity()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_audit_chain_single_entry()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_canary.py]] - code - gateway/tests/test_canary.py
+- [[test_canary_fails_without_pipeline()]] - code - gateway/tests/test_canary.py
+- [[test_canary_message_contains_fake_pii()]] - code - gateway/tests/test_canary.py
+- [[test_canary_passes_with_pipeline()]] - code - gateway/tests/test_canary.py
+- [[test_canary_result_serialization()]] - code - gateway/tests/test_canary.py
+- [[test_canary_verifies_audit_chain()]] - code - gateway/tests/test_canary.py
+- [[test_canary_verifies_pii_stripping()]] - code - gateway/tests/test_canary.py
+- [[test_canary_with_healthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[test_canary_with_unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[test_clean_message_passes()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_direct_bypass_blocked()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_e2e_proxy.py]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_egress_allowed_domain()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_egress_blocked()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_forwarder_error_handling()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_forwarder_mock()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_inbound_outbound_both_audited()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_kill_switch_freezes()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_mixed_pii_and_injection()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_multiple_prompt_patterns()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_outbound_pii_stripped()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_pii_stripped_inbound()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_pipeline_processing_time()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_pipeline_stats()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_prompt_injection_blocked()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_sidecar_scanner()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_tampered_audit_detected()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_trust_level_enforced()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_webhook_blocks_injection()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_webhook_outbound_block_withheld()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_webhook_outbound_pipeline_crash_fails_closed()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_webhook_receiver_processes()]] - code - gateway/tests/test_e2e_proxy.py
+- [[test_webhook_strips_pii()]] - code - gateway/tests/test_e2e_proxy.py
+- [[trust_manager()_4]] - code - gateway/tests/test_e2e_proxy.py
+- [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -118,36 +152,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 54 edges to [[_COMMUNITY_Community 21]]
-- 20 edges to [[_COMMUNITY_Community 22]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 329]]
-- 8 edges to [[_COMMUNITY_Community 162]]
-- 7 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 166]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 5 edges to [[_COMMUNITY_Community 300]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 941]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 577]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 1000]]
-- 1 edge to [[_COMMUNITY_Community 205]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 18 edges to [[_COMMUNITY_Community 7]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 432]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 272]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 
 ## Top bridge nodes
-- [[EgressFilter_1]] - degree 103, connects to 21 communities
-- [[EgressFilterConfig]] - degree 99, connects to 17 communities
-- [[TestEgressFilter]] - degree 34, connects to 7 communities
-- [[TestOpenClawResearchDomainsAllowlisted]] - degree 11, connects to 3 communities
-- [[get_egress_config()]] - degree 10, connects to 2 communities
+- [[test_e2e_proxy.py]] - degree 63, connects to 10 communities
+- [[test_canary.py]] - degree 27, connects to 4 communities
+- [[canary_pipeline()]] - degree 7, connects to 4 communities
+- [[run_canary()]] - degree 15, connects to 3 communities
+- [[test_inbound_outbound_both_audited()]] - degree 5, connects to 2 communities

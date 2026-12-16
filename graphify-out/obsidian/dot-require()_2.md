@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_edge.py"
-location: "L51"
+community: "test_soc_router_coverage.py"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/test_soc_router_coveragepy
 ---
 
 # .require()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FakeCaller_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

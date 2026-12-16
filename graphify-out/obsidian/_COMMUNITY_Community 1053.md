@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 1053
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Default Ports]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Environment Variables_3]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Key Class `PortManager`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Purpose_124]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[Related Notes_10]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[`resolve_ports(desired dictstr, int) → dictstr, int`]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[port_manager.py_1]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
-- [[port_manager.py]] - document - docs/vault/02 - Modules/Other/port_manager.py.md
+- [[1. Approval Queue (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[2. PII Sanitization (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[3. Audit Ledger (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[4. Persona System (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[5. Docker Isolation]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[6. Separate Bot Accounts (iCloud, Gmail)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[7. Ultra-Conservative Credential Policy]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[8. Seccomp Profiles (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[9. Read-Only Filesystem (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Where's The REAL Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[⚖️ Medium-Value Features (Nice to Have)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[❓ Low-Value Features (Questionable ROI)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[🎯 High-Value Features (Justify the Effort)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +28,9 @@ members: 8
 TABLE source_file, type FROM #community/Community_1053
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 527]]
+
+## Top bridge nodes
+- [[Where's The REAL Value]] - degree 4, connects to 1 community

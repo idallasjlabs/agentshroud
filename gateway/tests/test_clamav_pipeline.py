@@ -224,20 +224,20 @@ def test_clamd_socket_constant_matches_both_images_clamd_conf():
     assert want in Path("docker/bots/openclaw/Dockerfile").read_text(encoding="utf-8")
 
 
-# CVE-2026-20213..20216 (2026-10-22): trixie ships clamav 1.4.3; the fix,
-# 1.4.6+dfsg-1~deb13u1, is only in trixie-proposed-updates. Both images take
-# ClamAV (and nothing else) from there until it reaches a point release.
+# 2026-12-06: trixie's clamav 1.4.6 (stable and proposed-updates) is still vulnerable
+# to the CVE-2026-76xxx batch; the fix, 1.4.7+dfsg-1, is only in forky. Both images take
+# clamav* (and libpcre2-8-0, which libclamav12 needs) from forky and nothing else.
 _IMAGES_WITH_CLAMAV = ("gateway/Dockerfile", "docker/bots/openclaw/Dockerfile")
 
 
 @pytest.mark.parametrize("dockerfile", _IMAGES_WITH_CLAMAV)
-def test_clamav_comes_from_proposed_updates_and_nothing_else_does(dockerfile):
+def test_clamav_comes_from_forky_and_nothing_else_does(dockerfile):
     text = Path(dockerfile).read_text(encoding="utf-8")
-    assert "Suites: trixie-proposed-updates" in text
-    # Every other package stays on stable: proposed-updates defaults to priority 1.
-    assert "Package: *\\nPin: release a=trixie-proposed-updates\\nPin-Priority: 1\\n" in text
+    assert "Suites: forky" in text
+    # Every other package stays on stable: forky defaults to priority 1.
+    assert "Package: *\\nPin: release n=forky\\nPin-Priority: 1\\n" in text
     assert (
-        "Package: clamav* clamdscan libclamav*\\nPin: release a=trixie-proposed-updates\\n"
+        "Package: clamav* clamdscan libclamav* libpcre2-8-0\\nPin: release n=forky\\n"
         "Pin-Priority: 990\\n"
     ) in text
 

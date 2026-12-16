@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "TestGroupRoleResolver"
+community: "GroupRoleResolver"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestGroupRoleResolver
+  - community/GroupRoleResolver
 ---
 
 # TestGroupRoleResolver
@@ -26,4 +26,4 @@ tags:
 - [[GroupRoleResolver correctly maps Telegram user IDs to per-group roles.]] - `rationale_for` [EXTRACTED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestGroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

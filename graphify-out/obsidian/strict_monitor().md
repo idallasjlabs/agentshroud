@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "code"
-community: "test_all_modules_enforce.py"
+community: "middleware.py"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_all_modules_enforcepy
+  - community/middlewarepy
 ---
 
 # strict_monitor()
 
 ## Connections
 - [[SubagentMonitor]] - `uses` [INFERRED]
-- [[fixture_52]] - `references` [EXTRACTED]
+- [[fixture_126]] - `references` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

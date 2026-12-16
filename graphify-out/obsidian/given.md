@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_fuzz.py"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_fuzzpy
+  - community/test_edge_service_routespy
 ---
 
 # given
@@ -22,4 +22,4 @@ tags:
 - [[test_ticket_format()]] - `references` [EXTRACTED]
 - [[test_unknown_keys_always_rejected()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_fuzzpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

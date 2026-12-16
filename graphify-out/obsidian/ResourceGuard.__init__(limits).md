@@ -12,6 +12,6 @@ tags:
 # ResourceGuard.__init__(limits)
 
 ## Connections
-- [[Function Details_50]] - `contains` [EXTRACTED]
+- [[Function Details_15]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

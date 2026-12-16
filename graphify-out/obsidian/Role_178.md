@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ui.md"
+source_file: ".agents/agents/i-ui.md"
 type: "document"
-community: "Community 664"
-location: "L9"
+community: "Community 366"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/Community_366
 ---
 
 # Role
 
 ## Connections
-- [[Skill UI Expert (UI)_4]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_664
+#graphify/document #graphify/EXTRACTED #community/Community_366

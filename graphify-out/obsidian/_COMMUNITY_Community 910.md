@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 910
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Schema Validation_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[2. Partition Coverage_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[3. Data Quality Checks_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[4. Cross-Site Comparison_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Critical Cost Control_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Role_265]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[SKILL_155]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Skill Data Validation (DATA-VAL)_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Test Data Validation Pattern_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[Validation Layers_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
+- [[AgentShroud Transparent Logo (SVG)]] - image - branding/logos/svg/logo-transparent.svg
+- [[AgentShroud™ Brand Guidelines_1]] - document - BRAND.md
+- [[Brand Identity_1]] - document - BRAND.md
+- [[Colors_1]] - document - BRAND.md
+- [[Communication Templates_1]] - document - BRAND.md
+- [[Elevator pitch_1]] - document - BRAND.md
+- [[Key Messaging_1]] - document - BRAND.md
+- [[License_1]] - document - BRAND.md
+- [[Logo Usage_2]] - document - BRAND.md
+- [[One-liner_1]] - document - BRAND.md
+- [[Social Handles_1]] - document - BRAND.md
+- [[Trademark_1]] - document - BRAND.md
+- [[Voice & Tone_3]] - document - BRAND.md
+- [[What it is NOT_1]] - document - BRAND.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 913]]
+- 1 edge to [[_COMMUNITY_Community 1283]]
 
 ## Top bridge nodes
-- [[Skill Data Validation (DATA-VAL)_7]] - degree 6, connects to 1 community
+- [[AgentShroud™ Brand Guidelines_1]] - degree 10, connects to 1 community
+- [[Trademark_1]] - degree 2, connects to 1 community

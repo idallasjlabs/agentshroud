@@ -2,27 +2,17 @@
 source_file: "docs/vault/02 - Modules/Gateway Core/middleware.py.md"
 type: "document"
 community: "middleware.py"
-location: "L10"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
   - community/middlewarepy
 ---
 
-# middleware.py
+# middleware.py.md
 
 ## Connections
-- [[Config Keys Read]] - `contains` [EXTRACTED]
-- [[Environment Variables Used]] - `contains` [EXTRACTED]
-- [[FileSandbox Configuration (hardcoded in __init__)]] - `contains` [EXTRACTED]
-- [[Imports From  Exports To]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions]] - `contains` [EXTRACTED]
-- [[Known Issues  Notes]] - `contains` [EXTRACTED]
-- [[Purpose]] - `contains` [EXTRACTED]
-- [[Related]] - `contains` [EXTRACTED]
-- [[Responsibilities]] - `contains` [EXTRACTED]
-- [[Security Modules Initialized]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `contains` [EXTRACTED]
-- [[process_request Flow]] - `contains` [EXTRACTED]
+- [[Architecture Overview_2]] - `references` [EXTRACTED]
+- [[middleware.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/middlewarepy

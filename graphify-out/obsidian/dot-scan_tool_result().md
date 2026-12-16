@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "differential_pii_detector.py"
+community: "DifferentialPIIDetector"
 location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/differential_pii_detectorpy
+  - community/DifferentialPIIDetector
 ---
 
 # .scan_tool_result()
@@ -17,4 +17,4 @@ tags:
 - [[Scan a tool result with the lower confidence floor. Args tool_name Name of…]] - `rationale_for` [EXTRACTED]
 - [[ToolResultPIIReport]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/differential_pii_detectorpy
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

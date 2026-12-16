@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-pr/SKILL.md"
+source_file: "docker/config/hermes/skills/i-vulcan/SKILL.md"
 type: "document"
-community: "Community 966"
-location: "L7"
+community: "Community 1297"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_966
+  - community/Community_1297
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_7]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_966
+#graphify/document #graphify/EXTRACTED #community/Community_1297

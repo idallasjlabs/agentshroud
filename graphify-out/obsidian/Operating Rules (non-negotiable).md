@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/sf.md"
+source_file: ".github/agents/i-sf.agent.md"
 type: "document"
 community: "Salesforce CLI (`sf`) Agent"
-location: "L53"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED

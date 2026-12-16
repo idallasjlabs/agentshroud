@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/github/SKILL.md"
+source_file: "skills/openclaw/apple-reminders/SKILL.md"
 type: "document"
-community: "GitHub Skill"
-location: "L35"
+community: "Apple Reminders CLI (remindctl)"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GitHub_Skill
+  - community/Apple_Reminders_CLI_remindctl
 ---
 
 # When to Use
 
 ## Connections
-- [[GitHub Skill]] - `contains` [EXTRACTED]
+- [[Apple Reminders CLI (remindctl)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GitHub_Skill
+#graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl

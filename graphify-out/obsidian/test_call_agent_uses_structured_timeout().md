@@ -12,11 +12,11 @@ tags:
 # test_call_agent_uses_structured_timeout()
 
 ## Connections
-- [[__aenter__()_4]] - `contains` [EXTRACTED]
-- [[__aexit__()_4]] - `contains` [EXTRACTED]
-- [[__init__()_8]] - `contains` [EXTRACTED]
+- [[__aenter__()]] - `contains` [EXTRACTED]
+- [[__aexit__()]] - `contains` [EXTRACTED]
+- [[__init__()]] - `contains` [EXTRACTED]
 - [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_53]] - `references` [EXTRACTED]
+- [[asyncio_48]] - `references` [EXTRACTED]
 - [[stream()]] - `contains` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 

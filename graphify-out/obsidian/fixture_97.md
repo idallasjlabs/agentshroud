@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPPolicyEngine"
+community: "test_security_regressions_v1_2.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/test_security_regressions_v1_2py
 ---
 
 # fixture
 
 ## Connections
-- [[engine()]] - `references` [EXTRACTED]
+- [[session_manager()_3]] - `references` [EXTRACTED]
+- [[smm()]] - `references` [EXTRACTED]
+- [[tmp_workspace()_1]] - `references` [EXTRACTED]
+- [[trust_manager()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/test_security_regressions_v1_2py

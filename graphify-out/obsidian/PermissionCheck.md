@@ -19,7 +19,7 @@ tags:
 - [[dot-check_tool_permission()_2]] - `calls` [EXTRACTED]
 - [[PermissionLevel]] - `uses` [INFERRED]
 - [[Result of a permission check.]] - `rationale_for` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `contains` [EXTRACTED]
+- [[mcp_permissions.py]] - `contains` [EXTRACTED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PermissionCheck

@@ -12,6 +12,6 @@ tags:
 # Core Configuration
 
 ## Connections
-- [[Files_1]] - `contains` [EXTRACTED]
+- [[Files_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

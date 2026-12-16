@@ -12,6 +12,6 @@ tags:
 # .omp/agents/i-devsecops.md
 
 ## Connections
-- [[Skill devsecops_5]] - `contains` [EXTRACTED]
+- [[Skill devsecops_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/omp/agents/i-devsecopsmd

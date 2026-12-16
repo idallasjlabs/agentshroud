@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-ompagentsi-sdlc]] - document - .omp/agents/i-sdlc.md
-- [[Skill sdlc_6]] - document - .omp/agents/i-sdlc.md
+- [[Skill sdlc_5]] - document - .omp/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

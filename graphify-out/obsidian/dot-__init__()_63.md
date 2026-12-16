@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/ingest_api/email_service.py"
+source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "GatewayEmailService"
-location: "L51"
+community: "test_soc_edge.py"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/test_soc_edgepy
 ---
 
 # .__init__()
 
 ## Connections
-- [[GatewayEmailService]] - `method` [EXTRACTED]
-- [[TransportFactory]] - `references` [EXTRACTED]
+- [[dot-__init__()_62]] - `calls` [EXTRACTED]
+- [[EdgeCallPipeline]] - `method` [EXTRACTED]
+- [[EdgeDeps]] - `references` [EXTRACTED]
+- [[_Window]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy

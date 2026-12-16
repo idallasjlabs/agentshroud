@@ -1,21 +1,20 @@
 ---
 source_file: "docker/config/openclaw/skills/i-cicd/README.md"
 type: "document"
-community: "Community 1228"
+community: "Community 1690"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1228
+  - community/Community_1690
 ---
 
 # CI/CD Pipeline Advisor (CICD)
 
 ## Connections
-- [[Purpose_80]] - `contains` [EXTRACTED]
-- [[README_85]] - `contains` [EXTRACTED]
-- [[Related Skills_101]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[Usage_105]] - `contains` [EXTRACTED]
+- [[Purpose_136]] - `contains` [EXTRACTED]
+- [[Related Skills_66]] - `contains` [EXTRACTED]
+- [[Usage_76]] - `contains` [EXTRACTED]
+- [[openclawskillsi-cicdREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1228
+#graphify/document #graphify/EXTRACTED #community/Community_1690

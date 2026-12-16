@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 1570
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[v0.8.0 Comprehensive Wiring Audit]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
-- [[v0.8.0 Watchtower Complete Feature List Final]] - document - docs/planning/v0.8/v0.8.0-feature-list-final.md
+- [[Key Features Used]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Purpose_157]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Related Notes_68]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Security Note_2]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[Where Used_5]] - document - docs/vault/05 - Dependencies/httpx.md
+- [[httpx_1]] - document - docs/vault/05 - Dependencies/httpx.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +21,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_1570
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 2]]
+
+## Top bridge nodes
+- [[httpx_1]] - degree 6, connects to 1 community

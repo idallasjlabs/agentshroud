@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Cron Daily Competitive Landscape Update]] - `references` [EXTRACTED]
-- [[Hermes Bot_1]] - `references` [EXTRACTED]
-- [[How to recreate a job_1]] - `contains` [EXTRACTED]
+- [[Hermes Bot]] - `references` [EXTRACTED]
+- [[How to recreate a job]] - `contains` [EXTRACTED]
 - [[Job details]] - `contains` [EXTRACTED]
-- [[Job index_1]] - `contains` [EXTRACTED]
+- [[Job index]] - `contains` [EXTRACTED]
 - [[OpenClaw cron AgentShroud Weekly Summary]] - `references` [EXTRACTED]
 - [[Prompt AgentShroud Daily Check-in]] - `references` [EXTRACTED]
 - [[Prompt Daily Component Health Digest]] - `references` [EXTRACTED]

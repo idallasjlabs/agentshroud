@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 1944
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Approval Queue (SQLite)]] - concept - docs/architecture/system-architecture.md
-- [[Approval Queue (gateway diagram)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
-- [[Dashboard (WebSocket)]] - concept - docs/architecture/system-architecture.md
-- [[Kill Switch (MonitorBlockIsolate)]] - concept - docs/architecture/system-architecture.md
-- [[Monitoring System Integration (WebhooksPrometheus)]] - document - docs/api/integration-guide.md
+- [[Mobile]] - document - branding/typography/typography.md
+- [[Platform-Specific]] - document - branding/typography/typography.md
+- [[Print]] - document - branding/typography/typography.md
+- [[Web]] - document - branding/typography/typography.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 985]]
 
 ## Top bridge nodes
-- [[Approval Queue (SQLite)]] - degree 4, connects to 1 community
+- [[Platform-Specific]] - degree 4, connects to 1 community

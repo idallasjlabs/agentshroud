@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "MiddlewareManager"
+community: "test_docs_accuracy.py"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/test_docs_accuracypy
 ---
 
 # .test_quickstart_section_present()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestReadmeAccuracy]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy

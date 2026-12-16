@@ -12,14 +12,14 @@ tags:
 # MCPPolicyConfig
 
 ## Connections
-- [[dot-__init__()_129]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_6]] - `method` [EXTRACTED]
-- [[dot-from_dict()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_120]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_3]] - `method` [EXTRACTED]
+- [[dot-from_dict()_5]] - `method` [EXTRACTED]
 - [[Declarative MCP security policy. Loaded from the ``mcp_policy`` section of…]] - `rationale_for` [EXTRACTED]
 - [[RBACConfig]] - `uses` [INFERRED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `uses` [INFERRED]
 - [[TestDefaultPolicyNoMcpServers]] - `uses` [INFERRED]
-- [[_base_config()]] - `uses` [INFERRED]
+- [[_base_config()_1]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]

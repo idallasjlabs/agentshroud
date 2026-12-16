@@ -1,27 +1,19 @@
 ---
 type: community
-members: 14
+members: 6
 ---
 
 # Community 1552
 
-**Members:** 14 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[docs]] - code - config/inbound-edge/schema.json
-- [[items]] - code - config/inbound-edge/schema.json
-- [[items_1]] - code - config/inbound-edge/schema.json
-- [[items_2]] - code - config/inbound-edge/schema.json
-- [[maxItems]] - code - config/inbound-edge/schema.json
-- [[maxItems_1]] - code - config/inbound-edge/schema.json
-- [[maxItems_2]] - code - config/inbound-edge/schema.json
-- [[maxLength_1]] - code - config/inbound-edge/schema.json
-- [[redirect_uris]] - code - config/inbound-edge/schema.json
-- [[source_cidrs]] - code - config/inbound-edge/schema.json
-- [[type_3]] - code - config/inbound-edge/schema.json
-- [[type_4]] - code - config/inbound-edge/schema.json
-- [[type_10]] - code - config/inbound-edge/schema.json
-- [[type_12]] - code - config/inbound-edge/schema.json
+- [[AgentShroud Data Assets (root)]] - concept - docs/diagrams/images/diagram-10-data-dictionary.svg
+- [[External Credentials (1Password vault)]] - concept - docs/diagrams/images/diagram-10-data-dictionary.svg
+- [[OpenClaw Volume (openclaw.json, cronjobs.json, sessions)]] - concept - docs/diagrams/images/diagram-10-data-dictionary.svg
+- [[SQLite DBs (Backed by SQLite)]] - concept - docs/diagrams/images/diagram-10-data-dictionary.svg
+- [[approval_items table (pending, approved, rejected, expired; 1h TTL)]] - concept - docs/diagrams/images/diagram-10-data-dictionary.svg
+- [[ledger table (indexed on timestamp, source, forwarded_to)]] - concept - docs/diagrams/images/diagram-10-data-dictionary.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1139]]
-- 1 edge to [[_COMMUNITY_Community 1342]]
+- 1 edge to [[_COMMUNITY_Community 224]]
 
 ## Top bridge nodes
-- [[docs]] - degree 4, connects to 1 community
-- [[redirect_uris]] - degree 4, connects to 1 community
-- [[source_cidrs]] - degree 4, connects to 1 community
+- [[AgentShroud Data Assets (root)]] - degree 4, connects to 1 community

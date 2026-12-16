@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "lifespan.py"
+community: "WebProxy"
 location: "L576"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/WebProxy
 ---
 
 # TestIsDomainAllowed
 
 ## Connections
-- [[dot-test_case_insensitive()_2]] - `method` [EXTRACTED]
+- [[dot-test_case_insensitive()_3]] - `method` [EXTRACTED]
 - [[dot-test_empty_allowlist_blocks_everything()]] - `method` [EXTRACTED]
-- [[dot-test_exact_match()]] - `method` [EXTRACTED]
+- [[dot-test_exact_match()_1]] - `method` [EXTRACTED]
 - [[dot-test_wildcard_does_not_match_other_root()]] - `method` [EXTRACTED]
 - [[dot-test_wildcard_matches_root_domain()]] - `method` [EXTRACTED]
 - [[dot-test_wildcard_matches_subdomain()]] - `method` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

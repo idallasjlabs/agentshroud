@@ -11,7 +11,7 @@ members: 22
 - [[AgentShroud Security Scripts Reference]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Alerting]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Automation Examples]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Best Practices_18]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Best Practices_19]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[CICD Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Daily Security Check (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Logging]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
@@ -22,7 +22,7 @@ members: 22
 - [[PrometheusGrafana]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[SECURITY_SCRIPTS_REFERENCE]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Script Permissions]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
-- [[Troubleshooting_58]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Troubleshooting_54]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[Weekly Compliance Scan (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[killswitch.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 - [[killswitch.sh doesn't confirm]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md

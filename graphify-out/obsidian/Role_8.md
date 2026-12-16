@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-pca.md"
+source_file: ".opencode/agents/i-sec.md"
 type: "document"
-community: "Output Sections (ALL required)"
-location: "L10"
+community: "Skill: Security Review (SEC)"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Output_Sections_ALL_required
+  - community/Skill_Security_Review_SEC
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)]] - `contains` [EXTRACTED]
+- [[Skill Security Review (SEC)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required
+#graphify/document #graphify/EXTRACTED #community/Skill_Security_Review_SEC

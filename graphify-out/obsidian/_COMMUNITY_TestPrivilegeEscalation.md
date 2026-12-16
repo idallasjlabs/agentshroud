@@ -32,9 +32,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_Session]]
-- 1 edge to [[_COMMUNITY_TestHTTPSecurity]]
-- 1 edge to [[_COMMUNITY_test_all_modules_enforce.py]]
+- 2 edges to [[_COMMUNITY_deep_security_test]]
+- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_ServerConfig]]
 
 ## Top bridge nodes

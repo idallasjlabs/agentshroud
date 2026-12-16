@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-ux.md"
+source_file: ".cursor/agents/i-ux.md"
 type: "document"
 community: "Skill: UX Expert (UX)"
 location: "L166"

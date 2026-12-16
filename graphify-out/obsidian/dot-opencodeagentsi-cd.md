@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-cd.md
 
 ## Connections
-- [[Skill cd_6]] - `contains` [EXTRACTED]
+- [[Skill cd_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/opencode/agents/i-cdmd

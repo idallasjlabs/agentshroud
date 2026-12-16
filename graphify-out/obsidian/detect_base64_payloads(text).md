@@ -12,6 +12,6 @@ tags:
 # detect_base64_payloads(text)
 
 ## Connections
-- [[Function Details_23]] - `contains` [EXTRACTED]
+- [[Function Details_42]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/input_normalizerpy

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[appendLog()_3]] - `contains` [EXTRACTED]
 - [[browserFetch()_3]] - `indirect_call` [INFERRED]
-- [[fs_5]] - `contains` [EXTRACTED]
-- [[path_28]] - `contains` [EXTRACTED]
+- [[fs_4]] - `contains` [EXTRACTED]
+- [[path_26]] - `contains` [EXTRACTED]
 - [[{ chromium }_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/browser-fetchjs

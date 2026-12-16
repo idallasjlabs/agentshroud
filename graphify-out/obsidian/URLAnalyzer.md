@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "lifespan.py"
+community: "URLAnalyzer"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/URLAnalyzer
 ---
 
 # URLAnalyzer
 
 ## Connections
-- [[dot-__init__()_159]] - `references` [EXTRACTED]
-- [[dot-__init__()_157]] - `method` [EXTRACTED]
+- [[dot-__init__()_187]] - `references` [EXTRACTED]
+- [[dot-__init__()_14]] - `method` [EXTRACTED]
 - [[dot-_check_base64()]] - `method` [EXTRACTED]
 - [[dot-_is_private_ip()]] - `method` [EXTRACTED]
 - [[dot-_is_ssrf()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[WebProxy]] - `uses` [INFERRED]
 - [[analyzer()]] - `uses` [INFERRED]
 - [[test_url_analyzer.py]] - `imports` [EXTRACTED]
-- [[url_analyzer.py_2]] - `contains` [EXTRACTED]
+- [[url_analyzer.py]] - `contains` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

@@ -1,17 +1,22 @@
 ---
-source_file: "gateway/tests/test_e2e_proxy.py"
+source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "test_e2e_proxy.py"
-location: "L437"
+community: "PipelineResult"
+location: "L1048"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/PipelineResult
 ---
 
 # .process_outbound()
 
 ## Connections
-- [[_PassInboundPipeline]] - `method` [EXTRACTED]
+- [[dot-_maybe_record_trust_violation()]] - `calls` [EXTRACTED]
+- [[dot-_process_outbound_core()]] - `calls` [EXTRACTED]
+- [[Any_66]] - `references` [EXTRACTED]
+- [[PipelineResult]] - `references` [EXTRACTED]
+- [[Process an outbound response through the security pipeline. Thin wrapper around…]] - `rationale_for` [EXTRACTED]
+- [[SecurityPipeline]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/PipelineResult

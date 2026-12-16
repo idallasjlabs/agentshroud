@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-mm/SKILL.md"
+source_file: ".agents/agents/i-mm.md"
 type: "document"
 community: "Skill: Mindmap Architect (MM)"
-location: "L6"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,16 +12,15 @@ tags:
 # Skill: Mindmap Architect (MM)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-mmSKILL]] - `contains` [EXTRACTED]
-- [[Anti-Patterns to Flag_14]] - `contains` [EXTRACTED]
+- [[dot-agentsagentsi-mm]] - `contains` [EXTRACTED]
+- [[Anti-Patterns to Flag_15]] - `contains` [EXTRACTED]
 - [[Core Discipline Frame → Structure → Generate → Validate]] - `contains` [EXTRACTED]
-- [[Dependencies_5]] - `contains` [EXTRACTED]
+- [[Dependencies_10]] - `contains` [EXTRACTED]
 - [[Export and Sharing Conventions]] - `contains` [EXTRACTED]
 - [[Hierarchy Design — Outline First]] - `contains` [EXTRACTED]
 - [[Markdown-to-Mindmap Conversion]] - `contains` [EXTRACTED]
 - [[Markmap Generation via MCP]] - `contains` [EXTRACTED]
-- [[Role_132]] - `contains` [EXTRACTED]
+- [[Role_133]] - `contains` [EXTRACTED]
 - [[Rules_16]] - `contains` [EXTRACTED]
 - [[Use Case Patterns]] - `contains` [EXTRACTED]
 - [[Validation Checklist_1]] - `contains` [EXTRACTED]

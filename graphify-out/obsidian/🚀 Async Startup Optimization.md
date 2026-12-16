@@ -12,6 +12,6 @@ tags:
 # 🚀 **Async Startup Optimization**
 
 ## Connections
-- [[1. Accomplishments This Phase_1]] - `contains` [EXTRACTED]
+- [[1. Accomplishments This Phase]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

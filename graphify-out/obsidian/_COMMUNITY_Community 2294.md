@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill gitops_5]] - document - .opencode/agents/i-gitops.md
-- [[i-gitops_3]] - document - .opencode/agents/i-gitops.md
+- [[.ompagentsi-sdlc]] - document - .omp/agents/i-sdlc.md
+- [[Skill sdlc_6]] - document - .omp/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

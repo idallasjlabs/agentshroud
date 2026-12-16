@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-hdev/SKILL.md"
+source_file: ".opencode/agents/i-hdev.md"
 type: "document"
-community: "Community 650"
-location: "L208"
+community: "Community 499"
+location: "L209"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_650
+  - community/Community_499
 ---
 
 # Step 6 — Build and validate containers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_650
+#graphify/document #graphify/EXTRACTED #community/Community_499

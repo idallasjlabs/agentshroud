@@ -1,17 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: "branding/INDEX.md"
 type: "document"
-community: "Brand Applications"
-location: "L127"
+community: "AgentShroud Branding Assets Index"
+location: "L99"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brand_Applications
+  - community/AgentShroud_Branding_Assets_Index
 ---
 
 # Social Media
 
 ## Connections
-- [[Brand Applications]] - `contains` [EXTRACTED]
+- [[📊 Asset Summary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brand_Applications
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Branding_Assets_Index

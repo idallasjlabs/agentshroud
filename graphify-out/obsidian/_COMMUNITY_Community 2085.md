@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2085
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Purpose_28]] - document - .agents/skills/mac-app-discovery/README.md
-- [[README_28]] - document - .agents/skills/mac-app-discovery/README.md
-- [[Related Skills_34]] - document - .agents/skills/mac-app-discovery/README.md
-- [[Usage_34]] - document - .agents/skills/mac-app-discovery/README.md
-- [[macOS System Administrator (MAC)]] - document - .agents/skills/mac-app-discovery/README.md
+- [[MCP Tools Usage (README)]] - document - .agents/skills/i-mcpm/README.md
+- [[MCP Tools Usage (SKILL)]] - document - .agents/skills/i-mcpm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

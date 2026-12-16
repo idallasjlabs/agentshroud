@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1953
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Constraints_3]] - document - .github/agents/i-pr.agent.md
-- [[Content Requirements_3]] - document - .github/agents/i-pr.agent.md
-- [[Header_3]] - document - .github/agents/i-pr.agent.md
-- [[Objective_6]] - document - .github/agents/i-pr.agent.md
-- [[Role_135]] - document - .github/agents/i-pr.agent.md
-- [[Safety_3]] - document - .github/agents/i-pr.agent.md
-- [[Skill Pull Request (PR) Generator_3]] - document - .github/agents/i-pr.agent.md
-- [[Technical Detail_3]] - document - .github/agents/i-pr.agent.md
-- [[i-pr.agent]] - document - .github/agents/i-pr.agent.md
+- [[Audit Branch (Merge Regression Detection)]] - document - .agents/skills/i-ab/SKILL.md
+- [[GSDL-715 (Merge Regression Ticket)]] - concept - .agents/skills/i-ab/SKILL.md
+- [[i-crpr — Production-Ready PR Skill]] - document - .agents/skills/i-crpr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

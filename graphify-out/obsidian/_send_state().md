@@ -12,7 +12,7 @@ tags:
 # _send_state()
 
 ## Connections
-- [[WebSocket]] - `references` [EXTRACTED]
+- [[WebSocket_2]] - `references` [EXTRACTED]
 - [[_State]] - `references` [EXTRACTED]
 - [[server.py]] - `contains` [EXTRACTED]
 - [[voice_endpoint()]] - `calls` [EXTRACTED]

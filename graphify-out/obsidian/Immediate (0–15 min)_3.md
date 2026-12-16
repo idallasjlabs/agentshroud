@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-ps.agent.md"
+source_file: ".cursor/agents/i-ps.md"
 type: "document"
-community: "Community 925"
-location: "L157"
+community: "Community 565"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_925
+  - community/Community_565
 ---
 
 # Immediate (0–15 min)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Deployment Verification_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_925
+#graphify/document #graphify/EXTRACTED #community/Community_565

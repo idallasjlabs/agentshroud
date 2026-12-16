@@ -1,20 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "FileSandbox"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/FileSandbox
 ---
 
 # fixture
 
 ## Connections
-- [[acl_config()]] - `references` [EXTRACTED]
-- [[enforcer()_1]] - `references` [EXTRACTED]
-- [[group_role_resolver()]] - `references` [EXTRACTED]
-- [[rbac()_5]] - `references` [EXTRACTED]
-- [[teams()_4]] - `references` [EXTRACTED]
+- [[default_config()_1]] - `references` [EXTRACTED]
+- [[sandbox()]] - `references` [EXTRACTED]
+- [[strict_config()_1]] - `references` [EXTRACTED]
+- [[strict_sandbox()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 411
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AgentShroud Security Value Proposition]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[CRITICAL (Do First)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Comparison Three Deployment Options]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[HIGH VALUE]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Is AgentShroud worth the effort]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[LOW VALUE (Maybe Later)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[MEDIUM VALUE]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[My Recommendation]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Option 1 OpenClaw Directly on Mac (Non-Admin User)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Option 2 OpenClaw in Basic Docker Container]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Option 3 AgentShroud (Current Architecture)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Option A MVP (Minimum Viable Product)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Option B Full Vision (All Phase 3+ Features)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Option C Abandon AgentShroud]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Phase 3 Plan Reality Check]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[SKIP (Over-Engineering)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[TL;DR - The Honest Answer]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[The Bottom Line]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[The Honest Assessment]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[The Real Security Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[What Makes AgentShroud Different]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[What Should You Do Next]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[What's Worth the Effort]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[.opencodeagentsi-ui]] - document - .opencode/agents/i-ui.md
+- [[Accessibility Requirements_7]] - document - .opencode/agents/i-ui.md
+- [[Anti-Patterns to Flag_42]] - document - .opencode/agents/i-ui.md
+- [[BEM (Block Element Modifier)_7]] - document - .opencode/agents/i-ui.md
+- [[Breakpoints (mobile-first)_7]] - document - .opencode/agents/i-ui.md
+- [[Button_7]] - document - .opencode/agents/i-ui.md
+- [[CSS Architecture Recommendations_7]] - document - .opencode/agents/i-ui.md
+- [[CSS Modules (React  Next.js)_7]] - document - .opencode/agents/i-ui.md
+- [[Component Patterns_7]] - document - .opencode/agents/i-ui.md
+- [[Component contract rules_7]] - document - .opencode/agents/i-ui.md
+- [[Component file structure_7]] - document - .opencode/agents/i-ui.md
+- [[Container Query Pattern (preferred over breakpoints for components)_7]] - document - .opencode/agents/i-ui.md
+- [[Core Discipline Structure → Component → Layout → Validate_7]] - document - .opencode/agents/i-ui.md
+- [[Dark  Light Theme Implementation_7]] - document - .opencode/agents/i-ui.md
+- [[Dashboard Grid_7]] - document - .opencode/agents/i-ui.md
+- [[Data Table_7]] - document - .opencode/agents/i-ui.md
+- [[Dependencies_33]] - document - .opencode/agents/i-ui.md
+- [[Form Field_7]] - document - .opencode/agents/i-ui.md
+- [[Modal  Dialog_7]] - document - .opencode/agents/i-ui.md
+- [[Navigation_7]] - document - .opencode/agents/i-ui.md
+- [[React  Next.js Component Architecture_7]] - document - .opencode/agents/i-ui.md
+- [[Responsive Layout System_7]] - document - .opencode/agents/i-ui.md
+- [[Role_194]] - document - .opencode/agents/i-ui.md
+- [[Rules_44]] - document - .opencode/agents/i-ui.md
+- [[Skill UI Expert (UI)_7]] - document - .opencode/agents/i-ui.md
+- [[UI Validation Checklist_7]] - document - .opencode/agents/i-ui.md
+- [[Utility-First (Tailwind  custom utilities)_7]] - document - .opencode/agents/i-ui.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +42,3 @@ members: 23
 TABLE source_file, type FROM #community/Community_411
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 1166]]
-
-## Top bridge nodes
-- [[AgentShroud Security Value Proposition]] - degree 11, connects to 2 communities

@@ -1,8 +1,8 @@
 ---
-source_file: "BRAND.md"
+source_file: "branding/README.md"
 type: "document"
-community: "AgentShroud™ Brand Guidelines"
-location: "L30"
+community: "AgentShroud Brand Guidelines"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # Logo Usage
 
 ## Connections
-- [[AgentShroud Transparent Logo (SVG)]] - `references` [EXTRACTED]
-- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[Logos]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

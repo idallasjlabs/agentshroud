@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Model-Specific Parameters]] - `contains` [EXTRACTED]
-- [[Output_7]] - `contains` [EXTRACTED]
+- [[Output_1]] - `contains` [EXTRACTED]
 - [[Run]] - `contains` [EXTRACTED]
 - [[openai-image-genSKILL]] - `contains` [EXTRACTED]
 

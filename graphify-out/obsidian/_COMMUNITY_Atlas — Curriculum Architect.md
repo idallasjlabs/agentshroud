@@ -1,30 +1,18 @@
 ---
 type: community
-members: 17
+members: 5
 ---
 
 # Atlas — Curriculum Architect
 
-**Members:** 17 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect]] - document - .github/agents/i-atlas.agent.md
-- [[CPA Curriculum Frontmatter Addition]] - document - .github/agents/i-atlas.agent.md
-- [[Coverage Types]] - document - .github/agents/i-atlas.agent.md
-- [[Episode Closing]] - document - .github/agents/i-atlas.agent.md
-- [[Exam Weight Integration]] - document - .github/agents/i-atlas.agent.md
-- [[Gleim Unit Mapping]] - document - .github/agents/i-atlas.agent.md
-- [[Input Requirements]] - document - .github/agents/i-atlas.agent.md
-- [[Mandatory Acronym Expansion]] - document - .github/agents/i-atlas.agent.md
-- [[OKE Channel — CPA Exam Context]] - document - .github/agents/i-atlas.agent.md
-- [[Output Format]] - document - .github/agents/i-atlas.agent.md
-- [[Persona]] - document - .github/agents/i-atlas.agent.md
-- [[Quality Checklist]] - document - .github/agents/i-atlas.agent.md
-- [[Role_1]] - document - .github/agents/i-atlas.agent.md
-- [[System Prompt]] - document - .github/agents/i-atlas.agent.md
-- [[User Prompt Template]] - document - .github/agents/i-atlas.agent.md
-- [[User Prompt Template — OKE Channel]] - document - .github/agents/i-atlas.agent.md
-- [[i-atlas.agent]] - document - .github/agents/i-atlas.agent.md
+- [[Atlas — Curriculum Architect]] - document - .agents/skills/atlas/README.md
+- [[Purpose_46]] - document - .agents/skills/atlas/README.md
+- [[Related Skills_10]] - document - .agents/skills/atlas/README.md
+- [[Usage_18]] - document - .agents/skills/atlas/README.md
+- [[atlasREADME]] - document - .agents/skills/atlas/README.md
 
 ## Live Query (requires Dataview plugin)
 

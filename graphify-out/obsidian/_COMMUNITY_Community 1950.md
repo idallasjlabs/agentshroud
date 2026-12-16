@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1950
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Constraints]] - document - .agents/agents/i-pr.md
-- [[Content Requirements]] - document - .agents/agents/i-pr.md
-- [[Header]] - document - .agents/agents/i-pr.md
-- [[Objective]] - document - .agents/agents/i-pr.md
-- [[Role_24]] - document - .agents/agents/i-pr.md
-- [[Safety]] - document - .agents/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator]] - document - .agents/agents/i-pr.md
-- [[Technical Detail]] - document - .agents/agents/i-pr.md
-- [[i-pr]] - document - .agents/agents/i-pr.md
+- [[8) CODEX CLI CONFIGURATION]] - document - AGENTS.md
+- [[What You Don't Have]] - document - AGENTS.md
+- [[What You Have]] - document - AGENTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +18,9 @@ members: 9
 TABLE source_file, type FROM #community/Community_1950
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 971]]
+
+## Top bridge nodes
+- [[8) CODEX CLI CONFIGURATION]] - degree 3, connects to 1 community

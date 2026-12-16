@@ -1,17 +1,22 @@
 ---
-source_file: "docs/setup/HERMES_SETUP.md"
+source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
 type: "document"
-community: "check_command"
-location: "L253"
+community: "Browser — Secure Browser Automation"
+location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/check_command
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Hermes Agent — Connection Setup]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_5]] - `contains` [EXTRACTED]
+- [[Browser timeout_6]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_6]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_5]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_6]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/check_command
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

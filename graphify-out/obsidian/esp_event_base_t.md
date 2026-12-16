@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ws_client.c"
+community: "app_main.c"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ws_clientc
+  - community/app_mainc
 ---
 
 # esp_event_base_t
 
 ## Connections
-- [[_on_event()_1]] - `references` [EXTRACTED]
+- [[wifi_event_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ws_clientc
+#graphify/code #graphify/EXTRACTED #community/app_mainc

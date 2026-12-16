@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "api.py"
+community: "RuntimeConfig"
 location: "L629"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/RuntimeConfig
 ---
 
 # Upgrade OpenClaw (backward-compat alias for /updates/bot/openclaw/upgrade).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[upgrade_openclaw()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig

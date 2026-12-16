@@ -1,44 +1,39 @@
 ---
 type: community
-members: 31
+members: 26
 ---
 
 # Community 426
 
-**Members:** 31 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[Folder Structure_1]] - document - .agents/skills/sav/SKILL.md
-- [[Linking_1]] - document - .agents/skills/sav/SKILL.md
-- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_1]] - document - .agents/skills/sav/SKILL.md
-- [[OBSIDIAN VAULT RULES (Follow These Exactly)_1]] - document - .agents/skills/sav/SKILL.md
-- [[OUTPUT FORMAT_1]] - document - .agents/skills/sav/SKILL.md
-- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_1]] - document - .agents/skills/sav/SKILL.md
-- [[SKILL_68]] - document - .agents/skills/sav/SKILL.md
-- [[System Audit Vault (Obsidian)_1]] - document - .agents/skills/sav/SKILL.md
-- [[Tags_1]] - document - .agents/skills/sav/SKILL.md
-- [[YAML Frontmatter_1]] - document - .agents/skills/sav/SKILL.md
-- [[`00 - START HEREHome.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`00 - START HEREQuick Reference.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`00 - START HERESystem Overview.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`01 - ArchitectureArchitecture Overview.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`01 - ArchitectureData Flow.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`01 - ArchitectureShutdown & Recovery.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`01 - ArchitectureStartup Sequence.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_1]] - document - .agents/skills/sav/SKILL.md
-- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_1]] - document - .agents/skills/sav/SKILL.md
-- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_1]] - document - .agents/skills/sav/SKILL.md
-- [[`05 - DependenciesAll Dependencies.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_1]] - document - .agents/skills/sav/SKILL.md
-- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_1]] - document - .agents/skills/sav/SKILL.md
-- [[`07 - Errors & TroubleshootingError Index.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_1]] - document - .agents/skills/sav/SKILL.md
-- [[`08 - RunbooksCrash Recovery.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`08 - RunbooksFirst Time Setup.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`08 - RunbooksRestart Procedure.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`09 - DiagramsFull System Flowchart.md`_1]] - document - .agents/skills/sav/SKILL.md
-- [[`09 - DiagramsStartup Flow Diagram.md`_1]] - document - .agents/skills/sav/SKILL.md
+- [[Example 1 User Asks for Password (Chat)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Example 2 User Asks for Password (Console)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Example 3 User Wants Service Configured]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Example 4 User Insists on Seeing Password]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Quick Reference Commands]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Quick-reference commands]] - document - firmware/voice-terminal/SETUP.md
+- [[Rule 1 Never Display in Chat (ANY CHAT)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Rule 2 Always Display in Console]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Rule 3 Always Use Internally]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[System Instructions Credential Security (Ultra-Conservative)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[The Problems with Trusted Chat]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Via Console]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Via Control UI]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Via Telegram_1]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Why This Rule]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[✅ Summary]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[🎓 Why No Exceptions]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[🎯 The Ultra-Conservative Approach]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[💬 Example Conversations]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[📊 Security Rules]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[📋 Quick Reference Card]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[📝 Implementation Checklist]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[🔄 What Changed from Previous Version]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[🔐 Core Security Principle]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[🛡️ Security Benefits]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[🧪 Decision Examples]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,3 +41,14 @@ members: 31
 TABLE source_file, type FROM #community/Community_426
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 331]]
+- 1 edge to [[_COMMUNITY_Community 633]]
+- 1 edge to [[_COMMUNITY_Community 1067]]
+- 1 edge to [[_COMMUNITY_Community 991]]
+
+## Top bridge nodes
+- [[System Instructions Credential Security (Ultra-Conservative)]] - degree 15, connects to 2 communities
+- [[Quick Reference Commands]] - degree 2, connects to 1 community
+- [[Quick-reference commands]] - degree 2, connects to 1 community

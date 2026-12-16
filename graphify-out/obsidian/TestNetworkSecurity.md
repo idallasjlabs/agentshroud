@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "middleware.py"
+community: "MetadataGuard"
 location: "L603"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/MetadataGuard
 ---
 
 # TestNetworkSecurity
@@ -34,4 +34,4 @@ tags:
 - [[ThreatAssessment]] - `uses` [INFERRED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/MetadataGuard

@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-mcpm-doctor/SKILL.md"
+source_file: ".agents/agents/i-mcpm-doctor.md"
 type: "document"
 community: "Skill: MCP Doctor (MCPM-DOCTOR)"
-location: "L75"
+location: "L77"
 tags:
   - graphify/document
   - graphify/EXTRACTED

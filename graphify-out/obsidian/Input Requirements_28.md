@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/socrates.md"
+source_file: ".opencode/agents/vulcan.md"
 type: "document"
-community: "Community 1081"
-location: "L36"
+community: "Community 1343"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1081
+  - community/Community_1343
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1081
+#graphify/document #graphify/EXTRACTED #community/Community_1343

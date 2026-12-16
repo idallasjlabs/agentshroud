@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 725
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Pull Latest Code]] - document - docs/runbooks/deployment.md
-- [[2. Run Tests]] - document - docs/runbooks/deployment.md
-- [[3. Update Dependencies (if changed)]] - document - docs/runbooks/deployment.md
-- [[4. Build Containers]] - document - docs/runbooks/deployment.md
-- [[5. Deploy]] - document - docs/runbooks/deployment.md
-- [[6. Verify_3]] - document - docs/runbooks/deployment.md
-- [[Deployment Runbook — AgentShroud]] - document - docs/runbooks/deployment.md
-- [[Environment Variables]] - document - docs/runbooks/deployment.md
-- [[First-Time Setup]] - document - docs/runbooks/deployment.md
-- [[Prerequisites_8]] - document - docs/runbooks/deployment.md
-- [[Quick Summary]] - document - docs/runbooks/deployment.md
-- [[Rolling Back]] - document - docs/runbooks/deployment.md
-- [[Standard Deployment]] - document - docs/runbooks/deployment.md
-- [[Version Tagging]] - document - docs/runbooks/deployment.md
+- [[.opencodeagentssocrates]] - document - .opencode/agents/socrates.md
+- [[Dialogue Adaptations_7]] - document - .opencode/agents/socrates.md
+- [[Dialogue Techniques_7]] - document - .opencode/agents/socrates.md
+- [[EXPERT_7]] - document - .opencode/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_7]] - document - .opencode/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_7]] - document - .opencode/agents/socrates.md
+- [[Expert Persona_7]] - document - .opencode/agents/socrates.md
+- [[HOST_7]] - document - .opencode/agents/socrates.md
+- [[Input Requirements_76]] - document - .opencode/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_7]] - document - .opencode/agents/socrates.md
+- [[Output Format_110]] - document - .opencode/agents/socrates.md
+- [[Persona_60]] - document - .opencode/agents/socrates.md
+- [[Quality Checklist_68]] - document - .opencode/agents/socrates.md
+- [[Role_284]] - document - .opencode/agents/socrates.md
+- [[Socrates — Dialogue Architect_10]] - document - .opencode/agents/socrates.md
+- [[Speaker Definitions_7]] - document - .opencode/agents/socrates.md
+- [[System Prompt_60]] - document - .opencode/agents/socrates.md
+- [[User Prompt Template_28]] - document - .opencode/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +33,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_725
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 739]]
-- 1 edge to [[_COMMUNITY_Community 559]]
-- 1 edge to [[_COMMUNITY_Community 766]]
-
-## Top bridge nodes
-- [[Environment Variables]] - degree 4, connects to 2 communities
-- [[Deployment Runbook — AgentShroud]] - degree 7, connects to 1 community

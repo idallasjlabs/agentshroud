@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Daily summary state tracking]] - rationale - docker/scripts/colima-health-check.sh
+- [[RBAC collaborator_user_ids list (gatewaysecurityrbac_config.py)]] - concept - docker/config/openclaw/apply-patches.js
 
 ## Live Query (requires Dataview plugin)
 

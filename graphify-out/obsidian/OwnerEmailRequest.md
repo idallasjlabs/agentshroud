@@ -12,7 +12,7 @@ tags:
 # OwnerEmailRequest
 
 ## Connections
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[BaseModel_6]] - `inherits` [EXTRACTED]
 - [[email_send_owner()]] - `references` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
 

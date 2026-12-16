@@ -1,18 +1,21 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "_token"
-location: "L466"
+community: "_make_filter"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_token
+  - community/_make_filter
 ---
 
 # TestMonitorMode
 
 ## Connections
-- [[dot-test_monitor_mode_logs_but_allows_injection()]] - `method` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
+- [[dot-test_allowed_domain_still_allowed_in_monitor()]] - `method` [EXTRACTED]
+- [[dot-test_unlisted_domain_allowed_in_monitor()]] - `method` [EXTRACTED]
+- [[EgressAction]] - `uses` [INFERRED]
+- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - `rationale_for` [EXTRACTED]
+- [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_token
+#graphify/code #graphify/EXTRACTED #community/_make_filter

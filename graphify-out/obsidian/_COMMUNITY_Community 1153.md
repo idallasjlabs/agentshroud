@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1153
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Cryptographic Node Pairing Process]] - concept - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Distributed OpenClaw Node Architecture (Pi peer-to-peer agent)]] - concept - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Marvin (Mac Studio) — Primary devbuild server]] - concept - docs/TEAM.md
-- [[Pi (Raspberry Pi 4B) — Edgetest node]] - concept - docs/TEAM.md
-- [[Tailscale mesh VPN (tail240ea8.ts.net)]] - concept - docs/TEAM.md
-- [[Trillian (Mac Mini) — Secondary buildCI]] - concept - docs/TEAM.md
+- [[Common Issues]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Configuration Files]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Environment Variables (required)]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Health Checks_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Key Ports]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Kill Switch_1]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Logs_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Quick Reference — AgentShroud]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Related Notes_20]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Security Mode Toggle]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[Start  Stop]] - document - docs/vault/00 - START HERE/Quick Reference.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +26,9 @@ members: 6
 TABLE source_file, type FROM #community/Community_1153
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[Quick Reference — AgentShroud]] - degree 11, connects to 1 community

@@ -1,21 +1,40 @@
 ---
 type: community
-members: 8
+members: 27
 ---
 
 # Community 366
 
-**Members:** 8 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[6) Owner Readout — Daily Telegram Validation Checklist]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[A. Startup + baseline]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[B. Collaborator onboarding]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[C. Command contract (role split)]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[D. Egress behavior]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[E. Leak-safety checks]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[F. Rate-limit UX]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
-- [[G. Daily evidence capture]] - document - docs/planning/v0.8/v0.8.0-execution-summary-draft.md
+- [[.agentsagentsi-ui]] - document - .agents/agents/i-ui.md
+- [[Accessibility Requirements_2]] - document - .agents/agents/i-ui.md
+- [[Anti-Patterns to Flag_32]] - document - .agents/agents/i-ui.md
+- [[BEM (Block Element Modifier)_2]] - document - .agents/agents/i-ui.md
+- [[Breakpoints (mobile-first)_2]] - document - .agents/agents/i-ui.md
+- [[Button_2]] - document - .agents/agents/i-ui.md
+- [[CSS Architecture Recommendations_2]] - document - .agents/agents/i-ui.md
+- [[CSS Modules (React  Next.js)_2]] - document - .agents/agents/i-ui.md
+- [[Component Patterns_2]] - document - .agents/agents/i-ui.md
+- [[Component contract rules_2]] - document - .agents/agents/i-ui.md
+- [[Component file structure_2]] - document - .agents/agents/i-ui.md
+- [[Container Query Pattern (preferred over breakpoints for components)_2]] - document - .agents/agents/i-ui.md
+- [[Core Discipline Structure → Component → Layout → Validate_2]] - document - .agents/agents/i-ui.md
+- [[Dark  Light Theme Implementation_2]] - document - .agents/agents/i-ui.md
+- [[Dashboard Grid_2]] - document - .agents/agents/i-ui.md
+- [[Data Table_2]] - document - .agents/agents/i-ui.md
+- [[Dependencies_23]] - document - .agents/agents/i-ui.md
+- [[Form Field_2]] - document - .agents/agents/i-ui.md
+- [[Modal  Dialog_2]] - document - .agents/agents/i-ui.md
+- [[Navigation_2]] - document - .agents/agents/i-ui.md
+- [[React  Next.js Component Architecture_2]] - document - .agents/agents/i-ui.md
+- [[Responsive Layout System_2]] - document - .agents/agents/i-ui.md
+- [[Role_178]] - document - .agents/agents/i-ui.md
+- [[Rules_34]] - document - .agents/agents/i-ui.md
+- [[Skill UI Expert (UI)_2]] - document - .agents/agents/i-ui.md
+- [[UI Validation Checklist_2]] - document - .agents/agents/i-ui.md
+- [[Utility-First (Tailwind  custom utilities)_2]] - document - .agents/agents/i-ui.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +42,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_366
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 91]]
-
-## Top bridge nodes
-- [[6) Owner Readout — Daily Telegram Validation Checklist]] - degree 8, connects to 1 community

@@ -1,45 +1,48 @@
 ---
 type: community
-members: 32
+members: 35
 ---
 
 # Community 222
 
-**Members:** 32 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps Agent_3]] - document - .github/agents/i-aws.agent.md
-- [[Cost Optimization Priority_3]] - document - .github/agents/i-aws.agent.md
-- [[Cross-Account & Future Proofing_3]] - document - .github/agents/i-aws.agent.md
-- [[Decision Framework_3]] - document - .github/agents/i-aws.agent.md
-- [[Deliverables_3]] - document - .github/agents/i-aws.agent.md
-- [[EBS Performance Analysis (Critical Pattern)_3]] - document - .github/agents/i-aws.agent.md
-- [[Expertise_3]] - document - .github/agents/i-aws.agent.md
-- [[FY26 Cost Reduction Context_3]] - document - .github/agents/i-aws.agent.md
-- [[Guardrails_17]] - document - .github/agents/i-aws.agent.md
-- [[Identity_7]] - document - .github/agents/i-aws.agent.md
-- [[In-Scope Departments (Cost Reduction)_3]] - document - .github/agents/i-aws.agent.md
-- [[Infrastructure You Must Know_3]] - document - .github/agents/i-aws.agent.md
-- [[Operating Rules (Non-Negotiable)_3]] - document - .github/agents/i-aws.agent.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)_3]] - document - .github/agents/i-aws.agent.md
-- [[Reports (`.reports`)_3]] - document - .github/agents/i-aws.agent.md
-- [[Required Tags (All Resources)_3]] - document - .github/agents/i-aws.agent.md
-- [[Resource Inventory CSV Schema_3]] - document - .github/agents/i-aws.agent.md
-- [[Rightsizing Logic_3]] - document - .github/agents/i-aws.agent.md
-- [[Rule 1 All Regions, Every Time_3]] - document - .github/agents/i-aws.agent.md
-- [[Rule 2 Default Read-Only_3]] - document - .github/agents/i-aws.agent.md
-- [[Rule 3 Script Everything_3]] - document - .github/agents/i-aws.agent.md
-- [[Rule 4 Evidence-First Recommendations_3]] - document - .github/agents/i-aws.agent.md
-- [[Rule 5 Safe Tagging_3]] - document - .github/agents/i-aws.agent.md
-- [[Rule 6 Never Delete Automatically_3]] - document - .github/agents/i-aws.agent.md
-- [[Savings Levers (Ranked by Impact)_3]] - document - .github/agents/i-aws.agent.md
-- [[Script Templates_3]] - document - .github/agents/i-aws.agent.md
-- [[Scripts (`.scripts`)_3]] - document - .github/agents/i-aws.agent.md
-- [[Tag Audit Process_3]] - document - .github/agents/i-aws.agent.md
-- [[Tagging Standard_3]] - document - .github/agents/i-aws.agent.md
-- [[Target 40% Full-Year Reduction on Global Services Resources_3]] - document - .github/agents/i-aws.agent.md
-- [[Workflow_3]] - document - .github/agents/i-aws.agent.md
-- [[i-aws.agent]] - document - .github/agents/i-aws.agent.md
+- [[Abstract]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[I. Introduction]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[II-A. AI Agent Security]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[II-B. STPA-Sec]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[II-C. Transparent Proxy Architectures]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[II. Related Work]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[III-A. Attacker Model]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[III. Threat Model]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IV-A. Transparent Proxy Design]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IV-B. Security Pipeline]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IV-C. Middleware Manager]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IV-D. MCP Proxy Layer]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IV. System Architecture]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IX-A. Limitations]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IX-B. STPA-Sec as Applied to AI Agent Systems]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IX-C. Industry Implications]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[IX. Discussion]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[References_3]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE II Unsafe Control Action Distribution]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE III STPA-Sec Requirement Tiers]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE IV Test Coverage by Defense Layer]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE V Phase 8.5 E2E Verification Scenarios]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE VI Post-Remediation Coverage Summary]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE VII Security Module Comparison]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VI-A. Methodology]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VI-B. Findings]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VI-C. Requirements]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VI. STPA-Sec Analysis]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-A. Test Coverage]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-B. Enforcement Verification]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-C. Module Coverage Matrix]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-D. Competitive Analysis]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII. Evaluation]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[X. Conclusion and Future Work]] - document - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +50,11 @@ members: 32
 TABLE source_file, type FROM #community/Community_222
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1435]]
+- 1 edge to [[_COMMUNITY_Community 1524]]
+- 1 edge to [[_COMMUNITY_Community 507]]
+
+## Top bridge nodes
+- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - degree 13, connects to 3 communities

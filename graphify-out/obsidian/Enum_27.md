@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_module_stats.py"
+community: "LockdownLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/LockdownLevel
 ---
 
 # Enum
 
 ## Connections
-- [[Decision]] - `inherits` [EXTRACTED]
-- [[module_stats.py]] - `imports_from` [EXTRACTED]
+- [[LockdownLevel]] - `inherits` [EXTRACTED]
+- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/LockdownLevel

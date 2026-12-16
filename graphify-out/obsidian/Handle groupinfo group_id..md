@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TelegramAPIProxy"
-location: "L7903"
+community: "TeamsConfig"
+location: "L7973"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TelegramAPIProxy
+  - community/TeamsConfig
 ---
 
 # Handle /groupinfo <group_id>.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_handle_groupinfo_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

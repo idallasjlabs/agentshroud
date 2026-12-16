@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ps.md"
+source_file: ".github/agents/i-ps.agent.md"
 type: "document"
-community: "Community 956"
-location: "L136"
+community: "Community 592"
+location: "L140"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_956
+  - community/Community_592
 ---
 
 # Emergency Stop (P1 Incidents Only)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[8. Service Control Commands_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_956
+#graphify/document #graphify/EXTRACTED #community/Community_592

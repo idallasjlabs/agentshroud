@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-ti.md"
+source_file: ".cursor/agents/i-ui.md"
 type: "document"
-community: "Community 895"
-location: "L25"
+community: "Community 373"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_895
+  - community/Community_373
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Technical Illustrator (TI)_4]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_895
+#graphify/document #graphify/EXTRACTED #community/Community_373

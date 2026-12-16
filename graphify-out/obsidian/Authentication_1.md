@@ -1,19 +1,17 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "docs/api/api-reference.md"
 type: "document"
-community: "Authentication"
-location: "L35"
+community: "Integration Guide"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Authentication
+  - community/Integration_Guide
 ---
 
 # Authentication
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
-- [[Option 1 GitHub Login]] - `contains` [EXTRACTED]
-- [[Option 2 Personal Access Token]] - `contains` [EXTRACTED]
+- [[API Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Authentication
+#graphify/document #graphify/EXTRACTED #community/Integration_Guide

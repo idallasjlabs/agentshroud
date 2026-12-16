@@ -1,17 +1,20 @@
 ---
-source_file: "docs/setup/HERMES_SETUP.md"
+source_file: ".cursor/agents/icloud.md"
 type: "document"
-community: "Community 433"
-location: "L253"
+community: "Community 374"
+location: "L144"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_433
+  - community/Community_374
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Hermes Agent — Connection Setup]] - `contains` [EXTRACTED]
+- [[401 Unauthorized_5]] - `contains` [EXTRACTED]
+- [[CalendarContacts not found_4]] - `contains` [EXTRACTED]
+- [[Connection timeout_5]] - `contains` [EXTRACTED]
+- [[iCloud Services_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_433
+#graphify/document #graphify/EXTRACTED #community/Community_374

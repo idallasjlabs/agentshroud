@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "DNSBlocklist"
+community: "_age"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSBlocklist
+  - community/_age
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_191]] - `references` [EXTRACTED]
+- [[_age()]] - `references` [EXTRACTED]
+- [[_w()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSBlocklist
+#graphify/code #graphify/EXTRACTED #community/_age

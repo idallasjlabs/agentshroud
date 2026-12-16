@@ -298,13 +298,13 @@ def test_hermes_summary_keys() -> None:
     assert set(get_agent_cve_summary("hermes").keys()) == _EXPECTED_SUMMARY_KEYS
 
 
-def test_hermes_summary_count_is_fourteen() -> None:
-    """7 app-level entries + 7 dependency-chain entries added 2026-07-31 after a
-    real audit of every installed package (see gateway/security/agent_cve_registry.py
-    ASH-HERMES-008 through 014) -- the prior count of 7 undercounted Hermes's real
-    exposure because no dependency-level tracking existed at all before this audit.
+def test_hermes_audited_entries_are_never_dropped() -> None:
+    """ASH-HERMES-001 through 014 came from a hand audit (7 app-level, 7 found in
+    the 2026-07-31 dependency audit) and must stay. The total is not pinned: the
+    daily GHSA sync adds entries, and a fixed count blocked it from 2026-11-27.
     """
-    assert get_agent_cve_summary("hermes")["total_cves"] == 14
+    ids = {cve["id"] for cve in _HERMES_CVE_REGISTRY}
+    assert {f"ASH-HERMES-{n:03d}" for n in range(1, 15)} <= ids
 
 
 def test_hermes_summary_count_matches_registry() -> None:

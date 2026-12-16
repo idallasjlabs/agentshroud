@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
 type: "document"
-community: "config.py"
-location: "L66"
+community: "agent_isolation.py"
+location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/configpy
+  - community/agent_isolationpy
 ---
 
 # Related
 
 ## Connections
-- [[config.py_1]] - `contains` [EXTRACTED]
+- [[agent_isolation.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/document #graphify/EXTRACTED #community/agent_isolationpy

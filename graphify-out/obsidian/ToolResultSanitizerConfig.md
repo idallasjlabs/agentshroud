@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "ToolResultSanitizer"
+community: "ToolResultSanitizerConfig"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/ToolResultSanitizerConfig
 ---
 
 # ToolResultSanitizerConfig
 
 ## Connections
-- [[dot-__init__()_155]] - `references` [EXTRACTED]
-- [[dot-setup_method()_27]] - `calls` [EXTRACTED]
+- [[dot-__init__()_229]] - `references` [EXTRACTED]
+- [[dot-setup_method()_17]] - `calls` [EXTRACTED]
 - [[dot-test_convenience_function()]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()_3]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()_4]] - `calls` [EXTRACTED]
+- [[dot-test_default_config()_8]] - `calls` [EXTRACTED]
 - [[dot-test_performance_with_large_content()]] - `calls` [EXTRACTED]
 - [[dot-test_realistic_web_scraping_result()]] - `calls` [EXTRACTED]
 - [[dot-test_warn_mode()]] - `calls` [EXTRACTED]
@@ -25,9 +25,9 @@ tags:
 - [[TestIntegration_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizerConfig]] - `uses` [INFERRED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[sanitize_tool_result()]] - `references` [EXTRACTED]
 - [[test_tool_result_sanitizer_enhanced.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizerConfig

@@ -12,6 +12,6 @@ tags:
 # Ingest API
 
 ## Connections
-- [[Features_5]] - `contains` [EXTRACTED]
+- [[Features_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Features

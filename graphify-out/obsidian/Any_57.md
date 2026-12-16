@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "plan_remediation"
+community: "SOCWebSocketHandler"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/SOCWebSocketHandler
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_7]] - `references` [EXTRACTED]
-- [[load_registry()_1]] - `references` [EXTRACTED]
-- [[plan_remediation()]] - `references` [EXTRACTED]
+- [[dot-_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

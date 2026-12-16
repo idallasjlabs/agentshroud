@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "api.py"
+community: "RuntimeConfig"
 location: "L1088"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/RuntimeConfig
 ---
 
 # Return the latest validated competitive-intelligence report. Auth-gated (owner…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_competitive_intel()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig

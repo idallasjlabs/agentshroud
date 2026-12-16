@@ -1,35 +1,28 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # Community 898
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ASCII Art (fallback — no renderer available)_5]] - document - .opencode/agents/i-ti.md
-- [[Anti-Patterns to Flag_44]] - document - .opencode/agents/i-ti.md
-- [[Architecture (C4  block) — System boundaries and components_5]] - document - .opencode/agents/i-ti.md
-- [[Brand Theme Block (Mermaid)_5]] - document - .opencode/agents/i-ti.md
-- [[Core Discipline Understand → Diagram → Validate → Export_5]] - document - .opencode/agents/i-ti.md
-- [[Data Flow — How data moves and transforms_5]] - document - .opencode/agents/i-ti.md
-- [[Dependencies_32]] - document - .opencode/agents/i-ti.md
-- [[Diagram Types and Data Lakehouse Examples_5]] - document - .opencode/agents/i-ti.md
-- [[ER Diagram — Table relationships and control schema_5]] - document - .opencode/agents/i-ti.md
-- [[File and Directory Conventions_5]] - document - .opencode/agents/i-ti.md
-- [[Gantt — Daily pipeline schedule_5]] - document - .opencode/agents/i-ti.md
-- [[Online renderer_5]] - document - .opencode/agents/i-ti.md
-- [[Render locally with mmdc_5]] - document - .opencode/agents/i-ti.md
-- [[Rendering and Export_5]] - document - .opencode/agents/i-ti.md
-- [[Role_212]] - document - .opencode/agents/i-ti.md
-- [[Rules_44]] - document - .opencode/agents/i-ti.md
-- [[Sequence — Order of operations between systems_5]] - document - .opencode/agents/i-ti.md
-- [[Skill Technical Illustrator (TI)_5]] - document - .opencode/agents/i-ti.md
-- [[State Diagram — Job or process lifecycle_5]] - document - .opencode/agents/i-ti.md
-- [[Validate syntax without exporting_5]] - document - .opencode/agents/i-ti.md
-- [[Validation Checklist_16]] - document - .opencode/agents/i-ti.md
-- [[i-ti_3]] - document - .opencode/agents/i-ti.md
+- [[Advanced Integrations]] - document - docs/planning/RELEASE-PLAN.md
+- [[Browser Extension_1]] - document - docs/planning/RELEASE-PLAN.md
+- [[Command Center — CLITUI (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Full Configuration System]] - document - docs/planning/RELEASE-PLAN.md
+- [[Infrastructure (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Integration Hub]] - document - docs/planning/RELEASE-PLAN.md
+- [[Mac Mini Onboarding]] - document - docs/planning/RELEASE-PLAN.md
+- [[Multi-Host Deployment]] - document - docs/planning/RELEASE-PLAN.md
+- [[Multi-Platform Container Support]] - document - docs/planning/RELEASE-PLAN.md
+- [[Personal Infrastructure Monitor]] - document - docs/planning/RELEASE-PLAN.md
+- [[SSH Chat Interface (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Secure Voice (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Security Hardening_4]] - document - docs/planning/RELEASE-PLAN.md
+- [[iOSmacOS Shortcuts]] - document - docs/planning/RELEASE-PLAN.md
+- [[v1.3.0 — Platform Expansion (53 items)]] - document - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,3 +30,9 @@ members: 22
 TABLE source_file, type FROM #community/Community_898
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 350]]
+
+## Top bridge nodes
+- [[v1.3.0 — Platform Expansion (53 items)]] - degree 15, connects to 1 community

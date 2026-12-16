@@ -12,8 +12,8 @@ tags:
 # WebContentScanner
 
 ## Connections
-- [[dot-__init__()_159]] - `references` [EXTRACTED]
-- [[dot-__init__()_138]] - `method` [EXTRACTED]
+- [[dot-__init__()_187]] - `references` [EXTRACTED]
+- [[dot-__init__()_119]] - `method` [EXTRACTED]
 - [[dot-_scan_encoded_payloads()]] - `method` [EXTRACTED]
 - [[dot-_scan_hidden_content()]] - `method` [EXTRACTED]
 - [[dot-_scan_pii()]] - `method` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[WebProxy]] - `uses` [INFERRED]
 - [[test_triage_cve_mitigations.py]] - `imports` [EXTRACTED]
 - [[test_xml_dtd_control.py]] - `imports` [EXTRACTED]
-- [[web_content_scanner.py_2]] - `contains` [EXTRACTED]
+- [[web_content_scanner.py]] - `contains` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebContentScanner

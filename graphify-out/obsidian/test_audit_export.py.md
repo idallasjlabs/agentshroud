@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "test_audit_export.py"
+community: "AuditEvent"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_audit_exportpy
+  - community/AuditEvent
 ---
 
 # test_audit_export.py
@@ -27,4 +27,4 @@ tags:
 - [[audit_export.py]] - `imports_from` [EXTRACTED]
 - [[audit_store.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_audit_exportpy
+#graphify/code #graphify/EXTRACTED #community/AuditEvent

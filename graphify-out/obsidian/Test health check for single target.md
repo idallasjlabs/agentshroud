@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "asyncio"
+community: "AgentTarget"
 location: "L122"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/AgentTarget
 ---
 
 # Test health check for single target
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_health_check_single_target()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

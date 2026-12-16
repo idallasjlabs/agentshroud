@@ -18,7 +18,7 @@ tags:
 - [[dot-matches_domain()]] - `calls` [EXTRACTED]
 - [[Return True if domain matches any pattern (exact or ``.`` wildcard). Single…]] - `rationale_for` [EXTRACTED]
 - [[citation_verifier.py]] - `imports` [EXTRACTED]
-- [[egress_config.py_2]] - `contains` [EXTRACTED]
-- [[egress_filter.py_2]] - `imports` [EXTRACTED]
+- [[egress_config.py]] - `contains` [EXTRACTED]
+- [[egress_filter.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

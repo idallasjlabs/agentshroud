@@ -12,6 +12,6 @@ tags:
 # Owner Exemption
 
 ## Connections
-- [[Configuration_24]] - `contains` [EXTRACTED]
+- [[Configuration_23]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/pipelinepy__Security_Pipeline

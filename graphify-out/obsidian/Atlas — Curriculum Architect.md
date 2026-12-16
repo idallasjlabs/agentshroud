@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-atlas.agent.md"
+source_file: ".agents/skills/atlas/README.md"
 type: "document"
 community: "Atlas — Curriculum Architect"
-location: "L11"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,15 +12,9 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Input Requirements]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context]] - `contains` [EXTRACTED]
-- [[Output Format]] - `contains` [EXTRACTED]
-- [[Persona]] - `contains` [EXTRACTED]
-- [[Quality Checklist]] - `contains` [EXTRACTED]
-- [[Role_1]] - `contains` [EXTRACTED]
-- [[System Prompt]] - `contains` [EXTRACTED]
-- [[User Prompt Template]] - `contains` [EXTRACTED]
-- [[User Prompt Template — OKE Channel]] - `contains` [EXTRACTED]
-- [[i-atlas.agent]] - `contains` [EXTRACTED]
+- [[Purpose_47]] - `contains` [EXTRACTED]
+- [[Related Skills_10]] - `contains` [EXTRACTED]
+- [[Usage_17]] - `contains` [EXTRACTED]
+- [[atlasREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

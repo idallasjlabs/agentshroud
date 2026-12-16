@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/SKILL.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
 community: "Browser — Secure Browser Automation"
 location: "L94"
@@ -12,6 +12,6 @@ tags:
 # Fetch JavaScript-Heavy Page (Node.js)
 
 ## Connections
-- [[Usage_101]] - `contains` [EXTRACTED]
+- [[Usage_102]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

@@ -1,30 +1,25 @@
 ---
 type: community
-members: 17
+members: 12
 ---
 
 # Community 1062
 
-**Members:** 17 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[additionalProperties_3]] - code - config/inbound-edge/schema.json
-- [[daily_calls]] - code - config/inbound-edge/schema.json
-- [[daily_delegations]] - code - config/inbound-edge/schema.json
-- [[limits]] - code - config/inbound-edge/schema.json
-- [[maximum]] - code - config/inbound-edge/schema.json
-- [[maximum_3]] - code - config/inbound-edge/schema.json
-- [[maximum_4]] - code - config/inbound-edge/schema.json
-- [[minimum]] - code - config/inbound-edge/schema.json
-- [[minimum_3]] - code - config/inbound-edge/schema.json
-- [[minimum_4]] - code - config/inbound-edge/schema.json
-- [[per_client_per_minute]] - code - config/inbound-edge/schema.json
-- [[properties_2]] - code - config/inbound-edge/schema.json
-- [[required_2]] - code - config/inbound-edge/schema.json
-- [[type_14]] - code - config/inbound-edge/schema.json
-- [[type_15]] - code - config/inbound-edge/schema.json
-- [[type_18]] - code - config/inbound-edge/schema.json
-- [[type_19]] - code - config/inbound-edge/schema.json
+- [[AgentShroud Branding Assets Index]] - document - branding/INDEX.md
+- [[Assets Needed]] - document - branding/INDEX.md
+- [[Documentation Needed]] - document - branding/INDEX.md
+- [[Documentation Status]] - document - branding/INDEX.md
+- [[Icon Sets]] - document - branding/INDEX.md
+- [[Logo Formats Available]] - document - branding/INDEX.md
+- [[Social Media_1]] - document - branding/INDEX.md
+- [[💡 Usage Tips]] - document - branding/INDEX.md
+- [[📁 Directory Overview]] - document - branding/INDEX.md
+- [[📊 Asset Summary]] - document - branding/INDEX.md
+- [[📝 To-Do]] - document - branding/INDEX.md
+- [[📞 Contact]] - document - branding/INDEX.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1139]]
-- 1 edge to [[_COMMUNITY_Community 2329]]
-- 1 edge to [[_COMMUNITY_Community 2331]]
+- 1 edge to [[_COMMUNITY_Community 1364]]
+- 1 edge to [[_COMMUNITY_Community 1815]]
 
 ## Top bridge nodes
-- [[properties_2]] - degree 6, connects to 2 communities
-- [[limits]] - degree 5, connects to 1 community
+- [[AgentShroud Branding Assets Index]] - degree 7, connects to 2 communities

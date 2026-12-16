@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_oauth_security.py"
 type: "code"
-community: "TestAuth"
+community: "OAuthSecurityValidator"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/OAuthSecurityValidator
 ---
 
 # .test_cookie_wrong_scope_fails()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConsentCookieBinding]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

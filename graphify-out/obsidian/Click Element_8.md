@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/SKILL.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Community 193"
-location: "L77"
+community: "Community 329"
+location: "L79"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_329
 ---
 
 # Click Element
 
 ## Connections
-- [[Usage_145]] - `contains` [EXTRACTED]
+- [[Usage_114]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_193
+#graphify/document #graphify/EXTRACTED #community/Community_329

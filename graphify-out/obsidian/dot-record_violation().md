@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustLevel"
+community: "TrustManager"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/TrustManager
 ---
 
 # .record_violation()
@@ -15,8 +15,8 @@ tags:
 - [[dot-_force_demotion()]] - `calls` [EXTRACTED]
 - [[dot-_update_score()]] - `calls` [EXTRACTED]
 - [[Record a security violation, significantly decreasing trust. With a progressive…]] - `rationale_for` [EXTRACTED]
-- [[TrustLevel_1]] - `references` [EXTRACTED]
+- [[TrustLevel]] - `references` [EXTRACTED]
 - [[TrustManager]] - `method` [EXTRACTED]
 - [[ViolationType]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/TrustManager

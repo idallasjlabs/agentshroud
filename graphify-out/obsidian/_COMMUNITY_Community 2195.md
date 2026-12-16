@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2195
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[1) PROJECT IDENTITY]] - document - .github/copilot-instructions.md
-- [[Key Files]] - document - .github/copilot-instructions.md
-- [[Usage_49]] - document - .github/copilot-instructions.md
+- [[get_activity(bot_id=...) returns only entries matching that bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_filters_by_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[1) PROJECT IDENTITY]] - degree 3, connects to 1 community
+- [[test_get_activity_filters_by_bot_id()]] - degree 2, connects to 1 community

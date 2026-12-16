@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[GENERATED FILE — do not hand-edit. Feed-source hostnames derived from…]] - `rationale_for` [EXTRACTED]
-- [[egress_config.py_2]] - `imports_from` [EXTRACTED]
+- [[egress_config.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

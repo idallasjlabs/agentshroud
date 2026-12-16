@@ -12,15 +12,15 @@ tags:
 # mcp_config.py
 
 ## Connections
-- [[Enum_14]] - `imports_from` [EXTRACTED]
+- [[Enum_19]] - `imports_from` [EXTRACTED]
 - [[MCPProxyConfig]] - `contains` [EXTRACTED]
 - [[MCPServerConfig]] - `contains` [EXTRACTED]
 - [[MCPToolConfig]] - `contains` [EXTRACTED]
 - [[MCPTransport]] - `contains` [EXTRACTED]
 - [[PermissionLevel]] - `contains` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[proxy__init__.py]] - `re_exports` [EXTRACTED]
 - [[test_mcp_permissions.py]] - `imports_from` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports_from` [EXTRACTED]

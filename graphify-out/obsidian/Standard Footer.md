@@ -12,6 +12,6 @@ tags:
 # Standard Footer
 
 ## Connections
-- [[Trademark Notice_2]] - `contains` [EXTRACTED]
+- [[Trademark Notice_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

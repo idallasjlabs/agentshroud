@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1737
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[API Documentation (planned, under development)]] - document - docs/api/README.md
+- [[AgentShroud Data Flow Diagrams]] - document - docs/flows/data-flow-diagram.md
+- [[Level 0 Context Diagram]] - document - docs/flows/data-flow-diagram.md
+- [[Level 1 Security Components]] - document - docs/flows/data-flow-diagram.md
+- [[Level 2 MCP Proxy Detail]] - document - docs/flows/data-flow-diagram.md
+- [[data-flow-diagram]] - document - docs/flows/data-flow-diagram.md
 
 ## Live Query (requires Dataview plugin)
 

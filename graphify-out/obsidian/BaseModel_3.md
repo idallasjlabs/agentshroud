@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "management.py"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/lifespanpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[EgressAllowlistResponse]] - `inherits` [EXTRACTED]
-- [[EgressAllowlistUpdate]] - `inherits` [EXTRACTED]
+- [[BotConfig]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

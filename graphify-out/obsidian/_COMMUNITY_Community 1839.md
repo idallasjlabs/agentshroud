@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1839
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Dev Hermes polled prod's Hermes Telegram bot token all night]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Firmware setup (ESP32-S3-BOX-3)]] - document - docker/QUICKSTART.md
+- [[Server-side setup]] - document - docker/QUICKSTART.md
+- [[Verify]] - document - docker/QUICKSTART.md
+- [[Voice Terminal (optional — ESP32-S3-BOX-3 + Hermes)]] - document - docker/QUICKSTART.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1839
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 923]]
+
+## Top bridge nodes
+- [[Voice Terminal (optional — ESP32-S3-BOX-3 + Hermes)]] - degree 4, connects to 1 community

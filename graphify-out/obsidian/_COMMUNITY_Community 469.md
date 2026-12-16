@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 469
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[API Keys]] - document - docker/scripts/README.md
-- [[Changing AI Model]] - document - docker/scripts/README.md
-- [[Common Tasks]] - document - docker/scripts/README.md
-- [[Container Management]] - document - docker/scripts/README.md
-- [[Debugging Issues]] - document - docker/scripts/README.md
-- [[Direct Docker Commands]] - document - docker/scripts/README.md
-- [[File Locations_1]] - document - docker/scripts/README.md
-- [[Initial Setup]] - document - docker/scripts/README.md
-- [[OpenClaw CLI]] - document - docker/scripts/README.md
-- [[OpenClaw Management Scripts]] - document - docker/scripts/README.md
-- [[Quick Reference_8]] - document - docker/scripts/README.md
-- [[README_116]] - document - docker/scripts/README.md
-- [[Security Notes]] - document - docker/scripts/README.md
-- [[Updating Telegram Bot Token]] - document - docker/scripts/README.md
-- [[check-status.sh_1]] - document - docker/scripts/README.md
-- [[devices.sh_1]] - document - docker/scripts/README.md
-- [[dockerscripts README]] - document - docker/scripts/README.md
-- [[drift-detector.sh (planned)]] - concept - scripts/README.md
-- [[logs.sh_1]] - document - docker/scripts/README.md
-- [[memory-scrubber.py (planned)]] - concept - scripts/README.md
-- [[restart.sh_1]] - document - docker/scripts/README.md
-- [[security-audit.sh (planned)]] - concept - scripts/README.md
-- [[set-model.sh_1]] - document - docker/scripts/README.md
-- [[skill-scanner.sh (planned)]] - concept - scripts/README.md
-- [[telegram.sh_1]] - document - docker/scripts/README.md
-- [[test-network-isolation.sh (planned)]] - concept - scripts/README.md
-- [[test-pii-sanitization.sh (planned)]] - concept - scripts/README.md
+- [[1. Accomplishments This Phase]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[2. Security Value Audit]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[3. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[4. Risks & Gaps]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[5. Merge Readiness Assessment]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Basic Test Infrastructure (⚠️ PARTIAL)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Conclusion]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Core Security Pipeline Integration (✅ DELIVERED)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Critical Risks (Must Address Before Merge)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Design Concerns]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Estimated Fix Time 4-6 hours]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Executive Summary_6]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Files Modified (8 files, 167 insertions, 18 deletions)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Medium Risks (Address in Next Phase)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[P0 - Critical Security Gaps (BLOCK MERGE)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[P1 - High-Value Security Enhancements (NEXT PHASE)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[P2 - Feature Completeness (FUTURE PHASES)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Phase Review P0 - Core Pipeline Wiring]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Phase Review P0 — Core Pipeline Wiring]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Security Configuration Hardening (✅ DELIVERED)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[phase-review-p0-2026-02-23]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[❌ NOT READY FOR MERGE]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[🔴 POTENTIAL SECURITY THEATER]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[🟡 AREAS REQUIRING VALIDATION]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[🟢 GENUINE SECURITY VALUE]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 510]]
+- 2 edges to [[_COMMUNITY_Community 642]]
 
 ## Top bridge nodes
-- [[OpenClaw Management Scripts]] - degree 14, connects to 1 community
+- [[Phase Review P0 - Core Pipeline Wiring]] - degree 9, connects to 1 community
+- [[Phase Review P0 — Core Pipeline Wiring]] - degree 9, connects to 1 community

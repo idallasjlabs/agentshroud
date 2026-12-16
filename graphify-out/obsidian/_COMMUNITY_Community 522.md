@@ -1,31 +1,36 @@
 ---
 type: community
-members: 18
+members: 23
 ---
 
 # Community 522
 
-**Members:** 18 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Apply inline Markdown spans to plain text (no recursive nesting).]] - rationale - docker/bots/hermes/render_md_email.py
-- [[Hermes Competitive Intelligence Email (AMPM)_1]] - document - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[Hermes Competitive Landscape Update (AMPM)_1]] - document - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
-- [[OpenClaw cron Competitive Analysis Email (Afternoon)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[OpenClaw cron Competitive Landscape Update (Afternoon)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[OpenClaw cron Daily Competitive Analysis Email (AM)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[OpenClaw cron Daily Competitive Landscape Update (zero-hallucination sourcing rules)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[_esc()]] - code - docker/bots/hermes/render_md_email.py
-- [[_inline()]] - code - docker/bots/hermes/render_md_email.py
-- [[_render_table()]] - code - docker/bots/hermes/render_md_email.py
-- [[agentshroud-email-send.sh]] - code - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[competitive-analysis.md artifact]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
-- [[competitive-report-.md dated reports]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[cron-operations skill]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[main()_4]] - code - docker/bots/hermes/render_md_email.py
-- [[render()]] - code - docker/bots/hermes/render_md_email.py
-- [[render_md_email.py]] - code - docker/bots/hermes/render_md_email.py
-- [[trend-log.md artifact]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_2]] - code - .mcp.json
+- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_2]] - code - .mcp.json
+- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_2]] - code - .mcp.json
+- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_2]] - code - .mcp.json
+- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_2]] - code - .mcp.json
+- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_2]] - code - .mcp.json
+- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_2]] - code - .mcp.json
+- [[.mcp.json]] - code - .mcp.json
+- [[opthomebrewbinnpx_2]] - code - .mcp.json
+- [[PATH_8]] - code - .mcp.json
+- [[atlassian-agentshroud_3]] - code - .mcp.json
+- [[atlassian-idallasj_3]] - code - .mcp.json
+- [[autoOpenFile_3]] - code - .mcp.json
+- [[devonthink_3]] - code - .mcp.json
+- [[github_3]] - code - .mcp.json
+- [[github-agentshroud_3]] - code - .mcp.json
+- [[github-idallasj_3]] - code - .mcp.json
+- [[home-assistant_3]] - code - .mcp.json
+- [[outputPath_3]] - code - .mcp.json
+- [[safari_3]] - code - .mcp.json
+- [[safari-mcp_2]] - code - .mcp.json
+- [[xmind_3]] - code - .mcp.json
+- [[xmind-generator-mcp_2]] - code - .mcp.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +38,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_522
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 74]]
-
-## Top bridge nodes
-- [[render()]] - degree 5, connects to 1 community

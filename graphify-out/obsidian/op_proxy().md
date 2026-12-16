@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "_is_op_reference_allowed"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/_is_op_reference_allowed
 ---
 
 # op_proxy()
 
 ## Connections
 - [[1Password credential proxy (P2 credential isolation). Reads a secret from…]] - `rationale_for` [EXTRACTED]
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired]] - `references` [EXTRACTED]
 - [[OpProxyRequest]] - `references` [EXTRACTED]
 - [[_do_op_read()]] - `contains` [EXTRACTED]
 - [[_is_op_reference_allowed()]] - `calls` [EXTRACTED]
 - [[_refresh_session()]] - `contains` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
-- [[post_7]] - `references` [EXTRACTED]
+- [[post]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

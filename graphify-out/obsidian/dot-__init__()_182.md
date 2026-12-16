@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/security/audit_export.py"
+source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "AuditExporter"
-location: "L65"
+community: "run"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditExporter
+  - community/run
 ---
 
 # .__init__()
 
 ## Connections
-- [[AuditExportConfig]] - `references` [EXTRACTED]
-- [[AuditExporter]] - `method` [EXTRACTED]
-- [[AuditStore]] - `references` [EXTRACTED]
+- [[dot-_compile_detection_patterns()]] - `calls` [EXTRACTED]
+- [[dot-_load_protected_content()]] - `calls` [EXTRACTED]
+- [[Any_69]] - `references` [EXTRACTED]
+- [[Initialize prompt protection system. Args config Configuration dictionary…]] - `rationale_for` [EXTRACTED]
+- [[PromptProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditExporter
+#graphify/code #graphify/EXTRACTED #community/run

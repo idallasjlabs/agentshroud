@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Default Ports]] - `contains` [EXTRACTED]
-- [[Environment Variables_12]] - `contains` [EXTRACTED]
+- [[Environment Variables_2]] - `contains` [EXTRACTED]
 - [[Key Class `PortManager`]] - `contains` [EXTRACTED]
-- [[Purpose_78]] - `contains` [EXTRACTED]
-- [[Related Notes_44]] - `contains` [EXTRACTED]
+- [[Purpose_22]] - `contains` [EXTRACTED]
+- [[Related Notes_30]] - `contains` [EXTRACTED]
 - [[port_manager.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/port_managerpy

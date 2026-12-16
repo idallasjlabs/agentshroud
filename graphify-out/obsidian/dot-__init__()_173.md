@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_edge_jwt.py"
+source_file: "gateway/security/session_security.py"
 type: "code"
-community: "test_edge_e2e_sdk.py"
-location: "L31"
+community: "SessionManager"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_e2e_sdkpy
+  - community/SessionManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[Clock_1]] - `method` [EXTRACTED]
+- [[SessionManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_e2e_sdkpy
+#graphify/code #graphify/EXTRACTED #community/SessionManager

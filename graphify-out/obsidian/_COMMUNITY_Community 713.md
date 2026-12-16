@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 713
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[API Queries]] - document - skills/openclaw/github/SKILL.md
-- [[CIWorkflow Runs]] - document - skills/openclaw/github/SKILL.md
-- [[Common Commands_2]] - document - skills/openclaw/github/SKILL.md
-- [[GitHub Skill]] - document - skills/openclaw/github/SKILL.md
-- [[Issue Triage]] - document - skills/openclaw/github/SKILL.md
-- [[Issues]] - document - skills/openclaw/github/SKILL.md
-- [[JSON Output]] - document - skills/openclaw/github/SKILL.md
-- [[Notes_4]] - document - skills/openclaw/github/SKILL.md
-- [[PR Review Summary]] - document - skills/openclaw/github/SKILL.md
-- [[Pull Requests]] - document - skills/openclaw/github/SKILL.md
-- [[Setup_11]] - document - skills/openclaw/github/SKILL.md
-- [[Templates]] - document - skills/openclaw/github/SKILL.md
-- [[When NOT to Use_1]] - document - skills/openclaw/github/SKILL.md
-- [[When to Use_2]] - document - skills/openclaw/github/SKILL.md
+- [[._calculate_risk_score()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._cleanup_old_sessions()_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[._detect_chain_patterns()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._matches_source_pattern()]] - code - gateway/security/tool_chain_analyzer.py
+- [[._trigger_alert()_1]] - code - gateway/security/tool_chain_analyzer.py
+- [[.analyze_tool_call()]] - code - gateway/security/tool_chain_analyzer.py
+- [[Analyze a tool call for suspicious chain patterns. Args session_id Session…]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Calculate risk score for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ChainPattern]] - code - gateway/security/tool_chain_analyzer.py
+- [[Check if a call matches the source pattern, including parameter analysis.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Definition of a suspicious tool call pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Detect if current call completes a suspicious pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Remove old sessions to prevent memory bloat._1]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Represents a single tool call.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[SessionChainContext]] - code - gateway/security/tool_chain_analyzer.py
+- [[Tool call chain context for a session.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[ToolCall]] - code - gateway/security/tool_chain_analyzer.py
+- [[Trigger alert callbacks for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1103]]
+- 7 edges to [[_COMMUNITY_Community 712]]
+- 6 edges to [[_COMMUNITY_Community 490]]
+- 2 edges to [[_COMMUNITY_Community 1022]]
 
 ## Top bridge nodes
-- [[GitHub Skill]] - degree 8, connects to 1 community
+- [[.analyze_tool_call()]] - degree 9, connects to 3 communities
+- [[._detect_chain_patterns()]] - degree 8, connects to 2 communities
+- [[ChainPattern]] - degree 6, connects to 2 communities
+- [[._trigger_alert()_1]] - degree 4, connects to 2 communities
+- [[ToolCall]] - degree 6, connects to 1 community

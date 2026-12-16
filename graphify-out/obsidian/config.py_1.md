@@ -12,13 +12,13 @@ tags:
 # config.py
 
 ## Connections
-- [[Configuration  Environment Variables_22]] - `contains` [EXTRACTED]
-- [[Environment Variables_10]] - `contains` [EXTRACTED]
-- [[Function Details_35]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_37]] - `contains` [EXTRACTED]
-- [[Purpose_56]] - `contains` [EXTRACTED]
-- [[Related_37]] - `contains` [EXTRACTED]
-- [[Responsibilities_37]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_3]] - `contains` [EXTRACTED]
+- [[Environment Variables]] - `contains` [EXTRACTED]
+- [[Function Details_4]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_4]] - `contains` [EXTRACTED]
+- [[Purpose_6]] - `contains` [EXTRACTED]
+- [[Related_4]] - `contains` [EXTRACTED]
+- [[Responsibilities_4]] - `contains` [EXTRACTED]
 - [[Rootless Resolution Table]] - `contains` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
 

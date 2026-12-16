@@ -12,6 +12,6 @@ tags:
 # Test prompt injection detection with adversarial payloads.
 
 ## Connections
-- [[TestPromptGuard_1]] - `rationale_for` [EXTRACTED]
+- [[TestPromptGuard]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/TestPromptGuard

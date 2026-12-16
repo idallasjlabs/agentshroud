@@ -1,33 +1,38 @@
 ---
 type: community
-members: 20
+members: 25
 ---
 
 # Community 465
 
-**Members:** 20 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Action Feed]] - document - dashboard/README.md
-- [[ActionFeed Component (Live Action Stream)]] - concept - dashboard/README.md
-- [[AgentShroud Dashboard]] - document - dashboard/README.md
-- [[Components (to be implemented in Week 2)]] - document - dashboard/README.md
-- [[DOCKER-VPN-NETWORKING]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[Data Ledger Viewer]] - document - dashboard/README.md
-- [[DataLedger Component (Forwarded Content Viewer)]] - concept - dashboard/README.md
-- [[Features_1]] - document - dashboard/README.md
-- [[Implementation Status_1]] - document - dashboard/README.md
-- [[KillSwitch Component (Emergency Halt)]] - concept - dashboard/README.md
-- [[Memory Browser]] - document - dashboard/README.md
-- [[MemoryViewer Component (MEMORY.md Browser)]] - concept - dashboard/README.md
-- [[Network Inspector]] - document - dashboard/README.md
-- [[NetworkInspector Component (Outbound Request Monitor)]] - concept - dashboard/README.md
-- [[Python IPv6 Fallback Red Herring (ENETUNREACH masking ETIMEDOUT)]] - concept - docker/DOCKER-VPN-NETWORKING.md
-- [[README_40]] - document - dashboard/README.md
-- [[Tech Stack]] - document - dashboard/README.md
-- [[VPNKit Userspace Networking Mode (fix)]] - concept - docker/DOCKER-VPN-NETWORKING.md
-- [[VpnKitTransparentProxy Setting]] - concept - docker/DOCKER-VPN-NETWORKING.md
-- [[gVisor Networking Mode (Docker Desktop, problematic)]] - concept - docker/DOCKER-VPN-NETWORKING.md
+- [[2026-10-17 afternoon drift audit of both hosts, and the drift PR]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Afternoon (1200–1215 EDT) prod's evidence arrived, two more fixes committed]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Afternoon (1400–1430 EDT) two more gateway findings from prod, fixed on dev]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Changes committed for Sunday (this commit)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Complete commit list, 2026-10-10 through tonight (`main`, this repo)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Dev Hermes was polling prod's Hermes Telegram bot (found 0712 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Dev bring-up failures 0632-0657 EDT compose-version network hash + stale endpoints]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Dev-side changes made tonight (this repo, this session)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Evening branch cleanup finished, resource cut, full rebuild of both hosts]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[INCIDENT_2026-10-16_conduit-outage]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Incident ConduitHermes instability, 2026-10-16 (overnight)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Known open issues as of 0550 EDT, 2026-10-16]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Late afternoon cleanup directive, start.sh banner fix]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Morning verification + Sunday-upgrade prep (dev, 0915–1015 EDT, 2026-10-16)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Night of 2026-10-1617 prod Hermes unreachable behind the gateway (open)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Not verifiable from dev (asked prod twice, no reply received by 1015 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Prod secrets clobbered by a killed extract (prod 1425 EDT, fixed on dev)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Root cause of dev-side instability, found 0653 EDT lazydocker connection leak]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Root cause of the broken chat since Sunday Nemotron + the Qwen-only `no_think` suffix (prod, 0710 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Still open for Sunday (not changed today)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Trigger_9]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Verified working (dev side)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[What prod should document separately]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Why a blanket revert to Oct 10 was not done (for the record)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[lazydocker leak recurred (0913–0946 EDT) — found during the first dry run]] - document - INCIDENT_2026-10-16_conduit-outage.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +40,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_465
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 398]]
-- 1 edge to [[_COMMUNITY_Community 1137]]
-
-## Top bridge nodes
-- [[DOCKER-VPN-NETWORKING]] - degree 7, connects to 2 communities
-- [[Features_1]] - degree 6, connects to 1 community

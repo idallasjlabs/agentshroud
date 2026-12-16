@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2191
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Auto-Compaction]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Context Management]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Manual Controls]] - document - .github/COPILOT_CLI_SETUP.md
+- [[.stop_monitoring()]] - code - gateway/security/resource_guard.py
+- [[Stop background monitoring.]] - rationale - gateway/security/resource_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1992]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[Context Management]] - degree 3, connects to 1 community
+- [[.stop_monitoring()]] - degree 2, connects to 1 community

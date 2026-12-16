@@ -1,18 +1,20 @@
 ---
-source_file: "gateway/proxy/http_proxy.py"
+source_file: "gateway/security/cron_state_monitor.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L153"
+community: "CronStateMonitor"
+location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/CronStateMonitor
 ---
 
 # .start()
 
 ## Connections
-- [[HTTPConnectProxy]] - `method` [EXTRACTED]
-- [[Start the CONNECT proxy server.]] - `rationale_for` [EXTRACTED]
+- [[dot-_run()_3]] - `calls` [EXTRACTED]
+- [[CronStateMonitor]] - `method` [EXTRACTED]
+- [[Start the poll loop as an asyncio task (idempotent).]] - `rationale_for` [EXTRACTED]
+- [[Task]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/CronStateMonitor

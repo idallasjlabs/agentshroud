@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-athena/SKILL.md"
+source_file: ".opencode/agents/socrates.md"
 type: "document"
-community: "Community 812"
-location: "L131"
+community: "Community 725"
+location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_812
+  - community/Community_725
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[description of what this does_7]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_812
+#graphify/document #graphify/EXTRACTED #community/Community_725

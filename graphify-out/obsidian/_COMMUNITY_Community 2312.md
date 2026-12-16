@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[smoke.sh_1]] - code - scripts/testing/smoke.sh
-- [[smoke.sh script_1]] - code - scripts/testing/smoke.sh
+- [[.opencodeagentsi-observability]] - document - .opencode/agents/i-observability.md
+- [[Skill observability_7]] - document - .opencode/agents/i-observability.md
 
 ## Live Query (requires Dataview plugin)
 

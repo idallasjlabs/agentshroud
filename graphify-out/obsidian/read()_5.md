@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_audit_chain.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "asyncio"
-location: "L264"
+community: "test_http_proxy_coverage.py"
+location: "L575"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_http_proxy_coveragepy
 ---
 
 # read()
 
 ## Connections
-- [[dot-test_concurrent_write_and_read()]] - `contains` [EXTRACTED]
+- [[test_relay_swallows_read_errors()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

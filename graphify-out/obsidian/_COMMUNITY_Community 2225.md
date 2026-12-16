@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[i-security-reviewer]] - document - .agents/agents/i-security-reviewer.md
-- [[security-reviewer]] - document - .agents/agents/i-security-reviewer.md
+- [[Path Isolation Manager Tests]] - code - gateway/tests/test_path_isolation.py
+- [[Privilege Separation File Sandbox Tests]] - code - gateway/tests/test_privilege_separation.py
 
 ## Live Query (requires Dataview plugin)
 

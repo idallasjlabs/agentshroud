@@ -18,7 +18,7 @@ tags:
 - [[dot-test_unknown_tool_returns_none()]] - `method` [EXTRACTED]
 - [[dot-test_unregistered_agent_returns_none()]] - `method` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `uses` [INFERRED]
-- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

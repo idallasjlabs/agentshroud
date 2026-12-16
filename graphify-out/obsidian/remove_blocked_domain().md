@@ -12,9 +12,9 @@ tags:
 # remove_blocked_domain()
 
 ## Connections
-- [[AuthRequired_3]] - `references` [EXTRACTED]
+- [[AuthRequired]] - `references` [EXTRACTED]
 - [[Remove a domain from the local denylist. Authentication required.]] - `rationale_for` [EXTRACTED]
-- [[delete_1]] - `references` [EXTRACTED]
+- [[delete]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

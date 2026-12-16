@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 1981
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_36]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Mnemosyne — Retention Engineer_4]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Output Format_49]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Persona_28]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Quality Checklist_32]] - document - .github/agents/i-mnemosyne.agent.md
-- [[Role_130]] - document - .github/agents/i-mnemosyne.agent.md
-- [[System Prompt_28]] - document - .github/agents/i-mnemosyne.agent.md
-- [[i-mnemosyne.agent]] - document - .github/agents/i-mnemosyne.agent.md
+- [[GET ledger audit query API]] - concept - docs/diagrams/images/diagram-20-observability-map.svg
+- [[Gateway observability (GET status, GET ledger, MCP audit log, HTTP CONNECT proxy stats)]] - concept - docs/diagrams/images/diagram-20-observability-map.svg
+- [[Observability Gaps (Future Work) no log aggregation, no metrics export, no uptime monitor, Zabbix uninstalled]] - concept - docs/diagrams/images/diagram-20-observability-map.svg
 
 ## Live Query (requires Dataview plugin)
 

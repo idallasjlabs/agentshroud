@@ -1,21 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-vulcan/README.md"
+source_file: ".agents/skills/vulcan/README.md"
 type: "document"
-community: "Community 90"
+community: "Community 1654"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_1654
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Purpose_73]] - `contains` [EXTRACTED]
-- [[README_47]] - `contains` [EXTRACTED]
-- [[README_78]] - `contains` [EXTRACTED]
-- [[Related Skills_94]] - `contains` [EXTRACTED]
-- [[Usage_96]] - `contains` [EXTRACTED]
+- [[Purpose_117]] - `contains` [EXTRACTED]
+- [[Related Skills_47]] - `contains` [EXTRACTED]
+- [[Usage_57]] - `contains` [EXTRACTED]
+- [[vulcanREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_90
+#graphify/document #graphify/EXTRACTED #community/Community_1654

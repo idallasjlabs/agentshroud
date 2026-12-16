@@ -1,14 +1,14 @@
 ---
 type: community
-members: 26
+members: 28
 ---
 
 # TestResourceGuard
 
-**Members:** 26 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-teardown_method()_4]] - code - gateway/tests/test_resource_guard.py
+- [[dot-teardown_method()_5]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_brief_spike_below_debounce_does_not_alert()]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_check_resource_over_limit_blocked()]] - code - gateway/tests/test_resource_guard.py
 - [[dot-test_check_resource_temp_files_limit()]] - code - gateway/tests/test_resource_guard.py
@@ -31,9 +31,11 @@ members: 26
 - [[Test that resource usage resets after time window.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test that resource usage under limits passes.]] - rationale - gateway/tests/test_resource_guard.py
 - [[TestResourceGuard]] - code - gateway/tests/test_resource_guard.py
-- [[asyncio_71]] - code
-- [[patch_7]] - code
+- [[Tests for Resource Exhaustion Guard]] - rationale - gateway/tests/test_resource_guard.py
+- [[asyncio_48]] - code
+- [[patch_5]] - code
 - [[stop() should cancel background monitor cleanly.]] - rationale - gateway/tests/test_resource_guard.py
+- [[test_resource_guard.py]] - code - gateway/tests/test_resource_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,9 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_ResourceGuard]]
+- 8 edges to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_test_resource_guard_limits.py]]
 
 ## Top bridge nodes
+- [[test_resource_guard.py]] - degree 5, connects to 2 communities
 - [[TestResourceGuard]] - degree 16, connects to 1 community
 - [[dot-test_stop_cancels_monitor_task()]] - degree 5, connects to 1 community
 - [[dot-test_resource_guard_config()]] - degree 3, connects to 1 community

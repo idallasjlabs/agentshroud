@@ -12,7 +12,7 @@ members: 9
 - [[_nvs_get_etag()]] - code - firmware/voice-terminal/main/ota.c
 - [[_nvs_set_etag()]] - code - firmware/voice-terminal/main/ota.c
 - [[_ws_to_https_base()]] - code - firmware/voice-terminal/main/ota.c
-- [[esp_err_t]] - code
+- [[esp_err_t_2]] - code
 - [[esp_http_client_event_t]] - code
 - [[ota.c]] - code - firmware/voice-terminal/main/ota.c
 - [[ota.h]] - code - firmware/voice-terminal/main/ota.h

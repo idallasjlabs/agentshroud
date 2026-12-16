@@ -11,10 +11,10 @@ members: 42
 - [[dot-middleware_manager()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-mock_forwarder()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-mock_pipeline()]] - code - gateway/tests/test_session_isolation.py
-- [[dot-session_manager()_1]] - code - gateway/tests/test_session_isolation.py
+- [[dot-session_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[dot-temp_workspace()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-temp_workspace()_1]] - code - gateway/tests/test_session_isolation.py
 - [[dot-temp_workspace()_2]] - code - gateway/tests/test_session_isolation.py
-- [[dot-temp_workspace()_3]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_middleware_cross_session_blocking()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_middleware_file_path_isolation()]] - code - gateway/tests/test_session_isolation.py
 - [[dot-test_middleware_normalizes_invisible_unicode()]] - code - gateway/tests/test_session_isolation.py
@@ -30,7 +30,7 @@ members: 42
 - [[Create a mock forwarder.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Create a mock security pipeline.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Create a session manager.]] - rationale - gateway/tests/test_session_isolation.py
-- [[Create a temporary workspace for testing._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Create a temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
 - [[Create a temporary workspace._1]] - rationale - gateway/tests/test_session_isolation.py
 - [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
@@ -48,8 +48,8 @@ members: 42
 - [[Test that users can access their own workspace.]] - rationale - gateway/tests/test_session_isolation.py
 - [[TestMiddlewareSessionEnforcement]] - code - gateway/tests/test_session_isolation.py
 - [[TestWebhookReceiverIntegration]] - code - gateway/tests/test_session_isolation.py
-- [[asyncio_3]] - code
-- [[fixture_15]] - code
+- [[asyncio_54]] - code
+- [[fixture_97]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,8 +61,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_UserSessionManager]]
 - 4 edges to [[_COMMUNITY_WebhookReceiver]]
-- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_TestUserSessionManager]]
 - 1 edge to [[_COMMUNITY_RBACConfig]]
 
@@ -70,5 +70,5 @@ SORT file.name ASC
 - [[TestMiddlewareSessionEnforcement]] - degree 15, connects to 3 communities
 - [[TestWebhookReceiverIntegration]] - degree 11, connects to 2 communities
 - [[dot-middleware_manager()]] - degree 5, connects to 2 communities
-- [[asyncio_3]] - degree 13, connects to 1 community
-- [[fixture_15]] - degree 9, connects to 1 community
+- [[asyncio_54]] - degree 13, connects to 1 community
+- [[fixture_97]] - degree 9, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ab.md"
+source_file: ".agents/skills/i-ab/SKILL.md"
 type: "document"
-community: "Community 1334"
-location: "L31"
+community: "Community 831"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1334
+  - community/Community_831
 ---
 
 # Step 1 — Verify the script exists
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Audit Branch (AB) — Merge Regression Detection_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1334
+#graphify/document #graphify/EXTRACTED #community/Community_831

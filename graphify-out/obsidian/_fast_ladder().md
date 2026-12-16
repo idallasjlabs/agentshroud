@@ -23,7 +23,7 @@ tags:
 - [[A ladder with thresholds small enough for unit tests.]] - `rationale_for` [EXTRACTED]
 - [[ProgressiveTrustConfig]] - `calls` [EXTRACTED]
 - [[PromotionThreshold]] - `calls` [EXTRACTED]
-- [[TrustLevel]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

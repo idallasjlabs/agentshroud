@@ -1,20 +1,17 @@
 ---
-source_file: "gateway/soc/websocket.py"
+source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "SOCWebSocketHandler"
-location: "L85"
+community: "EnhancedApprovalQueue"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/EnhancedApprovalQueue
 ---
 
 # .run()
 
 ## Connections
-- [[dot-_event_fan_out()]] - `calls` [EXTRACTED]
-- [[dot-_keepalive_loop()]] - `calls` [EXTRACTED]
-- [[Main connection loop.]] - `rationale_for` [EXTRACTED]
-- [[SOCWebSocketHandler]] - `method` [EXTRACTED]
+- [[Facade_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

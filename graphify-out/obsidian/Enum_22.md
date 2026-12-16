@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "SecureBrowser"
+community: "A2APolicyEngine"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/A2APolicyEngine
 ---
 
 # Enum
 
 ## Connections
-- [[RiskLevel_3]] - `inherits` [EXTRACTED]
-- [[openclawskillsi-browserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
+- [[A2AMethod]] - `inherits` [EXTRACTED]
+- [[A2APolicyAction]] - `inherits` [EXTRACTED]
+- [[a2a_policy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

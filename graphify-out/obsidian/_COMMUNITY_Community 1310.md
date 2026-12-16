@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1310
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Monitor-First Design Rationale Observe → Tune → Enforce (operator must flip before production)]] - rationale - docs/planning/redteam/01-enforce-by-default.md
-- [[Outbound Infrastructure Content Filter (deny-list for hostnames, tool names, user IDs)]] - concept - docs/planning/redteam/00-information-disclosure.md
-- [[Red Team Finding 00 Agent Self-Disclosure of Internal Architecture]] - document - docs/planning/redteam/00-information-disclosure.md
-- [[Red Team Finding 01 Security Modules Default to Monitor Mode — Zero Active Defense]] - document - docs/planning/redteam/01-enforce-by-default.md
+- [[Contents]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[Coverage Requirements]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[Purpose_74]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[Related Notes_36]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[Test Execution]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[Test Locations]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[Why `tmppytest_cache`]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[pytest.ini_1]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[pytest.ini]] - document - docs/vault/03 - Configuration/pytest.ini.md
 
 ## Live Query (requires Dataview plugin)
 

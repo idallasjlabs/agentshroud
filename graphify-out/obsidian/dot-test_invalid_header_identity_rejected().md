@@ -12,7 +12,7 @@ tags:
 # .test_invalid_header_identity_rejected()
 
 ## Connections
-- [[TestMCPProxyEndpoint_1]] - `method` [EXTRACTED]
-- [[asyncio_30]] - `references` [EXTRACTED]
+- [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
+- [[asyncio_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

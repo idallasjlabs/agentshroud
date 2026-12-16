@@ -11,7 +11,7 @@ members: 64
 - [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
 - [[Add a user to a group.]] - rationale - gateway/cli/main.py
 - [[Aggregate health report.]] - rationale - gateway/cli/main.py
-- [[Any_83]] - code
+- [[Any_80]] - code
 - [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
 - [[Deny an egress request by ID.]] - rationale - gateway/cli/main.py
 - [[Emergency freeze pause all bot containers.]] - rationale - gateway/cli/main.py
@@ -37,8 +37,8 @@ members: 64
 - [[_edge_target()]] - code - gateway/cli/main.py
 - [[_edge_target_options()]] - code - gateway/cli/main.py
 - [[add()_1]] - code - gateway/cli/main.py
-- [[add_collaborator()_1]] - code - gateway/cli/main.py
-- [[add_group_member()_1]] - code - gateway/cli/main.py
+- [[add_collaborator()]] - code - gateway/cli/main.py
+- [[add_group_member()]] - code - gateway/cli/main.py
 - [[agentshroud-soc — Python CLI for the AgentShroud SOC Shared Command Layer.…]] - rationale - gateway/cli/main.py
 - [[approve()_3]] - code - gateway/cli/main.py
 - [[argument]] - code
@@ -46,18 +46,18 @@ members: 64
 - [[command_9]] - code
 - [[deny()_3]] - code - gateway/cli/main.py
 - [[edge()_2]] - code - gateway/cli/main.py
-- [[edge_enroll()_1]] - code - gateway/cli/main.py
-- [[edge_kill()_1]] - code - gateway/cli/main.py
+- [[edge_enroll()]] - code - gateway/cli/main.py
+- [[edge_kill()]] - code - gateway/cli/main.py
 - [[edge_status()]] - code - gateway/cli/main.py
-- [[edge_unkill()_1]] - code - gateway/cli/main.py
+- [[edge_unkill()]] - code - gateway/cli/main.py
 - [[freeze()]] - code - gateway/cli/main.py
 - [[get()]] - code - gateway/cli/main.py
 - [[get_correlation()]] - code - gateway/cli/main.py
-- [[get_egress_pending()_1]] - code - gateway/cli/main.py
+- [[get_egress_pending()]] - code - gateway/cli/main.py
 - [[get_events()]] - code - gateway/cli/main.py
 - [[get_groups()]] - code - gateway/cli/main.py
-- [[get_health()_1]] - code - gateway/cli/main.py
-- [[get_logs()_2]] - code - gateway/cli/main.py
+- [[get_health()]] - code - gateway/cli/main.py
+- [[get_logs()_1]] - code - gateway/cli/main.py
 - [[get_risk()]] - code - gateway/cli/main.py
 - [[get_services()]] - code - gateway/cli/main.py
 - [[get_users()]] - code - gateway/cli/main.py
@@ -65,12 +65,12 @@ members: 64
 - [[option_1]] - code
 - [[pass_context]] - code
 - [[restart()]] - code - gateway/cli/main.py
-- [[restart_service()_3]] - code - gateway/cli/main.py
+- [[restart_service()_1]] - code - gateway/cli/main.py
 - [[scan()_3]] - code - gateway/cli/main.py
 - [[set()]] - code - gateway/cli/main.py
 - [[set_mode()_1]] - code - gateway/cli/main.py
 - [[stop()]] - code - gateway/cli/main.py
-- [[stop_service()_3]] - code - gateway/cli/main.py
+- [[stop_service()_1]] - code - gateway/cli/main.py
 - [[tail()_1]] - code - gateway/cli/main.py
 
 ## Live Query (requires Dataview plugin)
@@ -88,7 +88,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[climain.py]] - degree 43, connects to 4 communities
-- [[restart_service()_3]] - degree 8, connects to 2 communities
-- [[stop_service()_3]] - degree 8, connects to 2 communities
+- [[restart_service()_1]] - degree 8, connects to 2 communities
+- [[stop_service()_1]] - degree 8, connects to 2 communities
 - [[tail()_1]] - degree 8, connects to 2 communities
-- [[add_collaborator()_1]] - degree 7, connects to 2 communities
+- [[add_collaborator()]] - degree 7, connects to 2 communities

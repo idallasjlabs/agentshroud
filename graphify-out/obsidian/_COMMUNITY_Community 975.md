@@ -1,33 +1,26 @@
 ---
 type: community
-members: 20
+members: 13
 ---
 
 # Community 975
 
-**Members:** 20 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[A. AWS Glue Jobs_3]] - document - .github/agents/i-qa.agent.md
-- [[B. AWS Step Functions_3]] - document - .github/agents/i-qa.agent.md
-- [[C. AWS Athena_3]] - document - .github/agents/i-qa.agent.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_3]] - document - .github/agents/i-qa.agent.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_3]] - document - .github/agents/i-qa.agent.md
-- [[F. IAM Policies_3]] - document - .github/agents/i-qa.agent.md
-- [[G. Tailscale  Network_3]] - document - .github/agents/i-qa.agent.md
-- [[General Rules_3]] - document - .github/agents/i-qa.agent.md
-- [[H. Service Control for Production Testing_3]] - document - .github/agents/i-qa.agent.md
-- [[H.1 Pause Glue Jobs Before Testing_3]] - document - .github/agents/i-qa.agent.md
-- [[H.2 Pause Step Functions Before Testing_3]] - document - .github/agents/i-qa.agent.md
-- [[H.3 Database Tables for Test Data_3]] - document - .github/agents/i-qa.agent.md
-- [[H.4 Cleanup Verification Checklist_3]] - document - .github/agents/i-qa.agent.md
-- [[Objective_7]] - document - .github/agents/i-qa.agent.md
-- [[Output Format_51]] - document - .github/agents/i-qa.agent.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_3]] - document - .github/agents/i-qa.agent.md
-- [[Role_138]] - document - .github/agents/i-qa.agent.md
-- [[Skill Quality Assurance (QA)_3]] - document - .github/agents/i-qa.agent.md
-- [[Testing Hierarchy_3]] - document - .github/agents/i-qa.agent.md
-- [[i-qa.agent]] - document - .github/agents/i-qa.agent.md
+- [[.agentsagentssf]] - document - .agents/agents/sf.md
+- [[Auth Preflight (run FIRST, before any other `sf` command)]] - document - .agents/agents/sf.md
+- [[Command Map]] - document - .agents/agents/sf.md
+- [[Data investigation]] - document - .agents/agents/sf.md
+- [[Failed deploy triage]] - document - .agents/agents/sf.md
+- [[Identity]] - document - .agents/agents/sf.md
+- [[Operating Rules (non-negotiable)]] - document - .agents/agents/sf.md
+- [[Output Format_12]] - document - .agents/agents/sf.md
+- [[Risks]] - document - .agents/agents/sf.md
+- [[Safe deploy]] - document - .agents/agents/sf.md
+- [[Salesforce CLI (`sf`) Agent]] - document - .agents/agents/sf.md
+- [[Verify the Environment]] - document - .agents/agents/sf.md
+- [[Workflows]] - document - .agents/agents/sf.md
 
 ## Live Query (requires Dataview plugin)
 

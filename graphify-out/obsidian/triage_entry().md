@@ -12,11 +12,11 @@ tags:
 # triage_entry()
 
 ## Connections
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_89]] - `references` [EXTRACTED]
 - [[Produce an honest mitigation verdict for a single advisory entry. Combines the…]] - `rationale_for` [EXTRACTED]
 - [[TriageResult]] - `calls` [EXTRACTED]
 - [[_AGENT_CVE_REGISTRIES]] - `references` [EXTRACTED]
-- [[classify()]] - `calls` [EXTRACTED]
+- [[classify()_2]] - `calls` [EXTRACTED]
 - [[is_source_fixed()]] - `calls` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 - [[triage_agent()]] - `calls` [EXTRACTED]

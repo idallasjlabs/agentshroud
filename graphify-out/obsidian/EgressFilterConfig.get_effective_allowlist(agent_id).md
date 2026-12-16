@@ -12,6 +12,6 @@ tags:
 # EgressFilterConfig.get_effective_allowlist(agent_id)
 
 ## Connections
-- [[Function Details_19]] - `contains` [EXTRACTED]
+- [[Function Details_38]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/egress_configpy

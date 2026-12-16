@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-production/SKILL.md"
+source_file: ".cursor/agents/i-qa.md"
 type: "document"
-community: "Community 551"
-location: "L7"
+community: "Community 607"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_551
+  - community/Community_607
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_6]] - `contains` [EXTRACTED]
+- [[Skill Quality Assurance (QA)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_551
+#graphify/document #graphify/EXTRACTED #community/Community_607

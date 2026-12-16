@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "test_differential_pii_detector.py"
+community: "DifferentialPIIDetector"
 location: "L260"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_differential_pii_detectorpy
+  - community/DifferentialPIIDetector
 ---
 
 # Configuration for DifferentialPIIDetector. Attributes:…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DifferentialPIIConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_differential_pii_detectorpy
+#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector

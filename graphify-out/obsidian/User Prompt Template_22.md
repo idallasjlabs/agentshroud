@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/socrates.md"
+source_file: ".agents/skills/socrates/SKILL.md"
 type: "document"
-community: "Community 1102"
-location: "L113"
+community: "Community 687"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1102
+  - community/Community_687
 ---
 
 # User Prompt Template
 
 ## Connections
-- [[Socrates — Dialogue Architect_6]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1102
+#graphify/document #graphify/EXTRACTED #community/Community_687

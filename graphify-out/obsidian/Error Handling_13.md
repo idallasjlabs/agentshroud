@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-mac/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
 type: "document"
-community: "Community 246"
-location: "L344"
+community: "Community 920"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_920
 ---
 
 # Error Handling
 
 ## Connections
-- [[Mac App Discovery Skill_6]] - `contains` [EXTRACTED]
+- [[Technical Specification_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_246
+#graphify/document #graphify/EXTRACTED #community/Community_920

@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1233
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Purpose_87]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[README_92]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[Related Skills_108]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[Usage_112]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[iCloud Data Manager (ICLOUD)_2]] - document - docker/config/openclaw/skills/i-icloud/README.md
+- [[Alert severity levels.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[AlertLevel]] - code - gateway/security/multi_turn_tracker.py
+- [[Categories of information that contribute to disclosure scoring.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[DisclosureCategory]] - code - gateway/security/multi_turn_tracker.py
+- [[Enum_9]] - code
+- [[Multi-Turn Context Tracker for AgentShroud Gateway Tracks cumulative…]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Tests for Multi-Turn Context Tracker module.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[multi_turn_tracker.py]] - code - gateway/security/multi_turn_tracker.py
+- [[str_6]] - code
+- [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 543]]
+- 3 edges to [[_COMMUNITY_Community 1170]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 544]]
+- 1 edge to [[_COMMUNITY_Community 1867]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[iCloud Data Manager (ICLOUD)_2]] - degree 5, connects to 1 community
+- [[multi_turn_tracker.py]] - degree 12, connects to 5 communities
+- [[test_multi_turn_tracker.py]] - degree 9, connects to 3 communities
+- [[AlertLevel]] - degree 7, connects to 2 communities
+- [[DisclosureCategory]] - degree 7, connects to 2 communities

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2090
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[cleanup()]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[err()_2]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[log()_10]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[test_sunday_upgrade_head_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
-- [[test_sunday_upgrade_head_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[SecureClaw Security Review (SEC)]] - document - .agents/skills/i-sec/SKILL.md
+- [[Security Review (SEC) README]] - document - .agents/skills/i-sec/README.md
 
 ## Live Query (requires Dataview plugin)
 

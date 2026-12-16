@@ -15,9 +15,9 @@ tags:
 - [[Changes]] - `contains` [EXTRACTED]
 - [[Changes_3]] - `contains` [EXTRACTED]
 - [[Plan AgentShroud Security Hardening — Real Agent Containment]] - `contains` [EXTRACTED]
-- [[Tests_6]] - `contains` [EXTRACTED]
-- [[Verification_5]] - `contains` [EXTRACTED]
-- [[Verification_9]] - `contains` [EXTRACTED]
+- [[Tests_3]] - `contains` [EXTRACTED]
+- [[Verification_3]] - `contains` [EXTRACTED]
+- [[Verification_7]] - `contains` [EXTRACTED]
 - [[What Exists]] - `contains` [EXTRACTED]
 - [[What Exists_3]] - `contains` [EXTRACTED]
 

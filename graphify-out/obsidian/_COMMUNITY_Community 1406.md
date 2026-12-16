@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 1406
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[API Call Structure_5]] - document - .opencode/agents/apollo.md
-- [[Apollo — Audio Systems Producer_6]] - document - .opencode/agents/apollo.md
-- [[Audio Quality Settings_5]] - document - .opencode/agents/apollo.md
-- [[Error Handling_10]] - document - .opencode/agents/apollo.md
-- [[Input Requirements_50]] - document - .opencode/agents/apollo.md
-- [[Output_10]] - document - .opencode/agents/apollo.md
-- [[Primary API Text-to-Dialogue_5]] - document - .opencode/agents/apollo.md
-- [[Quality Checklist_45]] - document - .opencode/agents/apollo.md
-- [[Quick Mode Create Podcast API_5]] - document - .opencode/agents/apollo.md
-- [[Role_184]] - document - .opencode/agents/apollo.md
-- [[Script Parsing_5]] - document - .opencode/agents/apollo.md
-- [[Technical Specification_5]] - document - .opencode/agents/apollo.md
-- [[Voice Configuration_5]] - document - .opencode/agents/apollo.md
-- [[apollo_3]] - document - .opencode/agents/apollo.md
+- [[.test_allowed_agent()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_denied_agent()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_disabled_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_not_in_allowlist()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_sufficient_for_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_too_low_for_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestServerAccess]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +23,9 @@ members: 14
 TABLE source_file, type FROM #community/Community_1406
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 21]]
+
+## Top bridge nodes
+- [[TestServerAccess]] - degree 8, connects to 1 community

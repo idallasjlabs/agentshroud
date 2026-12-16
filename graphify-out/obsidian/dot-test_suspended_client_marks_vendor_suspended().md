@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_soc_edge.py"
+community: "TestAgentsRegistry"
 location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_edgepy
+  - community/TestAgentsRegistry
 ---
 
 # .test_suspended_client_marks_vendor_suspended()
@@ -15,4 +15,4 @@ tags:
 - [[TestAgentsRegistry]] - `method` [EXTRACTED]
 - [[_rows()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_edgepy
+#graphify/code #graphify/EXTRACTED #community/TestAgentsRegistry

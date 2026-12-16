@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/inbound_edge/call_pipeline.py"
+source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L108"
+community: "EdgeStore"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
 - [[dot-__init__()_124]] - `calls` [EXTRACTED]
-- [[_Denied]] - `method` [EXTRACTED]
+- [[TokenRejected]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

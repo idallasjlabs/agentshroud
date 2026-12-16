@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[ADR-009-enforce-by-default]] - `contains` [EXTRACTED]
-- [[Consequences]] - `contains` [EXTRACTED]
+- [[Consequences_1]] - `contains` [EXTRACTED]
 - [[Context_1]] - `contains` [EXTRACTED]
 - [[Decision_2]] - `contains` [EXTRACTED]
-- [[Related_38]] - `contains` [EXTRACTED]
-- [[Status]] - `contains` [EXTRACTED]
+- [[Related_5]] - `contains` [EXTRACTED]
+- [[Status_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-009_Enforce-by-Default_Security_Philosophy

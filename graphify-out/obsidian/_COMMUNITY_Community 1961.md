@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1961
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Input Requirements_49]] - document - .omp/agents/vulcan.md
-- [[Output Format_70]] - document - .omp/agents/vulcan.md
-- [[Persona_39]] - document - .omp/agents/vulcan.md
-- [[Quality Checklist_44]] - document - .omp/agents/vulcan.md
-- [[Role_183]] - document - .omp/agents/vulcan.md
-- [[System Prompt_39]] - document - .omp/agents/vulcan.md
-- [[User Prompt Template_19]] - document - .omp/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor_5]] - document - .omp/agents/vulcan.md
-- [[vulcan_2]] - document - .omp/agents/vulcan.md
+- [[Hierarchy]] - document - branding/guidelines/brand-guidelines.md
+- [[Readability]] - document - branding/guidelines/brand-guidelines.md
+- [[Typography in Practice]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +18,9 @@ members: 9
 TABLE source_file, type FROM #community/Community_1961
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1284]]
+
+## Top bridge nodes
+- [[Typography in Practice]] - degree 3, connects to 1 community

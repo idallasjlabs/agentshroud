@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 587
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[1. URL Forwarder]] - document - browser-extension/README.md
-- [[2. Page Clipper]] - document - browser-extension/README.md
-- [[3. Form Fill Request (Reverse Flow)]] - document - browser-extension/README.md
-- [[4. Tab Session Exporter]] - document - browser-extension/README.md
-- [[5. Reading List Queue]] - document - browser-extension/README.md
-- [[Browser Extension]] - document - browser-extension/README.md
-- [[Browser Support]] - document - browser-extension/README.md
-- [[Features]] - document - browser-extension/README.md
-- [[ForwardRequest handler (forward endpoint)]] - code - gateway/ingest_api/routes/forward.py
-- [[Gateway wiring]] - document - browser-extension/README.md
-- [[Privacy Features]] - document - browser-extension/README.md
-- [[README_39]] - document - browser-extension/README.md
-- [[Safari]] - document - browser-extension/README.md
-- [[Structure]] - document - browser-extension/README.md
-- [[Tests_6]] - document - browser-extension/README.md
-- [[browser-extension package.json (Jest test harness)]] - code - browser-extension/package.json
+- [[.all_ok()]] - code - gateway/tools/multi_host_test.py
+- [[.exit_code()]] - code - gateway/tools/multi_host_test.py
+- [[.failed()]] - code - gateway/tools/multi_host_test.py
+- [[.ok()]] - code - gateway/tools/multi_host_test.py
+- [[.passed()]] - code - gateway/tools/multi_host_test.py
+- [[.render_summary()]] - code - gateway/tools/multi_host_test.py
+- [[.test_ok_only_when_pass()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_render_summary_all_pass_overall()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_render_summary_contains_hosts_and_overall()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_render_summary_empty()]] - code - gateway/tests/test_multi_host_test.py
+- [[.unreachable()]] - code - gateway/tools/multi_host_test.py
+- [[0 iff all hosts passed; 1 otherwise (incl. empty  any unreachable).]] - rationale - gateway/tools/multi_host_test.py
+- [[Aggregated outcome across all hosts.]] - rationale - gateway/tools/multi_host_test.py
+- [[HostResult]] - code - gateway/tools/multi_host_test.py
+- [[MultiHostResult]] - code - gateway/tools/multi_host_test.py
+- [[Render an aligned PASSFAIL table plus a totals line.]] - rationale - gateway/tools/multi_host_test.py
+- [[Result of running the command on a single host.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestHostResult]] - code - gateway/tests/test_multi_host_test.py
+- [[TestMultiHostResultProperties]] - code - gateway/tests/test_multi_host_test.py
+- [[True only if every host passed (none failed or unreachable).]] - rationale - gateway/tools/multi_host_test.py
+- [[True only when the host ran the command and it exited 0.]] - rationale - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 464]]
-- 1 edge to [[_COMMUNITY_Community 396]]
+- 4 edges to [[_COMMUNITY_Community 878]]
+- 4 edges to [[_COMMUNITY_Community 877]]
+- 2 edges to [[_COMMUNITY_Community 1028]]
 
 ## Top bridge nodes
-- [[Browser Extension]] - degree 6, connects to 1 community
-- [[README_39]] - degree 4, connects to 1 community
+- [[MultiHostResult]] - degree 14, connects to 3 communities
+- [[HostResult]] - degree 13, connects to 3 communities
+- [[TestMultiHostResultProperties]] - degree 7, connects to 2 communities
+- [[TestHostResult]] - degree 4, connects to 2 communities

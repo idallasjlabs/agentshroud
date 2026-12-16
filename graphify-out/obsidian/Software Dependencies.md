@@ -12,6 +12,6 @@ tags:
 # Software Dependencies
 
 ## Connections
-- [[Prerequisites_4]] - `contains` [EXTRACTED]
+- [[Prerequisites_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Step-by-Step_Deployment

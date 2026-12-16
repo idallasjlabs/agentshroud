@@ -1,84 +1,73 @@
 ---
 type: community
-members: 71
+members: 60
 ---
 
 # Community 87
 
-**Members:** 71 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[.test_output_json()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_caps_columns_at_eight()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_dict()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_empty_list()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_list_of_dicts()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_list_of_scalars()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_table_scalar()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_yaml()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_output_yaml_falls_back_to_json_without_pyyaml()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_print_table_empty_rows_is_noop()]] - code - gateway/tests/test_cli_coverage.py
-- [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
-- [[Add a user to a group.]] - rationale - gateway/cli/main.py
-- [[Aggregate health report.]] - rationale - gateway/cli/main.py
-- [[Any_4]] - code - gateway/cli/main.py
-- [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
-- [[Deny an egress request by ID.]] - rationale - gateway/cli/main.py
-- [[Emergency freeze pause all bot containers.]] - rationale - gateway/cli/main.py
-- [[Get container logs for a service.]] - rationale - gateway/cli/main.py
-- [[Inbound MCP Edge status, killunkill, enrollment.]] - rationale - gateway/cli/main.py
-- [[List all contributors with roles and groups.]] - rationale - gateway/cli/main.py
-- [[List all service containers with status.]] - rationale - gateway/cli/main.py
-- [[Open a one-time enrollment window; prints the code once.]] - rationale - gateway/cli/main.py
-- [[Print a write result; a refusal or an unconfirmed no-op never exits 0.]] - rationale - gateway/cli/main.py
-- [[Print data in the requested format.]] - rationale - gateway/cli/main.py
-- [[Query recent security events.]] - rationale - gateway/cli/main.py
-- [[Restart a service container.]] - rationale - gateway/cli/main.py
-- [[Revoke a vendor, client or token (takes effect on the next request).]] - rationale - gateway/cli/main.py
-- [[Set collaboration mode for a group.]] - rationale - gateway/cli/main.py
-- [[Set configuration values.]] - rationale - gateway/cli/main.py
-- [[Show SOC correlation summary.]] - rationale - gateway/cli/main.py
-- [[Show current risk score and level.]] - rationale - gateway/cli/main.py
-- [[Show edge state, per-vendor counters, kills and recent calls.]] - rationale - gateway/cli/main.py
-- [[Show pending egress approval requests.]] - rationale - gateway/cli/main.py
-- [[Stop a service container.]] - rationale - gateway/cli/main.py
-- [[Stream real-time events or logs via WebSocket.]] - rationale - gateway/cli/main.py
-- [[TestOutputHelpers]] - code - gateway/tests/test_cli_coverage.py
-- [[Trigger a security scan.]] - rationale - gateway/cli/main.py
-- [[_edge_result()]] - code - gateway/cli/main.py
-- [[_edge_target()]] - code - gateway/cli/main.py
-- [[_edge_target_options()]] - code - gateway/cli/main.py
-- [[_output()]] - code - gateway/cli/main.py
-- [[_print_table()]] - code - gateway/cli/main.py
-- [[add_collaborator()]] - code - gateway/cli/main.py
-- [[add_group_member()]] - code - gateway/cli/main.py
-- [[approve()]] - code - gateway/cli/main.py
-- [[deny()]] - code - gateway/cli/main.py
-- [[edge()]] - code - gateway/cli/main.py
-- [[edge_enroll()]] - code - gateway/cli/main.py
-- [[edge_kill()]] - code - gateway/cli/main.py
-- [[edge_status()]] - code - gateway/cli/main.py
-- [[edge_unkill()]] - code - gateway/cli/main.py
-- [[freeze()]] - code - gateway/cli/main.py
-- [[get()]] - code - gateway/cli/main.py
-- [[get_correlation()]] - code - gateway/cli/main.py
-- [[get_egress_pending()]] - code - gateway/cli/main.py
-- [[get_events()]] - code - gateway/cli/main.py
-- [[get_groups()]] - code - gateway/cli/main.py
-- [[get_health()]] - code - gateway/cli/main.py
-- [[get_logs()]] - code - gateway/cli/main.py
-- [[get_risk()]] - code - gateway/cli/main.py
-- [[get_services()]] - code - gateway/cli/main.py
-- [[get_users()]] - code - gateway/cli/main.py
-- [[main.py_1]] - code - gateway/cli/main.py
-- [[restart()]] - code - gateway/cli/main.py
-- [[restart_service()]] - code - gateway/cli/main.py
-- [[scan()]] - code - gateway/cli/main.py
-- [[set()]] - code - gateway/cli/main.py
-- [[set_mode()]] - code - gateway/cli/main.py
-- [[stop()]] - code - gateway/cli/main.py
-- [[stop_service()]] - code - gateway/cli/main.py
-- [[tail()]] - code - gateway/cli/main.py
+- [[.test_owner_addcollab_accepts_known_name_alias()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_addcollab_adds_target_and_notifies()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_addcollab_requires_target()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_approve_ambiguous_multiple_pending_shows_usage()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_approve_command_grants_pending_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_approve_command_requires_pending_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_approve_command_resolves_pending_username_alias()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_approve_without_target_auto_selects_single_pending()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_bare_approve_with_no_pending_falls_through_to_agent()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_bare_deny_with_no_pending_falls_through_to_agent()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_deny_ambiguous_multiple_pending_shows_usage()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_deny_command_denies_pending_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_deny_command_requires_pending_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_deny_command_resolves_pending_username_alias()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_deny_without_target_auto_selects_single_pending()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_restorecollabs_restores_defaults()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_revoked_user_messages_require_owner_reapproval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_unknown_user_message_triggers_owner_approval_workflow()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_unknown_user_repeated_start_still_gets_pending_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner addcollab should accept known collaborator short-name aliases.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner addcollab should add collaborator and clear revoked state.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner addcollab without target should return usage guidance.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner approve username should resolve pending username and grant access.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner approve should fail closed when target has no pending request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner approve should grant pending collaborator and notify both parties.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner approve with no target and NO pending collaborator request must not be…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner approve with one pending request should approve that request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner approve without target, with 2+ pending collaborator requests, is…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner deny username should resolve pending username and deny access.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner deny should deny pending collaborator and notify both parties.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner deny should fail closed when target has no pending request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner deny with no target and NO pending collaborator request must not be…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner deny with one pending request should deny that request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner deny without target, with 2+ pending collaborator requests, is genuinely…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner restorecollabs should restore baseline collaborator IDs.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Revoked users should be routed into owner re-approval workflow.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknown non-owner user should trigger pending approval workflow and not forward.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknown users should still receive pending notice on repeated start during…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_12]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_15]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_16]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_17]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_owner_notice()_18]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_pending_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_pending_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_pending_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -88,14 +77,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 488]]
-- 7 edges to [[_COMMUNITY_Community 1023]]
-- 4 edges to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 978]]
+- 76 edges to [[_COMMUNITY_Community 4]]
+- 19 edges to [[_COMMUNITY_Community 11]]
+- 19 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 670]]
+- 1 edge to [[_COMMUNITY_Community 1111]]
 
 ## Top bridge nodes
-- [[main.py_1]] - degree 41, connects to 4 communities
-- [[TestOutputHelpers]] - degree 14, connects to 3 communities
-- [[get()]] - degree 11, connects to 2 communities
-- [[tail()]] - degree 5, connects to 2 communities
-- [[_output()]] - degree 33, connects to 1 community
+- [[.test_revoked_user_messages_require_owner_reapproval()]] - degree 11, connects to 3 communities
+- [[.test_unknown_user_repeated_start_still_gets_pending_notice()]] - degree 11, connects to 3 communities
+- [[.test_unknown_user_message_triggers_owner_approval_workflow()]] - degree 10, connects to 3 communities
+- [[.test_owner_addcollab_accepts_known_name_alias()]] - degree 9, connects to 3 communities
+- [[.test_owner_addcollab_adds_target_and_notifies()]] - degree 9, connects to 3 communities

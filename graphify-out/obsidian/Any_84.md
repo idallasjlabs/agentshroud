@@ -1,26 +1,35 @@
 ---
-source_file: "scripts/migrate-cve-registry-ghsa.py"
+source_file: ""
 type: "code"
-community: "Community 265"
-location: "L122"
+community: "Community 423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_423
 ---
 
 # Any
 
 ## Connections
-- [[_advisory_text_tokens()]] - `references` [EXTRACTED]
-- [[build_id_plan()]] - `references` [EXTRACTED]
-- [[compute_stats()]] - `references` [EXTRACTED]
-- [[fetch_advisories()]] - `references` [EXTRACTED]
-- [[gather_advisories()]] - `references` [EXTRACTED]
-- [[load_registry()_1]] - `references` [EXTRACTED]
-- [[load_snapshot()]] - `references` [EXTRACTED]
-- [[match_entry()]] - `references` [EXTRACTED]
-- [[render_manual_review()]] - `references` [EXTRACTED]
-- [[rewrite_registry_text()]] - `references` [EXTRACTED]
+- [[.__init__()_221]] - `references` [EXTRACTED]
+- [[._check_request_rate()]] - `references` [EXTRACTED]
+- [[._check_system_resources()_1]] - `references` [EXTRACTED]
+- [[._check_token_usage()]] - `references` [EXTRACTED]
+- [[._check_tool_call_rate()]] - `references` [EXTRACTED]
+- [[._get_system_stats()]] - `references` [EXTRACTED]
+- [[._log_heartbeat_result()]] - `references` [EXTRACTED]
+- [[._log_verification_result()]] - `references` [EXTRACTED]
+- [[._send_anomaly_alert()]] - `references` [EXTRACTED]
+- [[._send_heartbeat_alert()]] - `references` [EXTRACTED]
+- [[._send_verification_alert()]] - `references` [EXTRACTED]
+- [[._test_docker_available()]] - `references` [EXTRACTED]
+- [[._test_killswitch_mode()]] - `references` [EXTRACTED]
+- [[._test_script_exists()]] - `references` [EXTRACTED]
+- [[._test_script_permissions()]] - `references` [EXTRACTED]
+- [[._test_script_syntax()]] - `references` [EXTRACTED]
+- [[.anomaly_detection()]] - `references` [EXTRACTED]
+- [[.get_status()_2]] - `references` [EXTRACTED]
+- [[.heartbeat_check()]] - `references` [EXTRACTED]
+- [[.verify_killswitch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_423

@@ -16,7 +16,7 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[Build a mock app_state whose router streams `sentences_out` as raw text deltas…]] - `rationale_for` [EXTRACTED]
 - [[_PassthroughPipeline]] - `calls` [EXTRACTED]
-- [[_stream()]] - `indirect_call` [INFERRED]
+- [[_stream()_1]] - `indirect_call` [INFERRED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 - [[test_forward_stream_503_when_no_pipeline_configured()]] - `calls` [EXTRACTED]
 - [[test_forward_stream_drops_credential_bearing_sentence()]] - `calls` [EXTRACTED]

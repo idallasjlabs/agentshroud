@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "TeamsConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/TeamsConfig
 ---
 
 # test_shared_memory_write_acl.py
@@ -22,11 +22,11 @@ tags:
 - [[TestWriteFailurePath]] - `contains` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
-- [[rbac()_4]] - `contains` [EXTRACTED]
+- [[rbac()_2]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
-- [[session_manager()_3]] - `contains` [EXTRACTED]
+- [[session_manager()_1]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
-- [[shared_memory()_2]] - `contains` [EXTRACTED]
+- [[shared_memory()_1]] - `contains` [EXTRACTED]
 - [[shared_memory.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

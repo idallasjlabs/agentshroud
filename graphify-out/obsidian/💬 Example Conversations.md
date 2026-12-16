@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[System Instructions Credential Security (Ultra-Conservative)]] - `contains` [EXTRACTED]
 - [[Via Console]] - `contains` [EXTRACTED]
-- [[Via Control UI]] - `contains` [EXTRACTED]
-- [[Via Telegram_1]] - `contains` [EXTRACTED]
+- [[Via Control UI_1]] - `contains` [EXTRACTED]
+- [[Via Telegram_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/System_Instructions_Credential_Security_Ultra-Conservative

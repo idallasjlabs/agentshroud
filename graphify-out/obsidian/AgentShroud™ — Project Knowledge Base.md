@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[About the Creator]] - `contains` [EXTRACTED]
-- [[Architecture_10]] - `contains` [EXTRACTED]
+- [[Architecture_4]] - `contains` [EXTRACTED]
 - [[Current Status_11]] - `contains` [EXTRACTED]
 - [[Frequently Asked Questions]] - `contains` [EXTRACTED]
 - [[How to Contribute]] - `contains` [EXTRACTED]
 - [[Technology Stack]] - `contains` [EXTRACTED]
-- [[What Is AgentShroud_4]] - `contains` [EXTRACTED]
+- [[What Is AgentShroud_2]] - `contains` [EXTRACTED]
 - [[Why AgentShroud Exists]] - `contains` [EXTRACTED]
 - [[collaborator-workspacePUBLIC-INFO]] - `contains` [EXTRACTED]
 

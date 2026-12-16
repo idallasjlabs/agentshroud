@@ -1,37 +1,36 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 523
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Agent Decision Logic Flowchart]] - image - docs/diagrams/images/diagram-14-logic-flow.png
-- [[Agent routing (bindings config; e.g. Telegram ID 8096968754 → main agent)]] - image - docs/diagrams/images/diagram-14-logic-flow.png
-- [[AgentShroud Data Assets Mind Map (data dictionary; mostly illegible black-on-black render)]] - image - docs/diagrams/images/diagram-10-data-dictionary.png
-- [[Approval Queue (human-in-the-loop)_1]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Approval Queue State Diagram (pending → approvedrejectedexpired)]] - image - docs/diagrams/images/diagram-16-state-approval-queue.png
-- [[Approval queue data (in-memory, backed by SQLite)]] - image - docs/diagrams/images/diagram-10-data-dictionary.png
-- [[Bot Session State Diagram (fresh → active → idlecompacting → reset)]] - image - docs/diagrams/images/diagram-17-state-bot-session.png
-- [[Current Status_3]] - document - docs/flows/README.md
-- [[Data Lineage Diagram (5-Layer Pipeline)]] - image - docs/diagrams/images/diagram-09-data-lineage.png
-- [[EphemeralTransient data (never persisted raw)]] - concept - docs/diagrams/images/diagram-10-data-dictionary.svg
-- [[Flows Documentation]] - document - docs/flows/README.md
-- [[Layer 1 — Source (TelegramiMessageCron)]] - image - docs/diagrams/images/diagram-09-data-lineage.png
-- [[Layer 4 — Processing (Bot LLM API call, MCP-inspected tool call)]] - image - docs/diagrams/images/diagram-09-data-lineage.png
-- [[Layer 5 — Consumption (auto-delete at expires_at, audit query, user response)]] - image - docs/diagrams/images/diagram-09-data-lineage.png
-- [[MCP Inspector (injection scan, PII scan, sensitive-op scan; ThreatLevel NONELOWMEDIUMHIGH)]] - concept - docs/diagrams/images/diagram-14-logic-flow.png
-- [[MCP inspection result (in-memory only, logged to gateway stdout)]] - image - docs/diagrams/images/diagram-10-data-dictionary.png
-- [[PII Redaction (Presidio-style pattern matching PHONE_NUMBER, EMAIL_ADDRESS, SSN, etc.)]] - concept - docs/diagrams/images/diagram-09-data-lineage.png
-- [[PII redaction result (hash only in ledger, never persisted raw)]] - image - docs/diagrams/images/diagram-10-data-dictionary.png
-- [[Peer binding Telegram 8096968754 → agentmain]] - image - docs/diagrams/images/diagram-15-sequence-telegram.png
-- [[Planned Documents_2]] - document - docs/flows/README.md
-- [[README_121]] - document - docs/flows/README.md
-- [[SHA-256 content hashing (original_content_hash + sanitized content_hash)]] - concept - docs/diagrams/images/diagram-09-data-lineage.png
-- [[Telegram Message Sequence Diagram]] - image - docs/diagrams/images/diagram-15-sequence-telegram.png
-- [[ledger.db — audit ledger (Layer 3 persistence; hash-only, 90-day retention, auto-purge at expires_at)]] - concept - docs/diagrams/images/diagram-09-data-lineage.png
+- [[.llm_settingsmcp-serversatlassianagentshroudmcp-atlassian.sh_3]] - code - .omp/mcp.json
+- [[.llm_settingsmcp-serversatlassianidallasjmcp-atlassian.sh_3]] - code - .omp/mcp.json
+- [[.llm_settingsmcp-serversdevonthinkmcp-devonthink.sh_3]] - code - .omp/mcp.json
+- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
+- [[.llm_settingsmcp-serversgithubdefaultgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
+- [[.llm_settingsmcp-serversgithubidallasjgithub-mcp-wrapper.sh_3]] - code - .omp/mcp.json
+- [[.llm_settingsmcp-servershome-assistantmcp-ha.sh_3]] - code - .omp/mcp.json
+- [[.ompmcp.json]] - code - .omp/mcp.json
+- [[opthomebrewbinnpx_3]] - code - .omp/mcp.json
+- [[PATH_9]] - code - .omp/mcp.json
+- [[atlassian-agentshroud_4]] - code - .omp/mcp.json
+- [[atlassian-idallasj_4]] - code - .omp/mcp.json
+- [[autoOpenFile_4]] - code - .omp/mcp.json
+- [[devonthink_4]] - code - .omp/mcp.json
+- [[github_4]] - code - .omp/mcp.json
+- [[github-agentshroud_4]] - code - .omp/mcp.json
+- [[github-idallasj_4]] - code - .omp/mcp.json
+- [[home-assistant_4]] - code - .omp/mcp.json
+- [[outputPath_4]] - code - .omp/mcp.json
+- [[safari_4]] - code - .omp/mcp.json
+- [[safari-mcp_3]] - code - .omp/mcp.json
+- [[xmind_4]] - code - .omp/mcp.json
+- [[xmind-generator-mcp_3]] - code - .omp/mcp.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,16 +38,3 @@ members: 24
 TABLE source_file, type FROM #community/Community_523
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 226]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 421]]
-- 1 edge to [[_COMMUNITY_Community 2040]]
-
-## Top bridge nodes
-- [[Approval Queue (human-in-the-loop)_1]] - degree 10, connects to 2 communities
-- [[Telegram Message Sequence Diagram]] - degree 7, connects to 2 communities
-- [[MCP Inspector (injection scan, PII scan, sensitive-op scan; ThreatLevel NONELOWMEDIUMHIGH)]] - degree 8, connects to 1 community
-- [[ledger.db — audit ledger (Layer 3 persistence; hash-only, 90-day retention, auto-purge at expires_at)]] - degree 8, connects to 1 community
-- [[EphemeralTransient data (never persisted raw)]] - degree 5, connects to 1 community

@@ -15,7 +15,7 @@ tags:
 - [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-new()_2]] - `calls` [EXTRACTED]
 - [[String]] - `references` [EXTRACTED]
-- [[Value_5]] - `references` [EXTRACTED]
+- [[Value_3]] - `references` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[run_cves()]] - `calls` [EXTRACTED]
 

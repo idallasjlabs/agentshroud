@@ -1,53 +1,63 @@
 ---
 type: community
-members: 40
+members: 50
 ---
 
 # Community 107
 
-**Members:** 40 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[1Password Integration (Optional)]] - document - docs/operations/deployment-procedure.md
-- [[2. Health Monitoring]] - document - docs/operations/runbook.md
-- [[6. System Updates]] - document - docs/operations/runbook.md
-- [[7. Backup and Restore Procedures]] - document - docs/operations/runbook.md
-- [[AgentShroud Deployment Procedure]] - document - docs/operations/deployment-procedure.md
-- [[AgentShroud Incident Response Plan]] - document - docs/operations/incident-response.md
-- [[AgentShroud Operations Runbook]] - document - docs/operations/runbook.md
-- [[AgentShroud Updates]] - document - docs/operations/runbook.md
-- [[Backup Procedures]] - document - docs/operations/runbook.md
-- [[Configuration Updates]] - document - docs/operations/runbook.md
-- [[Dashboard Access]] - document - docs/operations/runbook.md
-- [[Deployment Modes_1]] - document - docs/operations/deployment-procedure.md
-- [[Evidence Preservation]] - document - docs/operations/incident-response.md
-- [[Functional Testing]] - document - docs/operations/deployment-procedure.md
-- [[Grafana Dashboard Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Kill Switch (FREEZESHUTDOWNDISCONNECT)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Lessons Learned Integration]] - document - docs/operations/incident-response.md
-- [[Maintenance Procedures]] - document - docs/operations/deployment-procedure.md
-- [[Monitoring Setup]] - document - docs/operations/deployment-procedure.md
-- [[Network Requirements]] - document - docs/operations/deployment-procedure.md
-- [[Performance Tuning]] - document - docs/operations/deployment-procedure.md
-- [[Post-Deployment Validation]] - document - docs/operations/deployment-procedure.md
-- [[Post-Incident Activities]] - document - docs/operations/incident-response.md
-- [[Post-Incident Review Template]] - document - docs/operations/incident-response.md
-- [[Prerequisites_3]] - document - docs/operations/deployment-procedure.md
-- [[Production Hardening]] - document - docs/operations/deployment-procedure.md
-- [[Prometheus Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Proxy Mode (Recommended)_1]] - document - docs/operations/deployment-procedure.md
-- [[Regular Maintenance Tasks]] - document - docs/operations/deployment-procedure.md
-- [[Restore Procedures]] - document - docs/operations/runbook.md
-- [[Security Hardening]] - document - docs/operations/deployment-procedure.md
-- [[Security Validation_1]] - document - docs/operations/deployment-procedure.md
-- [[Sidecar Mode (Advanced)]] - document - docs/operations/deployment-procedure.md
-- [[Software Dependencies]] - document - docs/operations/deployment-procedure.md
-- [[System Architecture Overview]] - document - docs/operations/runbook.md
-- [[System Health Checks]] - document - docs/operations/runbook.md
-- [[System Requirements]] - document - docs/operations/deployment-procedure.md
-- [[Update Procedure]] - document - docs/operations/deployment-procedure.md
-- [[deployment-procedure]] - document - docs/operations/deployment-procedure.md
-- [[runbook]] - document - docs/operations/runbook.md
+- [[.__init__()_87]] - code - gateway/security/session_manager.py
+- [[._load_sessions()]] - code - gateway/security/session_manager.py
+- [[._save_sessions()]] - code - gateway/security/session_manager.py
+- [[._session_key()]] - code - gateway/security/session_manager.py
+- [[._validate_bot_id()]] - code - gateway/security/session_manager.py
+- [[._validate_user_id()]] - code - gateway/security/session_manager.py
+- [[.add_conversation_message()]] - code - gateway/security/session_manager.py
+- [[.can_user_access_session()]] - code - gateway/security/session_manager.py
+- [[.get_or_create_group_session()]] - code - gateway/security/session_manager.py
+- [[.get_or_create_session()]] - code - gateway/security/session_manager.py
+- [[.get_session_context()]] - code - gateway/security/session_manager.py
+- [[.get_session_prompt_addition()]] - code - gateway/security/session_manager.py
+- [[.get_user_workspace_path()]] - code - gateway/security/session_manager.py
+- [[.list_sessions_for_user()]] - code - gateway/security/session_manager.py
+- [[.test_complete_user_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_owner_admin_access()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_persistence()]] - code - gateway/tests/test_session_isolation.py
+- [[.update_user_trust_level()]] - code - gateway/security/session_manager.py
+- [[A single message in a conversation.]] - rationale - gateway/security/session_manager.py
+- [[Add a message to the user's conversation history for a specific bot.]] - rationale - gateway/security/session_manager.py
+- [[Atomically persist current sessions to the metadata file. Writes are serialized…]] - rationale - gateway/security/session_manager.py
+- [[Check if a user can access another user's session.]] - rationale - gateway/security/session_manager.py
+- [[ConversationMessage]] - code - gateway/security/session_manager.py
+- [[End-to-end integration tests for session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Get existing session or create a new one for the (user_id, bot_id) pair. Each…]] - rationale - gateway/security/session_manager.py
+- [[Get or create a shared workspace + MEMORY.md for a group.]] - rationale - gateway/security/session_manager.py
+- [[Get session context for injection into agent request.]] - rationale - gateway/security/session_manager.py
+- [[Get session-specific prompt addition for the agent.]] - rationale - gateway/security/session_manager.py
+- [[Get the workspace path for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
+- [[GroupSession]] - code - gateway/security/session_manager.py
+- [[Initialize session manager. Args base_workspace Base directory for user…]] - rationale - gateway/security/session_manager.py
+- [[List session keys that the requesting user is allowed to see. Returns the full…]] - rationale - gateway/security/session_manager.py
+- [[Load existing sessions from metadata file. Handles both the new…]] - rationale - gateway/security/session_manager.py
+- [[Manages per-user, per-bot session isolation. Sessions are keyed by (user_id,…]] - rationale - gateway/security/session_manager.py
+- [[Path_24]] - code
+- [[Represents a shared workspace + memory for a group.]] - rationale - gateway/security/session_manager.py
+- [[Return the cache key string for a (user_id, bot_id) pair.]] - rationale - gateway/security/session_manager.py
+- [[Session Manager - Per-User Session Isolation Implements per-user session…]] - rationale - gateway/security/session_manager.py
+- [[Test Session Isolation - Comprehensive tests for per-user session isolation.…]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test complete isolation between two users.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owneradmin can access all user sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that sessions persist across manager restarts.]] - rationale - gateway/tests/test_session_isolation.py
+- [[TestSessionIsolationEndToEnd]] - code - gateway/tests/test_session_isolation.py
+- [[Update the trust level for a user within a bot's namespace.]] - rationale - gateway/security/session_manager.py
+- [[UserSessionManager]] - code - gateway/security/session_manager.py
+- [[Validate and sanitize bot_id to prevent path traversal. Allows alphanumeric…]] - rationale - gateway/security/session_manager.py
+- [[Validate and sanitize user_id to prevent path traversal. Only allows…]] - rationale - gateway/security/session_manager.py
+- [[session_manager.py]] - code - gateway/security/session_manager.py
+- [[test_session_isolation.py]] - code - gateway/tests/test_session_isolation.py
+- [[webhook_receiver.py]] - code - gateway/proxy/webhook_receiver.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,25 +67,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 600]]
-- 1 edge to [[_COMMUNITY_Community 2087]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 2199]]
-- 1 edge to [[_COMMUNITY_Community 2201]]
-- 1 edge to [[_COMMUNITY_Community 2200]]
-- 1 edge to [[_COMMUNITY_Community 2171]]
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_Community 2202]]
-- 1 edge to [[_COMMUNITY_Community 818]]
-- 1 edge to [[_COMMUNITY_Community 2172]]
-- 1 edge to [[_COMMUNITY_Community 2203]]
-- 1 edge to [[_COMMUNITY_Community 1327]]
-- 1 edge to [[_COMMUNITY_Community 1328]]
-- 1 edge to [[_COMMUNITY_Community 1177]]
+- 10 edges to [[_COMMUNITY_Community 148]]
+- 9 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 401]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 432]]
+- 4 edges to [[_COMMUNITY_Community 668]]
+- 3 edges to [[_COMMUNITY_Community 759]]
+- 3 edges to [[_COMMUNITY_Community 716]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 302]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 585]]
+- 3 edges to [[_COMMUNITY_Community 347]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 624]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[AgentShroud Incident Response Plan]] - degree 14, connects to 9 communities
-- [[AgentShroud Operations Runbook]] - degree 14, connects to 6 communities
-- [[AgentShroud Deployment Procedure]] - degree 13, connects to 3 communities
-- [[Kill Switch (FREEZESHUTDOWNDISCONNECT)]] - degree 4, connects to 1 community
+- [[UserSessionManager]] - degree 64, connects to 20 communities
+- [[session_manager.py]] - degree 19, connects to 10 communities
+- [[test_session_isolation.py]] - degree 12, connects to 7 communities
+- [[webhook_receiver.py]] - degree 7, connects to 4 communities
+- [[.get_or_create_session()]] - degree 12, connects to 1 community

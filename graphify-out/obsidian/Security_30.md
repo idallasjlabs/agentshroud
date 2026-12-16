@@ -1,17 +1,17 @@
 ---
-source_file: "skills/custom/icloud/SKILL.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "iCloud Services"
-location: "L135"
+community: "Fixed"
+location: "L1082"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Fixed
 ---
 
 # Security
 
 ## Connections
-- [[iCloud Services_9]] - `contains` [EXTRACTED]
+- [[Fixed_13]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Fixed

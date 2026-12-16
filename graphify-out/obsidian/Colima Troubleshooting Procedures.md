@@ -1,11 +1,11 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "concept"
-community: "TELEGRAM_ISSUES.md"
+community: "AgentShroud Deployment & Troubleshooting Runbook"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/TELEGRAM_ISSUESmd
+  - community/AgentShroud_Deployment__Troubleshooting_Runbook
 ---
 
 # Colima Troubleshooting Procedures
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[RUNBOOK_1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/TELEGRAM_ISSUESmd
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Deployment__Troubleshooting_Runbook

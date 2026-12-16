@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-eightd.agent.md"
+source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
 type: "document"
 community: "The 8D Investigation Process"
-location: "L13"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_5]] - `contains` [EXTRACTED]
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process

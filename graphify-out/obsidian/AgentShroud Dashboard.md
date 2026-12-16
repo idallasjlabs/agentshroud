@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Components (to be implemented in Week 2)]] - `contains` [EXTRACTED]
 - [[Features]] - `contains` [EXTRACTED]
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
+- [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Tech Stack]] - `contains` [EXTRACTED]
 - [[dashboardREADME]] - `contains` [EXTRACTED]
 

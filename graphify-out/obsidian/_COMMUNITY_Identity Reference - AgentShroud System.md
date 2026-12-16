@@ -9,8 +9,8 @@ members: 10
 
 ## Members
 - [[Identity Reference - AgentShroud System]] - document - docs/architecture/IDENTITY.md
-- [[Via Control UI_1]] - document - docs/architecture/IDENTITY.md
-- [[Via Telegram_2]] - document - docs/architecture/IDENTITY.md
+- [[Via Control UI]] - document - docs/architecture/IDENTITY.md
+- [[Via Telegram]] - document - docs/architecture/IDENTITY.md
 - [[architectureIDENTITY]] - document - docs/architecture/IDENTITY.md
 - [[🎯 Bot Identity Configuration]] - document - docs/architecture/IDENTITY.md
 - [[👤 You (The Real Person)]] - document - docs/architecture/IDENTITY.md

@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1068
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_aws_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_clean_content_passes()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_github_token_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_jwt_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_leak_detection_disabled()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_openai_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_slack_token_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[TestLeakDetection]] - code - gateway/tests/test_credential_injector.py
+- [[Advanced 1Password Access]] - document - docker/bot-capabilities.md
+- [[Available Commands]] - document - docker/bot-capabilities.md
+- [[Credential Management - 1Password Integration]] - document - docker/bot-capabilities.md
+- [[Security Decision Tree]] - document - docker/bot-capabilities.md
+- [[Security Rules (Ultra-Conservative)]] - document - docker/bot-capabilities.md
+- [[Troubleshooting_57]] - document - docker/bot-capabilities.md
+- [[Usage Examples_2]] - document - docker/bot-capabilities.md
+- [[Vault Access]] - document - docker/bot-capabilities.md
+- [[Why Ultra-Conservative]] - document - docker/bot-capabilities.md
+- [[🔴 Chat Interfaces (NEVER display credentials)]] - document - docker/bot-capabilities.md
+- [[🟢 Console Commands (ALWAYS display)]] - document - docker/bot-capabilities.md
+- [[🟢 Internal Use (ALWAYS allowed)]] - document - docker/bot-capabilities.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 995]]
-- 1 edge to [[_COMMUNITY_Community 641]]
+- 1 edge to [[_COMMUNITY_Community 1067]]
 
 ## Top bridge nodes
-- [[TestLeakDetection]] - degree 8, connects to 1 community
-- [[.test_leak_detection_disabled()]] - degree 2, connects to 1 community
+- [[Credential Management - 1Password Integration]] - degree 9, connects to 1 community

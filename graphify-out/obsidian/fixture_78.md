@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "ingest_api/config.py"
+community: "test_edge_service_routes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/test_edge_service_routespy
 ---
 
 # fixture
 
 ## Connections
-- [[auth_headers()_3]] - `references` [EXTRACTED]
-- [[client()_15]] - `references` [EXTRACTED]
-- [[ssh_config()_2]] - `references` [EXTRACTED]
-- [[test_config_with_ssh()_1]] - `references` [EXTRACTED]
+- [[secrets_dir()_1]] - `references` [EXTRACTED]
+- [[signed_descriptors()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

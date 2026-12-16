@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/mnemosyne.md"
+source_file: ".cursor/agents/i-ui.md"
 type: "document"
-community: "Community 1996"
-location: "L9"
+community: "Community 373"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1996
+  - community/Community_373
 ---
 
 # Role
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_5]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1996
+#graphify/document #graphify/EXTRACTED #community/Community_373

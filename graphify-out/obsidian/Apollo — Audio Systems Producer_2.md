@@ -1,22 +1,20 @@
 ---
-source_file: ".cursor/agents/apollo.md"
+source_file: "docker/config/openclaw/skills/i-apollo/README.md"
 type: "document"
-community: "Technical Specification"
-location: "L8"
+community: "Apollo — Audio Systems Producer"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Apollo__Audio_Systems_Producer
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[dot-cursoragentsapollo]] - `contains` [EXTRACTED]
-- [[Input Requirements_6]] - `contains` [EXTRACTED]
-- [[Output_2]] - `contains` [EXTRACTED]
-- [[Quality Checklist_6]] - `contains` [EXTRACTED]
-- [[Role_28]] - `contains` [EXTRACTED]
-- [[Technical Specification_2]] - `contains` [EXTRACTED]
+- [[Purpose_89]] - `contains` [EXTRACTED]
+- [[Related Skills_52]] - `contains` [EXTRACTED]
+- [[Usage_59]] - `contains` [EXTRACTED]
+- [[openclawskillsi-apolloREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Apollo__Audio_Systems_Producer

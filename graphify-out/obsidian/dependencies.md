@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/prompt_guard.py.md"
+source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
 type: "document"
-community: "prompt_guard.py"
-location: "L106"
+community: "hermes/skills/i-cr/SKILL.md"
+location: "L246"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/prompt_guardpy
+  - community/hermes/skills/i-cr/SKILLmd
 ---
 
 # Dependencies
 
 ## Connections
-- [[prompt_guard.py_1]] - `contains` [EXTRACTED]
+- [[→ {site site1, test_mode True, output_prefix _testsite1}]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/prompt_guardpy
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-cr/SKILLmd

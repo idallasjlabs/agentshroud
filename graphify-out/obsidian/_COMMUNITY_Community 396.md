@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 396
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Access Control (7)]] - document - docs/security/security-inventory.md
-- [[Access Control Matrix]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Audit Logging_8]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Behavior Examples]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[CREDENTIAL-SECURITY-POLICY]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Credential Security Policy]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Emergency Override]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[FAQ]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Implementation Status]] - document - browser-extension/README.md
-- [[Implementation Steps]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Implementation Strategy_1]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Option 1 Gateway-Level Filtering]] - rationale - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Option 1 Gateway-Level Filtering (Recommended)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Option 2 Approval Queue for All Credential Operations]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Option 2 Approval Queue for Credential Ops]] - rationale - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Option 3 Disable Credential Commands via Telegram]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Option 4 Role-Based Access Control]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Recommended Configuration (All 4 Options Combined)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Security Requirement]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Step 1 Update Gateway to Block Credentials in Telegram]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Step 2 Add Command Restrictions]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Step 3 Update agentshroud.yaml]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Step 4 Test the Protection]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Summary_39]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[✅ What SHOULD Happen]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[❌ What Should NOT Happen (Blocked)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[.__init__()_41]] - code - gateway/security/memory_lifecycle.py
+- [[.__post_init__()_6]] - code - gateway/security/memory_lifecycle.py
+- [[._cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
+- [[._cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
+- [[.archive_file()]] - code - gateway/security/memory_lifecycle.py
+- [[.enforce_daily_notes_retention()]] - code - gateway/security/memory_lifecycle.py
+- [[.enforce_memory_md_size_limit()]] - code - gateway/security/memory_lifecycle.py
+- [[.get_lifecycle_status()]] - code - gateway/security/memory_lifecycle.py
+- [[.get_recent_actions()]] - code - gateway/security/memory_lifecycle.py
+- [[.get_recent_threats()]] - code - gateway/security/memory_lifecycle.py
+- [[.run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
+- [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Any_19]] - code
+- [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Get current lifecycle management status.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Get retention actions taken in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Get threats detected in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Manages memory file lifecycle and content security.]] - rationale - gateway/security/memory_lifecycle.py
+- [[MemoryLifecycleManager]] - code - gateway/security/memory_lifecycle.py
+- [[Path_15]] - code
+- [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
+- [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Test Memory Lifecycle and Integrity]] - code - gateway/tests/test_memory_lifecycle.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +44,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 587]]
-- 1 edge to [[_COMMUNITY_Community 631]]
-- 1 edge to [[_COMMUNITY_Community 270]]
-- 1 edge to [[_COMMUNITY_Community 1315]]
-- 1 edge to [[_COMMUNITY_Community 457]]
+- 5 edges to [[_COMMUNITY_Community 1399]]
+- 5 edges to [[_COMMUNITY_Community 1161]]
+- 3 edges to [[_COMMUNITY_Community 343]]
+- 2 edges to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 714]]
 
 ## Top bridge nodes
-- [[CREDENTIAL-SECURITY-POLICY]] - degree 9, connects to 4 communities
-- [[Implementation Status]] - degree 11, connects to 2 communities
-- [[Access Control (7)]] - degree 2, connects to 1 community
+- [[MemoryLifecycleManager]] - degree 28, connects to 10 communities
+- [[RetentionAction]] - degree 6, connects to 1 community
+- [[.get_recent_threats()]] - degree 4, connects to 1 community
+- [[.__init__()_41]] - degree 3, connects to 1 community
+- [[Path_15]] - degree 3, connects to 1 community

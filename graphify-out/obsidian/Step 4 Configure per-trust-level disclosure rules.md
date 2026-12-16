@@ -12,6 +12,6 @@ tags:
 # Step 4: Configure per-trust-level disclosure rules
 
 ## Connections
-- [[Remediation_1]] - `contains` [EXTRACTED]
+- [[Remediation_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module

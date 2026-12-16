@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_aws_key_detected()]] - `method` [EXTRACTED]
-- [[dot-test_clean_content_passes()_1]] - `method` [EXTRACTED]
+- [[dot-test_clean_content_passes()]] - `method` [EXTRACTED]
 - [[dot-test_github_token_detected()]] - `method` [EXTRACTED]
 - [[dot-test_jwt_detected()]] - `method` [EXTRACTED]
 - [[dot-test_leak_detection_disabled()_1]] - `method` [EXTRACTED]

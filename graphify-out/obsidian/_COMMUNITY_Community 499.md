@@ -1,32 +1,37 @@
 ---
 type: community
-members: 19
+members: 24
 ---
 
 # Community 499
 
-**Members:** 19 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[1. Check MCP Configuration_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[2. Test GitHub MCP Server_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[3. Test Atlassian MCP Server_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[4. Test AWS API MCP Server_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Common Issues & Fixes_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Capabilities_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Workflow_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Issue AWS credentials not found_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Atlassian OAuth token expired_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Docker not found_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Issue GitHub MCP authentication failed_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Issue npx not found_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Issue uvx not found_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Output Format_103]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Related Skills_116]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Role_271]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[SKILL_170]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_7]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
-- [[When to Invoke_23]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
+- [[.opencodeagentsi-hdev]] - document - .opencode/agents/i-hdev.md
+- [[Guardrails_38]] - document - .opencode/agents/i-hdev.md
+- [[Invocation_22]] - document - .opencode/agents/i-hdev.md
+- [[Jira ticket — every development batch gets one_14]] - document - .opencode/agents/i-hdev.md
+- [[Mode A — Single task_14]] - document - .opencode/agents/i-hdev.md
+- [[Mode B — Comprehensive review sweep_16]] - document - .opencode/agents/i-hdev.md
+- [[Reviewers and fixer available to you_14]] - document - .opencode/agents/i-hdev.md
+- [[Role_219]] - document - .opencode/agents/i-hdev.md
+- [[Skill Hermes Dev Workflow (HDEV)_7]] - document - .opencode/agents/i-hdev.md
+- [[Step 1 — Sync and confirm clean state_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 10 — Notify the owner_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 12 — Clean up_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 2 — Create a branch + worktree_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 2b — Create the Jira ticket_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 3 — Write and edit code_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 4 — Test and lint_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 5 — Multi-LLM review_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 6 — Build and validate containers_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 7 — Update documentation and website_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 8 — Update the knowledge graph_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 9 — Push and open the PR_14]] - document - .opencode/agents/i-hdev.md
+- [[Step 9b — Update the Jira ticket with the PR link_14]] - document - .opencode/agents/i-hdev.md
+- [[Tools you have for this workflow_14]] - document - .opencode/agents/i-hdev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +39,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_499
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Skill MCP Doctor (MCPM-DOCTOR)_7]] - degree 9, connects to 1 community

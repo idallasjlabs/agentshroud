@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TrustLevel"
+community: "test_memory_lifecycle.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/test_memory_lifecyclepy
 ---
 
 # Enum
 
 ## Connections
-- [[TrustLevel]] - `inherits` [EXTRACTED]
-- [[ViolationType]] - `inherits` [EXTRACTED]
-- [[progressive_trust_config.py]] - `imports_from` [EXTRACTED]
+- [[ModificationSource]] - `inherits` [EXTRACTED]
+- [[memory_integrity.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/test_memory_lifecyclepy

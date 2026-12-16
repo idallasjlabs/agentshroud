@@ -1,17 +1,18 @@
 ---
-source_file: ".cursor/agents/sec-defense.md"
+source_file: ".agents/agents/athena.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
-location: "L131"
+community: "Athena — Knowledge Distiller"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Output Format
 
 ## Connections
-- [[AgentShroud Blue Team Security Auditor_2]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `contains` [EXTRACTED]
+- [[show_notes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1822
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[SOC Models ServiceDescriptor Tests]] - code - gateway/tests/test_soc_models.py
+- [[Credential Isolation Planning]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Enterprise Security Feature Priorities]] - document - docs/planning/redteam/feature-priorities.md
+- [[Outbound Information Filter Planning]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Separation of Privilege Planning]] - document - docs/planning/redteam/04-separation-of-privilege.md
 
 ## Live Query (requires Dataview plugin)
 

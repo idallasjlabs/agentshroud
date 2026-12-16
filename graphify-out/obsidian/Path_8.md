@@ -1,17 +1,18 @@
 ---
-source_file: "scripts/launch-instance.sh"
+source_file: ".mcp.json"
 type: "code"
-community: "Community 1271"
-location: "L14"
+community: "Community 522"
+location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1271
+  - community/Community_522
 ---
 
 # PATH
 
 ## Connections
-- [[launch-instance.sh]] - `defines` [EXTRACTED]
+- [[safari_3]] - `requires_env` [EXTRACTED]
+- [[xmind_3]] - `requires_env` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1271
+#graphify/code #graphify/EXTRACTED #community/Community_522

@@ -11,8 +11,8 @@ members: 5
 - [[11. Hard Guardrails (Non-Negotiables)]] - document - .github/copilot-instructions.md
 - [[Code Quality]] - document - .github/copilot-instructions.md
 - [[Data Engineering]] - document - .github/copilot-instructions.md
-- [[Documentation_2]] - document - .github/copilot-instructions.md
-- [[Operations]] - document - .github/copilot-instructions.md
+- [[Documentation_7]] - document - .github/copilot-instructions.md
+- [[Operations_1]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 

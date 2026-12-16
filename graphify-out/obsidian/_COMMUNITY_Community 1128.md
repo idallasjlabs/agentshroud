@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 1128
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_false_on_empty_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_false_on_non_string()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_false_positive_on_domain_mention()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_no_false_positive_on_generic_llm_response()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_callback_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_deny_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_true_on_real_egress_banner_header()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Common LLM prose with 'risk', 'tool', 'id' must NOT trigger the matcher.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Generic 'domain' mention without the egress emoji must not trigger.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Inline-keyboard callback tokens must always match (egress_allow_always_uuid).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestInternalBannerMatcher]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[The canonical 🌐 Egress Request header from TelegramEgressNotifier must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_contains_internal_approval_banner must only fire on real egress banners.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[egress_deny_ callback token must match.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Commands]] - document - skills/openclaw/weather/SKILL.md
+- [[Current Weather]] - document - skills/openclaw/weather/SKILL.md
+- [[Forecasts]] - document - skills/openclaw/weather/SKILL.md
+- [[Format Codes]] - document - skills/openclaw/weather/SKILL.md
+- [[Format Options]] - document - skills/openclaw/weather/SKILL.md
+- [[Location_1]] - document - skills/openclaw/weather/SKILL.md
+- [[Notes_1]] - document - skills/openclaw/weather/SKILL.md
+- [[Quick Responses]] - document - skills/openclaw/weather/SKILL.md
+- [[Weather Skill]] - document - skills/openclaw/weather/SKILL.md
+- [[When NOT to Use]] - document - skills/openclaw/weather/SKILL.md
+- [[When to Use_1]] - document - skills/openclaw/weather/SKILL.md
+- [[weatherSKILL]] - document - skills/openclaw/weather/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_1128
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 436]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-
-## Top bridge nodes
-- [[TestInternalBannerMatcher]] - degree 13, connects to 4 communities

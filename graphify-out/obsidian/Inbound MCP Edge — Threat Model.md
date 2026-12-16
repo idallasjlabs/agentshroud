@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/03-threat-model.md"
 type: "document"
-community: "Community 2036"
+community: "Community 1471"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2036
+  - community/Community_1471
 ---
 
 # Inbound MCP Edge — Threat Model
@@ -19,4 +19,4 @@ tags:
 - [[4. Mutation evidence (2026-11-09)]] - `contains` [EXTRACTED]
 - [[5. Defects found while building]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2036
+#graphify/document #graphify/EXTRACTED #community/Community_1471

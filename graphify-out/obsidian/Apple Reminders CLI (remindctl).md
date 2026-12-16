@@ -12,12 +12,12 @@ tags:
 # Apple Reminders CLI (remindctl)
 
 ## Connections
-- [[Common Commands]] - `contains` [EXTRACTED]
+- [[Common Commands_2]] - `contains` [EXTRACTED]
 - [[Date Formats]] - `contains` [EXTRACTED]
 - [[Example Clarifying User Intent]] - `contains` [EXTRACTED]
-- [[Setup_11]] - `contains` [EXTRACTED]
-- [[When NOT to Use_1]] - `contains` [EXTRACTED]
-- [[When to Use_2]] - `contains` [EXTRACTED]
+- [[Setup_13]] - `contains` [EXTRACTED]
+- [[When NOT to Use_2]] - `contains` [EXTRACTED]
+- [[When to Use_3]] - `contains` [EXTRACTED]
 - [[apple-remindersSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Apple_Reminders_CLI_remindctl

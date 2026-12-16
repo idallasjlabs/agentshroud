@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "soc_correlation.py"
+community: "LLMProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_correlationpy
+  - community/LLMProxy
 ---
 
 # Any
 
 ## Connections
-- [[dot-to_dict()_5]] - `references` [EXTRACTED]
+- [[dot-_filter_streaming_event()]] - `references` [EXTRACTED]
+- [[dot-proxy_messages_streaming()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_correlationpy
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

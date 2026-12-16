@@ -12,6 +12,6 @@ tags:
 # `HTTPConnectProxy._relay_and_scan(reader, writer, host, scan_limit=4*1024*1024)`
 
 ## Connections
-- [[Function Details_43]] - `contains` [EXTRACTED]
+- [[Function Details_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/http_proxypy

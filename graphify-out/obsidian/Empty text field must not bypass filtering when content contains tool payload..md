@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2007"
+community: "Community 52"
 location: "L1160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2007
+  - community/Community_52
 ---
 
 # Empty text field must not bypass filtering when content contains tool payload.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_empty_text_with_content_payload_is_normalized_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2007
+#graphify/rationale #graphify/EXTRACTED #community/Community_52

@@ -17,8 +17,8 @@ tags:
 - [[MCPProxy]] - `calls` [EXTRACTED]
 - [[MCPToolCall]] - `calls` [EXTRACTED]
 - [[MCPToolResult]] - `calls` [EXTRACTED]
-- [[_base_config()]] - `calls` [EXTRACTED]
-- [[_ok()]] - `indirect_call` [INFERRED]
+- [[_base_config()_1]] - `calls` [EXTRACTED]
+- [[_ok()_1]] - `indirect_call` [INFERRED]
 - [[test_mcp_policy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPToolCall

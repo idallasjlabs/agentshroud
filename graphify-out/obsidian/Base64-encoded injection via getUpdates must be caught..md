@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: ".test_encoding_detected_on_getUpdates"
+community: "test_telegram_proxy_inbound.py"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_encoding_detected_on_getUpdates
+  - community/test_telegram_proxy_inboundpy
 ---
 
 # Base64-encoded injection via getUpdates must be caught.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_encoding_detected_on_getUpdates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_encoding_detected_on_getUpdates
+#graphify/rationale #graphify/EXTRACTED #community/test_telegram_proxy_inboundpy

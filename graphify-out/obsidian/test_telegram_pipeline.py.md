@@ -26,9 +26,9 @@ tags:
 - [[TestOutboundPipelineWired]] - `contains` [EXTRACTED]
 - [[_getUpdates_response()]] - `contains` [EXTRACTED]
 - [[_make_pipeline_result()]] - `contains` [EXTRACTED]
-- [[_make_proxy()_3]] - `contains` [EXTRACTED]
+- [[_make_proxy()_2]] - `contains` [EXTRACTED]
 - [[_make_update()_2]] - `contains` [EXTRACTED]
 - [[pipeline.py_1]] - `imports_from` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_telegram_pipelinepy

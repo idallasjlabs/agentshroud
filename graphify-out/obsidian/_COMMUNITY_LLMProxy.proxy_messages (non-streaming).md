@@ -51,7 +51,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY__make_proxy_2]]
 - 3 edges to [[_COMMUNITY_start.sh]]
 - 2 edges to [[_COMMUNITY_test_llm_proxy.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_Request]]
 
 ## Top bridge nodes
 - [[LLMProxy.proxy_messages (non-streaming)]] - degree 25, connects to 2 communities

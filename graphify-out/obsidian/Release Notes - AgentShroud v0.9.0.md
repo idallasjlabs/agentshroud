@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Deep Hardening Release]] - `contains` [EXTRACTED]
-- [[Acknowledgments]] - `contains` [EXTRACTED]
+- [[Acknowledgments_1]] - `contains` [EXTRACTED]
 - [[Breaking Changes and Migration]] - `contains` [EXTRACTED]
 - [[Deployment and Operations]] - `contains` [EXTRACTED]
-- [[Executive Summary_4]] - `contains` [EXTRACTED]
+- [[Executive Summary_5]] - `contains` [EXTRACTED]
 - [[Installation and Upgrade Instructions]] - `contains` [EXTRACTED]
 - [[Known Issues and Limitations]] - `contains` [EXTRACTED]
 - [[Performance Benchmarks]] - `contains` [EXTRACTED]

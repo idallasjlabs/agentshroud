@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "KeyVault"
+community: "EncryptedStore"
 location: "L747"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/EncryptedStore
 ---
 
 # Key rotation should re-encrypt all blobs.
 
 ## Connections
-- [[dot-test_key_rotation()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-test_key_rotation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyVault
+#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore

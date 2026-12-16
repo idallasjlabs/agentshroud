@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 200
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[._call()]] - code - gateway/tests/test_generate_cve_page.py
-- [[._call()_1]] - code - gateway/tests/test_generate_cve_page.py
-- [[._run_generate()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_all_four_sentinel_pairs_present()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_all_mitigated_only_when_no_under_review()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_cve_row_contains_id_and_title()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_generate_returns_false_when_no_change()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_generate_returns_true_when_changed()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_hermes_all_mitigated()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_hermes_h2_correct()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_hermes_markers_and_tbody_id()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_legacy_fallback_openclaw_only()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_no_stale_hermes_markers()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_no_stale_openclaw_markers()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_open_status_phrase()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_openclaw_all_mitigated()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_openclaw_h2_correct()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_openclaw_markers_and_tbody_id()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_pagination_js_uses_unique_prefix()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_partial_status_phrase()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_under_review_badge_rendered()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_under_review_in_heading_not_all_mitigated()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_under_review_none_cvss_renders_dash()]] - code - gateway/tests/test_generate_cve_page.py
-- [[.test_zero_cves()]] - code - gateway/tests/test_generate_cve_page.py
-- [[Path_33]] - code - gateway/tests/test_generate_cve_page.py
-- [[Return the generate-cve-page module (already loaded above).]] - rationale - gateway/tests/test_generate_cve_page.py
-- [[TestBuildHeading]] - code - gateway/tests/test_generate_cve_page.py
-- [[TestBuildTable]] - code - gateway/tests/test_generate_cve_page.py
-- [[TestGenerate]] - code - gateway/tests/test_generate_cve_page.py
-- [[When list_cve_agents is not available, OpenClaw section is still generated.]] - rationale - gateway/tests/test_generate_cve_page.py
-- [[When some advisories are under_review the heading is honest, NOT 'all mitigated']] - rationale - gateway/tests/test_generate_cve_page.py
-- [[Write a fake index.html, invoke generate(), return updated HTML.]] - rationale - gateway/tests/test_generate_cve_page.py
-- [[_build_heading returns correct H2 text and sentinel markers.]] - rationale - gateway/tests/test_generate_cve_page.py
-- [[_build_table returns correct sentinel markers and unique element ids.]] - rationale - gateway/tests/test_generate_cve_page.py
-- [[_get_mod()]] - code - gateway/tests/test_generate_cve_page.py
-- [[_make_cve()]] - code - gateway/tests/test_generate_cve_page.py
-- [[generate() rewrites index.html with correct sections for both agents.]] - rationale - gateway/tests/test_generate_cve_page.py
-- [[test_generate_cve_page.py]] - code - gateway/tests/test_generate_cve_page.py
+- [[Access Denied_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Token expired (SSO)_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Unable to locate credentials_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[.agentsagentsi-mcpm-aws-profile]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[AWS Profile Basics_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[AWS SSO Configuration_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Best Practices_5]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Check Current Profile_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Configuration Files_4]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Configure New Profile_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Default Profile vs Named Profiles_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Initial SSO Setup_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[List Available Profiles_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Login to SSO_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[MCP Not Using Profile_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[MCP-Specific_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Method 1 Set Environment Variable (Session)_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Method 2 Set Permanently (Shell Config)_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Method 3 Configure in .mcp.json_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Multi-Account AWS Access_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Option 1 Interactive Configuration_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Option 2 Manual Configuration_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Organization_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Quick Reference_6]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Related Skills_88]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Role_136]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Scenario Development → Production_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Security_15]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Switch AWS Profile for MCP_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Troubleshooting_20]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Use SSO Profile with MCP_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[Using AssumeRole for Cross-Account Access_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[View Configured Profiles_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[What is an AWS Profile_2]] - document - .agents/agents/i-mcpm-aws-profile.md
+- [[When to Invoke_2]] - document - .agents/agents/i-mcpm-aws-profile.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,9 +51,3 @@ members: 38
 TABLE source_file, type FROM #community/Community_200
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 399]]
-
-## Top bridge nodes
-- [[test_generate_cve_page.py]] - degree 6, connects to 1 community

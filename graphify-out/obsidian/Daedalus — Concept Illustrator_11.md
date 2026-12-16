@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "concept"
-community: "Community 954"
+community: "Community 1282"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_954
+  - community/Community_1282
 ---
 
 # Daedalus — Concept Illustrator
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Socrates — Dialogue Architect_11]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_954
+#graphify/concept #graphify/EXTRACTED #community/Community_1282

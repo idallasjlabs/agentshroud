@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-agentsagentsi-sre]] - document - .agents/agents/i-sre.md
-- [[Skill sre_2]] - document - .agents/agents/i-sre.md
+- [[Skill sre_1]] - document - .agents/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 

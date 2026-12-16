@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1862
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[script.md (podcast pipeline dialogue artifact)]] - concept - docker/config/hermes/skills/i-mnemosyne/SKILL.md
+- [[Current Status_9]] - document - docs/testing/README.md
+- [[Planned Documents_6]] - document - docs/testing/README.md
+- [[Testing Documentation]] - document - docs/testing/README.md
+- [[testingREADME]] - document - docs/testing/README.md
 
 ## Live Query (requires Dataview plugin)
 

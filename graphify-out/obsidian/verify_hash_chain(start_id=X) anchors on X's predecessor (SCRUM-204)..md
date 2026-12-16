@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "Community 845"
+community: "Community 581"
 location: "L460"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_845
+  - community/Community_581
 ---
 
 # verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditStoreAnchoredVerify]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_845
+#graphify/rationale #graphify/EXTRACTED #community/Community_581

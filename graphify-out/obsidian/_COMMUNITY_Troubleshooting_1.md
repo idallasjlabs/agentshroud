@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Troubleshooting
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[1Password Authentication Failed]] - document - docs/setup/setup-guide.md
-- [[Container Unhealthy]] - document - docs/setup/setup-guide.md
-- [[Gmail Connection Issues]] - document - docs/setup/setup-guide.md
-- [[Performance Issues]] - document - docs/setup/setup-guide.md
-- [[Port Already in Use_1]] - document - docs/setup/setup-guide.md
-- [[Tests Failing]] - document - docs/setup/setup-guide.md
-- [[Troubleshooting_7]] - document - docs/setup/setup-guide.md
+- [[Docker Permission Denied]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[High Temperature]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Out of Memory]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[SSH Connection Refused]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Slow Builds]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Troubleshooting_6]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Setup Guide]]
+- 1 edge to [[_COMMUNITY_AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]]
 
 ## Top bridge nodes
-- [[Troubleshooting_7]] - degree 7, connects to 1 community
+- [[Troubleshooting_6]] - degree 6, connects to 1 community

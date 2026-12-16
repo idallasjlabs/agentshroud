@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_oauth_security.py"
 type: "code"
-community: "TestAuth"
+community: "OAuthSecurityValidator"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/OAuthSecurityValidator
 ---
 
 # TestConsentCookieBinding
@@ -23,4 +23,4 @@ tags:
 - [[OAuthSecurityValidator]] - `uses` [INFERRED]
 - [[test_oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAuth
+#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator

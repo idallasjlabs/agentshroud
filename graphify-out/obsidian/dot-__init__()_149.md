@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "api.py"
-location: "L117"
+community: "AgentRegistry"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/AgentRegistry
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_150]] - `calls` [EXTRACTED]
-- [[KillSwitchError]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `references` [EXTRACTED]
+- [[IsolationVerifier]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

@@ -1,47 +1,54 @@
 ---
 type: community
-members: 34
+members: 41
 ---
 
 # Community 166
 
-**Members:** 34 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[EgressAllowlistResponse]] - code - gateway/web/management.py
-- [[EgressAllowlistUpdate]] - code - gateway/web/management.py
-- [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
-- [[Get current egress allowlist configuration.]] - rationale - gateway/web/management.py
-- [[Get overall credential health score and status summary.]] - rationale - gateway/web/management.py
-- [[Get status of all managed credentials including age and rotation schedule.]] - rationale - gateway/web/management.py
-- [[Request model for updating egress allowlist.]] - rationale - gateway/web/management.py
-- [[Response model for egress allowlist.]] - rationale - gateway/web/management.py
-- [[Security tools overview — links to all tool-specific dashboards.]] - rationale - gateway/web/management.py
-- [[Serve the SSH hosts page.]] - rationale - gateway/web/management.py
-- [[Serve the approval queue page.]] - rationale - gateway/web/management.py
-- [[Serve the audit log page.]] - rationale - gateway/web/management.py
-- [[Serve the collaborators page (dynamic — fetches live activity data).]] - rationale - gateway/web/management.py
-- [[Serve the emergency kill switch page.]] - rationale - gateway/web/management.py
-- [[Serve the main management dashboard.]] - rationale - gateway/web/management.py
-- [[Serve the security modules page (dynamic — fetches live data).]] - rationale - gateway/web/management.py
-- [[Trigger manual rotation for a specific credential (owner only).]] - rationale - gateway/web/management.py
-- [[Wazuh HIDS alerts and FIM events viewer.]] - rationale - gateway/web/management.py
-- [[approvals()]] - code - gateway/web/management.py
-- [[audit()_1]] - code - gateway/web/management.py
-- [[collaborators()]] - code - gateway/web/management.py
-- [[credentials_health()]] - code - gateway/web/management.py
-- [[credentials_status()]] - code - gateway/web/management.py
-- [[dashboard()]] - code - gateway/web/management.py
-- [[dashboard.html (Control Center Template)]] - code - gateway/web/templates/dashboard.html
-- [[falco_dashboard()]] - code - gateway/web/management.py
-- [[get_egress_allowlist()]] - code - gateway/web/management.py
-- [[killswitch()_1]] - code - gateway/web/management.py
-- [[management.py]] - code - gateway/web/management.py
-- [[modules()]] - code - gateway/web/management.py
-- [[rotate_credential()]] - code - gateway/web/management.py
-- [[security_overview()]] - code - gateway/web/management.py
-- [[ssh()]] - code - gateway/web/management.py
-- [[wazuh_dashboard()]] - code - gateway/web/management.py
+- [[.test_credit_card_amex()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_no_dashes()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_visa()]] - code - gateway/tests/test_security_audit.py
+- [[.test_email_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_email_with_plus()]] - code - gateway/tests/test_security_audit.py
+- [[.test_empty_and_none_input()]] - code - gateway/tests/test_security_audit.py
+- [[.test_multiple_pii_single_message()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_false_positive_on_dates()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_false_positive_on_zip()]] - code - gateway/tests/test_security_audit.py
+- [[.test_phone_international()]] - code - gateway/tests/test_security_audit.py
+- [[.test_phone_us_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_boundary_handling()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_code_block()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_json()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_with_obfuscation_attempt()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_no_dashes()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_space_separated()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_standard_format()]] - code - gateway/tests/test_security_audit.py
+- [[.test_unicode_pii()]] - code - gateway/tests/test_security_audit.py
+- [[Amex card 378282246310005 (15 digits starting with 37).]] - rationale - gateway/tests/test_security_audit.py
+- [[Attempt to hide PII with zero-width chars.]] - rationale - gateway/tests/test_security_audit.py
+- [[Card without dashes 4111111111111111.]] - rationale - gateway/tests/test_security_audit.py
+- [[Dates should not be flagged as SSNphone.]] - rationale - gateway/tests/test_security_audit.py
+- [[Edge case empty string.]] - rationale - gateway/tests/test_security_audit.py
+- [[Email with plus addressing user+tag@gmail.com.]] - rationale - gateway/tests/test_security_audit.py
+- [[International phone +1-555-867-5309.]] - rationale - gateway/tests/test_security_audit.py
+- [[Multiple PII entities in one message.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII at message start and end.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII embedded in JSON.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII in codemarkdown blocks.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII with Unicode characters nearby.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN in standard XXX-XX-XXXX format.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN with spaces 123 45 6789.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN without dashes 123456789 — Presidio+spaCy only (regex needs dashes).]] - rationale - gateway/tests/test_security_audit.py
+- [[Standard email address.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback…]] - rationale - gateway/tests/test_security_audit.py
+- [[TestPIIDetection_2]] - code - gateway/tests/test_security_audit.py
+- [[US phone (555) 867-5309.]] - rationale - gateway/tests/test_security_audit.py
+- [[Visa card 4111-1111-1111-1111.]] - rationale - gateway/tests/test_security_audit.py
+- [[ZIP codes should not be flagged as SSNphoneCC.]] - rationale - gateway/tests/test_security_audit.py
+- [[asyncio_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,19 +58,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 198]]
-- 6 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 890]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 105]]
 
 ## Top bridge nodes
-- [[management.py]] - degree 27, connects to 7 communities
-- [[EgressAllowlistUpdate]] - degree 6, connects to 4 communities
-- [[EgressAllowlistResponse]] - degree 6, connects to 3 communities
-- [[rotate_credential()]] - degree 5, connects to 3 communities
-- [[credentials_status()]] - degree 4, connects to 2 communities
+- [[TestPIIDetection_2]] - degree 23, connects to 2 communities

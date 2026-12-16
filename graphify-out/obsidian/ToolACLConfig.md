@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "test_tool_acl.py"
+community: "RBACConfig"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - community/RBACConfig
 ---
 
 # ToolACLConfig
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_178]] - `calls` [EXTRACTED]
 - [[dot-effective_admin()]] - `method` [EXTRACTED]
 - [[dot-effective_collaborator_allowed()]] - `method` [EXTRACTED]
 - [[dot-effective_private()]] - `method` [EXTRACTED]
@@ -26,9 +26,9 @@ tags:
 - [[TestGroupToolAllowlist]] - `uses` [INFERRED]
 - [[TestNoRBACConfig]] - `uses` [INFERRED]
 - [[acl_config()]] - `uses` [INFERRED]
-- [[enforcer()_3]] - `uses` [INFERRED]
+- [[enforcer()_2]] - `uses` [INFERRED]
 - [[test_group_rbac.py]] - `imports` [EXTRACTED]
 - [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

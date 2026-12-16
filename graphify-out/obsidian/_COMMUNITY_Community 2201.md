@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2201
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Incident Classification System]] - document - docs/operations/incident-response.md
-- [[Priority Levels]] - document - docs/operations/incident-response.md
-- [[Severity Assessment Matrix]] - document - docs/operations/incident-response.md
+- [[.test_credential_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that credential paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 1410]]
 
 ## Top bridge nodes
-- [[Incident Classification System]] - degree 3, connects to 1 community
+- [[.test_credential_path_filtering()]] - degree 2, connects to 1 community

@@ -15,7 +15,7 @@ tags:
 - [[ProxyDashboard]] - `imports` [EXTRACTED]
 - [[ProxyStatusReport]] - `imports` [EXTRACTED]
 - [[Tests for the proxy dashboard status display.]] - `rationale_for` [EXTRACTED]
-- [[proxy_status.py_2]] - `imports_from` [EXTRACTED]
+- [[proxy_status.py]] - `imports_from` [EXTRACTED]
 - [[test_dashboard_audit_broken()]] - `contains` [EXTRACTED]
 - [[test_dashboard_audit_status()]] - `contains` [EXTRACTED]
 - [[test_dashboard_canary_failed()]] - `contains` [EXTRACTED]

@@ -12,6 +12,6 @@ tags:
 # .test_update_config_writes_yaml_and_backs_up()
 
 ## Connections
-- [[TestConfig]] - `method` [EXTRACTED]
+- [[TestConfig_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestConfig

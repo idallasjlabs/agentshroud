@@ -1,8 +1,8 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: "docker/config/openclaw/skills/i-pr/SKILL.md"
 type: "document"
 community: "Skill: Pull Request (PR) Generator"
-location: "L50"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Constraints
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_5]] - `contains` [EXTRACTED]
+- [[Skill Pull Request (PR) Generator_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

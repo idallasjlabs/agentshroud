@@ -12,6 +12,6 @@ tags:
 # Option A: System prompt restriction (fast, partial)
 
 ## Connections
-- [[Remediation_7]] - `contains` [EXTRACTED]
+- [[Remediation]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Add_information_filtering_to_prevent_agent_self-disclosure

@@ -1,17 +1,20 @@
 ---
-source_file: "skills/custom/browser-fetch/skill.json"
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "skill.json"
-location: "L7"
+community: "tools"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/skilljson
+  - community/tools
 ---
 
 # tools
 
 ## Connections
-- [[skill.json]] - `contains` [EXTRACTED]
+- [[additionalProperties_2]] - `contains` [EXTRACTED]
+- [[maxProperties]] - `contains` [EXTRACTED]
+- [[properties_2]] - `contains` [EXTRACTED]
+- [[type_12]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/skilljson
+#graphify/code #graphify/EXTRACTED #community/tools

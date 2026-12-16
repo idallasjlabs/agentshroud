@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "test_block_credentials.py"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/lifespanpy
 ---
 
 # asyncio
@@ -28,4 +28,4 @@ tags:
 - [[test_telegram_blocks_password()]] - `references` [EXTRACTED]
 - [[test_telegram_blocks_ssh_private_key()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

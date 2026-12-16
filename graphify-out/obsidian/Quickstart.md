@@ -17,9 +17,8 @@ tags:
 - [[3. Start the stack]] - `contains` [EXTRACTED]
 - [[4. Verify]] - `contains` [EXTRACTED]
 - [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - `contains` [EXTRACTED]
-- [[AgentShroud™ README]] - `contains` [EXTRACTED]
-- [[Prerequisites_3]] - `contains` [EXTRACTED]
+- [[Prerequisites_5]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 - [[`asb` reference]] - `contains` [EXTRACTED]
-- [[asb Wrapper Script]] - `semantically_similar_to` [INFERRED]
 
 #graphify/document #graphify/EXTRACTED #community/Quickstart

@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/eightd-root-cause-analysis.md"
+source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "The 8D Investigation Process"
+community: "API Keys Setup Guide"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/API_Keys_Setup_Guide
 ---
 
 # Overview
 
 ## Connections
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_7]] - `contains` [EXTRACTED]
+- [[API Keys Setup Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/document #graphify/EXTRACTED #community/API_Keys_Setup_Guide

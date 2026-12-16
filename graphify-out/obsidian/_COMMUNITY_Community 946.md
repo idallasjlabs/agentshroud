@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 946
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Common Missing Domains]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Diagnosis_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Egress Filter Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Egress Filter Not Initialized]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Fix Add Domain to Allowlist]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[HTTP 403 — Egress Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Monitor Mode — Egress Not Enforced]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[RFC1918 Blocked]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
-- [[Related Notes_57]] - document - docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md
+- [[.test_dry_run_allowed_for_any_user()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_dry_run_changes_nothing_and_previews_actions()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_dry_run_targets_green_ports_not_blue()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_refuses_when_not_green_user()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_tag_fetch_uses_force()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_unknown_arg_rejected()]] - code - gateway/tests/test_canary_deploy.py
+- [[TestDryRun]] - code - gateway/tests/test_canary_deploy.py
+- [[TestGuard]] - code - gateway/tests/test_canary_deploy.py
+- [[Tests for scriptscanary-deploy.sh (SCRUM-62 bluegreen canary). Exercised via…]] - rationale - gateway/tests/test_canary_deploy.py
+- [[_run()_2]] - code - gateway/tests/test_canary_deploy.py
+- [[test_canary_deploy.py]] - code - gateway/tests/test_canary_deploy.py
+- [[test_help_prints_usage()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_script_exists_and_is_executable()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_syntax_is_valid()]] - code - gateway/tests/test_canary_deploy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +29,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_946
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 389]]
-
-## Top bridge nodes
-- [[Egress Filter Errors_1]] - degree 6, connects to 1 community

@@ -1,20 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "mcp": {
-    "github": {
-      "type": "local",
-      "command": [
-        ".llm_settings/mcp-servers/github/default/github-mcp-wrapper.sh"
-      ],
-      "enabled": true
-    },
-    "github-idallasj": {
-      "type": "local",
-      "command": [
-        ".llm_settings/mcp-servers/github/idallasj/github-mcp-wrapper.sh"
-      ],
-      "enabled": true
-    },
     "github-agentshroud": {
       "type": "local",
       "command": [
@@ -26,13 +12,6 @@
       "type": "local",
       "command": [
         ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh"
-      ],
-      "enabled": true
-    },
-    "atlassian-idallasj": {
-      "type": "local",
-      "command": [
-        ".llm_settings/mcp-servers/atlassian/idallasj/mcp-atlassian.sh"
       ],
       "enabled": true
     },

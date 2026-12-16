@@ -12,6 +12,6 @@ tags:
 # Still shows "pairing required"
 
 ## Connections
-- [[Troubleshooting]] - `contains` [EXTRACTED]
+- [[Troubleshooting_61]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/OpenClaw_Control_UI_Pairing_Instructions

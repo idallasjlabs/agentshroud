@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dockerscriptssecurity-scan.sh]] - `defines` [EXTRACTED]
-- [[log()_4]] - `calls` [EXTRACTED]
+- [[log()_1]] - `calls` [EXTRACTED]
 - [[run_clamav()]] - `calls` [EXTRACTED]
 - [[run_trivy()]] - `calls` [EXTRACTED]
 

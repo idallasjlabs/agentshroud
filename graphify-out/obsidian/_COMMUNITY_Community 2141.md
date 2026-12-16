@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2141
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[3. Strategic Operating Model]] - document - .github/copilot-instructions.md
-- [[Active Projects (Q1 2026)]] - document - .github/copilot-instructions.md
-- [[FY26 Strategic Objectives]] - document - .github/copilot-instructions.md
-- [[Major Risks]] - document - .github/copilot-instructions.md
+- [[graphify reference extraction subagent prompt_2]] - document - docker/config/openclaw/skills/graphify/references/extraction-spec.md
+- [[openclawskillsgraphifyreferencesextraction-spec]] - document - docker/config/openclaw/skills/graphify/references/extraction-spec.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2141
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
-
-## Top bridge nodes
-- [[3. Strategic Operating Model]] - degree 4, connects to 1 community

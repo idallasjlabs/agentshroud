@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "MemoryLifecycleConfig"
+community: "SecureBrowser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryLifecycleConfig
+  - community/SecureBrowser
 ---
 
 # Enum
 
 ## Connections
-- [[ContentThreatType]] - `inherits` [EXTRACTED]
-- [[memory_lifecycle.py]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_4]] - `inherits` [EXTRACTED]
+- [[securebrowserscriptsbrowse.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleConfig
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

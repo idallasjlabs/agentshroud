@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 989
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Best-effort plain-language gloss of a 5-field cron expression.]] - rationale - scripts/generate-job-schedule.py
-- [[describe_cron()]] - code - scripts/generate-job-schedule.py
-- [[docker_exec()]] - code - scripts/generate-job-schedule.py
-- [[fmt_ts()]] - code - scripts/generate-job-schedule.py
-- [[generate-job-schedule.py]] - code - scripts/generate-job-schedule.py
-- [[load_hermes_jobs()]] - code - scripts/generate-job-schedule.py
-- [[load_openclaw_jobs()]] - code - scripts/generate-job-schedule.py
-- [[main()_24]] - code - scripts/generate-job-schedule.py
-- [[render_html()]] - code - scripts/generate-job-schedule.py
+- [[.cursoragentsi-tdd]] - document - .cursor/agents/i-tdd.md
+- [[Anti-Patterns to Flag_3]] - document - .cursor/agents/i-tdd.md
+- [[Core Discipline Red → Green → Refactor_1]] - document - .cursor/agents/i-tdd.md
+- [[Glue Job Logic  →  test transformations outside Spark_1]] - document - .cursor/agents/i-tdd.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_1]] - document - .cursor/agents/i-tdd.md
+- [[Python  Boto3  AWS  →  `moto`_1]] - document - .cursor/agents/i-tdd.md
+- [[Role_39]] - document - .cursor/agents/i-tdd.md
+- [[Rules_3]] - document - .cursor/agents/i-tdd.md
+- [[Skill Test-Driven Development (TDD)_1]] - document - .cursor/agents/i-tdd.md
+- [[Stack-Specific Testing Patterns_1]] - document - .cursor/agents/i-tdd.md
+- [[Step Function Input Validation_1]] - document - .cursor/agents/i-tdd.md
+- [[Test Structure_1]] - document - .cursor/agents/i-tdd.md
+- [[Zabbix API  →  `unittest.mock`_1]] - document - .cursor/agents/i-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

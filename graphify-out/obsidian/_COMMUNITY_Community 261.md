@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Community 261
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.register_validator()]] - code - gateway/security/key_rotation.py
-- [[.test_emergency_disabled_trigger_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_generate_returns_typed_token()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_get_all_credentials_status_lists_registered()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_get_credential_status_none_for_unknown()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_health_score_empty_is_perfect()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_in_progress_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_max_attempts_exceeded_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_retire_clears_old_reference_when_grace_expired()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_retire_noop_when_no_grace_period()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_scheduled_rotation_disabled_short_circuits()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_failure_marks_failed()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_nonzero_returncode_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_rejects_malformed_reference()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_success()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_store_timeout_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_unknown_credential_returns_error()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_validate_with_validator_that_raises_fails_closed()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_validate_without_registered_validator_passes()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[Base class for credential validators.]] - rationale - gateway/security/key_rotation.py
-- [[CredentialValidator]] - code - gateway/security/key_rotation.py
-- [[Register a validator for a credential type.]] - rationale - gateway/security/key_rotation.py
-- [[TestCheckAndRotateDisabled]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestEmergencyAndRetire]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestGenerateAndValidate]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestRotateGuardBranches]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestStatusHelpers]] - code - gateway/tests/test_key_rotation_internals.py
-- [[TestStoreIn1Password]] - code - gateway/tests/test_key_rotation_internals.py
-- [[_old_cred()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[key_rotation.py (KeyRotationManager)]] - code - gateway/security/key_rotation.py
-- [[key_rotation_config.py (KeyRotationConfig)]] - code - gateway/security/key_rotation_config.py
-- [[manager()_2]] - code - gateway/tests/test_key_rotation_internals.py
-- [[test_key_rotation_internals.py]] - code - gateway/tests/test_key_rotation_internals.py
+- [[AWS Cloud Management & FinOps Agent_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Cost Optimization Priority_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Cross-Account & Future Proofing_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Decision Framework_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Deliverables_8]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[EBS Performance Analysis (Critical Pattern)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Expertise_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[FY26 Cost Reduction Context_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Guardrails_18]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Identity_15]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[In-Scope Departments (Cost Reduction)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Infrastructure You Must Know_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Operating Rules (Non-Negotiable)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Out-of-Scope Departments (Inventory & Tag Only)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Reports (`.reports`)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Required Tags (All Resources)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Resource Inventory CSV Schema_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Rightsizing Logic_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Rule 1 All Regions, Every Time_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Rule 2 Default Read-Only_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Rule 3 Script Everything_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Rule 4 Evidence-First Recommendations_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Rule 5 Safe Tagging_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Rule 6 Never Delete Automatically_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Savings Levers (Ranked by Impact)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Script Templates_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Scripts (`.scripts`)_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Tag Audit Process_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Tagging Standard_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Target 40% Full-Year Reduction on Global Services Resources_7]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[Workflow_10]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[hermesskillsi-awsSKILL]] - document - docker/config/hermes/skills/i-aws/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +49,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 122]]
-- 11 edges to [[_COMMUNITY_Community 271]]
-- 10 edges to [[_COMMUNITY_Community 198]]
-- 2 edges to [[_COMMUNITY_Community 1991]]
-- 2 edges to [[_COMMUNITY_Community 2017]]
-- 2 edges to [[_COMMUNITY_Community 479]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[CredentialValidator]] - degree 21, connects to 6 communities
-- [[test_key_rotation_internals.py]] - degree 17, connects to 5 communities
-- [[TestRotateGuardBranches]] - degree 11, connects to 3 communities
-- [[TestStoreIn1Password]] - degree 10, connects to 3 communities
-- [[TestGenerateAndValidate]] - degree 9, connects to 3 communities
+- [[AWS Cloud Management & FinOps Agent_7]] - degree 13, connects to 1 community

@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # properties
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[connection]] - code - config/inbound-edge/schema.json
-- [[display_name]] - code - config/inbound-edge/schema.json
-- [[enabled]] - code - config/inbound-edge/schema.json
-- [[enum_2]] - code - config/inbound-edge/schema.json
-- [[enum_3]] - code - config/inbound-edge/schema.json
-- [[maxLength]] - code - config/inbound-edge/schema.json
-- [[minLength]] - code - config/inbound-edge/schema.json
-- [[monitor_ack]] - code - config/inbound-edge/schema.json
-- [[pattern]] - code - config/inbound-edge/schema.json
-- [[properties]] - code - config/inbound-edge/schema.json
-- [[support]] - code - config/inbound-edge/schema.json
-- [[type]] - code - config/inbound-edge/schema.json
-- [[type_1]] - code - config/inbound-edge/schema.json
-- [[type_2]] - code - config/inbound-edge/schema.json
-- [[type_3]] - code - config/inbound-edge/schema.json
-- [[vendor]] - code - config/inbound-edge/schema.json
+- [[additionalProperties_3]] - code - config/inbound-edge/schema.json
+- [[daily_calls]] - code - config/inbound-edge/schema.json
+- [[daily_delegations]] - code - config/inbound-edge/schema.json
+- [[limits]] - code - config/inbound-edge/schema.json
+- [[maximum_4]] - code - config/inbound-edge/schema.json
+- [[maximum_5]] - code - config/inbound-edge/schema.json
+- [[maximum_6]] - code - config/inbound-edge/schema.json
+- [[minimum_3]] - code - config/inbound-edge/schema.json
+- [[minimum_4]] - code - config/inbound-edge/schema.json
+- [[minimum_5]] - code - config/inbound-edge/schema.json
+- [[per_client_per_minute]] - code - config/inbound-edge/schema.json
+- [[properties_1]] - code - config/inbound-edge/schema.json
+- [[required_2]] - code - config/inbound-edge/schema.json
+- [[type_19]] - code - config/inbound-edge/schema.json
+- [[type_20]] - code - config/inbound-edge/schema.json
+- [[type_21]] - code - config/inbound-edge/schema.json
+- [[type_22]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_docs]]
-- 2 edges to [[_COMMUNITY_dlp]]
-- 1 edge to [[_COMMUNITY_schema.json]]
+- 1 edge to [[_COMMUNITY_max_concurrency]]
+- 1 edge to [[_COMMUNITY_per_vendor_per_minute]]
 - 1 edge to [[_COMMUNITY_properties_1]]
-- 1 edge to [[_COMMUNITY_tools]]
-- 1 edge to [[_COMMUNITY_properties_2]]
-- 1 edge to [[_COMMUNITY_max_response_bytes]]
-- 1 edge to [[_COMMUNITY_allowed_hours]]
 
 ## Top bridge nodes
-- [[properties]] - degree 16, connects to 8 communities
+- [[properties_1]] - degree 6, connects to 2 communities
+- [[limits]] - degree 5, connects to 1 community

@@ -17,7 +17,7 @@ tags:
 - [[CredentialEntryBlocked]] - `contains` [EXTRACTED]
 - [[ThreatAssessment]] - `contains` [EXTRACTED]
 - [[ThreatLevel_1]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 

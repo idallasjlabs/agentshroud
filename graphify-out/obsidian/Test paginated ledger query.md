@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "test_ledger.py"
 location: "L55"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/test_ledgerpy
 ---
 
 # Test paginated ledger query
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_query_ledger()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/test_ledgerpy

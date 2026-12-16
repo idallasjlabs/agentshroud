@@ -12,11 +12,11 @@ tags:
 # ThreatAction
 
 ## Connections
-- [[Enum_33]] - `inherits` [EXTRACTED]
-- [[TestPromptGuard]] - `uses` [INFERRED]
+- [[Enum_32]] - `inherits` [EXTRACTED]
+- [[TestPromptGuard_1]] - `uses` [INFERRED]
 - [[TestPromptGuardToolResultTrustGate]] - `uses` [INFERRED]
-- [[prompt_guard.py_2]] - `contains` [EXTRACTED]
-- [[str_16]] - `inherits` [EXTRACTED]
+- [[prompt_guard.py]] - `contains` [EXTRACTED]
+- [[str_18]] - `inherits` [EXTRACTED]
 - [[test_benign_message()]] - `uses` [INFERRED]
 - [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 - [[test_prompt_guard.py]] - `imports` [EXTRACTED]

@@ -12,8 +12,8 @@ tags:
 # MCPAuditTrail
 
 ## Connections
-- [[dot-__init__()_53]] - `references` [EXTRACTED]
-- [[dot-__init__()_54]] - `method` [EXTRACTED]
+- [[dot-__init__()_84]] - `references` [EXTRACTED]
+- [[dot-__init__()_95]] - `method` [EXTRACTED]
 - [[dot-__len__()]] - `method` [EXTRACTED]
 - [[dot-_compute_chain_hash()]] - `method` [EXTRACTED]
 - [[dot-entries()]] - `method` [EXTRACTED]
@@ -40,11 +40,11 @@ tags:
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[TestAuditTrailBounded]] - `uses` [INFERRED]
 - [[TestProxyInterception]] - `uses` [INFERRED]
-- [[audit()]] - `uses` [INFERRED]
+- [[audit()_1]] - `uses` [INFERRED]
 - [[make_proxy()]] - `calls` [EXTRACTED]
-- [[mcp_audit.py_2]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports` [EXTRACTED]
-- [[proxy()]] - `uses` [INFERRED]
+- [[mcp_audit.py]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports` [EXTRACTED]
+- [[proxy()_1]] - `uses` [INFERRED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]

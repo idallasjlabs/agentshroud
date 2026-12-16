@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1047
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_40]] - document - .opencode/agents/i-bs.md
-- [[Brand Audit Checklist_5]] - document - .opencode/agents/i-bs.md
-- [[Brand System Components_5]] - document - .opencode/agents/i-bs.md
-- [[Color Token Definition_5]] - document - .opencode/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce_5]] - document - .opencode/agents/i-bs.md
-- [[Deck  Slide Master Rules_5]] - document - .opencode/agents/i-bs.md
-- [[Dependencies_30]] - document - .opencode/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)_5]] - document - .opencode/agents/i-bs.md
-- [[File & Directory Conventions_5]] - document - .opencode/agents/i-bs.md
-- [[HTML  CSS Brand Variables_5]] - document - .opencode/agents/i-bs.md
-- [[Patterns by Output Type_5]] - document - .opencode/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_5]] - document - .opencode/agents/i-bs.md
-- [[Role_190]] - document - .opencode/agents/i-bs.md
-- [[Rules_40]] - document - .opencode/agents/i-bs.md
-- [[Skill Branding Specialist (BS)_5]] - document - .opencode/agents/i-bs.md
-- [[Typography Scale_5]] - document - .opencode/agents/i-bs.md
-- [[Validate contrast ratio_5]] - document - .opencode/agents/i-bs.md
-- [[Voice & Tone Guide_5]] - document - .opencode/agents/i-bs.md
-- [[i-bs_3]] - document - .opencode/agents/i-bs.md
+- [[.opencodeagentsi-tdd]] - document - .opencode/agents/i-tdd.md
+- [[Anti-Patterns to Flag_10]] - document - .opencode/agents/i-tdd.md
+- [[Core Discipline Red → Green → Refactor_4]] - document - .opencode/agents/i-tdd.md
+- [[Glue Job Logic  →  test transformations outside Spark_4]] - document - .opencode/agents/i-tdd.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_4]] - document - .opencode/agents/i-tdd.md
+- [[Python  Boto3  AWS  →  `moto`_4]] - document - .opencode/agents/i-tdd.md
+- [[Role_50]] - document - .opencode/agents/i-tdd.md
+- [[Rules_10]] - document - .opencode/agents/i-tdd.md
+- [[Skill Test-Driven Development (TDD)_4]] - document - .opencode/agents/i-tdd.md
+- [[Stack-Specific Testing Patterns_4]] - document - .opencode/agents/i-tdd.md
+- [[Step Function Input Validation_4]] - document - .opencode/agents/i-tdd.md
+- [[Test Structure_4]] - document - .opencode/agents/i-tdd.md
+- [[Zabbix API  →  `unittest.mock`_4]] - document - .opencode/agents/i-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2183
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[MCP Doctor (MCPM-DOCTOR)_1]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Purpose_55]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[README_60]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Related Skills_75]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Usage_78]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[AgentShroud Gateway Package]] - rationale - gateway/__init__.py
+- [[gateway__init__.py]] - code - gateway/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2183
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-
-## Top bridge nodes
-- [[MCP Doctor (MCPM-DOCTOR)_1]] - degree 5, connects to 1 community

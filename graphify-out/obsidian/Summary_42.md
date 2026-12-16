@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/security-inventory.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 457"
-location: "L215"
+community: "Community 839"
+location: "L1066"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_457
+  - community/Community_839
 ---
 
 # Summary
 
 ## Connections
-- [[🛡️ AgentShroud Security Inventory (v0.8.0)]] - `contains` [EXTRACTED]
+- [[0.5.0 - 2026-02-21]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_457
+#graphify/document #graphify/EXTRACTED #community/Community_839

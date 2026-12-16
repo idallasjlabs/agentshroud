@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[_stamp_read()]] - code - docker/scripts/security-scheduler.sh
 - [[_stamp_write()]] - code - docker/scripts/security-scheduler.sh
-- [[log()_5]] - code - docker/scripts/security-scheduler.sh
+- [[log()_3]] - code - docker/scripts/security-scheduler.sh
 - [[security-scheduler.sh]] - code - docker/scripts/security-scheduler.sh
 - [[security-scheduler.sh script]] - code - docker/scripts/security-scheduler.sh
 

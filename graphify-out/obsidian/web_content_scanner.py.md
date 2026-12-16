@@ -1,17 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
-type: "document"
-community: "web_content_scanner.py"
+source_file: "gateway/proxy/web_content_scanner.py"
+type: "code"
+community: "WebContentScanner"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/web_content_scannerpy
+  - community/WebContentScanner
 ---
 
-# web_content_scanner.py.md
+# web_content_scanner.py
 
 ## Connections
-- [[web_content_scanner.py_1]] - `contains` [EXTRACTED]
+- [[ContentFinding]] - `contains` [EXTRACTED]
+- [[Enum_23]] - `imports_from` [EXTRACTED]
+- [[FindingSeverity]] - `contains` [EXTRACTED]
+- [[ScanResult_2]] - `contains` [EXTRACTED]
+- [[WebContentScanner]] - `contains` [EXTRACTED]
+- [[test_xml_dtd_control.py]] - `imports_from` [EXTRACTED]
+- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy
+#graphify/code #graphify/EXTRACTED #community/WebContentScanner

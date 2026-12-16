@@ -1,17 +1,17 @@
 ---
-source_file: "AGENTS.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 283"
-location: "L19"
+community: "Community 438"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_438
 ---
 
 # Rules
 
 ## Connections
-- [[0) PRIME DIRECTIVE (CODEX ROLE - NON-NEGOTIABLE)]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_283
+#graphify/document #graphify/EXTRACTED #community/Community_438

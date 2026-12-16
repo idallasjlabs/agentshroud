@@ -12,8 +12,8 @@ tags:
 # PHASE 1: SECURITY FIX ✅ COMPLETE (v0.4.0)
 
 ## Connections
-- [[1.1 The Problem_1]] - `contains` [EXTRACTED]
+- [[1.1 The Problem]] - `contains` [EXTRACTED]
 - [[1.2 Fix Shipped ✅]] - `contains` [EXTRACTED]
-- [[AgentShroud Recovery Plan v0.4.0_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

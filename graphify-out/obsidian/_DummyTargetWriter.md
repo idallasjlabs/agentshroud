@@ -12,8 +12,8 @@ tags:
 # _DummyTargetWriter
 
 ## Connections
-- [[dot-__init__()_213]] - `method` [EXTRACTED]
-- [[dot-close()_20]] - `method` [EXTRACTED]
+- [[dot-__init__()_134]] - `method` [EXTRACTED]
+- [[dot-close()_15]] - `method` [EXTRACTED]
 - [[dot-drain()]] - `method` [EXTRACTED]
 - [[dot-write()]] - `method` [EXTRACTED]
 - [[_CloseRaisesTargetWriter]] - `inherits` [EXTRACTED]

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "generate_branding_assets.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/generate_branding_assetspy
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_153]] - `references` [EXTRACTED]
+- [[ensure()]] - `references` [EXTRACTED]
+- [[save()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

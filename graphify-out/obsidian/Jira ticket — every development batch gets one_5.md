@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/i-odev/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
 type: "document"
 community: "Mode A — Single task"
 location: "L70"

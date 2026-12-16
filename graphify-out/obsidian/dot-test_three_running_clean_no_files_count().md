@@ -12,6 +12,6 @@ tags:
 # .test_three_running_clean_no_files_count()
 
 ## Connections
-- [[TestScoreMalwareDefense]] - `method` [EXTRACTED]
+- [[TestScoreMalwareDefense_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestScoreMalwareDefense

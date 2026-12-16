@@ -1,17 +1,17 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 1927"
-location: "L53"
+community: "Community 1458"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1927
+  - community/Community_1458
 ---
 
 # required
 
 ## Connections
-- [[dlp]] - `contains` [EXTRACTED]
+- [[schema.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1927
+#graphify/code #graphify/EXTRACTED #community/Community_1458

@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/ingest_api/middleware.py"
+source_file: "gateway/security/group_workspace.py"
 type: "code"
-community: ".process_request"
-location: "L1078"
+community: "GroupWorkspaceManager"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/process_request
+  - community/GroupWorkspaceManager
 ---
 
 # ._is_owner()
 
 ## Connections
-- [[dot-process_request()]] - `calls` [EXTRACTED]
-- [[Check if user_id is the system owner via RBAC config (single source of truth).]] - `rationale_for` [EXTRACTED]
-- [[MiddlewareManager]] - `method` [EXTRACTED]
-- [[RBACConfig]] - `calls` [EXTRACTED]
+- [[dot-can_access()]] - `calls` [EXTRACTED]
+- [[dot-is_owner()_1]] - `indirect_call` [INFERRED]
+- [[GroupWorkspaceManager]] - `method` [EXTRACTED]
+- [[Return True if user_id is the system owner (oversight override).]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/process_request
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

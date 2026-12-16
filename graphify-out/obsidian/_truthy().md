@@ -12,7 +12,7 @@ tags:
 # _truthy()
 
 ## Connections
-- [[dot-from_env()]] - `calls` [EXTRACTED]
+- [[dot-from_env()_3]] - `calls` [EXTRACTED]
 - [[mfa_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

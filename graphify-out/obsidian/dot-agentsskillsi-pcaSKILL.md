@@ -12,6 +12,6 @@ tags:
 # .agents/skills/i-pca/SKILL.md
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_7]] - `contains` [EXTRACTED]
+- [[Skill Pre-Change Analysis (PCA)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Pre-Change_Analysis_PCA

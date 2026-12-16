@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm.md"
+source_file: ".cursor/agents/i-tw.md"
 type: "document"
-community: "Community 1941"
-location: "L9"
+community: "Community 422"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1941
+  - community/Community_422
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - `contains` [EXTRACTED]
+- [[Skill Technical Writer (TW)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1941
+#graphify/document #graphify/EXTRACTED #community/Community_422

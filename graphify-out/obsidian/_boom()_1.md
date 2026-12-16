@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_multi_host_test.py"
+source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "run_multi_host"
-location: "L132"
+community: "test_shared_memory_write_acl.py"
+location: "L235"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/run_multi_host
+  - community/test_shared_memory_write_aclpy
 ---
 
 # _boom()
 
 ## Connections
-- [[dot-test_runner_exception_marks_unreachable()]] - `indirect_call` [INFERRED]
+- [[dot-test_group_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
+- [[dot-test_user_write_io_failure_returns_false()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/run_multi_host
+#graphify/code #graphify/INFERRED #community/test_shared_memory_write_aclpy

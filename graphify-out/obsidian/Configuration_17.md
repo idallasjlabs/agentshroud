@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/icloud.md"
+source_file: ".omp/agents/icloud.md"
 type: "document"
 community: "iCloud Services"
-location: "L127"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Configuration
 
 ## Connections
-- [[iCloud Services_4]] - `contains` [EXTRACTED]
+- [[iCloud Services_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "_patch_open"
+community: "ServiceManager"
 location: "L88"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_patch_open
+  - community/ServiceManager
 ---
 
 # _open()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_patch_open()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/_patch_open
+#graphify/code #graphify/INFERRED #community/ServiceManager

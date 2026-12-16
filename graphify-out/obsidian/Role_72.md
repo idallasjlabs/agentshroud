@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm.agent.md"
+source_file: ".agents/skills/hermes/SKILL.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L13"
+community: "Hermes — Reference Verifier"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Hermes__Reference_Verifier
 ---
 
 # Role
 
 ## Connections
-- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Hermes__Reference_Verifier

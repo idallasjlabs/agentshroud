@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 1547
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[plan_2]] - document - skills/custom/agentshroud-blueteam/references/steve-hay-plan.md
-- [[steve-hay-plan]] - document - skills/custom/agentshroud-blueteam/references/steve-hay-plan.md
+- [[1Password credential store]] - concept - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[i-icloud README — iCloud Data Manager (ICLOUD)]] - document - docker/config/hermes/skills/i-icloud/README.md
+- [[i-icloud SKILL — iCloud Services]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[scriptscontacts.js]] - concept - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[scriptsmail.js]] - concept - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[scriptsnotes.js]] - concept - docker/config/hermes/skills/i-icloud/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

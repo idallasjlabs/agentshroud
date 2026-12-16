@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_approval_hardening.py"
+source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "TestApprovalHardening"
-location: "L384"
+community: "test_security_audit.py"
+location: "L932"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestApprovalHardening
+  - community/test_security_auditpy
 ---
 
 # .test_get_stats()
 
 ## Connections
-- [[Test getting hardening statistics.]] - `rationale_for` [EXTRACTED]
-- [[TestApprovalHardening]] - `method` [EXTRACTED]
+- [[dot-_make_dispatcher()]] - `calls` [EXTRACTED]
+- [[TestAlertDispatcher]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestApprovalHardening
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

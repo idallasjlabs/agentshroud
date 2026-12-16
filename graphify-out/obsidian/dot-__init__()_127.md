@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_edge_pipeline.py"
+source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "test_edge_pipeline.py"
-location: "L41"
+community: "EdgeStore"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_pipelinepy
+  - community/EdgeStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[FakeFacade]] - `method` [EXTRACTED]
+- [[EdgeStore]] - `method` [EXTRACTED]
+- [[Path_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_pipelinepy
+#graphify/code #graphify/EXTRACTED #community/EdgeStore

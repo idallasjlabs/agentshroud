@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 529
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Dialogue Adaptations_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Dialogue Techniques_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[EXPERT_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[ElevenLabs v3 Audio Tags_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Episode Closing (Mandatory for OKE)_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Expert Persona_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[HOST_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Input Requirements_78]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Output Format_109]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Persona_62]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Quality Checklist_70]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Role_285]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[SKILL_191]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Socrates — Dialogue Architect_10]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[Speaker Definitions_7]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[System Prompt_62]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
-- [[User Prompt Template_30]] - document - docker/config/openclaw/skills/i-socrates/SKILL.md
+- [[ADR-007 Zero-Config Security]] - concept - docs/architecture/adr/ADR-007-zero-config-security.md
+- [[AgentShroud Deployment Architecture]] - document - docs/architecture/deployment-diagram.md
+- [[Apple Containers (macOS)]] - document - docs/architecture/deployment-diagram.md
+- [[Cloud Provider Secrets]] - document - docs/architecture/deployment-diagram.md
+- [[DNS Routing Configuration]] - document - docs/architecture/deployment-diagram.md
+- [[Default Port Allocation]] - document - docs/architecture/deployment-diagram.md
+- [[Deployment Validation]] - document - docs/architecture/deployment-diagram.md
+- [[Docker Runtime]] - document - docs/architecture/deployment-diagram.md
+- [[Docker Secrets]] - document - docs/architecture/deployment-diagram.md
+- [[HashiCorp Vault Integration]] - document - docs/architecture/deployment-diagram.md
+- [[Multi-Instance Support]] - document - docs/architecture/deployment-diagram.md
+- [[Multi-Runtime Support_1]] - document - docs/architecture/deployment-diagram.md
+- [[Network Topology_3]] - document - docs/architecture/deployment-diagram.md
+- [[Overview_15]] - document - docs/architecture/deployment-diagram.md
+- [[Persistent Storage Architecture]] - document - docs/architecture/deployment-diagram.md
+- [[Podman Support]] - document - docs/architecture/deployment-diagram.md
+- [[Port Mappings and Auto-Detection]] - document - docs/architecture/deployment-diagram.md
+- [[Secrets Management Integration]] - document - docs/architecture/deployment-diagram.md
+- [[Three-Network Architecture]] - document - docs/architecture/deployment-diagram.md
+- [[Volume Mounts and Secrets Management]] - document - docs/architecture/deployment-diagram.md
+- [[Zero-Configuration Deployment]] - document - docs/architecture/deployment-diagram.md
+- [[deployment-diagram]] - document - docs/architecture/deployment-diagram.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 1271]]
 
 ## Top bridge nodes
-- [[Socrates — Dialogue Architect_10]] - degree 13, connects to 1 community
+- [[AgentShroud Deployment Architecture]] - degree 8, connects to 1 community

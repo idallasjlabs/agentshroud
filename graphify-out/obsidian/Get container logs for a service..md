@@ -12,6 +12,6 @@ tags:
 # Get container logs for a service.
 
 ## Connections
-- [[get_logs()_2]] - `rationale_for` [EXTRACTED]
+- [[get_logs()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/cli/mainpy

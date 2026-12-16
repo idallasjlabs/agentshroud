@@ -12,6 +12,6 @@ tags:
 # TestClient with a stubbed proxy IP that passes the network allowlist.
 
 ## Connections
-- [[client()_6]] - `rationale_for` [EXTRACTED]
+- [[client()_12]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/app

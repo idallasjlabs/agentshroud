@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
-location: "L4813"
+community: "ProxyResult"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_proxy_outboundpy
+  - community/ProxyResult
 ---
 
 # _capture()
 
 ## Connections
-- [[dot-test_activity_command_renders_entries()]] - `contains` [EXTRACTED]
+- [[dot-test_body_agent_id_used_without_header()]] - `contains` [EXTRACTED]
+- [[ProxyResult]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/EXTRACTED #community/ProxyResult

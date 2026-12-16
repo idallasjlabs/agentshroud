@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ICLOUD-SERVICES-SETUP]] - `contains` [EXTRACTED]
-- [[✅ Setup Checklist_1]] - `contains` [EXTRACTED]
+- [[✅ Setup Checklist]] - `contains` [EXTRACTED]
 - [[🎯 Next Steps After Setup]] - `contains` [EXTRACTED]
 - [[📅 iCloud Calendar (CalDAV)]] - `contains` [EXTRACTED]
 - [[📝 iCloud Notes]] - `contains` [EXTRACTED]

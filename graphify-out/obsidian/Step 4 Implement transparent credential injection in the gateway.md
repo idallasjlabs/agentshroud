@@ -12,6 +12,6 @@ tags:
 # Step 4: Implement transparent credential injection in the gateway
 
 ## Connections
-- [[Remediation_4]] - `contains` [EXTRACTED]
+- [[Remediation_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

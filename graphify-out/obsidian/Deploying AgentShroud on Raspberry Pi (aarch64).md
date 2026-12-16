@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Fresh Install]] - `contains` [EXTRACTED]
 - [[Pi-Specific Notes]] - `contains` [EXTRACTED]
-- [[Prerequisites_12]] - `contains` [EXTRACTED]
+- [[Prerequisites_13]] - `contains` [EXTRACTED]
 - [[Tailscale Remote Access (Optional)]] - `contains` [EXTRACTED]
-- [[Troubleshooting_37]] - `contains` [EXTRACTED]
+- [[Troubleshooting_57]] - `contains` [EXTRACTED]
 - [[Updating to Latest Release]] - `contains` [EXTRACTED]
 - [[raspberry-pi]] - `contains` [EXTRACTED]
 

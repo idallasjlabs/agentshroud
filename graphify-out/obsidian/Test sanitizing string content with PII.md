@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "PIIConfig"
+community: "RedactionResult"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/RedactionResult
 ---
 
 # Test sanitizing string content with PII
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_sanitize_string_with_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/RedactionResult

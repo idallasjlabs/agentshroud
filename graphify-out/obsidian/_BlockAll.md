@@ -12,7 +12,7 @@ tags:
 # _BlockAll
 
 ## Connections
-- [[dot-is_blocked()_1]] - `method` [EXTRACTED]
+- [[dot-is_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_blocked_a_query_returns_zero_ip()]] - `calls` [EXTRACTED]
 - [[dot-test_blocked_aaaa_query_returns_null_ipv6()]] - `calls` [EXTRACTED]
 - [[dot-test_blocked_other_qtype_returns_nxdomain()]] - `calls` [EXTRACTED]

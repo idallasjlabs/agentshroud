@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[__init__.py_5]] - code - gateway/inbound_edge/__init__.py
+- [[PWA Icon 192x192 (AgentShroud logo mark)]] - image - branding/favicons/icon-192x192.png
 
 ## Live Query (requires Dataview plugin)
 

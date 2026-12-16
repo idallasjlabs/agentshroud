@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 2078"
+community: "Community 1763"
 location: "L174"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2078
+  - community/Community_1763
 ---
 
 # Basic Usage
@@ -18,4 +18,4 @@ tags:
 - [[Select Model]] - `contains` [EXTRACTED]
 - [[Start Interactive Session]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2078
+#graphify/document #graphify/EXTRACTED #community/Community_1763

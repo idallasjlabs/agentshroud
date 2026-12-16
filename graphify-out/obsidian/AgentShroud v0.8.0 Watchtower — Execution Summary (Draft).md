@@ -20,7 +20,7 @@ tags:
 - [[5) Notes]] - `contains` [EXTRACTED]
 - [[6) Owner Readout — Daily Telegram Validation Checklist]] - `contains` [EXTRACTED]
 - [[Bot container verification (2026-03-14)]] - `contains` [EXTRACTED]
-- [[Executive Summary_11]] - `contains` [EXTRACTED]
+- [[Executive Summary_9]] - `contains` [EXTRACTED]
 - [[Gateway regression suites]] - `contains` [EXTRACTED]
 - [[P0P1 Fixes Applied (2026-03-14 cycle)]] - `contains` [EXTRACTED]
 - [[Security assessment (V8-7 quality loop pass — 2026-03-14)]] - `contains` [EXTRACTED]

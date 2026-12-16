@@ -12,6 +12,6 @@ tags:
 # Send Keys
 
 ## Connections
-- [[Common Commands_3]] - `contains` [EXTRACTED]
+- [[Common Commands_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/tmux_Session_Control

@@ -22,6 +22,6 @@ tags:
 - [[security_review()]] - `contains` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `imports_from` [EXTRACTED]
 - [[upgrade()]] - `contains` [EXTRACTED]
-- [[version_routes.py_2]] - `imports_from` [EXTRACTED]
+- [[version_routes.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy

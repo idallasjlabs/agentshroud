@@ -1,153 +1,149 @@
 ---
 type: community
-members: 140
+members: 136
 ---
 
 # Community 16
 
-**Members:** 140 nodes
+**Members:** 136 nodes
 
 ## Members
-- [[.__init__()_108]] - code - gateway/security/memory_integrity.py
-- [[.__init__()_109]] - code - gateway/security/memory_lifecycle.py
-- [[.__post_init__()_6]] - code - gateway/security/memory_lifecycle.py
-- [[.__post_init__()_7]] - code - gateway/security/memory_lifecycle.py
-- [[._cleanup_old_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[._cleanup_old_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[._compute_file_hash()]] - code - gateway/security/memory_integrity.py
-- [[._detect_modification_source()]] - code - gateway/security/memory_integrity.py
-- [[._is_in_write_window()]] - code - gateway/security/memory_integrity.py
-- [[._load_integrity_database()]] - code - gateway/security/memory_integrity.py
-- [[._load_write_windows()]] - code - gateway/security/memory_integrity.py
-- [[._save_integrity_database()]] - code - gateway/security/memory_integrity.py
-- [[._save_write_windows()]] - code - gateway/security/memory_integrity.py
-- [[.archive_file()]] - code - gateway/security/memory_lifecycle.py
-- [[.enforce_daily_notes_retention()]] - code - gateway/security/memory_lifecycle.py
-- [[.enforce_memory_md_size_limit()]] - code - gateway/security/memory_lifecycle.py
-- [[.from_dict()_8]] - code - gateway/security/memory_integrity.py
-- [[.get_integrity_status()]] - code - gateway/security/memory_integrity.py
-- [[.get_lifecycle_status()]] - code - gateway/security/memory_lifecycle.py
-- [[.get_recent_actions()]] - code - gateway/security/memory_lifecycle.py
-- [[.get_recent_alerts()]] - code - gateway/security/memory_integrity.py
-- [[.get_recent_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[.register_expected_write()]] - code - gateway/security/memory_integrity.py
-- [[.run_lifecycle_maintenance()]] - code - gateway/security/memory_lifecycle.py
-- [[.sanitize_content()]] - code - gateway/security/memory_lifecycle.py
-- [[.scan_all_monitored_files()]] - code - gateway/security/memory_integrity.py
-- [[.scan_content_for_threats()]] - code - gateway/security/memory_lifecycle.py
-- [[.scan_file()]] - code - gateway/security/memory_integrity.py
-- [[.setup_method()_9]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.setup_method()_10]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.setup_method()_11]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.teardown_method()_1]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.teardown_method()_2]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.teardown_method()_3]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_config_from_env()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_content_sanitization()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_daily_notes_retention()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_default_config()_4]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_expected_write_window()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_file_monitoring_new_file()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_hash_computation()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_integrated_memory_protection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_integrity_database_persistence()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_lifecycle_maintenance()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_memory_md_size_limit()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_memory_write_validation()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_pii_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_prompt_injection_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_status_reporting()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_tampering_detection()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.test_threat_cleanup()]] - code - gateway/tests/test_memory_lifecycle.py
-- [[.to_dict()_10]] - code - gateway/security/memory_integrity.py
-- [[.validate_memory_write()]] - code - gateway/security/memory_lifecycle.py
-- [[Action taken during retention policy enforcement.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Any_54]] - code - gateway/security/memory_integrity.py
-- [[Any_55]] - code - gateway/security/memory_lifecycle.py
-- [[Archive a file to the archive directory.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Attempt to detect the source of a file modification.          Detection strategy]] - rationale - gateway/security/memory_integrity.py
-- [[Check if a file is currently in a write grace window.]] - rationale - gateway/security/memory_integrity.py
-- [[Clean up integration test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Clean up old retention action records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up old threat records.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Clean up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Clean up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Combined memory security configuration.]] - rationale - gateway/security/memory_config.py
-- [[Compute SHA-256 hash of a file.]] - rationale - gateway/security/memory_integrity.py
-- [[Configuration for memory file integrity monitoring.]] - rationale - gateway/security/memory_config.py
-- [[Configuration for memory lifecycle management.]] - rationale - gateway/security/memory_config.py
-- [[ContentThreat]] - code - gateway/security/memory_lifecycle.py
-- [[ContentThreatType]] - code - gateway/security/memory_lifecycle.py
-- [[Convert to dictionary for JSON serialization.]] - rationale - gateway/security/memory_integrity.py
-- [[Create from dictionary for JSON deserialization.]] - rationale - gateway/security/memory_integrity.py
-- [[Detected threat in memory file content.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce retention policy for daily notes.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Enforce size limit for MEMORY.md file.]] - rationale - gateway/security/memory_lifecycle.py
-- [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py
-- [[Get alerts from the last N hours.]] - rationale - gateway/security/memory_integrity.py
-- [[Get current integrity monitoring status.]] - rationale - gateway/security/memory_integrity.py
-- [[Get current lifecycle management status.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get retention actions taken in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Get threats detected in the last N hours.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Load active write windows from disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Manages memory file lifecycle and content security.]] - rationale - gateway/security/memory_lifecycle.py
-- [[MemoryIntegrityConfig]] - code - gateway/security/memory_config.py
-- [[MemoryIntegrityConfig_1]] - code - gateway/security/memory_integrity.py
-- [[MemoryIntegrityMonitor]] - code - gateway/security/memory_integrity.py
-- [[MemoryLifecycleConfig]] - code - gateway/security/memory_config.py
-- [[MemoryLifecycleConfig_1]] - code - gateway/security/memory_lifecycle.py
-- [[MemoryLifecycleManager]] - code - gateway/security/memory_lifecycle.py
-- [[MemorySecurityConfig]] - code - gateway/security/memory_config.py
-- [[ModificationSource]] - code - gateway/security/memory_integrity.py
-- [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
-- [[Path_17]] - code - gateway/security/memory_integrity.py
-- [[Path_18]] - code - gateway/security/memory_lifecycle.py
-- [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
-- [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
-- [[RetentionAction]] - code - gateway/security/memory_lifecycle.py
-- [[Run all lifecycle maintenance tasks.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Sanitize content by removingredacting threats.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan a single file for integrity changes.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan all configured monitored files and directories.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan memory file content for security threats.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Set up integration test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Set up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Set up test environment._1]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Source of a file modification.]] - rationale - gateway/security/memory_integrity.py
-- [[Test MEMORY.md size limit enforcement.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test PII detection in memory content.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test cleanup of old threat records.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test complete lifecycle maintenance run.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test complete memory protection workflow.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test configuration from environment variables.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test content sanitization removes threats.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test default configuration values._3]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test detection of unauthorized modifications.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test file hash computation.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test integration of memory security components.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test integrity database saves and loads correctly.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory integrity configuration.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory integrity monitoring.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test memory lifecycle management.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test monitoring a new file.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test prompt injection detection.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test retention policy for daily notes.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test status reporting from both components.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test validation before writing to memory files.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[Test write grace window prevents false alerts.]] - rationale - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryIntegrityConfig]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryIntegrityMonitor]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemoryLifecycleManager]] - code - gateway/tests/test_memory_lifecycle.py
-- [[TestMemorySecurityIntegration]] - code - gateway/tests/test_memory_lifecycle.py
-- [[Types of content threats detected in memory files.]] - rationale - gateway/security/memory_lifecycle.py
-- [[Validate content before writing to memory file.]] - rationale - gateway/security/memory_lifecycle.py
-- [[memory_config.py]] - code - gateway/security/memory_config.py
-- [[memory_integrity.py]] - code - gateway/security/memory_integrity.py
-- [[memory_lifecycle.py]] - code - gateway/security/memory_lifecycle.py
-- [[test_memory_lifecycle.py]] - code - gateway/tests/test_memory_lifecycle.py
+- [[._active_bot_id()]] - code - gateway/proxy/telegram_proxy.py
+- [[._active_send_token()]] - code - gateway/proxy/telegram_proxy.py
+- [[._answer_callback_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._collaborator_rate_limit_retry_after_seconds()]] - code - gateway/proxy/telegram_proxy.py
+- [[._edit_telegram_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[._emit_quarantine_event()]] - code - gateway/proxy/telegram_proxy.py
+- [[._enforce_group_workspace_access()]] - code - gateway/proxy/telegram_proxy.py
+- [[._filter_inbound_updates()]] - code - gateway/proxy/telegram_proxy.py
+- [[._forward_file_download()]] - code - gateway/proxy/telegram_proxy.py
+- [[._forward_to_telegram()]] - code - gateway/proxy/telegram_proxy.py
+- [[._get_user_projects()]] - code - gateway/proxy/telegram_proxy.py
+- [[._group_workspace_manager()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groupinfo_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groups_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_projects_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_setmode_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_immune()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_owner_chat()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_suppressed_outbound_payload()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_within_project_scope()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_collaborator_privacy_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_command_enumeration_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_execution_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_file_metadata_question()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_model_status_question()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_tool_payload_text()]] - code - gateway/proxy/telegram_proxy.py
+- [[._matches_presence_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._mirror_to_owner_if_collaborator()]] - code - gateway/proxy/telegram_proxy.py
+- [[._notify_collaborator_command_blocked()]] - code - gateway/proxy/telegram_proxy.py
+- [[._notify_user_blocked()]] - code - gateway/proxy/telegram_proxy.py
+- [[._proxy_request_impl()]] - code - gateway/proxy/telegram_proxy.py
+- [[._quarantine_blocked_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[._queue_collaborator_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_collaborator_mode()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_display_name()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_collaborator_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_collaborator_safe_info_response()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_disclosure()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_healthcheck_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_help_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_model_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_notice_with_fallback()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_start_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_status_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_whoami_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_activity_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_admin_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_collabs_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_stranger_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_telegram_text()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_telegram_with_keyboard()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_create_invite_link()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_kick_member()]] - code - gateway/proxy/telegram_proxy.py
+- [[._username_for_bot()]] - code - gateway/proxy/telegram_proxy.py
+- [[.attach_lockdown()]] - code - gateway/proxy/telegram_proxy.py
+- [[.get_stats()_3]] - code - gateway/proxy/telegram_proxy.py
+- [[.proxy_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[Best-effort Telegram sender with bounded retries.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Best-effort async event emission for quarantine actions.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Build a GroupWorkspaceManager from current teamsRBAC config. Returns a fresh,…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Create a single-use invite link for a Telegram group. Returns URL or None.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator probes asking for direct commandtool inventories.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking about other userssessionsidentities.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator requests to run commands or perform direct execution.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect conceptual file-purpose questions without direct content requests.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect plain-language model status questions for deterministic local reply.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect rawembedded tool payload text in user input.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Dismiss the Telegram inline button spinner with a brief toast.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Edit an existing Telegram message in-place (removes inline keyboard too).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Estimate seconds until collaborator rate limit window opens again.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Fail-closed member check for a group-context inbound message. Returns True if…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Forward a Telegram file download and return a raw-binary sentinel dict. File…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Forward request to real Telegram API and return parsed response.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groupinfo group_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groups — list groups this user belongs to.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle projects — list accessible projects.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle setmode group_iduser_id local_onlyproject_scopedfull_access…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Kick (ban + unban) a user from a Telegram group. Returns True on success.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify a collaborator that a privileged command is not available.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify a collaborator they have exceeded the hourly rate limit.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify an unknownunapproved user they have exceeded the access request rate…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Per-request bot token for gateway-originated Telegram sends. Returns the token…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Per-request bot_id for activity tracking. Returns the bot_id set by…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Persist blocked inbound messages for admin review. Also records the block in…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Proxies Telegram Bot API calls through the security pipeline.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Proxy a single Telegram API request. For getUpdates responses scan each…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Queue owner approval request for unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resolve a readable label for user id when available. Priority user self-set…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resolve effective collaboration mode for a user. Resolution order 1. user-…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True if text has any keyword overlap with the user's project…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True if user_id has active (non-expired) immunity.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True when ``text`` is a bare liveness-check phrase. Strips a leading…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True when chat_id belongs to the configured owner. Handles both real…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return list of ProjectConfig objects for this user, or empty list.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return the @username (without @) for the given bot_id. Looks up…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Scan inbound messages from getUpdates for security threats.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a Telegram message with an inline keyboard.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a rate-limited activity mirror to the owner chat for collaborator…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a user-friendly notification when a message is blocked.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic help command list without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic start notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic status summary without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic gateway health status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic identityrole notice to simplify approval workflows.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic model status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic owner admin notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic owner pending-approval snapshot.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic pending-approval notice to unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send local command response with deterministic fallback text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner a summary of recent collaborator activity (last hour).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner-friendly collaborator roster with known labels.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send tailored safe informational response for collaborator conceptual query.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send the one-time collaborator disclosure notice. Picks the appropriate message…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TelegramAPIProxy]] - code - gateway/proxy/telegram_proxy.py
+- [[Thin wrapper sets per-request bot identity in contextvars so local replies…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[True when filtered payload should be dropped instead of forwarded.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Use the app-wide ProgressiveLockdown (SCRUM-203). Called from lifespan startup…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Write only custom groups to disk (auto-groups are derived at runtime).]] - rationale - gateway/security/rbac_config.py
+- [[_local_addmember_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_help_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_linkgroup_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_listgroups_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_newgroup_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_removemember_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_start_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_status_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_local_whoami_handler()]] - code - gateway/proxy/telegram_proxy.py
+- [[_persist_groups()]] - code - gateway/security/rbac_config.py
+- [[_read_chunks()]] - code - gateway/proxy/telegram_proxy.py
+- [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -157,16 +153,66 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 8 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 3]]
+- 63 edges to [[_COMMUNITY_Community 19]]
+- 36 edges to [[_COMMUNITY_Community 88]]
+- 16 edges to [[_COMMUNITY_Community 13]]
+- 15 edges to [[_COMMUNITY_Community 81]]
+- 11 edges to [[_COMMUNITY_Community 99]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 390]]
+- 5 edges to [[_COMMUNITY_Community 361]]
+- 5 edges to [[_COMMUNITY_Community 232]]
+- 5 edges to [[_COMMUNITY_Community 1113]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 1015]]
+- 3 edges to [[_COMMUNITY_Community 273]]
+- 3 edges to [[_COMMUNITY_Community 452]]
+- 3 edges to [[_COMMUNITY_Community 1318]]
+- 3 edges to [[_COMMUNITY_Community 940]]
+- 3 edges to [[_COMMUNITY_Community 1574]]
+- 3 edges to [[_COMMUNITY_Community 715]]
+- 2 edges to [[_COMMUNITY_Community 1158]]
+- 2 edges to [[_COMMUNITY_Community 941]]
+- 2 edges to [[_COMMUNITY_Community 1112]]
+- 2 edges to [[_COMMUNITY_Community 1167]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 174]]
+- 2 edges to [[_COMMUNITY_Community 574]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 1498]]
+- 2 edges to [[_COMMUNITY_Community 402]]
+- 2 edges to [[_COMMUNITY_Community 323]]
+- 2 edges to [[_COMMUNITY_Community 718]]
+- 2 edges to [[_COMMUNITY_Community 1330]]
+- 1 edge to [[_COMMUNITY_Community 1034]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 1020]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 431]]
+- 1 edge to [[_COMMUNITY_Community 1866]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 1111]]
+- 1 edge to [[_COMMUNITY_Community 670]]
+- 1 edge to [[_COMMUNITY_Community 709]]
+- 1 edge to [[_COMMUNITY_Community 492]]
+- 1 edge to [[_COMMUNITY_Community 1757]]
+- 1 edge to [[_COMMUNITY_Community 1889]]
+- 1 edge to [[_COMMUNITY_Community 363]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 625]]
+- 1 edge to [[_COMMUNITY_Community 1608]]
+- 1 edge to [[_COMMUNITY_Community 951]]
+- 1 edge to [[_COMMUNITY_Community 1170]]
+- 1 edge to [[_COMMUNITY_Community 1599]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[MemoryIntegrityMonitor]] - degree 40, connects to 3 communities
-- [[MemoryLifecycleManager]] - degree 39, connects to 3 communities
-- [[MemorySecurityConfig]] - degree 19, connects to 3 communities
-- [[memory_lifecycle.py]] - degree 7, connects to 2 communities
-- [[MemoryIntegrityConfig]] - degree 18, connects to 1 community
+- [[TelegramAPIProxy]] - degree 213, connects to 50 communities
+- [[._filter_inbound_updates()]] - degree 99, connects to 13 communities
+- [[_persist_groups()]] - degree 10, connects to 3 communities
+- [[._emit_quarantine_event()]] - degree 6, connects to 3 communities
+- [[._proxy_request_impl()]] - degree 16, connects to 2 communities

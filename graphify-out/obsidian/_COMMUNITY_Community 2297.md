@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill kanban_5]] - document - .opencode/agents/i-kanban.md
-- [[i-kanban_3]] - document - .opencode/agents/i-kanban.md
+- [[.ompagentsi-value-stream-mapping]] - document - .omp/agents/i-value-stream-mapping.md
+- [[Skill value-stream-mapping_6]] - document - .omp/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 

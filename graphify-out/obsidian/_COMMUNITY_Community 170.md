@@ -1,58 +1,53 @@
 ---
 type: community
-members: 45
+members: 40
 ---
 
 # Community 170
 
-**Members:** 45 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[.__init__()_7]] - code - gateway/cli/client.py
-- [[._request()]] - code - gateway/cli/client.py
-- [[.add_collaborator()]] - code - gateway/cli/client.py
-- [[.add_group_member()]] - code - gateway/cli/client.py
-- [[.approve_egress()]] - code - gateway/cli/client.py
-- [[.block_egress()]] - code - gateway/cli/client.py
-- [[.delete()]] - code - gateway/cli/client.py
-- [[.deny_egress()]] - code - gateway/cli/client.py
-- [[.edge_enroll()]] - code - gateway/cli/client.py
-- [[.edge_kill()]] - code - gateway/cli/client.py
-- [[.edge_status()]] - code - gateway/cli/client.py
-- [[.edge_unkill()]] - code - gateway/cli/client.py
-- [[.freeze()]] - code - gateway/cli/client.py
-- [[.get()_2]] - code - gateway/cli/client.py
-- [[.get_correlation()]] - code - gateway/cli/client.py
-- [[.get_egress_pending()]] - code - gateway/cli/client.py
-- [[.get_events()]] - code - gateway/cli/client.py
-- [[.get_groups()]] - code - gateway/cli/client.py
-- [[.get_health()]] - code - gateway/cli/client.py
-- [[.get_logs()]] - code - gateway/cli/client.py
-- [[.get_risk()]] - code - gateway/cli/client.py
-- [[.get_services()]] - code - gateway/cli/client.py
-- [[.get_users()]] - code - gateway/cli/client.py
-- [[.post()_2]] - code - gateway/cli/client.py
-- [[.put()]] - code - gateway/cli/client.py
-- [[.restart_service()]] - code - gateway/cli/client.py
-- [[.run_scan()]] - code - gateway/cli/client.py
-- [[.set_group_mode()]] - code - gateway/cli/client.py
-- [[.stop_service()]] - code - gateway/cli/client.py
-- [[.test_empty_response_body_returns_empty_dict()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_builds_url_headers_and_parses_json()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_with_params_encodes_query_string()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_http_error_with_json_body_returns_parsed_payload()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_http_error_with_non_json_body_returns_error_dict()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_init_strips_trailing_slash_and_builds_soc_base()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_post_serializes_body()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_put_and_delete_methods()]] - code - gateway/tests/test_cli_coverage.py
-- [[Any_3]] - code - gateway/cli/client.py
-- [[Exception_3]] - code - gateway/tests/test_cli_coverage.py
-- [[Minimal synchronous httpx-free client for the SCL API.]] - rationale - gateway/cli/client.py
-- [[Patch gateway.cli.client.urlopen; return list of captured Request objects.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[SCLClient]] - code - gateway/cli/client.py
-- [[TestSCLClientRequest]] - code - gateway/tests/test_cli_coverage.py
-- [[_patch_urlopen()]] - code - gateway/tests/test_cli_coverage.py
-- [[agentshroud-soc CLI Group]] - code - gateway/cli/main.py
+- [[Add a comment to an existing Jira issue.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[ArgumentParser]] - code
+- [[Build (url, body, headers) for a POST to the gateway op-proxy.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Build the ADF (Atlassian Document Format) body for POST ...comment.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Build the REST v3 create-issue request body.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Create a Jira issue. Returns the new issue key (e.g. 'SCRUM-124').]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Fetch one secret field from the gateway op-proxy. Returns the value._1]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Issue one HTTP request and return (status_code, response_text). HTTPError is…]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Match a transition by its own name or its destination status name.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Move an issue to the named status (matched against available transitions).]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Parse argv, resolve credentials, dispatch the subcommand. Returns exit code.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[REST v3 URL for creating an issue.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[REST v3 add-comment URL for an arbitrary issue key.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[REST v3 transitions URL (GET to list, POST to apply) for an issue.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Resolve (token, email, cloud_id) via the gateway op-proxy plus a public…]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Resolve a site domain to its Atlassian cloud ID via the public, unauthenticated…_1]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Return the HTTP Basic auth header value base64(emailtoken)._1]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Unauthenticated site-to-cloud-ID discovery URL._1]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_adf_doc()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_auth_headers()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_build_arg_parser()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_cloud_base_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_http_request()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[add_comment()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_basic_auth_header()_1]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_comment_payload()_1]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_comment_url()_1]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_create_issue_payload()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_issue_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_op_proxy_request()_1]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_tenant_info_url()_1]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_transitions_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[create_issue()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[fetch_credentials()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[fetch_op_secret()_1]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[find_transition_id()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[jira_dev_ticket.py]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[resolve_cloud_id()_1]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[run()_6]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[transition_issue()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,16 +55,3 @@ members: 45
 TABLE source_file, type FROM #community/Community_170
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 488]]
-- 5 edges to [[_COMMUNITY_Community 252]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 1023]]
-- 1 edge to [[_COMMUNITY_Community 2408]]
-
-## Top bridge nodes
-- [[SCLClient]] - degree 60, connects to 5 communities
-- [[.get()_2]] - degree 14, connects to 1 community
-- [[_patch_urlopen()]] - degree 11, connects to 1 community
-- [[TestSCLClientRequest]] - degree 10, connects to 1 community

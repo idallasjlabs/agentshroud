@@ -10,7 +10,7 @@ members: 18
 ## Members
 - [[Call for Collaborators]] - document - docs/archive/ANNOUNCEMENT.md
 - [[Daily Workflow]] - document - docs/archive/ANNOUNCEMENT.md
-- [[FAQ_2]] - document - docs/archive/ANNOUNCEMENT.md
+- [[FAQ]] - document - docs/archive/ANNOUNCEMENT.md
 - [[Get Involved]] - document - docs/archive/ANNOUNCEMENT.md
 - [[How You Actually Use It]] - document - docs/archive/ANNOUNCEMENT.md
 - [[Long-Term (6-12 months)]] - document - docs/archive/ANNOUNCEMENT.md
@@ -19,10 +19,10 @@ members: 18
 - [[One Shroud Over Every Wire A Story About Trust, Isolation, and AI Assistants]] - document - docs/archive/ANNOUNCEMENT.md
 - [[Real-World Security Comparison]] - document - docs/archive/ANNOUNCEMENT.md
 - [[The Architecture Internet-Only Isolation]] - document - docs/archive/ANNOUNCEMENT.md
-- [[The Bottom Line_1]] - document - docs/archive/ANNOUNCEMENT.md
+- [[The Bottom Line]] - document - docs/archive/ANNOUNCEMENT.md
 - [[The Philosophy Separate Digital Environments]] - document - docs/archive/ANNOUNCEMENT.md
 - [[The Philosophy Trust Through Isolation]] - document - docs/archive/ANNOUNCEMENT.md
-- [[The Problem_2]] - document - docs/archive/ANNOUNCEMENT.md
+- [[The Problem]] - document - docs/archive/ANNOUNCEMENT.md
 - [[The Setup From Zero to Running in 15 Minutes]] - document - docs/archive/ANNOUNCEMENT.md
 - [[The Vision What's Next]] - document - docs/archive/ANNOUNCEMENT.md
 - [[What You CAN'T Do (By Design)]] - document - docs/archive/ANNOUNCEMENT.md

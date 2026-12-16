@@ -12,7 +12,7 @@ tags:
 # test_hermes_mcp_reconciliation.sh script
 
 ## Connections
-- [[check()_7]] - `calls` [EXTRACTED]
+- [[check()_6]] - `calls` [EXTRACTED]
 - [[reconcile_noyaml()]] - `calls` [EXTRACTED]
 - [[test_hermes_mcp_reconciliation.sh]] - `contains` [EXTRACTED]
 

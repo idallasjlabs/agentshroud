@@ -1,20 +1,22 @@
 ---
-source_file: "scripts/triage-cve-mitigations.py"
+source_file: "scripts/soak_status.py"
 type: "code"
-community: "triage-cve-mitigations.py"
-location: "L777"
+community: "classify"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/classify
 ---
 
 # classify()
 
 ## Connections
-- [[Classify an advisory into its vulnerability class from title+description.…]] - `rationale_for` [EXTRACTED]
-- [[VulnClass]] - `references` [EXTRACTED]
-- [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
-- [[triage_entry()]] - `calls` [EXTRACTED]
+- [[Any_10]] - `references` [EXTRACTED]
+- [[Return (soaked, message) for the given cron job list. soaked=True only if at…]] - `rationale_for` [EXTRACTED]
+- [[_is_benign_skip]] - `calls` [EXTRACTED]
+- [[_is_benign_skip()]] - `calls` [EXTRACTED]
+- [[main()_9]] - `calls` [EXTRACTED]
+- [[soak_status.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/classify

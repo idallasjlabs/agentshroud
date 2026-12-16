@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-data.agent.md"
+source_file: "docker/config/hermes/skills/i-cicd/SKILL.md"
 type: "document"
-community: "Community 1930"
-location: "L13"
+community: "Community 289"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1930
+  - community/Community_289
 ---
 
 # Role
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_3]] - `contains` [EXTRACTED]
+- [[Skill CICD Pipeline Advisor (CICD)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1930
+#graphify/document #graphify/EXTRACTED #community/Community_289

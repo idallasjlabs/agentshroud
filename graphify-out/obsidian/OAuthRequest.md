@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "TestAuth"
+community: "OAuthSecurityValidator"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestAuth
+  - community/OAuthSecurityValidator
 ---
 
 # OAuthRequest
@@ -26,6 +26,6 @@ tags:
 - [[TestClientValidation]] - `uses` [INFERRED]
 - [[TestPKCE]] - `uses` [INFERRED]
 - [[TestStateValidation]] - `uses` [INFERRED]
-- [[oauth_security.py_2]] - `contains` [EXTRACTED]
+- [[oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestAuth
+#graphify/code #graphify/INFERRED #community/OAuthSecurityValidator

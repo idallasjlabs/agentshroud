@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1630
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Favicon 512x512 (AgentShroud logo mark)]] - image - branding/favicons/favicon-512x512.png
+- [[AWS Cloud Management & FinOps]] - document - .agents/skills/aws/README.md
+- [[Purpose_97]] - document - .agents/skills/aws/README.md
+- [[Related Skills_27]] - document - .agents/skills/aws/README.md
+- [[Usage_37]] - document - .agents/skills/aws/README.md
+- [[awsREADME]] - document - .agents/skills/aws/README.md
 
 ## Live Query (requires Dataview plugin)
 

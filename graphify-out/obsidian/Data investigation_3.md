@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/sf.md"
+source_file: ".github/agents/i-sf.agent.md"
 type: "document"
-community: "Community 1499"
-location: "L122"
+community: "Community 1038"
+location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1499
+  - community/Community_1038
 ---
 
 # Data investigation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflows_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1499
+#graphify/document #graphify/EXTRACTED #community/Community_1038

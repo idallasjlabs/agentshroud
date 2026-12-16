@@ -12,13 +12,13 @@ tags:
 # FetchOutcome
 
 ## Connections
-- [[dot-__call__()_13]] - `calls` [EXTRACTED]
-- [[dot-__call__()_14]] - `references` [EXTRACTED]
+- [[dot-__call__()_10]] - `calls` [EXTRACTED]
+- [[dot-__call__()_8]] - `references` [EXTRACTED]
 - [[dot-ok()]] - `method` [EXTRACTED]
 - [[Result of re-fetching a candidate citation URL through the web proxy.]] - `rationale_for` [EXTRACTED]
 - [[TestFetchOutcome]] - `uses` [INFERRED]
-- [[_FakeFetcher_1]] - `uses` [INFERRED]
 - [[_FakeFetcher]] - `uses` [INFERRED]
+- [[_FakeFetcher_1]] - `uses` [INFERRED]
 - [[_fetch()]] - `calls` [EXTRACTED]
 - [[citation_verifier.py]] - `contains` [EXTRACTED]
 - [[test_citation_verifier.py]] - `imports` [EXTRACTED]

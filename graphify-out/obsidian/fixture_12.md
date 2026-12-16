@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "TrustManager"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/TrustManager
 ---
 
 # fixture
 
 ## Connections
-- [[_compose()]] - `references` [EXTRACTED]
+- [[hermes_tm()]] - `references` [EXTRACTED]
+- [[ledger()_2]] - `references` [EXTRACTED]
+- [[openclaw_tm()]] - `references` [EXTRACTED]
+- [[policy()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

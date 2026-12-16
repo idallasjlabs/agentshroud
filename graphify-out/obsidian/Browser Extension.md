@@ -1,22 +1,17 @@
 ---
-source_file: "browser-extension/README.md"
+source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Browser Extension"
-location: "L1"
+community: "Post-v1.0.0 — Deferred"
+location: "L322"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser_Extension
+  - community/Post-v100__Deferred
 ---
 
 # Browser Extension
 
 ## Connections
-- [[Browser Support]] - `contains` [EXTRACTED]
-- [[Features_4]] - `contains` [EXTRACTED]
-- [[Implementation Status]] - `contains` [EXTRACTED]
-- [[Privacy Features]] - `contains` [EXTRACTED]
-- [[Structure_1]] - `contains` [EXTRACTED]
-- [[browser-extensionREADME]] - `contains` [EXTRACTED]
+- [[Post-v1.0.0 — Deferred]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser_Extension
+#graphify/document #graphify/EXTRACTED #community/Post-v100__Deferred

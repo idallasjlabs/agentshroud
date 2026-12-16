@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/tests/test_approval_stress.py"
+source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "ingest_api/config.py"
-location: "L30"
+community: "EnhancedApprovalQueue"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/EnhancedApprovalQueue
 ---
 
 # store()
 
 ## Connections
 - [[ApprovalStore]] - `uses` [INFERRED]
-- [[fixture_70]] - `references` [EXTRACTED]
-- [[test_approval_stress.py]] - `contains` [EXTRACTED]
+- [[Path_31]] - `references` [EXTRACTED]
+- [[fixture_66]] - `references` [EXTRACTED]
+- [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

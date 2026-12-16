@@ -1,50 +1,48 @@
 ---
 type: community
-members: 37
+members: 35
 ---
 
 # Community 219
 
-**Members:** 37 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[.test_containerized_compose_equivalents()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_compose_internal_network()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_compose_private_registry()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_fallback_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_no_compose_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_no_cosign_no_pipeline_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_pipeline_evidence_full()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_containerized_public_image_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_cosign_with_runtime_verification()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_cosign_with_wired_verifier_module()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_distinct_namespaces_partial_caps()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_docker_config_auths_full()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_empty_auths_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_empty_sbom_scores_two()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_daemon_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_host_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_full_root_caps_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_fully_isolated_container_scores_five()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_icc_disabled_with_validator()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_icc_only()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_namespace_check_exception_assumes_isolated()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_no_config_not_containerized_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_no_cosign_outside_container_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_no_kernel_info_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_not_containerized_no_config_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_sbom_with_packages_trivy_branches()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_shared_mount_namespace_returns_one()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[.test_unreadable_status_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestContainerRuntimeIsolation]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestDockerDaemonConfig]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestHostOsHardening]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestImageSigningProvenance]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestNetworkSegmentation]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestRegistrySecurity]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestSupplyChain]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Write a file under the sandbox root, creating parents.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[_w()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.__call__()_7]] - code - gateway/tests/test_jira_weekly_review.py
+- [[.__init__()_123]] - code - gateway/tests/test_jira_weekly_review.py
+- [[Records POSTs; returns op-proxy secrets then a 201 for the comment.]] - rationale - gateway/tests/test_jira_weekly_review.py
+- [[Tests for the SCRUM-81 Hermes weekly Jira review script. The script lives in…]] - rationale - gateway/tests/test_jira_weekly_review.py
+- [[_MockTransport_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[_get_fn_stub()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[_load_module()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[get_fn()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[get_fn()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[get_fn()_2]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_basic_auth_header_is_base64_email_colon_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_basic_auth_header_rejects_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_payload_is_valid_adf_doc()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_payload_never_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_url_rejects_empty_cloud_id()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_url_targets_scrum_81_rest_v3()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_extract_scrum_items_from_commits()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_jira_weekly_review.py]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_op_proxy_request_has_bearer_and_system_header()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_op_refs_target_the_atlassian_item()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_parses_response()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_raises_on_non_200()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_raises_when_field_missing()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_aborts_without_gateway_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_posts_comment_with_basic_auth()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_returns_1_on_jira_rejection()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_returns_1_when_op_proxy_denies()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_old_activity_flags_stale_even_with_commits()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_with_commits_flags_active()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_with_no_commits_flags_stale()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_accepts_full_https_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_rejects_empty_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_targets_edge_endpoint()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[transport()_6]] - code - gateway/tests/test_jira_weekly_review.py
+- [[transport()_7]] - code - gateway/tests/test_jira_weekly_review.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,33 +50,3 @@ members: 37
 TABLE source_file, type FROM #community/Community_219
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 516]]
-- 8 edges to [[_COMMUNITY_Community 888]]
-- 4 edges to [[_COMMUNITY_Community 2119]]
-- 3 edges to [[_COMMUNITY_Community 2320]]
-- 3 edges to [[_COMMUNITY_Community 2322]]
-- 2 edges to [[_COMMUNITY_Community 2344]]
-- 2 edges to [[_COMMUNITY_Community 2318]]
-- 2 edges to [[_COMMUNITY_Community 2319]]
-- 2 edges to [[_COMMUNITY_Community 2336]]
-- 2 edges to [[_COMMUNITY_Community 2346]]
-- 2 edges to [[_COMMUNITY_Community 2337]]
-- 2 edges to [[_COMMUNITY_Community 2347]]
-- 2 edges to [[_COMMUNITY_Community 2321]]
-- 1 edge to [[_COMMUNITY_Community 2343]]
-- 1 edge to [[_COMMUNITY_Community 2315]]
-- 1 edge to [[_COMMUNITY_Community 2317]]
-- 1 edge to [[_COMMUNITY_Community 2335]]
-- 1 edge to [[_COMMUNITY_Community 2345]]
-- 1 edge to [[_COMMUNITY_Community 2338]]
-- 1 edge to [[_COMMUNITY_Community 2339]]
-- 1 edge to [[_COMMUNITY_Community 2323]]
-
-## Top bridge nodes
-- [[_w()]] - degree 73, connects to 21 communities
-- [[TestContainerRuntimeIsolation]] - degree 7, connects to 1 community
-- [[TestImageSigningProvenance]] - degree 6, connects to 1 community
-- [[TestRegistrySecurity]] - degree 6, connects to 1 community
-- [[TestDockerDaemonConfig]] - degree 6, connects to 1 community

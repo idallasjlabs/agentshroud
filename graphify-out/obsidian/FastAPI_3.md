@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_observatory_mode.py"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/chatbot/mainpy
 ---
 
 # FastAPI
 
 ## Connections
-- [[_make_app()]] - `references` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports_from` [EXTRACTED]
+- [[chatbotmain.py]] - `imports_from` [EXTRACTED]
+- [[lifespan()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

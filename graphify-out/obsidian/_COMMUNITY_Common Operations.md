@@ -8,7 +8,7 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[Common Operations_1]] - document - skills/openclaw/himalaya/SKILL.md
+- [[Common Operations]] - document - skills/openclaw/himalaya/SKILL.md
 - [[Delete an Email]] - document - skills/openclaw/himalaya/SKILL.md
 - [[Forward an Email]] - document - skills/openclaw/himalaya/SKILL.md
 - [[List Emails]] - document - skills/openclaw/himalaya/SKILL.md
@@ -31,4 +31,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Himalaya Email CLI]]
 
 ## Top bridge nodes
-- [[Common Operations_1]] - degree 11, connects to 1 community
+- [[Common Operations]] - degree 11, connects to 1 community

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1896
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Admin CLI Chat Console (OpenClaw via Gateway)]] - code - src/interfaces/chat_console.py
+- [[Playbook_20]] - document - .github/agents/i-security-scanner.agent.md
+- [[Testing types owned (priority order)_20]] - document - .github/agents/i-security-scanner.agent.md
+- [[i-security-scanner — Security scanner (pre-commit)_2]] - document - .github/agents/i-security-scanner.agent.md
+- [[i-security-scanner.agent]] - document - .github/agents/i-security-scanner.agent.md
 
 ## Live Query (requires Dataview plugin)
 

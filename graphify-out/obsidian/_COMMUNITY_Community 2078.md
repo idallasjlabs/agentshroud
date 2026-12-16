@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2078
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Basic Usage]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Check Context Usage]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Run with Specific Agent]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Select Model]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Start Interactive Session]] - document - .github/COPILOT_CLI_SETUP.md
+- [[.agentsskillsi-chaos-engineeringSKILL]] - document - .agents/skills/i-chaos-engineering/SKILL.md
+- [[Skill chaos-engineering]] - document - .agents/skills/i-chaos-engineering/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_2078
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1992]]
-
-## Top bridge nodes
-- [[Basic Usage]] - degree 5, connects to 1 community

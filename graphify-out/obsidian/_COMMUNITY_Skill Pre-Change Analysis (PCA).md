@@ -9,11 +9,11 @@ members: 6
 
 ## Members
 - [[dot-agentsskillsi-pcaSKILL]] - document - .agents/skills/i-pca/SKILL.md
-- [[Closing Gate_7]] - document - .agents/skills/i-pca/SKILL.md
-- [[Output Format Rules_7]] - document - .agents/skills/i-pca/SKILL.md
-- [[Persisted Artifact Mode (opt-in repos only)_5]] - document - .agents/skills/i-pca/SKILL.md
-- [[Role_31]] - document - .agents/skills/i-pca/SKILL.md
-- [[Skill Pre-Change Analysis (PCA)_7]] - document - .agents/skills/i-pca/SKILL.md
+- [[Closing Gate]] - document - .agents/skills/i-pca/SKILL.md
+- [[Output Format Rules]] - document - .agents/skills/i-pca/SKILL.md
+- [[Persisted Artifact Mode (opt-in repos only)]] - document - .agents/skills/i-pca/SKILL.md
+- [[Role_106]] - document - .agents/skills/i-pca/SKILL.md
+- [[Skill Pre-Change Analysis (PCA)]] - document - .agents/skills/i-pca/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Output Sections (ALL required)]]
 - 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_Output Sections (ALL required)_7]]
 
 ## Top bridge nodes
-- [[Skill Pre-Change Analysis (PCA)_7]] - degree 7, connects to 2 communities
+- [[Skill Pre-Change Analysis (PCA)]] - degree 7, connects to 2 communities

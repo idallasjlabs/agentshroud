@@ -8,7 +8,7 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[dot-_make_proxy()_4]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[dot-_make_proxy()_5]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[dot-test_active_bot_id_falls_back_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[dot-test_active_bot_id_returns_contextvar_when_set()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[dot-test_active_send_token_returns_contextvar_inside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
@@ -27,8 +27,8 @@ members: 24
 - [[When _inbound_bot_token is set, _active_send_token() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[Without contextvar, _send_telegram_text uses self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 - [[_send_telegram_text uses the inbound contextvar token, not self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[fake_urlopen()_80]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[fake_urlopen()_81]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[fake_urlopen()_75]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[fake_urlopen()_76]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[impl_capture()]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[run()_3]] - code - gateway/tests/test_telegram_proxy_multibot.py
 - [[run()_4]] - code - gateway/tests/test_telegram_proxy_multibot.py
@@ -41,8 +41,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_AsyncMock]]
 - 1 edge to [[_COMMUNITY_BotConfig]]
 
 ## Top bridge nodes

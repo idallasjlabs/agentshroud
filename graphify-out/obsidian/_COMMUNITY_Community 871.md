@@ -1,37 +1,28 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 871
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Guardrails_24]] - document - .omp/agents/i-hdev.md
-- [[Invocation_14]] - document - .omp/agents/i-hdev.md
-- [[Jira ticket — every development batch gets one_8]] - document - .omp/agents/i-hdev.md
-- [[Mode A — Single task_8]] - document - .omp/agents/i-hdev.md
-- [[Mode B — Comprehensive review sweep_10]] - document - .omp/agents/i-hdev.md
-- [[Reviewers and fixer available to you_8]] - document - .omp/agents/i-hdev.md
-- [[Role_160]] - document - .omp/agents/i-hdev.md
-- [[Skill Hermes Dev Workflow (HDEV)_4]] - document - .omp/agents/i-hdev.md
-- [[Step 1 — Sync and confirm clean state_8]] - document - .omp/agents/i-hdev.md
-- [[Step 10 — Notify the owner_8]] - document - .omp/agents/i-hdev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_8]] - document - .omp/agents/i-hdev.md
-- [[Step 12 — Clean up_8]] - document - .omp/agents/i-hdev.md
-- [[Step 2 — Create a branch + worktree_8]] - document - .omp/agents/i-hdev.md
-- [[Step 2b — Create the Jira ticket_8]] - document - .omp/agents/i-hdev.md
-- [[Step 3 — Write and edit code_8]] - document - .omp/agents/i-hdev.md
-- [[Step 4 — Test and lint_8]] - document - .omp/agents/i-hdev.md
-- [[Step 5 — Multi-LLM review_8]] - document - .omp/agents/i-hdev.md
-- [[Step 6 — Build and validate containers_8]] - document - .omp/agents/i-hdev.md
-- [[Step 7 — Update documentation and website_8]] - document - .omp/agents/i-hdev.md
-- [[Step 8 — Update the knowledge graph_8]] - document - .omp/agents/i-hdev.md
-- [[Step 9 — Push and open the PR_8]] - document - .omp/agents/i-hdev.md
-- [[Step 9b — Update the Jira ticket with the PR link_8]] - document - .omp/agents/i-hdev.md
-- [[Tools you have for this workflow_8]] - document - .omp/agents/i-hdev.md
-- [[i-hdev_2]] - document - .omp/agents/i-hdev.md
+- [[AgentShroud Minimal Docker Compose]] - document - examples/docker-compose.minimal.yml
+- [[AgentShroud Production Docker Compose]] - document - examples/docker-compose.production.yml
+- [[Container management]] - document - examples/docker-commands.md
+- [[Container status]] - document - examples/docker-commands.md
+- [[Debugging read-only filesystem errors]] - document - examples/docker-commands.md
+- [[Docker Commands Reference]] - document - examples/docker-commands.md
+- [[Exec into containers]] - document - examples/docker-commands.md
+- [[Logs_4]] - document - examples/docker-commands.md
+- [[Networking_1]] - document - examples/docker-commands.md
+- [[OpenClaw CLI commands (run inside agentshroud-bot)]] - document - examples/docker-commands.md
+- [[Reading files from containers]] - document - examples/docker-commands.md
+- [[Secrets inspection (read-only check)]] - document - examples/docker-commands.md
+- [[Volume management]] - document - examples/docker-commands.md
+- [[Writing files to containers]] - document - examples/docker-commands.md
+- [[docker-commands]] - document - examples/docker-commands.md
 
 ## Live Query (requires Dataview plugin)
 

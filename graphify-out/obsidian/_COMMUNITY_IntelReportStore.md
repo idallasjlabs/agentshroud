@@ -10,7 +10,7 @@ members: 28
 ## Members
 - [[dot-_make_report()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-load_all()_1]] - code - gateway/security/intel_report.py
-- [[dot-store()]] - code - gateway/tests/test_intel_pipeline.py
+- [[dot-store()_1]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-store_dir()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-test_chain_hash_links_reports()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-test_integrity_check_fails_for_tampered_file()]] - code - gateway/tests/test_intel_pipeline.py
@@ -27,15 +27,15 @@ members: 28
 - [[dot-test_verify_chain_empty_store_is_valid()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-test_verify_chain_fails_for_tampered_entry()]] - code - gateway/tests/test_intel_pipeline.py
 - [[dot-test_verify_chain_passes_for_intact_store()]] - code - gateway/tests/test_intel_pipeline.py
-- [[dot-verify_chain()_1]] - code - gateway/security/intel_report.py
+- [[dot-verify_chain()_2]] - code - gateway/security/intel_report.py
 - [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
 - [[IntelReportStore]] - code - gateway/security/intel_report.py
 - [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
-- [[Path_58]] - code
+- [[Path_47]] - code
 - [[Persistent store for competitive intelligence reports. Each report is saved as…]] - rationale - gateway/security/intel_report.py
 - [[TestIntelReportStore]] - code - gateway/tests/test_intel_pipeline.py
 - [[Walk the entire report chain and verify hash linkage. Returns (True, Chain…]] - rationale - gateway/security/intel_report.py
-- [[fixture_111]] - code
+- [[fixture_99]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,10 +48,11 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_CompetitiveIntelReport]]
 - 5 edges to [[_COMMUNITY_ReportIntegrityError]]
 - 3 edges to [[_COMMUNITY_DraftEntry]]
-- 2 edges to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_RuntimeConfig]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[IntelReportStore]] - degree 29, connects to 4 communities
+- [[IntelReportStore]] - degree 29, connects to 5 communities
 - [[TestIntelReportStore]] - degree 22, connects to 2 communities
 - [[dot-_make_report()]] - degree 13, connects to 1 community
 - [[dot-load_all()_1]] - degree 4, connects to 1 community

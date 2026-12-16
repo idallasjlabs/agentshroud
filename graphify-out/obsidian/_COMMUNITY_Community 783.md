@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 783
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Configuration  Environment Variables_14]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Default Service Configuration]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Function Details_20]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Key Classes  Functions_23]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Purpose_141]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Related_27]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Responsibilities_25]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[compose_generator.py_2]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[compose_generator.py_1]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[gateway service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[generate_apple_script(services)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[generate_compose(services, runtime)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[openclaw service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[1. URL Forwarder]] - document - browser-extension/README.md
+- [[2. Page Clipper]] - document - browser-extension/README.md
+- [[3. Form Fill Request (Reverse Flow)]] - document - browser-extension/README.md
+- [[4. Tab Session Exporter]] - document - browser-extension/README.md
+- [[5. Reading List Queue]] - document - browser-extension/README.md
+- [[Browser Extension]] - document - browser-extension/README.md
+- [[Browser Support]] - document - browser-extension/README.md
+- [[Features_4]] - document - browser-extension/README.md
+- [[ForwardRequest handler (forward endpoint)]] - code - gateway/ingest_api/routes/forward.py
+- [[Gateway wiring]] - document - browser-extension/README.md
+- [[Privacy Features]] - document - browser-extension/README.md
+- [[Safari]] - document - browser-extension/README.md
+- [[Structure_1]] - document - browser-extension/README.md
+- [[Tests_8]] - document - browser-extension/README.md
+- [[browser-extension package.json (Jest test harness)]] - code - browser-extension/package.json
+- [[browser-extensionREADME]] - document - browser-extension/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +31,11 @@ members: 13
 TABLE source_file, type FROM #community/Community_783
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 421]]
+- 1 edge to [[_COMMUNITY_Community 605]]
+
+## Top bridge nodes
+- [[Browser Extension]] - degree 6, connects to 1 community
+- [[browser-extensionREADME]] - degree 4, connects to 1 community

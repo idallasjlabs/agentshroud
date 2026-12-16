@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 1020
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_16]] - document - .cursor/agents/i-bs.md
-- [[Brand Audit Checklist_2]] - document - .cursor/agents/i-bs.md
-- [[Brand System Components_2]] - document - .cursor/agents/i-bs.md
-- [[Color Token Definition_2]] - document - .cursor/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce_2]] - document - .cursor/agents/i-bs.md
-- [[Deck  Slide Master Rules_2]] - document - .cursor/agents/i-bs.md
-- [[Dependencies_12]] - document - .cursor/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)_2]] - document - .cursor/agents/i-bs.md
-- [[File & Directory Conventions_2]] - document - .cursor/agents/i-bs.md
-- [[HTML  CSS Brand Variables_2]] - document - .cursor/agents/i-bs.md
-- [[Patterns by Output Type_2]] - document - .cursor/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_2]] - document - .cursor/agents/i-bs.md
-- [[Role_82]] - document - .cursor/agents/i-bs.md
-- [[Rules_16]] - document - .cursor/agents/i-bs.md
-- [[Skill Branding Specialist (BS)_2]] - document - .cursor/agents/i-bs.md
-- [[Typography Scale_2]] - document - .cursor/agents/i-bs.md
-- [[Validate contrast ratio_2]] - document - .cursor/agents/i-bs.md
-- [[Voice & Tone Guide_2]] - document - .cursor/agents/i-bs.md
-- [[i-bs_1]] - document - .cursor/agents/i-bs.md
+- [[Approval modes for rules.]] - rationale - gateway/security/egress_approval.py
+- [[ApprovalMode]] - code - gateway/security/egress_approval.py
+- [[ApprovalResult]] - code - gateway/security/egress_approval.py
+- [[EgressRequest]] - code - gateway/security/egress_approval.py
+- [[Enum_7]] - code
+- [[Represents a pending egress approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Risk assessment levels for egress requests.]] - rationale - gateway/security/egress_approval.py
+- [[RiskLevel]] - code - gateway/security/egress_approval.py
+- [[Test suite for egress approval API endpoints.]] - rationale - gateway/tests/test_egress_approval.py
+- [[TestEgressApprovalAPI]] - code - gateway/tests/test_egress_approval.py
+- [[egress_approval.py]] - code - gateway/security/egress_approval.py
+- [[test_egress_approval.py]] - code - gateway/tests/test_egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +28,26 @@ members: 19
 TABLE source_file, type FROM #community/Community_1020
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 397]]
+- 6 edges to [[_COMMUNITY_Community 436]]
+- 6 edges to [[_COMMUNITY_Community 359]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 1021]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 874]]
+- 2 edges to [[_COMMUNITY_Community 1325]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+
+## Top bridge nodes
+- [[ApprovalMode]] - degree 21, connects to 9 communities
+- [[egress_approval.py]] - degree 11, connects to 5 communities
+- [[test_egress_approval.py]] - degree 10, connects to 4 communities
+- [[TestEgressApprovalAPI]] - degree 13, connects to 3 communities
+- [[ApprovalResult]] - degree 9, connects to 3 communities

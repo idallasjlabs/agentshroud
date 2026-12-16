@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 2035
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[appendLog()]] - code - .agents/skills/browser/browse.js
-- [[browse.js]] - code - .agents/skills/browser/browse.js
-- [[browserFetch()]] - code - .agents/skills/browser/browse.js
-- [[fs]] - code - .agents/skills/browser/browse.js
-- [[path]] - code - .agents/skills/browser/browse.js
-- [[{ chromium }]] - code - .agents/skills/browser/browse.js
+- [[gog]] - document - skills/openclaw/gog/SKILL.md
+- [[gog CLI (Google Workspace)]] - concept - skills/openclaw/gog/SKILL.md
+- [[gogSKILL]] - document - skills/openclaw/gog/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

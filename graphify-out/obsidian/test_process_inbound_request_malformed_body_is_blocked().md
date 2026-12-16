@@ -15,7 +15,7 @@ tags:
 - [[A2AProxy]] - `uses` [INFERRED]
 - [[An unparseable request must be rejected through the same…]] - `rationale_for` [EXTRACTED]
 - [[_StubForwarder_2]] - `references` [EXTRACTED]
-- [[asyncio_87]] - `references` [EXTRACTED]
+- [[asyncio_56]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

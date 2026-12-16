@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/graphify/references/transcribe.md
 
 ## Connections
-- [[graphify reference transcribe video and audio_2]] - `contains` [EXTRACTED]
+- [[graphify reference transcribe video and audio_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

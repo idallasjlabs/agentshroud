@@ -12,15 +12,15 @@ tags:
 # Himalaya Email CLI
 
 ## Connections
-- [[Attachments]] - `contains` [EXTRACTED]
-- [[Common Operations_1]] - `contains` [EXTRACTED]
+- [[Attachments_1]] - `contains` [EXTRACTED]
+- [[Common Operations]] - `contains` [EXTRACTED]
 - [[Configuration Setup]] - `contains` [EXTRACTED]
-- [[Debugging]] - `contains` [EXTRACTED]
+- [[Debugging_1]] - `contains` [EXTRACTED]
 - [[Multiple Accounts_1]] - `contains` [EXTRACTED]
 - [[Output Formats]] - `contains` [EXTRACTED]
-- [[Prerequisites]] - `contains` [EXTRACTED]
-- [[References]] - `contains` [EXTRACTED]
-- [[Tips_1]] - `contains` [EXTRACTED]
+- [[Prerequisites_15]] - `contains` [EXTRACTED]
+- [[References_8]] - `contains` [EXTRACTED]
+- [[Tips_4]] - `contains` [EXTRACTED]
 - [[himalayaSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Himalaya_Email_CLI

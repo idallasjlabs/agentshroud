@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "code"
-community: "installer.py"
+community: "detect_runtime"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/installerpy
+  - community/detect_runtime
 ---
 
 # get_security_comparison()
@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[dot-test_security_comparison()]] - `calls` [EXTRACTED]
 - [[Return a comparison dict {feature_name {runtime supported}}.]] - `rationale_for` [EXTRACTED]
-- [[api.py_2]] - `imports` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
 - [[get_runtimes()]] - `calls` [EXTRACTED]
 - [[get_status()]] - `calls` [EXTRACTED]
-- [[installer.py]] - `imports` [EXTRACTED]
-- [[security.py_2]] - `contains` [EXTRACTED]
+- [[installer.py_2]] - `imports` [EXTRACTED]
+- [[security.py]] - `contains` [EXTRACTED]
 - [[security_report()]] - `calls` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/installerpy
+#graphify/code #graphify/EXTRACTED #community/detect_runtime

@@ -1,33 +1,26 @@
 ---
 type: community
-members: 20
+members: 13
 ---
 
 # Community 985
 
-**Members:** 20 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[A. AWS Glue Jobs_2]] - document - .cursor/agents/i-qa.md
-- [[B. AWS Step Functions_2]] - document - .cursor/agents/i-qa.md
-- [[C. AWS Athena_2]] - document - .cursor/agents/i-qa.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_2]] - document - .cursor/agents/i-qa.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_2]] - document - .cursor/agents/i-qa.md
-- [[F. IAM Policies_2]] - document - .cursor/agents/i-qa.md
-- [[G. Tailscale  Network_2]] - document - .cursor/agents/i-qa.md
-- [[General Rules_2]] - document - .cursor/agents/i-qa.md
-- [[H. Service Control for Production Testing_2]] - document - .cursor/agents/i-qa.md
-- [[H.1 Pause Glue Jobs Before Testing_2]] - document - .cursor/agents/i-qa.md
-- [[H.2 Pause Step Functions Before Testing_2]] - document - .cursor/agents/i-qa.md
-- [[H.3 Database Tables for Test Data_2]] - document - .cursor/agents/i-qa.md
-- [[H.4 Cleanup Verification Checklist_2]] - document - .cursor/agents/i-qa.md
-- [[Objective_5]] - document - .cursor/agents/i-qa.md
-- [[Output Format_35]] - document - .cursor/agents/i-qa.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_2]] - document - .cursor/agents/i-qa.md
-- [[Role_100]] - document - .cursor/agents/i-qa.md
-- [[Skill Quality Assurance (QA)_2]] - document - .cursor/agents/i-qa.md
-- [[Testing Hierarchy_2]] - document - .cursor/agents/i-qa.md
-- [[i-qa_1]] - document - .cursor/agents/i-qa.md
+- [[AgentShroud Typography Guidelines]] - document - branding/typography/typography.md
+- [[Do's_1]] - document - branding/typography/typography.md
+- [[Don'ts_1]] - document - branding/typography/typography.md
+- [[Font Families]] - document - branding/typography/typography.md
+- [[Font Weights]] - document - branding/typography/typography.md
+- [[Inter Typeface (Primary)]] - concept - branding/typography/typography.md
+- [[JetBrains Mono Typeface (Monospace)]] - concept - branding/typography/typography.md
+- [[Letter Spacing]] - document - branding/typography/typography.md
+- [[Line Heights]] - document - branding/typography/typography.md
+- [[Monospace (CodeTechnical)]] - document - branding/typography/typography.md
+- [[Primary Typeface]] - document - branding/typography/typography.md
+- [[Usage Guidelines_3]] - document - branding/typography/typography.md
+- [[typography]] - document - branding/typography/typography.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,3 +28,12 @@ members: 20
 TABLE source_file, type FROM #community/Community_985
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1364]]
+- 1 edge to [[_COMMUNITY_Community 1943]]
+- 1 edge to [[_COMMUNITY_Community 1944]]
+
+## Top bridge nodes
+- [[AgentShroud Typography Guidelines]] - degree 8, connects to 2 communities
+- [[typography]] - degree 4, connects to 1 community

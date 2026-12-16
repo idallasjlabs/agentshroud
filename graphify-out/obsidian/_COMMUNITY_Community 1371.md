@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1371
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[incident-response Skill (stub)]] - document - .agents/skills/i-incident-response/SKILL.md
-- [[kaizen Skill (stub)]] - document - .agents/skills/i-kaizen/SKILL.md
-- [[kanban Skill (stub)]] - document - .agents/skills/i-kanban/SKILL.md
+- [[AgentShroud — Collaborator Knowledge Base]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Collaboration Guidelines]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Contact_2]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Project Goals_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[What Does It Do]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[What is AgentShroud_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Who Can Use It]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[workspacePUBLIC-INFO]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "lifespan"
+community: "_DropInvalidHTTPRequestFilter"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespan
+  - community/_DropInvalidHTTPRequestFilter
 ---
 
 # .filter()
 
 ## Connections
-- [[LogRecord]] - `references` [EXTRACTED]
+- [[LogRecord_1]] - `references` [EXTRACTED]
 - [[_DropInvalidHTTPRequestFilter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespan
+#graphify/code #graphify/EXTRACTED #community/_DropInvalidHTTPRequestFilter

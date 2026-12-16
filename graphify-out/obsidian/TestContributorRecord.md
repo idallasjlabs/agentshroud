@@ -12,7 +12,7 @@ tags:
 # TestContributorRecord
 
 ## Connections
-- [[dot-test_construction()_1]] - `method` [EXTRACTED]
+- [[dot-test_construction()]] - `method` [EXTRACTED]
 - [[ContributorRecord]] - `uses` [INFERRED]
 - [[Platform]] - `uses` [INFERRED]
 - [[UserRole]] - `uses` [INFERRED]

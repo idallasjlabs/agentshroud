@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-ui/SKILL.md
 
 ## Connections
-- [[Skill UI Expert (UI)_1]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI

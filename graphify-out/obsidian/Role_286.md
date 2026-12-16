@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tdd/SKILL.md"
+source_file: ".agents/agents/i-production.md"
 type: "document"
-community: "Community 761"
-location: "L7"
+community: "Community 733"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_761
+  - community/Community_733
 ---
 
 # Role
 
 ## Connections
-- [[Skill Test-Driven Development (TDD)_7]] - `contains` [EXTRACTED]
+- [[Skill Incident Response (INCIDENT)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_761
+#graphify/document #graphify/EXTRACTED #community/Community_733

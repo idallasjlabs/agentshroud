@@ -1,20 +1,18 @@
 ---
-source_file: "gateway/security/resource_guard.py"
+source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "ResourceGuard"
-location: "L88"
+community: "AuditStore"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceGuard
+  - community/AuditStore
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-_get_disk_io_stats()]] - `calls` [EXTRACTED]
-- [[dot-_start_monitoring_task()]] - `calls` [EXTRACTED]
-- [[ResourceGuard]] - `method` [EXTRACTED]
-- [[ResourceLimits]] - `calls` [EXTRACTED]
+- [[AuditStore]] - `method` [EXTRACTED]
+- [[Path_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceGuard
+#graphify/code #graphify/EXTRACTED #community/AuditStore

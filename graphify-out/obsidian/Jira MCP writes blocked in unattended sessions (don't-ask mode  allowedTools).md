@@ -11,7 +11,6 @@ tags:
 # Jira MCP writes blocked in unattended sessions (don't-ask mode / allowedTools)
 
 ## Connections
-- [[sunday-upgrade.sh]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-22]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-23-20260923-1400]] - `references` [EXTRACTED]
 - [[upgrade-2026-09-23]] - `references` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/security/metadata_guard.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "middleware.py"
-location: "L39"
+community: "ServiceManager"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/ServiceManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[MetadataGuard]] - `method` [EXTRACTED]
+- [[_FakeUnixSocket]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

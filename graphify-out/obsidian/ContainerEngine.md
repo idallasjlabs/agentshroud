@@ -12,7 +12,7 @@ tags:
 # ContainerEngine
 
 ## Connections
-- [[dot-_run()_3]] - `method` [EXTRACTED]
+- [[dot-_run()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-compose_down()_1]] - `method` [EXTRACTED]
 - [[dot-compose_up()_1]] - `method` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[dot-pull()_1]] - `method` [EXTRACTED]
 - [[dot-push()_1]] - `method` [EXTRACTED]
 - [[dot-rm()_1]] - `method` [EXTRACTED]
-- [[dot-stop()_6]] - `method` [EXTRACTED]
+- [[dot-stop()_1]] - `method` [EXTRACTED]
 - [[dot-unpause()_1]] - `method` [EXTRACTED]
 - [[dot-volume_create()_1]] - `method` [EXTRACTED]
 - [[dot-volume_rm()_1]] - `method` [EXTRACTED]
@@ -36,11 +36,11 @@ tags:
 - [[DockerEngine]] - `inherits` [EXTRACTED]
 - [[PodmanEngine]] - `inherits` [EXTRACTED]
 - [[Unified interface for container runtimes (Docker  Podman  Apple Containers).]] - `rationale_for` [EXTRACTED]
-- [[apple_engine.py_2]] - `imports` [EXTRACTED]
-- [[docker_engine.py_2]] - `imports` [EXTRACTED]
-- [[engine.py_2]] - `contains` [EXTRACTED]
+- [[apple_engine.py]] - `imports` [EXTRACTED]
+- [[docker_engine.py]] - `imports` [EXTRACTED]
+- [[engine.py]] - `contains` [EXTRACTED]
 - [[get_engine()]] - `uses` [INFERRED]
-- [[podman_engine.py_2]] - `imports` [EXTRACTED]
+- [[podman_engine.py]] - `imports` [EXTRACTED]
 - [[runtime__init__.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DockerEngine

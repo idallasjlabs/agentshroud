@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 1134
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[4.1 Per-bot egress allowlist completeness]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[4.2 Per-bot trust seeding]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[4.3 Per-bot CVE triage cron health]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[4.4 Hermes SOUL.md information disclosure posture]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[4.5 Hermes dashboard TCP forwarder — binding address]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[4.6 Cross-bot session isolation (FINDING BT-H1 — FIXED IN THIS PR)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[§4 — Hermes-Specific Section (NEW — first assessment)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[API Reference]] - document - docs/api/api-reference.md
+- [[AgentShroud v0.9.0_1]] - document - docs/api/integration-guide.md
+- [[AgentShroud v1.3.0_1]] - document - docs/api/api-reference.md
+- [[Authentication_2]] - document - docs/api/api-reference.md
+- [[Error responses]] - document - docs/api/api-reference.md
+- [[Example `GET managehealth`]] - document - docs/api/api-reference.md
+- [[Example `POST manageegress{request_id}approve`]] - document - docs/api/api-reference.md
+- [[Overview_18]] - document - docs/api/api-reference.md
+- [[Overview_19]] - document - docs/api/integration-guide.md
+- [[Source of truth_4]] - document - docs/api/api-reference.md
+- [[api-reference]] - document - docs/api/api-reference.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1004]]
+- 2 edges to [[_COMMUNITY_Community 417]]
+- 1 edge to [[_COMMUNITY_Community 1135]]
 
 ## Top bridge nodes
-- [[§4 — Hermes-Specific Section (NEW — first assessment)]] - degree 7, connects to 1 community
+- [[API Reference]] - degree 8, connects to 1 community
+- [[AgentShroud v1.3.0_1]] - degree 4, connects to 1 community
+- [[AgentShroud v0.9.0_1]] - degree 2, connects to 1 community

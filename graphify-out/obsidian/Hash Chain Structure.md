@@ -1,17 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md"
+source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "mcp_audit.py"
-location: "L61"
+community: "AgentShroud Audit Specification"
+location: "L146"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcp_auditpy
+  - community/AgentShroud_Audit_Specification
 ---
 
 # Hash Chain Structure
 
 ## Connections
-- [[mcp_audit.py_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Audit Specification]] - `contains` [EXTRACTED]
+- [[Block Structure]] - `contains` [EXTRACTED]
+- [[Chain Architecture]] - `contains` [EXTRACTED]
+- [[Genesis Block Specification]] - `contains` [EXTRACTED]
+- [[Hash Calculation Algorithm]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcp_auditpy
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Audit_Specification

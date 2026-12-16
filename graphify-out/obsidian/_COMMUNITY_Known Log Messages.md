@@ -12,7 +12,7 @@ members: 33
 - [[ClamAV `SelfCheck Database status OK.`]] - document - docs/runbooks/troubleshooting.md
 - [[ClamAV `Socket for clamd not found yet, retrying (N1800)...`]] - document - docs/runbooks/troubleshooting.md
 - [[ClamAV `WARNING Can't query current.cvd.clamav.net`  `ERROR Database update process failed`]] - document - docs/runbooks/troubleshooting.md
-- [[Common Issues_2]] - document - docs/runbooks/troubleshooting.md
+- [[Common Issues_1]] - document - docs/runbooks/troubleshooting.md
 - [[Container Keeps Restarting]] - document - docs/runbooks/troubleshooting.md
 - [[ContextGuard False Positive Collaborator Block]] - rationale - docs/project/TELEGRAM_ISSUES.md
 - [[Dashboard Not Loading]] - document - docs/runbooks/troubleshooting.md
@@ -40,7 +40,7 @@ members: 33
 - [[`health-monitor slackdefault health-monitor restarting (reason stale-socket)`]] - document - docs/runbooks/troubleshooting.md
 - [[`openclaw Non-fatal unhandled rejection (continuing) Error A request error occurred`]] - document - docs/runbooks/troubleshooting.md
 - [[`telegram autoSelectFamily=false (config)`  `fetch fallback forcing autoSelectFamily=false + dnsResultOrder=ipv4first`]] - document - docs/runbooks/troubleshooting.md
-- [[troubleshooting_46]] - document - docs/runbooks/troubleshooting.md
+- [[troubleshooting_21]] - document - docs/runbooks/troubleshooting.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,8 +50,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TELEGRAM_ISSUES]]
+- 1 edge to [[_COMMUNITY_AgentShroud Deployment & Troubleshooting Runbook]]
+- 1 edge to [[_COMMUNITY_TELEGRAM_ISSUES]]
 
 ## Top bridge nodes
-- [[troubleshooting_46]] - degree 5, connects to 1 community
+- [[troubleshooting_21]] - degree 5, connects to 1 community
 - [[ContextGuard False Positive Collaborator Block]] - degree 2, connects to 1 community

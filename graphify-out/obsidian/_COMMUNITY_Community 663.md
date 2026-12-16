@@ -1,28 +1,32 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 663
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Advanced Integrations]] - document - docs/planning/RELEASE-PLAN.md
-- [[Browser Extension_2]] - document - docs/planning/RELEASE-PLAN.md
-- [[Command Center — CLITUI (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Full Configuration System]] - document - docs/planning/RELEASE-PLAN.md
-- [[Infrastructure (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Integration Hub]] - document - docs/planning/RELEASE-PLAN.md
-- [[Mac Mini Onboarding]] - document - docs/planning/RELEASE-PLAN.md
-- [[Multi-Host Deployment_1]] - document - docs/planning/RELEASE-PLAN.md
-- [[Multi-Platform Container Support_1]] - document - docs/planning/RELEASE-PLAN.md
-- [[Personal Infrastructure Monitor]] - document - docs/planning/RELEASE-PLAN.md
-- [[SSH Chat Interface (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Secure Voice (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Security Hardening_1]] - document - docs/planning/RELEASE-PLAN.md
-- [[iOSmacOS Shortcuts_1]] - document - docs/planning/RELEASE-PLAN.md
-- [[v1.3.0 — Platform Expansion (53 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[.client()_7]] - code - gateway/tests/test_api_contract.py
+- [[.test_health_endpoint_unauthenticated()]] - code - gateway/tests/test_api_contract.py
+- [[.test_no_500_on_empty_requests()]] - code - gateway/tests/test_api_contract.py
+- [[.test_openapi_schema_is_valid()]] - code - gateway/tests/test_api_contract.py
+- [[.test_openapi_snapshot_matches_live_schema()]] - code - gateway/tests/test_api_contract.py
+- [[.test_protected_endpoints_reject_unauthenticated()]] - code - gateway/tests/test_api_contract.py
+- [[.test_version_consistency()]] - code - gateway/tests/test_api_contract.py
+- [[API contract tests. Validates the FastAPI OpenAPI schema and ensures - Version…]] - rationale - gateway/tests/test_api_contract.py
+- [[API endpoints should not return 500 on malformedempty requests.]] - rationale - gateway/tests/test_api_contract.py
+- [[API version in OpenAPI schema matches gateway package version.]] - rationale - gateway/tests/test_api_contract.py
+- [[Create a FastAPI test client.]] - rationale - gateway/tests/test_api_contract.py
+- [[Healthstatus endpoint must be accessible without authentication.]] - rationale - gateway/tests/test_api_contract.py
+- [[OpenAPI schema and version consistency tests.]] - rationale - gateway/tests/test_api_contract.py
+- [[OpenAPI schema endpoint returns valid JSON schema.]] - rationale - gateway/tests/test_api_contract.py
+- [[Protected API endpoints must reject requests without auth tokens.]] - rationale - gateway/tests/test_api_contract.py
+- [[TestOpenAPIContract]] - code - gateway/tests/test_api_contract.py
+- [[The committed gatewayopenapi.json snapshot must match the live schema. This is…]] - rationale - gateway/tests/test_api_contract.py
+- [[fixture_139]] - code
+- [[test_api_contract.py]] - code - gateway/tests/test_api_contract.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 406]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[v1.3.0 — Platform Expansion (53 items)]] - degree 15, connects to 1 community
+- [[.client()_7]] - degree 4, connects to 1 community

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "code"
-community: "PassthroughPipeline"
-location: "L5450"
+community: "TestMultiBotContextvarRouting"
+location: "L243"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PassthroughPipeline
+  - graphify/INFERRED
+  - community/TestMultiBotContextvarRouting
 ---
 
 # fake_urlopen()
 
 ## Connections
-- [[dot-test_self_diagnostic_dedupe_handles_missing_update_id_different_messages()]] - `contains` [EXTRACTED]
+- [[dot-test_send_telegram_text_falls_back_to_default_token()]] - `indirect_call` [INFERRED]
+- [[dot-test_send_telegram_text_uses_inbound_token()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PassthroughPipeline
+#graphify/code #graphify/INFERRED #community/TestMultiBotContextvarRouting

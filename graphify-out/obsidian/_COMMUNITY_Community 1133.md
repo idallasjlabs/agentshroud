@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 1133
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AgentShroud Post-v1.0.0 Roadmap]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Apple Platform Integration]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Apple Watch Support]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Control Center Widget (iPhone + macOS)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Implementation Notes_1]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[Push Notifications (iPhone + Mac + Apple Watch)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
-- [[ROADMAP-POST-v1.0]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Daedalus — Concept Illustrator_3]] - document - .agents/skills/daedalus/SKILL.md
+- [[Input Requirements_17]] - document - .agents/skills/daedalus/SKILL.md
+- [[Output Format_31]] - document - .agents/skills/daedalus/SKILL.md
+- [[Persona_11]] - document - .agents/skills/daedalus/SKILL.md
+- [[Quality Checklist_17]] - document - .agents/skills/daedalus/SKILL.md
+- [[Role_58]] - document - .agents/skills/daedalus/SKILL.md
+- [[System Prompt_11]] - document - .agents/skills/daedalus/SKILL.md
+- [[architecture.puml (PlantUML)_1]] - document - .agents/skills/daedalus/SKILL.md
+- [[daedalusSKILL]] - document - .agents/skills/daedalus/SKILL.md
+- [[diagramsREADME_1]] - document - .agents/skills/daedalus/SKILL.md
+- [[flow.mmd (Mermaid)_1]] - document - .agents/skills/daedalus/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

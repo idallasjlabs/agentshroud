@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 41"
-location: "L369"
+community: "Community 24"
+location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_24
 ---
 
 # test_issuer_mismatch_refuses_keys()
@@ -15,4 +15,4 @@ tags:
 - [[_provider()]] - `calls` [EXTRACTED]
 - [[test_edge_service_routes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_24

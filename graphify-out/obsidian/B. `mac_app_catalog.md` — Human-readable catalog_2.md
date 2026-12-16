@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/mac-app-discovery.md"
+source_file: ".agents/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 848"
+community: "Community 474"
 location: "L304"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_848
+  - community/Community_474
 ---
 
 # B. `mac_app_catalog.md` — Human-readable catalog
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 5 — Output Generation_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_848
+#graphify/document #graphify/EXTRACTED #community/Community_474

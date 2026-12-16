@@ -1,22 +1,16 @@
 ---
 type: community
-members: 9
+members: 3
 ---
 
 # Community 1967
 
-**Members:** 9 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[_connectionHtml()]] - code - gateway/soc/static/soc.js
-- [[_deploymentHtml()]] - code - gateway/soc/static/soc.js
-- [[_edgeKillBtn()]] - code - gateway/soc/static/soc.js
-- [[_edgeUnkillBtn()]] - code - gateway/soc/static/soc.js
-- [[_esc()_1]] - code - gateway/soc/static/soc.js
-- [[_loadAgents()]] - code - gateway/soc/static/soc.js
-- [[_loadEdge()]] - code - gateway/soc/static/soc.js
-- [[_renderActivityLog()]] - code - gateway/soc/static/soc.js
-- [[_statusBadge()]] - code - gateway/soc/static/soc.js
+- [[OpenClaw cron Collaborator Daily Digest]] - code - docker/bots/openclaw/config/cron/jobs.json
+- [[OpenClaw cron Collaborator Report - Evening]] - code - docker/bots/openclaw/config/cron/jobs.json
+- [[OpenClaw cron Collaborator Report - Morning (Telegram HTML, PII filter rules)]] - code - docker/bots/openclaw/config/cron/jobs.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,16 +18,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1967
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 917]]
-- 1 edge to [[_COMMUNITY_Community 2342]]
-- 1 edge to [[_COMMUNITY_Community 2049]]
-
-## Top bridge nodes
-- [[_esc()_1]] - degree 11, connects to 3 communities
-- [[_loadEdge()]] - degree 5, connects to 3 communities
-- [[_loadAgents()]] - degree 5, connects to 2 communities
-- [[_deploymentHtml()]] - degree 4, connects to 1 community
-- [[_renderActivityLog()]] - degree 2, connects to 1 community

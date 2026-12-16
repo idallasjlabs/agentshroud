@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1504
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[sunday-upgrade-report.sh]] - code - scripts/hermes-cron/sunday-upgrade-report.sh
-- [[sunday-upgrade-report.sh script]] - code - scripts/hermes-cron/sunday-upgrade-report.sh
+- [[.test_returns_false_for_empty_dir()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_returns_false_for_missing_dir()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_returns_false_for_stale_file()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_returns_true_for_fresh_file()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_three_zero_failures_no_report_on_disk()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestIsFresh]] - code - gateway/tests/test_scorecard_scoring.py
+- [[_mock_empty_dir()]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,15 @@ members: 2
 TABLE source_file, type FROM #community/Community_1504
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 1243]]
+- 2 edges to [[_COMMUNITY_Community 1174]]
+- 2 edges to [[_COMMUNITY_Community 880]]
+
+## Top bridge nodes
+- [[TestIsFresh]] - degree 5, connects to 1 community
+- [[_mock_empty_dir()]] - degree 3, connects to 1 community
+- [[.test_returns_false_for_missing_dir()]] - degree 2, connects to 1 community
+- [[.test_returns_false_for_stale_file()]] - degree 2, connects to 1 community
+- [[.test_returns_true_for_fresh_file()]] - degree 2, connects to 1 community

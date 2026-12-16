@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/runtime/engine.py"
+source_file: "gateway/runtime/podman_engine.py"
 type: "code"
-community: "DockerEngine"
-location: "L56"
+community: "PodmanEngine"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DockerEngine
+  - community/PodmanEngine
 ---
 
 # .build()
 
 ## Connections
-- [[Build an image. Returns the image idtag.]] - `rationale_for` [EXTRACTED]
-- [[ContainerEngine]] - `method` [EXTRACTED]
+- [[PodmanEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/EXTRACTED #community/PodmanEngine

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/soc/auth.py"
+source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "soc/router.py"
-location: "L159"
+community: "FakeCaller"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/FakeCaller
 ---
 
 # .is_owner()
 
 ## Connections
-- [[SCLCaller]] - `method` [EXTRACTED]
+- [[FakeCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/FakeCaller

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2198
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[9. Multi-Agent Orchestration Rules]] - document - .github/copilot-instructions.md
-- [[Decision Authority]] - document - .github/copilot-instructions.md
-- [[Role Hierarchy]] - document - .github/copilot-instructions.md
+- [[.test_common_tools_not_filtered()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that common English words are not filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1654]]
+- 1 edge to [[_COMMUNITY_Community 1410]]
 
 ## Top bridge nodes
-- [[9. Multi-Agent Orchestration Rules]] - degree 3, connects to 1 community
+- [[.test_common_tools_not_filtered()]] - degree 2, connects to 1 community

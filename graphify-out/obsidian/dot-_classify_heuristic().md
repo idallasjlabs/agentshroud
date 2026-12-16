@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "code"
-community: "TestHeuristicClassifier"
+community: "HeuristicClassifier"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHeuristicClassifier
+  - community/HeuristicClassifier
 ---
 
 # ._classify_heuristic()
@@ -20,4 +20,4 @@ tags:
 - [[Heuristic-based classification using multi-signal analysis.]] - `rationale_for` [EXTRACTED]
 - [[HeuristicClassifier]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHeuristicClassifier
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

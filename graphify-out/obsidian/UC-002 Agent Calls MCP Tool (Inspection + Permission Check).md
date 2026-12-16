@@ -12,6 +12,6 @@ tags:
 # UC-002: Agent Calls MCP Tool (Inspection + Permission Check)
 
 ## Connections
-- [[Use Cases]] - `contains` [EXTRACTED]
+- [[Use Cases_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Use_Cases

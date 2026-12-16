@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-atlas.agent.md"
+source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
 type: "document"
 community: "Atlas — Curriculum Architect"
-location: "L143"
+location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED

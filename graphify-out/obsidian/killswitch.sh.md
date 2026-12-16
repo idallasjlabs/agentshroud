@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[confirm()]] - `defines` [EXTRACTED]
 - [[killswitch.sh script]] - `contains` [EXTRACTED]
-- [[usage()_3]] - `defines` [EXTRACTED]
+- [[usage()_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/killswitchsh

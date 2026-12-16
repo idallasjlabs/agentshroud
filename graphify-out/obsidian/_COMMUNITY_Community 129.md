@@ -1,55 +1,58 @@
 ---
 type: community
-members: 42
+members: 45
 ---
 
 # Community 129
 
-**Members:** 42 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[LLMProxy._apply_filters]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._build_timeout_fallback_response]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._emit_failover_notice]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._enforce_tool_acl]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._failover_request]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._filter_outbound]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._filter_outbound_streaming]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._filter_streaming_event]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._forward_request]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._get_local_model]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._get_local_secondary_model]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._is_connect_error]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._is_local_oom]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._local_backend_headers]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._local_backend_unavailable_response]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._local_failover_base]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._local_secondary_failover_request]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._normalize_local_model]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._record_failover_event]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._scan_inbound]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._scan_request_data]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._strip_fieldflare_unsupported_fields]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._suppress_qwen3_thinking]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy._widen_optional_tool_param_types]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy.proxy_messages (non-streaming)]] - code - gateway/proxy/llm_proxy.py
-- [[LLMProxy.proxy_messages_streaming]] - code - gateway/proxy/llm_proxy.py
-- [[LOCAL_MODEL_ROUTES]] - code - gateway/proxy/llm_proxy.py
-- [[Rapid-MLX host.docker.internal trusted-hosts fix (local-llms repo)]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[Root cause Nemotron in-band reasoning + Qwen-only no_think suffix]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
-- [[_LOCAL_BACKEND_HINTS]] - code - gateway/proxy/llm_proxy.py
-- [[_telegram_send]] - code - docker/bots/hermes/start.sh
-- [[google_api_proxy]] - code - gateway/ingest_api/main.py
-- [[ollama_api_proxy]] - code - gateway/ingest_api/main.py
-- [[test_fieldflare_route_strips_unsupported_fields_non_streaming]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_route_strips_unsupported_fields_streaming]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_drops_parallel_tool_calls_true_and_false]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_rewrites_named_tool_choice_object_to_auto]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_rewrites_required_tool_choice_to_auto]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_triggers_secondary_failover]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_non_fieldflare_local_route_keeps_fields]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_omlx_deepseek_renamed_to_real_catalog_id]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_streaming_connect_failure_keeps_in_stream_error_frame]] - code - gateway/tests/test_llm_proxy.py
+- [[.__init__()_77]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._classify_risk()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._domain_matches()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._init_browser()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._load_config()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._log_action()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._log_security_event()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._requires_approval()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._take_screenshot()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[._validate_url()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[.click()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[.close()_4]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[.extract()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[.fill_field()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[.get_audit_log()_6]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[.navigate()_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[CLI interface for SecureBrowser_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Check if action requires approval Security Approval queue integration_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Check if domain matches pattern (supports wildcards)_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Classify action risk level Security Determines if approval is needed_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Clean up browser resources_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Click an element Security Risk classification for destructive actions_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Enum_18]] - code
+- [[Exception_7]] - code
+- [[Extract data from page Security No credential extraction allowed_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Fill a single form field Security Risk classification, approval for sensitive…_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Initialize browser with security settings_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Load security configuration_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Log browser action to audit trail_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Log security-related events_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Navigate to URL Security URL validation, audit logging_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Raised when security policy is violated_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Return complete audit log_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Risk classification for browser actions_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[RiskLevel_3]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Secure browser automation with enterprise controls Security guarantees - Only…_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[SecureBrowser_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Security configuration for browser automation_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[SecurityConfig_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[SecurityError_2]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Take screenshot and save to audit directory_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[Validate URL against allowlistblocklist Security This is the primary URL…_2]] - rationale - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[main()_12]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
+- [[openclawskillsi-browserscriptsbrowse.py]] - code - docker/config/openclaw/skills/i-browser/scripts/browse.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,16 +60,3 @@ members: 42
 TABLE source_file, type FROM #community/Community_129
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 1278]]
-- 3 edges to [[_COMMUNITY_Community 290]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 190]]
-
-## Top bridge nodes
-- [[LLMProxy.proxy_messages_streaming]] - degree 19, connects to 2 communities
-- [[test_streaming_connect_failure_keeps_in_stream_error_frame]] - degree 3, connects to 2 communities
-- [[LLMProxy.proxy_messages (non-streaming)]] - degree 26, connects to 1 community
-- [[LLMProxy._normalize_local_model]] - degree 6, connects to 1 community
-- [[LOCAL_MODEL_ROUTES]] - degree 4, connects to 1 community

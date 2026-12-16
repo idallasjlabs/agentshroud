@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Skill: MCP Tools Usage (MCP-TOOLS)
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-agentsskillsi-mcpmSKILL]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[1. GitHub MCP]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[2. Atlassian MCP (Jira + Confluence)]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[3. AWS API MCP]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Available MCP Servers]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Role_17]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)]] - document - .agents/skills/i-mcpm/SKILL.md
+- [[1. GitHub MCP_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[2. Atlassian MCP (Jira + Confluence)_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[3. AWS API MCP_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Authentication Issues_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Available MCP Servers_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Common Errors_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[MCP Troubleshooting_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Role_36]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_2]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[openclawskillsi-mcpmSKILL]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_10. Troubleshooting]]
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[Skill MCP Tools Usage (MCP-TOOLS)]] - degree 6, connects to 2 communities
+- [[Skill MCP Tools Usage (MCP-TOOLS)_2]] - degree 5, connects to 1 community

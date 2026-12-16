@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-mcpm.md"
+source_file: ".github/agents/i-mcpm.agent.md"
 type: "document"
-community: "Community 1936"
-location: "L128"
+community: "Community 1252"
+location: "L131"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1936
+  - community/Community_1252
 ---
 
 # MCP Troubleshooting
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Authentication Issues_2]] - `contains` [EXTRACTED]
 - [[Common Errors_2]] - `contains` [EXTRACTED]
-- [[Skill MCP Tools Usage (MCP-TOOLS)_2]] - `contains` [EXTRACTED]
+- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1936
+#graphify/document #graphify/EXTRACTED #community/Community_1252

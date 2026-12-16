@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[Build Process]] - `contains` [EXTRACTED]
 - [[Config Defaults (Baked In)]] - `contains` [EXTRACTED]
-- [[Directory Structure_1]] - `contains` [EXTRACTED]
+- [[Directory Structure]] - `contains` [EXTRACTED]
 - [[Dockerfile.bot]] - `contains` [EXTRACTED]
 - [[Image Labels (OCI)_1]] - `contains` [EXTRACTED]
 - [[Pre-installed Tools_1]] - `contains` [EXTRACTED]
-- [[Related Notes_23]] - `contains` [EXTRACTED]
+- [[Related Notes_11]] - `contains` [EXTRACTED]
 - [[Scripts Copied to `usrlocalbin`]] - `contains` [EXTRACTED]
 - [[Security Patches Applied at Build Time]] - `contains` [EXTRACTED]
 - [[TODO (from source)]] - `contains` [EXTRACTED]

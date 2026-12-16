@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1159
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AGENTSHROUD standard character mark]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Class 42 — Software as a Service (SaaS)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Class 9 — Computer Software]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Class 9 — Downloadable Computer Software]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Filing Basis (Section 1(a) Use in Commerce  1(b) Intent to Use)]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[SECTION 3 GOODS AND SERVICES]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[.__init__()_172]] - code - gateway/security/intel_report.py
+- [[._load_latest_file()]] - code - gateway/security/intel_report.py
+- [[.load_latest()]] - code - gateway/security/intel_report.py
+- [[.save()_2]] - code - gateway/security/intel_report.py
+- [[Exception_17]] - code
+- [[Load the most recently saved report. Args verify If True, raise…]] - rationale - gateway/security/intel_report.py
+- [[Path_42]] - code
+- [[Persist report to the store, linking it to the previous report. Sets…]] - rationale - gateway/security/intel_report.py
+- [[Raised when a loaded report fails its hash integrity check.]] - rationale - gateway/security/intel_report.py
+- [[ReportIntegrityError]] - code - gateway/security/intel_report.py
+- [[Return the most recent JSON file in the store, or None.]] - rationale - gateway/security/intel_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 704]]
+- 5 edges to [[_COMMUNITY_Community 360]]
+- 4 edges to [[_COMMUNITY_Community 229]]
 
 ## Top bridge nodes
-- [[SECTION 3 GOODS AND SERVICES]] - degree 3, connects to 1 community
+- [[ReportIntegrityError]] - degree 6, connects to 2 communities
+- [[.load_latest()]] - degree 5, connects to 2 communities
+- [[.save()_2]] - degree 5, connects to 2 communities
+- [[._load_latest_file()]] - degree 5, connects to 1 community
+- [[.__init__()_172]] - degree 2, connects to 1 community

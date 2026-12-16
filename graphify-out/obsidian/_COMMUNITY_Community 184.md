@@ -1,47 +1,53 @@
 ---
 type: community
-members: 34
+members: 40
 ---
 
 # Community 184
 
-**Members:** 34 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[.__len__()]] - code - gateway/proxy/mcp_audit.py
-- [[._compute_chain_hash()]] - code - gateway/proxy/mcp_audit.py
-- [[.entries()]] - code - gateway/proxy/mcp_audit.py
-- [[.generate_report()]] - code - gateway/proxy/mcp_audit.py
-- [[.get_blocked_entries()]] - code - gateway/proxy/mcp_audit.py
-- [[.get_entries_for_agent()]] - code - gateway/proxy/mcp_audit.py
-- [[.get_entries_for_server()]] - code - gateway/proxy/mcp_audit.py
-- [[.get_entries_for_tool()]] - code - gateway/proxy/mcp_audit.py
-- [[.get_failed_entries()]] - code - gateway/proxy/mcp_audit.py
-- [[.last_hash()]] - code - gateway/proxy/mcp_audit.py
-- [[.log_tool_call()]] - code - gateway/proxy/mcp_audit.py
-- [[.log_tool_result()]] - code - gateway/proxy/mcp_audit.py
-- [[.start_call()]] - code - gateway/proxy/mcp_audit.py
-- [[.test_default_window_is_10k()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_report_total_reflects_all_appended()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_tamper_in_retained_window_detected()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_verify_chain_valid_after_wrap()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_window_capped_at_max_entries()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.total_appended()]] - code - gateway/proxy/mcp_audit.py
-- [[.verify_chain()]] - code - gateway/proxy/mcp_audit.py
-- [[A single MCP tool call audit entry.]] - rationale - gateway/proxy/mcp_audit.py
-- [[Any_25]] - code - gateway/proxy/mcp_audit.py
-- [[Audit trail for MCP tool calls, integrated with SHA-256 hash chain.]] - rationale - gateway/proxy/mcp_audit.py
-- [[Compute hash chain values. Returns (content_hash, chain_hash).]] - rationale - gateway/proxy/mcp_audit.py
-- [[Generate an MCP audit report summary.]] - rationale - gateway/proxy/mcp_audit.py
-- [[In-memory MCP audit window must be bounded (mirrors AuditChain).]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Log an incoming MCP tool result.]] - rationale - gateway/proxy/mcp_audit.py
-- [[Log an outgoing MCP tool call.]] - rationale - gateway/proxy/mcp_audit.py
-- [[MCPAuditEntry]] - code - gateway/proxy/mcp_audit.py
-- [[MCPAuditTrail]] - code - gateway/proxy/mcp_audit.py
-- [[Record the start time of a tool call for duration tracking.]] - rationale - gateway/proxy/mcp_audit.py
-- [[TestAuditTrailBounded]] - code - gateway/tests/test_mcp_proxy.py
-- [[Verify integrity of the retained MCP audit hash-chain window.          Anchors a]] - rationale - gateway/proxy/mcp_audit.py
-- [[audit()]] - code - gateway/tests/test_mcp_proxy.py
+- [[Deep Hardening Release]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Acknowledgments]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Breaking Changes and Migration]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Deployment and Operations]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Executive Summary_4]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Installation and Upgrade Instructions]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Known Issues and Limitations]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Latency Measurements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Performance Benchmarks]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Release Notes - AgentShroud v0.9.0]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Security Enhancements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Security Module Performance]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Support and Resources]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Testing and Quality Assurance]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[Throughput Improvements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[What's New in v0.9.0]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[release-notes-v0.9.0]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[⚠️ Breaking Changes]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[⚡ Performance Optimizations]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🏁 Quick Start]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🏗️ Repository and Code Organization]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🏢 Enterprise Partners]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🐛 Known Issues]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[👥 Contributors]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[📈 Future Enhancements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[📊 Monitoring and Observability]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[📋 System Requirements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[📖 Documentation]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[📚 Comprehensive Documentation Suite]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🔄 Migration Guide]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🔍 Advanced Audit Capabilities]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🔒 Deep Security Hardening]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🔒 Security Research]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🔒 Security Testing]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🔧 Troubleshooting]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🚀 Enhanced Deployment Options]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🛡️ Vulnerability Remediation]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🤖 AI-Powered Security]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🤝 Community and Support]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[🧪 Test Coverage Excellence]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,19 +55,3 @@ members: 34
 TABLE source_file, type FROM #community/Community_184
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 64]]
-- 24 edges to [[_COMMUNITY_Community 132]]
-- 11 edges to [[_COMMUNITY_Community 54]]
-- 8 edges to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 965]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 1290]]
-
-## Top bridge nodes
-- [[MCPAuditTrail]] - degree 90, connects to 8 communities
-- [[TestAuditTrailBounded]] - degree 20, connects to 4 communities
-- [[MCPAuditEntry]] - degree 11, connects to 1 community
-- [[audit()]] - degree 2, connects to 1 community

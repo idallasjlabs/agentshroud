@@ -16,7 +16,7 @@ tags:
 - [[KillSwitchMonitor]] - `contains` [EXTRACTED]
 - [[killswitch_config.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[test_killswitch_monitor.py]] - `imports_from` [EXTRACTED]
 - [[test_killswitch_monitor_behavior.py]] - `imports_from` [EXTRACTED]
 

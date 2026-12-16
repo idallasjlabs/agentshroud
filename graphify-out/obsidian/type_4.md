@@ -1,17 +1,17 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "allowed_hours"
-location: "L61"
+community: "dlp"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/allowed_hours
+  - community/dlp
 ---
 
 # type
 
 ## Connections
-- [[allowed_hours]] - `contains` [EXTRACTED]
+- [[min_confidence]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/allowed_hours
+#graphify/code #graphify/EXTRACTED #community/dlp

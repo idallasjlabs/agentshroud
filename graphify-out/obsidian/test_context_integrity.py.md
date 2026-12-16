@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "code"
-community: "context_guard.py"
+community: "ContextGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/context_guardpy
+  - community/ContextGuard
 ---
 
 # test_context_integrity.py
@@ -21,8 +21,8 @@ tags:
 - [[_make_segment()]] - `contains` [EXTRACTED]
 - [[context_guard.py]] - `imports_from` [EXTRACTED]
 - [[context_integrity.py]] - `imports_from` [EXTRACTED]
-- [[guard()]] - `contains` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[guard()_1]] - `contains` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 - [[scorer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/context_guardpy
+#graphify/code #graphify/EXTRACTED #community/ContextGuard

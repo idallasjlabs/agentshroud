@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Action]] - `contains` [EXTRACTED]
-- [[Enum]] - `imports_from` [EXTRACTED]
+- [[Enum_38]] - `imports_from` [EXTRACTED]
 - [[PermissionResult]] - `contains` [EXTRACTED]
 - [[RBAC Manager - Role-Based Access Control Core Implements role-based access…]] - `rationale_for` [EXTRACTED]
 - [[RBACConfig]] - `imports` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[Resource]] - `contains` [EXTRACTED]
 - [[Role]] - `imports` [EXTRACTED]
 - [[ToolTier]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[socauth.py]] - `imports_from` [EXTRACTED]
 - [[socrouter.py]] - `imports_from` [EXTRACTED]

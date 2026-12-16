@@ -1,8 +1,8 @@
 ---
-source_file: ".github/agents/i-production.agent.md"
+source_file: ".agents/agents/i-production.md"
 type: "document"
 community: "Phase 3: MITIGATE (Rollback First!)"
-location: "L112"
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED

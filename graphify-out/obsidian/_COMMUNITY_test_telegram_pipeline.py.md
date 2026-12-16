@@ -29,9 +29,9 @@ members: 27
 - [[TestOutboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
 - [[_getUpdates_response()]] - code - gateway/tests/test_telegram_pipeline.py
 - [[_make_pipeline_result()]] - code - gateway/tests/test_telegram_pipeline.py
-- [[_make_proxy()_3]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_proxy()_2]] - code - gateway/tests/test_telegram_pipeline.py
 - [[_make_update()_2]] - code - gateway/tests/test_telegram_pipeline.py
-- [[asyncio_68]] - code
+- [[asyncio_52]] - code
 - [[fake_forward()_3]] - code - gateway/tests/test_telegram_pipeline.py
 - [[sendMessageDraft must be suppressed to prevent draft flicker leaks.]] - rationale - gateway/tests/test_telegram_pipeline.py
 - [[test_telegram_pipeline.py]] - code - gateway/tests/test_telegram_pipeline.py
@@ -45,14 +45,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_test_e2e_proxy.py]]
 - 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 2 edges to [[_COMMUNITY_AuditChain]]
+- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 2 edges to [[_COMMUNITY_PipelineResult]]
 - 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
 
 ## Top bridge nodes
-- [[test_telegram_pipeline.py]] - degree 18, connects to 4 communities
+- [[test_telegram_pipeline.py]] - degree 18, connects to 5 communities
 - [[_make_pipeline_result()]] - degree 9, connects to 2 communities
-- [[_make_proxy()_3]] - degree 12, connects to 1 community
+- [[_make_proxy()_2]] - degree 12, connects to 1 community
 - [[dot-test_blocked_non_owner_drops_update_and_increments_stats()]] - degree 7, connects to 1 community
 - [[dot-test_blocked_owner_message_allowed_through_with_sanitized_text()]] - degree 7, connects to 1 community

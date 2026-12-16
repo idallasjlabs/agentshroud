@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2076
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[8D Root Cause Analysis]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Purpose_6]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[README_6]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Related Skills_9]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Usage_10]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[.agentsskillsi-architecture-reviewSKILL]] - document - .agents/skills/i-architecture-review/SKILL.md
+- [[Skill architecture-review]] - document - .agents/skills/i-architecture-review/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

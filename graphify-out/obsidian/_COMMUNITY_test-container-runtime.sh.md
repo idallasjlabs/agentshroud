@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[check()_4]] - code - scripts/smoke.d/test-container-runtime.sh
+- [[check()_3]] - code - scripts/smoke.d/test-container-runtime.sh
 - [[make_fake_bin()]] - code - scripts/smoke.d/test-container-runtime.sh
 - [[run_detect()]] - code - scripts/smoke.d/test-container-runtime.sh
 - [[test-container-runtime.sh]] - code - scripts/smoke.d/test-container-runtime.sh

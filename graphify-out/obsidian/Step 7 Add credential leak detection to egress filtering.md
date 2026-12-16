@@ -12,6 +12,6 @@ tags:
 # Step 7: Add credential leak detection to egress filtering
 
 ## Connections
-- [[Remediation_4]] - `contains` [EXTRACTED]
+- [[Remediation_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Remediation

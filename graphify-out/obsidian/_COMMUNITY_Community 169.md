@@ -1,26 +1,53 @@
 ---
 type: community
-members: 13
+members: 40
 ---
 
 # Community 169
 
-**Members:** 13 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
-- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_import()_1]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
-- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
-- [[SOCWebSocketHandler_2]] - code - gateway/tests/test_soc_websocket.py
-- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
-- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
-- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
+- [[Advanced Direct Docker Commands]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Backup Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Backup and Restore]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Common Workflows]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Configuration_7]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Create Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Current Setup (Kept)]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Decision Summary]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Docker Volume Chosen Over Bind Mount]] - rationale - docs/architecture/WORKSPACE_DECISION.md
+- [[File Permissions]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Files Created]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Helper Script]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Integration with Bot]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Next Steps_4]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[OpenClaw Workspace Usage Guide]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Problem Container not running]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Problem File not found]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Problem Permission denied]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Quick Reference_3]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Recommended Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Restore Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Summary_19]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Troubleshooting_4]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Using the Helper Script]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Via Skills]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Via Telegram]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[WORKSPACE_DECISION]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[WORKSPACE_USAGE]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[What is the Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Why Docker Volume vs Bind Mount]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Why This Matters for Read-Only Filesystem]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Workflow 1 Give Bot a File to Process]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Workflow 2 Bot Creates Files for You]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Workflow 3 Bot Takes Screenshots]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Workflow 4 Bulk File Operations]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Workflow 5 Interactive Editing]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Workspace Configuration Decision]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Workspace Organization Tips]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Workspace Size]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[workspace.sh Helper Script]] - concept - docs/architecture/WORKSPACE_USAGE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +55,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_169
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 6]]
-
-## Top bridge nodes
-- [[TestSubscriptionFilter]] - degree 9, connects to 1 community
-- [[._matches()]] - degree 8, connects to 1 community
-- [[TestSOCWebSocketHandlerImport]] - degree 4, connects to 1 community
-- [[SOCWebSocketHandler_2]] - degree 4, connects to 1 community

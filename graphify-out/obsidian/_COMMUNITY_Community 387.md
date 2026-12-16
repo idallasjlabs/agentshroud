@@ -1,29 +1,40 @@
 ---
 type: community
-members: 16
+members: 27
 ---
 
 # Community 387
 
-**Members:** 16 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Acceptance]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Acceptance_3]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Intent]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Intent_2]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Module surface to extend]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Open question (planning-only — decide before coding)]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Out of scope]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Surface to extend]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Surface to extend_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Tests to add]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Tests to add_3]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Workstream A — Groups & Teamwork in OpenClaw]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Workstream A Groups and Teamwork in OpenClaw]] - concept - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Workstream C Full Local-Model Parity (Both Bots)]] - concept - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Workstream D — Sync agentsskillsMCP from `~.llm_settings` into both bots]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Workstream E Blue and Red Team Security Scan (Both Bots)]] - concept - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[APPLE-SERVICES-SETUP]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Access Pattern]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[App-Specific Password (if 2FA enabled)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Apple ID Creation]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Apple Services Setup Guide]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[CalDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[CardDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Credential Storage]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[IMAP Settings (Incoming Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Notes Access Options]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 1 Email]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 2 Calendar]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 3 Contacts]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[SMTP Settings (Outgoing Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Test Access]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Two-Factor Authentication]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[iCloud Services_5]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🎯 Next Steps_1]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📅 Calendar (CalDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📋 Setup Checklist]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📚 Documentation Links]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📝 Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📞 Contacts (CardDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📧 Apple Mail (IMAPSMTP)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🔐 App-Specific Passwords]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🚨 Security Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🤖 Bot Integration Plan]] - document - docs/setup/APPLE-SERVICES-SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 1973]]
-- 4 edges to [[_COMMUNITY_Community 2034]]
-- 2 edges to [[_COMMUNITY_Community 817]]
-- 1 edge to [[_COMMUNITY_Community 2100]]
-- 1 edge to [[_COMMUNITY_Community 2057]]
+- 1 edge to [[_COMMUNITY_Community 508]]
 
 ## Top bridge nodes
-- [[Workstream E Blue and Red Team Security Scan (Both Bots)]] - degree 7, connects to 4 communities
-- [[Workstream A Groups and Teamwork in OpenClaw]] - degree 7, connects to 2 communities
-- [[Workstream C Full Local-Model Parity (Both Bots)]] - degree 6, connects to 2 communities
-- [[Workstream D — Sync agentsskillsMCP from `~.llm_settings` into both bots]] - degree 11, connects to 1 community
-- [[Workstream A — Groups & Teamwork in OpenClaw]] - degree 6, connects to 1 community
+- [[APPLE-SERVICES-SETUP]] - degree 2, connects to 1 community

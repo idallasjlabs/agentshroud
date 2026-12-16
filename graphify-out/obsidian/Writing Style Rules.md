@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Formatting]] - `contains` [EXTRACTED]
-- [[Voice & Tone_1]] - `contains` [EXTRACTED]
+- [[Voice & Tone]] - `contains` [EXTRACTED]
 - [[What Belongs Where]] - `contains` [EXTRACTED]
 - [[→ {site site1, test_mode True, output_prefix _testsite1}]] - `contains` [EXTRACTED]
 

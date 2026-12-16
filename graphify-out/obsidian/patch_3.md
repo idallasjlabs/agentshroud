@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
+community: ".test_cleanup_abandoned_directories"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/test_cleanup_abandoned_directories
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
+- [[dot-test_cleanup_abandoned_directories()]] - `references` [EXTRACTED]
+- [[dot-test_dont_cleanup_active_user_directories()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/test_cleanup_abandoned_directories

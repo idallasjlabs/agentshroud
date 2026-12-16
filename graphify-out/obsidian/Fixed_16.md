@@ -1,17 +1,19 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1380"
-location: "L1028"
+community: "Community 839"
+location: "L1071"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1380
+  - community/Community_839
 ---
 
 # Fixed
 
 ## Connections
-- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
+- [[Agent Routing (P0)]] - `contains` [EXTRACTED]
+- [[Security_28]] - `contains` [EXTRACTED]
+- [[0.5.0 - 2026-02-21]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1380
+#graphify/document #graphify/EXTRACTED #community/Community_839

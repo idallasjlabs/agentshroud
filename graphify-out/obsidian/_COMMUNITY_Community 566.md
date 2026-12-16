@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 566
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Configuration  Environment Variables_23]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Function Details_40]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Key Classes  Functions_43]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Purpose_161]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Related_47]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Responsibilities_45]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Threat Model_16]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[calculate_overall_score(summaries)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[calculate_tool_score(summary)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[format_report(report)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[generate_report(summaries, db_path, save_history)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[get_trend(days, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[health_report.py_2]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[health_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[init_db(db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[save_to_history(score, grade, details, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[score_to_grade(score)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[1. Change Documentation_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[2. Testing Evidence_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[3. Backups & Rollback_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[4. Blast Radius_8]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[5. Observability_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[6. Security_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[7. Communication_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[8. Service Control Commands_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Emergency Stop (P1 Incidents Only)_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[If Something Goes Wrong_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Immediate (0–15 min)_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Invoke Before_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Pause Before Testing (Copy-Paste Ready)_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Post-Deployment Verification_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Pre-Deployment Checklist_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Resume After Testing (MANDATORY)_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Role_156]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Short-Term (15 min – 24 hr)_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Sign-Off_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_1]] - document - docker/config/hermes/skills/i-ps/SKILL.md
+- [[hermesskillsi-psSKILL]] - document - docker/config/hermes/skills/i-ps/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +36,9 @@ members: 17
 TABLE source_file, type FROM #community/Community_566
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+
+## Top bridge nodes
+- [[Skill Production Safety Checklist (PROD-SAFETY)_1]] - degree 7, connects to 1 community

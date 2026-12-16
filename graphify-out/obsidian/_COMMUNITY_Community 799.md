@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 799
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[7. Deployment]] - document - docs/papers/agentshroud-whitepaper.md
-- [[7.1 Supported Platforms]] - document - docs/papers/agentshroud-whitepaper.md
-- [[7.2 Quick Start]] - document - docs/papers/agentshroud-whitepaper.md
-- [[7.3 Configuration]] - document - docs/papers/agentshroud-whitepaper.md
-- [[Applied By_1]] - document - docs/vault/03 - Configuration/ssh-config.md
-- [[Configuration_25]] - document - skills/custom/securebrowser/README.md
-- [[Full Configuration Example]] - document - skills/custom/securebrowser/README.md
-- [[Key Configuration]] - document - docs/vault/03 - Configuration/ssh-config.md
-- [[Purpose_182]] - document - docs/vault/03 - Configuration/ssh-config.md
-- [[Related Notes_26]] - document - docs/vault/03 - Configuration/ssh-config.md
-- [[Relationship to agentshroud.yaml]] - document - docs/vault/03 - Configuration/ssh-config.md
-- [[SSH Config]] - document - docs/vault/03 - Configuration/ssh-config.md
-- [[ssh-config]] - document - docs/vault/03 - Configuration/ssh-config.md
+- [[Container Properties]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Extra Hosts]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Health Check]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Key Environment Variables]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Logs]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Network]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Ports]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Related Notes_3]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Resource Limits]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Secrets]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Security Hardening]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Summary_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[Volumes]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[agentshroud-bot_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[agentshroud-bot]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[tmpfs Mounts]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 429]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[7. Deployment]] - degree 6, connects to 1 community
-- [[Configuration_25]] - degree 4, connects to 1 community
-- [[ssh-config]] - degree 2, connects to 1 community
+- [[agentshroud-bot]] - degree 2, connects to 1 community

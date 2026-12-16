@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill architecture-review_4]] - document - .omp/agents/i-architecture-review.md
-- [[i-architecture-review_2]] - document - .omp/agents/i-architecture-review.md
+- [[Skill kanban_4]] - document - .github/agents/i-kanban.agent.md
+- [[i-kanban.agent]] - document - .github/agents/i-kanban.agent.md
 
 ## Live Query (requires Dataview plugin)
 

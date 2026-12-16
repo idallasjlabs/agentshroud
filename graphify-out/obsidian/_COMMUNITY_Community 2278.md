@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill kaizen_4]] - document - .omp/agents/i-kaizen.md
-- [[i-kaizen_2]] - document - .omp/agents/i-kaizen.md
+- [[Dependabot Configuration]] - code - .github/dependabot.yml
+- [[Presidio-Anonymizer 2.2.364 Version Pin-Out]] - rationale - .github/dependabot.yml
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,17 +1,16 @@
 ---
 source_file: "docs/vault/00 - START HERE/System Overview.md"
 type: "rationale"
-community: "Community 94"
+community: "Community 730"
 tags:
   - graphify/rationale
-  - graphify/INFERRED
-  - community/Community_94
+  - graphify/EXTRACTED
+  - community/Community_730
 ---
 
 # Human-in-the-loop approval queue
 
 ## Connections
 - [[AgentShroud Security Perimeter]] - `rationale_for` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_94
+#graphify/rationale #graphify/EXTRACTED #community/Community_730

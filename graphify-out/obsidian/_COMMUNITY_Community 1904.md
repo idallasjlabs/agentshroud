@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1904
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[S4 OpenClaw Dockerfile COPYs apply-patches.js from dockerconfigopenclaw]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[13. Anti-Patterns to Avoid]] - document - .github/copilot-instructions.md
+- [[Communication]] - document - .github/copilot-instructions.md
+- [[Process]] - document - .github/copilot-instructions.md
+- [[Technical]] - document - .github/copilot-instructions.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1904
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1117]]
+
+## Top bridge nodes
+- [[13. Anti-Patterns to Avoid]] - degree 4, connects to 1 community

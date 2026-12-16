@@ -12,13 +12,13 @@ tags:
 # browser/package.json
 
 ## Connections
-- [[author_1]] - `contains` [EXTRACTED]
-- [[description_5]] - `contains` [EXTRACTED]
-- [[keywords_1]] - `contains` [EXTRACTED]
-- [[license_2]] - `contains` [EXTRACTED]
+- [[author]] - `contains` [EXTRACTED]
+- [[description]] - `contains` [EXTRACTED]
+- [[keywords]] - `contains` [EXTRACTED]
+- [[license]] - `contains` [EXTRACTED]
 - [[main]] - `contains` [EXTRACTED]
-- [[name_1]] - `contains` [EXTRACTED]
+- [[name]] - `contains` [EXTRACTED]
 - [[scripts]] - `contains` [EXTRACTED]
-- [[version_1]] - `contains` [EXTRACTED]
+- [[version]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/browser/packagejson

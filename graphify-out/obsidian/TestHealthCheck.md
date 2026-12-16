@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-test_health_degraded_without_client()]] - `method` [EXTRACTED]
 - [[dot-test_health_healthy_with_client()]] - `method` [EXTRACTED]
-- [[health_check()_1]] - `calls` [EXTRACTED]
+- [[health_check()]] - `calls` [EXTRACTED]
 - [[test_main.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

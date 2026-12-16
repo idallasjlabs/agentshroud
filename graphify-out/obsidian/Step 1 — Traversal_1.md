@@ -1,5 +1,5 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/references/query.md"
+source_file: ".agents/skills/graphify/references/query.md"
 type: "document"
 community: "graphify reference: extra exports and benchmark"
 location: "L50"

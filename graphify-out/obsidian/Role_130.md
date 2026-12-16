@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mnemosyne.agent.md"
+source_file: ".agents/skills/i-mcpm-aws-profile/SKILL.md"
 type: "document"
-community: "Community 1981"
-location: "L13"
+community: "Community 201"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1981
+  - community/Community_201
 ---
 
 # Role
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_4]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1981
+#graphify/document #graphify/EXTRACTED #community/Community_201

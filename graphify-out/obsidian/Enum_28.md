@@ -1,17 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "GroupRoleResolver"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/soc/modelspy
 ---
 
 # Enum
 
 ## Connections
-- [[GroupRole]] - `inherits` [EXTRACTED]
-- [[group_rbac.py]] - `imports_from` [EXTRACTED]
+- [[AuditResult]] - `inherits` [EXTRACTED]
+- [[EgressStatus]] - `inherits` [EXTRACTED]
+- [[HealthStatus]] - `inherits` [EXTRACTED]
+- [[Platform]] - `inherits` [EXTRACTED]
+- [[RiskLevel_5]] - `inherits` [EXTRACTED]
+- [[SCLInterface]] - `inherits` [EXTRACTED]
+- [[ServiceStatus]] - `inherits` [EXTRACTED]
+- [[Severity_1]] - `inherits` [EXTRACTED]
+- [[UserRole]] - `inherits` [EXTRACTED]
+- [[WSEventType]] - `inherits` [EXTRACTED]
+- [[socmodels.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

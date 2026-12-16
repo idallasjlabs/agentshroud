@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 1429
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_five_all_conditions_met()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_baseline_no_extras()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreSecretsManagement_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.ompagentshermes]] - document - .omp/agents/hermes.md
+- [[Hermes — Reference Verifier_5]] - document - .omp/agents/hermes.md
+- [[Input Requirements_44]] - document - .omp/agents/hermes.md
+- [[Output Format_59]] - document - .omp/agents/hermes.md
+- [[Persona_38]] - document - .omp/agents/hermes.md
+- [[Quality Checklist_44]] - document - .omp/agents/hermes.md
+- [[Role_110]] - document - .omp/agents/hermes.md
+- [[System Prompt_38]] - document - .omp/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +23,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1429
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 686]]
-
-## Top bridge nodes
-- [[TestScoreSecretsManagement_1]] - degree 3, connects to 1 community

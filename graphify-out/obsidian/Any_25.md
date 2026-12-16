@@ -1,18 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: ".__init__"
+community: "generate_report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/generate_report
 ---
 
 # Any
 
 ## Connections
-- [[dot-__init__()_56]] - `references` [EXTRACTED]
-- [[dot-_compile_patterns()]] - `references` [EXTRACTED]
-- [[dot-get_stats()_2]] - `references` [EXTRACTED]
+- [[calculate_overall_score()]] - `references` [EXTRACTED]
+- [[calculate_tool_score()]] - `references` [EXTRACTED]
+- [[format_report()]] - `references` [EXTRACTED]
+- [[generate_report()]] - `references` [EXTRACTED]
+- [[get_trend()]] - `references` [EXTRACTED]
+- [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/generate_report

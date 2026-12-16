@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 967
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Input Requirements_79]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Output Format_110]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Persona_63]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Quality Checklist_71]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Role_291]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[SKILL_199]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[System Prompt_63]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[User Prompt Template_31]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Vulcan — Subject Matter Auditor_10]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[1. Dependency Updates]] - document - docs/runbooks/daily-operations.md
+- [[1. Service Health]] - document - docs/runbooks/daily-operations.md
+- [[2. Backup Verification]] - document - docs/runbooks/daily-operations.md
+- [[2. Tailscale Connectivity]] - document - docs/runbooks/daily-operations.md
+- [[3. Audit Ledger Review]] - document - docs/runbooks/daily-operations.md
+- [[3. Tailscale ACL Review]] - document - docs/runbooks/daily-operations.md
+- [[4. Log Review]] - document - docs/runbooks/daily-operations.md
+- [[4. Test Suite]] - document - docs/runbooks/daily-operations.md
+- [[5. Resource Usage]] - document - docs/runbooks/daily-operations.md
+- [[Daily Operations Runbook — AgentShroud]] - document - docs/runbooks/daily-operations.md
+- [[Dashboard Monitoring]] - document - docs/runbooks/daily-operations.md
+- [[Monthly Checklist (30 minutes)]] - document - docs/runbooks/daily-operations.md
+- [[Morning Checklist (5 minutes)]] - document - docs/runbooks/daily-operations.md
+- [[Weekly Checklist (15 minutes)]] - document - docs/runbooks/daily-operations.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 568]]
 
 ## Top bridge nodes
-- [[Vulcan — Subject Matter Auditor_10]] - degree 9, connects to 1 community
+- [[Daily Operations Runbook — AgentShroud]] - degree 5, connects to 1 community

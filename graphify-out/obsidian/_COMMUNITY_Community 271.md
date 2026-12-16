@@ -1,44 +1,45 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 271
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.age_days()]] - code - gateway/security/key_rotation.py
-- [[.is_in_grace_period()]] - code - gateway/security/key_rotation.py
-- [[.manager()]] - code - gateway/tests/test_key_rotation.py
-- [[.sample_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_age_calculation()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_credential_status()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_health_score_all_healthy()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_get_health_score_mixed_states()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_grace_period_tracking()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_not_due_without_force_is_rejected()]] - code - gateway/tests/test_key_rotation_internals.py
-- [[.test_register_credential()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_should_rotate()]] - code - gateway/tests/test_key_rotation.py
-- [[.test_should_warn()]] - code - gateway/tests/test_key_rotation.py
-- [[Age of credential in days.]] - rationale - gateway/security/key_rotation.py
-- [[Create a manager with test configuration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Create a sample credential for testing.]] - rationale - gateway/tests/test_key_rotation.py
-- [[CredentialInfo]] - code - gateway/security/key_rotation.py
-- [[Information about a managed credential.]] - rationale - gateway/security/key_rotation.py
-- [[Test credential age calculation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential information tracking.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential registration.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test credential status reporting.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test grace period status tracking.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test health score calculation with all healthy credentials.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test health score with mixed credential states.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test key rotation manager functionality.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test rotation requirement calculation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[Test warning threshold calculation.]] - rationale - gateway/tests/test_key_rotation.py
-- [[TestCredentialInfo]] - code - gateway/tests/test_key_rotation.py
-- [[TestKeyRotationManager]] - code - gateway/tests/test_key_rotation.py
-- [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
+- [[LLMProxy._apply_filters]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._build_timeout_fallback_response]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._emit_failover_notice]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._enforce_tool_acl]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._failover_request]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._filter_outbound]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._filter_outbound_streaming]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._filter_streaming_event]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._forward_request]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._get_local_model]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._get_local_secondary_model]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._is_connect_error]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._is_local_oom]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._local_backend_headers]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._local_backend_unavailable_response]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._local_failover_base]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._local_secondary_failover_request]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._normalize_local_model]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._record_failover_event]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._scan_inbound]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._scan_request_data]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._strip_fieldflare_unsupported_fields]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._suppress_qwen3_thinking]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy._widen_optional_tool_param_types]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy.proxy_messages (non-streaming)]] - code - gateway/proxy/llm_proxy.py
+- [[LLMProxy.proxy_messages_streaming]] - code - gateway/proxy/llm_proxy.py
+- [[LOCAL_MODEL_ROUTES]] - code - gateway/proxy/llm_proxy.py
+- [[Rapid-MLX host.docker.internal trusted-hosts fix (local-llms repo)]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Root cause Nemotron in-band reasoning + Qwen-only no_think suffix]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[_LOCAL_BACKEND_HINTS]] - code - gateway/proxy/llm_proxy.py
+- [[oMLX's own v1models only recognizes the exact-cased, exact-suffixed ID…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_normalize_local_model_omlx_deepseek_renamed_to_real_catalog_id()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,16 +49,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 122]]
-- 11 edges to [[_COMMUNITY_Community 261]]
-- 6 edges to [[_COMMUNITY_Community 198]]
-- 5 edges to [[_COMMUNITY_Community 479]]
-- 3 edges to [[_COMMUNITY_Community 1991]]
-- 1 edge to [[_COMMUNITY_Community 2017]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 257]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[CredentialInfo]] - degree 35, connects to 6 communities
-- [[TestKeyRotationManager]] - degree 15, connects to 5 communities
-- [[TestCredentialInfo]] - degree 12, connects to 4 communities
-- [[.manager()]] - degree 4, connects to 2 communities
-- [[.test_should_warn()]] - degree 4, connects to 1 community
+- [[LLMProxy.proxy_messages (non-streaming)]] - degree 25, connects to 2 communities
+- [[LLMProxy.proxy_messages_streaming]] - degree 17, connects to 2 communities
+- [[LLMProxy._local_secondary_failover_request]] - degree 7, connects to 1 community
+- [[LLMProxy._strip_fieldflare_unsupported_fields]] - degree 7, connects to 1 community
+- [[LLMProxy._normalize_local_model]] - degree 6, connects to 1 community

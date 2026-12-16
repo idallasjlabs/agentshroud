@@ -8,7 +8,7 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[Architecture_5]] - document - docs/setup-slack.md
+- [[Architecture_12]] - document - docs/setup-slack.md
 - [[Sending Messages to the Bot]] - document - docs/setup-slack.md
 - [[Slack Channel Setup]] - document - docs/setup-slack.md
 - [[Step 10 Verify]] - document - docs/setup-slack.md
@@ -20,7 +20,7 @@ members: 14
 - [[Step 6 Install the App]] - document - docs/setup-slack.md
 - [[Step 7 Find Your Slack User ID]] - document - docs/setup-slack.md
 - [[Step 9 Rebuild and Start]] - document - docs/setup-slack.md
-- [[Troubleshooting_22]] - document - docs/setup-slack.md
+- [[Troubleshooting_64]] - document - docs/setup-slack.md
 - [[setup-slack]] - document - docs/setup-slack.md
 
 ## Live Query (requires Dataview plugin)
@@ -31,8 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Collaborators]]
 - 1 edge to [[_COMMUNITY_Telegram Channel Setup]]
+- 1 edge to [[_COMMUNITY_Collaborators]]
 
 ## Top bridge nodes
 - [[Slack Channel Setup]] - degree 15, connects to 2 communities

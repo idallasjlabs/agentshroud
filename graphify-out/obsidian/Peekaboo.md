@@ -15,7 +15,7 @@ tags:
 - [[Common capture parameters]] - `contains` [EXTRACTED]
 - [[Common motiontyping parameters]] - `contains` [EXTRACTED]
 - [[Common targeting parameters (most interaction commands)]] - `contains` [EXTRACTED]
-- [[Examples]] - `contains` [EXTRACTED]
+- [[Examples_2]] - `contains` [EXTRACTED]
 - [[Features (all CLI capabilities, excluding agentMCP)]] - `contains` [EXTRACTED]
 - [[Quickstart (happy path)]] - `contains` [EXTRACTED]
 - [[peekabooSKILL]] - `contains` [EXTRACTED]

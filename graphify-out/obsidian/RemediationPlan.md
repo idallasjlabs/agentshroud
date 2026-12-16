@@ -1,25 +1,22 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 420"
+community: "Community 86"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_420
+  - community/Community_86
 ---
 
 # RemediationPlan
 
 ## Connections
-- [[.to_dict()_15]] - `method` [EXTRACTED]
-- [[TestPlanAgainstRealRegistry]] - `uses` [INFERRED]
-- [[TestPlanRemediation]] - `uses` [INFERRED]
-- [[TestVersionPinIO]] - `uses` [INFERRED]
-- [[What a version bump would and would not remediate.      Every ``under_review`` a]] - `rationale_for` [EXTRACTED]
+- [[.to_dict()_9]] - `method` [EXTRACTED]
+- [[What a version bump would and would not remediate. Every ``under_review``…]] - `rationale_for` [EXTRACTED]
 - [[_print_plan()]] - `references` [EXTRACTED]
 - [[apply_remediation()]] - `references` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[plan_remediation()]] - `references` [EXTRACTED]
+- [[plan_remediation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_420
+#graphify/code #graphify/EXTRACTED #community/Community_86

@@ -17,7 +17,7 @@ tags:
 - [[3. Set Up Secrets]] - `contains` [EXTRACTED]
 - [[4. Configure AgentShroud]] - `contains` [EXTRACTED]
 - [[5. Build and Start]] - `contains` [EXTRACTED]
-- [[6. Verify_1]] - `contains` [EXTRACTED]
+- [[6. Verify]] - `contains` [EXTRACTED]
 - [[Deploying AgentShroud on Raspberry Pi (aarch64)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64

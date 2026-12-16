@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-pca.agent.md"
+source_file: "docker/config/hermes/skills/i-hdev/SKILL.md"
 type: "document"
-community: "Community 1223"
-location: "L13"
+community: "Community 375"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1223
+  - community/Community_375
 ---
 
 # Role
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_3]] - `contains` [EXTRACTED]
+- [[Skill Hermes Dev Workflow (HDEV)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1223
+#graphify/document #graphify/EXTRACTED #community/Community_375

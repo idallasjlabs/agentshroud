@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-pr.md"
+source_file: ".agents/skills/i-pr/SKILL.md"
 type: "document"
 community: "Skill: Pull Request (PR) Generator"
-location: "L37"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED

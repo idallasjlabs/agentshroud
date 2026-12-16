@@ -12,7 +12,7 @@ members: 30
 - [[Linking_2]] - document - .agents/skills/sav/SKILL.md
 - [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_2]] - document - .agents/skills/sav/SKILL.md
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_2]] - document - .agents/skills/sav/SKILL.md
-- [[OUTPUT FORMAT_79]] - document - .agents/skills/sav/SKILL.md
+- [[OUTPUT FORMAT_65]] - document - .agents/skills/sav/SKILL.md
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_2]] - document - .agents/skills/sav/SKILL.md
 - [[System Audit Vault (Obsidian)_2]] - document - .agents/skills/sav/SKILL.md
 - [[Tags_2]] - document - .agents/skills/sav/SKILL.md
@@ -47,7 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[System Audit Vault (Obsidian)_2]] - degree 5, connects to 1 community

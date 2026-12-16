@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[additionalProperties_4]] - code - config/inbound-edge/schema.json
-- [[enum_24]] - code - config/inbound-edge/schema.json
+- [[additionalProperties_2]] - code - config/inbound-edge/schema.json
+- [[enum_13]] - code - config/inbound-edge/schema.json
 - [[maxProperties]] - code - config/inbound-edge/schema.json
-- [[tools_1]] - code - config/inbound-edge/schema.json
-- [[type_28]] - code - config/inbound-edge/schema.json
+- [[tools]] - code - config/inbound-edge/schema.json
+- [[type_15]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_properties]]
+- 1 edge to [[_COMMUNITY_properties_1]]
 
 ## Top bridge nodes
-- [[tools_1]] - degree 4, connects to 1 community
+- [[tools]] - degree 4, connects to 1 community

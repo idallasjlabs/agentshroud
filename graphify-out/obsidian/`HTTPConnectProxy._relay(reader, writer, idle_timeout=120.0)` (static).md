@@ -12,6 +12,6 @@ tags:
 # `HTTPConnectProxy._relay(reader, writer, idle_timeout=120.0)` *(static)*
 
 ## Connections
-- [[Function Details_43]] - `contains` [EXTRACTED]
+- [[Function Details_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/http_proxypy

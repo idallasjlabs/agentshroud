@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md"
+source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
 type: "document"
-community: "ADR-004: API Keys Never in Agent Container"
-location: "L6"
+community: "Incident Log — Conduit connectivity + prod stability, 2026-10-15/16"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-004_API_Keys_Never_in_Agent_Container
+  - community/Incident_Log__Conduit_connectivity__prod_stability_2026-10-15/16
 ---
 
 # Context
 
 ## Connections
-- [[ADR-004 API Keys Never in Agent Container]] - `contains` [EXTRACTED]
+- [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-004_API_Keys_Never_in_Agent_Container
+#graphify/document #graphify/EXTRACTED #community/Incident_Log__Conduit_connectivity__prod_stability_2026-10-15/16

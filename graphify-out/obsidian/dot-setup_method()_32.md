@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
 community: "DNSBlocklist"
-location: "L101"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[DNSBlocklist]] - `calls` [EXTRACTED]
-- [[TestLoadFromText]] - `method` [EXTRACTED]
+- [[TestIsBlocked]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSBlocklist

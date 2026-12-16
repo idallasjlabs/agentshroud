@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "server.py"
+community: "ApprovalMode"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverpy
+  - community/ApprovalMode
 ---
 
 # Enum
 
 ## Connections
-- [[_State]] - `inherits` [EXTRACTED]
-- [[server.py]] - `imports_from` [EXTRACTED]
+- [[ApprovalMode]] - `inherits` [EXTRACTED]
+- [[ApprovalResult]] - `inherits` [EXTRACTED]
+- [[RiskLevel]] - `inherits` [EXTRACTED]
+- [[egress_approval.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverpy
+#graphify/code #graphify/EXTRACTED #community/ApprovalMode

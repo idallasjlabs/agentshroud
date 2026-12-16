@@ -1,18 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-tw/SKILL.md"
+source_file: ".omp/agents/i-tw.md"
 type: "document"
-community: "Community 174"
-location: "L95"
+community: "Community 439"
+location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_439
 ---
 
 # Query the control DB
 
 ## Connections
-- [[SKILL_89]] - `contains` [EXTRACTED]
-- [[SKILL_132]] - `contains` [EXTRACTED]
+- [[.ompagentsi-tw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/Community_439

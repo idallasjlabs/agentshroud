@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/security/log_sanitizer.py"
+source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "deep_security_test"
-location: "L20"
+community: "_TrustCaptor"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/_TrustCaptor
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_201]] - `calls` [EXTRACTED]
-- [[dot-_compile_patterns()_1]] - `calls` [EXTRACTED]
-- [[LogSanitizer]] - `method` [EXTRACTED]
+- [[_TrustCaptor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/_TrustCaptor

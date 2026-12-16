@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 600
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Option A Manual Secret Creation]] - document - docs/operations/deployment-procedure.md
-- [[Option A Self-Signed Certificate (DevelopmentTesting)]] - document - docs/operations/deployment-procedure.md
-- [[Option B 1Password Integration]] - document - docs/operations/deployment-procedure.md
-- [[Option B Let's Encrypt Certificate (Production)]] - document - docs/operations/deployment-procedure.md
-- [[Option C Corporate Certificate Authority]] - document - docs/operations/deployment-procedure.md
-- [[Step 10 Initial Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 1 System Preparation]] - document - docs/operations/deployment-procedure.md
-- [[Step 2 Repository Clone and Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 3 Secret Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 4 SSL Certificate Setup]] - document - docs/operations/deployment-procedure.md
-- [[Step 5 Configuration Customization]] - document - docs/operations/deployment-procedure.md
-- [[Step 6 Port Configuration]] - document - docs/operations/deployment-procedure.md
-- [[Step 7 Docker Secrets Creation]] - document - docs/operations/deployment-procedure.md
-- [[Step 8 Service Startup]] - document - docs/operations/deployment-procedure.md
-- [[Step 9 Health Verification]] - document - docs/operations/deployment-procedure.md
-- [[Step-by-Step Deployment]] - document - docs/operations/deployment-procedure.md
+- [[1. EgressTelegramNotifier — Little Snitch Inline Buttons]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[2. Approval Queue — Missing Telegram Notifications]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[3. OutputCanary — Not Passed to Pipeline]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[4. EnhancedToolResultSanitizer — Not Passed to Pipeline]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[5. LLMProxy — Never Instantiated]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[6. Callback Query Handler for Inline Buttons]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[7. KeyVault — Instantiated but Not Used]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[8. SidecarScanner — External Tool Interface]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[9. Audit Store Not Passed to Pipeline]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[AgentShroud v0.8.0 Watchtower — Comprehensive Wiring Audit]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Executive Summary_8]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Fix Priority List]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Inbound Request Path (middleware.py → process_request)]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Infrastructure (lifespan.py — initialized at startup)]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Outbound Path (middleware.py)]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Pipeline (pipeline.py → process_inbound  process_outbound)]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[Revised Summary]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[v0.8.0-wiring-audit]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[✅ CONFIRMED WIRED AND WORKING]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[🔴 CRITICAL — Not Wired (code exists, tests pass, but NOT running in production)]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
+- [[🟡 MEDIUM — Partially Wired or Degraded]] - document - docs/planning/v0.8/v0.8.0-wiring-audit.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 416]]
 
 ## Top bridge nodes
-- [[Step-by-Step Deployment]] - degree 11, connects to 1 community
+- [[AgentShroud v0.8.0 Watchtower — Comprehensive Wiring Audit]] - degree 8, connects to 1 community

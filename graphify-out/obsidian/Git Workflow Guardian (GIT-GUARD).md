@@ -1,21 +1,21 @@
 ---
-source_file: ".agents/skills/i-gg/README.md"
+source_file: "docker/config/openclaw/skills/i-gg/README.md"
 type: "document"
-community: ".agents/skills/i-cr/SKILL.md"
+community: "Git Workflow Guardian (GIT-GUARD)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-cr/SKILLmd
+  - community/Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Git Workflow Guardian (GIT-GUARD)
 
 ## Connections
-- [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[dot-agentsskillsi-ggREADME]] - `contains` [EXTRACTED]
-- [[Purpose_28]] - `contains` [EXTRACTED]
-- [[Related Skills_2]] - `contains` [EXTRACTED]
-- [[Usage_2]] - `contains` [EXTRACTED]
+- [[Purpose_100]] - `contains` [EXTRACTED]
+- [[Related Skills_63]] - `contains` [EXTRACTED]
+- [[Usage_70]] - `contains` [EXTRACTED]
+- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
+- [[openclawskillsi-ggREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Git_Workflow_Guardian_GIT-GUARD

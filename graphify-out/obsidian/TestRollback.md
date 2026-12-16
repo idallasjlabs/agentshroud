@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "rollback"
+community: "test_agentshroud_manager.py"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rollback
+  - community/test_agentshroud_managerpy
 ---
 
 # TestRollback
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_successful_rollback()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rollback
+#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy

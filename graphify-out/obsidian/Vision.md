@@ -12,6 +12,6 @@ tags:
 # Vision
 
 ## Connections
-- [[Brand Identity_2]] - `contains` [EXTRACTED]
+- [[Brand Identity]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Brand_Identity

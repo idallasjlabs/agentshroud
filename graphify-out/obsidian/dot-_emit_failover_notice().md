@@ -16,6 +16,6 @@ tags:
 - [[dot-proxy_messages()]] - `calls` [EXTRACTED]
 - [[LLMProxy]] - `method` [EXTRACTED]
 - [[Send a single Telegram notice per cooldown window when failover activates.]] - `rationale_for` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LLMProxy

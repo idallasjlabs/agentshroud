@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/00-discovery.md"
 type: "document"
-community: "Community 1558"
+community: "Community 1147"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1558
+  - community/Community_1147
 ---
 
 # Inbound MCP Edge — Phase 0 Discovery
@@ -23,4 +23,4 @@ tags:
 - [[8. Gaps this feature needs filled]] - `contains` [EXTRACTED]
 - [[9. Risks to existing services]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1558
+#graphify/document #graphify/EXTRACTED #community/Community_1147

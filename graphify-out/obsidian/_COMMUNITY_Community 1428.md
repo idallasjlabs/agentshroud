@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Contents]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Coverage Requirements_8]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Purpose_180]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Related Notes_24]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Test Execution]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Test Locations]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Why `tmppytest_cache`]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[pytest.ini_1]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[Contributing Factors]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Follow-Up Actions]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Incident Summary]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Remediation]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Root Cause_1]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Test Added to Prevent Recurrence (MANDATORY)]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Timeline]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[postmortem]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +23,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1428
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 253]]
-
-## Top bridge nodes
-- [[pytest.ini_1]] - degree 8, connects to 1 community

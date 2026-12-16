@@ -12,6 +12,6 @@ tags:
 # LLM API Reverse Proxy — intercepts all OpenClaw ↔ (Anthropic/OpenAI/Google)…
 
 ## Connections
-- [[llm_proxy.py]] - `rationale_for` [EXTRACTED]
+- [[llm_proxy.py_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-production.md"
+source_file: "docker/config/openclaw/skills/i-bs/SKILL.md"
 type: "document"
-community: "Community 1185"
-location: "L9"
+community: "Community 651"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1185
+  - community/Community_651
 ---
 
 # Role
 
 ## Connections
-- [[Skill Incident Response (INCIDENT)_4]] - `contains` [EXTRACTED]
+- [[Skill Branding Specialist (BS)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1185
+#graphify/document #graphify/EXTRACTED #community/Community_651

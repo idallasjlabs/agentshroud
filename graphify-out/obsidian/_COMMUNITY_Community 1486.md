@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1486
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[_PII_PATTERNS (URL PII regex set)]] - code - gateway/proxy/url_analyzer.py
-- [[_RESPONSE_PII_PATTERNS (content PII regex set)]] - code - gateway/proxy/web_content_scanner.py
+- [[ARM64 Support]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Gateway Usage_1]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Purpose_88]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Related Notes_61]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Script Usage]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Trivy]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[trivy]] - document - docs/vault/05 - Dependencies/trivy.md
 
 ## Live Query (requires Dataview plugin)
 

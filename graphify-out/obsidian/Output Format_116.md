@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-socrates.agent.md"
+source_file: ".agents/skills/i-cr/SKILL.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
-location: "L45"
+community: ".agents/skills/i-cr/SKILL.md"
+location: "L39"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # Output Format
 
 ## Connections
-- [[Socrates — Dialogue Architect_8]] - `contains` [EXTRACTED]
+- [[Skill Code Review (CR)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

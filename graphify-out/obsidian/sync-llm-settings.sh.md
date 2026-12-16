@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_python()]] - `defines` [EXTRACTED]
-- [[_sha256()_3]] - `defines` [EXTRACTED]
+- [[_sha256()_1]] - `defines` [EXTRACTED]
 - [[_write_manifest()]] - `defines` [EXTRACTED]
 - [[sync-llm-settings.sh script]] - `contains` [EXTRACTED]
 

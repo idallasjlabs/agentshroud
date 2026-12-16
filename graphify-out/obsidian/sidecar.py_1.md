@@ -12,12 +12,12 @@ tags:
 # sidecar.py
 
 ## Connections
-- [[Configuration  Environment Variables_25]] - `contains` [EXTRACTED]
-- [[Function Details_38]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_41]] - `contains` [EXTRACTED]
-- [[Purpose_63]] - `contains` [EXTRACTED]
-- [[Related_42]] - `contains` [EXTRACTED]
-- [[Responsibilities_42]] - `contains` [EXTRACTED]
+- [[Configuration  Environment Variables_6]] - `contains` [EXTRACTED]
+- [[Function Details_7]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_8]] - `contains` [EXTRACTED]
+- [[Purpose_11]] - `contains` [EXTRACTED]
+- [[Related_9]] - `contains` [EXTRACTED]
+- [[Responsibilities_9]] - `contains` [EXTRACTED]
 - [[Security Limitation Warning]] - `contains` [EXTRACTED]
 - [[sidecar.py]] - `contains` [EXTRACTED]
 

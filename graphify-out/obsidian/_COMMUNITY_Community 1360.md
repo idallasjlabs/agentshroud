@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 1360
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CI Workflows]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Coverage Threshold]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Expected Pipeline (Inferred)]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Key Test Command]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Purpose_177]] - document - docs/vault/03 - Configuration/ci-workflows.md
-- [[Related Notes_20]] - document - docs/vault/03 - Configuration/ci-workflows.md
+- [[Hermes — Reference Verifier_1]] - document - .agents/skills/hermes/SKILL.md
+- [[Input Requirements_32]] - document - .agents/skills/hermes/SKILL.md
+- [[Output Format_47]] - document - .agents/skills/hermes/SKILL.md
+- [[Persona_26]] - document - .agents/skills/hermes/SKILL.md
+- [[Quality Checklist_32]] - document - .agents/skills/hermes/SKILL.md
+- [[Role_97]] - document - .agents/skills/hermes/SKILL.md
+- [[System Prompt_26]] - document - .agents/skills/hermes/SKILL.md
+- [[hermesSKILL]] - document - .agents/skills/hermes/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +23,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_1360
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 253]]
-
-## Top bridge nodes
-- [[CI Workflows]] - degree 6, connects to 1 community

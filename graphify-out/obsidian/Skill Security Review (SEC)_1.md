@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-sec.md"
+source_file: ".omp/agents/i-sec.md"
 type: "document"
 community: "Skill: Security Review (SEC)"
-location: "L8"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,12 +12,12 @@ tags:
 # Skill: Security Review (SEC)
 
 ## Connections
-- [[dot-cursoragentsi-sec]] - `contains` [EXTRACTED]
+- [[dot-ompagentsi-sec]] - `contains` [EXTRACTED]
 - [[Anti-Patterns to Flag_2]] - `contains` [EXTRACTED]
 - [[Core Principle_1]] - `contains` [EXTRACTED]
-- [[Output Format_14]] - `contains` [EXTRACTED]
+- [[Output Format_2]] - `contains` [EXTRACTED]
 - [[Review Layers_1]] - `contains` [EXTRACTED]
-- [[Role_38]] - `contains` [EXTRACTED]
+- [[Role_5]] - `contains` [EXTRACTED]
 - [[SecureClaw-Specific Threat Model_1]] - `contains` [EXTRACTED]
 - [[Verification Commands_1]] - `contains` [EXTRACTED]
 

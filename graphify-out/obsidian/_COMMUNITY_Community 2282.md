@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill scrum_4]] - document - .omp/agents/i-scrum.md
-- [[i-scrum_2]] - document - .omp/agents/i-scrum.md
+- [[.ompagentsi-bdd]] - document - .omp/agents/i-bdd.md
+- [[Skill bdd_6]] - document - .omp/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

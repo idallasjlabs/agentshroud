@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-icloud/SKILL.md
 
 ## Connections
-- [[iCloud Services_1]] - `contains` [EXTRACTED]
+- [[iCloud Services_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services

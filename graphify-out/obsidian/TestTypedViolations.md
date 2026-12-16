@@ -16,7 +16,7 @@ tags:
 - [[dot-test_non_severe_typed_violation_does_not_force_demotion()]] - `method` [EXTRACTED]
 - [[dot-test_severe_violation_forces_demotion()]] - `method` [EXTRACTED]
 - [[dot-test_typed_penalty_from_config()]] - `method` [EXTRACTED]
-- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustLevel]] - `uses` [INFERRED]
 - [[ViolationType]] - `uses` [INFERRED]
 - [[test_progressive_trust_integration.py]] - `contains` [EXTRACTED]
 

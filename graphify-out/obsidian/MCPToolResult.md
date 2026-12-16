@@ -12,9 +12,9 @@ tags:
 # MCPToolResult
 
 ## Connections
-- [[dot-__post_init__()_1]] - `method` [EXTRACTED]
+- [[dot-__post_init__()_8]] - `method` [EXTRACTED]
 - [[dot-_execute_tool_call()]] - `calls` [EXTRACTED]
-- [[dot-process_tool_result()_1]] - `references` [EXTRACTED]
+- [[dot-process_tool_result()]] - `references` [EXTRACTED]
 - [[dot-test_admin_private_data_not_redacted_for_owner()]] - `calls` [EXTRACTED]
 - [[dot-test_admin_private_data_redacted_for_non_owner()]] - `calls` [EXTRACTED]
 - [[dot-test_clean_result_passes()]] - `calls` [EXTRACTED]
@@ -40,9 +40,9 @@ tags:
 - [[TestResultProcessingAndLifecycle]] - `uses` [INFERRED]
 - [[_fake_execute()]] - `calls` [EXTRACTED]
 - [[_fake_execute()_1]] - `calls` [EXTRACTED]
-- [[_ok()]] - `calls` [EXTRACTED]
+- [[_ok()_1]] - `calls` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `contains` [EXTRACTED]
 - [[mcp_result_endpoint()]] - `uses` [INFERRED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[test_mcp_policy.py]] - `imports` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # .db()
 
 ## Connections
-- [[Connection_2]] - `references` [EXTRACTED]
+- [[Connection]] - `references` [EXTRACTED]
 - [[EdgeStore]] - `method` [EXTRACTED]
 - [[hold_write_lock()]] - `indirect_call` [INFERRED]
 

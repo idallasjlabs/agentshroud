@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-gg/SKILL.md"
+source_file: ".omp/agents/i-pm.md"
 type: "document"
-community: "Community 964"
-location: "L7"
+community: "Community 677"
+location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_964
+  - community/Community_677
 ---
 
 # Role
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_7]] - `contains` [EXTRACTED]
+- [[Skill Project Management (PM)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_964
+#graphify/document #graphify/EXTRACTED #community/Community_677

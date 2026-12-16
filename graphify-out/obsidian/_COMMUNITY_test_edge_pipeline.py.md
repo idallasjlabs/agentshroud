@@ -1,19 +1,19 @@
 ---
 type: community
-members: 107
+members: 109
 ---
 
 # test_edge_pipeline.py
 
-**Members:** 107 nodes
+**Members:** 109 nodes
 
 ## Members
-- [[dot-__call__()_7]] - code - gateway/tests/test_edge_pipeline.py
-- [[dot-__init__()_123]] - code - gateway/inbound_edge/call_pipeline.py
-- [[dot-__init__()_124]] - code - gateway/inbound_edge/call_pipeline.py
-- [[dot-__init__()_125]] - code - gateway/inbound_edge/call_pipeline.py
-- [[dot-__init__()_126]] - code - gateway/tests/test_edge_pipeline.py
-- [[dot-__init__()_127]] - code - gateway/tests/test_edge_pipeline.py
+- [[dot-__call__()_4]] - code - gateway/tests/test_edge_pipeline.py
+- [[dot-__init__()_67]] - code - gateway/inbound_edge/call_pipeline.py
+- [[dot-__init__()_68]] - code - gateway/inbound_edge/call_pipeline.py
+- [[dot-__init__()_69]] - code - gateway/inbound_edge/call_pipeline.py
+- [[dot-__init__()_70]] - code - gateway/tests/test_edge_pipeline.py
+- [[dot-__init__()_71]] - code - gateway/tests/test_edge_pipeline.py
 - [[dot-_alert()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[dot-_authenticate()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[dot-_card()]] - code - gateway/tests/test_edge_approvals.py
@@ -32,6 +32,7 @@ members: 107
 - [[dot-hit()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[dot-list_tools()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[dot-principal_id()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[dot-record_auth_denial()]] - code - gateway/inbound_edge/call_pipeline.py
 - [[dot-redeem()]] - code - gateway/inbound_edge/approvals.py
 - [[dot-request()_1]] - code - gateway/inbound_edge/approvals.py
 - [[dot-run()_4]] - code - gateway/inbound_edge/call_pipeline.py
@@ -59,11 +60,12 @@ members: 107
 - [[dot-test_unknown_request_and_garbage()]] - code - gateway/tests/test_edge_approvals.py
 - [[dot-test_unknown_ticket()]] - code - gateway/tests/test_edge_approvals.py
 - [[dot-tool_access()]] - code - gateway/inbound_edge/profiles.py
-- [[Any_49]] - code
-- [[Any_50]] - code
+- [[Any_22]] - code
+- [[Any_23]] - code
 - [[ApprovalContext]] - code - gateway/inbound_edge/approvals.py
 - [[ApprovalDenied]] - code - gateway/inbound_edge/approvals.py
 - [[ApprovalPending]] - code - gateway/inbound_edge/approvals.py
+- [[Audit an OAuth-layer refusal of an identified vendor…]] - rationale - gateway/inbound_edge/call_pipeline.py
 - [[Authorise exactly one execution, or raise. Never returns on a bad ticket.]] - rationale - gateway/inbound_edge/approvals.py
 - [[CallContext]] - code - gateway/inbound_edge/call_pipeline.py
 - [[Clock]] - code - gateway/tests/test_edge_pipeline.py
@@ -71,15 +73,15 @@ members: 107
 - [[EdgeCallPipeline]] - code - gateway/inbound_edge/call_pipeline.py
 - [[EdgeDeps]] - code - gateway/inbound_edge/call_pipeline.py
 - [[EdgePrincipal]] - code - gateway/inbound_edge/edge_jwt.py
-- [[Exception_12]] - code
-- [[Exception_13]] - code
+- [[Exception_9]] - code
+- [[Exception_10]] - code
 - [[Facade]] - code - gateway/inbound_edge/call_pipeline.py
 - [[FakeFacade]] - code - gateway/tests/test_edge_pipeline.py
 - [[Hash of the canonical arguments, excluding the ticket itself.]] - rationale - gateway/inbound_edge/approvals.py
 - [[Namespaced identity used by every downstream module. Never an owner ID.]] - rationale - gateway/inbound_edge/edge_jwt.py
 - [[PendingApproval]] - code - gateway/inbound_edge/approvals.py
 - [[Plain-text card (no parse mode, so nothing in the args can format it).]] - rationale - gateway/inbound_edge/approvals.py
-- [[Protocol_1]] - code
+- [[Protocol]] - code
 - [[Queue (or re-use) the approval for this exact call and issue a ticket.]] - rationale - gateway/inbound_edge/approvals.py
 - [[Sliding one-minute window counter keyed by principal or vendor.]] - rationale - gateway/inbound_edge/call_pipeline.py
 - [[T5 the owner sees raw arguments and their hash — never agent-written prose.]] - rationale - gateway/tests/test_edge_approvals.py
@@ -108,8 +110,8 @@ members: 107
 - [[call_pipeline.py]] - code - gateway/inbound_edge/call_pipeline.py
 - [[edge()]] - code - gateway/tests/test_edge_pipeline.py
 - [[edge_jwt.py]] - code - gateway/inbound_edge/edge_jwt.py
-- [[emit()_6]] - code - gateway/tests/test_edge_pipeline.py
-- [[fixture_95]] - code
+- [[emit()]] - code - gateway/tests/test_edge_pipeline.py
+- [[fixture_38]] - code
 - [[inbound_edgestore.py]] - code - gateway/inbound_edge/store.py
 - [[mcp_tool()]] - code - gateway/inbound_edge/descriptors.py
 - [[render_card()]] - code - gateway/inbound_edge/approvals.py
@@ -124,38 +126,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
-- 26 edges to [[_COMMUNITY_test_mfa_guard.py]]
+- 37 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 21 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 16 edges to [[_COMMUNITY_TokenService]]
 - 16 edges to [[_COMMUNITY__token]]
-- 13 edges to [[_COMMUNITY_test_soc_edge.py]]
 - 11 edges to [[_COMMUNITY_EdgeStore]]
-- 8 edges to [[_COMMUNITY_service.py]]
 - 7 edges to [[_COMMUNITY_descriptors.py]]
-- 6 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 6 edges to [[_COMMUNITY_test_edge_service_routes.py]]
 - 6 edges to [[_COMMUNITY_LockdownLevel]]
-- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 3 edges to [[_COMMUNITY_ApprovalRequest]]
+- 6 edges to [[_COMMUNITY_EdgeOAuthService]]
+- 5 edges to [[_COMMUNITY_PIIConfig]]
+- 5 edges to [[_COMMUNITY_test_mfa_guard.py]]
+- 4 edges to [[_COMMUNITY_test_soc_edge.py]]
+- 4 edges to [[_COMMUNITY_PromptGuard]]
+- 4 edges to [[_COMMUNITY_make_event]]
+- 3 edges to [[_COMMUNITY_ApprovalQueueConfig]]
 - 3 edges to [[_COMMUNITY_CanaryTripwire]]
-- 3 edges to [[_COMMUNITY_PIIConfig]]
-- 3 edges to [[_COMMUNITY_EdgeOAuthService]]
-- 3 edges to [[_COMMUNITY_test_edge_oauth.py]]
-- 3 edges to [[_COMMUNITY_PromptGuard]]
-- 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 3 edges to [[_COMMUNITY_test_ws_e_rt2_inbound_encoding.py]]
+- 3 edges to [[_COMMUNITY_ApprovalRequest]]
+- 3 edges to [[_COMMUNITY_SecurityPipeline]]
 - 3 edges to [[_COMMUNITY_secrets.py]]
-- 2 edges to [[_COMMUNITY_PIISanitizer]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 - 2 edges to [[_COMMUNITY_ProgressiveLockdown]]
 - 2 edges to [[_COMMUNITY_AuditStore]]
+- 2 edges to [[_COMMUNITY_normalize_input]]
 - 1 edge to [[_COMMUNITY_TestTelegramDispatch]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 - 1 edge to [[_COMMUNITY_aiosqlite]]
-- 1 edge to [[_COMMUNITY_ToolResultInjectionScanner]]
-- 1 edge to [[_COMMUNITY_test_audit_export.py]]
 - 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_AuditEvent]]
 
 ## Top bridge nodes
-- [[test_edge_pipeline.py]] - degree 50, connects to 15 communities
+- [[test_edge_pipeline.py]] - degree 50, connects to 16 communities
 - [[edge()]] - degree 25, connects to 12 communities
 - [[call_pipeline.py]] - degree 36, connects to 9 communities
-- [[approvals.py]] - degree 26, connects to 9 communities
-- [[EdgeApprovals]] - degree 22, connects to 7 communities
+- [[approvals.py]] - degree 26, connects to 8 communities
+- [[test_edge_approvals.py]] - degree 30, connects to 7 communities

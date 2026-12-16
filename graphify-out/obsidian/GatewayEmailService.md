@@ -12,9 +12,9 @@ tags:
 # GatewayEmailService
 
 ## Connections
-- [[dot-__init__()_63]] - `method` [EXTRACTED]
+- [[dot-__init__()_81]] - `method` [EXTRACTED]
 - [[dot-build_message()]] - `method` [EXTRACTED]
-- [[dot-send()]] - `method` [EXTRACTED]
+- [[dot-send()_1]] - `method` [EXTRACTED]
 - [[dot-sender()]] - `method` [EXTRACTED]
 - [[Sends owner-comms email over an injectable SMTP transport.]] - `rationale_for` [EXTRACTED]
 - [[TestSend]] - `uses` [INFERRED]

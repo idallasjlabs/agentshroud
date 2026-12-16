@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 2021
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[2. Environment mapping_8]] - document - reports/upgrade-2026-10-25.md
-- [[3. Upgrade table (in progress)]] - document - reports/upgrade-2026-10-25.md
-- [[Progress log (appended as work completes)]] - document - reports/upgrade-2026-10-25.md
-- [[Sunday upgrade 2026-10-25 (DEV run, account agentshroud-bot)]] - document - reports/upgrade-2026-10-25.md
-- [[upgrade-2026-10-25]] - document - reports/upgrade-2026-10-25.md
+- [[.test_pipeline_receives_trust_level()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Proxy should pass ownernon-owner trust level into outbound pipeline.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[process_outbound()_16]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +18,11 @@ members: 5
 TABLE source_file, type FROM #community/Community_2021
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+
+## Top bridge nodes
+- [[.test_pipeline_receives_trust_level()]] - degree 5, connects to 3 communities

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2162
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_31]] - document - .omp/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_31]] - document - .omp/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_3]] - document - .omp/agents/i-unit-tdd.md
-- [[i-unit-tdd_2]] - document - .omp/agents/i-unit-tdd.md
+- [[logs.sh]] - code - docker/scripts/logs.sh
+- [[logs.sh script]] - code - docker/scripts/logs.sh
 
 ## Live Query (requires Dataview plugin)
 

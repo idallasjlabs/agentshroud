@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "TestKillSwitchScript"
+community: "chatbot/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestKillSwitchScript
+  - community/chatbot/mainpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-script_content()]] - `references` [EXTRACTED]
+- [[app()_1]] - `references` [EXTRACTED]
+- [[client()_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript
+#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

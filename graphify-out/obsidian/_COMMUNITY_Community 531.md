@@ -1,32 +1,35 @@
 ---
 type: community
-members: 19
+members: 22
 ---
 
 # Community 531
 
-**Members:** 19 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Test creating a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a ledger entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test deleting a non-existent entry]] - rationale - gateway/tests/test_ledger.py
-- [[Test ledger query with source filter]] - rationale - gateway/tests/test_ledger.py
-- [[Test paginated ledger query]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with forwarded_to filter]] - rationale - gateway/tests/test_ledger.py
-- [[Test querying ledger with time range filters]] - rationale - gateway/tests/test_ledger.py
-- [[Test retrieving a ledger entry by ID]] - rationale - gateway/tests/test_ledger.py
-- [[Test stats calculation]] - rationale - gateway/tests/test_ledger.py
-- [[test_delete_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_delete_nonexistent()]] - code - gateway/tests/test_ledger.py
-- [[test_get_entry()]] - code - gateway/tests/test_ledger.py
-- [[test_get_stats()_2]] - code - gateway/tests/test_ledger.py
-- [[test_ledger.py]] - code - gateway/tests/test_ledger.py
-- [[test_query_ledger()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_forwarded_to_filter()]] - code - gateway/tests/test_ledger.py
-- [[test_query_with_time_filters()]] - code - gateway/tests/test_ledger.py
-- [[test_record_entry()]] - code - gateway/tests/test_ledger.py
+- [[.agentsskillsi-tiSKILL]] - document - .agents/skills/i-ti/SKILL.md
+- [[ASCII Art (fallback — no renderer available)]] - document - .agents/skills/i-ti/SKILL.md
+- [[Anti-Patterns to Flag_19]] - document - .agents/skills/i-ti/SKILL.md
+- [[Architecture (C4  block) — System boundaries and components]] - document - .agents/skills/i-ti/SKILL.md
+- [[Brand Theme Block (Mermaid)]] - document - .agents/skills/i-ti/SKILL.md
+- [[Core Discipline Understand → Diagram → Validate → Export]] - document - .agents/skills/i-ti/SKILL.md
+- [[Data Flow — How data moves and transforms]] - document - .agents/skills/i-ti/SKILL.md
+- [[Dependencies_10]] - document - .agents/skills/i-ti/SKILL.md
+- [[Diagram Types and Data Lakehouse Examples]] - document - .agents/skills/i-ti/SKILL.md
+- [[ER Diagram — Table relationships and control schema]] - document - .agents/skills/i-ti/SKILL.md
+- [[File and Directory Conventions]] - document - .agents/skills/i-ti/SKILL.md
+- [[Gantt — Daily pipeline schedule]] - document - .agents/skills/i-ti/SKILL.md
+- [[Online renderer]] - document - .agents/skills/i-ti/SKILL.md
+- [[Render locally with mmdc]] - document - .agents/skills/i-ti/SKILL.md
+- [[Rendering and Export]] - document - .agents/skills/i-ti/SKILL.md
+- [[Role_148]] - document - .agents/skills/i-ti/SKILL.md
+- [[Rules_21]] - document - .agents/skills/i-ti/SKILL.md
+- [[Sequence — Order of operations between systems]] - document - .agents/skills/i-ti/SKILL.md
+- [[Skill Technical Illustrator (TI)]] - document - .agents/skills/i-ti/SKILL.md
+- [[State Diagram — Job or process lifecycle]] - document - .agents/skills/i-ti/SKILL.md
+- [[Validate syntax without exporting]] - document - .agents/skills/i-ti/SKILL.md
+- [[Validation Checklist_4]] - document - .agents/skills/i-ti/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[test_ledger.py]] - degree 12, connects to 1 community
+- [[Skill Technical Illustrator (TI)]] - degree 12, connects to 1 community

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "OutputSchemaEnforcer"
+community: "IntelReportStore"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OutputSchemaEnforcer
+  - community/IntelReportStore
 ---
 
 # fixture
 
 ## Connections
-- [[enforcer()_2]] - `references` [EXTRACTED]
+- [[dot-store()_1]] - `references` [EXTRACTED]
+- [[dot-store_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OutputSchemaEnforcer
+#graphify/code #graphify/EXTRACTED #community/IntelReportStore

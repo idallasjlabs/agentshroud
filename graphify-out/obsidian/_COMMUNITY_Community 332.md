@@ -1,44 +1,43 @@
 ---
 type: community
-members: 31
+members: 30
 ---
 
 # Community 332
 
-**Members:** 31 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Alert Prioritization Display_3]] - document - .github/agents/i-ux.agent.md
-- [[Anti-Patterns to Flag_31]] - document - .github/agents/i-ux.agent.md
-- [[CLI  TUI UX_3]] - document - .github/agents/i-ux.agent.md
-- [[CLI UX Rules_3]] - document - .github/agents/i-ux.agent.md
-- [[Confirmation Patterns_3]] - document - .github/agents/i-ux.agent.md
-- [[Content Organization Patterns_3]] - document - .github/agents/i-ux.agent.md
-- [[Contextual Actions_3]] - document - .github/agents/i-ux.agent.md
-- [[Core Discipline Discover → Define → Design → Validate_3]] - document - .github/agents/i-ux.agent.md
-- [[Dashboard UX_3]] - document - .github/agents/i-ux.agent.md
-- [[Data Density Rules_3]] - document - .github/agents/i-ux.agent.md
-- [[Dependencies_23]] - document - .github/agents/i-ux.agent.md
-- [[Drill-Down Pattern_3]] - document - .github/agents/i-ux.agent.md
-- [[Error Message Patterns_3]] - document - .github/agents/i-ux.agent.md
-- [[Feedback Loops (response time standards)_3]] - document - .github/agents/i-ux.agent.md
-- [[Field Design Rules_3]] - document - .github/agents/i-ux.agent.md
-- [[Form UX_3]] - document - .github/agents/i-ux.agent.md
-- [[Generic Task Flow Template_3]] - document - .github/agents/i-ux.agent.md
-- [[Information Architecture_3]] - document - .github/agents/i-ux.agent.md
-- [[Interaction Design Patterns_3]] - document - .github/agents/i-ux.agent.md
-- [[Navigation Hierarchy Rules_3]] - document - .github/agents/i-ux.agent.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_3]] - document - .github/agents/i-ux.agent.md
-- [[Progressive Disclosure_3]] - document - .github/agents/i-ux.agent.md
-- [[Progressive Form Pattern (for multi-step workflows)_3]] - document - .github/agents/i-ux.agent.md
-- [[Role_146]] - document - .github/agents/i-ux.agent.md
-- [[Rules_31]] - document - .github/agents/i-ux.agent.md
-- [[Site Alarm Acknowledgment Flow_3]] - document - .github/agents/i-ux.agent.md
-- [[Skill UX Expert (UX)_3]] - document - .github/agents/i-ux.agent.md
-- [[Usability Audit Checklist_3]] - document - .github/agents/i-ux.agent.md
-- [[User Flow Diagrams_3]] - document - .github/agents/i-ux.agent.md
-- [[Wayfinding_3]] - document - .github/agents/i-ux.agent.md
-- [[i-ux.agent]] - document - .github/agents/i-ux.agent.md
+- [[1. SOC Command Center (Web UI)]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[2. Telegram Command Testing]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[3. Collaborator Experience Testing]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[4. Shared Memory Testing]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[5. Log Monitoring]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[6. Security Scan]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[7. Pre-Merge Checklist]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[API Endpoints — Direct Verification]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Access and Login]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[AgentShroud v0.9.0 — Human Interface Testing Guide]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Dashboard Tabs to Verify]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Delegation_1]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Egress Firewall]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Egress Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Group Management]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Groups Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Prerequisites — Start the Stack]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Role and Collaborator Management]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Scanners Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Scorecard Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Security Immunity]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Security Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Status Commands]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Team Configuration Reference]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test Delegation privilege enforcement]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test full_access mode]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test local_only mode]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test project_scoped mode]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Users Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[v0.9.0-testing-guide]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
 
 ## Live Query (requires Dataview plugin)
 

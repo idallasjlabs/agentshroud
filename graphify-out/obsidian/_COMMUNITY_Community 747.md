@@ -1,34 +1,30 @@
 ---
 type: community
-members: 21
+members: 17
 ---
 
 # Community 747
 
-**Members:** 21 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[1Password (credential vault)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[1Password Integration (service account)]] - document - docs/api/integration-guide.md
-- [[ADR-008 Progressive Trust Level System]] - concept - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[AgentShroud (system, C4 context)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[AgentShroud Bot Container (Node.js 22OpenClaw 18789)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
-- [[Anthropic API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[Approval DB (SQLiteaiosqlite)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
-- [[ApprovalRequest (data entity)]] - concept - docs/data/data-dictionary.md
-- [[Brave Search API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[External Collaborators]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[Gateway Container (Python 3.11FastAPI 8080)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
-- [[GitHub (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[Isaiah Jefferson (ArchitectOwner)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[OpenAI API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[RateLimitBucket (data entity)]] - concept - docs/data/data-dictionary.md
-- [[Running Containers (gateway + bot, healthy)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.svg
-- [[Telegram (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[TrustLevel (data entity)]] - concept - docs/data/data-dictionary.md
-- [[agent_trust SQLite table]] - code - docs/data/schema-documentation.md
-- [[agentshroud.yaml (main config schema)]] - code - docs/data/schema-documentation.md
-- [[approval_requests SQLite table]] - code - docs/data/schema-documentation.md
+- [[Configuration  Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Function Details_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Key Classes  Functions_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Purpose_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Related_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Responsibilities_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Threat Model_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[calculate_overall_score(summaries)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[calculate_tool_score(summary)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[format_report(report)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[generate_report(summaries, db_path, save_history)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[get_trend(days, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[health_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[health_report.py]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[init_db(db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[save_to_history(score, grade, details, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[score_to_grade(score)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,14 +32,3 @@ members: 21
 TABLE source_file, type FROM #community/Community_747
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 236]]
-- 1 edge to [[_COMMUNITY_Community 630]]
-- 1 edge to [[_COMMUNITY_Community 1066]]
-
-## Top bridge nodes
-- [[Gateway Container (Python 3.11FastAPI 8080)]] - degree 9, connects to 2 communities
-- [[AgentShroud (system, C4 context)]] - degree 9, connects to 1 community
-- [[ADR-008 Progressive Trust Level System]] - degree 3, connects to 1 community

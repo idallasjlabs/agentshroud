@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-session-prompt.md"
 type: "document"
-community: "Community 1540"
+community: "Community 1046"
 location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1540
+  - community/Community_1046
 ---
 
 # Step 1 — Survey the Repo
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Workflow Survey → Draft → Inject → Confirm_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1540
+#graphify/document #graphify/EXTRACTED #community/Community_1046

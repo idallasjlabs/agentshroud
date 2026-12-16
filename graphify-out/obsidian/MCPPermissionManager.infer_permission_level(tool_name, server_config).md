@@ -12,6 +12,6 @@ tags:
 # MCPPermissionManager.infer_permission_level(tool_name, server_config)
 
 ## Connections
-- [[Function Details_8]] - `contains` [EXTRACTED]
+- [[Function Details_27]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

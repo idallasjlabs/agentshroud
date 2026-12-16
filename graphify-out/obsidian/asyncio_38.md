@@ -1,30 +1,24 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "hermes_dashboard_ws_proxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_1000_entries_all_recorded()]] - `references` [EXTRACTED]
-- [[dot-test_50_concurrent_writes()]] - `references` [EXTRACTED]
-- [[dot-test_concurrent_write_and_read()]] - `references` [EXTRACTED]
-- [[dot-test_content_hashes_are_unique()]] - `references` [EXTRACTED]
-- [[dot-test_delete_entry_removes_it()]] - `references` [EXTRACTED]
-- [[dot-test_delete_nonexistent_returns_false()]] - `references` [EXTRACTED]
-- [[dot-test_enforce_retention_deletes_expired()]] - `references` [EXTRACTED]
-- [[dot-test_entry_retrieval_by_id()]] - `references` [EXTRACTED]
-- [[dot-test_hash_is_sha256()]] - `references` [EXTRACTED]
-- [[dot-test_hash_matches_content()]] - `references` [EXTRACTED]
-- [[dot-test_nonexistent_entry_returns_none()]] - `references` [EXTRACTED]
-- [[dot-test_query_filter_by_source()]] - `references` [EXTRACTED]
-- [[dot-test_query_pagination()]] - `references` [EXTRACTED]
-- [[dot-test_stats_correct()]] - `references` [EXTRACTED]
-- [[test_audit_chain.py]] - `imports` [EXTRACTED]
+- [[dot-test_alerts_accepted_from_localhost()]] - `references` [EXTRACTED]
+- [[dot-test_bots_inventory_matches_the_real_container_name()]] - `references` [EXTRACTED]
+- [[dot-test_connects_to_bridge_port_with_ws_scheme_and_query()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal()]] - `references` [EXTRACTED]
+- [[dot-test_proxy_returns_400_on_traversal_in_query()]] - `references` [EXTRACTED]
+- [[dot-test_relays_text_and_bytes_both_directions()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_path_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_traversal_in_query_closes_without_connecting()]] - `references` [EXTRACTED]
+- [[dot-test_upstream_connect_failure_closes_gracefully()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

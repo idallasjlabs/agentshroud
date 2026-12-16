@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "SessionManager"
+community: "test_ws_e_rt2_inbound_encoding.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # fixture
 
 ## Connections
-- [[dot-manager()_1]] - `references` [EXTRACTED]
-- [[manager()_3]] - `references` [EXTRACTED]
+- [[scanner()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

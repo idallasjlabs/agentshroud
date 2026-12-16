@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sec/SKILL.md"
+source_file: ".opencode/agents/i-sec.md"
 type: "document"
 community: "Skill: Security Review (SEC)"
-location: "L17"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED

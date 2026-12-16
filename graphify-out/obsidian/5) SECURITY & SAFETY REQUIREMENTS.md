@@ -1,12 +1,12 @@
 ---
 source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Community 1654"
+community: "Community 1117"
 location: "L643"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1654
+  - community/Community_1117
 ---
 
 # 5) SECURITY & SAFETY REQUIREMENTS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1654
+#graphify/document #graphify/EXTRACTED #community/Community_1117

@@ -1,17 +1,18 @@
 ---
-source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
+source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
 type: "document"
-community: "Incident Log — Conduit connectivity + prod stability, 2026-10-15/16"
-location: "L8"
+community: "ADR-008-progressive-trust-levels.md"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Incident_Log__Conduit_connectivity__prod_stability_2026-10-15/16
+  - community/ADR-008-progressive-trust-levelsmd
 ---
 
 # Context
 
 ## Connections
-- [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - `contains` [EXTRACTED]
+- [[ADR-008-progressive-trust-levels]] - `contains` [EXTRACTED]
+- [[ADR-008 Progressive Trust Levels for Agents]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Incident_Log__Conduit_connectivity__prod_stability_2026-10-15/16
+#graphify/document #graphify/EXTRACTED #community/ADR-008-progressive-trust-levelsmd

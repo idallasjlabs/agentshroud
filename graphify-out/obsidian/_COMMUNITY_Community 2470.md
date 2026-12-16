@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[VT_AGENTS table (directhermesopenclaw)]] - code - firmware/voice-terminal/main/app_main.c
+- [[CVE-2026-9367 — command injection bypass via terminal_tool]] - document - gateway/security/tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 

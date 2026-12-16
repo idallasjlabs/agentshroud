@@ -1,18 +1,17 @@
 ---
-source_file: "docs/testing/test-coverage-report.md"
+source_file: "docs/security/threat-model.md"
 type: "document"
-community: "Community 173"
-location: "L4"
+community: "Community 1264"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_1264
 ---
 
 # Executive Summary
 
 ## Connections
-- [[AgentShroud v0.9.0_2]] - `contains` [EXTRACTED]
-- [[AgentShroud v1.3.0_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Threat Model (STRIDE Analysis)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_173
+#graphify/document #graphify/EXTRACTED #community/Community_1264

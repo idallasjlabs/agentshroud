@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "test_forward_stream.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/test_forward_streampy
 ---
 
 # BaseModel
 
 ## Connections
-- [[ChatRequest]] - `inherits` [EXTRACTED]
-- [[ChatResponse]] - `inherits` [EXTRACTED]
+- [[OwnerEmailRequest]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

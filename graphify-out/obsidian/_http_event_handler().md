@@ -12,7 +12,7 @@ tags:
 # _http_event_handler()
 
 ## Connections
-- [[esp_err_t]] - `references` [EXTRACTED]
+- [[esp_err_t_2]] - `references` [EXTRACTED]
 - [[esp_http_client_event_t]] - `references` [EXTRACTED]
 - [[ota.c]] - `contains` [EXTRACTED]
 

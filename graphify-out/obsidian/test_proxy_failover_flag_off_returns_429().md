@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[_call_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_20]] - `references` [EXTRACTED]
+- [[asyncio_86]] - `references` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
-- [[mock_forward()_8]] - `contains` [EXTRACTED]
-- [[mock_forward()_7]] - `indirect_call` [INFERRED]
+- [[mock_forward()_13]] - `contains` [EXTRACTED]
+- [[mock_forward()_12]] - `indirect_call` [INFERRED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

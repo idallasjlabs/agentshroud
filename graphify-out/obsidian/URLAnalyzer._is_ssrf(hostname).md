@@ -12,6 +12,6 @@ tags:
 # URLAnalyzer._is_ssrf(hostname)
 
 ## Connections
-- [[Function Details_26]] - `contains` [EXTRACTED]
+- [[Function Details_47]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/url_analyzerpy

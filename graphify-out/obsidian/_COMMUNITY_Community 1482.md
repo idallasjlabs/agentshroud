@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1482
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Hermes Cannot Force-Switch to Custom-Named Local Model (Gap 8)]] - rationale - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
-- [[Turbo Fieldflare Local Backend]] - concept - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[Debug Mode]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Description_9]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[LOG_LEVEL_1]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[LOG_LEVEL]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Related Notes_58]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Set In_5]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Values_3]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
 
 ## Live Query (requires Dataview plugin)
 

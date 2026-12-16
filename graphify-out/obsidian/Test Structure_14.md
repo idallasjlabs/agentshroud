@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sec-offense/SKILL.md"
+source_file: ".omp/agents/sec-offense.md"
 type: "document"
-community: "Community 528"
-location: "L280"
+community: "Community 722"
+location: "L281"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_528
+  - community/Community_722
 ---
 
 # Test Structure
 
 ## Connections
-- [[Writing Exploit Tests_7]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_528
+#graphify/document #graphify/EXTRACTED #community/Community_722

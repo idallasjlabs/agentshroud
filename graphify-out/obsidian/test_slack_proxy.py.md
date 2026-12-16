@@ -21,7 +21,7 @@ tags:
 - [[TestWebhookReceiverSlackExtraction]] - `contains` [EXTRACTED]
 - [[Tests for SlackAPIProxy — outbound Slack API proxying through SecurityPipeline.]] - `rationale_for` [EXTRACTED]
 - [[WebhookReceiver]] - `imports` [EXTRACTED]
-- [[_make_proxy()_1]] - `contains` [EXTRACTED]
+- [[_make_proxy()_3]] - `contains` [EXTRACTED]
 - [[_pass_result()]] - `contains` [EXTRACTED]
 - [[slack_proxy.py]] - `imports_from` [EXTRACTED]
 

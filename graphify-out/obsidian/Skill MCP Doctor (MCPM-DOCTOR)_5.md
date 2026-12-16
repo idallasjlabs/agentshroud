@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-mcpm-doctor.md"
+source_file: ".github/agents/i-mcpm-doctor.agent.md"
 type: "document"
-community: "Community 1048"
-location: "L7"
+community: "Community 672"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1048
+  - community/Community_672
 ---
 
 # Skill: MCP Doctor (MCPM-DOCTOR)
@@ -15,10 +15,10 @@ tags:
 - [[Common Issues & Fixes_5]] - `contains` [EXTRACTED]
 - [[Diagnostic Capabilities_5]] - `contains` [EXTRACTED]
 - [[Diagnostic Workflow_5]] - `contains` [EXTRACTED]
-- [[Output Format_76]] - `contains` [EXTRACTED]
-- [[Related Skills_54]] - `contains` [EXTRACTED]
-- [[Role_199]] - `contains` [EXTRACTED]
-- [[When to Invoke_17]] - `contains` [EXTRACTED]
-- [[i-mcpm-doctor_3]] - `contains` [EXTRACTED]
+- [[Output Format_100]] - `contains` [EXTRACTED]
+- [[Related Skills_132]] - `contains` [EXTRACTED]
+- [[Role_260]] - `contains` [EXTRACTED]
+- [[When to Invoke_21]] - `contains` [EXTRACTED]
+- [[i-mcpm-doctor.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1048
+#graphify/document #graphify/EXTRACTED #community/Community_672

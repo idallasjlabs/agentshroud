@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 809
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[._filter_msg()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.setup_method()_7]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_aws_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_clean_message_unchanged()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_credit_card_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_filter_always_returns_true()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_openai_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_password_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_secret_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_ssn_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_telegram_bot_token_in_url_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_telegram_bot_token_shorter_id_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_token_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[.test_user_path_redacted()]] - code - gateway/tests/test_log_sanitizer.py
-- [[TestLogSanitizer]] - code - gateway/tests/test_log_sanitizer.py
+- [[1. Scope of Change_2]] - document - .github/agents/i-pca.agent.md
+- [[2. What Changes and Why_2]] - document - .github/agents/i-pca.agent.md
+- [[3. Scalability Gate_2]] - document - .github/agents/i-pca.agent.md
+- [[4. Blast Radius_2]] - document - .github/agents/i-pca.agent.md
+- [[5. Known Limits and Assumptions_2]] - document - .github/agents/i-pca.agent.md
+- [[6. Alternatives Considered_2]] - document - .github/agents/i-pca.agent.md
+- [[7. Open Questions_2]] - document - .github/agents/i-pca.agent.md
+- [[8. Verification Plan_2]] - document - .github/agents/i-pca.agent.md
+- [[9. Current Production Status Reviewed_2]] - document - .github/agents/i-pca.agent.md
+- [[Closing Gate_2]] - document - .github/agents/i-pca.agent.md
+- [[Output Format Rules_2]] - document - .github/agents/i-pca.agent.md
+- [[Output Sections (ALL required)_2]] - document - .github/agents/i-pca.agent.md
+- [[Persisted Artifact Mode (opt-in repos only)_2]] - document - .github/agents/i-pca.agent.md
+- [[Role_10]] - document - .github/agents/i-pca.agent.md
+- [[Skill Pre-Change Analysis (PCA)_2]] - document - .github/agents/i-pca.agent.md
+- [[i-pca.agent]] - document - .github/agents/i-pca.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +31,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_809
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 684]]
-
-## Top bridge nodes
-- [[TestLogSanitizer]] - degree 17, connects to 2 communities
-- [[.setup_method()_7]] - degree 2, connects to 1 community

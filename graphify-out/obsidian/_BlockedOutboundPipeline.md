@@ -12,8 +12,8 @@ tags:
 # _BlockedOutboundPipeline
 
 ## Connections
-- [[dot-process_inbound()_3]] - `method` [EXTRACTED]
-- [[dot-process_outbound()_4]] - `method` [EXTRACTED]
+- [[dot-process_inbound()_1]] - `method` [EXTRACTED]
+- [[dot-process_outbound()_1]] - `method` [EXTRACTED]
 - [[dot-test_blocked_outbound_replaced_with_policy_notice()]] - `calls` [EXTRACTED]
 - [[Inbound passes; outbound returns blocked=True with the original text intact.]] - `rationale_for` [EXTRACTED]
 - [[test_forward_routing.py]] - `contains` [EXTRACTED]

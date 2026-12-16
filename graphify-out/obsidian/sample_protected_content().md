@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: "ContextGuard"
+community: "TestPromptProtection"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/TestPromptProtection
 ---
 
 # sample_protected_content()
 
 ## Connections
 - [[Sample protected content for testing.]] - `rationale_for` [EXTRACTED]
-- [[fixture]] - `references` [EXTRACTED]
+- [[fixture_50]] - `references` [EXTRACTED]
 - [[test_prompt_protection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

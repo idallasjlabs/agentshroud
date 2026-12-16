@@ -12,9 +12,9 @@ tags:
 # .test_collaborator_allowed_shared_service()
 
 ## Connections
-- [[dot-from_dict()_1]] - `calls` [EXTRACTED]
+- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
 - [[PrivacyPolicyEnforcer]] - `calls` [EXTRACTED]
 - [[TestServiceAccessControl]] - `method` [EXTRACTED]
-- [[_make_rbac()]] - `calls` [EXTRACTED]
+- [[_make_rbac()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

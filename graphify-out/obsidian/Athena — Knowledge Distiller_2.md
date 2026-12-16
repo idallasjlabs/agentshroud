@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-cursoragentsathena]] - `contains` [EXTRACTED]
-- [[Input Requirements_12]] - `contains` [EXTRACTED]
-- [[Output Format_26]] - `contains` [EXTRACTED]
-- [[Persona_6]] - `contains` [EXTRACTED]
-- [[Role_54]] - `contains` [EXTRACTED]
+- [[Input Requirements_2]] - `contains` [EXTRACTED]
+- [[Output Format_9]] - `contains` [EXTRACTED]
+- [[Persona_2]] - `contains` [EXTRACTED]
+- [[Role_13]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

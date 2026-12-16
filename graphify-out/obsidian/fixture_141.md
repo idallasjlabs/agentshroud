@@ -1,17 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "chatbot/main.py"
+community: "WebProxy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/WebProxy
 ---
 
 # fixture
 
 ## Connections
-- [[app()_1]] - `references` [EXTRACTED]
-- [[client()_21]] - `references` [EXTRACTED]
+- [[dot-allowlist_config()]] - `references` [EXTRACTED]
+- [[dot-allowlist_proxy()]] - `references` [EXTRACTED]
+- [[audit_chain()]] - `references` [EXTRACTED]
+- [[config()_4]] - `references` [EXTRACTED]
+- [[passthrough_proxy()_1]] - `references` [EXTRACTED]
+- [[proxy()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/WebProxy

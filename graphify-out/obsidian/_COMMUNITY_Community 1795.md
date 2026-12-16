@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 1795
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ToolACLEnforcer.get_allowed_tools]] - code - gateway/security/tool_acl.py
+- [[.agentsagentsi-integration-qa]] - document - .agents/agents/i-integration-qa.md
+- [[Playbook_2]] - document - .agents/agents/i-integration-qa.md
+- [[Testing types owned (priority order)_2]] - document - .agents/agents/i-integration-qa.md
+- [[i-integration-qa — Integration and regression QA (PRCI)]] - document - .agents/agents/i-integration-qa.md
 
 ## Live Query (requires Dataview plugin)
 

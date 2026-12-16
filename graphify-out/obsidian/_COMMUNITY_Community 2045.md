@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 2045
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[2. Security Value Audit]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[⚠️ Partial Value  Needs Hardening]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[✅ Genuine Security Value]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[🚫 Security Theater]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Chat voice responses]] - document - skills/openclaw/sag/SKILL.md
+- [[sag]] - document - skills/openclaw/sag/SKILL.md
+- [[sagSKILL]] - document - skills/openclaw/sag/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_2045
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 153]]
-
-## Top bridge nodes
-- [[2. Security Value Audit]] - degree 4, connects to 1 community

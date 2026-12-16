@@ -1,14 +1,13 @@
 ---
 type: community
-members: 25
+members: 23
 ---
 
 # SSHResult
 
-**Members:** 25 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-execute()]] - code - gateway/ssh_proxy/proxy.py
 - [[dot-test_non_auto_approved_executes_directly()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[dot-test_ssh_exec_auto_approved()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[dot-test_ssh_exec_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_endpoints.py
@@ -22,7 +21,6 @@ members: 25
 - [[dot-test_ssh_exec_requires_approval()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[dot-test_ssh_exec_unknown_host()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[dot-test_ssh_history()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Omitting cwd passes cwd=None to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Result of an SSH command execution]] - rationale - gateway/ssh_proxy/proxy.py
 - [[SSHResult]] - code - gateway/ssh_proxy/proxy.py
@@ -42,12 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 4 edges to [[_COMMUNITY_SSHProxy]]
+- 8 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_TestExecute]]
 
 ## Top bridge nodes
-- [[SSHResult]] - degree 15, connects to 2 communities
+- [[SSHResult]] - degree 15, connects to 3 communities
 - [[ssh_proxy__init__.py]] - degree 3, connects to 2 communities
 - [[TestSSHExec]] - degree 13, connects to 1 community
 - [[TestSSHHistory]] - degree 3, connects to 1 community
-- [[dot-execute()]] - degree 3, connects to 1 community
+- [[dot-test_non_auto_approved_executes_directly()]] - degree 3, connects to 1 community

@@ -1,34 +1,27 @@
 ---
 type: community
-members: 21
+members: 14
 ---
 
 # Community 929
 
-**Members:** 21 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Change Documentation_2]] - document - .cursor/agents/i-ps.md
-- [[2. Testing Evidence_2]] - document - .cursor/agents/i-ps.md
-- [[3. Backups & Rollback_2]] - document - .cursor/agents/i-ps.md
-- [[4. Blast Radius_5]] - document - .cursor/agents/i-ps.md
-- [[5. Observability_2]] - document - .cursor/agents/i-ps.md
-- [[6. Security_2]] - document - .cursor/agents/i-ps.md
-- [[7. Communication_2]] - document - .cursor/agents/i-ps.md
-- [[8. Service Control Commands_2]] - document - .cursor/agents/i-ps.md
-- [[Emergency Stop (P1 Incidents Only)_2]] - document - .cursor/agents/i-ps.md
-- [[If Something Goes Wrong_2]] - document - .cursor/agents/i-ps.md
-- [[Immediate (0–15 min)_2]] - document - .cursor/agents/i-ps.md
-- [[Invoke Before_2]] - document - .cursor/agents/i-ps.md
-- [[Pause Before Testing (Copy-Paste Ready)_2]] - document - .cursor/agents/i-ps.md
-- [[Post-Deployment Verification_2]] - document - .cursor/agents/i-ps.md
-- [[Pre-Deployment Checklist_2]] - document - .cursor/agents/i-ps.md
-- [[Resume After Testing (MANDATORY)_2]] - document - .cursor/agents/i-ps.md
-- [[Role_99]] - document - .cursor/agents/i-ps.md
-- [[Short-Term (15 min – 24 hr)_2]] - document - .cursor/agents/i-ps.md
-- [[Sign-Off_2]] - document - .cursor/agents/i-ps.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)_2]] - document - .cursor/agents/i-ps.md
-- [[i-ps_1]] - document - .cursor/agents/i-ps.md
+- [[Config Keys Read_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Environment Variables Used_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Event Types Emitted by main.py]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[EventBus.emit(event)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Function Details_24]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Imports From  Exports To_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Key Classes  Functions_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Known Issues  Notes_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Purpose_33]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Related_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Responsibilities_26]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[event_bus.py_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[event_bus.py_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[make_event(event_type, summary, details, severity)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +29,9 @@ members: 21
 TABLE source_file, type FROM #community/Community_929
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 307]]
+
+## Top bridge nodes
+- [[event_bus.py_1]] - degree 2, connects to 1 community

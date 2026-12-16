@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "WebhookReceiver"
+community: "sync-cve-registry.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebhookReceiver
+  - community/sync-cve-registrypy
 ---
 
 # Path
 
 ## Connections
-- [[dot-_can_create_directory()]] - `references` [EXTRACTED]
+- [[run_ghsa_sync()]] - `references` [EXTRACTED]
+- [[sync_agent_ghsa()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebhookReceiver
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

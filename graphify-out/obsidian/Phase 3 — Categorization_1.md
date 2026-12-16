@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-mac/SKILL.md"
+source_file: ".agents/agents/mac-app-discovery.md"
 type: "document"
 community: "Phase 1 — Raw Collection"
-location: "L234"
+location: "L231"
 tags:
   - graphify/document
   - graphify/EXTRACTED

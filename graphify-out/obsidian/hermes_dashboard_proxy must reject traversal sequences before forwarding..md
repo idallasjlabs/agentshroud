@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "hermes_dashboard_ws_proxy"
+community: "Request"
 location: "L371"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/Request
 ---
 
 # hermes_dashboard_proxy must reject traversal sequences before forwarding.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestHermesDashboardPathTraversal]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/rationale #graphify/EXTRACTED #community/Request

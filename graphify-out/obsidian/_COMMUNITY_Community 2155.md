@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2155
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_24]] - document - .omp/agents/i-code-reviewer.md
-- [[Testing types owned (priority order)_24]] - document - .omp/agents/i-code-reviewer.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_3]] - document - .omp/agents/i-code-reviewer.md
-- [[i-code-reviewer_2]] - document - .omp/agents/i-code-reviewer.md
+- [[colima-firewall.sh]] - code - docker/scripts/colima-firewall.sh
+- [[colima-firewall.sh script]] - code - docker/scripts/colima-firewall.sh
 
 ## Live Query (requires Dataview plugin)
 

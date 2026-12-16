@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "service.py"
+community: "EnvelopeSigner"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/servicepy
+  - community/EnvelopeSigner
 ---
 
 # instruction_envelope.py
@@ -25,4 +25,4 @@ tags:
 - [[unwrap_untrusted()]] - `contains` [EXTRACTED]
 - [[wrap_untrusted()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/servicepy
+#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner

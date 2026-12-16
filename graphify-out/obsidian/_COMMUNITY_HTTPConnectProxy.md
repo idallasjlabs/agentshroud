@@ -1,22 +1,22 @@
 ---
 type: community
-members: 88
+members: 89
 ---
 
 # HTTPConnectProxy
 
-**Members:** 88 nodes
+**Members:** 89 nodes
 
 ## Members
-- [[dot-__init__()_222]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_22]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_23]] - code - gateway/tests/test_http_proxy.py
+- [[dot-__init__()_205]] - code - gateway/tests/test_http_proxy.py
+- [[dot-close()_20]] - code - gateway/tests/test_http_proxy.py
+- [[dot-close()_21]] - code - gateway/tests/test_http_proxy.py
 - [[dot-drain()_2]] - code - gateway/tests/test_http_proxy.py
 - [[dot-drain()_3]] - code - gateway/tests/test_http_proxy.py
 - [[dot-get_extra_info()_1]] - code - gateway/tests/test_http_proxy.py
-- [[dot-get_stats()_18]] - code - gateway/proxy/http_proxy.py
-- [[dot-start()_2]] - code - gateway/proxy/http_proxy.py
-- [[dot-stop()_12]] - code - gateway/proxy/http_proxy.py
+- [[dot-get_stats()_17]] - code - gateway/proxy/http_proxy.py
+- [[dot-start()_1]] - code - gateway/proxy/http_proxy.py
+- [[dot-stop()_10]] - code - gateway/proxy/http_proxy.py
 - [[dot-write()_2]] - code - gateway/tests/test_http_proxy.py
 - [[dot-write()_3]] - code - gateway/tests/test_http_proxy.py
 - [[Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…]] - rationale - gateway/proxy/http_proxy.py
@@ -51,7 +51,7 @@ members: 88
 - [[_open_conn()_6]] - code - gateway/tests/test_http_proxy.py
 - [[_rdns()]] - code - gateway/tests/test_http_proxy.py
 - [[api.telegram.org must NOT be a system bypass domain. Direct CONNECT tunnels to…]] - rationale - gateway/tests/test_http_proxy.py
-- [[asyncio_83]] - code
+- [[asyncio_76]] - code
 - [[check_async()_63]] - code - gateway/tests/test_http_proxy.py
 - [[check_async()_64]] - code - gateway/tests/test_http_proxy.py
 - [[check_async()_65]] - code - gateway/tests/test_http_proxy.py
@@ -88,6 +88,7 @@ members: 88
 - [[test_initial_stats_are_zero()]] - code - gateway/tests/test_http_proxy.py
 - [[test_malformed_request_line_returns_400()]] - code - gateway/tests/test_http_proxy.py
 - [[test_non_connect_method_returns_405()]] - code - gateway/tests/test_http_proxy.py
+- [[test_proxy_created_with_custom_web_proxy()]] - code - gateway/tests/test_http_proxy.py
 - [[test_proxy_created_with_default_web_proxy()]] - code - gateway/tests/test_http_proxy.py
 - [[test_proxy_created_with_egress_filter()]] - code - gateway/tests/test_http_proxy.py
 - [[test_ssrf_attempt_returns_403()]] - code - gateway/tests/test_http_proxy.py
@@ -105,14 +106,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
-- 24 edges to [[_COMMUNITY_lifespan.py]]
+- 37 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
+- 19 edges to [[_COMMUNITY_WebProxy]]
+- 8 edges to [[_COMMUNITY_EgressFilterConfig]]
 - 7 edges to [[_COMMUNITY_dot-_relay]]
-- 5 edges to [[_COMMUNITY_EgressAction]]
-- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_EgressFilter]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
+- 1 edge to [[_COMMUNITY_web_proxy.py]]
 
 ## Top bridge nodes
 - [[HTTPConnectProxy]] - degree 84, connects to 7 communities

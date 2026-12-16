@@ -10,7 +10,7 @@ members: 4
 ## Members
 - [[Owned testing types_6]] - document - .agents/skills/i-test-architect/SKILL.md
 - [[Skill Test architecture (Plan stage)]] - document - .agents/skills/i-test-architect/SKILL.md
-- [[Steps_6]] - document - .agents/skills/i-test-architect/SKILL.md
+- [[Steps_7]] - document - .agents/skills/i-test-architect/SKILL.md
 - [[i-test-architectSKILL]] - document - .agents/skills/i-test-architect/SKILL.md
 
 ## Live Query (requires Dataview plugin)

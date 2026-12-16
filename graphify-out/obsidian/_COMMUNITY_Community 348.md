@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 348
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[Access Pattern]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[App-Specific Password (if 2FA enabled)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Apple ID Creation]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Apple Services Setup Guide]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[CalDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[CardDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Credential Storage]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[IMAP Settings (Incoming Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Notes Access Options]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Phase 1 Email]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Phase 2 Calendar]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Phase 3 Contacts]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[SMTP Settings (Outgoing Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Test Access]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[Two-Factor Authentication]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[iCloud Services_8]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🎯 Next Steps]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📅 Calendar (CalDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📋 Setup Checklist]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📚 Documentation Links]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📝 Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📞 Contacts (CardDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[📧 Apple Mail (IMAPSMTP)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🔐 App-Specific Passwords]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🚨 Security Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
-- [[🤖 Bot Integration Plan]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[.test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_oserror_from_subprocess()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_remote_command_is_identical_across_calls()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_sends_path_and_content_via_stdin()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_timeout()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_unknown_host_raises()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[If the remote script exits 0 but its stdout isn't a parseable integer,…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestSSHProxyWriteFileTransport]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[The remote command string must not vary with request content — proving it…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Unit tests for SSHProxy.write_file() — verifies pathcontent travel as DATA…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[asyncio_32]] - code
+- [[communicate()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[communicate()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[communicate()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[communicate()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[fake_create_subprocess_exec()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[fake_create_subprocess_exec()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[fake_create_subprocess_exec()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[fake_create_subprocess_exec()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[fake_create_subprocess_exec()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[kill()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[kill()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[kill()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[kill()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[ssh binary missing  spawn failure surfaces as exit_code=-1 with the OSError…]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[wait()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[wait()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[wait()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[wait()_3]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,7 +46,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 502]]
+- 7 edges to [[_COMMUNITY_Community 131]]
+- 6 edges to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 1506]]
 
 ## Top bridge nodes
-- [[Apple Services Setup Guide]] - degree 11, connects to 1 community
+- [[.test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - degree 10, connects to 2 communities
+- [[.test_write_file_remote_command_is_identical_across_calls()]] - degree 10, connects to 2 communities
+- [[TestSSHProxyWriteFileTransport]] - degree 9, connects to 2 communities
+- [[.test_write_file_timeout()]] - degree 9, connects to 2 communities
+- [[.test_write_file_sends_path_and_content_via_stdin()]] - degree 8, connects to 2 communities

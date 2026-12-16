@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[_get_local_model strips the provider prefix for a Fieldflare ref, same     as it]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_model_reads_fieldflare_ref()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[run-as-root.sh]] - code - skills/custom/browser-fetch/run-as-root.sh
+- [[run-as-root.sh script]] - code - skills/custom/browser-fetch/run-as-root.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2352
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 208]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-
-## Top bridge nodes
-- [[test_get_local_model_reads_fieldflare_ref()]] - degree 3, connects to 2 communities

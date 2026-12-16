@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/security-scan.sh"
+source_file: "docker/scripts/container-net-diag.sh"
 type: "code"
-community: "scripts/security-scan.sh"
-location: "L49"
+community: "container-net-diag.sh"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scripts/security-scansh
+  - community/container-net-diagsh
 ---
 
 # info()
 
 ## Connections
-- [[scriptssecurity-scan.sh]] - `defines` [EXTRACTED]
-- [[security-scan.sh script]] - `calls` [EXTRACTED]
+- [[container-net-diag.sh]] - `defines` [EXTRACTED]
+- [[container-net-diag.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scripts/security-scansh
+#graphify/code #graphify/EXTRACTED #community/container-net-diagsh

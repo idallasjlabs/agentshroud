@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-bs.md"
+source_file: ".github/agents/i-ui.agent.md"
 type: "document"
-community: "Community 1047"
-location: "L25"
+community: "Community 406"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Community_406
 ---
 
 # Rules
 
 ## Connections
-- [[Skill Branding Specialist (BS)_5]] - `contains` [EXTRACTED]
+- [[Skill UI Expert (UI)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Community_406

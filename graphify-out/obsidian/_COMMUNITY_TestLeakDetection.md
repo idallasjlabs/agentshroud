@@ -9,7 +9,7 @@ members: 8
 
 ## Members
 - [[dot-test_aws_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_clean_content_passes()_1]] - code - gateway/tests/test_credential_injector.py
+- [[dot-test_clean_content_passes()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_github_token_detected()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_jwt_detected()]] - code - gateway/tests/test_credential_injector.py
 - [[dot-test_leak_detection_disabled()_1]] - code - gateway/tests/test_credential_injector.py

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "rollback"
+community: "test_agentshroud_manager.py"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rollback
+  - community/test_agentshroud_managerpy
 ---
 
 # .test_no_previous_version()
@@ -16,4 +16,4 @@ tags:
 - [[rollback()]] - `calls` [EXTRACTED]
 - [[upgrade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rollback
+#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy

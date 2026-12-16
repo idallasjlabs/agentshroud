@@ -12,6 +12,6 @@ tags:
 # BrowserSecurityGuard.register_screenshot_hook(hook)
 
 ## Connections
-- [[Function Details_42]] - `contains` [EXTRACTED]
+- [[Function Details_43]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/browser_securitypy

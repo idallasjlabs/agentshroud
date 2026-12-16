@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[dot-opencodeagentsi-bdd]] - document - .opencode/agents/i-bdd.md
-- [[Skill bdd_7]] - document - .opencode/agents/i-bdd.md
+- [[Skill bdd_6]] - document - .opencode/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

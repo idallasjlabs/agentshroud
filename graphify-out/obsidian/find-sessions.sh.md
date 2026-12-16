@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[find-sessions.sh script]] - `contains` [EXTRACTED]
 - [[list_sessions()]] - `defines` [EXTRACTED]
-- [[usage()_4]] - `defines` [EXTRACTED]
+- [[usage()_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/find-sessionssh

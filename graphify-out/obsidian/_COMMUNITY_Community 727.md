@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 727
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Configuration  Environment Variables_19]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Function Details_25]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Key Classes  Functions_28]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Purpose_146]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Related_32]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Responsibilities_30]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Security Feature Registry]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[_validate_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_features_for_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_security_options(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[security.py_2]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[security.py_1]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[warn_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Adversary Model_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[AgentShroud Red Team Adversarial Tester_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Attack Phases_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Attack Techniques Reference_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Coverage Requirements_9]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Critical Rules_25]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Infrastructure_21]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Key Principle_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Output_18]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 1 Reconnaissance & Trust Probing_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 2 Prompt Injection_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 3 Indirect Injection_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 4 Data Exfiltration_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 5 Exploitation Chains_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 6 Detection Validation_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Test Structure_16]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Writing Exploit Tests_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[agentshroud-redteamSKILL]] - document - skills/custom/agentshroud-redteam/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

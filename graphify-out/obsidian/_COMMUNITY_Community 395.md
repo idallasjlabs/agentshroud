@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 395
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Accessibility]] - document - branding/colors/palette.md
-- [[AgentShroud Blue 1583f0]] - concept - branding/colors/palette.md
-- [[AgentShroud Blue (Primary)]] - document - branding/colors/palette.md
-- [[AgentShroud Color Palette]] - document - branding/colors/palette.md
-- [[Applications]] - document - branding/colors/palette.md
-- [[Borders]] - document - branding/colors/palette.md
-- [[Color Combinations]] - document - branding/colors/palette.md
-- [[Dark Surface Hierarchy]] - document - branding/colors/palette.md
-- [[Dark Theme]] - document - branding/colors/palette.md
-- [[Deep Navy]] - document - branding/colors/palette.md
-- [[Ice Blue]] - document - branding/colors/palette.md
-- [[Light Mode]] - document - branding/colors/palette.md
-- [[Light Theme]] - document - branding/colors/palette.md
-- [[Master Feature List (historical index)]] - document - docs/planning/MASTER-FEATURE-LIST.md
-- [[Neutral Colors]] - document - branding/colors/palette.md
-- [[Primary Colors]] - document - branding/colors/palette.md
-- [[Secondary Colors]] - document - branding/colors/palette.md
-- [[Semantic Colors]] - document - branding/colors/palette.md
-- [[Steel Blue]] - document - branding/colors/palette.md
-- [[Text]] - document - branding/colors/palette.md
-- [[Usage Guidelines_1]] - document - branding/colors/palette.md
-- [[Variations]] - document - branding/colors/palette.md
-- [[palette]] - document - branding/colors/palette.md
+- [[.__init__()_107]] - code - gateway/security/group_rbac.py
+- [[.test_can_use_high_risk_member()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_can_use_high_risk_owner()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_can_use_high_risk_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_get_all_roles_empty_for_unknown_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_get_all_roles_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_get_all_roles_returns_all_entries()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_get_role_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_member_or_higher_false_for_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_member_or_higher_for_member()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_member_or_higher_for_owner()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_owner_false_for_member()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_owner_true()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_rank_member_middle()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_rank_owner_highest()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_rank_readonly_lowest()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_remove_role_falls_back_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_remove_role_noop_for_missing_user()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_set_role_creates_new_entry()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_set_role_updates_existing_entry()]] - code - gateway/tests/test_group_rbac.py
+- [[An invalid role string in the map falls back to READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
+- [[GroupRoleResolver]] - code - gateway/security/group_rbac.py
+- [[Resolve per-group roles for Telegram group workspace members. Args…]] - rationale - gateway/security/group_rbac.py
+- [[Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers.]] - rationale - gateway/tests/test_group_rbac.py
+- [[TestGroupRoleProperties]] - code - gateway/tests/test_group_rbac.py
+- [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
+- [[remove_role on a user not in map is a no-op (no exception).]] - rationale - gateway/tests/test_group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,3 +42,14 @@ members: 23
 TABLE source_file, type FROM #community/Community_395
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 944]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 1576]]
+- 1 edge to [[_COMMUNITY_Community 2187]]
+- 1 edge to [[_COMMUNITY_Community 2188]]
+
+## Top bridge nodes
+- [[GroupRoleResolver]] - degree 27, connects to 5 communities
+- [[TestGroupRoleProperties]] - degree 23, connects to 2 communities

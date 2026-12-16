@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/i-ps/SKILL.md"
+source_file: ".agents/agents/i-ps.md"
 type: "document"
 community: "Pre-Deployment Checklist"
-location: "L152"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED

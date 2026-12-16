@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Collaborators_1]] - `contains` [EXTRACTED]
-- [[Prerequisites_16]] - `contains` [EXTRACTED]
+- [[Prerequisites]] - `contains` [EXTRACTED]
 - [[Step 1 Create a Bot]] - `contains` [EXTRACTED]
 - [[Step 2 Write the Token to Secrets]] - `contains` [EXTRACTED]
 - [[Step 3 Find Your Telegram User ID]] - `contains` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[Step 6 Rebuild and Start]] - `contains` [EXTRACTED]
 - [[Step 7 Verify]] - `contains` [EXTRACTED]
 - [[Step 8 Configure Environment]] - `contains` [EXTRACTED]
-- [[Troubleshooting_60]] - `contains` [EXTRACTED]
+- [[Troubleshooting_1]] - `contains` [EXTRACTED]
 - [[setup-telegram]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Telegram_Channel_Setup

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-architecture-review.md"
+source_file: ".agents/skills/i-architecture-review/SKILL.md"
 type: "document"
-community: ".agents/agents/i-architecture-review.md"
-location: "L8"
+community: ".agents/skills/i-architecture-review/SKILL.md"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-architecture-reviewmd
+  - community/agents/skills/i-architecture-review/SKILLmd
 ---
 
 # Skill: architecture-review
 
 ## Connections
-- [[dot-agentsagentsi-architecture-review]] - `contains` [EXTRACTED]
+- [[dot-agentsskillsi-architecture-reviewSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-architecture-reviewmd
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-architecture-review/SKILLmd

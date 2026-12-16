@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-atlas/SKILL.md"
+source_file: ".cursor/agents/atlas.md"
 type: "document"
-community: "Community 552"
-location: "L173"
+community: "Community 737"
+location: "L175"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_552
+  - community/Community_737
 ---
 
 # User Prompt Template — OKE Channel
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Atlas — Curriculum Architect_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_552
+#graphify/document #graphify/EXTRACTED #community/Community_737

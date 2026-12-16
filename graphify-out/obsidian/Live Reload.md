@@ -12,6 +12,6 @@ tags:
 # Live Reload
 
 ## Connections
-- [[Configuration_14]] - `contains` [EXTRACTED]
+- [[Configuration_21]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Canvas_Skill

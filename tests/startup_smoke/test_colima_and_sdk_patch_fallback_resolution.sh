@@ -399,6 +399,10 @@ RT="$TMPROOT/retry.sh"
 /usr/bin/sed -n '/^_fetch_ok=0$/,/^fi$/p' "$REPO/scripts/sunday-upgrade.sh" > "$RT.body"
 {
   echo 'sleep() { :; }'
+  # The block runs `timeout 60 git fetch` (#485); `timeout` execs the REAL git
+  # binary, bypassing the git() stub, so the check really fetched from GitHub
+  # and its result depended on the network. Route timeout through the stubs.
+  echo 'timeout() { shift; "$@"; }'
   echo 'git() { [ "$ATTEMPT_N" -ge "${FAIL_UNTIL:-99}" ] && return 0; ATTEMPT_N=$((ATTEMPT_N+1)); return 1; }'
   echo 'ATTEMPT_N=1'
   cat "$RT.body"
@@ -2167,8 +2171,8 @@ else
 fi
 
 # It must actually reach trivy.
-if /usr/bin/grep -qE 'ignore_args=\(--ignorefile "\$ignore_file"\)' "$SCANLIB_R" \
-   && /usr/bin/grep -qE '"\$\{ignore_args\[@\]\}" --format json' "$SCANLIB_R"; then
+if /usr/bin/grep -qE '_SUNDAY_IGNORE_ARGS=\(--ignorefile "\$ignore_file"\)' "$SCANLIB_R" \
+   && /usr/bin/grep -qE '"\$\{_SUNDAY_IGNORE_ARGS\[@\]\}" --format json' "$SCANLIB_R"; then
     echo "  OK : the register is passed to trivy on every image scan"
 else
     echo "  FAIL: the register exists but trivy never sees it" >&2

@@ -1,40 +1,32 @@
 ---
 type: community
-members: 27
+members: 19
 ---
 
 # Community 635
 
-**Members:** 27 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[401 Unauthorized_2]] - document - .cursor/agents/icloud.md
-- [[CalendarContacts not found_2]] - document - .cursor/agents/icloud.md
-- [[Connection timeout_2]] - document - .cursor/agents/icloud.md
-- [[Add Contact_2]] - document - .cursor/agents/icloud.md
-- [[Calendar Operations_2]] - document - .cursor/agents/icloud.md
-- [[Configuration_2]] - document - .cursor/agents/icloud.md
-- [[Contact Operations_2]] - document - .cursor/agents/icloud.md
-- [[Create Event_2]] - document - .cursor/agents/icloud.md
-- [[Create Note_2]] - document - .cursor/agents/icloud.md
-- [[Delete Event_2]] - document - .cursor/agents/icloud.md
-- [[List Contacts_2]] - document - .cursor/agents/icloud.md
-- [[List Events_2]] - document - .cursor/agents/icloud.md
-- [[List Messages_2]] - document - .cursor/agents/icloud.md
-- [[List Notes_2]] - document - .cursor/agents/icloud.md
-- [[Mail Operations_2]] - document - .cursor/agents/icloud.md
-- [[Notes Operations_2]] - document - .cursor/agents/icloud.md
-- [[Search Contacts_2]] - document - .cursor/agents/icloud.md
-- [[Search Mail_2]] - document - .cursor/agents/icloud.md
-- [[Search Notes_2]] - document - .cursor/agents/icloud.md
-- [[Security_5]] - document - .cursor/agents/icloud.md
-- [[Send Email_2]] - document - .cursor/agents/icloud.md
-- [[Setup_2]] - document - .cursor/agents/icloud.md
-- [[Troubleshooting_11]] - document - .cursor/agents/icloud.md
-- [[Update Contact_2]] - document - .cursor/agents/icloud.md
-- [[Update Event_2]] - document - .cursor/agents/icloud.md
-- [[iCloud Services_2]] - document - .cursor/agents/icloud.md
-- [[icloud_1]] - document - .cursor/agents/icloud.md
+- [[.agentsagentsi-mcpm-doctor]] - document - .agents/agents/i-mcpm-doctor.md
+- [[1. Check MCP Configuration_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[2. Test GitHub MCP Server_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[3. Test Atlassian MCP Server_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[4. Test AWS API MCP Server_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Common Issues & Fixes_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Diagnostic Capabilities_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Diagnostic Workflow_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue AWS credentials not found_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue Atlassian OAuth token expired_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue Docker not found_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue GitHub MCP authentication failed_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue npx not found_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Issue uvx not found_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Output Format_97]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Related Skills_115]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Role_251]] - document - .agents/agents/i-mcpm-doctor.md
+- [[Skill MCP Doctor (MCPM-DOCTOR)_2]] - document - .agents/agents/i-mcpm-doctor.md
+- [[When to Invoke_18]] - document - .agents/agents/i-mcpm-doctor.md
 
 ## Live Query (requires Dataview plugin)
 

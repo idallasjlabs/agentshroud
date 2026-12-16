@@ -45,10 +45,10 @@ tags:
 - [[make_call()]] - `contains` [EXTRACTED]
 - [[make_config()]] - `contains` [EXTRACTED]
 - [[make_proxy()]] - `contains` [EXTRACTED]
-- [[mcp_audit.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_audit.py]] - `imports_from` [EXTRACTED]
 - [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
-- [[mcp_inspector.py_2]] - `imports_from` [EXTRACTED]
-- [[mcp_permissions.py_2]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py_2]] - `imports_from` [EXTRACTED]
+- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
+- [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

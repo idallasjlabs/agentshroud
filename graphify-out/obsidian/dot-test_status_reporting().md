@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_output_canary.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "TestModuleInstantiationInEnforceMode"
-location: "L140"
+community: "middleware.py"
+location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/middlewarepy
 ---
 
 # .test_status_reporting()
 
 ## Connections
-- [[Test canary status reporting for dashboard.]] - `rationale_for` [EXTRACTED]
-- [[TestOutputCanary]] - `method` [EXTRACTED]
+- [[Test status reporting from both components.]] - `rationale_for` [EXTRACTED]
+- [[TestMemorySecurityIntegration]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

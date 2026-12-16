@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 1302
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Fail-Closed Outbound pipeline exception blocks delivery to non-owner]] - concept - gateway/tests/test_slack_proxy.py
-- [[SharedMemoryManager Private Content DetectionFiltering]] - code - gateway/tests/test_shared_memory.py
-- [[SlackAPIProxy Multi-Field Outbound Scanning (blocks, attachments)]] - code - gateway/tests/test_slack_proxy.py
-- [[SlackAPIProxy Owner vs Collaborator Channel Filtering Tests]] - code - gateway/tests/test_slack_proxy.py
+- [[AgentShroud Data Flow Diagrams (doc)]] - document - docs/flows/data-flow-diagram.md
+- [[Audit Ledger (blockchain-style chain)]] - concept - docs/flows/data-flow-diagram.md
+- [[Diagram 11 Trust Boundary]] - image - docs/diagrams/images/diagram-11-trust-boundary.svg
+- [[Diagram 13 Network Security Egress]] - image - docs/diagrams/images/diagram-13-network-security-egress.svg
+- [[Diagram 14 Logic Flow]] - image - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[Kill Switch (Level 1 security component)]] - concept - docs/flows/data-flow-diagram.md
+- [[MCP Proxy Detailed Flow (tool call inspection, permission check, rate limit, forward, result inspection)]] - concept - docs/flows/data-flow-diagram.md
+- [[PII Sanitizer (Level 1 security component)]] - concept - docs/flows/data-flow-diagram.md
+- [[Trust Manager (Level 1 security component)]] - concept - docs/flows/data-flow-diagram.md
 
 ## Live Query (requires Dataview plugin)
 

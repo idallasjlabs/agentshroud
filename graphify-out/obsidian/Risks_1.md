@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sf/SKILL-20261003-1855.md"
+source_file: ".agents/skills/sf/SKILL.md"
 type: "document"
-community: "Community 1783"
-location: "L95"
+community: "Community 981"
+location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1783
+  - community/Community_981
 ---
 
 # Risks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Salesforce CLI (`sf`) Agent_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1783
+#graphify/document #graphify/EXTRACTED #community/Community_981

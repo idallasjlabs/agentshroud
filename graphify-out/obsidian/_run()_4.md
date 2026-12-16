@@ -1,20 +1,23 @@
 ---
-source_file: "gateway/tests/test_container_dns_check.py"
+source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "test_container_dns_check.py"
-location: "L50"
+community: "MCPPolicyEngine"
+location: "L515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_container_dns_checkpy
+  - community/MCPPolicyEngine
 ---
 
 # _run()
 
 ## Connections
-- [[Path_10]] - `references` [EXTRACTED]
-- [[_run_hc()]] - `calls` [EXTRACTED]
-- [[_run_pd()]] - `calls` [EXTRACTED]
-- [[test_container_dns_check.py]] - `contains` [EXTRACTED]
+- [[MCPProxy]] - `calls` [EXTRACTED]
+- [[MCPToolCall]] - `calls` [EXTRACTED]
+- [[_base_config()_1]] - `calls` [EXTRACTED]
+- [[_boom()_10]] - `contains` [EXTRACTED]
+- [[_boom()_9]] - `indirect_call` [INFERRED]
+- [[_real_queue()]] - `calls` [EXTRACTED]
+- [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_container_dns_checkpy
+#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docs/vault/05 - Dependencies/spacy.md"
 type: "document"
-community: "httpx"
-location: "L19"
+community: "spaCy"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/httpx
+  - community/spaCy
 ---
 
 # Where Used
 
 ## Connections
-- [[httpx]] - `contains` [EXTRACTED]
+- [[spaCy_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/httpx
+#graphify/document #graphify/EXTRACTED #community/spaCy

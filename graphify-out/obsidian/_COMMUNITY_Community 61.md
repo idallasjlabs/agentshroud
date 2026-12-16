@@ -1,92 +1,85 @@
 ---
 type: community
-members: 79
+members: 72
 ---
 
 # Community 61
 
-**Members:** 79 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[.__init__()_97]] - code - gateway/security/group_workspace.py
-- [[._is_owner()_1]] - code - gateway/security/group_workspace.py
-- [[._require_memory()]] - code - gateway/security/group_workspace.py
-- [[.append_dm_memory()]] - code - gateway/security/group_workspace.py
-- [[.append_group_memory()]] - code - gateway/security/group_workspace.py
-- [[.can_access()]] - code - gateway/security/group_workspace.py
-- [[.dm_workspace_id()]] - code - gateway/security/group_workspace.py
-- [[.group_workspace_id()]] - code - gateway/security/group_workspace.py
-- [[.proxy()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.read_dm_memory()]] - code - gateway/security/group_workspace.py
-- [[.read_group_memory()]] - code - gateway/security/group_workspace.py
-- [[.resolve_workspace()]] - code - gateway/security/group_workspace.py
-- [[.test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_cannot_write_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_stranger_resolve_raises()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[.test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
-- [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
-- [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
-- [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
-- [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
-- [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
-- [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
-- [[Raised when a user is not permitted to access a group workspace.      Subclasses]] - rationale - gateway/security/group_workspace.py
-- [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
-- [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
-- [[Resolve and access-control shared group workspaces.      Args         teams_con]] - rationale - gateway/security/group_workspace.py
-- [[Resolve the workspacecontext for an inbound message, fail-closed.          Retu]] - rationale - gateway/security/group_workspace.py
-- [[Resolved workspacecontext identity for a single inbound message.      Attribute]] - rationale - gateway/security/group_workspace.py
-- [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
-- [[Return True if user_id may access the workspace for ``group_chat_id``.]] - rationale - gateway/security/group_workspace.py
-- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
-- [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
-- [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
-- [[WorkspaceContext]] - code - gateway/security/group_workspace.py
-- [[group_workspace.py]] - code - gateway/security/group_workspace.py
-- [[group_workspace.py (GroupWorkspaceManager)]] - code - gateway/security/group_workspace.py
-- [[manager()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[rbac()_2]] - code - gateway/tests/test_group_workspace_manager.py
-- [[session_manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
-- [[shared_memory()_1]] - code - gateway/tests/test_group_workspace_manager.py
-- [[shared_memory.py]] - code - gateway/security/shared_memory.py
-- [[teams()_4]] - code - gateway/tests/test_group_workspace_manager.py
-- [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
+- [[.__init__()_84]] - code - gateway/security/metadata_guard.py
+- [[.check_for_exif()]] - code - gateway/security/metadata_guard.py
+- [[.check_oversized_headers()]] - code - gateway/security/metadata_guard.py
+- [[.get_document_tag()]] - code - gateway/security/metadata_guard.py
+- [[.guard()_3]] - code - gateway/tests/test_metadata_guard.py
+- [[.sanitize_filename()]] - code - gateway/security/metadata_guard.py
+- [[.sanitize_headers()]] - code - gateway/security/metadata_guard.py
+- [[.sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
+- [[.setup_method()_17]] - code - gateway/tests/test_metadata_guard.py
+- [[.tag_document()]] - code - gateway/security/metadata_guard.py
+- [[.test_all_unicode_control_chars_stripped()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_browser_security_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[.test_check_for_exif_detects_magic_bytes()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_check_oversized_headers_flags_large_headers()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_check_oversized_headers_passes_normal_headers()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_dns_entropy_calculator()]] - code - gateway/tests/test_security_audit.py
+- [[.test_dns_filter_config()]] - code - gateway/tests/test_security_audit.py
+- [[.test_dns_low_entropy_legit()]] - code - gateway/tests/test_security_audit.py
+- [[.test_document_tag_creation()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_document_tag_lookup_by_hash()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_document_tag_untrusted_source()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
+- [[.test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit.py
+- [[.test_get_document_tag_unknown_hash_returns_none()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_internal_ip_patterns_comprehensive()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_metadata_oversized_headers()]] - code - gateway/tests/test_security_audit.py
+- [[.test_metadata_path_traversal_stripped()]] - code - gateway/tests/test_security_audit.py
+- [[.test_metadata_sanitize_filename()]] - code - gateway/tests/test_security_audit.py
+- [[.test_network_validator_importable()]] - code - gateway/tests/test_security_audit.py
+- [[.test_oauth_redirect_mismatch()]] - code - gateway/tests/test_security_audit.py
+- [[.test_sanitize_filename_normalizes_unicode()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_filename_strips_control_chars()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_headers_redacts_internal_ips()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_headers_strips_sensitive()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_headers_truncates_on_size_limit()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_image_metadata_preserves_non_exif()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_sanitize_image_metadata_removes_exif()]] - code - gateway/tests/test_metadata_guard.py
+- [[.test_tag_document_different_content_different_hash()]] - code - gateway/tests/test_metadata_guard.py
+- [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
+- [[Check if headers exceed size limits.]] - rationale - gateway/security/metadata_guard.py
+- [[Create and store a provenance tag for a document.]] - rationale - gateway/security/metadata_guard.py
+- [[DocumentTag]] - code - gateway/security/metadata_guard.py
+- [[Guards against metadata channel attacks and information disclosure.]] - rationale - gateway/security/metadata_guard.py
+- [[High-entropy domains (potential tunneling).]] - rationale - gateway/tests/test_security_audit.py
+- [[Legit domains have lower entropy.]] - rationale - gateway/tests/test_security_audit.py
+- [[Look up a document tag by its SHA-256 content hash.]] - rationale - gateway/security/metadata_guard.py
+- [[Metadata Channel Guard - Security Hardening Module Sanitize HTTP headers, image…]] - rationale - gateway/security/metadata_guard.py
+- [[MetadataGuard]] - code - gateway/security/metadata_guard.py
+- [[Provenance record for a document ingested into the agent context.]] - rationale - gateway/security/metadata_guard.py
+- [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
+- [[Sanitize HTTP headers by removing sensitive information.]] - rationale - gateway/security/metadata_guard.py
+- [[Sanitize filename by removing unicode control characters and normalizing.]] - rationale - gateway/security/metadata_guard.py
+- [[Test DNS filtering, SSRF prevention, and egress control.]] - rationale - gateway/tests/test_security_audit.py
+- [[Test comprehensive internal IP pattern matching.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that EXIF metadata is removed from image data.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that all specified unicode control characters are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that header sanitization stops at size limit.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that internal IPs are redacted from headers.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that non-EXIF data is preserved.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that normal-sized headers pass.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that oversized headers are flagged.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that sensitive headers are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that unicode control characters are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[Test that unicode is normalized with NFKC.]] - rationale - gateway/tests/test_metadata_guard.py
+- [[TestDocumentTagging]] - code - gateway/tests/test_metadata_guard.py
+- [[TestMetadataGuard]] - code - gateway/tests/test_metadata_guard.py
+- [[TestNetworkSecurity]] - code - gateway/tests/test_security_audit.py
+- [[Tests for Metadata Channel Guard]] - rationale - gateway/tests/test_metadata_guard.py
+- [[fixture_63]] - code
+- [[metadata_guard.py]] - code - gateway/security/metadata_guard.py
+- [[t_metadata()]] - code - gateway/ingest_api/main.py
+- [[test_metadata_guard.py]] - code - gateway/tests/test_metadata_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -96,20 +89,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 1305]]
-- 14 edges to [[_COMMUNITY_Community 194]]
-- 14 edges to [[_COMMUNITY_Community 6]]
-- 12 edges to [[_COMMUNITY_Community 14]]
-- 11 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 223]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[GroupWorkspaceManager]] - degree 42, connects to 7 communities
-- [[test_group_workspace_manager.py]] - degree 22, connects to 5 communities
-- [[TestInboundChokepointWiring]] - degree 17, connects to 5 communities
-- [[TestNonMemberDenied]] - degree 14, connects to 5 communities
-- [[TestMembersShareGroupWorkspace]] - degree 13, connects to 5 communities
+- [[MetadataGuard]] - degree 28, connects to 7 communities
+- [[TestNetworkSecurity]] - degree 21, connects to 5 communities
+- [[metadata_guard.py]] - degree 5, connects to 1 community
+- [[.test_dns_entropy_calculator()]] - degree 3, connects to 1 community
+- [[.test_dns_low_entropy_legit()]] - degree 3, connects to 1 community

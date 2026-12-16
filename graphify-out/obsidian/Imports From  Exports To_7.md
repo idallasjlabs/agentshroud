@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/version_routes.py.md"
 type: "document"
-community: "router.py"
-location: "L75"
+community: "version_routes.py"
+location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/routerpy
+  - community/version_routespy
 ---
 
 # Imports From / Exports To
 
 ## Connections
-- [[router.py]] - `contains` [EXTRACTED]
+- [[version_routes.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/routerpy
+#graphify/document #graphify/EXTRACTED #community/version_routespy

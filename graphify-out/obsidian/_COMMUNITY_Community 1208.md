@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1208
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_7]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[Purpose_45]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[README_50]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[Related Skills_63]] - document - docker/config/hermes/skills/i-daedalus/README.md
-- [[Usage_67]] - document - docker/config/hermes/skills/i-daedalus/README.md
+- [[CONFIG_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[args_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[createEvent()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[getCredentials()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[hermesskillsi-icloudscriptscalendar.js]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[https_3]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[listEvents()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[makeRequest()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[parseCalendarData()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[{ execSync }_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
 
 ## Live Query (requires Dataview plugin)
 

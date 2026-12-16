@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[gateway-start.sh entrypoint]] - code - docker/scripts/gateway-start.sh
-- [[security-entrypoint.sh boot scan flow]] - code - docker/scripts/security-entrypoint.sh
+- [[Skill chaos-engineering_5]] - document - .github/agents/i-chaos-engineering.agent.md
+- [[i-chaos-engineering.agent]] - document - .github/agents/i-chaos-engineering.agent.md
 
 ## Live Query (requires Dataview plugin)
 

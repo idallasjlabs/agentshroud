@@ -21,7 +21,7 @@ tags:
 - [[7. Apply  verify — final result PASS]] - `contains` [EXTRACTED]
 - [[8. Post-rebuild CVE rescan]] - `contains` [EXTRACTED]
 - [[9. Remaining work]] - `contains` [EXTRACTED]
-- [[Summary line_7]] - `contains` [EXTRACTED]
+- [[Summary line_8]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-14]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Sunday_Upgrade__2026-09-14_dev_account_agentshroud-botmarvin

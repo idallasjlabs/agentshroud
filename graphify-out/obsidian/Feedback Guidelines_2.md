@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-cr.md"
+source_file: ".cursor/agents/i-cr.md"
 type: "document"
 community: "Skill: Code Review (CR)"
 location: "L36"

@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/daedalus/SKILL.md"
+source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
 type: "document"
 community: "Daedalus — Concept Illustrator"
 location: "L66"

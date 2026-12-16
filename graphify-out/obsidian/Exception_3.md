@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ReportIntegrityError"
+community: "SkillGuardBlocked"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ReportIntegrityError
+  - community/SkillGuardBlocked
 ---
 
 # Exception
 
 ## Connections
-- [[ReportIntegrityError]] - `inherits` [EXTRACTED]
+- [[SkillGuardBlocked]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ReportIntegrityError
+#graphify/code #graphify/EXTRACTED #community/SkillGuardBlocked

@@ -12,6 +12,6 @@ tags:
 # OAuthSecurityValidator.verify_pkce(verifier, challenge, method)
 
 ## Connections
-- [[Function Details_40]] - `contains` [EXTRACTED]
+- [[Function Details_21]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Function_Details

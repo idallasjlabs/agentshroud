@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 1258
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.test_parser_defaults()]] - code - gateway/tests/test_multi_host_test.py
-- [[.test_parser_hosts_and_command()]] - code - gateway/tests/test_multi_host_test.py
-- [[ArgumentParser_1]] - code - gateway/tools/multi_host_test.py
-- [[TestParserAndCommandResolution]] - code - gateway/tests/test_multi_host_test.py
-- [[build_parser()]] - code - gateway/tools/multi_host_test.py
+- [[9. Deep Security Hardening (v0.9.0)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.1 Log Sanitizer (gatewaysecuritylog_sanitizer.py)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.2 Environment Leakage Guard (gatewaysecurityenv_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.3 Context Window Poisoning Defense (gatewaysecuritycontext_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.4 Git Hook Guard (gatewaysecuritygit_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.5 Metadata Channel Guard (gatewaysecuritymetadata_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.6 Network Isolation Validator (gatewaysecuritynetwork_validator.py)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.7 Resource Exhaustion Guard (gatewaysecurityresource_guard.py)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.8 Tool Result Injection Scanning (MCP Inspector Enhancement)]] - document - docs/papers/agentshroud-whitepaper.md
+- [[9.9 Deep Hardening Impact]] - document - docs/papers/agentshroud-whitepaper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 973]]
-- 2 edges to [[_COMMUNITY_Community 514]]
-- 1 edge to [[_COMMUNITY_Community 1072]]
-- 1 edge to [[_COMMUNITY_Community 942]]
-- 1 edge to [[_COMMUNITY_Community 785]]
+- 1 edge to [[_COMMUNITY_Community 371]]
 
 ## Top bridge nodes
-- [[TestParserAndCommandResolution]] - degree 6, connects to 3 communities
-- [[build_parser()]] - degree 6, connects to 3 communities
+- [[9. Deep Security Hardening (v0.9.0)]] - degree 10, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "AgentTarget"
+community: "Request"
 location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Request
 ---
 
 # _body_stream()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[limit_request_body()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Request

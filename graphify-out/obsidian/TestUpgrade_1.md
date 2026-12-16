@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "upgrade"
+community: "test_agentshroud_manager.py"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/upgrade
+  - community/test_agentshroud_managerpy
 ---
 
 # TestUpgrade
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_successful_upgrade()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/upgrade
+#graphify/code #graphify/EXTRACTED #community/test_agentshroud_managerpy

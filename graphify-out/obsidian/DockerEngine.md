@@ -12,7 +12,7 @@ tags:
 # DockerEngine
 
 ## Connections
-- [[dot-__init__()_82]] - `method` [EXTRACTED]
+- [[dot-__init__()_9]] - `method` [EXTRACTED]
 - [[dot-_cmd()]] - `method` [EXTRACTED]
 - [[dot-build()]] - `method` [EXTRACTED]
 - [[dot-compose_down()]] - `method` [EXTRACTED]
@@ -28,9 +28,9 @@ tags:
 - [[dot-pull()]] - `method` [EXTRACTED]
 - [[dot-push()]] - `method` [EXTRACTED]
 - [[dot-rm()]] - `method` [EXTRACTED]
-- [[dot-run()_2]] - `method` [EXTRACTED]
-- [[dot-setup_method()_13]] - `calls` [EXTRACTED]
-- [[dot-stop()_5]] - `method` [EXTRACTED]
+- [[dot-run()]] - `method` [EXTRACTED]
+- [[dot-setup_method()_6]] - `calls` [EXTRACTED]
+- [[dot-stop()]] - `method` [EXTRACTED]
 - [[dot-unpause()]] - `method` [EXTRACTED]
 - [[dot-volume_create()]] - `method` [EXTRACTED]
 - [[dot-volume_rm()]] - `method` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[ContainerInfo]] - `uses` [INFERRED]
 - [[TestDockerEngine]] - `uses` [INFERRED]
 - [[TestGetEngine]] - `uses` [INFERRED]
-- [[docker_engine.py_2]] - `contains` [EXTRACTED]
+- [[docker_engine.py]] - `contains` [EXTRACTED]
 - [[get_engine()]] - `uses` [INFERRED]
 - [[runtime__init__.py]] - `imports` [EXTRACTED]
 - [[test_runtime_engines.py]] - `imports` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # AgentShroud v0.9.0
 
 ## Connections
-- [[1. Executive Summary_1]] - `contains` [EXTRACTED]
+- [[1. Executive Summary_2]] - `contains` [EXTRACTED]
 - [[10. Test Reporting]] - `contains` [EXTRACTED]
 - [[11. Test Environment Maintenance]] - `contains` [EXTRACTED]
 - [[2. Test Strategy]] - `contains` [EXTRACTED]

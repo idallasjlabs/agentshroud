@@ -12,6 +12,6 @@ tags:
 # White screen / content not loading
 
 ## Connections
-- [[Debugging_1]] - `contains` [EXTRACTED]
+- [[Debugging]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Canvas_Skill

@@ -15,6 +15,6 @@ tags:
 - [[PromptGuard]] - `imports` [EXTRACTED]
 - [[TestMultilingualInjection]] - `contains` [EXTRACTED]
 - [[Tests for multilingual prompt injection detection.]] - `rationale_for` [EXTRACTED]
-- [[prompt_guard.py_2]] - `imports_from` [EXTRACTED]
+- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PromptGuard

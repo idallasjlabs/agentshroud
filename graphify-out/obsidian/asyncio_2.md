@@ -1,24 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "EventBus"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EventBus
+  - community/lifespanpy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_async_subscriber()]] - `references` [EXTRACTED]
-- [[test_auth_failure_escalation()]] - `references` [EXTRACTED]
-- [[test_emit_no_subscribers_no_error()]] - `references` [EXTRACTED]
-- [[test_emit_to_multiple_subscribers()]] - `references` [EXTRACTED]
-- [[test_event_has_required_fields()]] - `references` [EXTRACTED]
-- [[test_get_recent()]] - `references` [EXTRACTED]
-- [[test_get_stats()]] - `references` [EXTRACTED]
-- [[test_subscribe_receive_events()]] - `references` [EXTRACTED]
-- [[test_unsubscribe_stops_events()]] - `references` [EXTRACTED]
+- [[test_full_pipeline_clean_message()]] - `references` [EXTRACTED]
+- [[test_full_pipeline_pii_message()]] - `references` [EXTRACTED]
+- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
+- [[test_pii_and_prompt_guard_both_trigger()]] - `references` [EXTRACTED]
+- [[test_pipeline_concurrent_messages()]] - `references` [EXTRACTED]
+- [[test_response_credential_blocking()]] - `references` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EventBus
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

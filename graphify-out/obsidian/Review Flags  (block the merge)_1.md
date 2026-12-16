@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/agents/i-cicd.md"
+source_file: ".agents/skills/i-cicd/SKILL.md"
 type: "document"
 community: "Skill: CI/CD Pipeline Advisor (CICD)"
-location: "L43"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED

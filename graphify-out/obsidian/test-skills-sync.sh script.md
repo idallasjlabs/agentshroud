@@ -12,7 +12,7 @@ tags:
 # test-skills-sync.sh script
 
 ## Connections
-- [[check()_5]] - `calls` [EXTRACTED]
+- [[check()_4]] - `calls` [EXTRACTED]
 - [[test-skills-sync.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test-skills-syncsh

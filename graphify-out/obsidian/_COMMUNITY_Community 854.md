@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 854
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. Owner & Governance Context]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[2. Project]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[3. Prime Directive]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[4. Development Rules (TDD)]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[5. Language & Tooling Standards]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[6. Runtime Environment (CRITICAL)]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[7. SSH Development Workflow]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[8. Agent Orchestration]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[9. Repository Guardrails]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[9. Skill Lookup]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[DEVELOPER]] - document - docker/config/openclaw/workspace/DEVELOPER.md
-- [[DEVELOPER.md — Development Context for AgentShroud]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[1. Pull Latest Code]] - document - docs/runbooks/deployment.md
+- [[2. Run Tests]] - document - docs/runbooks/deployment.md
+- [[3. Update Dependencies (if changed)]] - document - docs/runbooks/deployment.md
+- [[4. Build Containers]] - document - docs/runbooks/deployment.md
+- [[5. Deploy]] - document - docs/runbooks/deployment.md
+- [[6. Verify]] - document - docs/runbooks/deployment.md
+- [[Deployment Runbook — AgentShroud]] - document - docs/runbooks/deployment.md
+- [[Environment Variables_5]] - document - docs/runbooks/deployment.md
+- [[First-Time Setup]] - document - docs/runbooks/deployment.md
+- [[Prerequisites_1]] - document - docs/runbooks/deployment.md
+- [[Quick Summary]] - document - docs/runbooks/deployment.md
+- [[Rolling Back]] - document - docs/runbooks/deployment.md
+- [[Standard Deployment]] - document - docs/runbooks/deployment.md
+- [[Version Tagging]] - document - docs/runbooks/deployment.md
+- [[deployment]] - document - docs/runbooks/deployment.md
 
 ## Live Query (requires Dataview plugin)
 

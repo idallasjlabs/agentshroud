@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[_apply_state_cb()]] - `calls` [INFERRED]
 - [[_touch_pressed()]] - `calls` [INFERRED]
-- [[app_main()]] - `calls` [INFERRED]
+- [[app_main()_1]] - `calls` [INFERRED]
 - [[draw_eye()]] - `calls` [EXTRACTED]
 - [[draw_mouth()]] - `calls` [EXTRACTED]
 - [[emotion_cycle_task()]] - `calls` [INFERRED]
-- [[face_emotion_t]] - `references` [EXTRACTED]
+- [[face_emotion_t_1]] - `references` [EXTRACTED]
 - [[face_lock()]] - `calls` [EXTRACTED]
 - [[face_unlock()]] - `calls` [EXTRACTED]
 - [[lvgl_kawaii_face.c]] - `contains` [EXTRACTED]

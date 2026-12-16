@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hermes launched via docker run, not compose]] - rationale - docker/bots/hermes/run-standalone.sh
+- [[3+ auth failures within 5 minutes escalates event severity to critical]] - concept - gateway/tests/test_event_bus.py
 
 ## Live Query (requires Dataview plugin)
 

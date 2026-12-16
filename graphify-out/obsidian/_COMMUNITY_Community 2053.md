@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 2053
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Fallback Behavior]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[First-Boot Performance]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Model]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Purpose_194]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Related Notes_49]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[Where Used_5]] - document - docs/vault/05 - Dependencies/spacy.md
-- [[spaCy]] - document - docs/vault/05 - Dependencies/spacy.md
+- [[check()_12]] - code - tests/startup_smoke/test_openclaw_photo.sh
+- [[test_openclaw_photo.sh]] - code - tests/startup_smoke/test_openclaw_photo.sh
+- [[test_openclaw_photo.sh script]] - code - tests/startup_smoke/test_openclaw_photo.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +18,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_2053
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 253]]
-
-## Top bridge nodes
-- [[spaCy]] - degree 7, connects to 1 community

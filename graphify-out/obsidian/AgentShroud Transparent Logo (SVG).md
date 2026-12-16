@@ -11,6 +11,6 @@ tags:
 # AgentShroud Transparent Logo (SVG)
 
 ## Connections
-- [[Logo Usage_2]] - `references` [EXTRACTED]
+- [[Logo Usage_1]] - `references` [EXTRACTED]
 
 #graphify/image #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

@@ -12,7 +12,7 @@ tags:
 # Brand Approval Process
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[ExternalPartnership Use]] - `contains` [EXTRACTED]
 - [[Internal Use]] - `contains` [EXTRACTED]
 - [[Prohibited Uses_2]] - `contains` [EXTRACTED]

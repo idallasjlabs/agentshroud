@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # Community 1653
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Emergency Hotfix_5]] - document - .cursor/agents/i-mc.md
-- [[GSDE&G Development Master Checklist_2]] - document - .cursor/agents/i-mc.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_2]] - document - .cursor/agents/i-mc.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_2]] - document - .cursor/agents/i-mc.md
-- [[Phase 3 · QA  → `qaSKILL.md`_2]] - document - .cursor/agents/i-mc.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_2]] - document - .cursor/agents/i-mc.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_2]] - document - .cursor/agents/i-mc.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_2]] - document - .cursor/agents/i-mc.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_2]] - document - .cursor/agents/i-mc.md
-- [[Quick Commands_2]] - document - .cursor/agents/i-mc.md
-- [[Skill Index_2]] - document - .cursor/agents/i-mc.md
-- [[i-mc_1]] - document - .cursor/agents/i-mc.md
+- [[Purpose_116]] - document - .agents/skills/socrates/README.md
+- [[Related Skills_46]] - document - .agents/skills/socrates/README.md
+- [[Socrates — Dialogue Architect_1]] - document - .agents/skills/socrates/README.md
+- [[Usage_56]] - document - .agents/skills/socrates/README.md
+- [[socratesREADME]] - document - .agents/skills/socrates/README.md
 
 ## Live Query (requires Dataview plugin)
 

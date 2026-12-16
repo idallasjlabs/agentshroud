@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-data/SKILL.md
 
 ## Connections
-- [[Skill Data Validation (DATA-VAL)_6]] - `contains` [EXTRACTED]
+- [[Skill Data Validation (DATA-VAL)_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Data_Validation_DATA-VAL

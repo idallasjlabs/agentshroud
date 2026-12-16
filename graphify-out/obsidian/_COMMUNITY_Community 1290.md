@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 1290
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_bare_host_in_destination_field()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_bare_host_in_non_destination_field_ignored()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_direct_urls_dedup_and_lists()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_invalid_url_without_netloc_ignored()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_list_inherits_parent_key()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_non_matching_text_in_destination_field()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestExtractEgressTargets]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.cursoragentsi-gg]] - document - .cursor/agents/i-gg.md
+- [[Branch Naming_1]] - document - .cursor/agents/i-gg.md
+- [[Commit Messages  (Conventional Commits)_1]] - document - .cursor/agents/i-gg.md
+- [[Emergency Hotfix_8]] - document - .cursor/agents/i-gg.md
+- [[Mandatory Workflow  (10 steps)_1]] - document - .cursor/agents/i-gg.md
+- [[Protected Branch_1]] - document - .cursor/agents/i-gg.md
+- [[REFUSE These_1]] - document - .cursor/agents/i-gg.md
+- [[Role_80]] - document - .cursor/agents/i-gg.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)_1]] - document - .cursor/agents/i-gg.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +24,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1290
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 132]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-
-## Top bridge nodes
-- [[TestExtractEgressTargets]] - degree 21, connects to 5 communities

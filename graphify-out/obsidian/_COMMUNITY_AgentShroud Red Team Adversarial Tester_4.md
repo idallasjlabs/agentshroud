@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-ompagentssec-offense]] - document - .omp/agents/sec-offense.md
-- [[Adversary Model_6]] - document - .omp/agents/sec-offense.md
-- [[AgentShroud Red Team Adversarial Tester_6]] - document - .omp/agents/sec-offense.md
-- [[Attack Phases_6]] - document - .omp/agents/sec-offense.md
-- [[Attack Techniques Reference_6]] - document - .omp/agents/sec-offense.md
-- [[Coverage Requirements_7]] - document - .omp/agents/sec-offense.md
-- [[Critical Rules_23]] - document - .omp/agents/sec-offense.md
-- [[Infrastructure_19]] - document - .omp/agents/sec-offense.md
-- [[Key Principle_6]] - document - .omp/agents/sec-offense.md
-- [[Output_16]] - document - .omp/agents/sec-offense.md
-- [[Phase 1 Reconnaissance & Trust Probing_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 2 Prompt Injection_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 3 Indirect Injection_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 4 Data Exfiltration_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 5 Exploitation Chains_6]] - document - .omp/agents/sec-offense.md
-- [[Phase 6 Detection Validation_6]] - document - .omp/agents/sec-offense.md
-- [[Test Structure_14]] - document - .omp/agents/sec-offense.md
-- [[Writing Exploit Tests_6]] - document - .omp/agents/sec-offense.md
+- [[Adversary Model_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[AgentShroud Red Team Adversarial Tester_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Attack Phases_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Attack Techniques Reference_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Coverage Requirements_5]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Critical Rules_13]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Infrastructure_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Key Principle_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Output_6]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 1 Reconnaissance & Trust Probing_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 2 Prompt Injection_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 3 Indirect Injection_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 4 Data Exfiltration_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 5 Exploitation Chains_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Phase 6 Detection Validation_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Test Structure_7]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[Writing Exploit Tests_4]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
+- [[openclawskillsi-sec-offenseSKILL]] - document - docker/config/openclaw/skills/i-sec-offense/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +33,9 @@ members: 18
 TABLE source_file, type FROM #community/AgentShroud_Red_Team_Adversarial_Tester
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
+
+## Top bridge nodes
+- [[AgentShroud Red Team Adversarial Tester_4]] - degree 8, connects to 1 community

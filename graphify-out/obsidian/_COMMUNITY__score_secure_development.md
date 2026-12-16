@@ -24,9 +24,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_test_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_compute_scorecard]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 2 edges to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[_score_secure_development()]] - degree 6, connects to 3 communities
+- [[_score_secure_development()]] - degree 6, connects to 2 communities
 - [[TestScoreSecureDevelopment]] - degree 3, connects to 1 community

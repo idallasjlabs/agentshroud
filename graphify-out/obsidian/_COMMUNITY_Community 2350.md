@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[If no secondary is configured and primary hits OOM, 503 is returned.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_no_secondary_falls_through_to_503()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[agentshroud-redteamreferencessteve-hay-assessment]] - document - skills/custom/agentshroud-redteam/references/steve-hay-assessment.md
+- [[feature-priorities_3]] - document - skills/custom/agentshroud-redteam/references/steve-hay-assessment.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2350
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 208]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-
-## Top bridge nodes
-- [[test_local_oom_no_secondary_falls_through_to_503()]] - degree 3, connects to 2 communities

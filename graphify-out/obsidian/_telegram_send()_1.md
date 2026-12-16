@@ -1,18 +1,20 @@
 ---
-source_file: "docker/scripts/start-agentshroud.sh"
+source_file: "docker/bots/hermes/start.sh"
 type: "code"
-community: "Community 997"
-location: "L639"
+community: "Community 257"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_997
+  - community/Community_257
 ---
 
 # _telegram_send()
 
 ## Connections
-- [[start-agentshroud.sh]] - `defines` [EXTRACTED]
-- [[start-agentshroud.sh script]] - `calls` [EXTRACTED]
+- [[LLMProxy._emit_failover_notice]] - `semantically_similar_to` [INFERRED]
+- [[_telegram_bot_token()]] - `calls` [EXTRACTED]
+- [[start.sh]] - `defines` [EXTRACTED]
+- [[start.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_997
+#graphify/code #graphify/EXTRACTED #community/Community_257

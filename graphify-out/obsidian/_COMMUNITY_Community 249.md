@@ -8,39 +8,39 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[Active Protections]] - document - docs/README.md
-- [[AgentShroud Documentation]] - document - docs/README.md
-- [[Bot Development Team (Future)]] - document - docs/README.md
-- [[Documentation Issues]] - document - docs/README.md
-- [[For Developers]] - document - docs/README.md
-- [[For New Users]] - document - docs/README.md
-- [[Naming Conventions]] - document - docs/README.md
-- [[Personal AI Assistant]] - document - docs/README.md
-- [[README_117]] - document - docs/README.md
-- [[Secure Development]] - document - docs/README.md
-- [[Security Tools]] - document - docs/README.md
-- [[Service Status]] - document - docs/README.md
-- [[System Issues]] - document - docs/README.md
-- [[architecture(.architecture) - Architecture & Planning]] - document - docs/README.md
-- [[deploy(.deploy) - Deployment Guides]] - document - docs/README.md
-- [[reference(.reference) - Reference Guides]] - document - docs/README.md
-- [[security(.security) - Security Documentation]] - document - docs/README.md
-- [[setup(.setup) - Setup & Configuration Guides]] - document - docs/README.md
-- [[⏳ Phase 4 SSH Capability (In Progress)]] - document - docs/README.md
-- [[✅ Phase 1 Foundation (Complete)]] - document - docs/README.md
-- [[✅ Phase 2 Gateway & Integration (Complete)]] - document - docs/README.md
-- [[✅ Phase 3A3B Security Hardening (Complete)]] - document - docs/README.md
-- [[✅ SSH Capability (Complete)]] - document - docs/README.md
-- [[🎯 Use Cases]] - document - docs/README.md
-- [[📋 Current Status]] - document - docs/README.md
-- [[📋 Phase 5 Live Action Dashboard (Planned)]] - document - docs/README.md
-- [[📋 Phase 6 Tailscale + Documentation (Planned)]] - document - docs/README.md
-- [[📚 Documentation Structure]] - document - docs/README.md
-- [[📝 Contributing]] - document - docs/README.md
-- [[📞 Getting Help]] - document - docs/README.md
-- [[🔐 Security Features]] - document - docs/README.md
-- [[🗂️ Archive]] - document - docs/README.md
-- [[🚀 Quick Start]] - document - docs/README.md
+- [[.test_browser_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_command_indicator_allowed_when_check_passes()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_command_indicator_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_critical_attack_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_critical_finding_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_env_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_existing_session_context_not_reinjected()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_expected_write_registered()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_git_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_high_threat_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_invisible_chars_normalized()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_isolation_error_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_isolation_fail_closed_without_session_manager()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_low_finding_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_low_severity_not_blocking()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_low_threat_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_message_dict_is_stringified_and_normalized()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_path_match_no_registration()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_user_id_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_outer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypass()_2]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypass()_3]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_plain_message_skips_check()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_repetition_attack_not_blocking()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_session_context_injected()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestBrowserSecurity]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestContextGuard]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestEnvGuard]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestGitGuard_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestMemoryIntegrityRegistration]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestProcessRequestIdentity]] - code - gateway/tests/test_middleware_coverage.py
+- [[_req()_1]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,3 +48,18 @@ members: 33
 TABLE source_file, type FROM #community/Community_249
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 12 edges to [[_COMMUNITY_Community 586]]
+- 7 edges to [[_COMMUNITY_Community 585]]
+- 3 edges to [[_COMMUNITY_Community 1874]]
+- 2 edges to [[_COMMUNITY_Community 1596]]
+- 2 edges to [[_COMMUNITY_Community 1988]]
+- 1 edge to [[_COMMUNITY_Community 876]]
+
+## Top bridge nodes
+- [[_req()_1]] - degree 43, connects to 6 communities
+- [[TestProcessRequestIdentity]] - degree 9, connects to 1 community
+- [[TestContextGuard]] - degree 6, connects to 1 community
+- [[TestEnvGuard]] - degree 5, connects to 1 community
+- [[TestGitGuard_1]] - degree 5, connects to 1 community

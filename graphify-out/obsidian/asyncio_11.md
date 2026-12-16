@@ -1,26 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_collaborator_greeter.py"
+community: "test_egress_callback_stale.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_greeterpy
+  - community/test_egress_callback_stalepy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_bot_isolation()]] - `references` [EXTRACTED]
-- [[test_exception_in_maybe_greet_returns_false()]] - `references` [EXTRACTED]
-- [[test_first_call_sends_greeting_and_persists_state()]] - `references` [EXTRACTED]
-- [[test_first_name_none_uses_there_fallback()]] - `references` [EXTRACTED]
-- [[test_missing_logo_returns_false()]] - `references` [EXTRACTED]
-- [[test_missing_taglines_falls_back_to_default()]] - `references` [EXTRACTED]
-- [[test_random_tagline_pulled_from_file()]] - `references` [EXTRACTED]
-- [[test_repeat_after_24h_greets_again()]] - `references` [EXTRACTED]
-- [[test_repeat_within_24h_is_suppressed()]] - `references` [EXTRACTED]
-- [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
-- [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
+- [[test_answer_callback_real_error_still_logs_error()]] - `references` [EXTRACTED]
+- [[test_answer_callback_stale_logs_debug_not_error()]] - `references` [EXTRACTED]
+- [[test_edit_decision_message_real_error_still_logs_error()]] - `references` [EXTRACTED]
+- [[test_edit_decision_message_stale_logs_debug_not_error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy
+#graphify/code #graphify/EXTRACTED #community/test_egress_callback_stalepy

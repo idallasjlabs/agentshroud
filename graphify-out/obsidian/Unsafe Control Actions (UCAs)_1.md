@@ -1,8 +1,8 @@
 ---
-source_file: ".agents/skills/sec-defense/SKILL.md"
+source_file: ".agents/agents/sec-defense.md"
 type: "document"
 community: "AgentShroud Blue Team Security Auditor"
-location: "L28"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED

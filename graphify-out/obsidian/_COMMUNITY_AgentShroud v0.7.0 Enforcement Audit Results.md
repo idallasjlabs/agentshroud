@@ -28,7 +28,7 @@ members: 34
 - [[PII Sanitizer (Presidio + regex hybrid)]] - concept - docs/papers/agentshroud-whitepaper.md
 - [[PromptGuard (Prompt Injection Defense)]] - concept - docs/papers/agentshroud-whitepaper.md
 - [[RBAC (Role-Based Access Control)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Summary_17]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[Summary_22]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
 - [[Trust Manager  Progressive Trust System]] - concept - docs/papers/agentshroud-whitepaper.md
 - [[Verdict ✅ CONDITIONAL GO]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
 - [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - document - docs/integrations/voice-terminal-esp32-s3.md
@@ -53,8 +53,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_AgentShroud v0.7.0 - Blue Team Security Audit Report]]
 - 2 edges to [[_COMMUNITY_Approval Queue (human-in-the-loop)]]
+- 1 edge to [[_COMMUNITY_README]]
 - 1 edge to [[_COMMUNITY_docsREADME]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ README]]
 
 ## Top bridge nodes
 - [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - degree 5, connects to 2 communities

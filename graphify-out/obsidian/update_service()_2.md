@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_upgrade_hermes_restarts_the_real_container_name"
-location: "L2314"
+community: "test_soc_router_coverage.py"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_upgrade_hermes_restarts_the_real_container_name
+  - community/test_soc_router_coveragepy
 ---
 
 # update_service()
 
 ## Connections
-- [[test_upgrade_hermes_restarts_the_real_container_name()]] - `contains` [EXTRACTED]
+- [[_make_service_manager()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_upgrade_hermes_restarts_the_real_container_name
+#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

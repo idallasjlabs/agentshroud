@@ -12,7 +12,7 @@ tags:
 # MML for Rich Emails
 
 ## Connections
-- [[Attachments_1]] - `contains` [EXTRACTED]
+- [[Attachments]] - `contains` [EXTRACTED]
 - [[Inline Images]] - `contains` [EXTRACTED]
 - [[Message Composition with MML (MIME Meta Language)]] - `contains` [EXTRACTED]
 - [[Mixed Content (Text + Attachments)]] - `contains` [EXTRACTED]

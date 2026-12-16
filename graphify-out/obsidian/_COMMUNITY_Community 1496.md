@@ -1,26 +1,20 @@
 ---
 type: community
-members: 13
+members: 7
 ---
 
 # Community 1496
 
-**Members:** 13 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_18]] - document - .cursor/agents/i-sec.md
-- [[Core Principle_2]] - document - .cursor/agents/i-sec.md
-- [[Layer 1 Application Security_2]] - document - .cursor/agents/i-sec.md
-- [[Layer 2 Container Security_2]] - document - .cursor/agents/i-sec.md
-- [[Layer 3 Network Security_2]] - document - .cursor/agents/i-sec.md
-- [[Layer 4 Data Flow Security_2]] - document - .cursor/agents/i-sec.md
-- [[Output Format_36]] - document - .cursor/agents/i-sec.md
-- [[Review Layers_2]] - document - .cursor/agents/i-sec.md
-- [[Role_101]] - document - .cursor/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model_2]] - document - .cursor/agents/i-sec.md
-- [[Skill Security Review (SEC)_2]] - document - .cursor/agents/i-sec.md
-- [[Verification Commands_2]] - document - .cursor/agents/i-sec.md
-- [[i-sec_1]] - document - .cursor/agents/i-sec.md
+- [[.test_dotted_email_caught_in_tool_result()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_spaced_email_caught_in_tool_result()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_zero_width_space_injection_caught()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[Email with Unicode dot separators.]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[Email with spaces added to defeat naive regex a l i c e @ e x a m p l e . c o m]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[PII split with zero-width space.]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[TestAdversarialFormattingCaught]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +22,13 @@ members: 13
 TABLE source_file, type FROM #community/Community_1496
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 577]]
+- 1 edge to [[_COMMUNITY_Community 1019]]
+
+## Top bridge nodes
+- [[TestAdversarialFormattingCaught]] - degree 5, connects to 2 communities
+- [[.test_dotted_email_caught_in_tool_result()]] - degree 3, connects to 1 community
+- [[.test_spaced_email_caught_in_tool_result()]] - degree 3, connects to 1 community
+- [[.test_zero_width_space_injection_caught()]] - degree 3, connects to 1 community

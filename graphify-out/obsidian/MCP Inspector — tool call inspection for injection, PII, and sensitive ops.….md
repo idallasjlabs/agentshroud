@@ -12,6 +12,6 @@ tags:
 # MCP Inspector — tool call inspection for injection, PII, and sensitive ops.…
 
 ## Connections
-- [[mcp_inspector.py_2]] - `rationale_for` [EXTRACTED]
+- [[mcp_inspector.py]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_mcp_proxypy

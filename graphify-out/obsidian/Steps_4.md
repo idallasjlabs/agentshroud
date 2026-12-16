@@ -1,24 +1,17 @@
 ---
-source_file: ".agents/skills/i-release/SKILL.md"
+source_file: ".agents/skills/i-security-scanner/SKILL.md"
 type: "document"
-community: "Community 770"
-location: "L23"
+community: "Community 1806"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_770
+  - community/Community_1806
 ---
 
 # Steps
 
 ## Connections
-- [[1. Verify CI and update the PR]] - `contains` [EXTRACTED]
-- [[2. Merge]] - `contains` [EXTRACTED]
-- [[3. Update graphify]] - `contains` [EXTRACTED]
-- [[4. Tag and release]] - `contains` [EXTRACTED]
-- [[5. Documentation and version visibility]] - `contains` [EXTRACTED]
-- [[6. Close Jira]] - `contains` [EXTRACTED]
-- [[7. Rebuildrestart prod and dev from main]] - `contains` [EXTRACTED]
-- [[Skill Release (i-release)]] - `contains` [EXTRACTED]
+- [[Skill Security scanning (Pre-commit)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_770
+#graphify/document #graphify/EXTRACTED #community/Community_1806

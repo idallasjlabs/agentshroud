@@ -1,42 +1,47 @@
 ---
 source_file: ""
 type: "code"
-community: "test_e2e_proxy.py"
+community: "test_soc_bots.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/test_soc_botspy
 ---
 
 # asyncio
 
 ## Connections
-- [[test_approval_queue_enforced()]] - `references` [EXTRACTED]
-- [[test_audit_chain_empty_valid()]] - `references` [EXTRACTED]
-- [[test_audit_chain_integrity()]] - `references` [EXTRACTED]
-- [[test_audit_chain_single_entry()]] - `references` [EXTRACTED]
-- [[test_clean_message_passes()]] - `references` [EXTRACTED]
-- [[test_direct_bypass_blocked()]] - `references` [EXTRACTED]
-- [[test_egress_allowed_domain()]] - `references` [EXTRACTED]
-- [[test_egress_blocked()]] - `references` [EXTRACTED]
-- [[test_forwarder_error_handling()]] - `references` [EXTRACTED]
-- [[test_forwarder_mock()]] - `references` [EXTRACTED]
-- [[test_inbound_outbound_both_audited()]] - `references` [EXTRACTED]
-- [[test_kill_switch_freezes()]] - `references` [EXTRACTED]
-- [[test_mixed_pii_and_injection()]] - `references` [EXTRACTED]
-- [[test_multiple_prompt_patterns()]] - `references` [EXTRACTED]
-- [[test_outbound_pii_stripped()]] - `references` [EXTRACTED]
-- [[test_pii_stripped_inbound()]] - `references` [EXTRACTED]
-- [[test_pipeline_processing_time()]] - `references` [EXTRACTED]
-- [[test_pipeline_stats()]] - `references` [EXTRACTED]
-- [[test_prompt_injection_blocked()]] - `references` [EXTRACTED]
-- [[test_sidecar_scanner()]] - `references` [EXTRACTED]
-- [[test_tampered_audit_detected()]] - `references` [EXTRACTED]
-- [[test_trust_level_enforced()]] - `references` [EXTRACTED]
-- [[test_webhook_blocks_injection()]] - `references` [EXTRACTED]
-- [[test_webhook_outbound_block_withheld()]] - `references` [EXTRACTED]
-- [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `references` [EXTRACTED]
-- [[test_webhook_receiver_processes()]] - `references` [EXTRACTED]
-- [[test_webhook_strips_pii()]] - `references` [EXTRACTED]
+- [[dot-test_bot_dict_has_required_keys()]] - `references` [EXTRACTED]
+- [[dot-test_bot_id_augments_result_with_image_scan()]] - `references` [EXTRACTED]
+- [[dot-test_bot_id_calls_compute_bot_scorecard()]] - `references` [EXTRACTED]
+- [[dot-test_bot_id_returns_per_bot_config()]] - `references` [EXTRACTED]
+- [[dot-test_bots_backward_compat_no_bots_config()]] - `references` [EXTRACTED]
+- [[dot-test_bots_no_config_returns_synthetic_entry()]] - `references` [EXTRACTED]
+- [[dot-test_bots_returns_correct_structure()]] - `references` [EXTRACTED]
+- [[dot-test_bots_returns_default_true_on_default_bot()]] - `references` [EXTRACTED]
+- [[dot-test_config_none_returns_empty_dict()]] - `references` [EXTRACTED]
+- [[dot-test_filters_activity_by_bot_id_in_source()]] - `references` [EXTRACTED]
+- [[dot-test_filters_egress_log_by_bot_id()]] - `references` [EXTRACTED]
+- [[dot-test_filters_events_by_exact_bot_id()]] - `references` [EXTRACTED]
+- [[dot-test_filters_history_by_bot_id()]] - `references` [EXTRACTED]
+- [[dot-test_filters_pending_by_bot_id()]] - `references` [EXTRACTED]
+- [[dot-test_filters_services_by_bot_image()]] - `references` [EXTRACTED]
+- [[dot-test_known_bot_returns_cve_summary()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_calls_global_scorecard()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_defaults_to_openclaw()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_omits_bot_keys()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_returns_all_events()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_returns_all_pending()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_returns_all_services()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_returns_full_history()]] - `references` [EXTRACTED]
+- [[dot-test_no_bot_id_returns_global_config()]] - `references` [EXTRACTED]
+- [[dot-test_returns_default_when_config_is_none()]] - `references` [EXTRACTED]
+- [[dot-test_returns_default_when_no_bots_config()]] - `references` [EXTRACTED]
+- [[dot-test_returns_registered_bots()]] - `references` [EXTRACTED]
+- [[dot-test_security_events_filters_by_bot_id()]] - `references` [EXTRACTED]
+- [[dot-test_security_events_nonexistent_bot_returns_empty_not_404()]] - `references` [EXTRACTED]
+- [[dot-test_single_bot_returns_list_of_one()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_bot_id_returns_error()]] - `references` [EXTRACTED]
+- [[dot-test_unknown_bot_returns_error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_soc_botspy

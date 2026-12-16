@@ -1,8 +1,8 @@
 ---
-source_file: ".omp/agents/atlas.md"
+source_file: "docker/config/hermes/skills/i-atlas/README.md"
 type: "document"
 community: "Atlas — Curriculum Architect"
-location: "L7"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,15 +12,10 @@ tags:
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[dot-ompagentsatlas]] - `contains` [EXTRACTED]
-- [[Input Requirements_1]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context_1]] - `contains` [EXTRACTED]
-- [[Output Format_1]] - `contains` [EXTRACTED]
-- [[Persona_1]] - `contains` [EXTRACTED]
-- [[Quality Checklist_1]] - `contains` [EXTRACTED]
-- [[Role_3]] - `contains` [EXTRACTED]
-- [[System Prompt_1]] - `contains` [EXTRACTED]
-- [[User Prompt Template_1]] - `contains` [EXTRACTED]
-- [[User Prompt Template — OKE Channel_1]] - `contains` [EXTRACTED]
+- [[Purpose_72]] - `contains` [EXTRACTED]
+- [[Related Skills_35]] - `contains` [EXTRACTED]
+- [[Usage_42]] - `contains` [EXTRACTED]
+- [[hermesskillsi-atlasREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

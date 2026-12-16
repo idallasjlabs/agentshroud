@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-devsecops.md
 
 ## Connections
-- [[Skill devsecops_2]] - `contains` [EXTRACTED]
+- [[Skill devsecops_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-devsecopsmd

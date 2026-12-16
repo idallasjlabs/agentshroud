@@ -1,21 +1,17 @@
 ---
-source_file: "docs/setup/OPENCLAW_SSH_SETUP.md"
+source_file: "skills/openclaw/xurl/SKILL.md"
 type: "document"
-community: "Community 218"
-location: "L375"
+community: "Community 252"
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_252
 ---
 
 # Quick Reference
 
 ## Connections
-- [[One-Liner to Add to Pi]] - `contains` [EXTRACTED]
-- [[OpenClaw Bot SSH Configuration]] - `contains` [EXTRACTED]
-- [[Public Key (Copy-Paste Ready)]] - `contains` [EXTRACTED]
-- [[Test Connection]] - `contains` [EXTRACTED]
-- [[🔐 Credentials in 1Password]] - `contains` [EXTRACTED]
+- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_218
+#graphify/document #graphify/EXTRACTED #community/Community_252

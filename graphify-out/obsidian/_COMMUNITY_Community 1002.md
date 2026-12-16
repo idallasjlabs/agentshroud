@@ -1,31 +1,26 @@
 ---
 type: community
-members: 18
+members: 13
 ---
 
 # Community 1002
 
-**Members:** 18 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_auto_revert_timer_logic()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_get_module_mode_pinned_modules()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_module_mode_resolution()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_observatory_mode_state_initialization()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_observatory_mode_validation()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_pinned_modules_validation()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_security_pipeline_set_global_mode()]] - code - gateway/tests/test_observatory_mode.py
-- [[.test_security_pipeline_set_global_mode_missing_components()]] - code - gateway/tests/test_observatory_mode.py
-- [[Test Observatory Mode configuration and endpoints.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test SecurityPipeline.set_global_mode method.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test auto-revert timer functionality.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test module mode resolution with pinned modules.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test set_global_mode handles missing components gracefully.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that observatory mode state is properly initialized.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test that pinned modules always return enforce even in monitor mode.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test validation of observatory mode parameters.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Test validation of pinned module names.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[TestObservatoryMode]] - code - gateway/tests/test_observatory_mode.py
+- [[Config Keys Read_7]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Environment Variables Used_7]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Function Details_31]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Imports From  Exports To_7]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Key Classes  Functions_33]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Known Issues  Notes_7]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Purpose_52]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Related_33]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Responsibilities_33]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[health_check(target)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[resolve_target(request)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[router.py]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 
 ## Top bridge nodes
-- [[TestObservatoryMode]] - degree 15, connects to 5 communities
-- [[.test_security_pipeline_set_global_mode()]] - degree 3, connects to 1 community
-- [[.test_security_pipeline_set_global_mode_missing_components()]] - degree 3, connects to 1 community
+- [[router.py]] - degree 10, connects to 1 community

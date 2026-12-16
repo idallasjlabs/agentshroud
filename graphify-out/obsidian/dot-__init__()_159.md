@@ -1,28 +1,18 @@
 ---
-source_file: "gateway/proxy/web_proxy.py"
+source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "lifespan.py"
-location: "L155"
+community: "A2APolicyConfig"
+location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/A2APolicyConfig
 ---
 
 # .__init__()
 
 ## Connections
-- [[BrowserSecurityGuard]] - `calls` [EXTRACTED]
-- [[DNSFilter]] - `calls` [EXTRACTED]
-- [[DNSFilterConfig]] - `calls` [EXTRACTED]
-- [[EgressMonitor]] - `calls` [EXTRACTED]
-- [[EgressMonitorConfig]] - `calls` [EXTRACTED]
-- [[NetworkValidator]] - `calls` [EXTRACTED]
-- [[OAuthSecurityValidator]] - `calls` [EXTRACTED]
-- [[RateLimiter_1]] - `calls` [EXTRACTED]
-- [[URLAnalyzer]] - `references` [EXTRACTED]
-- [[WebContentScanner]] - `references` [EXTRACTED]
-- [[WebProxy]] - `method` [EXTRACTED]
-- [[WebProxyConfig]] - `references` [EXTRACTED]
+- [[A2APolicyConfig]] - `calls` [EXTRACTED]
+- [[A2APolicyEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

@@ -12,6 +12,6 @@ tags:
 # .opencode/agents/i-kanban.md
 
 ## Connections
-- [[Skill kanban_6]] - `contains` [EXTRACTED]
+- [[Skill kanban_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/opencode/agents/i-kanbanmd

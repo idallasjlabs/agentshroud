@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-tw/README.md
 
 ## Connections
-- [[Technical Writer (TW)_1]] - `contains` [EXTRACTED]
+- [[Technical Writer (TW)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Writer_TW

@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
+source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "ToolResultSanitizer"
-location: "L228"
+community: "_make_proxy"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/_make_proxy
 ---
 
 # .sanitize()
 
 ## Connections
-- [[dot-_extract_code_blocks()]] - `calls` [EXTRACTED]
-- [[dot-_restore_code_blocks()]] - `calls` [EXTRACTED]
-- [[dot-sanitize_images()]] - `calls` [EXTRACTED]
-- [[dot-sanitize_links()]] - `calls` [EXTRACTED]
-- [[Sanitize tool result content by filtering markdown links and images. Args…]] - `rationale_for` [EXTRACTED]
-- [[ToolResultSanitizer_1]] - `method` [EXTRACTED]
+- [[_FakeSanitizer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

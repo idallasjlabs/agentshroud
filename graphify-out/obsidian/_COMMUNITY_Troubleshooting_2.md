@@ -9,10 +9,10 @@ members: 5
 
 ## Members
 - [[Agent Not Found]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Authentication Issues_5]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Authentication Issues_6]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Configuration Not Loading]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Path Permission Denied]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Troubleshooting_8]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Troubleshooting_9]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,4 +25,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
 
 ## Top bridge nodes
-- [[Troubleshooting_8]] - degree 5, connects to 1 community
+- [[Troubleshooting_9]] - degree 5, connects to 1 community

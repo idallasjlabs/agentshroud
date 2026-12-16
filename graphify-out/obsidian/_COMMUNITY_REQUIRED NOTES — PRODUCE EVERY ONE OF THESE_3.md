@@ -12,7 +12,7 @@ members: 30
 - [[Linking_3]] - document - .cursor/agents/sav.md
 - [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_3]] - document - .cursor/agents/sav.md
 - [[OBSIDIAN VAULT RULES (Follow These Exactly)_3]] - document - .cursor/agents/sav.md
-- [[OUTPUT FORMAT_80]] - document - .cursor/agents/sav.md
+- [[OUTPUT FORMAT_66]] - document - .cursor/agents/sav.md
 - [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_3]] - document - .cursor/agents/sav.md
 - [[System Audit Vault (Obsidian)_3]] - document - .cursor/agents/sav.md
 - [[Tags_3]] - document - .cursor/agents/sav.md
@@ -47,7 +47,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview]]
+- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
 
 ## Top bridge nodes
 - [[System Audit Vault (Obsidian)_3]] - degree 5, connects to 1 community

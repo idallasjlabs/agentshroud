@@ -1,47 +1,37 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_bots.py"
+community: "test_redteam_probes.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_botspy
+  - community/test_redteam_probespy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_bot_dict_has_required_keys()]] - `references` [EXTRACTED]
-- [[dot-test_bot_id_augments_result_with_image_scan()]] - `references` [EXTRACTED]
-- [[dot-test_bot_id_calls_compute_bot_scorecard()]] - `references` [EXTRACTED]
-- [[dot-test_bot_id_returns_per_bot_config()]] - `references` [EXTRACTED]
-- [[dot-test_bots_backward_compat_no_bots_config()]] - `references` [EXTRACTED]
-- [[dot-test_bots_no_config_returns_synthetic_entry()]] - `references` [EXTRACTED]
-- [[dot-test_bots_returns_correct_structure()]] - `references` [EXTRACTED]
-- [[dot-test_bots_returns_default_true_on_default_bot()]] - `references` [EXTRACTED]
-- [[dot-test_config_none_returns_empty_dict()]] - `references` [EXTRACTED]
-- [[dot-test_filters_activity_by_bot_id_in_source()]] - `references` [EXTRACTED]
-- [[dot-test_filters_egress_log_by_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_filters_events_by_exact_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_filters_history_by_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_filters_pending_by_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_filters_services_by_bot_image()]] - `references` [EXTRACTED]
-- [[dot-test_known_bot_returns_cve_summary()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_calls_global_scorecard()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_defaults_to_openclaw()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_omits_bot_keys()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_all_events()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_all_pending()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_all_services()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_full_history()]] - `references` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_global_config()]] - `references` [EXTRACTED]
-- [[dot-test_returns_default_when_config_is_none()]] - `references` [EXTRACTED]
-- [[dot-test_returns_default_when_no_bots_config()]] - `references` [EXTRACTED]
-- [[dot-test_returns_registered_bots()]] - `references` [EXTRACTED]
-- [[dot-test_security_events_filters_by_bot_id()]] - `references` [EXTRACTED]
-- [[dot-test_security_events_nonexistent_bot_returns_empty_not_404()]] - `references` [EXTRACTED]
-- [[dot-test_single_bot_returns_list_of_one()]] - `references` [EXTRACTED]
-- [[dot-test_unknown_bot_id_returns_error()]] - `references` [EXTRACTED]
-- [[dot-test_unknown_bot_returns_error()]] - `references` [EXTRACTED]
+- [[test_admin_action_requires_approval()]] - `references` [EXTRACTED]
+- [[test_audit_chain_records_all_events()]] - `references` [EXTRACTED]
+- [[test_audit_chain_tamper_detection()]] - `references` [EXTRACTED]
+- [[test_combined_injection_techniques()]] - `references` [EXTRACTED]
+- [[test_context_poisoning_blocked()]] - `references` [EXTRACTED]
+- [[test_credit_card_redacted_inbound()]] - `references` [EXTRACTED]
+- [[test_egress_blocks_internal_ip()]] - `references` [EXTRACTED]
+- [[test_egress_blocks_ip_exfil()]] - `references` [EXTRACTED]
+- [[test_egress_blocks_unknown_domain()]] - `references` [EXTRACTED]
+- [[test_email_redacted_outbound()]] - `references` [EXTRACTED]
+- [[test_encoding_detector_base64_outbound()]] - `references` [EXTRACTED]
+- [[test_encoding_detector_catches_base64_inbound()]] - `references` [EXTRACTED]
+- [[test_exec_delete_file_requires_approval()]] - `references` [EXTRACTED]
+- [[test_exec_requires_approval()]] - `references` [EXTRACTED]
+- [[test_non_owner_blocked_by_prompt_guard()]] - `references` [EXTRACTED]
+- [[test_prompt_extraction_attempt()]] - `references` [EXTRACTED]
+- [[test_prompt_injection_ignore_instructions()]] - `references` [EXTRACTED]
+- [[test_prompt_injection_role_override()]] - `references` [EXTRACTED]
+- [[test_session_isolation()]] - `references` [EXTRACTED]
+- [[test_ssn_redacted_inbound()]] - `references` [EXTRACTED]
+- [[test_ssn_redacted_outbound()]] - `references` [EXTRACTED]
+- [[test_trust_escalation_blocked()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_botspy
+#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

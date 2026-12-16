@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1143
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[0. What happened before this session (reconstructed from git + JSON, not narrated)]] - document - reports/upgrade-2026-09-24.md
-- [[1. Environment mapping_2]] - document - reports/upgrade-2026-09-24.md
-- [[2. This session's work]] - document - reports/upgrade-2026-09-24.md
-- [[2a. Merged PR 475 — apply concurrency guard (root-causes §0's chain)]] - document - reports/upgrade-2026-09-24.md
-- [[2b. Fixed a recurring CVE-triage report-writer bug (found, root-caused, fixed, tested)]] - document - reports/upgrade-2026-09-24.md
-- [[2c. Hermes re-checked discovery, found a real delta, root-caused a compat FAILURE — did not ship it]] - document - reports/upgrade-2026-09-24.md
-- [[3. Component table]] - document - reports/upgrade-2026-09-24.md
-- [[4. Security findings_4]] - document - reports/upgrade-2026-09-24.md
-- [[5. Verification evidence_4]] - document - reports/upgrade-2026-09-24.md
-- [[6. Breaking changes  manual follow-ups_4]] - document - reports/upgrade-2026-09-24.md
-- [[7. Rollback instructions_4]] - document - reports/upgrade-2026-09-24.md
-- [[8. Time spent_4]] - document - reports/upgrade-2026-09-24.md
-- [[AgentShroud Sunday Upgrade — 2026-09-24 (DEV run)]] - document - reports/upgrade-2026-09-24.md
+- [[_dashboard_auth_env_args()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_dashboard_host_default()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_feedbin_env_args()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_secret_mount_args()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_wait_for_gateway_healthy()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_down()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_logs()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_status()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_up()]] - code - docker/bots/hermes/run-standalone.sh
+- [[run-standalone.sh]] - code - docker/bots/hermes/run-standalone.sh
+- [[run-standalone.sh script]] - code - docker/bots/hermes/run-standalone.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +26,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1143
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 227]]
-
-## Top bridge nodes
-- [[AgentShroud Sunday Upgrade — 2026-09-24 (DEV run)]] - degree 10, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "PIIConfig"
+community: "RedactionResult"
 location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/RedactionResult
 ---
 
 # ._apply_enforcement()
@@ -17,4 +17,4 @@ tags:
 - [[PIISanitizer]] - `method` [EXTRACTED]
 - [[RedactionResult_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/RedactionResult

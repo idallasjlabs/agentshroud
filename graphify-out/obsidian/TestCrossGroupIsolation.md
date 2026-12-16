@@ -12,7 +12,7 @@ tags:
 # TestCrossGroupIsolation
 
 ## Connections
-- [[dot-test_group_a_write_invisible_from_group_b()]] - `method` [EXTRACTED]
+- [[dot-test_group_a_write_invisible_from_group_b()_1]] - `method` [EXTRACTED]
 - [[dot-test_member_of_a_cannot_read_group_b_memory()]] - `method` [EXTRACTED]
 - [[dot-test_member_of_a_denied_group_b()]] - `method` [EXTRACTED]
 - [[dot-test_workspace_ids_are_distinct_per_group()]] - `method` [EXTRACTED]

@@ -12,6 +12,6 @@ tags:
 # stats() — verify blocked/allowlist/denylist counts.
 
 ## Connections
-- [[TestStats_1]] - `rationale_for` [EXTRACTED]
+- [[TestStats]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

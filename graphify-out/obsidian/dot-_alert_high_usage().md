@@ -12,8 +12,8 @@ tags:
 # ._alert_high_usage()
 
 ## Connections
-- [[dot-_check_system_resources()]] - `calls` [EXTRACTED]
-- [[Any_12]] - `references` [EXTRACTED]
+- [[dot-_check_system_resources()_1]] - `calls` [EXTRACTED]
+- [[Any_72]] - `references` [EXTRACTED]
 - [[ResourceGuard]] - `method` [EXTRACTED]
 - [[Trigger a resource usage alert synchronously.]] - `rationale_for` [EXTRACTED]
 

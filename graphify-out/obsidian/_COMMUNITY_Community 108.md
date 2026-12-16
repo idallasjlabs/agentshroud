@@ -1,61 +1,62 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # Community 108
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[A sequence tagged ``!override`` — replaces instead of merging.]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[Any_75]] - code - gateway/tests/test_edge_network_isolation.py
-- [[IPv4Network]] - code - gateway/tests/test_edge_network_isolation.py
-- [[Minimal compose merge mappings deep-merge, ``!override`` replaces,     ``enviro]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[Node]] - code - gateway/tests/test_edge_network_isolation.py
-- [[Normalise a compose port (short or long syntax) to host_ippublishedtarget.]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[Path_32]] - code - gateway/tests/test_edge_network_isolation.py
-- [[SafeLoader]] - code - gateway/tests/test_edge_network_isolation.py
-- [[The signed manifest and vendor profiles must reach the gateway at the path     d]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[_ComposeLoader]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_Override]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_add_env()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_compose()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_env_key()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_environment()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_load()_1]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_merge()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_networks()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_published()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_strip()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_subnets()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[_svc()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_dmz_internal()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_dmz_members()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_dmz_subnet_unique()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_cap_drop_all()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_no_new_privileges_default_seccomp()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_no_published_ports()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_no_volumes()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_non_root()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_on_dmz_only()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_read_only()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_edge_secrets()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_forwarder_targets_edge()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_gateway_edge_port_loopback_only()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_gateway_keeps_dual_membership()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_issuer_matches()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[check_proxy_allowlist_excludes_dmz()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[list]] - code
-- [[service.py reads AGENTSHROUD_EDGE_PKE_FEEDS; without the passthrough the     pke]] - rationale - gateway/tests/test_edge_network_isolation.py
-- [[test_check_fails_when_control_removed()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[test_dev_and_prod_dmz_subnets_differ()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[test_dev_override_renames_edge_and_retargets_forwarder()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[test_edge_network_isolation.py]] - code - gateway/tests/test_edge_network_isolation.py
-- [[test_every_check_has_a_mutation()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[test_gateway_mounts_edge_config_read_only()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[test_gateway_receives_pke_feed_list()]] - code - gateway/tests/test_edge_network_isolation.py
-- [[test_isolation_control_holds()]] - code - gateway/tests/test_edge_network_isolation.py
+- [[Baseline phase logs PASS with 0 images captured]] - concept - reports/upgrade-2026-09-22.md
+- [[CVE triage running-version gap (98 advisories, 9 registries untriageable)]] - concept - reports/upgrade-2026-09-22.md
+- [[CVE-2026-102268 PyJWT HMAC forgery (Hermes image)]] - concept - reports/upgrade-2026-10-04.md
+- [[Colima data disk mntlima-colima 100% full (ENOSPC crash loops)]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
+- [[Colima docker-socket forward death under load]] - concept - reports/upgrade-2026-09-20-dev.md
+- [[Dev Colima VM loses all HTTPS egress]] - concept - reports/upgrade-2026-10-11.md
+- [[Exclusive mkdir run lock + HEAD-pinned build guard (PR 475)]] - rationale - reports/upgrade-2026-09-24.md
+- [[Exit 50 build failed and rollback failed (stack may be degraded)]] - concept - reports/upgrade-2026-09-22.md
+- [[Hermes anthropic-provider cron jobs fail No Anthropic credentials found]] - concept - reports/upgrade-2026-09-27.md
+- [[Host memory pressure on marvin (near-OOM, 90%+ swap)]] - concept - reports/upgrade-2026-09-21.md
+- [[Jira MCP writes blocked in unattended sessions (don't-ask mode  allowedTools)]] - concept - reports/upgrade-2026-09-22.md
+- [[Lima ssh.config lacks keepalive directives]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
+- [[Local Trivy scan failures (DB mirror timeouts, local-image 401 fallback)]] - concept - reports/upgrade-2026-09-22.md
+- [[No-op gate false negative baseline captured after pin commits]] - concept - reports/upgrade-2026-09-25.md
+- [[Prod promotion blocked dev tested an unmerged branch]] - concept - reports/upgrade-2026-10-11.md
+- [[Refuse to build with uncommitted changes in build context]] - rationale - reports/upgrade-2026-09-22.md
+- [[Running dev images predate committed Dockerfile bumps]] - concept - reports/upgrade-2026-09-23.md
+- [[S14 Hermes run-standalone.sh image tag falls back to dockerversions.env, not 'latest']] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[SCRUM-185 (9-registry triage gap ticket)]] - concept - reports/upgrade-2026-10-04.md
+- [[SCRUM-187 (Hermes credential gap ticket)]] - concept - reports/upgrade-2026-09-27.md
+- [[SUNDAY_BUILD_VIA_VM=1 detached in-VM build]] - rationale - reports/upgrade-2026-09-23-20260923-1400.md
+- [[Same-day reinvocation verify-only, no rebuild]] - rationale - reports/upgrade-2026-09-27-20260927-0800.md
+- [[Scan gate crashed on 0-CRITICAL images (grep -o under pipefail)]] - concept - reports/upgrade-2026-09-25.md
+- [[Shared working-tree collision between concurrent sessions]] - rationale - reports/upgrade-2026-09-21.md
+- [[Soak status boot-proof is not work-proof]] - rationale - reports/upgrade-2026-09-25.md
+- [[Vendor supply-chain freshness gate (npm min-release-age  uv exclude-newer)]] - rationale - reports/upgrade-2026-09-21.md
+- [[Verify the executable line, not the commit message]] - rationale - reports/upgrade-2026-09-21.md
+- [[Wrapper 180-min timeout vs session cannot self-terminate]] - concept - reports/upgrade-2026-09-26.md
+- [[_read_running_version_str]] - code - scripts/triage-cve-mitigations.py
+- [[check-soak-status.sh]] - code - scripts/check-soak-status.sh
+- [[check-soak-status.sh script]] - code - scripts/check-soak-status.sh
+- [[check-version-pins-parity.sh]] - code - scripts/check-version-pins-parity.sh
+- [[check-version-pins-parity.sh script]] - code - scripts/check-version-pins-parity.sh
+- [[dev-result-date.json dev-prod handoff contract]] - concept - reports/upgrade-2026-09-21.md
+- [[dockerd self-DoS on unpruned dangling image backlog (782-1240 images)]] - concept - reports/upgrade-2026-09-23-20260923-1400.md
+- [[falcoctl 0.14.2 requires Go = 1.27 (GOTOOLCHAIN=local)]] - concept - reports/upgrade-2026-09-22.md
+- [[sync-cve-registry NVD append writes to wrong registry constant]] - concept - reports/upgrade-2026-09-26.md
+- [[upgrade-2026-09-21]] - document - reports/upgrade-2026-09-21.md
+- [[upgrade-2026-09-22]] - document - reports/upgrade-2026-09-22.md
+- [[upgrade-2026-09-23-20260923-1400]] - document - reports/upgrade-2026-09-23-20260923-1400.md
+- [[upgrade-2026-09-23]] - document - reports/upgrade-2026-09-23.md
+- [[upgrade-2026-09-25]] - document - reports/upgrade-2026-09-25.md
+- [[upgrade-2026-09-26]] - document - reports/upgrade-2026-09-26.md
+- [[upgrade-2026-09-27-20260927-0800]] - document - reports/upgrade-2026-09-27-20260927-0800.md
+- [[upgrade-2026-09-27-20260927-1400]] - document - reports/upgrade-2026-09-27-20260927-1400.md
+- [[upgrade-2026-09-27]] - document - reports/upgrade-2026-09-27.md
+- [[upgrade-2026-10-04]] - document - reports/upgrade-2026-10-04.md
+- [[upgrade-2026-10-11]] - document - reports/upgrade-2026-10-11.md
+- [[versions.env]] - document - docker/versions.env
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,3 +64,31 @@ members: 48
 TABLE source_file, type FROM #community/Community_108
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 11 edges to [[_COMMUNITY_Community 77]]
+- 8 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 113]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 351]]
+- 1 edge to [[_COMMUNITY_Community 1288]]
+- 1 edge to [[_COMMUNITY_Community 902]]
+- 1 edge to [[_COMMUNITY_Community 819]]
+- 1 edge to [[_COMMUNITY_Community 286]]
+- 1 edge to [[_COMMUNITY_Community 820]]
+- 1 edge to [[_COMMUNITY_Community 554]]
+- 1 edge to [[_COMMUNITY_Community 1189]]
+- 1 edge to [[_COMMUNITY_Community 1190]]
+- 1 edge to [[_COMMUNITY_Community 1050]]
+- 1 edge to [[_COMMUNITY_Community 1474]]
+- 1 edge to [[_COMMUNITY_Community 1348]]
+- 1 edge to [[_COMMUNITY_Community 1126]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+
+## Top bridge nodes
+- [[upgrade-2026-09-21]] - degree 15, connects to 4 communities
+- [[dev-result-date.json dev-prod handoff contract]] - degree 10, connects to 3 communities
+- [[check-soak-status.sh]] - degree 8, connects to 3 communities
+- [[upgrade-2026-09-22]] - degree 13, connects to 2 communities
+- [[upgrade-2026-09-27]] - degree 11, connects to 2 communities

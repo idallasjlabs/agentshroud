@@ -39,7 +39,7 @@ members: 32
 - [[8. Manual follow-ups for Isaiah (0300 run)]] - document - reports/upgrade-2026-09-22.md
 - [[9. Rollback instructions (0300 run)]] - document - reports/upgrade-2026-09-22.md
 - [[AgentShroud Weekly Upgrade — 2026-09-22 (DEV run, account agentshroud-bot)]] - document - reports/upgrade-2026-09-22.md
-- [[Summary line_6]] - document - reports/upgrade-2026-09-22.md
+- [[Summary line_4]] - document - reports/upgrade-2026-09-22.md
 
 ## Live Query (requires Dataview plugin)
 

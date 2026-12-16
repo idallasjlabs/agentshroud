@@ -12,9 +12,9 @@ tags:
 # _StubApprovalQueue
 
 ## Connections
-- [[dot-__init__()_190]] - `method` [EXTRACTED]
-- [[dot-submit_tool_request()_4]] - `method` [EXTRACTED]
-- [[dot-wait_for_decision()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_110]] - `method` [EXTRACTED]
+- [[dot-submit_tool_request()_3]] - `method` [EXTRACTED]
+- [[dot-wait_for_decision()_3]] - `method` [EXTRACTED]
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 - [[test_enforce_denies_when_queue_downgrades_requires_wait_to_false()]] - `calls` [EXTRACTED]
 - [[test_enforce_high_risk_method_approved_resolves_to_allow()]] - `calls` [EXTRACTED]

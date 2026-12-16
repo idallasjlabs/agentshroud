@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
 community: "asyncio"
-location: "L8792"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # read()
 
 ## Connections
-- [[dot-test_forward_file_download_aborts_at_size_limit()]] - `contains` [EXTRACTED]
+- [[dot-test_concurrent_write_and_read()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

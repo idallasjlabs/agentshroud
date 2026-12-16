@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1669
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[SessionState (data entity)]] - concept - docs/data/data-dictionary.md
+- [[Purpose_43]] - document - docker/config/hermes/skills/i-icloud/README.md
+- [[Related Skills_9]] - document - docker/config/hermes/skills/i-icloud/README.md
+- [[Usage_10]] - document - docker/config/hermes/skills/i-icloud/README.md
+- [[hermesskillsi-icloudREADME]] - document - docker/config/hermes/skills/i-icloud/README.md
+- [[iCloud Data Manager (ICLOUD)]] - document - docker/config/hermes/skills/i-icloud/README.md
 
 ## Live Query (requires Dataview plugin)
 

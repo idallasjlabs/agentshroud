@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_output_canary.py"
+source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "TestModuleInstantiationInEnforceMode"
-location: "L21"
+community: "OutboundInfoFilter"
+location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestModuleInstantiationInEnforceMode
+  - community/OutboundInfoFilter
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_14]] - `rationale_for` [EXTRACTED]
+- [[dot-setup_method()_16]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestModuleInstantiationInEnforceMode
+#graphify/rationale #graphify/EXTRACTED #community/OutboundInfoFilter

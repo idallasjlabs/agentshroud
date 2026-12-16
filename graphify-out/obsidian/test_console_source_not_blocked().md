@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "code"
-community: "test_block_credentials.py"
+community: "PIIConfig"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/PIIConfig
 ---
 
 # test_console_source_not_blocked()
@@ -16,4 +16,4 @@ tags:
 - [[asyncio]] - `references` [EXTRACTED]
 - [[test_block_credentials.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

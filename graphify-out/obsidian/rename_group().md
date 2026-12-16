@@ -15,9 +15,9 @@ tags:
 - [[Rename a group (CC-34).]] - `rationale_for` [EXTRACTED]
 - [[RenameGroupRequest]] - `references` [EXTRACTED]
 - [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()]] - `calls` [EXTRACTED]
+- [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
-- [[put]] - `references` [EXTRACTED]
+- [[put_3]] - `references` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/soc/routerpy

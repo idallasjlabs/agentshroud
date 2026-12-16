@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "concept"
-community: "Community 954"
+community: "Community 1282"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_954
+  - community/Community_1282
 ---
 
 # Apollo — Audio Systems Producer
@@ -15,4 +15,4 @@ tags:
 - [[Mnemosyne — Retention Engineer_11]] - `shares_data_with` [EXTRACTED]
 - [[Vulcan — Subject Matter Auditor_11]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_954
+#graphify/concept #graphify/EXTRACTED #community/Community_1282

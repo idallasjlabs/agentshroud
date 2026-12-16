@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_store_path()]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPersistence]] - `method` [EXTRACTED]
-- [[boom()_6]] - `contains` [EXTRACTED]
-- [[boom()_11]] - `indirect_call` [INFERRED]
+- [[boom()_4]] - `contains` [EXTRACTED]
+- [[boom()_9]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/TestCollaboratorPersistence

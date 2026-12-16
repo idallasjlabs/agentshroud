@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_block_credentials.py"
 type: "code"
-community: "test_block_credentials.py"
+community: "PIIConfig"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/PIIConfig
 ---
 
 # test_telegram_blocks_openai_api_key()
@@ -16,4 +16,4 @@ tags:
 - [[asyncio]] - `references` [EXTRACTED]
 - [[test_block_credentials.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

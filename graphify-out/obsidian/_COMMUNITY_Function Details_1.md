@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Function Details
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Configuration  Environment Variables_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Function Details_3]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Key Classes  Functions_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Purpose_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Related_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Responsibilities_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.deregister(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_active(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_audit_log(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_flagged_events(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.kill_agent(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.kill_all(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.register_spawn(session_id, agent_id, parent_id, parent_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Threat Model_3]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[subagent_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[subagent_monitor.py]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Configuration  Environment Variables_10]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Default Limits]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Function Details_15]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Key Classes  Functions_16]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Purpose_136]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Related_20]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.__init__(limits)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.add_alert_callback(callback)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.check_cpu_limit(agent_id)  check_memory_limit(agent_id)  check_disk_write_limit(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.check_resource(agent_id, resource_type, amount)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.cleanup_temp_files(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.get_usage_stats(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.register_temp_file(agent_id, file_path)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[ResourceGuard.start_request_tracking(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Responsibilities_20]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[Threat Model_9]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[resource_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
+- [[resource_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/resource_guard.py.md
 
 ## Live Query (requires Dataview plugin)
 

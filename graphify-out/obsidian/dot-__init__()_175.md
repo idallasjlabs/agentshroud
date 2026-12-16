@@ -1,17 +1,17 @@
 ---
-source_file: "src/interfaces/text_control_center.py"
+source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "ControlCenter"
-location: "L66"
+community: "DockerEngine"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ControlCenter
+  - community/DockerEngine
 ---
 
 # .__init__()
 
 ## Connections
-- [[ControlCenter]] - `method` [EXTRACTED]
+- [[DockerEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ControlCenter
+#graphify/code #graphify/EXTRACTED #community/DockerEngine

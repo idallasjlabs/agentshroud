@@ -1,32 +1,38 @@
 ---
 type: community
-members: 19
+members: 25
 ---
 
 # Community 446
 
-**Members:** 19 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Create SVG files that embed the logo PNGs as base64 data URIs.      These are sc]] - rationale - scripts/generate_branding_assets.py
-- [[FreeTypeFont]] - code - scripts/generate_branding_assets.py
-- [[Image]] - code - scripts/generate_branding_assets.py
-- [[Paste transparent logo centred on a solid-colour canvas.]] - rationale - scripts/generate_branding_assets.py
-- [[Path_53]] - code - scripts/generate_branding_assets.py
-- [[ensure()]] - code - scripts/generate_branding_assets.py
-- [[generate_branding_assets.py]] - code - scripts/generate_branding_assets.py
-- [[generate_email()]] - code - scripts/generate_branding_assets.py
-- [[generate_favicons()]] - code - scripts/generate_branding_assets.py
-- [[generate_feature_icons()]] - code - scripts/generate_branding_assets.py
-- [[generate_icon_sizes()]] - code - scripts/generate_branding_assets.py
-- [[generate_presentation()]] - code - scripts/generate_branding_assets.py
-- [[generate_social()]] - code - scripts/generate_branding_assets.py
-- [[generate_svg_logos()]] - code - scripts/generate_branding_assets.py
-- [[generate_variants()]] - code - scripts/generate_branding_assets.py
-- [[get_font()]] - code - scripts/generate_branding_assets.py
-- [[icon_on_canvas()]] - code - scripts/generate_branding_assets.py
-- [[main()_25]] - code - scripts/generate_branding_assets.py
-- [[save()_1]] - code - scripts/generate_branding_assets.py
+- [[node not connected error]] - document - skills/openclaw/canvas/SKILL.md
+- [[node required error]] - document - skills/openclaw/canvas/SKILL.md
+- [[1. Create HTML content]] - document - skills/openclaw/canvas/SKILL.md
+- [[2. Find your canvas host URL]] - document - skills/openclaw/canvas/SKILL.md
+- [[3. Find connected nodes]] - document - skills/openclaw/canvas/SKILL.md
+- [[4. Present content]] - document - skills/openclaw/canvas/SKILL.md
+- [[5. Navigate, snapshot, or hide]] - document - skills/openclaw/canvas/SKILL.md
+- [[Actions]] - document - skills/openclaw/canvas/SKILL.md
+- [[Architecture_5]] - document - skills/openclaw/canvas/SKILL.md
+- [[Canvas Host Server (port 18793)]] - concept - skills/openclaw/canvas/SKILL.md
+- [[Canvas Skill]] - document - skills/openclaw/canvas/SKILL.md
+- [[Configuration_13]] - document - skills/openclaw/canvas/SKILL.md
+- [[Content not updating]] - document - skills/openclaw/canvas/SKILL.md
+- [[Debugging_1]] - document - skills/openclaw/canvas/SKILL.md
+- [[How It Works_2]] - document - skills/openclaw/canvas/SKILL.md
+- [[Live Reload]] - document - skills/openclaw/canvas/SKILL.md
+- [[Node App (MaciOSAndroid WebView)]] - concept - skills/openclaw/canvas/SKILL.md
+- [[Node Bridge (port 18790)]] - concept - skills/openclaw/canvas/SKILL.md
+- [[Overview_14]] - document - skills/openclaw/canvas/SKILL.md
+- [[Tailscale Integration]] - document - skills/openclaw/canvas/SKILL.md
+- [[Tips_3]] - document - skills/openclaw/canvas/SKILL.md
+- [[URL Path Structure]] - document - skills/openclaw/canvas/SKILL.md
+- [[White screen  content not loading]] - document - skills/openclaw/canvas/SKILL.md
+- [[Workflow_3]] - document - skills/openclaw/canvas/SKILL.md
+- [[canvasSKILL]] - document - skills/openclaw/canvas/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

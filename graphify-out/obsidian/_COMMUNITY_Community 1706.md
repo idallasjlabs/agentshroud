@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1706
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[i-kanban SKILL (stub)]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
+- [[Purpose_146]] - document - docker/config/openclaw/skills/i-qa/README.md
+- [[Quality Assurance (QA)_2]] - document - docker/config/openclaw/skills/i-qa/README.md
+- [[Related Skills_76]] - document - docker/config/openclaw/skills/i-qa/README.md
+- [[Usage_86]] - document - docker/config/openclaw/skills/i-qa/README.md
+- [[openclawskillsi-qaREADME]] - document - docker/config/openclaw/skills/i-qa/README.md
 
 ## Live Query (requires Dataview plugin)
 

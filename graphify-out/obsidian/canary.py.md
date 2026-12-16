@@ -1,18 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
-type: "document"
-community: "canary.py"
+source_file: "gateway/security/canary.py"
+type: "code"
+community: "lifespan"
 location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/canarypy
+  - community/lifespan
 ---
 
-# canary.py.md
+# canary.py
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[canary.py_1]] - `contains` [EXTRACTED]
+- [[CanaryCheck]] - `contains` [EXTRACTED]
+- [[CanaryResult_2]] - `contains` [EXTRACTED]
+- [[run_canary()]] - `contains` [EXTRACTED]
+- [[test_canary.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/canarypy
+#graphify/code #graphify/EXTRACTED #community/lifespan

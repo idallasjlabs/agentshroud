@@ -19,6 +19,6 @@ tags:
 - [[Platform-Specific]] - `contains` [EXTRACTED]
 - [[Type Scale]] - `contains` [EXTRACTED]
 - [[Usage Guidelines_3]] - `contains` [EXTRACTED]
-- [[typography_1]] - `contains` [EXTRACTED]
+- [[typography_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines

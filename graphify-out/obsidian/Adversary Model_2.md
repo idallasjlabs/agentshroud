@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/sec-offense.md"
+source_file: ".cursor/agents/sec-offense.md"
 type: "document"
 community: "AgentShroud Red Team Adversarial Tester"
 location: "L12"

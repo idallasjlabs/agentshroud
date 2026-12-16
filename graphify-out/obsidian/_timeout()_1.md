@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_edge.py"
 type: "code"
-community: "test_soc_edge.py"
+community: "TestAgentsRegistry"
 location: "L289"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_soc_edgepy
+  - community/TestAgentsRegistry
 ---
 
 # _timeout()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_health_timeout_reads_unknown()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_soc_edgepy
+#graphify/code #graphify/INFERRED #community/TestAgentsRegistry

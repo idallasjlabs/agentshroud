@@ -13,7 +13,7 @@ members: 6
 - [[dot-test_pii_in_url_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_private_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
 - [[dot-test_ssn_in_url_flagged()_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestPIIDetection_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestPIIDetection_2]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
 
 ## Top bridge nodes
-- [[TestPIIDetection_1]] - degree 6, connects to 1 community
+- [[TestPIIDetection_2]] - degree 6, connects to 1 community

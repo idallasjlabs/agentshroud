@@ -15,6 +15,6 @@ tags:
 - [[AgentShroud User Guide]] - `contains` [EXTRACTED]
 - [[Commands_2]] - `contains` [EXTRACTED]
 - [[Regular Messages]] - `contains` [EXTRACTED]
-- [[Tips_2]] - `contains` [EXTRACTED]
+- [[Tips]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

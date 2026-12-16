@@ -44,7 +44,7 @@ members: 38
 - [[9.2 Threat Model Coverage]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[9.3 GONO-GO Decision]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[AgentShroud v0.7.0 - Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[Executive Summary]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
+- [[Executive Summary_6]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 - [[blue-team-audit-v0.7.0]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
 
 ## Live Query (requires Dataview plugin)

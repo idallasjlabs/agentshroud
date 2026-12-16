@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 535
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[ClamAV `SelfCheck Database status OK.`]] - document - docs/runbooks/troubleshooting.md
-- [[ClamAV `Socket for clamd not found yet, retrying (N1800)...`]] - document - docs/runbooks/troubleshooting.md
-- [[ClamAV `WARNING Can't query current.cvd.clamav.net`  `ERROR Database update process failed`]] - document - docs/runbooks/troubleshooting.md
-- [[Diagnostic Commands]] - document - docs/runbooks/troubleshooting.md
-- [[Gateway `CONNECT tunnel established wss-primary.slack.com443`]] - document - docs/runbooks/troubleshooting.md
-- [[Gateway `GET status - 200 (0.000s)` every 30 seconds]] - document - docs/runbooks/troubleshooting.md
-- [[Gateway `POST telegram-apibotgetUpdates - 200 (30–32s)`]] - document - docs/runbooks/troubleshooting.md
-- [[Gateway duplicate access log lines for every request]] - document - docs/runbooks/troubleshooting.md
-- [[Getting Help]] - document - docs/runbooks/troubleshooting.md
-- [[Known Log Messages]] - document - docs/runbooks/troubleshooting.md
-- [[Troubleshooting Runbook — AgentShroud]] - document - docs/runbooks/troubleshooting.md
-- [[`POST apialerts - 404 (Nms)` (resolved in v0.9.0)]] - document - docs/runbooks/troubleshooting.md
-- [[`ERROR socket-modeSocketModeClientN Failed to retrieve a new WSS URL`]] - document - docs/runbooks/troubleshooting.md
-- [[`WARN bolt-app http request failed connect ECONNREFUSED 10.254.110.28181`]] - document - docs/runbooks/troubleshooting.md
-- [[`WARN bolt-app http request failed getaddrinfo ENOTFOUND gateway`]] - document - docs/runbooks/troubleshooting.md
-- [[`WARN socket-modeSlackWebSocketN A pong wasn't received from the server before the timeout of 5000ms!`]] - document - docs/runbooks/troubleshooting.md
-- [[`agentembedded embedded run agent end isError=true error=Ollama API stream ended without a final response`]] - document - docs/runbooks/troubleshooting.md
-- [[`gateway ⚠️ Gateway is binding to a non-loopback address`]] - document - docs/runbooks/troubleshooting.md
-- [[`health-monitor slackdefault health-monitor restarting (reason stale-socket)`]] - document - docs/runbooks/troubleshooting.md
-- [[`openclaw Non-fatal unhandled rejection (continuing) Error A request error occurred`]] - document - docs/runbooks/troubleshooting.md
-- [[`telegram autoSelectFamily=false (config)`  `fetch fallback forcing autoSelectFamily=false + dnsResultOrder=ipv4first`]] - document - docs/runbooks/troubleshooting.md
+- [[03-data]] - document - docs/diagrams/03-data.md
+- [[05-behavior]] - document - docs/diagrams/05-behavior.md
+- [[10. Data Dictionary  Catalog Map]] - document - docs/diagrams/03-data.md
+- [[14. Logic Flow  Flowchart — Request Execution]] - document - docs/diagrams/05-behavior.md
+- [[15. Sequence Diagram — Telegram Message to Response]] - document - docs/diagrams/05-behavior.md
+- [[16. State Machine Diagram — Approval Queue Item Lifecycle]] - document - docs/diagrams/05-behavior.md
+- [[17. State Machine — Bot Session  Context Lifecycle]] - document - docs/diagrams/05-behavior.md
+- [[7. Data Flow Diagram — How Data Moves Through the System]] - document - docs/diagrams/03-data.md
+- [[8. Entity Relationship Diagram (ERD)]] - document - docs/diagrams/03-data.md
+- [[9. Data Lineage Diagram]] - document - docs/diagrams/03-data.md
+- [[AgentShroud — Data Diagrams]] - document - docs/diagrams/03-data.md
+- [[AgentShroud — System Behavior Diagrams]] - document - docs/diagrams/05-behavior.md
+- [[Data Dictionary  Catalog Map]] - concept - docs/diagrams/03-data.md
+- [[Data Flow Diagram]] - concept - docs/diagrams/03-data.md
+- [[Data Lineage Diagram]] - concept - docs/diagrams/03-data.md
+- [[Entity Relationship Diagram (ledger, approval_items)]] - concept - docs/diagrams/03-data.md
+- [[Logic Flow — Request Execution]] - concept - docs/diagrams/05-behavior.md
+- [[Rendered Data Flow Diagram (PNG)]] - image - docs/diagrams/images/diagram-07-data-flow.png
+- [[Rendered ERD Diagram (PNG)]] - image - docs/diagrams/images/diagram-08-erd.png
+- [[Sequence Diagram — Telegram Message to Response]] - concept - docs/diagrams/05-behavior.md
+- [[State Machine — Approval Queue Item Lifecycle]] - concept - docs/diagrams/05-behavior.md
+- [[State Machine — Bot Session  Context Lifecycle]] - concept - docs/diagrams/05-behavior.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,9 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 702]]
+- 1 edge to [[_COMMUNITY_Community 258]]
 
 ## Top bridge nodes
-- [[Troubleshooting Runbook — AgentShroud]] - degree 5, connects to 2 communities
-- [[Known Log Messages]] - degree 19, connects to 1 community
+- [[State Machine — Approval Queue Item Lifecycle]] - degree 4, connects to 1 community

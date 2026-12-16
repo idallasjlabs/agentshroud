@@ -12,6 +12,6 @@ tags:
 # EgressFilter in monitor mode should allow but log unlisted destinations.
 
 ## Connections
-- [[TestMonitorMode_1]] - `rationale_for` [EXTRACTED]
+- [[TestMonitorMode]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/_make_filter

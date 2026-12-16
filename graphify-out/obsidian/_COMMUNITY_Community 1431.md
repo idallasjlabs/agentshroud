@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 1431
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[extraction-spec]] - document - .agents/skills/graphify/references/extraction-spec.md
-- [[graphify reference extraction subagent prompt]] - document - .agents/skills/graphify/references/extraction-spec.md
+- [[.ompagentsoracle]] - document - .omp/agents/oracle.md
+- [[Input Requirements_46]] - document - .omp/agents/oracle.md
+- [[Oracle — Feedback Analyst_6]] - document - .omp/agents/oracle.md
+- [[Output Format_61]] - document - .omp/agents/oracle.md
+- [[Persona_40]] - document - .omp/agents/oracle.md
+- [[Quality Checklist_46]] - document - .omp/agents/oracle.md
+- [[Role_112]] - document - .omp/agents/oracle.md
+- [[System Prompt_40]] - document - .omp/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

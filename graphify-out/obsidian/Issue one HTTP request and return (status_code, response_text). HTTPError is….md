@@ -12,6 +12,6 @@ tags:
 # Issue one HTTP request and return (status_code, response_text). HTTPError is…
 
 ## Connections
-- [[_http_request()_1]] - `rationale_for` [EXTRACTED]
+- [[_http_request()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/jira_dev_ticketpy

@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/xurl/SKILL.md"
+source_file: ".llm_settings/docs/MCP_README.md"
 type: "document"
-community: "xurl — Agent Skill Reference"
-location: "L453"
+community: "1. GitHub OAuth (Device Authorization Flow)"
+location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/xurl__Agent_Skill_Reference
+  - community/1_GitHub_OAuth_Device_Authorization_Flow
 ---
 
 # Notes
 
 ## Connections
-- [[xurl — Agent Skill Reference]] - `contains` [EXTRACTED]
+- [[1. GitHub OAuth (Device Authorization Flow)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference
+#graphify/document #graphify/EXTRACTED #community/1_GitHub_OAuth_Device_Authorization_Flow

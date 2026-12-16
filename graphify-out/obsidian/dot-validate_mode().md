@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[GroupConfig]] - `method` [EXTRACTED]
-- [[field_validator]] - `references` [EXTRACTED]
+- [[field_validator_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TeamsConfig

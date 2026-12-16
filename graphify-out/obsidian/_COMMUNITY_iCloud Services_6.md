@@ -14,7 +14,7 @@ members: 27
 - [[dot-ompagentsicloud]] - document - .omp/agents/icloud.md
 - [[Add Contact_6]] - document - .omp/agents/icloud.md
 - [[Calendar Operations_6]] - document - .omp/agents/icloud.md
-- [[Configuration_19]] - document - .omp/agents/icloud.md
+- [[Configuration_17]] - document - .omp/agents/icloud.md
 - [[Contact Operations_6]] - document - .omp/agents/icloud.md
 - [[Create Event_6]] - document - .omp/agents/icloud.md
 - [[Create Note_6]] - document - .omp/agents/icloud.md
@@ -28,10 +28,10 @@ members: 27
 - [[Search Contacts_6]] - document - .omp/agents/icloud.md
 - [[Search Mail_6]] - document - .omp/agents/icloud.md
 - [[Search Notes_6]] - document - .omp/agents/icloud.md
-- [[Security_28]] - document - .omp/agents/icloud.md
+- [[Security_25]] - document - .omp/agents/icloud.md
 - [[Send Email_6]] - document - .omp/agents/icloud.md
-- [[Setup_9]] - document - .omp/agents/icloud.md
-- [[Troubleshooting_52]] - document - .omp/agents/icloud.md
+- [[Setup_8]] - document - .omp/agents/icloud.md
+- [[Troubleshooting_49]] - document - .omp/agents/icloud.md
 - [[Update Contact_6]] - document - .omp/agents/icloud.md
 - [[Update Event_6]] - document - .omp/agents/icloud.md
 - [[iCloud Services_7]] - document - .omp/agents/icloud.md

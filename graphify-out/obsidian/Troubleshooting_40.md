@@ -1,21 +1,22 @@
 ---
-source_file: "docs/reference/BROWSER_FETCH_SKILL.md"
+source_file: ".cursor/agents/browser.md"
 type: "document"
-community: "Community 1266"
-location: "L237"
+community: "Community 312"
+location: "L283"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1266
+  - community/Community_312
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Browser-Fetch Skill for 1Password Share Links]] - `contains` [EXTRACTED]
-- [[Problem 1Password link shows only page shell]] - `contains` [EXTRACTED]
-- [[Problem Browser binaries not found]] - `contains` [EXTRACTED]
-- [[Problem Permission denied executing browser]] - `contains` [EXTRACTED]
-- [[Problem Skill not auto-discovered by bot]] - `contains` [EXTRACTED]
+- [[Action requires approval but none granted_5]] - `contains` [EXTRACTED]
+- [[Browser timeout_6]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected_6]] - `contains` [EXTRACTED]
+- [[Rate limit exceeded_5]] - `contains` [EXTRACTED]
+- [[URL not in allowlist_6]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1266
+#graphify/document #graphify/EXTRACTED #community/Community_312

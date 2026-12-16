@@ -8,8 +8,8 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[dot-__call__()_13]] - code - gateway/tests/test_intel_endpoint.py
-- [[dot-__init__()_178]] - code - gateway/tests/test_intel_endpoint.py
+- [[dot-__call__()_11]] - code - gateway/tests/test_intel_endpoint.py
+- [[dot-__init__()_152]] - code - gateway/tests/test_intel_endpoint.py
 - [[dot-ok()]] - code - gateway/security/citation_verifier.py
 - [[dot-test_all_unverified_yields_empty_report()]] - code - gateway/tests/test_intel_endpoint.py
 - [[dot-test_keeps_verified_drops_unverified()]] - code - gateway/tests/test_intel_endpoint.py
@@ -29,11 +29,11 @@ members: 27
 - [[TestSubmitAuth]] - code - gateway/tests/test_intel_endpoint.py
 - [[TestSubmitEndpoint]] - code - gateway/tests/test_intel_endpoint.py
 - [[Tests for POST apiintelreports — verified competitive-intel submission…]] - rationale - gateway/tests/test_intel_endpoint.py
-- [[_FakeFetcher]] - code - gateway/tests/test_intel_endpoint.py
+- [[_FakeFetcher_1]] - code - gateway/tests/test_intel_endpoint.py
 - [[_draft()]] - code - gateway/tests/test_intel_endpoint.py
 - [[_inject_fetcher()]] - code - gateway/tests/test_intel_endpoint.py
-- [[client()_18]] - code - gateway/tests/test_intel_endpoint.py
-- [[fixture_116]] - code
+- [[client()_16]] - code - gateway/tests/test_intel_endpoint.py
+- [[fixture_101]] - code
 - [[test_intel_endpoint.py]] - code - gateway/tests/test_intel_endpoint.py
 
 ## Live Query (requires Dataview plugin)
@@ -46,14 +46,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_DraftEntry]]
 - 3 edges to [[_COMMUNITY_make_httpx_fetcher]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 2 edges to [[_COMMUNITY_CompetitiveIntelReport]]
 - 1 edge to [[_COMMUNITY_dot-verify_entry]]
-- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
-- 1 edge to [[_COMMUNITY_fastapi]]
-- 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes
-- [[test_intel_endpoint.py]] - degree 16, connects to 6 communities
+- [[test_intel_endpoint.py]] - degree 16, connects to 4 communities
 - [[FetchOutcome]] - degree 11, connects to 3 communities
 - [[_inject_fetcher()]] - degree 10, connects to 1 community
 - [[TestFetchOutcome]] - degree 5, connects to 1 community

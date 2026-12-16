@@ -12,7 +12,7 @@ tags:
 # P2: Credential Isolation (PR #25)
 
 ## Connections
-- [[Added]] - `contains` [EXTRACTED]
-- [[Added_4]] - `contains` [EXTRACTED]
+- [[Added_6]] - `contains` [EXTRACTED]
+- [[Added_10]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Added

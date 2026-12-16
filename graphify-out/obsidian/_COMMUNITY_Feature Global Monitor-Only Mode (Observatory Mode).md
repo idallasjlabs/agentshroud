@@ -20,7 +20,7 @@ members: 16
 - [[Key Behaviors]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
 - [[Open Questions (for v0.8.0 planning)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
 - [[Risk Assessment Heuristic]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Use Cases_3]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[Use Cases_8]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
 - [[User Experience]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
 - [[v0.8.0 Feature Interactive Egress Firewall (Little Snitch for Agents)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
 - [[v0.8.0-egress-firewall]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md

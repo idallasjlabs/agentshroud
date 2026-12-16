@@ -1,20 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-tw/README.md"
+source_file: "docker/config/hermes/skills/i-tw/README.md"
 type: "document"
-community: "Technical Writer (TW)"
+community: "hermes/skills/i-bs/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Writer_TW
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # Technical Writer (TW)
 
 ## Connections
-- [[Purpose_157]] - `contains` [EXTRACTED]
-- [[Related Skills_87]] - `contains` [EXTRACTED]
-- [[Usage_98]] - `contains` [EXTRACTED]
-- [[openclawskillsi-twREADME]] - `contains` [EXTRACTED]
+- [[Purpose_167]] - `contains` [EXTRACTED]
+- [[Related Skills_126]] - `contains` [EXTRACTED]
+- [[Usage_139]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-twREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Writer_TW
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

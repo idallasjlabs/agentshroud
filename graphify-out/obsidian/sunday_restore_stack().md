@@ -2,7 +2,7 @@
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
 community: "sunday-scan.sh"
-location: "L685"
+location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,6 +16,7 @@ tags:
 - [[sunday_stack_check()]] - `calls` [EXTRACTED]
 - [[sunday_stack_rollback()]] - `calls` [EXTRACTED]
 - [[sunday_stack_start()]] - `calls` [EXTRACTED]
-- [[warn()_5]] - `calls` [EXTRACTED]
+- [[sunday_wait_docker()]] - `calls` [EXTRACTED]
+- [[warn()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sunday-scansh

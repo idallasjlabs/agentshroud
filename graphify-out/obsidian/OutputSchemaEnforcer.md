@@ -12,12 +12,12 @@ tags:
 # OutputSchemaEnforcer
 
 ## Connections
-- [[dot-__init__()_132]] - `method` [EXTRACTED]
+- [[dot-__init__()_99]] - `method` [EXTRACTED]
 - [[dot-_register_default_schema()]] - `method` [EXTRACTED]
 - [[dot-register_schema()]] - `method` [EXTRACTED]
-- [[dot-validate()_3]] - `method` [EXTRACTED]
+- [[dot-validate()]] - `method` [EXTRACTED]
 - [[Validates outbound responses against structural schemas. Usage enforcer =…]] - `rationale_for` [EXTRACTED]
-- [[enforcer()_2]] - `uses` [INFERRED]
+- [[enforcer()]] - `uses` [INFERRED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[output_schema.py]] - `contains` [EXTRACTED]

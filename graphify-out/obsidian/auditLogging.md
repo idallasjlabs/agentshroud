@@ -12,6 +12,6 @@ tags:
 # auditLogging
 
 ## Connections
-- [[security_1]] - `contains` [EXTRACTED]
+- [[security_30]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/skilljson

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/ssh_config.py.md"
 type: "document"
-community: "models.py"
-location: "L89"
+community: "ssh_config.py"
+location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/modelspy
+  - community/ssh_configpy
 ---
 
 # Known Issues / Notes
 
 ## Connections
-- [[models.py_1]] - `contains` [EXTRACTED]
+- [[ssh_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/modelspy
+#graphify/document #graphify/EXTRACTED #community/ssh_configpy

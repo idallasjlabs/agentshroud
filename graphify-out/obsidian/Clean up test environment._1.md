@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Community 16"
-location: "L200"
+community: "Community 806"
+location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_806
 ---
 
 # Clean up test environment.
 
 ## Connections
-- [[.teardown_method()_2]] - `rationale_for` [EXTRACTED]
+- [[.teardown_method()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_806

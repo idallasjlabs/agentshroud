@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "middleware.py"
+community: "DNSFilterConfig"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/DNSFilterConfig
 ---
 
 # DNSQuery
 
 ## Connections
-- [[dot-check()_1]] - `calls` [EXTRACTED]
-- [[dot-get_audit_log()_1]] - `references` [EXTRACTED]
+- [[dot-check()_5]] - `calls` [EXTRACTED]
+- [[dot-get_audit_log()_7]] - `references` [EXTRACTED]
 - [[dot-get_flagged_queries()]] - `references` [EXTRACTED]
-- [[dns_filter.py_2]] - `contains` [EXTRACTED]
+- [[dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

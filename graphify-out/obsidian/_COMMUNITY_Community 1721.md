@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1721
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Community Detection  Clustering]] - concept - docker/config/openclaw/skills/graphify/SKILL.md
+- [[check_fail()]] - code - docker/scripts/verify-security.sh
+- [[check_pass()]] - code - docker/scripts/verify-security.sh
+- [[check_warn()]] - code - docker/scripts/verify-security.sh
+- [[verify-security.sh]] - code - docker/scripts/verify-security.sh
+- [[verify-security.sh script]] - code - docker/scripts/verify-security.sh
 
 ## Live Query (requires Dataview plugin)
 

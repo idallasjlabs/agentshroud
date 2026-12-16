@@ -12,7 +12,7 @@ tags:
 # test_add_group_member_paths()
 
 ## Connections
-- [[FakeCaller]] - `calls` [EXTRACTED]
+- [[FakeCaller_1]] - `calls` [EXTRACTED]
 - [[FakeGroup]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 

@@ -1,33 +1,37 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # Community 477
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_129]] - code - gateway/security/session_security.py
-- [[._fingerprint()]] - code - gateway/security/session_security.py
-- [[.cleanup_expired()_3]] - code - gateway/security/session_security.py
-- [[.create_session()]] - code - gateway/security/session_security.py
-- [[.destroy_session()]] - code - gateway/security/session_security.py
-- [[.generate_instruction_nonce()]] - code - gateway/security/session_security.py
-- [[.register_event_source()]] - code - gateway/security/session_security.py
-- [[.rotate_session()]] - code - gateway/security/session_security.py
-- [[.test_cleanup_expired()]] - code - gateway/tests/test_session_security.py
-- [[.test_different_ips_not_rate_limited()]] - code - gateway/tests/test_session_security.py
-- [[.test_rate_limit_exceeded()]] - code - gateway/tests/test_session_security.py
-- [[.test_rate_limit_resets_after_window()]] - code - gateway/tests/test_session_security.py
-- [[.validate_nonce()]] - code - gateway/security/session_security.py
-- [[.validate_session()]] - code - gateway/security/session_security.py
-- [[Chen et al. 2026 — Agent configuration vulnerabilities  session hijacking (arXiv2602.14364)]] - paper - gateway/security/consent_framework.py
-- [[Generate a single-use, time-bound nonce for an instruction.          Format ``]] - rationale - gateway/security/session_security.py
-- [[Return True if the nonce is valid (not replayed, within 5-min window).]] - rationale - gateway/security/session_security.py
-- [[SessionManager]] - code - gateway/security/session_security.py
-- [[TestRateLimiting_2]] - code - gateway/tests/test_session_security.py
-- [[Wang et al. 2026 — Event injection attacks (arXiv2602.08412)]] - paper - gateway/security/session_security.py
+- [[.cursoragentsi-hdev]] - document - .cursor/agents/i-hdev.md
+- [[Guardrails_32]] - document - .cursor/agents/i-hdev.md
+- [[Invocation_16]] - document - .cursor/agents/i-hdev.md
+- [[Jira ticket — every development batch gets one_8]] - document - .cursor/agents/i-hdev.md
+- [[Mode A — Single task_8]] - document - .cursor/agents/i-hdev.md
+- [[Mode B — Comprehensive review sweep_10]] - document - .cursor/agents/i-hdev.md
+- [[Reviewers and fixer available to you_8]] - document - .cursor/agents/i-hdev.md
+- [[Role_211]] - document - .cursor/agents/i-hdev.md
+- [[Skill Hermes Dev Workflow (HDEV)_4]] - document - .cursor/agents/i-hdev.md
+- [[Step 1 — Sync and confirm clean state_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 10 — Notify the owner_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 12 — Clean up_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 2 — Create a branch + worktree_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 2b — Create the Jira ticket_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 3 — Write and edit code_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 4 — Test and lint_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 5 — Multi-LLM review_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 6 — Build and validate containers_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 7 — Update documentation and website_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 8 — Update the knowledge graph_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 9 — Push and open the PR_8]] - document - .cursor/agents/i-hdev.md
+- [[Step 9b — Update the Jira ticket with the PR link_8]] - document - .cursor/agents/i-hdev.md
+- [[Tools you have for this workflow_8]] - document - .cursor/agents/i-hdev.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +39,3 @@ members: 20
 TABLE source_file, type FROM #community/Community_477
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 76]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 2404]]
-- 2 edges to [[_COMMUNITY_Community 1790]]
-
-## Top bridge nodes
-- [[SessionManager]] - degree 40, connects to 6 communities
-- [[.create_session()]] - degree 5, connects to 2 communities
-- [[TestRateLimiting_2]] - degree 10, connects to 1 community
-- [[.validate_session()]] - degree 6, connects to 1 community
-- [[.rotate_session()]] - degree 3, connects to 1 community

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[SKILL_224]] - document - skills/openclaw/mcporter/SKILL.md
-- [[mcporter]] - document - skills/openclaw/mcporter/SKILL.md
+- [[Skill incident-response_5]] - document - .github/agents/i-incident-response.agent.md
+- [[i-incident-response.agent]] - document - .github/agents/i-incident-response.agent.md
 
 ## Live Query (requires Dataview plugin)
 

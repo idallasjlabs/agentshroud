@@ -1,12 +1,12 @@
 ---
 source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 2136"
+community: "Community 1901"
 location: "L84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2136
+  - community/Community_1901
 ---
 
 # Custom Agents
@@ -17,4 +17,4 @@ tags:
 - [[3. safe-refactor]] - `contains` [EXTRACTED]
 - [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2136
+#graphify/document #graphify/EXTRACTED #community/Community_1901

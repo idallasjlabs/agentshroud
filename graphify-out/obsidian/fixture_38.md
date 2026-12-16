@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_redteam_probes.py"
+community: "test_credential_injector.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/test_credential_injectorpy
 ---
 
 # fixture
 
 ## Connections
-- [[pipeline()_1]] - `references` [EXTRACTED]
+- [[injector()]] - `references` [EXTRACTED]
+- [[secrets_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/test_credential_injectorpy

@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 699
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Scope of Change_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[2. What Changes and Why_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[3. Scalability Gate_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[4. Blast Radius_14]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[5. Known Limits and Assumptions_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[6. Alternatives Considered_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[7. Open Questions_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[8. Verification Plan_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[Closing Gate_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[Output Format Rules_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[Output Sections (ALL required)_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[Role_277]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[SKILL_177]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
-- [[Skill Pre-Change Analysis (PCA)_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[CRITICAL Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Executive Summary_13]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[HIGH Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[LOW Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[MEDIUM Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-C1 RBAC Management Endpoints Missing Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-H1 1Password CLI Download Without Checksum Verification (Bot Dockerfile)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-H2 Bot Dockerfile Missing setuidsetgid Bit Stripping (CIS 4.8)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-L1 No Global Security Headers Middleware for API Responses]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-L2 WebSocket Connection Leak in `webapi.py`]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-L3 OCI Image Version Labels Outdated]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-M1 Missing `aiohttp` in `requirements.txt`]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-M2 WebSocket Endpoints in `webapi.py` Use Full Auth Token (Not Scoped)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[R2-M3 Trivy Downloads Without Checksum Verification (Both Dockerfiles)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Recommendations_2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[Verification of Round 1 Fixes]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
+- [[blue-team-assessment-v0.8.0-r2]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +33,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_699
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[Skill Pre-Change Analysis (PCA)_7]] - degree 6, connects to 1 community

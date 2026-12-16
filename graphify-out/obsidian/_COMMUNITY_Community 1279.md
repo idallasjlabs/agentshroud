@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 1279
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor]] - document - .agents/agents/sec-defense.md
-- [[Audit Procedure]] - document - .agents/agents/sec-defense.md
-- [[Critical Rules_1]] - document - .agents/agents/sec-defense.md
-- [[Heat Map Legend]] - document - .agents/agents/sec-defense.md
-- [[Infrastructure]] - document - .agents/agents/sec-defense.md
-- [[Loss Categories]] - document - .agents/agents/sec-defense.md
-- [[Methodology]] - document - .agents/agents/sec-defense.md
-- [[Output Format_10]] - document - .agents/agents/sec-defense.md
-- [[Phase 1 Code-Level Module Audit]] - document - .agents/agents/sec-defense.md
-- [[Phase 2 Heat Map Reconstruction]] - document - .agents/agents/sec-defense.md
-- [[Phase 3 Integration Gap Analysis]] - document - .agents/agents/sec-defense.md
-- [[Phase 4 Configuration Audit]] - document - .agents/agents/sec-defense.md
-- [[Phase 5 Steve Hay's Specific Probes]] - document - .agents/agents/sec-defense.md
-- [[Unsafe Control Actions (UCAs)]] - document - .agents/agents/sec-defense.md
-- [[sec-defense]] - document - .agents/agents/sec-defense.md
+- [[Input Requirements_23]] - document - .agents/skills/vulcan/SKILL.md
+- [[Output Format_38]] - document - .agents/skills/vulcan/SKILL.md
+- [[Persona_17]] - document - .agents/skills/vulcan/SKILL.md
+- [[Quality Checklist_23]] - document - .agents/skills/vulcan/SKILL.md
+- [[Role_79]] - document - .agents/skills/vulcan/SKILL.md
+- [[System Prompt_17]] - document - .agents/skills/vulcan/SKILL.md
+- [[User Prompt Template_10]] - document - .agents/skills/vulcan/SKILL.md
+- [[Vulcan — Subject Matter Auditor_1]] - document - .agents/skills/vulcan/SKILL.md
+- [[vulcanSKILL]] - document - .agents/skills/vulcan/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

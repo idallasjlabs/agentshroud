@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "KeyRotationConfig"
+community: "TestCredentialRotationPolicy"
 location: "L51"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationConfig
+  - community/TestCredentialRotationPolicy
 ---
 
 # Test default policy has reasonable values.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_default_policy_values()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationConfig
+#graphify/rationale #graphify/EXTRACTED #community/TestCredentialRotationPolicy

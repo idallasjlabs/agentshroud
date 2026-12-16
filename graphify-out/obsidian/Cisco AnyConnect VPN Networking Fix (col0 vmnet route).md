@@ -13,6 +13,6 @@ tags:
 ## Connections
 - [[ADR-006 Multi-Runtime Container Support]] - `references` [EXTRACTED]
 - [[Colima (primary macOS runtime)]] - `conceptually_related_to` [EXTRACTED]
-- [[Decision_5]] - `references` [EXTRACTED]
+- [[Decision_9]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

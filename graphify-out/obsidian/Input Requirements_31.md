@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
-community: "Community 1564"
-location: "L26"
+community: "Community 1359"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1564
+  - community/Community_1359
 ---
 
 # Input Requirements
 
 ## Connections
-- [[Athena — Knowledge Distiller_4]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1564
+#graphify/document #graphify/EXTRACTED #community/Community_1359

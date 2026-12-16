@@ -12,7 +12,7 @@ tags:
 # EgressApprovalQueue
 
 ## Connections
-- [[dot-__init__()_16]] - `method` [EXTRACTED]
+- [[dot-__init__()_7]] - `method` [EXTRACTED]
 - [[dot-_append_decision()]] - `method` [EXTRACTED]
 - [[dot-_assess_risk()]] - `method` [EXTRACTED]
 - [[dot-_check_existing_rule()]] - `method` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-approval_queue()]] - `calls` [EXTRACTED]
 - [[dot-approve()]] - `method` [EXTRACTED]
 - [[dot-assess_risk()]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired()_1]] - `method` [EXTRACTED]
+- [[dot-cleanup_expired()_3]] - `method` [EXTRACTED]
 - [[dot-deny()]] - `method` [EXTRACTED]
 - [[dot-get_all_rules()]] - `method` [EXTRACTED]
 - [[dot-get_decision_log()]] - `method` [EXTRACTED]

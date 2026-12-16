@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1717
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[graphify explain command]] - concept - docker/config/openclaw/skills/graphify/references/query.md
+- [[1. Health Check (Gateway)]] - document - docker/QUICKSTART.md
+- [[2. Get Auth Token (Gateway)]] - document - docker/QUICKSTART.md
+- [[3. Send Test Message]] - document - docker/QUICKSTART.md
+- [[4. Verify Isaiah's Personality]] - document - docker/QUICKSTART.md
+- [[Test the System]] - document - docker/QUICKSTART.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_1717
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 923]]
+
+## Top bridge nodes
+- [[Test the System]] - degree 5, connects to 1 community

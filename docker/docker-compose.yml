@@ -316,7 +316,7 @@ services:
   # is the real control here, not an app-level password. Only wazuh-agent is
   # on this network, so there is exactly one thing that can ever enroll.
   wazuh-manager:
-    image: wazuh/wazuh-manager:4.14.9
+    image: wazuh/wazuh-manager:4.14.11
     container_name: agentshroud-wazuh-manager
     hostname: wazuh-manager
     restart: unless-stopped
@@ -379,7 +379,7 @@ services:
       context: ..
       dockerfile: docker/wazuh-agent/Dockerfile
       args:
-        WAZUH_VERSION: 4.14.9
+        WAZUH_VERSION: 4.14.11
         AGENTSHROUD_GIT_SHA: ${AGENTSHROUD_GIT_SHA:-unknown}
     image: agentshroud-wazuh-agent:${AGENTSHROUD_VERSION:-latest}
     container_name: agentshroud-wazuh-agent
@@ -465,7 +465,7 @@ services:
     # Digest-pinned (was floating :latest — flagged by the 2026-08-30 Sunday
     # upgrade run; content-identical to the v0.5.0 that was already running).
     # Validated on dev per the Sunday handoff contract (dev-result PASS 9/9).
-    image: tecnativa/docker-socket-proxy@sha256:1f5038b54f06c3e18422902cf00ba21803d1c97805aae032e5e6673d532d3459
+    image: tecnativa/docker-socket-proxy@sha256:411fc62cb99f22a1f50d65d8afee6d8c45de5924fa716d1897bcadb5b8bbe19f
     container_name: agentshroud-docker-socket-proxy
     hostname: docker-socket-proxy
     restart: unless-stopped
@@ -1097,7 +1097,7 @@ services:
   # IEC 62443: FR5 (Restricted Data Flow) SL2, FR1 (separate identity).
   agentshroud-edge-funnel:
     profiles: [edge-funnel]
-    image: tailscale/tailscale:v1.104.7@sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4
+    image: tailscale/tailscale:v1.106.6@sha256:b6f00ab1c0a8423591e587847c58ac21f64c043fc644a161a7f85791dbd94f45
     container_name: agentshroud-edge-funnel
     restart: unless-stopped
     depends_on:

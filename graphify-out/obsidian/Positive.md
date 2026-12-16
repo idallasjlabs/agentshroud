@@ -12,6 +12,6 @@ tags:
 # Positive
 
 ## Connections
-- [[Consequences_2]] - `contains` [EXTRACTED]
+- [[Consequences_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

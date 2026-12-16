@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2129
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_13]] - document - .cursor/agents/i-system-nfr.md
-- [[Testing types owned (priority order)_13]] - document - .cursor/agents/i-system-nfr.md
-- [[i-system-nfr — System and non-functional tester (pre-release)_1]] - document - .cursor/agents/i-system-nfr.md
-- [[i-system-nfr_1]] - document - .cursor/agents/i-system-nfr.md
+- [[i-incident-response SKILL (stub)]] - document - docker/config/hermes/skills/i-incident-response/SKILL.md
+- [[i-kaizen SKILL (stub)]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/event_adapter.py"
 type: "code"
-community: "Severity"
+community: "soc/models.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Severity
+  - community/soc/modelspy
 ---
 
 # event_adapter.py
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[SOC event adapter — normalises heterogeneous event sources into SecurityEvent.…]] - `rationale_for` [EXTRACTED]
 - [[SecurityEvent]] - `imports` [EXTRACTED]
-- [[Severity]] - `imports` [EXTRACTED]
+- [[Severity_1]] - `imports` [EXTRACTED]
 - [[_map_severity()]] - `contains` [EXTRACTED]
 - [[collect_recent_events()]] - `contains` [EXTRACTED]
 - [[from_anomaly_alert()]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[socmodels.py]] - `imports_from` [EXTRACTED]
 - [[test_soc_realtime_coverage.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Severity
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

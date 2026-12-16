@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/skills/icloud/README.md"
+source_file: "docker/config/hermes/skills/i-icloud/README.md"
 type: "document"
 community: "iCloud Data Manager (ICLOUD)"
 location: "L14"
@@ -12,6 +12,6 @@ tags:
 # Related Skills
 
 ## Connections
-- [[iCloud Data Manager (ICLOUD)_2]] - `contains` [EXTRACTED]
+- [[iCloud Data Manager (ICLOUD)_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Data_Manager_ICLOUD

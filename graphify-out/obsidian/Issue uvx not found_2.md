@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/i-mcpm-doctor.md"
+source_file: ".cursor/agents/i-mcpm-doctor.md"
 type: "document"
 community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L111"

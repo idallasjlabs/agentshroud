@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1791
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CitationVerifier._verify_url()]] - code - gateway/security/citation_verifier.py
+- [[Acceptance_2]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Intent_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Source of truth_3]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Tests to add_2]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Workstream C — Full local-model parity for both bots]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,10 @@ members: 1
 TABLE source_file, type FROM #community/Community_1791
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1353]]
+- 1 edge to [[_COMMUNITY_Community 826]]
+
+## Top bridge nodes
+- [[Workstream C — Full local-model parity for both bots]] - degree 6, connects to 2 communities

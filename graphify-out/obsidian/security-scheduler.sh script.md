@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[_stamp_read()]] - `calls` [EXTRACTED]
 - [[_stamp_write()]] - `calls` [EXTRACTED]
-- [[log()_5]] - `calls` [EXTRACTED]
+- [[log()_3]] - `calls` [EXTRACTED]
 - [[security-scheduler.sh]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/security-schedulersh

@@ -9,7 +9,7 @@ members: 20
 
 ## Members
 - [[Address Formats]] - document - skills/openclaw/himalaya/references/message-composition.md
-- [[Attachments_1]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Attachments]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[Basic Message Structure]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[Composing from CLI]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[Forward]] - document - skills/openclaw/himalaya/references/message-composition.md
@@ -25,7 +25,7 @@ members: 20
 - [[Prefill headers from CLI]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[Reply (opens editor with quoted message)]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[Send from stdin]] - document - skills/openclaw/himalaya/references/message-composition.md
-- [[Tips_4]] - document - skills/openclaw/himalaya/references/message-composition.md
+- [[Tips_2]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[`multipart`]] - document - skills/openclaw/himalaya/references/message-composition.md
 - [[`part`]] - document - skills/openclaw/himalaya/references/message-composition.md
 

@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 626
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Agent Isolation Module Badge Icon]] - image - branding/icons/modules/agent-isolation-256x256.png
-- [[AgentShroud App Icon (64x64)]] - image - branding/icons/app/icon-64x64.png
-- [[AgentShroud BadgeAvatar Logo Variant (120x120)]] - image - branding/logos/variants/badge-120x120.png
-- [[AgentShroud Brand Collateral Mockup]] - image - branding/logos/png/logo-mockup.png
-- [[AgentShroud Logo (SVG Wrapper, Embedded Raster)]] - image - branding/logos/svg/logo.svg
-- [[AgentShroud Logo - GlowTransparent Variant]] - image - branding/logos/png/logo-transparent.png
-- [[AgentShroud Primary Logo Lockup]] - image - branding/logos/png/logo.png
-- [[AgentShroud macOS App Icon (1024x1024, Rounded Squircle)]] - image - branding/icons/app/icon-macos-rounded-1024x1024.png
-- [[Audit Ledger Module Badge Icon]] - image - branding/icons/modules/audit-ledger-256x256.png
-- [[Credential Isolation Module Badge Icon]] - image - branding/icons/modules/credential-iso-256x256.png
-- [[Drift Detector Module Badge Icon]] - image - branding/icons/modules/drift-detector-256x256.png
-- [[Egress Filter Module Badge Icon]] - image - branding/icons/modules/egress-filter-256x256.png
-- [[HTTP Proxy Module Badge Icon]] - image - branding/icons/modules/http-proxy-256x256.png
-- [[PII Sanitizer Module Badge Icon]] - image - branding/icons/modules/pii-sanitizer-256x256.png
-- [[Prompt Guard Module Badge Icon]] - image - branding/icons/modules/prompt-guard-256x256.png
-- [[Trust Manager Module Badge Icon]] - image - branding/icons/modules/trust-manager-256x256.png
+- [[A. AWS Glue Jobs_5]] - document - .github/agents/i-qa.agent.md
+- [[B. AWS Step Functions_5]] - document - .github/agents/i-qa.agent.md
+- [[C. AWS Athena_5]] - document - .github/agents/i-qa.agent.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_5]] - document - .github/agents/i-qa.agent.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_5]] - document - .github/agents/i-qa.agent.md
+- [[F. IAM Policies_5]] - document - .github/agents/i-qa.agent.md
+- [[G. Tailscale  Network_5]] - document - .github/agents/i-qa.agent.md
+- [[General Rules_5]] - document - .github/agents/i-qa.agent.md
+- [[H. Service Control for Production Testing_5]] - document - .github/agents/i-qa.agent.md
+- [[H.1 Pause Glue Jobs Before Testing_5]] - document - .github/agents/i-qa.agent.md
+- [[H.2 Pause Step Functions Before Testing_5]] - document - .github/agents/i-qa.agent.md
+- [[H.3 Database Tables for Test Data_5]] - document - .github/agents/i-qa.agent.md
+- [[H.4 Cleanup Verification Checklist_5]] - document - .github/agents/i-qa.agent.md
+- [[Objective_11]] - document - .github/agents/i-qa.agent.md
+- [[Output Format_94]] - document - .github/agents/i-qa.agent.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_5]] - document - .github/agents/i-qa.agent.md
+- [[Role_247]] - document - .github/agents/i-qa.agent.md
+- [[Skill Quality Assurance (QA)_5]] - document - .github/agents/i-qa.agent.md
+- [[Testing Hierarchy_5]] - document - .github/agents/i-qa.agent.md
+- [[i-qa.agent]] - document - .github/agents/i-qa.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,23 +35,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_626
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 575]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-
-## Top bridge nodes
-- [[AgentShroud macOS App Icon (1024x1024, Rounded Squircle)]] - degree 16, connects to 5 communities
-- [[Audit Ledger Module Badge Icon]] - degree 2, connects to 1 community
-- [[Drift Detector Module Badge Icon]] - degree 2, connects to 1 community
-- [[HTTP Proxy Module Badge Icon]] - degree 2, connects to 1 community
-- [[PII Sanitizer Module Badge Icon]] - degree 2, connects to 1 community

@@ -1,32 +1,34 @@
 ---
 source_file: ""
 type: "code"
-community: "test_mfa_guard.py"
+community: "asyncio"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/asyncio
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_critical_tool_approval_flow()]] - `references` [EXTRACTED]
-- [[dot-test_critical_tool_denial_flow()]] - `references` [EXTRACTED]
-- [[dot-test_critical_tool_requires_approval()]] - `references` [EXTRACTED]
-- [[dot-test_enforce_mode_disabled()]] - `references` [EXTRACTED]
-- [[dot-test_get_tool_risk_tier()]] - `references` [EXTRACTED]
-- [[dot-test_low_risk_tool_allowed()]] - `references` [EXTRACTED]
-- [[dot-test_low_risk_tool_no_approval()]] - `references` [EXTRACTED]
-- [[dot-test_owner_bypass()_1]] - `references` [EXTRACTED]
-- [[dot-test_requires_approval()]] - `references` [EXTRACTED]
-- [[dot-test_restart_recovery_preserves_timeout_action()]] - `references` [EXTRACTED]
-- [[dot-test_restore_pending_items()]] - `references` [EXTRACTED]
-- [[dot-test_timeout_auto_deny()]] - `references` [EXTRACTED]
-- [[dot-test_wait_for_decision()]] - `references` [EXTRACTED]
-- [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `references` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
-- [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `references` [EXTRACTED]
-- [[test_websocket_notifications()]] - `references` [EXTRACTED]
+- [[dot-test_add_egress_rule_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_allowlist_persistence()]] - `references` [EXTRACTED]
+- [[dot-test_approval_flow_once()]] - `references` [EXTRACTED]
+- [[dot-test_approval_flow_permanent()]] - `references` [EXTRACTED]
+- [[dot-test_approval_flow_session()]] - `references` [EXTRACTED]
+- [[dot-test_approve_endpoint_logic()]] - `references` [EXTRACTED]
+- [[dot-test_cleanup_expired_requests()_1]] - `references` [EXTRACTED]
+- [[dot-test_denial_flow()]] - `references` [EXTRACTED]
+- [[dot-test_deny_endpoint_logic()]] - `references` [EXTRACTED]
+- [[dot-test_denylist_persistence()]] - `references` [EXTRACTED]
+- [[dot-test_emergency_block_all_denies_requests()]] - `references` [EXTRACTED]
+- [[dot-test_existing_rule_bypass()]] - `references` [EXTRACTED]
+- [[dot-test_get_egress_rules_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_pending_requests_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_remove_egress_rule_endpoint()]] - `references` [EXTRACTED]
+- [[dot-test_rule_management()]] - `references` [EXTRACTED]
+- [[dot-test_session_rules_not_persisted()]] - `references` [EXTRACTED]
+- [[dot-test_timeout_behavior()]] - `references` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/asyncio

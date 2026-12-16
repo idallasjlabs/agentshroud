@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "GroupRegistry"
+community: "TelegramAPIProxy"
 location: "L288"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupRegistry
+  - community/TelegramAPIProxy
 ---
 
 # Remove a user from a group (auto-groups are updated in-memory only).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-remove_member()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupRegistry
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

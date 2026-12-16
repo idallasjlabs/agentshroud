@@ -1,18 +1,19 @@
 ---
-source_file: "gateway/soc/services.py"
+source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "ServiceManager"
-location: "L218"
+community: "KeyRotationManager"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/KeyRotationManager
 ---
 
 # .__init__()
 
 ## Connections
-- [[Any_63]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `method` [EXTRACTED]
+- [[Initialize the key rotation manager.]] - `rationale_for` [EXTRACTED]
+- [[KeyRotationConfig]] - `references` [EXTRACTED]
+- [[KeyRotationManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

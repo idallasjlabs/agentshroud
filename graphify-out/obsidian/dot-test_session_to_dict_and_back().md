@@ -12,8 +12,8 @@ tags:
 # .test_session_to_dict_and_back()
 
 ## Connections
-- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
-- [[TestSerialization_2]] - `method` [EXTRACTED]
+- [[dot-from_dict()_2]] - `calls` [EXTRACTED]
+- [[TestSerialization_1]] - `method` [EXTRACTED]
 - [[UserSession]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_session_managerpy

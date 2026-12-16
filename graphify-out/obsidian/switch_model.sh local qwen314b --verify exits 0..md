@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "rationale"
-community: "ApprovalQueueConfig (5)"
+community: "._run_and_read"
 location: "L205"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalQueueConfig_5
+  - community/_run_and_read
 ---
 
 # switch_model.sh local qwen3:14b --verify exits 0.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_verify_flag_with_model_ref()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalQueueConfig_5
+#graphify/rationale #graphify/EXTRACTED #community/_run_and_read

@@ -14,7 +14,7 @@ members: 16
 - [[Intent_3]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Module surface to extend]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Open question (planning-only — decide before coding)]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Out of scope]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[Out of scope_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Surface to extend]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Surface to extend_1]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
 - [[Tests to add_3]] - document - docs/planning/v1.2/v1.2.0-master-plan.md

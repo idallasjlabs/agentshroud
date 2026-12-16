@@ -12,6 +12,6 @@ tags:
 # _nl()
 
 ## Connections
-- [[rewrite_registry_text()]] - `contains` [EXTRACTED]
+- [[rewrite_registry_text()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

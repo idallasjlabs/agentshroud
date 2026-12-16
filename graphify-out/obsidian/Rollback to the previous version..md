@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "rationale"
-community: "rollback"
+community: "test_agentshroud_manager.py"
 location: "L289"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/rollback
+  - community/test_agentshroud_managerpy
 ---
 
 # Rollback to the previous version.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rollback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/rollback
+#graphify/rationale #graphify/EXTRACTED #community/test_agentshroud_managerpy

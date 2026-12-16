@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/icloud.md"
+source_file: ".cursor/agents/icloud.md"
 type: "document"
-community: "Community 680"
-location: "L120"
+community: "Community 374"
+location: "L121"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_680
+  - community/Community_374
 ---
 
 # Search Notes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Notes Operations_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_680
+#graphify/document #graphify/EXTRACTED #community/Community_374

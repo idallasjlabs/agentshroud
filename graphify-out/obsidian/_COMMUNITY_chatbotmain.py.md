@@ -26,11 +26,11 @@ members: 71
 - [[dot-test_rate_limit_enforced()_2]] - code - chatbot/test_main.py
 - [[dot-test_uses_async_openai_client()]] - code - chatbot/test_main.py
 - [[A successful OpenAI completion returns 200 with the parsed fields via the…]] - rationale - chatbot/test_main.py
-- [[BaseModel_14]] - code
+- [[BaseModel_11]] - code
 - [[ChatRequest]] - code - chatbot/main.py
 - [[ChatResponse]] - code - chatbot/main.py
 - [[Exceeding the rate limit returns 429.]] - rationale - chatbot/test_main.py
-- [[FastAPI_5]] - code
+- [[FastAPI_4]] - code
 - [[FastAPI lifespan - initialize OpenAI client and persona once.]] - rationale - chatbot/main.py
 - [[HTTPAuthorizationCredentials_1]] - code
 - [[Health check endpoint for Docker. Reports degraded status when the OpenAI…]] - rationale - chatbot/main.py
@@ -45,7 +45,7 @@ members: 71
 - [[Process chat message with Isaiah's personality.]] - rationale - chatbot/main.py
 - [[Raise 429 if the client has exceeded the rate limit.]] - rationale - chatbot/main.py
 - [[Read the expected auth token from env or secrets.]] - rationale - chatbot/main.py
-- [[Request_10]] - code
+- [[Request_9]] - code
 - [[Require valid Bearer token for chat endpoints. When CHATBOT_AUTH_TOKEN is not…]] - rationale - chatbot/main.py
 - [[TestAsyncClient]] - code - chatbot/test_main.py
 - [[TestAuth_1]] - code - chatbot/test_main.py
@@ -66,17 +66,17 @@ members: 71
 - [[app()_1]] - code - chatbot/test_main.py
 - [[chat()]] - code - chatbot/main.py
 - [[chatbotmain.py]] - code - chatbot/main.py
-- [[client()_21]] - code - chatbot/test_main.py
+- [[client()_19]] - code - chatbot/test_main.py
 - [[fake_exists()]] - code - chatbot/test_main.py
 - [[fake_exists()_1]] - code - chatbot/test_main.py
 - [[fake_read_text()]] - code - chatbot/test_main.py
 - [[fake_read_text()_1]] - code - chatbot/test_main.py
-- [[fixture_141]] - code
-- [[get_10]] - code
-- [[health_check()_1]] - code - chatbot/main.py
+- [[fixture_125]] - code
+- [[get_7]] - code
+- [[health_check()]] - code - chatbot/main.py
 - [[lifespan()_1]] - code - chatbot/main.py
 - [[load_persona_files()]] - code - chatbot/main.py
-- [[post_9]] - code
+- [[post_7]] - code
 - [[require_auth()_1]] - code - chatbot/main.py
 - [[test_main.py]] - code - chatbot/test_main.py
 
@@ -89,7 +89,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
 - [[chatbotmain.py]] - degree 12, connects to 1 community

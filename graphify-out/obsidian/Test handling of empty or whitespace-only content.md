@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "PIIConfig"
+community: "RedactionResult"
 location: "L252"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/RedactionResult
 ---
 
 # Test handling of empty or whitespace-only content
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_empty_content_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/RedactionResult

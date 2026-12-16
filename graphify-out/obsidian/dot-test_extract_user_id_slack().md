@@ -12,7 +12,7 @@ tags:
 # .test_extract_user_id_slack()
 
 ## Connections
-- [[dot-_extract_user_id()_1]] - `calls` [EXTRACTED]
+- [[dot-_extract_user_id()]] - `calls` [EXTRACTED]
 - [[TestWebhookReceiverSlackExtraction]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WebhookReceiver

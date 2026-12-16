@@ -12,6 +12,6 @@ tags:
 # Security Modules
 
 ## Connections
-- [[Architecture_10]] - `contains` [EXTRACTED]
+- [[Architecture_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud__Project_Knowledge_Base

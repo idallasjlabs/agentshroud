@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "api.py"
+community: "RuntimeConfig"
 location: "L1216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/RuntimeConfig
 ---
 
 # Return recent competitive-intelligence reports in reverse-chronological order.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_competitive_intel_history()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/RuntimeConfig

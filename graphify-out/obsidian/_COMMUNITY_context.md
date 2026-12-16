@@ -11,7 +11,7 @@ members: 4
 - [[Active Projects]] - document - docker/config/openclaw/workspace/memory/context.md
 - [[Key Facts_1]] - document - docker/config/openclaw/workspace/memory/context.md
 - [[Pending Tasks]] - document - docker/config/openclaw/workspace/memory/context.md
-- [[context_3]] - document - docker/config/openclaw/workspace/memory/context.md
+- [[context_8]] - document - docker/config/openclaw/workspace/memory/context.md
 
 ## Live Query (requires Dataview plugin)
 

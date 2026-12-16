@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[06-outbound-info-filter]] - `contains` [EXTRACTED]
-- [[Constraints_6]] - `contains` [EXTRACTED]
-- [[Evidence]] - `contains` [EXTRACTED]
-- [[Problem_3]] - `contains` [EXTRACTED]
+- [[Constraints_9]] - `contains` [EXTRACTED]
+- [[Evidence_1]] - `contains` [EXTRACTED]
+- [[Problem_4]] - `contains` [EXTRACTED]
 - [[Relationship to chunk 00-information-disclosure]] - `contains` [EXTRACTED]
-- [[Remediation_1]] - `contains` [EXTRACTED]
-- [[Root Cause_2]] - `contains` [EXTRACTED]
-- [[Severity_2]] - `contains` [EXTRACTED]
-- [[Verification_12]] - `contains` [EXTRACTED]
+- [[Remediation_2]] - `contains` [EXTRACTED]
+- [[Root Cause_3]] - `contains` [EXTRACTED]
+- [[Severity_3]] - `contains` [EXTRACTED]
+- [[Verification_14]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_filtering_module

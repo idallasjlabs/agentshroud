@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-test_disabled_server_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_unknown_server_default_allow()]] - `method` [EXTRACTED]
+- [[dot-test_unknown_server_default_allow()_1]] - `method` [EXTRACTED]
 - [[MCPProxy]] - `uses` [INFERRED]
 - [[MCPProxyConfig]] - `uses` [INFERRED]
 - [[MCPServerConfig]] - `uses` [INFERRED]

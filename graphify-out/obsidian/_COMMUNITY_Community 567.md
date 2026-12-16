@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 567
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Configuration  Environment Variables_26]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[Function Details_44]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[Key Classes  Functions_47]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.__init__(allowed_redirect_uris, require_pkce)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.create_consent_cookie(client_id, scopes, user_id)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.record_state_used(state)  check_state_reuse(state)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.register_known_shared_ids(ids)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.validate_consent_cookie(cookie, client_id, scopes, user_id)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.validate_redirect_uri(uri)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.validate_request(req)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[OAuthSecurityValidator.verify_pkce(verifier, challenge, method)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[Purpose_165]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[Related_51]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[Responsibilities_49]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[Threat Model_20]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[oauth_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[oauth_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[1. Change Documentation_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[2. Testing Evidence_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[3. Backups & Rollback_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[4. Blast Radius_11]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[5. Observability_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[6. Security_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[7. Communication_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[8. Service Control Commands_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Emergency Stop (P1 Incidents Only)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[If Something Goes Wrong_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Immediate (0–15 min)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Invoke Before_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Pause Before Testing (Copy-Paste Ready)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Post-Deployment Verification_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Pre-Deployment Checklist_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Resume After Testing (MANDATORY)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Role_237]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Short-Term (15 min – 24 hr)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Sign-Off_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_4]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[openclawskillsi-psSKILL]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 1469
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[God Nodes Analysis]] - concept - docker/config/openclaw/skills/graphify/SKILL.md
-- [[graphify.serve MCP stdio Server]] - concept - docker/config/openclaw/skills/graphify/references/exports.md
+- [[Alert  Issue Detected]] - concept - docs/diagrams/images/diagram-18-runbook.svg
+- [[Bot container not healthy or crash-looping]] - concept - docs/diagrams/images/diagram-18-runbook.svg
+- [[Bot not responding on Telegram_1]] - concept - docs/diagrams/images/diagram-18-runbook.svg
+- [[Context limit exceeded, bot resets mid-conversation]] - concept - docs/diagrams/images/diagram-18-runbook.svg
+- [[Kill switch gateway kill_switch_enabled=true (freezeshutdowndisconnect)]] - concept - docs/diagrams/images/diagram-18-runbook.svg
+- [[Security alert (blocked domain, HIGH MCP threat, canary token triggered)]] - concept - docs/diagrams/images/diagram-18-runbook.svg
+- [[What is the symptom]] - concept - docs/diagrams/images/diagram-18-runbook.svg
 
 ## Live Query (requires Dataview plugin)
 

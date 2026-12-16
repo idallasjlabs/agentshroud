@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "management.py"
+community: "get"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/managementpy
+  - community/get
 ---
 
 # approvals()
 
 ## Connections
 - [[Serve the approval queue page.]] - `rationale_for` [EXTRACTED]
-- [[get_4]] - `references` [EXTRACTED]
+- [[get_2]] - `references` [EXTRACTED]
 - [[management.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/managementpy
+#graphify/code #graphify/EXTRACTED #community/get

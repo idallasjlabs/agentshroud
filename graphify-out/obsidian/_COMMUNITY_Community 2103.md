@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2103
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook]] - document - .agents/agents/i-code-reviewer.md
-- [[Testing types owned (priority order)]] - document - .agents/agents/i-code-reviewer.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)]] - document - .agents/agents/i-code-reviewer.md
-- [[i-code-reviewer]] - document - .agents/agents/i-code-reviewer.md
+- [[.cursoragentsi-chaos-engineering]] - document - .cursor/agents/i-chaos-engineering.md
+- [[Skill chaos-engineering_4]] - document - .cursor/agents/i-chaos-engineering.md
 
 ## Live Query (requires Dataview plugin)
 

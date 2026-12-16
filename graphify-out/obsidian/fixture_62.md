@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "SSHProxy"
+community: "AgentTarget"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/AgentTarget
 ---
 
 # fixture
 
 ## Connections
-- [[proxy()_1]] - `references` [EXTRACTED]
-- [[ssh_config()]] - `references` [EXTRACTED]
+- [[router()_1]] - `references` [EXTRACTED]
+- [[router_config()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

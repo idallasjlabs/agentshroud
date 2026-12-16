@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "TestPresidioPathContract"
+community: "DifferentialPIIDetector"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPresidioPathContract
+  - community/DifferentialPIIDetector
 ---
 
 # TestPresidioPathContract
@@ -23,4 +23,4 @@ tags:
 - [[_FakeRecognizerResult_1]] - `contains` [EXTRACTED]
 - [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPresidioPathContract
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[dot-agentsagentsvulcan]] - `contains` [EXTRACTED]
-- [[Input Requirements_22]] - `contains` [EXTRACTED]
-- [[Output Format_37]] - `contains` [EXTRACTED]
+- [[Input Requirements_16]] - `contains` [EXTRACTED]
+- [[Output Format_24]] - `contains` [EXTRACTED]
 - [[Persona_16]] - `contains` [EXTRACTED]
-- [[Quality Checklist_22]] - `contains` [EXTRACTED]
-- [[Role_79]] - `contains` [EXTRACTED]
+- [[Quality Checklist_16]] - `contains` [EXTRACTED]
+- [[Role_47]] - `contains` [EXTRACTED]
 - [[System Prompt_16]] - `contains` [EXTRACTED]
-- [[User Prompt Template_9]] - `contains` [EXTRACTED]
+- [[User Prompt Template_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

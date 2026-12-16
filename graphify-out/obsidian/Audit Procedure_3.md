@@ -1,12 +1,12 @@
 ---
 source_file: ".github/agents/i-sec-defense.agent.md"
 type: "document"
-community: "Community 1295"
+community: "Community 887"
 location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1295
+  - community/Community_887
 ---
 
 # Audit Procedure
@@ -19,4 +19,4 @@ tags:
 - [[Phase 4 Configuration Audit_3]] - `contains` [EXTRACTED]
 - [[Phase 5 Steve Hay's Specific Probes_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1295
+#graphify/document #graphify/EXTRACTED #community/Community_887

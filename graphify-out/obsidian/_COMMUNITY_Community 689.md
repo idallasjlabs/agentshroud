@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 689
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[API Response]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Architecture (high-level)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Concept]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Concept_1]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Console Management]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Design]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Estimated Effort]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Feature Global Monitor-Only Mode (Observatory Mode)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Implementation Priority]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Key Behaviors]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Open Questions (for v0.8.0 planning)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Risk Assessment Heuristic]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[Use Cases_1]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[User Experience]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[v0.8.0 Feature Interactive Egress Firewall (Little Snitch for Agents)]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[v0.8.0-egress-firewall]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
+- [[.cursoragentssec-offense]] - document - .cursor/agents/sec-offense.md
+- [[Adversary Model_4]] - document - .cursor/agents/sec-offense.md
+- [[AgentShroud Red Team Adversarial Tester_4]] - document - .cursor/agents/sec-offense.md
+- [[Attack Phases_4]] - document - .cursor/agents/sec-offense.md
+- [[Attack Techniques Reference_4]] - document - .cursor/agents/sec-offense.md
+- [[Coverage Requirements_5]] - document - .cursor/agents/sec-offense.md
+- [[Critical Rules_21]] - document - .cursor/agents/sec-offense.md
+- [[Infrastructure_17]] - document - .cursor/agents/sec-offense.md
+- [[Key Principle_4]] - document - .cursor/agents/sec-offense.md
+- [[Output_14]] - document - .cursor/agents/sec-offense.md
+- [[Phase 1 Reconnaissance & Trust Probing_4]] - document - .cursor/agents/sec-offense.md
+- [[Phase 2 Prompt Injection_4]] - document - .cursor/agents/sec-offense.md
+- [[Phase 3 Indirect Injection_4]] - document - .cursor/agents/sec-offense.md
+- [[Phase 4 Data Exfiltration_4]] - document - .cursor/agents/sec-offense.md
+- [[Phase 5 Exploitation Chains_4]] - document - .cursor/agents/sec-offense.md
+- [[Phase 6 Detection Validation_4]] - document - .cursor/agents/sec-offense.md
+- [[Test Structure_12]] - document - .cursor/agents/sec-offense.md
+- [[Writing Exploit Tests_4]] - document - .cursor/agents/sec-offense.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,5 +1,5 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: ".cursor/agents/icloud.md"
 type: "document"
 community: "iCloud Services"
 location: "L26"

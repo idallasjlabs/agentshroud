@@ -16,7 +16,7 @@ tags:
 - [[dot-test_custom_user()]] - `calls` [EXTRACTED]
 - [[Build the ssh argv for a host. Non-interactive, fail-fast on connect.…]] - `rationale_for` [EXTRACTED]
 - [[_dry_run_report()]] - `calls` [EXTRACTED]
-- [[_run()_1]] - `calls` [EXTRACTED]
+- [[_run()_12]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 

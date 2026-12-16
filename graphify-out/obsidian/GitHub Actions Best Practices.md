@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/openclaw/skills/i-cicd/SKILL.md"
+source_file: ".agents/agents/i-cicd.md"
 type: "document"
 community: "Skill: CI/CD Pipeline Advisor (CICD)"
-location: "L21"
+location: "L24"
 tags:
   - graphify/document
   - graphify/EXTRACTED

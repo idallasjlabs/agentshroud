@@ -12,6 +12,6 @@ tags:
 # `HTTPConnectProxy.get_stats()`
 
 ## Connections
-- [[Function Details_43]] - `contains` [EXTRACTED]
+- [[Function Details_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/http_proxypy

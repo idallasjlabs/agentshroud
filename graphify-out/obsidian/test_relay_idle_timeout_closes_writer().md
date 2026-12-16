@@ -15,7 +15,7 @@ tags:
 - [[dot-_relay()]] - `calls` [EXTRACTED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
 - [[_MockWriter]] - `calls` [EXTRACTED]
-- [[read()_10]] - `contains` [EXTRACTED]
+- [[read()_4]] - `contains` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_http_proxy_coveragepy

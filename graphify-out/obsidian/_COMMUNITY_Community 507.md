@@ -1,32 +1,36 @@
 ---
 type: community
-members: 19
+members: 23
 ---
 
 # Community 507
 
-**Members:** 19 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[Cosign signature verification of container images (fail-closed on missing binarytimeoutbad signature)]] - rationale - gateway/tests/test_image_verifier.py
-- [[Test replacement for asyncio.wait_for — awaits coroutine directly._1]] - rationale - gateway/tests/test_image_verifier.py
-- [[Test replacement for asyncio.wait_for — raises TimeoutError.      Closes the un-_1]] - rationale - gateway/tests/test_image_verifier.py
-- [[Verify an image signature using cosign keyless OIDC verification.      Args]] - rationale - gateway/security/image_verifier.py
-- [[Verify multiple image signatures concurrently.      Returns         Dict mappin]] - rationale - gateway/security/image_verifier.py
-- [[_instant_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
-- [[_timeout_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
-- [[image_verifier.py]] - code - gateway/security/image_verifier.py
-- [[test_cosign_fails_bad_signature()]] - code - gateway/tests/test_image_verifier.py
-- [[test_cosign_not_found()]] - code - gateway/tests/test_image_verifier.py
-- [[test_cosign_success()]] - code - gateway/tests/test_image_verifier.py
-- [[test_cosign_timeout()]] - code - gateway/tests/test_image_verifier.py
-- [[test_image_verifier.py]] - code - gateway/tests/test_image_verifier.py
-- [[test_verify_images_exception_handled()]] - code - gateway/tests/test_image_verifier.py
-- [[test_verify_images_mixed()]] - code - gateway/tests/test_image_verifier.py
-- [[verify_image()]] - code - gateway/security/image_verifier.py
-- [[verify_images()]] - code - gateway/security/image_verifier.py
-- [[verify_images exception from one task is caught, others continue.]] - rationale - gateway/tests/test_image_verifier.py
-- [[verify_images one succeeds, one fails → results keyed by ref.]] - rationale - gateway/tests/test_image_verifier.py
+- [[AgentShroud Threat Model (L-1..L-4 Loss Categories)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Agents Rule of Two]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[CVE-2026-22708 (Indirect Prompt Injection via Web Browsing)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[CVE-2026-25253 (OpenClaw RCE)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[DNS-Layer Enforcement]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Debenedetti et al., The Attacker Moves Second (2025)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[Leveson, Engineering a Safer World (2012)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[Log-To-Leak MCP Exfiltration Attack]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[MCP Proxy Layer]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Microsoft Presidio PII Detection Engine]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[MiddlewareManager (35 Modules)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Mutual TLS Container Communication]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[NanoClaw Agent Platform]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[OpenClaw Agent Platform]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[PII Sanitizer_2]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Pi-hole DNS Filtering]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Prompt Injection Defense (Ensemble of 20+ Patterns)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[SecurityPipeline (8-Guard Ordered Sequence)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[ToolHijacker Attack]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Transparent Proxy Architecture]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Zetherion AI Platform]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[agentshroud-ieee-paper]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[step-ca Private Certificate Authority]] - concept - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +40,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 3 edges to [[_COMMUNITY_Community 657]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 568]]
 
 ## Top bridge nodes
-- [[verify_images()]] - degree 7, connects to 1 community
-- [[test_cosign_success()]] - degree 3, connects to 1 community
-- [[test_cosign_fails_bad_signature()]] - degree 3, connects to 1 community
+- [[agentshroud-ieee-paper]] - degree 24, connects to 3 communities

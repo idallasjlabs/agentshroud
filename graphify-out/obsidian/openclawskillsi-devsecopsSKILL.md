@@ -12,6 +12,6 @@ tags:
 # openclaw/skills/i-devsecops/SKILL.md
 
 ## Connections
-- [[Skill devsecops_7]] - `contains` [EXTRACTED]
+- [[Skill devsecops]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

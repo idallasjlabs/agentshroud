@@ -8,7 +8,7 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[dot-__init__()_41]] - code - gateway/security/key_rotation.py
+- [[dot-__init__()_168]] - code - gateway/security/key_rotation.py
 - [[dot-_generate_new_credential()]] - code - gateway/security/key_rotation.py
 - [[dot-_read_credential_from_1password()]] - code - gateway/security/key_rotation.py
 - [[dot-_retire_old_credential_after_grace_period()]] - code - gateway/security/key_rotation.py
@@ -23,8 +23,8 @@ members: 36
 - [[dot-register_credential()]] - code - gateway/security/key_rotation.py
 - [[dot-register_validator()]] - code - gateway/security/key_rotation.py
 - [[dot-rotate_credential()]] - code - gateway/security/key_rotation.py
-- [[dot-validate()]] - code - gateway/security/key_rotation.py
-- [[Any_16]] - code
+- [[dot-validate()_2]] - code - gateway/security/key_rotation.py
+- [[Any_58]] - code
 - [[Calculate overall credential health score.]] - rationale - gateway/security/key_rotation.py
 - [[Check all credentials and rotate those that are due.]] - rationale - gateway/security/key_rotation.py
 - [[Clean up any credentials past their grace period.]] - rationale - gateway/security/key_rotation.py
@@ -43,7 +43,7 @@ members: 36
 - [[Validate a credential using registered validator.]] - rationale - gateway/security/key_rotation.py
 - [[Validate a credential. Returns tuple (is_valid, message)]] - rationale - gateway/security/key_rotation.py
 - [[EXPERIMENTAL Generate a new credential value. WARNING This method generates…]] - rationale - gateway/security/key_rotation.py
-- [[datetime_2]] - code
+- [[datetime_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,16 +54,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_KeyRotationConfig]]
-- 4 edges to [[_COMMUNITY_CredentialInfo]]
-- 4 edges to [[_COMMUNITY_management.py]]
+- 3 edges to [[_COMMUNITY_TestKeyRotationManager]]
 - 3 edges to [[_COMMUNITY_test_key_rotation.py]]
-- 1 edge to [[_COMMUNITY_ContextGuard]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_get]]
+- 1 edge to [[_COMMUNITY_CredentialInfo]]
 - 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_rotate_credential]]
 
 ## Top bridge nodes
-- [[KeyRotationManager]] - degree 33, connects to 7 communities
+- [[KeyRotationManager]] - degree 33, connects to 8 communities
 - [[dot-register_credential()]] - degree 5, connects to 1 community
-- [[dot-validate()]] - degree 3, connects to 1 community
-- [[dot-__init__()_41]] - degree 3, connects to 1 community
+- [[dot-validate()_2]] - degree 3, connects to 1 community
+- [[dot-__init__()_168]] - degree 3, connects to 1 community
 - [[dot-register_validator()]] - degree 3, connects to 1 community

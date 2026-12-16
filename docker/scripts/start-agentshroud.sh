@@ -152,24 +152,57 @@ if command -v docker >/dev/null 2>&1 && [ -n "${DOCKER_HOST:-}" ]; then
     _sbx_cap=20
     _mcp_cap=8
 
+    # Which containers a pass works on. "mcp-github" selects the GitHub MCP
+    # server sidecars by IMAGE REPOSITORY, whatever the tag or digest, plus any
+    # already renamed openclaw-mcp-github-*. It used to be an
+    # `ancestor=` filter on the image's `:latest` tag, which docker resolves
+    # to the image ID that :latest has locally — and the image is pinned
+    # (v2.0.2, or @sha256), so :latest was absent or stale and the filter
+    # selected nothing: prod had 41-49 of them on 2026-12-01 against a cap of 8.
+    # Anything else is passed to `docker ps --filter` as before.
+    _ps_select() {
+        # $1 = selector, $2 = --format template (no leading spaces)
+        if [ "$1" = "mcp-github" ]; then
+            docker ps -a --format "{{.Image}} {{.Names}} $2" 2>/dev/null \
+              | awk '$1 ~ /^ghcr\.io\/github\/github-mcp-server([:@]|$)/ || $2 ~ /^openclaw-mcp-github-/' \
+              | cut -d' ' -f3-
+        else
+            docker ps -a --filter "$1" --format "$2" 2>/dev/null
+        fi
+    }
+
     _enforce_sandbox_cap() {
-        # $1 = docker ps --filter args, $2 = cap
-        local _ids _count _over
-        _ids="$(docker ps -a --filter "$1" --format '{{.ID}}' 2>/dev/null)"
+        # $1 = selector (see _ps_select), $2 = cap,
+        # $3 = idle check: "top" (default) evicts only containers with <=2
+        #      processes; "none" evicts oldest-first with no idle check. The MCP
+        #      server is a single stdio process busy or not, so `docker top`
+        #      says "idle" for every one of them: the check gave no protection
+        #      there, only the appearance of it. It uses "none" explicitly.
+        local _ids _count _over _cid _cname _created _proc_lines
+        _ids="$(_ps_select "$1" '{{.ID}}')"
         [ -z "${_ids}" ] && return 0
         _count="$(echo "${_ids}" | wc -l | tr -d ' ')"
         _over=$(( _count - $2 ))
         [ "${_over}" -le 0 ] && return 0
-        # Oldest first (CreatedAt sorts lexically fine — RFC3339 timestamps).
-        docker ps -a --filter "$1" --format '{{.CreatedAt}} {{.ID}} {{.Names}}' 2>/dev/null \
-          | sort \
-          | while read -r _created _cid _cname; do
+        # Oldest first. CreatedAt goes LAST and is read as the rest of the
+        # line: it contains spaces ("2026-12-01 10:25:53 +0000 UTC"), and when
+        # it came first `read` put a time string in _cid, so every docker
+        # top/rm in this loop ran against "10:25:53" and nothing was ever
+        # removed. It sorts lexically as one key (same zone for all).
+        _ps_select "$1" '{{.ID}} {{.Names}} {{.CreatedAt}}' \
+          | sort -k3 \
+          | while read -r _cid _cname _created; do
+            [ -z "${_cid:-}" ] && continue
             [ "${_over}" -le 0 ] && break
-            _proc_lines="$(docker top "${_cid}" 2>/dev/null | tail -n +2 | wc -l | tr -d ' ')"
-            if [ -n "${_proc_lines}" ] && [ "${_proc_lines}" -le 2 ]; then
-                docker rm -f "${_cid}" >/dev/null 2>&1 \
-                  && { echo "[sandbox-reaper] removed ${_cname} (over cap, idle)"; _over=$(( _over - 1 )); } \
-                  || echo "[sandbox-reaper] WARN: failed to remove ${_cname}"
+            if [ "${3:-top}" = "top" ]; then
+                _proc_lines="$(docker top "${_cid}" 2>/dev/null | tail -n +2 | wc -l | tr -d ' ')"
+                { [ -n "${_proc_lines}" ] && [ "${_proc_lines}" -le 2 ]; } || continue
+            fi
+            if docker rm -f "${_cid}" >/dev/null 2>&1; then
+                echo "[sandbox-reaper] removed ${_cname} (over cap $2, created ${_created})"
+                _over=$(( _over - 1 ))
+            else
+                echo "[sandbox-reaper] WARN: failed to remove ${_cname}"
             fi
         done
     }
@@ -223,7 +256,7 @@ if command -v docker >/dev/null 2>&1 && [ -n "${DOCKER_HOST:-}" ]; then
     # name-prefix check makes repeat runs a no-op for already-renamed ones.
     _rename_to_meaningful() {
         # $1 = docker ps --filter args, $2 = desired name prefix
-        docker ps -a --filter "$1" --format '{{.ID}} {{.Names}}' 2>/dev/null \
+        _ps_select "$1" '{{.ID}} {{.Names}}' \
           | while read -r _cid _cname; do
             [ -z "${_cid:-}" ] && continue
             case "${_cname}" in
@@ -234,13 +267,13 @@ if command -v docker >/dev/null 2>&1 && [ -n "${DOCKER_HOST:-}" ]; then
               || echo "[sandbox-reaper] WARN: failed to rename ${_cname}"
         done
     }
-    _rename_to_meaningful "ancestor=ghcr.io/github/github-mcp-server:latest" "openclaw-mcp-github"
+    _rename_to_meaningful "mcp-github" "openclaw-mcp-github"
     _rename_to_meaningful "name=^/hermes-" "hermes-sandbox"
     _reap_exited_sandboxes "name=^/openclaw-sbx-"
     _reap_exited_sandboxes "name=^/hermes-sandbox-"
     _enforce_sandbox_cap "name=^/openclaw-sbx-" "${_sbx_cap}"
     _enforce_sandbox_cap "name=^/hermes-sandbox-" "${_sbx_cap}"
-    _enforce_sandbox_cap "ancestor=ghcr.io/github/github-mcp-server:latest" "${_mcp_cap}"
+    _enforce_sandbox_cap "mcp-github" "${_mcp_cap}" none
 
     while true; do
         sleep "${_reap_tick}"
@@ -251,7 +284,7 @@ if command -v docker >/dev/null 2>&1 && [ -n "${DOCKER_HOST:-}" ]; then
         _enforce_sandbox_cap "name=^/openclaw-sbx-" "${_sbx_cap}"
         _enforce_sandbox_cap "name=^/hermes-sandbox-" "${_sbx_cap}"
 
-        docker ps -a --filter "ancestor=ghcr.io/github/github-mcp-server:latest" --format '{{.ID}} {{.Names}}' 2>/dev/null \
+        _ps_select "mcp-github" '{{.ID}} {{.Names}}' \
           | while read -r _cid _cname; do
             [ -z "${_cid:-}" ] && continue
             _age="$(_container_age_seconds "${_cid}")" || continue
@@ -260,9 +293,9 @@ if command -v docker >/dev/null 2>&1 && [ -n "${DOCKER_HOST:-}" ]; then
               && echo "[sandbox-reaper] stopped ${_cname} (idle $(( _age / 3600 ))h, AutoRemove will clean up)" \
               || echo "[sandbox-reaper] WARN: failed to stop ${_cname}"
         done
-        _enforce_sandbox_cap "ancestor=ghcr.io/github/github-mcp-server:latest" "${_mcp_cap}"
+        _enforce_sandbox_cap "mcp-github" "${_mcp_cap}" none
 
-        _rename_to_meaningful "ancestor=ghcr.io/github/github-mcp-server:latest" "openclaw-mcp-github"
+        _rename_to_meaningful "mcp-github" "openclaw-mcp-github"
         _rename_to_meaningful "name=^/hermes-" "hermes-sandbox"
     done
 ) &

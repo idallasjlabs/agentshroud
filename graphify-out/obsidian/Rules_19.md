@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/hermes/skills/i-ui/SKILL.md"
+source_file: ".agents/skills/i-ui/SKILL.md"
 type: "document"
 community: "Skill: UI Expert (UI)"
-location: "L28"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED

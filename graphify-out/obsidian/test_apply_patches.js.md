@@ -14,12 +14,12 @@ tags:
 ## Connections
 - [[PATCHES_FILE]] - `contains` [EXTRACTED]
 - [[ROSTER_ENV]] - `contains` [EXTRACTED]
-- [[assert()_1]] - `contains` [EXTRACTED]
+- [[assert()]] - `contains` [EXTRACTED]
 - [[baseConfig()]] - `contains` [EXTRACTED]
-- [[fs_1]] - `contains` [EXTRACTED]
-- [[os_1]] - `contains` [EXTRACTED]
-- [[path_19]] - `contains` [EXTRACTED]
+- [[fs]] - `contains` [EXTRACTED]
+- [[os]] - `contains` [EXTRACTED]
+- [[path_10]] - `contains` [EXTRACTED]
 - [[runPatches()]] - `contains` [EXTRACTED]
-- [[{ spawnSync }_1]] - `contains` [EXTRACTED]
+- [[{ spawnSync }]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_apply_patchesjs

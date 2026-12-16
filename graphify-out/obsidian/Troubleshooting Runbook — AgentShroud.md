@@ -12,10 +12,10 @@ tags:
 # Troubleshooting Runbook — AgentShroud
 
 ## Connections
-- [[Common Issues_2]] - `contains` [EXTRACTED]
+- [[Common Issues_1]] - `contains` [EXTRACTED]
 - [[Diagnostic Commands]] - `contains` [EXTRACTED]
 - [[Getting Help_1]] - `contains` [EXTRACTED]
 - [[Known Log Messages]] - `contains` [EXTRACTED]
-- [[troubleshooting_46]] - `contains` [EXTRACTED]
+- [[troubleshooting_21]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Known_Log_Messages

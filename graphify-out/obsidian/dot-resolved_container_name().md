@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/bot_config.py"
 type: "code"
-community: "BotConfig"
+community: "soc/router.py"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BotConfig
+  - community/soc/routerpy
 ---
 
 # .resolved_container_name()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[BotConfig]] - `method` [EXTRACTED]
 - [[The real docker container name for this bot — see container_name field.]] - `rationale_for` [EXTRACTED]
-- [[list_agents()]] - `indirect_call` [INFERRED]
+- [[list_agents()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/BotConfig
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

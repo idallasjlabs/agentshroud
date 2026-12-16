@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-injector()_1]] - `method` [EXTRACTED]
 - [[dot-test_clean_code_passes()]] - `method` [EXTRACTED]
-- [[dot-test_clean_content_passes()]] - `method` [EXTRACTED]
+- [[dot-test_clean_content_passes()_1]] - `method` [EXTRACTED]
 - [[dot-test_detect_1password_token()]] - `method` [EXTRACTED]
 - [[dot-test_detect_aws_key()]] - `method` [EXTRACTED]
 - [[dot-test_detect_github_token()]] - `method` [EXTRACTED]

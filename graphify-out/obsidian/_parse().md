@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 80"
-location: "L89"
+community: "Community 3"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_3
 ---
 
 # _parse()
 
 ## Connections
 - [[Draft202012Validator]] - `references` [EXTRACTED]
-- [[Path_1]] - `references` [EXTRACTED]
+- [[Path_39]] - `references` [EXTRACTED]
 - [[ProfileError]] - `calls` [EXTRACTED]
-- [[VendorProfile_2]] - `references` [EXTRACTED]
+- [[VendorProfile]] - `calls` [EXTRACTED]
 - [[load_profiles()]] - `calls` [EXTRACTED]
 - [[profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -15,7 +15,7 @@ tags:
 - [[dot-process_webhook()]] - `calls` [EXTRACTED]
 - [[dot-test_extract_username_slack()]] - `calls` [EXTRACTED]
 - [[dot-test_extract_username_slack_fallback_to_user_id()]] - `calls` [EXTRACTED]
-- [[Any_68]] - `references` [EXTRACTED]
+- [[Any_55]] - `references` [EXTRACTED]
 - [[Extract display name from webhook payload.]] - `rationale_for` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]
 

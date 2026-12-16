@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 1152
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Feedback Guidelines_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Output Format_100]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Production-Specific Review Checks_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Review Principles_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Role_262]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Skill Code Review (CR)_7]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
+- [[ABSTRACT]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[BACKGROUND OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[CROSS-REFERENCE TO RELATED APPLICATIONS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[DETAILED DESCRIPTION — INTERCEPTION MECHANISMS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[DETAILED DESCRIPTION — SECURITY MODULE PIPELINE]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[DETAILED DESCRIPTION — SYSTEM ARCHITECTURE]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[ENTERPRISE GOVERNANCE PROXY SYSTEM AND METHOD FOR POLICY-ENFORCED INTERCEPTION, INSPECTION, AND MEDIATION OF AUTONOMOUS AI AGENT COMMUNICATIONS WITH EXTERNAL SYSTEMS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[FIELD OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[INDUSTRIAL APPLICABILITY]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[NOVEL ASPECTS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[SUMMARY OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 1151]]
 
 ## Top bridge nodes
-- [[Skill Code Review (CR)_7]] - degree 6, connects to 1 community
+- [[ENTERPRISE GOVERNANCE PROXY SYSTEM AND METHOD FOR POLICY-ENFORCED INTERCEPTION, INSPECTION, AND MEDIATION OF AUTONOMOUS AI AGENT COMMUNICATIONS WITH EXTERNAL SYSTEMS]] - degree 11, connects to 1 community

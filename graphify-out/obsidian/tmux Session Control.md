@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[Claude Code Session Patterns]] - `contains` [EXTRACTED]
-- [[Common Commands_3]] - `contains` [EXTRACTED]
+- [[Common Commands_1]] - `contains` [EXTRACTED]
 - [[Example Sessions]] - `contains` [EXTRACTED]
 - [[Notes_11]] - `contains` [EXTRACTED]
 - [[Sending Input Safely]] - `contains` [EXTRACTED]
-- [[When NOT to Use_3]] - `contains` [EXTRACTED]
-- [[When to Use_4]] - `contains` [EXTRACTED]
+- [[When NOT to Use_1]] - `contains` [EXTRACTED]
+- [[When to Use_2]] - `contains` [EXTRACTED]
 - [[tmuxSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/tmux_Session_Control

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 835
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[A competitive-intel body with multiple CVEs is not collapsed into redaction tags]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[CVE IDs with 5-digit suffix must also be excluded.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[CVE identifiers must NOT be treated as US_SSN.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[Real SSNs (not preceded by uppercase) must still be detected.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[SSN at the very start of a string (no preceding character) is still flagged.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[US_SSN regex tightened to exclude CVE IDs]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_cve_dense_report_body_preserved()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_cve_pattern_not_flagged_as_ssn()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_cve_with_five_digit_suffix_not_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_real_ssn_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_ssn_at_start_of_string_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_us_ssn_regex_tightened.py]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[AgentShroud Blue Team Security Auditor_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Audit Procedure_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Critical Rules_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Heat Map Legend_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Infrastructure_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Loss Categories_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Methodology_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Output Format_5]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 1 Code-Level Module Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 2 Heat Map Reconstruction_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 3 Integration Gap Analysis_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 4 Configuration Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 5 Steve Hay's Specific Probes_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Unsafe Control Actions (UCAs)_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[sec-defenseSKILL]] - document - .agents/skills/sec-defense/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +30,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_835
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
-
-## Top bridge nodes
-- [[US_SSN regex tightened to exclude CVE IDs]] - degree 3, connects to 1 community

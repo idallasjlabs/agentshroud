@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "KillSwitchConfig"
+community: "test_observatory_mode.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/KillSwitchConfig
+  - community/test_observatory_modepy
 ---
 
 # fixture
 
 ## Connections
-- [[config()_4]] - `references` [EXTRACTED]
-- [[dispatcher()_1]] - `references` [EXTRACTED]
+- [[client()_20]] - `references` [EXTRACTED]
+- [[reset_env_and_task()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/KillSwitchConfig
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

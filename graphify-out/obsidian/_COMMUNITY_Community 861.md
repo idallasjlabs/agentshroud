@@ -1,35 +1,28 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # Community 861
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.__init__()_30]] - code - gateway/ingest_api/router.py
-- [[._build_forward_payload()]] - code - gateway/ingest_api/router.py
-- [[.forward_to_agent()]] - code - gateway/ingest_api/router.py
-- [[.forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
-- [[.health_check()]] - code - gateway/ingest_api/router.py
-- [[.list_targets()]] - code - gateway/ingest_api/router.py
-- [[.register_bots()]] - code - gateway/ingest_api/router.py
-- [[.resolve_target()]] - code - gateway/ingest_api/router.py
-- [[AgentShroud Secure Chat Interface (static HTMLJS)]] - code - gateway/ingest_api/static/chat.html
-- [[AgentTarget_1]] - code - gateway/ingest_api/router.py
-- [[Any_19]] - code - gateway/ingest_api/router.py
-- [[Build the outbound payload for `target`, shared by the blocking and         stre]] - rationale - gateway/ingest_api/router.py
-- [[Check health of one or all agent targets          Args             target Spec]] - rationale - gateway/ingest_api/router.py
-- [[Determine which agent should receive this content          Args             req]] - rationale - gateway/ingest_api/router.py
-- [[Forward sanitized content to agent via HTTP POST          Args             targ]] - rationale - gateway/ingest_api/router.py
-- [[ForwardRequest_1]] - code - gateway/ingest_api/router.py
-- [[Initialize router          Args             config Router configuration]] - rationale - gateway/ingest_api/router.py
-- [[Populate routing targets from the bots registry.          Iterates all BotConfig]] - rationale - gateway/ingest_api/router.py
-- [[Return all configured agent targets          Returns             List of AgentT]] - rationale - gateway/ingest_api/router.py
-- [[RouterConfig_1]] - code - gateway/ingest_api/router.py
-- [[Stream sanitized content to an OpenAI-compatible agent, yielding text         de]] - rationale - gateway/ingest_api/router.py
-- [[sendMessage() JS — POST forward from browser chat UI]] - code - gateway/ingest_api/static/chat.html
+- [[Configuration  Environment Variables_7]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Detection Patterns]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Function Details_15]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Key Classes  Functions_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._redact_pii(value)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._scan_text(text, path, findings, ...)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._scan_value(value, path, findings, ...)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._should_block(findings)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector.inspect_tool_call(tool_name, params, check_injection, check_pii, check_encoding, check_sensitive)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector.inspect_tool_result(tool_name, result_content, check_pii, check_encoding)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Purpose_18]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Related_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Responsibilities_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[mcp_inspector.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[mcp_inspector.py]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +30,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_861
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 78]]
-- 4 edges to [[_COMMUNITY_Community 325]]
-
-## Top bridge nodes
-- [[AgentTarget_1]] - degree 11, connects to 3 communities
-- [[Any_19]] - degree 7, connects to 3 communities
-- [[RouterConfig_1]] - degree 4, connects to 3 communities
-- [[ForwardRequest_1]] - degree 4, connects to 3 communities
-- [[.forward_to_agent()]] - degree 8, connects to 2 communities

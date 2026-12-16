@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "PIISanitizer"
+community: "asyncio"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIISanitizer
+  - community/asyncio
 ---
 
 # .test_encoding_detector_is_wired()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Encoding detector is active in the pipeline.]] - `rationale_for` [EXTRACTED]
 - [[TestE2E06EncodingBypassDetection]] - `method` [EXTRACTED]
-- [[asyncio_7]] - `references` [EXTRACTED]
+- [[asyncio_64]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIISanitizer
+#graphify/code #graphify/EXTRACTED #community/asyncio

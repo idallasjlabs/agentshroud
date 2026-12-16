@@ -1,21 +1,21 @@
 ---
-source_file: "gateway/tests/test_approval_store.py"
+source_file: "gateway/tests/test_ledger.py"
 type: "code"
-community: "test_mfa_guard.py"
-location: "L136"
+community: "DataLedger"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mfa_guardpy
+  - community/DataLedger
 ---
 
 # test_initialize_is_idempotent()
 
 ## Connections
-- [[ApprovalStore]] - `uses` [INFERRED]
-- [[Path_37]] - `references` [EXTRACTED]
+- [[DataLedger]] - `uses` [INFERRED]
+- [[LedgerConfig]] - `uses` [INFERRED]
 - [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…_1]] - `rationale_for` [EXTRACTED]
-- [[asyncio_47]] - `references` [EXTRACTED]
-- [[test_approval_store.py]] - `contains` [EXTRACTED]
+- [[asyncio_88]] - `references` [EXTRACTED]
+- [[test_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy
+#graphify/code #graphify/EXTRACTED #community/DataLedger

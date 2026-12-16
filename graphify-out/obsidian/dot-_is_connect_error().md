@@ -16,7 +16,7 @@ tags:
 - [[BaseException_1]] - `references` [EXTRACTED]
 - [[LLMProxy]] - `method` [EXTRACTED]
 - [[True for connection-level failures (refused  unreachable  reset). Unwraps…]] - `rationale_for` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
 - [[test_is_connect_error_classification()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LLMProxy

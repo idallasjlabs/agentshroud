@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "_run_asgi"
+community: "_FakeWSConnect"
 location: "L780"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/_run_asgi
+  - community/_FakeWSConnect
 ---
 
 # fake_connect()
@@ -16,4 +16,4 @@ tags:
 - [[_FakeWSConnect]] - `calls` [EXTRACTED]
 - [[upstream()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/_run_asgi
+#graphify/code #graphify/INFERRED #community/_FakeWSConnect

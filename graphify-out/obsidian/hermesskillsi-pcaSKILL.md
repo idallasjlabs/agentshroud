@@ -12,6 +12,6 @@ tags:
 # hermes/skills/i-pca/SKILL.md
 
 ## Connections
-- [[Skill Pre-Change Analysis (PCA)_5]] - `contains` [EXTRACTED]
+- [[Skill Pre-Change Analysis (PCA)_6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Output_Sections_ALL_required

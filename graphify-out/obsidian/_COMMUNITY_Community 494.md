@@ -1,25 +1,37 @@
 ---
 type: community
-members: 12
+members: 24
 ---
 
 # Community 494
 
-**Members:** 12 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps Agent_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[AWS tagging standard (CostCenter, FOD, DataRetentionTier…)]] - concept - .llm_settings/docs/AWS_AGENT_README.md
-- [[Cross-Account & Future Proofing_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[EBS bottleneck vs oversize distinction]] - rationale - .llm_settings/docs/AWS_AGENT_README.md
-- [[Expertise_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[FinOps agent safety model (dry-run default, tiered approval)]] - rationale - .llm_settings/docs/AWS_AGENT_README.md
-- [[Guardrails_32]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Identity_14]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Numbered script naming convention (00-99)]] - concept - .llm_settings/docs/AWS_AGENT_README.md
-- [[Resource Inventory CSV Schema_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[SKILL_81]] - document - docker/config/hermes/skills/i-aws/SKILL.md
-- [[Workflow_6]] - document - docker/config/hermes/skills/i-aws/SKILL.md
+- [[1. System Profiler (most comprehensive single source)_5]] - document - .github/agents/i-mac.agent.md
+- [[10. Spotlight Catch-All_5]] - document - .github/agents/i-mac.agent.md
+- [[2. Applications Folders (catch drag-and-drop installs)_5]] - document - .github/agents/i-mac.agent.md
+- [[3. Homebrew (formulae + casks)_5]] - document - .github/agents/i-mac.agent.md
+- [[4. Mac App Store (via `mas` CLI)_5]] - document - .github/agents/i-mac.agent.md
+- [[5. Setapp Detection_5]] - document - .github/agents/i-mac.agent.md
+- [[6. Package Receipts (direct .pkg installs)_5]] - document - .github/agents/i-mac.agent.md
+- [[7. CLI Tools & Utilities (non-.app installs)_5]] - document - .github/agents/i-mac.agent.md
+- [[8. Launch Agents & Daemons (background services)_5]] - document - .github/agents/i-mac.agent.md
+- [[9. Browser Extensions (optional but useful)_5]] - document - .github/agents/i-mac.agent.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_5]] - document - .github/agents/i-mac.agent.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_5]] - document - .github/agents/i-mac.agent.md
+- [[Discovery Strategy_5]] - document - .github/agents/i-mac.agent.md
+- [[Error Handling_15]] - document - .github/agents/i-mac.agent.md
+- [[Future Extensions (for collaborative sharing)_5]] - document - .github/agents/i-mac.agent.md
+- [[Mac App Discovery Skill_5]] - document - .github/agents/i-mac.agent.md
+- [[Performance Notes_5]] - document - .github/agents/i-mac.agent.md
+- [[Phase 1 — Raw Collection_5]] - document - .github/agents/i-mac.agent.md
+- [[Phase 2 — Deduplication & Normalization_5]] - document - .github/agents/i-mac.agent.md
+- [[Phase 3 — Categorization_5]] - document - .github/agents/i-mac.agent.md
+- [[Phase 4 — Enrichment_5]] - document - .github/agents/i-mac.agent.md
+- [[Phase 5 — Output Generation_5]] - document - .github/agents/i-mac.agent.md
+- [[When to Use This Skill_5]] - document - .github/agents/i-mac.agent.md
+- [[i-mac.agent]] - document - .github/agents/i-mac.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,15 +39,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_494
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2326]]
-- 1 edge to [[_COMMUNITY_Community 2328]]
-- 1 edge to [[_COMMUNITY_Community 2070]]
-- 1 edge to [[_COMMUNITY_Community 2032]]
-- 1 edge to [[_COMMUNITY_Community 2340]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 742]]
-
-## Top bridge nodes
-- [[AWS Cloud Management & FinOps Agent_6]] - degree 17, connects to 7 communities

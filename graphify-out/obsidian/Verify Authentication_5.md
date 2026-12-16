@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-mcpm-auth-reset.md"
+source_file: "docker/config/hermes/skills/i-mcpm-auth-reset/SKILL.md"
 type: "document"
 community: "Community 263"
-location: "L139"
+location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED

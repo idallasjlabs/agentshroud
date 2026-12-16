@@ -12,7 +12,7 @@ tags:
 # The Security Pipeline
 
 ## Connections
-- [[Architecture_10]] - `contains` [EXTRACTED]
+- [[Architecture_4]] - `contains` [EXTRACTED]
 - [[Egress Pipeline (Agent → Internet)]] - `contains` [EXTRACTED]
 - [[Inbound Pipeline (User → Agent)]] - `contains` [EXTRACTED]
 - [[Outbound Pipeline (Agent → User)]] - `contains` [EXTRACTED]

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2149
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Owned testing types_3]] - document - .agents/skills/i-release-gate/SKILL.md
-- [[SKILL_46]] - document - .agents/skills/i-release-gate/SKILL.md
-- [[Skill Release gate (Release  post-deploy)]] - document - .agents/skills/i-release-gate/SKILL.md
-- [[Steps_3]] - document - .agents/skills/i-release-gate/SKILL.md
+- [[Skill observability_4]] - document - docker/config/openclaw/skills/i-observability/SKILL.md
+- [[openclawskillsi-observabilitySKILL]] - document - docker/config/openclaw/skills/i-observability/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

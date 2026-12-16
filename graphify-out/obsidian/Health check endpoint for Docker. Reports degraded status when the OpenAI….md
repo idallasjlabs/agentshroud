@@ -12,6 +12,6 @@ tags:
 # Health check endpoint for Docker. Reports degraded status when the OpenAI…
 
 ## Connections
-- [[health_check()_1]] - `rationale_for` [EXTRACTED]
+- [[health_check()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/chatbot/mainpy

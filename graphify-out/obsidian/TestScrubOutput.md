@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard.py"
 type: "code"
-community: "scrub_output"
+community: "check_command"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scrub_output
+  - community/check_command
 ---
 
 # TestScrubOutput
@@ -19,4 +19,4 @@ tags:
 - [[dot-test_scrubs_openai_key()]] - `method` [EXTRACTED]
 - [[test_env_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scrub_output
+#graphify/code #graphify/EXTRACTED #community/check_command

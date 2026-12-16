@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 2065
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_1]] - document - .agents/skills/atlas/README.md
-- [[Purpose_2]] - document - .agents/skills/atlas/README.md
-- [[README_2]] - document - .agents/skills/atlas/README.md
-- [[Related Skills_5]] - document - .agents/skills/atlas/README.md
-- [[Usage_5]] - document - .agents/skills/atlas/README.md
+- [[.agentsagentsi-kaizen]] - document - .agents/agents/i-kaizen.md
+- [[Skill kaizen_2]] - document - .agents/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

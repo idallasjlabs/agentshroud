@@ -12,6 +12,6 @@ tags:
 # View Logs
 
 ## Connections
-- [[Usage_27]] - `contains` [EXTRACTED]
+- [[Usage_5]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Usage

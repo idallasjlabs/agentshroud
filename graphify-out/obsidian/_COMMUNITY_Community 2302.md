@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[i-security-reviewer_3]] - document - .opencode/agents/i-security-reviewer.md
-- [[security-reviewer_4]] - document - .opencode/agents/i-security-reviewer.md
+- [[.opencodeagentsi-architecture-review]] - document - .opencode/agents/i-architecture-review.md
+- [[Skill architecture-review_7]] - document - .opencode/agents/i-architecture-review.md
 
 ## Live Query (requires Dataview plugin)
 

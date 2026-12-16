@@ -1,133 +1,145 @@
 ---
 type: community
-members: 120
+members: 132
 ---
 
 # Community 18
 
-**Members:** 120 nodes
+**Members:** 132 nodes
 
 ## Members
-- [[.coerce_members()]] - code - gateway/security/group_config.py
-- [[.is_admin()]] - code - gateway/security/group_config.py
-- [[.is_group_admin()]] - code - gateway/security/group_config.py
-- [[.matches_topic()]] - code - gateway/security/group_config.py
-- [[.normalise_topics()]] - code - gateway/security/group_config.py
-- [[.test_addtogroup_success()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_already_member()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_apply_persisted_overrides_skips_user_overrides_key()]] - code - gateway/tests/test_group_config.py
-- [[.test_collab_outside_scope_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_collab_unavailable_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_contains_allowed_tools()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_contains_group_and_project()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_empty_prefix_string_not_returned()]] - code - gateway/tests/test_group_config.py
-- [[.test_empty_teams_parses()]] - code - gateway/tests/test_group_config.py
-- [[.test_get_all_member_ids()]] - code - gateway/tests/test_group_config.py
-- [[.test_get_user_collab_mode_falls_back_to_group()]] - code - gateway/tests/test_group_config.py
-- [[.test_get_user_groups_member()]] - code - gateway/tests/test_group_config.py
-- [[.test_get_user_groups_multi_group()]] - code - gateway/tests/test_group_config.py
-- [[.test_get_user_groups_non_member()]] - code - gateway/tests/test_group_config.py
-- [[.test_get_user_projects_member()]] - code - gateway/tests/test_group_config.py
-- [[.test_get_user_projects_non_member()]] - code - gateway/tests/test_group_config.py
-- [[.test_group_config_safe_response_prefix_field()]] - code - gateway/tests/test_group_config.py
-- [[.test_group_config_safe_response_prefix_set()]] - code - gateway/tests/test_group_config.py
-- [[.test_is_group_admin_correct()]] - code - gateway/tests/test_group_config.py
-- [[.test_is_group_admin_unknown_group()]] - code - gateway/tests/test_group_config.py
-- [[.test_is_group_admin_wrong_user()]] - code - gateway/tests/test_group_config.py
-- [[.test_local_only_mode()]] - code - gateway/tests/test_group_config.py
-- [[.test_member_sees_group()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_member_sees_project()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_no_duplicate_projects()]] - code - gateway/tests/test_group_config.py
-- [[.test_no_groups_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_no_groups_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_no_permission()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_no_prefix_by_default()]] - code - gateway/tests/test_group_config.py
-- [[.test_no_projects_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_no_projects_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_not_member()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_parses_groups()]] - code - gateway/tests/test_group_config.py
-- [[.test_parses_projects()]] - code - gateway/tests/test_group_config.py
-- [[.test_persist_user_collab_mode()]] - code - gateway/tests/test_group_config.py
-- [[.test_persist_user_collab_mode_update()]] - code - gateway/tests/test_group_config.py
-- [[.test_prefix_not_returned_for_non_member()]] - code - gateway/tests/test_group_config.py
-- [[.test_prefix_returned_for_member()]] - code - gateway/tests/test_group_config.py
-- [[.test_project_scoped_mode()]] - code - gateway/tests/test_group_config.py
-- [[.test_rmfromgroup_success()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_setmode_success_group()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_setmode_success_user()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_shows_admin()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_shows_projects()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_unknown_group()]] - code - gateway/tests/test_collaborator_responses.py
-- [[.test_unknown_user_returns_local_only()]] - code - gateway/tests/test_group_config.py
-- [[.test_unknown_user_returns_none()]] - code - gateway/tests/test_group_config.py
-- [[.test_user_override_takes_precedence_over_group()]] - code - gateway/tests/test_group_config.py
-- [[.validate_mode()]] - code - gateway/security/group_config.py
-- [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
-- [[A team group with members, admin, projects, and collab mode.]] - rationale - gateway/security/group_config.py
-- [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Calling persist_user_collab_mode twice updates the stored value.]] - rationale - gateway/tests/test_group_config.py
-- [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Format a user's group memberships for display.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[GroupConfig]] - code - gateway/security/group_config.py
-- [[Per-user collab_mode override persists to group_overrides.json and takes     pr]] - rationale - gateway/tests/test_group_config.py
-- [[Per-user override beats group-derived collab_mode.]] - rationale - gateway/tests/test_group_config.py
-- [[Persist a per-user collab mode override set via the SOC dashboard.      Stored u]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
-- [[ProjectConfig]] - code - gateway/security/group_config.py
-- [[Result of the shared outbound text security scan.      processed a scan path (c]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
-- [[TeamsConfig_1]] - code - gateway/tests/test_group_config.py
-- [[TestAdminChecks]] - code - gateway/tests/test_group_config.py
-- [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestCollabMode]] - code - gateway/tests/test_group_config.py
-- [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestErrorFormatters]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestFormatGroupInfo]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestFormatGroupsList]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestGroupSafeResponsePrefix]] - code - gateway/tests/test_group_config.py
-- [[TestMembershipQueries]] - code - gateway/tests/test_group_config.py
-- [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestProjectQueries]] - code - gateway/tests/test_group_config.py
-- [[TestTeamsConfigParsing]] - code - gateway/tests/test_group_config.py
-- [[TestUserCollabModeOverride]] - code - gateway/tests/test_group_config.py
-- [[Without a per-user override, group-derived mode is returned.]] - rationale - gateway/tests/test_group_config.py
-- [[_OutboundScan]] - code - gateway/proxy/telegram_proxy.py
-- [[__user_overrides__ key must not be treated as a group_id.]] - rationale - gateway/tests/test_group_config.py
-- [[_ipv4_first_getaddrinfo()]] - code - gateway/proxy/telegram_proxy.py
-- [[_load_overrides()]] - code - gateway/security/group_config.py
-- [[_save_overrides()]] - code - gateway/security/group_config.py
-- [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
-- [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
-- [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_already_member()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_group_info()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_groups_list()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_no_permission()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_not_member()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_projects_list()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
-- [[group_config.py]] - code - gateway/security/group_config.py
-- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
-- [[persist_group_create()]] - code - gateway/security/group_config.py
-- [[persist_group_delete()]] - code - gateway/security/group_config.py
-- [[persist_group_member_add()]] - code - gateway/security/group_config.py
-- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
-- [[persist_user_collab_mode writes under __user_overrides__ key.]] - rationale - gateway/tests/test_group_config.py
-- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
-- [[project()]] - code - gateway/tests/test_collaborator_responses.py
-- [[teams()]] - code - gateway/tests/test_collaborator_responses.py
-- [[teams()_1]] - code - gateway/tests/test_group_config.py
-- [[telegram_proxy.py]] - code - gateway/proxy/telegram_proxy.py
-- [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
-- [[test_group_config.py]] - code - gateway/tests/test_group_config.py
+- [[.__init__()_117]] - code - gateway/tests/test_forward_routing.py
+- [[._post()]] - code - gateway/tests/test_forward_routing.py
+- [[._run_forward()]] - code - gateway/tests/test_forward_routing.py
+- [[.process_inbound()_5]] - code - gateway/tests/test_forward_routing.py
+- [[.process_inbound()_6]] - code - gateway/tests/test_forward_routing.py
+- [[.process_outbound()_3]] - code - gateway/tests/test_forward_routing.py
+- [[.process_outbound()_4]] - code - gateway/tests/test_forward_routing.py
+- [[.setup_method()_9]] - code - gateway/tests/test_main_endpoints.py
+- [[.teardown_method()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_404_error()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_agent_id_propagated_for_hermes()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_agent_id_propagated_for_openclaw()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_alerts_rejected_from_non_localhost()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_blocked_outbound_replaced_with_policy_notice()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_body_owner_id_with_matching_trusted_header_is_honored()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_body_owner_id_without_trusted_header_is_stripped()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_clamav_default_target_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_clamav_invalid_target_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_default_not_used_in_pipeline()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_discard_blocked_message_not_found_returns_error()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_email_send_routes_through_injectable_service()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_forward_passes_user_id_in_metadata_to_process_inbound()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_mcp_proxy_endpoint()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_method_not_allowed()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_non_owner_body_user_id_passes_through()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_openscap_default_profile_passes_regex()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_openscap_invalid_profile_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_openscap_semicolon_profile_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_quarantine_summary_counts_inbound_and_outbound()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_release_blocked_outbound_marks_item_released()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_status_endpoint()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_trivy_default_scan_type_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_trivy_invalid_scan_type_returns_400()]] - code - gateway/tests/test_main_endpoints.py
+- [[apialerts must reject non-localhost callers (S1 fix).]] - rationale - gateway/tests/test_main_endpoints.py
+- [[A non-owner user_id is not a spoof risk and must pass through unchanged (it…]] - rationale - gateway/tests/test_forward_routing.py
+- [[Allowlist validation on ClamAV target, Trivy scan type, OpenSCAP profile.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Authentication dependency for protected endpoints]] - rationale - gateway/ingest_api/main.py
+- [[Build a minimal mock app_state that returns a target with the given bot name.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Create a test FastAPI app with version routes.]] - rationale - gateway/tests/test_version_routes.py
+- [[FastAPI_2]] - code
+- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
+- [[Fully initialized async client with lifespan.]] - rationale - gateway/tests/test_e2e.py
+- [[Inbound passes; outbound returns blocked=True with the original text intact.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Legitimate voice-gateway path owner ID in body + matching trusted header must…]] - rationale - gateway/tests/test_forward_routing.py
+- [[Minimal pipeline mock that records which agent_id it was called with.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Owner ID claimed in the body with NO trusted header must not reach the pipeline…]] - rationale - gateway/tests/test_forward_routing.py
+- [[POST emailsend to the owner sends via forward._email_service — proving the…]] - rationale - gateway/tests/test_gateway_email_service.py
+- [[Pipeline receives 'hermes' as agent_id when routed to hermes.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Pipeline receives 'openclaw' as agent_id when routed to openclaw.]] - rationale - gateway/tests/test_forward_routing.py
+- [[Regression 'default' must never appear in agent_id when a named target is…]] - rationale - gateway/tests/test_forward_routing.py
+- [[Regression forward returned out_result.sanitized_message without checking…]] - rationale - gateway/tests/test_forward_routing.py
+- [[Resolve each configured bot's OWN Telegram token, distinct from the default.…]] - rationale - gateway/ingest_api/lifespan.py
+- [[Sync TestClient for WebSocket tests]] - rationale - gateway/tests/test_dashboard.py
+- [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_security_fixes.py
+- [[Test mcpproxy endpoint.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test status endpoint.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test 404 handling for non-existent endpoints.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test 405 handling for wrong HTTP methods.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test MCP proxy endpoint basic functionality.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test basic status endpoint functionality.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test error handling across endpoints.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Test quarantine management endpoints in main.py.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[TestAgentIdPropagatedFromTarget]] - code - gateway/tests/test_forward_routing.py
+- [[TestAlertsLocalhostEnforcement]] - code - gateway/tests/test_main_endpoints.py
+- [[TestEndpointUsesService]] - code - gateway/tests/test_gateway_email_service.py
+- [[TestErrorHandling]] - code - gateway/tests/test_main_endpoints.py
+- [[TestMCPProxyEndpoint]] - code - gateway/tests/test_main_endpoints.py
+- [[TestOutboundBlockedNotDelivered]] - code - gateway/tests/test_forward_routing.py
+- [[TestOwnerSpoofingViaForwardBody]] - code - gateway/tests/test_forward_routing.py
+- [[TestQuarantineEndpoints]] - code - gateway/tests/test_main_endpoints.py
+- [[TestScanParameterAllowlists]] - code - gateway/tests/test_main_endpoints.py
+- [[TestStatusEndpoint]] - code - gateway/tests/test_main_endpoints.py
+- [[Tests for P3 Channel Ownership — Telegram webhook + email send. TDD red phase…]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Tests proving that agent_id=target.name (not default) flows into the security…]] - rationale - gateway/tests/test_forward_routing.py
+- [[Tests that owner-bound email bypasses PII sanitisation. Root cause of the…]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
+- [[Use a temporary DB for all tests.]] - rationale - gateway/tests/test_version_routes.py
+- [[Verify that the resolved target.name is used as agent_id in pipeline calls.]] - rationale - gateway/tests/test_forward_routing.py
+- [[WS-E SCRUM-7374 a body-supplied user_id must NOT grant owner identity to the…]] - rationale - gateway/tests/test_forward_routing.py
+- [[_BlockedOutboundPipeline]] - code - gateway/tests/test_forward_routing.py
+- [[_PipelineCaptor]] - code - gateway/tests/test_forward_routing.py
+- [[_alert_sanitize()]] - code - gateway/ingest_api/lifespan.py
+- [[_audit_chain_heartbeat()]] - code - gateway/ingest_api/lifespan.py
+- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[_check_trivy_report()]] - code - gateway/ingest_api/lifespan.py
+- [[_handle()]] - code - gateway/ingest_api/lifespan.py
+- [[_handle()_1]] - code - gateway/ingest_api/lifespan.py
+- [[_make_mock_app_state()]] - code - gateway/tests/test_forward_routing.py
+- [[_on_config_reload()]] - code - gateway/ingest_api/lifespan.py
+- [[_op_authenticate()]] - code - gateway/ingest_api/lifespan.py
+- [[_passthrough_block_credentials()]] - code - gateway/tests/test_forward_routing.py
+- [[_pipe()]] - code - gateway/ingest_api/lifespan.py
+- [[_pipe()_1]] - code - gateway/ingest_api/lifespan.py
+- [[_prewarm_op()]] - code - gateway/ingest_api/lifespan.py
+- [[_report_sanitize()]] - code - gateway/ingest_api/lifespan.py
+- [[_resource_alert_bridge()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_canvas_proxy()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_hermes_api_forwarder()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_hermes_dashboard_forwarder()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_initial_scan_if_needed()]] - code - gateway/ingest_api/lifespan.py
+- [[_run_security_scheduler()]] - code - gateway/ingest_api/lifespan.py
+- [[_verify_bot_image()]] - code - gateway/ingest_api/lifespan.py
+- [[_wazuh_periodic()]] - code - gateway/ingest_api/lifespan.py
+- [[app()]] - code - gateway/tests/test_version_routes.py
+- [[auth_dep()_3]] - code - gateway/ingest_api/main.py
+- [[bypass_auth()]] - code - gateway/tests/test_channel_ownership.py
+- [[bypass_auth()_1]] - code - gateway/tests/test_email_owner_bypasses_pii.py
+- [[client()_1]] - code - gateway/tests/test_dashboard.py
+- [[client()_2]] - code - gateway/tests/test_mcp_proxy_endpoint.py
+- [[client()_10]] - code - gateway/tests/test_security_fixes.py
+- [[client()_13]] - code - gateway/tests/test_channel_ownership.py
+- [[client()_14]] - code - gateway/tests/test_email_owner_bypasses_pii.py
+- [[client()_15]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[client()_18]] - code - gateway/tests/test_e2e.py
+- [[client()_20]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[client()_21]] - code - gateway/tests/test_version_routes.py
+- [[fixture_3]] - code
+- [[fixture_4]] - code
+- [[fixture_59]] - code
+- [[fixture_92]] - code
+- [[fixture_93]] - code
+- [[fixture_96]] - code
+- [[fixture_121]] - code
+- [[fixture_136]] - code
+- [[lifespan()]] - code - gateway/ingest_api/lifespan.py
+- [[process_inbound must receive metadata={'user_id' ...} from forward so that…]] - rationale - gateway/tests/test_forward_routing.py
+- [[send()_2]] - code - gateway/tests/test_gateway_email_service.py
+- [[sync_client()]] - code - gateway/tests/test_dashboard.py
+- [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
+- [[test_channel_ownership.py]] - code - gateway/tests/test_channel_ownership.py
+- [[test_email_owner_bypasses_pii.py]] - code - gateway/tests/test_email_owner_bypasses_pii.py
+- [[test_forward_routing.py]] - code - gateway/tests/test_forward_routing.py
+- [[tmp_version_db()]] - code - gateway/tests/test_version_routes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -137,30 +149,95 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 194]]
-- 16 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 223]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 890]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 25 edges to [[_COMMUNITY_Community 1]]
+- 18 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 623]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 208]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 358]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 1025]]
+- 2 edges to [[_COMMUNITY_Community 207]]
 - 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 176]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 582]]
+- 2 edges to [[_COMMUNITY_Community 1593]]
+- 2 edges to [[_COMMUNITY_Community 1405]]
+- 2 edges to [[_COMMUNITY_Community 1594]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 1499]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 244]]
+- 1 edge to [[_COMMUNITY_Community 620]]
+- 1 edge to [[_COMMUNITY_Community 1018]]
+- 1 edge to [[_COMMUNITY_Community 1162]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 458]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 343]]
+- 1 edge to [[_COMMUNITY_Community 1399]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 396]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 231]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 455]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 381]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 1971]]
-- 1 edge to [[_COMMUNITY_Community 465]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 359]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 513]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 577]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 1324]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 1164]]
+- 1 edge to [[_COMMUNITY_Community 663]]
+- 1 edge to [[_COMMUNITY_Community 397]]
+- 1 edge to [[_COMMUNITY_Community 1334]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 227]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 1577]]
+- 1 edge to [[_COMMUNITY_Community 1096]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 250]]
 
 ## Top bridge nodes
-- [[telegram_proxy.py]] - degree 33, connects to 15 communities
-- [[_OutboundScan]] - degree 9, connects to 7 communities
-- [[group_config.py]] - degree 16, connects to 4 communities
-- [[GroupConfig]] - degree 32, connects to 3 communities
-- [[ProjectConfig]] - degree 17, connects to 2 communities
+- [[lifespan()]] - degree 119, connects to 63 communities
+- [[app()]] - degree 67, connects to 19 communities
+- [[test_forward_routing.py]] - degree 14, connects to 5 communities
+- [[auth_dep()_3]] - degree 17, connects to 4 communities
+- [[test_channel_ownership.py]] - degree 9, connects to 4 communities

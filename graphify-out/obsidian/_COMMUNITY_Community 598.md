@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 598
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.test_falls_back_to_op_signin_when_account_add_fails()]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[.test_falls_back_to_secrets_when_op_read_fails()]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[.test_falls_back_to_secrets_when_op_session_absent()]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[.test_returns_none_when_all_paths_fail()]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[.test_returns_none_when_no_session_and_no_secrets()]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[.test_uses_existing_session_when_op_read_succeeds()]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[CompletedProcess_4]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[Core regression test empty OP_SESSION must NOT short-circuit the secrets path.]] - rationale - gateway/tests/test_gmail_credential_retrieval.py
-- [[OP_SESSION absent — must fall back to mounted secrets.]] - rationale - gateway/tests/test_gmail_credential_retrieval.py
-- [[OP_SESSION is set — primary op read path.]] - rationale - gateway/tests/test_gmail_credential_retrieval.py
-- [[Read Gmail app password from 1Password using the gateway's cached session.]] - rationale - gateway/ingest_api/routes/forward.py
-- [[TestGetGmailAppPasswordNoSession]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[TestGetGmailAppPasswordWithSession]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[_completed()]] - code - gateway/tests/test_gmail_credential_retrieval.py
-- [[_get_gmail_app_password()]] - code - gateway/ingest_api/routes/forward.py
-- [[test_gmail_credential_retrieval.py]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[1. Container Hardening]] - document - docs/security/container-policy.md
+- [[1.1 Capabilities]] - document - docs/security/container-policy.md
+- [[1.2 Seccomp Profile]] - document - docs/security/container-policy.md
+- [[1.3 Read-Only Filesystem (Planned)]] - document - docs/security/container-policy.md
+- [[1.4 Non-Root Execution]] - document - docs/security/container-policy.md
+- [[1.5 Resource Limits]] - document - docs/security/container-policy.md
+- [[3. Secret Management]] - document - docs/security/container-policy.md
+- [[3.1 Hierarchy]] - document - docs/security/container-policy.md
+- [[3.2 Rules]] - document - docs/security/container-policy.md
+- [[3.3 Secret Rotation]] - document - docs/security/container-policy.md
+- [[4. Image Provenance and Updates]] - document - docs/security/container-policy.md
+- [[4.1 Base Images]] - document - docs/security/container-policy.md
+- [[4.2 Dependencies]] - document - docs/security/container-policy.md
+- [[4.3 Image Build]] - document - docs/security/container-policy.md
+- [[4.4 Image Storage]] - document - docs/security/container-policy.md
+- [[5. Runtime Monitoring]] - document - docs/security/container-policy.md
+- [[5.1 Health Checks]] - document - docs/security/container-policy.md
+- [[5.2 Logging]] - document - docs/security/container-policy.md
+- [[5.3 Monitoring Checklist]] - document - docs/security/container-policy.md
+- [[6. Incident Response (Container-Specific)]] - document - docs/security/container-policy.md
+- [[Container Security Policy — AgentShroud]] - document - docs/security/container-policy.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2154]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 844]]
+- 1 edge to [[_COMMUNITY_Community 726]]
 
 ## Top bridge nodes
-- [[_get_gmail_app_password()]] - degree 10, connects to 2 communities
+- [[Container Security Policy — AgentShroud]] - degree 7, connects to 2 communities

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-process_webhook()]] - `calls` [EXTRACTED]
-- [[Any_68]] - `references` [EXTRACTED]
+- [[Any_55]] - `references` [EXTRACTED]
 - [[Extract message text from webhook payload (Telegram format).]] - `rationale_for` [EXTRACTED]
 - [[WebhookReceiver]] - `method` [EXTRACTED]
 

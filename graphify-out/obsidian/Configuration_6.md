@@ -1,17 +1,18 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/egress_filter.py.md"
+source_file: "docs/architecture/WORKSPACE_DECISION.md"
 type: "document"
-community: "egress_filter.py"
-location: "L70"
+community: "OpenClaw Workspace Usage Guide"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/egress_filterpy
+  - community/OpenClaw_Workspace_Usage_Guide
 ---
 
 # Configuration
 
 ## Connections
-- [[egress_filter.py_1]] - `contains` [EXTRACTED]
+- [[Current Setup (Kept)]] - `contains` [EXTRACTED]
+- [[Workspace Configuration Decision]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/egress_filterpy
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "multi_host_test.py"
+community: "EgressPolicy"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/multi_host_testpy
+  - community/EgressPolicy
 ---
 
 # str
 
 ## Connections
-- [[HostStatus]] - `inherits` [EXTRACTED]
+- [[EgressAction]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

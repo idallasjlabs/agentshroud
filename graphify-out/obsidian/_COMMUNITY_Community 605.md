@@ -1,30 +1,33 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Community 605
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.test_critical_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_default_deny()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_delete_action()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_exception_fails_secure()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_execute_action_medium_tier()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_high_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_session_manager_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_other_user_under_users_base_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_own_workspace_allowed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_bypass()_3]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_question_defaults_to_read_system()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_read_action_low_tier()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_unknown_defaults_to_tool_use()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_users_heuristic_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_write_action_no_tier()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestAnalyzeRequestForRBAC]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestIsPathAllowedForUser]] - code - gateway/tests/test_middleware_coverage.py
+- [[background.js]] - code - browser-extension/background.js
+- [[clipPage()]] - code - browser-extension/background.js
+- [[extractPageContent()]] - code - browser-extension/background.js
+- [[forwardUrl()]] - code - browser-extension/background.js
+- [[getActiveTab()]] - code - browser-extension/background.js
+- [[icon48.png — solid blue (2b6cff) placeholder icon, no logotext]] - image - browser-extension/icons/icon48.png
+- [[loadConfig()]] - code - browser-extension/background.js
+- [[notify()]] - code - browser-extension/background.js
+- [[options.js]] - code - browser-extension/options.js
+- [[popup.html (toolbar popup UI)]] - code - browser-extension/popup.html
+- [[popup.js]] - code - browser-extension/popup.js
+- [[reportResult()]] - code - browser-extension/background.js
+- [[restore()]] - code - browser-extension/options.js
+- [[save()_1]] - code - browser-extension/options.js
+- [[savedEl]] - code - browser-extension/options.js
+- [[send()_3]] - code - browser-extension/popup.js
+- [[setStatus()]] - code - browser-extension/popup.js
+- [[statusEl]] - code - browser-extension/popup.js
+- [[tokenEl]] - code - browser-extension/options.js
+- [[urlEl]] - code - browser-extension/options.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +37,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 562]]
+- 1 edge to [[_COMMUNITY_Community 783]]
 
 ## Top bridge nodes
-- [[TestAnalyzeRequestForRBAC]] - degree 13, connects to 4 communities
-- [[TestIsPathAllowedForUser]] - degree 12, connects to 4 communities
+- [[background.js]] - degree 11, connects to 2 communities

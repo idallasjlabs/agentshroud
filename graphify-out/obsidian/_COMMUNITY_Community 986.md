@@ -1,31 +1,26 @@
 ---
 type: community
-members: 18
+members: 13
 ---
 
 # Community 986
 
-**Members:** 18 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[CompletedProcess_3]] - code - gateway/tests/test_deployment_mode.py
-- [[Run scriptsasb's real _deployment_setup and report the variables it leaves.]] - rationale - gateway/tests/test_deployment_mode.py
-- [[_asb_setup()]] - code - gateway/tests/test_deployment_mode.py
-- [[_bash()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_asb_and_post_deploy_check_use_the_library()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_asb_build_and_up_carry_the_deployment_flags()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_asb_cloud_mode_drops_local_agents_even_for_full()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_asb_hybrid_mode_adds_edge_to_full_stack()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_asb_local_mode_keeps_full_stack_and_leaves_edge_alone()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_compose_flags_per_mode()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_default_is_local_so_existing_hosts_are_unchanged()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_deployment_mode.py]] - code - gateway/tests/test_deployment_mode.py
-- [[test_environment_overrides_env_file()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_environment_value_wins()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_gateway_is_told_the_mode_for_the_command_center()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_reads_env_file_without_sourcing_it()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_unknown_mode_fails_closed()]] - code - gateway/tests/test_deployment_mode.py
-- [[test_what_each_mode_runs()]] - code - gateway/tests/test_deployment_mode.py
+- [[Added_15]] - document - CHANGELOG.md
+- [[Added_18]] - document - CHANGELOG.md
+- [[Fixed_2]] - document - CHANGELOG.md
+- [[Fixed_14]] - document - CHANGELOG.md
+- [[Fixed_18]] - document - CHANGELOG.md
+- [[Known gaps (not yet closed)]] - document - CHANGELOG.md
+- [[Summary_5]] - document - CHANGELOG.md
+- [[Summary_8]] - document - CHANGELOG.md
+- [[Summary_31]] - document - CHANGELOG.md
+- [[Testing_1]] - document - CHANGELOG.md
+- [[1.2.4 — releasev1.2.4 (2026-06-29)]] - document - CHANGELOG.md
+- [[1.5.2 (2026-08-23)]] - document - CHANGELOG.md
+- [[1.6.0 (2026-08-28)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +28,22 @@ members: 18
 TABLE source_file, type FROM #community/Community_986
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 839]]
+- 4 edges to [[_COMMUNITY_Community 532]]
+- 4 edges to [[_COMMUNITY_Community 838]]
+- 3 edges to [[_COMMUNITY_Community 912]]
+- 3 edges to [[_COMMUNITY_Community 688]]
+- 2 edges to [[_COMMUNITY_Community 1063]]
+- 2 edges to [[_COMMUNITY_Community 1137]]
+- 1 edge to [[_COMMUNITY_Community 1543]]
+- 1 edge to [[_COMMUNITY_Community 1817]]
+- 1 edge to [[_COMMUNITY_Community 1661]]
+- 1 edge to [[_COMMUNITY_Community 1457]]
+
+## Top bridge nodes
+- [[Summary_5]] - degree 23, connects to 11 communities
+- [[1.5.2 (2026-08-23)]] - degree 8, connects to 3 communities
+- [[1.6.0 (2026-08-28)]] - degree 7, connects to 3 communities
+- [[1.2.4 — releasev1.2.4 (2026-06-29)]] - degree 5, connects to 2 communities

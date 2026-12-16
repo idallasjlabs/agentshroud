@@ -11,7 +11,7 @@ members: 37
 - [[Owner messages are now recorded with is_owner=True (not silently dropped).]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[Real Telegram UIDs (9-10 digits) must NOT be pruned.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[Unit tests for CollaboratorActivityTracker.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[fixture_91]] - code
+- [[fixture_58]] - code
 - [[get_activity_summary returns a by_bot breakdown keyed by bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
 - [[record_activity with bot_id='hermes' stores bot_id in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
@@ -44,7 +44,7 @@ members: 37
 - [[test_summary_last_activity_is_latest_timestamp()]] - code - gateway/tests/test_collaborator_tracker.py
 - [[test_unknown_user_is_skipped()]] - code - gateway/tests/test_collaborator_tracker.py
 - [[test_username_is_normalized_for_log_safety()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[tracker()_1]] - code - gateway/tests/test_collaborator_tracker.py
+- [[tracker()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,4 +64,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[test_collaborator_tracker.py]] - degree 42, connects to 7 communities
-- [[tracker()_1]] - degree 3, connects to 1 community
+- [[tracker()]] - degree 3, connects to 1 community

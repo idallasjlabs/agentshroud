@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Authentication_1]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Authentication]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Option 1 GitHub Login]] - document - .github/COPILOT_CLI_SETUP.md
 - [[Option 2 Personal Access Token]] - document - .github/COPILOT_CLI_SETUP.md
 
@@ -23,4 +23,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
 
 ## Top bridge nodes
-- [[Authentication_1]] - degree 3, connects to 1 community
+- [[Authentication]] - degree 3, connects to 1 community

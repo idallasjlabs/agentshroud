@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestRunMultiHost]] - `method` [EXTRACTED]
-- [[_boom()_1]] - `indirect_call` [INFERRED]
+- [[_boom()]] - `indirect_call` [INFERRED]
 - [[run_multi_host()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run_multi_host

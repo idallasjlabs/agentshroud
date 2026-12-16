@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 2044
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[1.1 The Problem]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[1.2 Root Cause Analysis]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[1.3 Solution Options]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[1.5 Testing Strategy]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[1.6 Success Criteria]] - document - docs/planning/recovery/RECOVERY_PLAN.md
-- [[PHASE 1 SECURITY FIX (CURRENT PRIORITY)]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[transcribe.sh]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
+- [[transcribe.sh script]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
+- [[usage()_5]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +18,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_2044
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 606]]
-- 1 edge to [[_COMMUNITY_Community 640]]
-
-## Top bridge nodes
-- [[PHASE 1 SECURITY FIX (CURRENT PRIORITY)]] - degree 7, connects to 2 communities

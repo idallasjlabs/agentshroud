@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 40
 ---
 
 # test_security.py
 
-**Members:** 46 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[An empty share-sheet payload is rejected before it reaches the pipeline.]] - rationale - gateway/tests/test_security.py
@@ -20,19 +20,15 @@ members: 46
 - [[Test handling of null bytes (potential injection attack)]] - rationale - gateway/tests/test_security.py
 - [[Test handling of very large content (1MB+)]] - rationale - gateway/tests/test_security.py
 - [[Test overlapping or nested PII patterns]] - rationale - gateway/tests/test_security.py
-- [[Test rate limiting behavior]] - rationale - gateway/tests/test_security.py
 - [[Test that SQL injection is prevented]] - rationale - gateway/tests/test_security.py
 - [[Test that XSS payloads are safely stored]] - rationale - gateway/tests/test_security.py
 - [[Test that common false positives are handled]] - rationale - gateway/tests/test_security.py
 - [[Test that empty content is rejected]] - rationale - gateway/tests/test_security.py
 - [[Test that invalid source is rejected]] - rationale - gateway/tests/test_security.py
 - [[The iOSmacOS Shortcuts source value ('shortcut') is on the allowlist.]] - rationale - gateway/tests/test_security.py
-- [[Verify authentication doesn't leak timing information]] - rationale - gateway/tests/test_security.py
-- [[Verify token comparison is constant-time]] - rationale - gateway/tests/test_security.py
-- [[asyncio_75]] - code
+- [[asyncio_46]] - code
 - [[content_type is a closed Literal set; a shortcut cannot invent new types.]] - rationale - gateway/tests/test_security.py
-- [[parametrize_24]] - code
-- [[test_constant_time_comparison()]] - code - gateway/tests/test_security.py
+- [[parametrize_20]] - code
 - [[test_empty_content_rejection()]] - code - gateway/tests/test_security.py
 - [[test_extremely_long_content()]] - code - gateway/tests/test_security.py
 - [[test_false_positive_patterns()]] - code - gateway/tests/test_security.py
@@ -41,7 +37,6 @@ members: 46
 - [[test_multiple_same_type_pii()]] - code - gateway/tests/test_security.py
 - [[test_nested_pii_patterns()]] - code - gateway/tests/test_security.py
 - [[test_null_bytes_in_content()]] - code - gateway/tests/test_security.py
-- [[test_rate_limiter()]] - code - gateway/tests/test_security.py
 - [[test_security.py]] - code - gateway/tests/test_security.py
 - [[test_shortcut_content_types_accepted()]] - code - gateway/tests/test_security.py
 - [[test_shortcut_empty_content_rejected()]] - code - gateway/tests/test_security.py
@@ -49,7 +44,6 @@ members: 46
 - [[test_shortcut_source_accepted()]] - code - gateway/tests/test_security.py
 - [[test_special_characters_in_pii()]] - code - gateway/tests/test_security.py
 - [[test_sql_injection_attempt()]] - code - gateway/tests/test_security.py
-- [[test_timing_attack_resistance()]] - code - gateway/tests/test_security.py
 - [[test_unicode_content()]] - code - gateway/tests/test_security.py
 - [[test_valid_sources()]] - code - gateway/tests/test_security.py
 - [[test_very_large_content()]] - code - gateway/tests/test_security.py
@@ -64,12 +58,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_AgentTarget]]
-- 4 edges to [[_COMMUNITY_fastapi]]
+- 4 edges to [[_COMMUNITY_create_auth_dependency]]
 - 2 edges to [[_COMMUNITY_RateLimiter]]
 
 ## Top bridge nodes
 - [[test_security.py]] - degree 27, connects to 3 communities
 - [[test_malformed_json_metadata()]] - degree 4, connects to 1 community
 - [[test_shortcut_content_types_accepted()]] - degree 4, connects to 1 community
-- [[test_constant_time_comparison()]] - degree 3, connects to 1 community
 - [[test_empty_content_rejection()]] - degree 3, connects to 1 community
+- [[test_invalid_source_rejection()]] - degree 3, connects to 1 community

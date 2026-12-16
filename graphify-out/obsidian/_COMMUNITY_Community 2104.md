@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 2104
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_1]] - document - .agents/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_1]] - document - .agents/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)]] - document - .agents/agents/i-data-ai-ot.md
-- [[i-data-ai-ot]] - document - .agents/agents/i-data-ai-ot.md
+- [[.cursoragentsi-ci]] - document - .cursor/agents/i-ci.md
+- [[Skill ci_3]] - document - .cursor/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

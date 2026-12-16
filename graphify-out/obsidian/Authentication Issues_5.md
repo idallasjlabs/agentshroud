@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm.md"
+source_file: ".github/COPILOT_CLI_SETUP.md"
 type: "document"
-community: "Community 1939"
-location: "L129"
+community: "Community 1762"
+location: "L394"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1939
+  - community/Community_1762
 ---
 
 # Authentication Issues
 
 ## Connections
-- [[MCP Troubleshooting_4]] - `contains` [EXTRACTED]
+- [[Troubleshooting_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1939
+#graphify/document #graphify/EXTRACTED #community/Community_1762

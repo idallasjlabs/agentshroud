@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-aws/SKILL.md"
+source_file: ".opencode/agents/aws.md"
 type: "document"
-community: "Community 2328"
-location: "L264"
+community: "Community 284"
+location: "L265"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2328
+  - community/Community_284
 ---
 
 # Script Templates
 
 ## Connections
-- [[Deliverables_6]] - `contains` [EXTRACTED]
+- [[Deliverables_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2328
+#graphify/document #graphify/EXTRACTED #community/Community_284

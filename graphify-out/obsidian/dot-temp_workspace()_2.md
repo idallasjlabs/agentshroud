@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "TestMiddlewareSessionEnforcement"
-location: "L495"
+community: "TestWebhookReceiverIntegration"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMiddlewareSessionEnforcement
+  - community/TestWebhookReceiverIntegration
 ---
 
 # .temp_workspace()
 
 ## Connections
-- [[Create a temporary workspace._1]] - `rationale_for` [EXTRACTED]
-- [[TestSessionIsolationEndToEnd]] - `method` [EXTRACTED]
-- [[fixture_15]] - `references` [EXTRACTED]
+- [[Create a temporary workspace for testing._1]] - `rationale_for` [EXTRACTED]
+- [[TestUserSessionManager]] - `method` [EXTRACTED]
+- [[fixture_103]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMiddlewareSessionEnforcement
+#graphify/code #graphify/EXTRACTED #community/TestWebhookReceiverIntegration

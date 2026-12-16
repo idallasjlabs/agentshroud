@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_apply_state_cb()]] - `calls` [EXTRACTED]
-- [[face_emotion_t_1]] - `references` [EXTRACTED]
+- [[face_emotion_t]] - `references` [EXTRACTED]
 - [[ui_face.c]] - `contains` [EXTRACTED]
 - [[ws_vg_state_t_1]] - `references` [EXTRACTED]
 

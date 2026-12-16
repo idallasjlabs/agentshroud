@@ -12,6 +12,6 @@ tags:
 # Step 3: Test Services
 
 ## Connections
-- [[✅ Setup Checklist_1]] - `contains` [EXTRACTED]
+- [[✅ Setup Checklist]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide

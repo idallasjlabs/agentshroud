@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "TestDeterministicPresidioInit"
-location: "L134"
+community: "ServiceManager"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestDeterministicPresidioInit
+  - community/ServiceManager
 ---
 
 # __init__()
 
 ## Connections
-- [[dot-test_init_wires_explicit_nlp_engine_when_model_present()]] - `contains` [EXTRACTED]
+- [[dot-test_running_via_proc_scan()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestDeterministicPresidioInit
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

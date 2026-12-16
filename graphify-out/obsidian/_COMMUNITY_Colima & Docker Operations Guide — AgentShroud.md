@@ -33,7 +33,7 @@ members: 38
 - [[Health status]] - document - docs/runbooks/colima-docker-guide.md
 - [[Inspect a volume (find its mount path in the VM)]] - document - docs/runbooks/colima-docker-guide.md
 - [[List volumes]] - document - docs/runbooks/colima-docker-guide.md
-- [[Logs_3]] - document - docs/runbooks/colima-docker-guide.md
+- [[Logs_1]] - document - docs/runbooks/colima-docker-guide.md
 - [[Named volumes for this project]] - document - docs/runbooks/colima-docker-guide.md
 - [[Port Mappings]] - document - docs/runbooks/colima-docker-guide.md
 - [[Remove specific volumes]] - document - docs/runbooks/colima-docker-guide.md
@@ -55,8 +55,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
 - 1 edge to [[_COMMUNITY_8. Docker System Pruning]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
 
 ## Top bridge nodes
 - [[Colima & Docker Operations Guide — AgentShroud]] - degree 13, connects to 2 communities

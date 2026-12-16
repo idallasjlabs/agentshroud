@@ -12,6 +12,6 @@ tags:
 # Threat levels for detected issues.
 
 ## Connections
-- [[ThreatLevel_2]] - `rationale_for` [EXTRACTED]
+- [[ThreatLevel]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/GitGuard

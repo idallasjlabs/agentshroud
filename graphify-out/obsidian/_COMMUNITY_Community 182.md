@@ -1,49 +1,53 @@
 ---
 type: community
-members: 36
+members: 40
 ---
 
 # Community 182
 
-**Members:** 36 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[Access Denied_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Token expired (SSO)_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Unable to locate credentials_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[AWS Profile Basics_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[AWS SSO Configuration_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Best Practices_5]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Check Current Profile_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Configuration Files_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Configure New Profile_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Default Profile vs Named Profiles_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Initial SSO Setup_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[List Available Profiles_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Login to SSO_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[MCP Not Using Profile_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[MCP-Specific_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 1 Set Environment Variable (Session)_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 2 Set Permanently (Shell Config)_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Method 3 Configure in .mcp.json_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Multi-Account AWS Access_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Option 1 Interactive Configuration_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Option 2 Manual Configuration_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Organization_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Quick Reference_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Related Skills_44]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Role_90]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Scenario Development → Production_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Security_4]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Switch AWS Profile for MCP_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Troubleshooting_10]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Use SSO Profile with MCP_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[Using AssumeRole for Cross-Account Access_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[View Configured Profiles_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[What is an AWS Profile_2]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[When to Invoke_7]] - document - .cursor/agents/i-mcpm-aws-profile.md
-- [[i-mcpm-aws-profile_1]] - document - .cursor/agents/i-mcpm-aws-profile.md
+- [[.notifier()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_answer_callback_error()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_answer_callback_success()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_cleanup_expired_requests()_1]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_get_pending_count()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_allow_always_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_approve_1h()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_approve_4h()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_approve_permanent()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_deny()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_deny_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_invalid_format()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_missing_agent_id_safe()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_request_not_found()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_notification_recipients_owner_only_by_default()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_notify_pending_failure()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_notify_pending_success()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_risk_emoji_mapping()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[Collaborators are never added to notification_recipients — only owner gets…]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Denial result also includes agent_id so collaborator can be notified.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Missing agent_id in stored request returns empty string, not a crash.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Permanent approval also includes agent_id in result.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test Telegram egress notification system.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test answer_callback handles errors.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test answering callback query.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test callback for non-existent request.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test cleanup removes expired pending requests.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling 1-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling 4-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling deny callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling invalid callback data.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling permanent (allow_always) approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test notification handles API failure gracefully.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test risk level emoji display.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test successful notification sending.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[TestEgressTelegramNotify]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[asyncio_45]] - code
+- [[fixture_79]] - code
+- [[handle_callback must include agent_id so the proxy can notify the originating…]] - rationale - gateway/tests/test_egress_telegram_notify.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,3 +55,11 @@ members: 36
 TABLE source_file, type FROM #community/Community_182
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 513]]
+- 1 edge to [[_COMMUNITY_Community 1317]]
+
+## Top bridge nodes
+- [[TestEgressTelegramNotify]] - degree 22, connects to 2 communities
+- [[.notifier()]] - degree 3, connects to 1 community

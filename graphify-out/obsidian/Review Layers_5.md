@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/i-sec.md"
 type: "document"
-community: "Community 1539"
+community: "Community 1045"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1539
+  - community/Community_1045
 ---
 
 # Review Layers
@@ -18,4 +18,4 @@ tags:
 - [[Layer 4 Data Flow Security_5]] - `contains` [EXTRACTED]
 - [[Skill Security Review (SEC)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1539
+#graphify/document #graphify/EXTRACTED #community/Community_1045

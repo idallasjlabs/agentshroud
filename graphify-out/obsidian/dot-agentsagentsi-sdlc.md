@@ -12,6 +12,6 @@ tags:
 # .agents/agents/i-sdlc.md
 
 ## Connections
-- [[Skill sdlc_2]] - `contains` [EXTRACTED]
+- [[Skill sdlc_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/agents/agents/i-sdlcmd

@@ -12,9 +12,9 @@ tags:
 # ModuleStatsCollector
 
 ## Connections
-- [[dot-__init__()_111]] - `method` [EXTRACTED]
-- [[dot-record()_2]] - `method` [EXTRACTED]
-- [[dot-reset()]] - `method` [EXTRACTED]
+- [[dot-__init__()_70]] - `method` [EXTRACTED]
+- [[dot-record()_1]] - `method` [EXTRACTED]
+- [[dot-reset()_1]] - `method` [EXTRACTED]
 - [[dot-snapshot()]] - `method` [EXTRACTED]
 - [[Thread-safe per-module allowblocksanitize counters.]] - `rationale_for` [EXTRACTED]
 - [[get_collector()]] - `references` [EXTRACTED]

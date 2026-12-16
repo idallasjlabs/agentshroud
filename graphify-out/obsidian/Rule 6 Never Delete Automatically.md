@@ -1,8 +1,8 @@
 ---
-source_file: "docker/config/openclaw/skills/i-aws/SKILL.md"
+source_file: ".agents/agents/aws.md"
 type: "document"
 community: "AWS Cloud Management & FinOps Agent"
-location: "L77"
+location: "L79"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Rule 6: Never Delete Automatically
 
 ## Connections
-- [[Operating Rules (Non-Negotiable)_7]] - `contains` [EXTRACTED]
+- [[Operating Rules (Non-Negotiable)_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

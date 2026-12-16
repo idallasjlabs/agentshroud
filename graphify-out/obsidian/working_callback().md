@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: "ToolChainAnalyzer"
+community: "TestToolChainAnalyzer"
 location: "L467"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolChainAnalyzer
+  - community/TestToolChainAnalyzer
 ---
 
 # working_callback()
 
 ## Connections
-- [[dot-test_edge_cases()_4]] - `indirect_call` [INFERRED]
+- [[dot-test_edge_cases()_3]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ToolChainAnalyzer
+#graphify/code #graphify/INFERRED #community/TestToolChainAnalyzer

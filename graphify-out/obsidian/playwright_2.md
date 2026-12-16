@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/playwright.md"
-type: "document"
-community: "Playwright"
-location: "L1"
+source_file: "skills/custom/browser-fetch/skill.json"
+type: "code"
+community: "skill.json"
+location: "L41"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Playwright
+  - community/skilljson
 ---
 
-# playwright.md
+# playwright
 
 ## Connections
-- [[Playwright_3]] - `contains` [EXTRACTED]
+- [[dependencies_50]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Playwright
+#graphify/code #graphify/EXTRACTED #community/skilljson

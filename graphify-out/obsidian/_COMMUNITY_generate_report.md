@@ -12,7 +12,7 @@ members: 40
 - [[dot-test_empty_summaries()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_error_status_gets_50()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_format_report_string()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_generate_report()]] - code - gateway/tests/test_security_toolchain.py
+- [[dot-test_generate_report()_1]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_grade_a()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_grade_b()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_grade_c()]] - code - gateway/tests/test_security_toolchain.py
@@ -25,7 +25,7 @@ members: 40
 - [[dot-test_perfect_score()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_score_floor()]] - code - gateway/tests/test_security_toolchain.py
 - [[dot-test_trend_empty_db()]] - code - gateway/tests/test_security_toolchain.py
-- [[Any_24]] - code
+- [[Any_25]] - code
 - [[Calculate score for a single tool (0-100). Args summary Tool summary dict…]] - rationale - gateway/security/health_report.py
 - [[Calculate weighted overall security score. Args summaries Dict mapping tool…]] - rationale - gateway/security/health_report.py
 - [[Connection_1]] - code
@@ -34,7 +34,7 @@ members: 40
 - [[Generate a full health report. Args summaries Dict mapping tool name to…]] - rationale - gateway/security/health_report.py
 - [[Get score trend for the last N days. Args days Number of days to look back.…]] - rationale - gateway/security/health_report.py
 - [[Initialize the SQLite database for history tracking. Args db_path Path to…]] - rationale - gateway/security/health_report.py
-- [[Path_20]] - code
+- [[Path_24]] - code
 - [[Save a health report to history. Args score Overall score. grade Letter…]] - rationale - gateway/security/health_report.py
 - [[TestHealthOverallScore]] - code - gateway/tests/test_security_toolchain.py
 - [[TestHealthReport]] - code - gateway/tests/test_security_toolchain.py
@@ -44,7 +44,7 @@ members: 40
 - [[format_report()]] - code - gateway/security/health_report.py
 - [[generate_report()]] - code - gateway/security/health_report.py
 - [[get_trend()]] - code - gateway/security/health_report.py
-- [[health_report.py_2]] - code - gateway/security/health_report.py
+- [[health_report.py]] - code - gateway/security/health_report.py
 - [[init_db()]] - code - gateway/security/health_report.py
 - [[save_to_history()]] - code - gateway/security/health_report.py
 - [[score_to_grade()]] - code - gateway/security/health_report.py
@@ -58,11 +58,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_test_security_toolchain.py]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[health_report.py_2]] - degree 11, connects to 3 communities
+- [[health_report.py]] - degree 11, connects to 3 communities
 - [[generate_report()]] - degree 12, connects to 1 community
 - [[TestHealthScoring]] - degree 11, connects to 1 community
 - [[calculate_tool_score()]] - degree 11, connects to 1 community

@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/security/trivy_report.py"
+source_file: "gateway/security/falco_monitor.py"
 type: "code"
 community: "test_security_toolchain.py"
-location: "L188"
+location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,13 +12,13 @@ tags:
 # generate_summary()
 
 ## Connections
-- [[Any_11]] - `references` [EXTRACTED]
-- [[Generate a summary dict suitable for the health report. Args report Parsed…]] - `rationale_for` [EXTRACTED]
-- [[daily_cve_report.py]] - `imports` [EXTRACTED]
-- [[format_cve_report()]] - `calls` [EXTRACTED]
-- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
+- [[Any_20]] - `references` [EXTRACTED]
+- [[Generate a summary dict suitable for the health report. Args alerts List of…]] - `rationale_for` [EXTRACTED]
+- [[categorize_alerts()]] - `calls` [EXTRACTED]
+- [[falco_alerts()]] - `calls` [EXTRACTED]
+- [[falco_monitor.py]] - `contains` [EXTRACTED]
+- [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
-- [[trivy_report.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

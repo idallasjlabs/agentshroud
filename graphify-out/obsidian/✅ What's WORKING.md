@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AgentShroud System Status Report]] - `contains` [EXTRACTED]
 - [[Features Confirmed Working]] - `contains` [EXTRACTED]
-- [[Infrastructure_11]] - `contains` [EXTRACTED]
+- [[Infrastructure_13]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_System_Status_Report

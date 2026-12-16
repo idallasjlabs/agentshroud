@@ -12,8 +12,8 @@ tags:
 # AlertStore
 
 ## Connections
-- [[dot-__init__()_217]] - `method` [EXTRACTED]
-- [[dot-push()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_159]] - `method` [EXTRACTED]
+- [[dot-push()_3]] - `method` [EXTRACTED]
 - [[dot-recent()]] - `method` [EXTRACTED]
 - [[dot-summary()]] - `method` [EXTRACTED]
 - [[Simple in-memory alert store. Thread-safe enough for single-process use.]] - `rationale_for` [EXTRACTED]

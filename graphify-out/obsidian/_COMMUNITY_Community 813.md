@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 813
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Emergency Hotfix_15]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[GSDE&G Development Master Checklist_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 2 · TDD  → `tddSKILL.md`_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 3 · QA  → `qaSKILL.md`_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 4 · Code Review  → `crSKILL.md`_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 5 · Pull Request  → `prSKILL.md`_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 6 · CI  → `cicdSKILL.md`_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Phase 7 · Deploy  → `psSKILL.md`_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Quick Commands_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[SKILL_167]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
-- [[Skill Index_7]] - document - docker/config/openclaw/skills/i-mc/SKILL.md
+- [[1. Clone the Repository_1]] - document - docs/operations/linux.md
+- [[2. Install Docker_1]] - document - docs/operations/linux.md
+- [[3. Set Up Secrets_1]] - document - docs/operations/linux.md
+- [[4. Configure AgentShroud_1]] - document - docs/operations/linux.md
+- [[5. Build and Start_1]] - document - docs/operations/linux.md
+- [[6. Verify_2]] - document - docs/operations/linux.md
+- [[Architecture Notes]] - document - docs/operations/linux.md
+- [[Deploying AgentShroud on Linux (x86_64  aarch64)]] - document - docs/operations/linux.md
+- [[Firewall]] - document - docs/operations/linux.md
+- [[Fresh Install_1]] - document - docs/operations/linux.md
+- [[Non-Root User]] - document - docs/operations/linux.md
+- [[Prerequisites_12]] - document - docs/operations/linux.md
+- [[Systemd Service for Auto-Start]] - document - docs/operations/linux.md
+- [[Updating to Latest Release_1]] - document - docs/operations/linux.md
+- [[VPS Deployment Notes]] - document - docs/operations/linux.md
+- [[linux]] - document - docs/operations/linux.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +31,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_813
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
-
-## Top bridge nodes
-- [[GSDE&G Development Master Checklist_7]] - degree 12, connects to 1 community

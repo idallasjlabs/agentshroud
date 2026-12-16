@@ -8,7 +8,7 @@ members: 131
 **Members:** 131 nodes
 
 ## Members
-- [[dot-__init__()_50]] - code - gateway/proxy/llm_proxy.py
+- [[dot-__init__()_75]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_apply_filters()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_build_timeout_fallback_response()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_emit_failover_notice()]] - code - gateway/proxy/llm_proxy.py
@@ -35,12 +35,12 @@ members: 131
 - [[dot-_strip_fieldflare_unsupported_fields()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_widen_optional_tool_param_types()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-base_url()]] - code - gateway/ingest_api/bot_config.py
-- [[dot-get_stats()_1]] - code - gateway/proxy/llm_proxy.py
+- [[dot-get_stats()_7]] - code - gateway/proxy/llm_proxy.py
 - [[dot-proxy_messages()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-proxy_messages_streaming()]] - code - gateway/proxy/llm_proxy.py
 - [[A Gemma model that is NOT Turbo Fieldflare's exact ID still falls through to…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Add 'null' as an accepted type for every non-required tool parameter, in place.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Any_20]] - code
+- [[Any_23]] - code
 - [[Apply XML and credential filters to text.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Apply outbound text filters to known streaming response formats. Also enforces…]] - rationale - gateway/proxy/llm_proxy.py
 - [[Attempt a cloud→local failover dispatch. Returns (status, headers, body) from…]] - rationale - gateway/proxy/llm_proxy.py
@@ -91,7 +91,7 @@ members: 131
 - [[_op()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[_read_error_body()]] - code - gateway/proxy/llm_proxy.py
 - [[_skill_manage_like_request()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_stream()_1]] - code - gateway/proxy/llm_proxy.py
+- [[_stream()]] - code - gateway/proxy/llm_proxy.py
 - [[_urlopen_and_read()]] - code - gateway/proxy/llm_proxy.py
 - [[gemma-4-12b-it-4bit is NOT renamed — oMLX accepts it case-insensitively…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[mlx_lm backend colon is kept (no LM Studio dash convention).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
@@ -152,17 +152,17 @@ SORT file.name ASC
 - 27 edges to [[_COMMUNITY_test_llm_proxy.py]]
 - 14 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 - 12 edges to [[_COMMUNITY_dot-_suppress_qwen3_thinking]]
-- 7 edges to [[_COMMUNITY_ResourceGuard]]
+- 6 edges to [[_COMMUNITY_ResourceGuard]]
 - 6 edges to [[_COMMUNITY_test_gemini_openai_translator.py]]
 - 4 edges to [[_COMMUNITY_is_overloaded]]
 - 4 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
 - 3 edges to [[_COMMUNITY_test_proxy_gemini_translation_failure_falls_through_gracefully]]
+- 3 edges to [[_COMMUNITY_test_resource_guard_limits.py]]
 - 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
-- 2 edges to [[_COMMUNITY_VRAMHeadroomError]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
 - 1 edge to [[_COMMUNITY__FakeStreamClient]]
 - 1 edge to [[_COMMUNITY__FakeStreamResponse]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_lifespan]]
 - 1 edge to [[_COMMUNITY_BotConfig]]
 - 1 edge to [[_COMMUNITY_socrouter.py]]
 
@@ -170,5 +170,5 @@ SORT file.name ASC
 - [[LLMProxy]] - degree 117, connects to 8 communities
 - [[test_llm_proxy_local_parity.py]] - degree 83, connects to 6 communities
 - [[dot-proxy_messages()]] - degree 29, connects to 4 communities
-- [[_stream()_1]] - degree 15, connects to 3 communities
+- [[_stream()]] - degree 15, connects to 3 communities
 - [[dot-_failover_request()]] - degree 13, connects to 2 communities

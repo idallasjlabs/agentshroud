@@ -1,17 +1,22 @@
 ---
-source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Community 398"
-location: "L304"
+community: "Community 329"
+location: "L228"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/Community_329
 ---
 
 # Best Practices
 
 ## Connections
-- [[AgentShroud Security Scripts Reference]] - `contains` [EXTRACTED]
+- [[1. Always Specify Risk Level_8]] - `contains` [EXTRACTED]
+- [[2. Use Allowlisting Liberally_8]] - `contains` [EXTRACTED]
+- [[3. Take Screenshots for Audit Trail_8]] - `contains` [EXTRACTED]
+- [[4. Handle CAPTCHAs Gracefully_8]] - `contains` [EXTRACTED]
+- [[5. Never Extract Credentials_8]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_398
+#graphify/document #graphify/EXTRACTED #community/Community_329

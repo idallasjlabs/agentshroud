@@ -1,57 +1,55 @@
 ---
 type: community
-members: 44
+members: 42
 ---
 
 # Community 158
 
-**Members:** 44 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[.is_blocked()]] - code - gateway/proxy/dns_blocklist.py
-- [[.is_blocked()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.setup_method()_3]] - code - gateway/tests/test_dns_blocklist.py
-- [[.stats()]] - code - gateway/proxy/dns_blocklist.py
-- [[.stop()]] - code - gateway/proxy/dns_blocklist.py
-- [[.test_allowlist_overrides_blocklist()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_case_normalization()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_custom_denylist()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_download_failure_falls_back_to_cache()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_download_failure_no_cache_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_download_success_caches_to_disk()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_exact_match()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_hosts_line_without_domain_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_not_blocked()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_parent_allowlist_overrides_grandparent_block()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_parent_domain_wildcard()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_periodic_loop_survives_errors_until_cancelled()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_start_creates_task()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_stats_attributes()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_stats_returns_counts()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_stop_cancels_task()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_system_allowlist()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_trailing_dot_normalization()]] - code - gateway/tests/test_dns_blocklist.py
-- [[.test_update_rebuilds_blocked_domains()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_wildcard_denylist_blocks_subdomains()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Blocklist stub that blocks nothing.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Check if a domain should be blocked.          Checks the domain and all parent d]] - rationale - gateway/proxy/dns_blocklist.py
-- [[DNSBlocklist]] - code - gateway/proxy/dns_blocklist.py
-- [[Domain blocklist with Pi-hole-compatible list parsing.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Lifecycle start_periodic_updates()stop() task management.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[Return blocklist statistics.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Stop periodic updates.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Test DNS Blocklist Suite]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestBlocklistDownload]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestBlocklistUpdate]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestBlocklistWildcardsAndAllowlist]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestIsBlocked]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestLifecycle]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestStats]] - code - gateway/tests/test_dns_blocklist.py
-- [[_BlockNone]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[is_blocked() — exact match, parent-domain wildcard, allowlist, denylist, case.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[stats() returns the expected keys.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[stats() — verify blockedallowlistdenylist counts.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[test_dns_blocklist.py]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_collaborator_file_query_does_not_queue_egress_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_policy_question_with_bare_domain_is_safe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_policy_question_with_url_does_not_queue_preflight()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_policy_question_with_url_no_collaborator_keyword_is_safe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_request_queues_owner_approval_and_pending_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_request_returns_pending_egress_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_web_access_request_without_url_is_restricted_without_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Bare-domain policy questions should be informational, not treated as web…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator URL web-access prompts should queue owner approval and return…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator web requests should return deterministic pending-approval wording.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Conceptual egress-policy questions should get safe info, not hard block.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Conceptual policy questions that mention a URL should not be treated as fetch…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Domain-only web intent should queue owner approval and pending notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Imperative URL requests should queue owner approval and not expose command…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Internal file probes must not be misclassified as egress approval requests.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[URL policy questions without collaborator keyword should still remain…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Web access intent without explicit URL should remain restricted and not queue…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_approval()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_notify()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_notify()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_notify()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_notify()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_send()_19]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_send()_20]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[_fake_send()_21]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_25]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_26]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_27]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_28]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[fake_urlopen()_29]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,22 +59,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 590]]
-- 9 edges to [[_COMMUNITY_Community 452]]
-- 7 edges to [[_COMMUNITY_Community 708]]
-- 5 edges to [[_COMMUNITY_Community 302]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 1069]]
-- 3 edges to [[_COMMUNITY_Community 737]]
-- 3 edges to [[_COMMUNITY_Community 683]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 789]]
-- 1 edge to [[_COMMUNITY_Community 1057]]
-- 1 edge to [[_COMMUNITY_Community 774]]
+- 40 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[DNSBlocklist]] - degree 60, connects to 11 communities
-- [[_BlockNone]] - degree 6, connects to 3 communities
-- [[test_dns_blocklist.py]] - degree 6, connects to 2 communities
-- [[TestBlocklistWildcardsAndAllowlist]] - degree 6, connects to 2 communities
-- [[TestBlocklistDownload]] - degree 6, connects to 2 communities
+- [[.test_collaborator_web_access_imperative_with_url_queues_owner_approval()]] - degree 13, connects to 3 communities
+- [[.test_collaborator_web_access_request_with_bare_domain_queues_owner_approval()]] - degree 13, connects to 3 communities
+- [[.test_collaborator_web_access_policy_question_gets_safe_info_not_blocked()]] - degree 11, connects to 3 communities
+- [[.test_collaborator_web_access_policy_question_with_bare_domain_is_safe()]] - degree 11, connects to 3 communities
+- [[.test_collaborator_web_access_policy_question_with_url_does_not_queue_preflight()]] - degree 11, connects to 3 communities

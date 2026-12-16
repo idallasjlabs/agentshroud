@@ -1,21 +1,16 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 2004
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_dedup_is_per_agent()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_failed_send_is_retried()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_patched_versions_carried_into_result()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_second_check_does_not_resend()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_unreadable_state_file_means_alert_again()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_unwritable_state_file_is_logged_not_raised()]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestUpstreamAlertDedup]] - code - gateway/tests/test_daily_cve_report.py
-- [[The 0605 check and the 0700 GHSA ingest share one diff; an advisory     still]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[.test_raw_web_fetch_json_approval_strips_trailing_punctuation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Trailing punctuation in leaked URL should be normalized before approval check.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[check_async()_42]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +20,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 480]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[TestUpstreamAlertDedup]] - degree 8, connects to 1 community
-- [[.test_patched_versions_carried_into_result()]] - degree 2, connects to 1 community
+- [[.test_raw_web_fetch_json_approval_strips_trailing_punctuation()]] - degree 5, connects to 3 communities

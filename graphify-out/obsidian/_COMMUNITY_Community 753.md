@@ -1,39 +1,30 @@
 ---
 type: community
-members: 26
+members: 17
 ---
 
 # Community 753
 
-**Members:** 26 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[API  Function Reference_5]] - document - .opencode/agents/i-tw.md
-- [[Anti-Patterns to Flag_45]] - document - .opencode/agents/i-tw.md
-- [[Architecture Decision Record (ADR)_5]] - document - .opencode/agents/i-tw.md
-- [[Changelog Entry_5]] - document - .opencode/agents/i-tw.md
-- [[Core Discipline Understand → Structure → Write → Validate_5]] - document - .opencode/agents/i-tw.md
-- [[Dependencies_33]] - document - .opencode/agents/i-tw.md
-- [[Document Structure_5]] - document - .opencode/agents/i-tw.md
-- [[Document-Type Patterns_5]] - document - .opencode/agents/i-tw.md
-- [[Expected output_5]] - document - .opencode/agents/i-tw.md
-- [[Expected ok_5]] - document - .opencode/agents/i-tw.md
-- [[Expected INFO Re-queued 3 jobs_5]] - document - .opencode/agents/i-tw.md
-- [[Formatting_5]] - document - .opencode/agents/i-tw.md
-- [[If not → escalate to field team via ops-alerts_5]] - document - .opencode/agents/i-tw.md
-- [[Query the control DB_5]] - document - .opencode/agents/i-tw.md
-- [[README — Entry Point for a Repo or Service_5]] - document - .opencode/agents/i-tw.md
-- [[Role_213]] - document - .opencode/agents/i-tw.md
-- [[Rules_45]] - document - .opencode/agents/i-tw.md
-- [[Runbook — Operational Decision Tree_5]] - document - .opencode/agents/i-tw.md
-- [[Skill Technical Writer (TW)_5]] - document - .opencode/agents/i-tw.md
-- [[Validation Checklist_17]] - document - .opencode/agents/i-tw.md
-- [[Voice & Tone_5]] - document - .opencode/agents/i-tw.md
-- [[What Belongs Where_5]] - document - .opencode/agents/i-tw.md
-- [[Writing Style Rules_5]] - document - .opencode/agents/i-tw.md
-- [[INFO Extracted 1,204 records → s3my-bucketlanding..._5]] - document - .opencode/agents/i-tw.md
-- [[i-tw_3]] - document - .opencode/agents/i-tw.md
-- [[→ {site site1, test_mode True, output_prefix _testsite1}_5]] - document - .opencode/agents/i-tw.md
+- [[Any_71]] - code
+- [[Downgrade to a previous version. Requires approval_id unless dry_run.]] - rationale - gateway/ingest_api/version_routes.py
+- [[Get the currently installed OpenClaw version.]] - rationale - gateway/ingest_api/version_routes.py
+- [[Get version change history.]] - rationale - gateway/ingest_api/version_routes.py
+- [[List available OpenClaw versions.]] - rationale - gateway/ingest_api/version_routes.py
+- [[Perform security review for a target version (no approval needed).]] - rationale - gateway/ingest_api/version_routes.py
+- [[Request for version change operations.]] - rationale - gateway/ingest_api/version_routes.py
+- [[Upgrade to a target version. Requires approval_id unless dry_run.]] - rationale - gateway/ingest_api/version_routes.py
+- [[VersionRequest]] - code - gateway/ingest_api/version_routes.py
+- [[downgrade_version()]] - code - gateway/ingest_api/version_routes.py
+- [[get_9]] - code
+- [[get_available_versions()]] - code - gateway/ingest_api/version_routes.py
+- [[get_current_version()]] - code - gateway/ingest_api/version_routes.py
+- [[get_version_history()]] - code - gateway/ingest_api/version_routes.py
+- [[post_9]] - code
+- [[review_version()]] - code - gateway/ingest_api/version_routes.py
+- [[upgrade_version()]] - code - gateway/ingest_api/version_routes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,3 +32,20 @@ members: 26
 TABLE source_file, type FROM #community/Community_753
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 1157]]
+- 2 edges to [[_COMMUNITY_Community 1024]]
+- 1 edge to [[_COMMUNITY_Community 1583]]
+- 1 edge to [[_COMMUNITY_Community 1235]]
+- 1 edge to [[_COMMUNITY_Community 1323]]
+- 1 edge to [[_COMMUNITY_Community 1402]]
+- 1 edge to [[_COMMUNITY_Community 1584]]
+
+## Top bridge nodes
+- [[get_version_history()]] - degree 6, connects to 3 communities
+- [[VersionRequest]] - degree 6, connects to 2 communities
+- [[downgrade_version()]] - degree 6, connects to 2 communities
+- [[review_version()]] - degree 6, connects to 2 communities
+- [[upgrade_version()]] - degree 6, connects to 2 communities

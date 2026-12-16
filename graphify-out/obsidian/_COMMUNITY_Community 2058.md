@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # Community 2058
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[6. Firmware]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.1 Toolchain + board support]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.2 Roaming WiFi (join first reachable, skip captive portals)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.3 Join the tailnet (MicroLink)]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.4 Connect to the Voice Gateway]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
-- [[6.5 Audio + display state machine]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[.agentsagentsi-bdd]] - document - .agents/agents/i-bdd.md
+- [[Skill bdd_2]] - document - .agents/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +17,3 @@ members: 6
 TABLE source_file, type FROM #community/Community_2058
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 388]]
-
-## Top bridge nodes
-- [[6. Firmware]] - degree 6, connects to 1 community

@@ -11,9 +11,9 @@ tags:
 # Voice Terminal — ESP32-S3-BOX-3 Integration Guide
 
 ## Connections
-- [[AgentShroud™ README]] - `references` [EXTRACTED]
 - [[Egress Filter  SSRF Protection]] - `references` [EXTRACTED]
 - [[PII Sanitizer (Presidio + regex hybrid)]] - `references` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 - [[docsREADME]] - `references` [EXTRACTED]
 - [[voice-gateway service (ESP32 voice terminal backend)]] - `references` [EXTRACTED]
 

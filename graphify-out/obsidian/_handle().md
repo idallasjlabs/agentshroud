@@ -1,8 +1,8 @@
 ---
-source_file: "docker/bots/hermes/docker_proxy_relay.py"
+source_file: "docker/bots/hermes/dashboard_bridge.py"
 type: "code"
 community: "_handle"
-location: "L62"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,8 +14,10 @@ tags:
 ## Connections
 - [[StreamReader]] - `references` [EXTRACTED]
 - [[StreamWriter]] - `references` [EXTRACTED]
-- [[_pump()]] - `calls` [EXTRACTED]
-- [[docker_proxy_relay.py]] - `contains` [EXTRACTED]
-- [[main()_9]] - `indirect_call` [INFERRED]
+- [[_pipe()]] - `calls` [EXTRACTED]
+- [[_read_request_headers()]] - `calls` [EXTRACTED]
+- [[dashboard_bridge.py]] - `contains` [EXTRACTED]
+- [[main()_3]] - `indirect_call` [INFERRED]
+- [[rewrite_request_headers()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

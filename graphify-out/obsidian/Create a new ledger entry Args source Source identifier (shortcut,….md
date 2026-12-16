@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "ingest_api/config.py"
+community: "DataLedger"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/DataLedger
 ---
 
 # Create a new ledger entry Args: source: Source identifier (shortcut,…
 
 ## Connections
-- [[dot-record()_1]] - `rationale_for` [EXTRACTED]
+- [[dot-record()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/rationale #graphify/EXTRACTED #community/DataLedger

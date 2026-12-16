@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 1064
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[SKILL_244]] - document - skills/openclaw/tmux/SKILL.md
-- [[find-sessions.sh]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[find-sessions.sh script]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[list_sessions()]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[usage()_6]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[usage()_7]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
-- [[wait-for-text.sh]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
-- [[wait-for-text.sh script]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
+- [[BlueBubbles (native macOS iMessage relay)]] - concept - docs/setup/IMESSAGE_STATUS.md
+- [[Current Configuration]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Current State Partially Working]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Current Status Summary]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[IMESSAGE_STATUS]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Next Steps_10]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Option 1 Grant Permissions (NOT RECOMMENDED - Won't Work from Container)]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Option 2 Use BlueBubbles (RECOMMENDED ✅)]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Solutions]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[The Error]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[What This Means_1]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[iMessage Integration Status]] - document - docs/setup/IMESSAGE_STATUS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +27,3 @@ members: 8
 TABLE source_file, type FROM #community/Community_1064
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 428]]
-- 1 edge to [[_COMMUNITY_Community 576]]
-
-## Top bridge nodes
-- [[SKILL_244]] - degree 4, connects to 2 communities

@@ -11,6 +11,6 @@ tags:
 # Dockerfile.gateway vault note
 
 ## Connections
-- [[Security Hardening_2]] - `references` [EXTRACTED]
+- [[Security Hardening]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

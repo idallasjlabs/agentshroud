@@ -1,17 +1,17 @@
 ---
-source_file: "branding/guidelines/brand-guidelines.md"
+source_file: ".agents/agents/i-tw.md"
 type: "document"
-community: "AgentShroud Brand Guidelines"
-location: "L20"
+community: ".agents/agents/i-tw.md"
+location: "L204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/agents/agents/i-twmd
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Brand Personality]] - `contains` [EXTRACTED]
+- [[Writing Style Rules_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd

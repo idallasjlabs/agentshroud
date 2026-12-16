@@ -12,13 +12,13 @@ tags:
 # A2APolicyConfig
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_8]] - `method` [EXTRACTED]
-- [[dot-from_dict()_10]] - `method` [EXTRACTED]
+- [[dot-__init__()_111]] - `calls` [EXTRACTED]
+- [[dot-__post_init__()_3]] - `method` [EXTRACTED]
+- [[dot-from_dict()_6]] - `method` [EXTRACTED]
 - [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
 - [[Declarative A2A security policy. Loaded from the ``a2a_policy`` section of…]] - `rationale_for` [EXTRACTED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
-- [[_base_config()_1]] - `uses` [INFERRED]
+- [[_base_config()]] - `uses` [INFERRED]
 - [[_base_policy_engine()]] - `uses` [INFERRED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[test_a2a_integration.py]] - `imports` [EXTRACTED]

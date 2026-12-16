@@ -17,9 +17,9 @@ members: 13
 - [[Return a runner that looks up (exit_code, output) by host name.]] - rationale - gateway/tests/test_multi_host_test.py
 - [[Run ``command`` on each host via ``runner`` and aggregate the results. A runner…]] - rationale - gateway/tools/multi_host_test.py
 - [[TestRunMultiHost]] - code - gateway/tests/test_multi_host_test.py
-- [[_boom()_1]] - code - gateway/tests/test_multi_host_test.py
+- [[_boom()]] - code - gateway/tests/test_multi_host_test.py
 - [[_fake_runner()]] - code - gateway/tests/test_multi_host_test.py
-- [[_run()_3]] - code - gateway/tests/test_multi_host_test.py
+- [[_run()]] - code - gateway/tests/test_multi_host_test.py
 - [[run_multi_host()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)

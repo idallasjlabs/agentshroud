@@ -1,8 +1,8 @@
 ---
-source_file: ".cursor/agents/i-tdd.md"
+source_file: ".omp/agents/i-tdd.md"
 type: "document"
 community: "Skill: Test-Driven Development (TDD)"
-location: "L47"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED

@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 1098
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AgentShroud Mission Statement (Timestamped)]] - rationale - docs/project/legal/PRIOR-USE.md
-- [[First Use in Commerce (Feb 20, 2026)]] - concept - docs/project/legal/PRIOR-USE.md
-- [[PRIOR-USE]] - document - docs/project/legal/PRIOR-USE.md
-- [[TEAS Plus Filing Process]] - concept - docs/project/legal/USPTO-APPLICATION.md
-- [[USPTO Class 009 Filing (Downloadable Software)]] - concept - docs/project/legal/USPTO-APPLICATION.md
-- [[USPTO Class 042 Filing (ScientificTechnological Services)]] - concept - docs/project/legal/USPTO-APPLICATION.md
-- [[USPTO-APPLICATION]] - document - docs/project/legal/USPTO-APPLICATION.md
+- [[GHSA-58qx-6m8p-wh2j — Slack group DMs skip sender allowlists]] - document - gateway/security/tool_acl.py
+- [[GHSA-7cp7-87pj-p32v — skill dispatch skips owner-only policy]] - document - gateway/security/tool_acl.py
+- [[GHSA-hpg5-cq3m-phqp — agent cron tool reaches operator command jobs]] - document - gateway/security/tool_acl.py
+- [[GHSA-rrxp-5mx8-mvhh — inbound voice calls inherit owner tool authorization]] - document - gateway/security/tool_acl.py
+- [[GHSA-wwcw-jfpp-gpxw — native tools ignore per-chat policy]] - document - gateway/security/tool_acl.py
+- [[Owner-elevation-over-unverified-origin refusal (owner directive 2026-09-15)]] - rationale - gateway/security/tool_acl.py
+- [[ToolACLEnforcer._can_use_tool_impl]] - code - gateway/security/tool_acl.py
+- [[ToolACLEnforcer.can_use_tool]] - code - gateway/security/tool_acl.py
+- [[ToolACLEnforcer.can_use_tool_in_group_context]] - code - gateway/security/tool_acl.py
+- [[TrustManager.get_trust]] - code - gateway/security/trust_manager.py
+- [[TrustManager.is_tool_allowed]] - code - gateway/security/trust_manager.py
+- [[can_use_tool_from_origin]] - code - gateway/security/tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +27,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_1098
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1175]]
-- 1 edge to [[_COMMUNITY_Community 1108]]
-- 1 edge to [[_COMMUNITY_Community 827]]
-
-## Top bridge nodes
-- [[USPTO-APPLICATION]] - degree 6, connects to 2 communities
-- [[PRIOR-USE]] - degree 5, connects to 2 communities

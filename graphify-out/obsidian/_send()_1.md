@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_soc_edge.py"
+source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "SOCWebSocketHandler"
-location: "L696"
+community: "ApprovalRequest"
+location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SOCWebSocketHandler
+  - community/ApprovalRequest
 ---
 
 # _send()
 
 ## Connections
-- [[dot-test_fan_out_honours_edge_subscription()]] - `indirect_call` [INFERRED]
+- [[mock_send_message()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler
+#graphify/code #graphify/INFERRED #community/ApprovalRequest

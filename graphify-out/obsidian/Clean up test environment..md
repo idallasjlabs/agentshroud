@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "TestMemoryLifecycleManager"
-location: "L200"
+community: "TestMemoryIntegrityMonitor"
+location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMemoryLifecycleManager
+  - community/TestMemoryIntegrityMonitor
 ---
 
 # Clean up test environment.
 
 ## Connections
-- [[dot-teardown_method()_6]] - `rationale_for` [EXTRACTED]
+- [[dot-teardown_method()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMemoryLifecycleManager
+#graphify/rationale #graphify/EXTRACTED #community/TestMemoryIntegrityMonitor

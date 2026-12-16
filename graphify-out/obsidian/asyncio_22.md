@@ -1,34 +1,26 @@
 ---
 source_file: ""
 type: "code"
-community: "asyncio"
+community: "test_collaborator_greeter.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/test_collaborator_greeterpy
 ---
 
 # asyncio
 
 ## Connections
-- [[dot-test_add_egress_rule_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_allowlist_persistence()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_once()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_permanent()]] - `references` [EXTRACTED]
-- [[dot-test_approval_flow_session()]] - `references` [EXTRACTED]
-- [[dot-test_approve_endpoint_logic()]] - `references` [EXTRACTED]
-- [[dot-test_cleanup_expired_requests()]] - `references` [EXTRACTED]
-- [[dot-test_denial_flow()]] - `references` [EXTRACTED]
-- [[dot-test_deny_endpoint_logic()]] - `references` [EXTRACTED]
-- [[dot-test_denylist_persistence()]] - `references` [EXTRACTED]
-- [[dot-test_emergency_block_all_denies_requests()]] - `references` [EXTRACTED]
-- [[dot-test_existing_rule_bypass()]] - `references` [EXTRACTED]
-- [[dot-test_get_egress_rules_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_pending_requests_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_remove_egress_rule_endpoint()]] - `references` [EXTRACTED]
-- [[dot-test_rule_management()]] - `references` [EXTRACTED]
-- [[dot-test_session_rules_not_persisted()]] - `references` [EXTRACTED]
-- [[dot-test_timeout_behavior()]] - `references` [EXTRACTED]
-- [[test_egress_approval.py]] - `imports` [EXTRACTED]
+- [[test_bot_isolation()]] - `references` [EXTRACTED]
+- [[test_exception_in_maybe_greet_returns_false()]] - `references` [EXTRACTED]
+- [[test_first_call_sends_greeting_and_persists_state()]] - `references` [EXTRACTED]
+- [[test_first_name_none_uses_there_fallback()]] - `references` [EXTRACTED]
+- [[test_missing_logo_returns_false()]] - `references` [EXTRACTED]
+- [[test_missing_taglines_falls_back_to_default()]] - `references` [EXTRACTED]
+- [[test_random_tagline_pulled_from_file()]] - `references` [EXTRACTED]
+- [[test_repeat_after_24h_greets_again()]] - `references` [EXTRACTED]
+- [[test_repeat_within_24h_is_suppressed()]] - `references` [EXTRACTED]
+- [[test_send_failure_does_not_persist_state()]] - `references` [EXTRACTED]
+- [[test_state_file_corruption_recovers()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy

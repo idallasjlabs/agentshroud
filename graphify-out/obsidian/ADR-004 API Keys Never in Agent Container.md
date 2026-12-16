@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[ADR-004-api-keys-never-in-agent-container]] - `contains` [EXTRACTED]
-- [[Consequences_8]] - `contains` [EXTRACTED]
-- [[Context_13]] - `contains` [EXTRACTED]
-- [[Decision_11]] - `contains` [EXTRACTED]
-- [[Status_11]] - `contains` [EXTRACTED]
+- [[Consequences_4]] - `contains` [EXTRACTED]
+- [[Context_5]] - `contains` [EXTRACTED]
+- [[Decision_5]] - `contains` [EXTRACTED]
+- [[Status_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/ADR-004_API_Keys_Never_in_Agent_Container

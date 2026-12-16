@@ -15,7 +15,7 @@ tags:
 - [[dot-test_stop_cancels_monitor_task_and_idempotent()]] - `method` [EXTRACTED]
 - [[ResourceGuard]] - `uses` [INFERRED]
 - [[The lifespan must stop the background monitor task on shutdown.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_12]] - `references` [EXTRACTED]
+- [[asyncio_7]] - `references` [EXTRACTED]
 - [[test_resource_guard_wiring.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/setup_resource_guard

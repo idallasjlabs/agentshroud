@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/sf.md"
+source_file: ".agents/skills/aws/SKILL.md"
 type: "document"
-community: "Community 1538"
-location: "L9"
+community: "Community 256"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1538
+  - community/Community_256
 ---
 
 # Identity
 
 ## Connections
-- [[Salesforce CLI (`sf`) Agent_5]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps Agent_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1538
+#graphify/document #graphify/EXTRACTED #community/Community_256

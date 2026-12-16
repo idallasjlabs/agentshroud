@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_outbound.py"
+source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_make_sanitizer"
-location: "L2629"
+community: "_wrap_response"
+location: "L5850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/_wrap_response
 ---
 
 # check_async()
 
 ## Connections
-- [[dot-test_raw_web_fetch_json_queues_egress_approval_when_available()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_url_triggers_egress_preflight_approval()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

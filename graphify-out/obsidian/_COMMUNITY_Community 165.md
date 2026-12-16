@@ -1,56 +1,54 @@
 ---
 type: community
-members: 43
+members: 41
 ---
 
 # Community 165
 
-**Members:** 43 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[.__init__()_54]] - code - gateway/proxy/telegram_replay.py
-- [[._conn_ok()]] - code - gateway/proxy/telegram_replay.py
-- [[._init_db()]] - code - gateway/proxy/telegram_replay.py
-- [[.cleanup_if_due()]] - code - gateway/proxy/telegram_replay.py
-- [[.close()_10]] - code - gateway/proxy/telegram_replay.py
-- [[.mark_delivered()]] - code - gateway/proxy/telegram_replay.py
-- [[.pull_undelivered()]] - code - gateway/proxy/telegram_replay.py
-- [[.record_inbound()]] - code - gateway/proxy/telegram_replay.py
-- [[Any_32]] - code - gateway/proxy/telegram_replay.py
-- [[Close the SQLite connection (idempotent).]] - rationale - gateway/proxy/telegram_replay.py
-- [[Exception during cleanup execute must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
-- [[Exception during execute in mark_delivered must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
-- [[Exception during execute in pull_undelivered must return empty list.]] - rationale - gateway/tests/test_telegram_replay.py
-- [[Exception during executemany (valid conn, SQL error) must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
-- [[Mark all updates with update_id  offset as delivered (normal getUpdates ack).]] - rationale - gateway/proxy/telegram_replay.py
-- [[Periodically prune rows older than retention window.]] - rationale - gateway/proxy/telegram_replay.py
-- [[Persist inbound updates so they can be replayed after a crash.]] - rationale - gateway/proxy/telegram_replay.py
-- [[Return undelivered updates older than grace window (avoids replay storms).]] - rationale - gateway/proxy/telegram_replay.py
-- [[SQLite-backed Telegram update store, safe for concurrent asyncio callers.]] - rationale - gateway/proxy/telegram_replay.py
-- [[UpdateReplayBuffer]] - code - gateway/proxy/telegram_replay.py
-- [[_cleanup_call_count_for_next_cleanup()]] - code - gateway/tests/test_telegram_replay.py
-- [[_update()]] - code - gateway/tests/test_telegram_replay.py
-- [[buf()]] - code - gateway/tests/test_telegram_replay.py
-- [[telegram_replay.py]] - code - gateway/proxy/telegram_replay.py
-- [[test_cleanup_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_cleanup_drops_old_rows()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_cleanup_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_cleanup_interval_guard()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_duplicate_record_is_ignored()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_grace_window_excludes_recent()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_mark_delivered_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_mark_delivered_excludes_from_pull()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_mark_delivered_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_multibot_isolation()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_pull_undelivered_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_pull_undelivered_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_pull_undelivered_handles_corrupt_payload()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_record_inbound_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_record_inbound_executemany_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_record_inbound_skips_updates_without_update_id()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_record_then_pull_returns_undelivered()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_sqlite_failure_does_not_raise()]] - code - gateway/tests/test_telegram_replay.py
-- [[test_telegram_replay.py]] - code - gateway/tests/test_telegram_replay.py
+- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_ipv4_mapped_ipv6_blocked()_1]] - code - gateway/tests/test_egress_filter.py
+- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
+- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
+- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
+- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
+- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
+- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
+- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
+- [[TestMonitorMode_1]] - code - gateway/tests/test_egress_filter.py
+- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
+- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,9 +58,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 978]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 137]]
+- 6 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 398]]
 
 ## Top bridge nodes
-- [[UpdateReplayBuffer]] - degree 17, connects to 2 communities
-- [[telegram_replay.py]] - degree 2, connects to 1 community
+- [[_make_filter()]] - degree 32, connects to 4 communities
+- [[TestEnforceMode]] - degree 12, connects to 3 communities
+- [[TestIPRules]] - degree 11, connects to 3 communities
+- [[TestEgressAttempt]] - degree 6, connects to 2 communities
+- [[TestLogging]] - degree 7, connects to 1 community

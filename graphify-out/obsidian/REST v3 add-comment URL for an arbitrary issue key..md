@@ -12,6 +12,6 @@ tags:
 # REST v3 add-comment URL for an arbitrary issue key.
 
 ## Connections
-- [[build_comment_url()_1]] - `rationale_for` [EXTRACTED]
+- [[build_comment_url()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/jira_dev_ticketpy

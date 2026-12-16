@@ -12,6 +12,6 @@ tags:
 # Parse a dotted numeric version to a comparable tuple. A trailing ``-N`` on any…
 
 ## Connections
-- [[parse_version()_1]] - `rationale_for` [EXTRACTED]
+- [[parse_version()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/plan_remediation

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "version_routes.py"
+community: "StatusResponse"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/version_routespy
+  - community/StatusResponse
 ---
 
 # get
 
 ## Connections
-- [[get_available_versions()]] - `references` [EXTRACTED]
-- [[get_current_version()]] - `references` [EXTRACTED]
-- [[get_version_history()]] - `references` [EXTRACTED]
+- [[health_check()_1]] - `references` [EXTRACTED]
+- [[health_check_detail()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/version_routespy
+#graphify/code #graphify/EXTRACTED #community/StatusResponse

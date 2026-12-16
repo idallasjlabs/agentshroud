@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1674
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Cron Agentic AI Threat Intelligence]] - document - docker/bots/openclaw/config/cron/jobs.json
+- [[MCP Tools Usage (MCPM)_1]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[Purpose_124]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[Related Skills_54]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[Usage_64]] - document - docker/config/hermes/skills/i-mcpm/README.md
+- [[hermesskillsi-mcpmREADME]] - document - docker/config/hermes/skills/i-mcpm/README.md
 
 ## Live Query (requires Dataview plugin)
 

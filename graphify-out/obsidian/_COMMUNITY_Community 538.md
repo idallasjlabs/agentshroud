@@ -1,31 +1,35 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 538
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[Blob Wire Format]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Configuration_20]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.__init__(master_secret, secret_path, iterations, key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.decrypt(blob)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.encrypt(data)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.rotate(blobs, new_secret, new_key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Function Details_37]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Key Classes  Functions_40]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Key Rotation Workflow]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Mode Enforce vs Monitor_7]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Purpose_158]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Related_44]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Responsibilities_42]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Threat Model_13]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[_secure_zero(buffer)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[encrypted_store.py_2]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[encrypted_store.py_1]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[ASCII Art (fallback — no renderer available)_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Anti-Patterns to Flag_21]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Architecture (C4  block) — System boundaries and components_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Brand Theme Block (Mermaid)_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Core Discipline Understand → Diagram → Validate → Export_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Data Flow — How data moves and transforms_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Dependencies_12]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Diagram Types and Data Lakehouse Examples_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[ER Diagram — Table relationships and control schema_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[File and Directory Conventions_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Gantt — Daily pipeline schedule_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Online renderer_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Render locally with mmdc_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Rendering and Export_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Role_151]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Rules_23]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Sequence — Order of operations between systems_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Skill Technical Illustrator (TI)_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[State Diagram — Job or process lifecycle_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Validate syntax without exporting_2]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[Validation Checklist_6]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
+- [[openclawskillsi-tiSKILL]] - document - docker/config/openclaw/skills/i-ti/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +37,9 @@ members: 18
 TABLE source_file, type FROM #community/Community_538
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 151]]
+
+## Top bridge nodes
+- [[Skill Technical Illustrator (TI)_2]] - degree 12, connects to 1 community

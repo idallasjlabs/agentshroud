@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/security/outbound_filter.py"
+source_file: "gateway/proxy/sidecar.py"
 type: "code"
-community: ".__init__"
-location: "L471"
+community: "SidecarScanner"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/SidecarScanner
 ---
 
 # .get_stats()
 
 ## Connections
-- [[Any_25]] - `references` [EXTRACTED]
-- [[Get filter statistics.]] - `rationale_for` [EXTRACTED]
-- [[OutboundInfoFilter]] - `method` [EXTRACTED]
+- [[Any_9]] - `references` [EXTRACTED]
+- [[SidecarScanner]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/SidecarScanner

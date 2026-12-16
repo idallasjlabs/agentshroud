@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 618
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Configuration  Environment Variables_31]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Function Details_51]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Key Classes  Functions_54]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Key Rule ID Sets]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Purpose_172]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Related_58]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Responsibilities_56]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Threat Model_27]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Wazuh Level to Severity Mapping]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[generate_summary(alerts)_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[level_to_severity(level)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[parse_alert(raw)_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[read_alerts(alert_dir, since)]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[wazuh_client.py_2]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[wazuh_client.py_1]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[_deliver_utterance()]] - code - firmware/voice-terminal/main/app_main.c
+- [[_on_event()_1]] - code - firmware/voice-terminal/main/ws_client.c
+- [[esp_err_t_3]] - code
+- [[esp_event_base_t]] - code
+- [[rlog_task()]] - code - firmware/voice-terminal/main/app_main.c
+- [[ws_client.c]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_connected()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_create()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_destroy()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_handle_t_1]] - code
+- [[ws_client_send_end()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_send_keepalive()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_send_listen()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_send_listen_resume()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_send_log()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_send_pcm()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_client_send_stop()]] - code - firmware/voice-terminal/main/ws_client.c
+- [[ws_ctrl_cb_t]] - code
+- [[ws_pcm_cb_t]] - code
+- [[ws_state_cb_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +35,16 @@ members: 16
 TABLE source_file, type FROM #community/Community_618
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 173]]
+- 5 edges to [[_COMMUNITY_Community 164]]
+- 3 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+
+## Top bridge nodes
+- [[_deliver_utterance()]] - degree 10, connects to 3 communities
+- [[ws_client.c]] - degree 14, connects to 2 communities
+- [[ws_client_create()]] - degree 7, connects to 2 communities
+- [[rlog_task()]] - degree 4, connects to 2 communities
+- [[ws_client_connected()]] - degree 5, connects to 1 community

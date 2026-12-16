@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 876
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Context_10]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[Deliverable & branch]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[HEXSTRIKE_PROXY_PLAN]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[Known integration gaps to document (not fix in this planning branch)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[Out of scope (explicitly)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[Plan Proxying HexStrike AI MCP Agents via AgentShroud]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[Policy levers to configure (per engagement)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[Proposed architecture]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[The core tension (and its resolution)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[Verification (of the planning deliverable, once implementation begins)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[What already exists (no build needed)]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[.test_allowed_chain_passes()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_analyzer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_rewrite_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_with_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_without_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_cross_user_path_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_isolation_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_own_workspace_path_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypasses_sandbox()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_sandbox_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_unblocked_rewrite_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestFileSandboxStep]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestPathIsolationStep]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestToolChainAnalyzer]] - code - gateway/tests/test_middleware_coverage.py
+- [[_tool_req()]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +30,15 @@ members: 11
 TABLE source_file, type FROM #community/Community_876
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 586]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+
+## Top bridge nodes
+- [[_tool_req()]] - degree 13, connects to 2 communities
+- [[TestFileSandboxStep]] - degree 5, connects to 1 community
+- [[TestToolChainAnalyzer]] - degree 5, connects to 1 community
+- [[TestPathIsolationStep]] - degree 4, connects to 1 community
+- [[.test_owner_bypasses_sandbox()]] - degree 3, connects to 1 community

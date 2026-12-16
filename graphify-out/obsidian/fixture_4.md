@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "app"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/lifespanpy
 ---
 
 # fixture
 
 ## Connections
-- [[client()_2]] - `references` [EXTRACTED]
-- [[sync_client()]] - `references` [EXTRACTED]
+- [[auth_headers()_1]] - `references` [EXTRACTED]
+- [[client()]] - `references` [EXTRACTED]
+- [[test_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

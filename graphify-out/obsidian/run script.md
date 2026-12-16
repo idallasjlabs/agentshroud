@@ -12,7 +12,7 @@ tags:
 # run script
 
 ## Connections
-- [[log()_6]] - `calls` [EXTRACTED]
+- [[log()_4]] - `calls` [EXTRACTED]
 - [[missing()]] - `calls` [EXTRACTED]
 - [[restart()_1]] - `calls` [EXTRACTED]
 - [[run_1]] - `contains` [EXTRACTED]

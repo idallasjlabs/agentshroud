@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[AgentShroud User Guide]] - `contains` [EXTRACTED]
-- [[AgentShroud™ README]] - `references` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_User_Guide

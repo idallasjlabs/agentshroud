@@ -25,8 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_security_regressions_v1_2.py]]
 - 1 edge to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_test_security_regressions_v1_2.py]]
 
 ## Top bridge nodes
 - [[TestCrossBotTrustPivot]] - degree 6, connects to 2 communities

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 1665
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[CVE-2026-9367 — command injection bypass via terminal_tool]] - document - gateway/security/tool_acl.py
+- [[Athena — Knowledge Distiller_7]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Purpose_119]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Related Skills_49]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[Usage_59]] - document - docker/config/hermes/skills/i-athena/README.md
+- [[hermesskillsi-athenaREADME]] - document - docker/config/hermes/skills/i-athena/README.md
 
 ## Live Query (requires Dataview plugin)
 

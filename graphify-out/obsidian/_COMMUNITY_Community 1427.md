@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 1427
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_10_x_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_127_0_0_1_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_169_254_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_192_168_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_decimal_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_hex_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv4_mapped_ipv6_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv4_mapped_ipv6_blocked()_2]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv6_loopback_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_localhost_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_public_ip_allowed()_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestSSRFBlocking]] - code - gateway/tests/test_web_proxy.py
+- [[Agent Files Location]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Built-in Default Agents]] - document - .github/COPILOT_CLI_SETUP.md
+- [[COPILOT_CLI_SETUP]] - document - .github/COPILOT_CLI_SETUP.md
+- [[GitHub Copilot CLI Setup Guide]] - document - .github/COPILOT_CLI_SETUP.md
+- [[MCP Server Integration]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Overview_5]] - document - .github/COPILOT_CLI_SETUP.md
+- [[Questions]] - document - .github/COPILOT_CLI_SETUP.md
+- [[References_1]] - document - .github/COPILOT_CLI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +25,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 2026]]
+- 1 edge to [[_COMMUNITY_Community 1763]]
+- 1 edge to [[_COMMUNITY_Community 1900]]
+- 1 edge to [[_COMMUNITY_Community 2028]]
+- 1 edge to [[_COMMUNITY_Community 2027]]
+- 1 edge to [[_COMMUNITY_Community 1901]]
+- 1 edge to [[_COMMUNITY_Community 1764]]
+- 1 edge to [[_COMMUNITY_Community 1902]]
+- 1 edge to [[_COMMUNITY_Community 2029]]
+- 1 edge to [[_COMMUNITY_Community 1765]]
+- 1 edge to [[_COMMUNITY_Community 1762]]
 
 ## Top bridge nodes
-- [[TestSSRFBlocking]] - degree 18, connects to 3 communities
+- [[GitHub Copilot CLI Setup Guide]] - degree 18, connects to 11 communities

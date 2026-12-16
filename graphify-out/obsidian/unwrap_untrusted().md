@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "Community 24"
+community: "Community 122"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_122
 ---
 
 # unwrap_untrusted()
 
 ## Connections
-- [[.verify()]] - `calls` [EXTRACTED]
-- [[EnvelopeSigner_1]] - `references` [EXTRACTED]
+- [[EnvelopeSigner]] - `references` [EXTRACTED]
 - [[InstructionEnvelope]] - `calls` [EXTRACTED]
 - [[Return ``(content, source)`` if ``wrapped`` is intact and correctly signed.]] - `rationale_for` [EXTRACTED]
 - [[instruction_envelope.py]] - `contains` [EXTRACTED]
@@ -22,4 +21,4 @@ tags:
 - [[test_signature_verifies_and_detects_tampering()]] - `calls` [EXTRACTED]
 - [[test_untrusted_envelope.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_122

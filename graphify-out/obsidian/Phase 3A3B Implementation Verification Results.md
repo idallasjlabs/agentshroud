@@ -12,7 +12,7 @@ tags:
 # Phase 3A/3B Implementation Verification Results
 
 ## Connections
-- [[Container Status_1]] - `contains` [EXTRACTED]
+- [[Container Status]] - `contains` [EXTRACTED]
 - [[Deployment Readiness]] - `contains` [EXTRACTED]
 - [[Files ModifiedCreated]] - `contains` [EXTRACTED]
 - [[Kill Switch Testing]] - `contains` [EXTRACTED]

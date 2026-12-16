@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-agentsskillsi-tiREADME]] - `contains` [EXTRACTED]
-- [[Purpose_176]] - `contains` [EXTRACTED]
-- [[Related Skills_115]] - `contains` [EXTRACTED]
-- [[Usage_132]] - `contains` [EXTRACTED]
+- [[Purpose_189]] - `contains` [EXTRACTED]
+- [[Related Skills_128]] - `contains` [EXTRACTED]
+- [[Usage_142]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Illustrator_i-ti

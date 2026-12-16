@@ -12,7 +12,7 @@ tags:
 # File Formats & Deliverables
 
 ## Connections
-- [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Color Profiles]] - `contains` [EXTRACTED]
 - [[Logo Files]] - `contains` [EXTRACTED]
 

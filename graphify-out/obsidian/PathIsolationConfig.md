@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "ContextGuard"
+community: "PathIsolationManager"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContextGuard
+  - community/PathIsolationManager
 ---
 
 # PathIsolationConfig
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
-- [[dot-__init__()_95]] - `references` [EXTRACTED]
-- [[dot-config()]] - `calls` [EXTRACTED]
-- [[dot-test_custom_config()]] - `calls` [EXTRACTED]
-- [[dot-test_default_config()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_208]] - `calls` [EXTRACTED]
+- [[dot-__init__()_140]] - `references` [EXTRACTED]
+- [[dot-config()_4]] - `calls` [EXTRACTED]
+- [[dot-test_custom_config()_2]] - `calls` [EXTRACTED]
+- [[dot-test_default_config()_6]] - `calls` [EXTRACTED]
 - [[dot-test_path_isolation_instantiates()]] - `calls` [EXTRACTED]
 - [[Configuration for path isolation system.]] - `rationale_for` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
@@ -24,10 +24,10 @@ tags:
 - [[TestPathIsolationConfig]] - `uses` [INFERRED]
 - [[TestPathIsolationManager]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[path_isolation.py]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_path_isolation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContextGuard
+#graphify/code #graphify/EXTRACTED #community/PathIsolationManager

@@ -12,6 +12,6 @@ tags:
 # KeyLeakDetector wiring — stored credential values must never leave the gateway.
 
 ## Connections
-- [[TestKeyLeakDetection_1]] - `rationale_for` [EXTRACTED]
+- [[TestKeyLeakDetection]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/asyncio

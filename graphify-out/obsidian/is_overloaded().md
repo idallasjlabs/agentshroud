@@ -36,8 +36,8 @@ tags:
 - [[dot-test_quota_statuses_not_claimed()]] - `calls` [EXTRACTED]
 - [[dot-test_unrecognized_error_shape_not_flagged()]] - `calls` [EXTRACTED]
 - [[Return (True, provider_overloaded) for a provider capacity-error envelope…]] - `rationale_for` [EXTRACTED]
-- [[_stream()_1]] - `calls` [EXTRACTED]
-- [[llm_proxy.py]] - `imports` [EXTRACTED]
+- [[_stream()]] - `calls` [EXTRACTED]
+- [[llm_proxy.py_2]] - `imports` [EXTRACTED]
 - [[llm_quota_detector.py]] - `contains` [EXTRACTED]
 - [[test_llm_quota_detector.py]] - `imports` [EXTRACTED]
 

@@ -1,21 +1,21 @@
 ---
-source_file: "docker/config/openclaw/skills/i-aws/README.md"
+source_file: "docker/config/hermes/skills/i-aws/README.md"
 type: "document"
-community: "Community 1227"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1227
+  - community/Community_83
 ---
 
 # AWS Cloud Management & FinOps
 
 ## Connections
-- [[Purpose_77]] - `contains` [EXTRACTED]
-- [[README_82]] - `contains` [EXTRACTED]
-- [[Related Skills_98]] - `contains` [EXTRACTED]
-- [[SKILL_152]] - `contains` [EXTRACTED]
-- [[Usage_101]] - `contains` [EXTRACTED]
+- [[Purpose_177]] - `contains` [EXTRACTED]
+- [[Related Skills_119]] - `contains` [EXTRACTED]
+- [[Usage_135]] - `contains` [EXTRACTED]
+- [[hermesskillsi-awsREADME]] - `contains` [EXTRACTED]
+- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1227
+#graphify/document #graphify/EXTRACTED #community/Community_83

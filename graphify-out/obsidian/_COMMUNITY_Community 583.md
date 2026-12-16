@@ -1,29 +1,34 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 583
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AWS Credentials_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub PAT_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[MCP Auth Reset (MCPM-AUTH-RESET)]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_14]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[README_14]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_17]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_18]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_52]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[SKILL_32]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Security Best Practices_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Usage_19]] - document - .agents/skills/i-mcpm-auth-reset/README.md
-- [[Usage_20]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verification Checklist_1]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[When to Invoke_3]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[Tests for scriptscheck_benchmark_regression.py (SCRUM-201). The checker used…]] - rationale - gateway/tests/test_check_benchmark_regression.py
+- [[The shipped baseline must carry every mean key the checker gates on.]] - rationale - gateway/tests/test_check_benchmark_regression.py
+- [[_current()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[_load_checker()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[_run()_13]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[parametrize_26]] - code
+- [[test_baseline_missing_mean_key_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_batch_metric_regression_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_check_benchmark_regression.py]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_empty_current_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_missing_baseline_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_missing_current_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_missing_expected_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_missing_percentile_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_non_numeric_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_percentile_regression_against_recorded_baseline_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_percentiles_without_baseline_are_reported_not_failed()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_real_baseline_has_every_gated_mean_key()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_regression_beyond_threshold_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_regression_just_under_threshold_exits_zero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[test_within_threshold_exits_zero()]] - code - gateway/tests/test_check_benchmark_regression.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +36,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_583
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 288]]
-- 1 edge to [[_COMMUNITY_Community 484]]
-
-## Top bridge nodes
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_1]] - degree 10, connects to 2 communities

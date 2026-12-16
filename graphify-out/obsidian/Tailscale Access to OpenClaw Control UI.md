@@ -18,6 +18,6 @@ tags:
 - [[Option 3 Bind to Tailscale IP Only (Best Balance)]] - `contains` [EXTRACTED]
 - [[TAILSCALE_SETUP]] - `contains` [EXTRACTED]
 - [[Tailscale ACLs (Recommended)]] - `contains` [EXTRACTED]
-- [[Verification_18]] - `contains` [EXTRACTED]
+- [[Verification_13]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/docs/READMEmd

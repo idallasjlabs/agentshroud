@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/SKILL.md"
+source_file: ".omp/agents/graphify.md"
 type: "document"
-community: "Community 374"
-location: "L561"
+community: "Community 593"
+location: "L363"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_593
 ---
 
 # Interpreter guard for subcommands
 
 ## Connections
-- [[graphify_10]] - `contains` [EXTRACTED]
+- [[graphify_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_374
+#graphify/document #graphify/EXTRACTED #community/Community_593

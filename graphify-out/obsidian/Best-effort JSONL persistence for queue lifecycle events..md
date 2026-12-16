@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "._append_audit_event"
+community: "ApprovalQueueConfig"
 location: "L397"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_append_audit_event
+  - community/ApprovalQueueConfig
 ---
 
 # Best-effort JSONL persistence for queue lifecycle events.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_append_audit_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_append_audit_event
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalQueueConfig

@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[A. AWS Glue Jobs_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[B. AWS Step Functions_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[C. AWS Athena_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[F. IAM Policies_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[G. Tailscale  Network_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[General Rules_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H. Service Control for Production Testing_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.1 Pause Glue Jobs Before Testing_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.2 Pause Step Functions Before Testing_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.3 Database Tables for Test Data_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[H.4 Cleanup Verification Checklist_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Objective_7]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Output Format_75]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Role_164]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Skill Quality Assurance (QA)_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[Testing Hierarchy_1]] - document - docker/config/hermes/skills/i-qa/SKILL.md
-- [[hermesskillsi-qaSKILL]] - document - docker/config/hermes/skills/i-qa/SKILL.md
+- [[dot-agentsagentsi-qa]] - document - .agents/agents/i-qa.md
+- [[A. AWS Glue Jobs]] - document - .agents/agents/i-qa.md
+- [[B. AWS Step Functions]] - document - .agents/agents/i-qa.md
+- [[C. AWS Athena]] - document - .agents/agents/i-qa.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)]] - document - .agents/agents/i-qa.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)]] - document - .agents/agents/i-qa.md
+- [[F. IAM Policies]] - document - .agents/agents/i-qa.md
+- [[G. Tailscale  Network]] - document - .agents/agents/i-qa.md
+- [[General Rules]] - document - .agents/agents/i-qa.md
+- [[H. Service Control for Production Testing]] - document - .agents/agents/i-qa.md
+- [[H.1 Pause Glue Jobs Before Testing]] - document - .agents/agents/i-qa.md
+- [[H.2 Pause Step Functions Before Testing]] - document - .agents/agents/i-qa.md
+- [[H.3 Database Tables for Test Data]] - document - .agents/agents/i-qa.md
+- [[H.4 Cleanup Verification Checklist]] - document - .agents/agents/i-qa.md
+- [[Objective_8]] - document - .agents/agents/i-qa.md
+- [[Output Format_73]] - document - .agents/agents/i-qa.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT]] - document - .agents/agents/i-qa.md
+- [[Role_187]] - document - .agents/agents/i-qa.md
+- [[Skill Quality Assurance (QA)]] - document - .agents/agents/i-qa.md
+- [[Testing Hierarchy]] - document - .agents/agents/i-qa.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,9 +35,3 @@ members: 20
 TABLE source_file, type FROM #community/Production_Testing_Procedures____NO_SEPARATE_DEV_ENVIRONMENT
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Skill Quality Assurance (QA)_1]] - degree 7, connects to 1 community

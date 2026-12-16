@@ -10,7 +10,7 @@ members: 30
 ## Members
 - [[GO — Continue Development]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[1. Accomplishments This Phase (Feb 25 – Mar 3)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
-- [[2. Security Value Audit_2]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[2. Security Value Audit_1]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[3. Brutally Honest Self-Assessment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[4. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 - [[5. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-03-03.md

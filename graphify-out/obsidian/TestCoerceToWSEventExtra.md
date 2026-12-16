@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "_coerce_to_ws_event"
+community: "soc/models.py"
 location: "L541"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_coerce_to_ws_event
+  - community/soc/modelspy
 ---
 
 # TestCoerceToWSEventExtra
@@ -20,9 +20,9 @@ tags:
 - [[dot-test_type_mapping()]] - `method` [EXTRACTED]
 - [[dot-test_unknown_severity_defaults_to_info()]] - `method` [EXTRACTED]
 - [[dot-test_wsevent_passthrough()]] - `method` [EXTRACTED]
-- [[Severity]] - `uses` [INFERRED]
+- [[Severity_1]] - `uses` [INFERRED]
 - [[WSEvent]] - `uses` [INFERRED]
 - [[WSEventType]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_coerce_to_ws_event
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

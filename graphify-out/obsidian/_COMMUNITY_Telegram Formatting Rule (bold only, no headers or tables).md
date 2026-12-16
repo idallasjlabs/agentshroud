@@ -28,10 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
+- 4 edges to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
 - 1 edge to [[_COMMUNITY_AgentShroud Changelog]]
 - 1 edge to [[_COMMUNITY_OpenClaw Cron Jobs Reference & Recreation Guide]]
-- 1 edge to [[_COMMUNITY_Prompt Daily Component Health Digest]]
 
 ## Top bridge nodes
 - [[OpenClaw cron AgentShroud Weekly Summary]] - degree 4, connects to 2 communities
