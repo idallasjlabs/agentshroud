@@ -12,12 +12,12 @@ tags:
 # StdioConnection
 
 ## Connections
-- [[dot-__init__()_95]] - `method` [EXTRACTED]
+- [[dot-__init__()_94]] - `method` [EXTRACTED]
 - [[dot-get_or_create()]] - `calls` [EXTRACTED]
 - [[dot-is_running()]] - `method` [EXTRACTED]
 - [[dot-send_request()_2]] - `method` [EXTRACTED]
 - [[dot-start()]] - `method` [EXTRACTED]
-- [[dot-stop()_5]] - `method` [EXTRACTED]
+- [[dot-stop()_4]] - `method` [EXTRACTED]
 - [[dot-test_start_send_and_stop()]] - `calls` [EXTRACTED]
 - [[dot-test_start_without_env_passes_none()]] - `calls` [EXTRACTED]
 - [[dot-test_stop_kills_on_wait_timeout()]] - `calls` [EXTRACTED]

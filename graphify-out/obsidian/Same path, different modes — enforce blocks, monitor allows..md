@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestFileSandbox"
+community: "FileSandbox"
 location: "L590"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestFileSandbox
+  - community/FileSandbox
 ---
 
 # Same path, different modes — enforce blocks, monitor allows.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_enforce_vs_monitor_contrast()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestFileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

@@ -12,8 +12,8 @@ tags:
 # SkillGuardBlocked
 
 ## Connections
-- [[dot-__init__()_43]] - `method` [EXTRACTED]
-- [[Exception_5]] - `inherits` [EXTRACTED]
+- [[dot-__init__()_36]] - `method` [EXTRACTED]
+- [[Exception_4]] - `inherits` [EXTRACTED]
 - [[Raised when SkillGuard blocks a dangerous skill tree before deploy.]] - `rationale_for` [EXTRACTED]
 - [[_skills_reload_impl()]] - `calls` [EXTRACTED]
 - [[api.py_2]] - `contains` [EXTRACTED]

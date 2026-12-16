@@ -12,8 +12,8 @@ tags:
 # SCLCaller
 
 ## Connections
-- [[dot-__init__()_174]] - `method` [EXTRACTED]
-- [[dot-is_group_admin()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_171]] - `method` [EXTRACTED]
+- [[dot-is_group_admin()]] - `method` [EXTRACTED]
 - [[dot-is_owner()_5]] - `method` [EXTRACTED]
 - [[dot-require()_1]] - `method` [EXTRACTED]
 - [[dot-test_get_caller_passthrough()]] - `calls` [EXTRACTED]
@@ -121,7 +121,7 @@ tags:
 - [[trigger_cve_report()]] - `uses` [INFERRED]
 - [[unpause_collaborator_endpoint()]] - `uses` [INFERRED]
 - [[update_display_name()]] - `uses` [INFERRED]
-- [[update_service()_1]] - `uses` [INFERRED]
+- [[update_service()]] - `uses` [INFERRED]
 - [[upgrade_bot()_1]] - `uses` [INFERRED]
 - [[upgrade_gateway()]] - `uses` [INFERRED]
 - [[upgrade_hermes()]] - `uses` [INFERRED]

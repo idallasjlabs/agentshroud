@@ -1,23 +1,22 @@
 ---
-source_file: "gateway/soc/models.py"
+source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
-location: "L84"
+community: "ApprovalMode"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/ApprovalMode
 ---
 
 # RiskLevel
 
 ## Connections
-- [[Enum_28]] - `inherits` [EXTRACTED]
-- [[TestEgressRequest]] - `uses` [INFERRED]
-- [[TestEgressRequestModel]] - `uses` [INFERRED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
-- [[str_15]] - `inherits` [EXTRACTED]
-- [[test_soc_egress.py]] - `imports` [EXTRACTED]
-- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[dot-_assess_risk()]] - `references` [EXTRACTED]
+- [[Enum_42]] - `inherits` [EXTRACTED]
+- [[Risk assessment levels for egress requests.]] - `rationale_for` [EXTRACTED]
+- [[TestEgressApprovalQueue]] - `uses` [INFERRED]
+- [[egress_approval.py]] - `contains` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/ApprovalMode

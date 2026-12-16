@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "rationale"
-community: "tool_result_injection.py"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L246"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/tool_result_injectionpy
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # Scan tool result content for injection attempts. Args: tool_name: Name of the…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-scan_tool_result()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/tool_result_injectionpy
+#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

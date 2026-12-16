@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "MiddlewareManager"
+community: "BaseModel"
 location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/BaseModel
 ---
 
 # SSHExecRequest
 
 ## Connections
-- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[Request to execute an SSH command]] - `rationale_for` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports` [EXTRACTED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
 - [[ssh_exec()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/BaseModel

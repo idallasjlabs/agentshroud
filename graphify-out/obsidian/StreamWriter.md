@@ -11,7 +11,7 @@ tags:
 # StreamWriter
 
 ## Connections
-- [[_handle()_2]] - `references` [EXTRACTED]
-- [[_pipe()_2]] - `references` [EXTRACTED]
+- [[_handle()]] - `references` [EXTRACTED]
+- [[_pipe()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_handle

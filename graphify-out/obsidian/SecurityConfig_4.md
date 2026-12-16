@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "SecurityConfig"
+community: "test_all_modules_enforce.py"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityConfig
+  - community/test_all_modules_enforcepy
 ---
 
 # SecurityConfig
@@ -28,7 +28,7 @@ tags:
 - [[dot-test_security_config_pii_sanitizer_enforce()]] - `calls` [EXTRACTED]
 - [[dot-test_security_config_prompt_guard_enforce()]] - `calls` [EXTRACTED]
 - [[dot-test_security_config_subagent_monitor_enforce()]] - `calls` [EXTRACTED]
-- [[BaseModel_13]] - `inherits` [EXTRACTED]
+- [[BaseModel_1]] - `inherits` [EXTRACTED]
 - [[Complete security configuration]] - `rationale_for` [EXTRACTED]
 - [[TestEnforceDefaults]] - `uses` [INFERRED]
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
@@ -37,4 +37,4 @@ tags:
 - [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityConfig
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

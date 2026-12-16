@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "SharedMemoryManager"
+community: "RBACConfig"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SharedMemoryManager
+  - community/RBACConfig
 ---
 
 # SharedMemoryManager
@@ -27,9 +27,9 @@ tags:
 - [[TestPrivateContentDetection]] - `uses` [INFERRED]
 - [[get_group_memory()]] - `uses` [INFERRED]
 - [[group_workspace.py]] - `imports` [EXTRACTED]
+- [[shared_memory()]] - `uses` [INFERRED]
 - [[shared_memory()_2]] - `uses` [INFERRED]
 - [[shared_memory()_1]] - `uses` [INFERRED]
-- [[shared_memory()]] - `uses` [INFERRED]
 - [[shared_memory.py]] - `contains` [EXTRACTED]
 - [[smm()]] - `uses` [INFERRED]
 - [[smm()_1]] - `uses` [INFERRED]
@@ -40,4 +40,4 @@ tags:
 - [[test_shared_memory.py]] - `imports` [EXTRACTED]
 - [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager
+#graphify/code #graphify/EXTRACTED #community/RBACConfig

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "lifespan.py"
+community: "parse_clamscan_output"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/parse_clamscan_output
 ---
 
 # Save a ClamAV report to the log directory.
 
 ## Connections
-- [[save_report()]] - `rationale_for` [EXTRACTED]
+- [[save_report()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/parse_clamscan_output

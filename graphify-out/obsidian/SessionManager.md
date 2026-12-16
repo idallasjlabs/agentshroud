@@ -12,8 +12,8 @@ tags:
 # SessionManager
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
-- [[dot-__init__()_165]] - `method` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
+- [[dot-__init__()_162]] - `method` [EXTRACTED]
 - [[dot-_fingerprint()]] - `method` [EXTRACTED]
 - [[dot-cleanup_expired()_2]] - `method` [EXTRACTED]
 - [[dot-create_session()]] - `method` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[dot-validate_session()]] - `method` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[TestInstructionNonce]] - `uses` [INFERRED]
-- [[TestRateLimiting_1]] - `uses` [INFERRED]
+- [[TestRateLimiting]] - `uses` [INFERRED]
 - [[TestSessionCleanup]] - `uses` [INFERRED]
 - [[TestSessionValidation]] - `uses` [INFERRED]
 - [[manager()_4]] - `uses` [INFERRED]

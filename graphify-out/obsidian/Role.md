@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "RBACConfig"
+community: "Role"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Role
 ---
 
 # Role
 
 ## Connections
-- [[dot-__init__()_174]] - `references` [EXTRACTED]
+- [[dot-__init__()_171]] - `references` [EXTRACTED]
 - [[dot-_build_permission_matrix()]] - `references` [EXTRACTED]
 - [[dot-_build_tool_permissions()]] - `references` [EXTRACTED]
 - [[dot-audit_privilege_change()]] - `references` [EXTRACTED]
@@ -69,4 +69,4 @@ tags:
 - [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Role

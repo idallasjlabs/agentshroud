@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "AgentTarget"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/AgentTarget
 ---
 
 # RouterError
 
 ## Connections
 - [[dot-resolve_target()]] - `calls` [EXTRACTED]
-- [[Exception_21]] - `inherits` [EXTRACTED]
+- [[Exception_10]] - `inherits` [EXTRACTED]
 - [[Raised when no valid routing target found]] - `rationale_for` [EXTRACTED]
 - [[ingest_apirouter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

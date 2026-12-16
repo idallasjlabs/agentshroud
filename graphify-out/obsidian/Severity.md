@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-severity()]] - `references` [EXTRACTED]
-- [[IntEnum_2]] - `inherits` [EXTRACTED]
+- [[IntEnum_1]] - `inherits` [EXTRACTED]
 - [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - `rationale_for` [EXTRACTED]
 - [[TestAggregation]] - `uses` [INFERRED]
 - [[TestCleanSkill]] - `uses` [INFERRED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "rationale"
-community: "PromptGuard"
+community: "TestMultilingualInjection"
 location: "L49"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/TestMultilingualInjection
 ---
 
 # Test Portuguese injection detection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_tier1_portuguese_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/TestMultilingualInjection
