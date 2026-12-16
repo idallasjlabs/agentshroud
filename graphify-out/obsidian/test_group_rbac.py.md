@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "GroupRoleResolver"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/GroupRoleResolver
 ---
 
 # test_group_rbac.py
@@ -25,13 +25,13 @@ tags:
 - [[ToolACLConfig]] - `imports` [EXTRACTED]
 - [[ToolACLEnforcer]] - `imports` [EXTRACTED]
 - [[acl_config()]] - `contains` [EXTRACTED]
-- [[enforcer()_1]] - `contains` [EXTRACTED]
+- [[enforcer()_2]] - `contains` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[group_rbac.py]] - `imports_from` [EXTRACTED]
 - [[group_role_resolver()]] - `contains` [EXTRACTED]
-- [[rbac()_2]] - `contains` [EXTRACTED]
+- [[rbac()_4]] - `contains` [EXTRACTED]
 - [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[teams()_2]] - `contains` [EXTRACTED]
 - [[tool_acl.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver

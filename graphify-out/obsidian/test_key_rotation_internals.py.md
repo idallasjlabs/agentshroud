@@ -28,6 +28,6 @@ tags:
 - [[_old_cred()]] - `contains` [EXTRACTED]
 - [[key_rotation.py]] - `imports_from` [EXTRACTED]
 - [[key_rotation_config.py]] - `imports_from` [EXTRACTED]
-- [[manager()_1]] - `contains` [EXTRACTED]
+- [[manager()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KeyRotationManager

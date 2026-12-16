@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
+community: "ObsidianVault"
 location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/ObsidianVault
 ---
 
 # test_read_guard_refuses_hidden_and_traversal()
@@ -15,4 +15,4 @@ tags:
 - [[assert_vault_readable()]] - `calls` [EXTRACTED]
 - [[test_edge_obsidian_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/ObsidianVault

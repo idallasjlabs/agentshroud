@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_config.py"
 type: "code"
-community: "TeamsConfig"
+community: "GroupConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupConfig
 ---
 
 # test_group_config.py
@@ -24,6 +24,6 @@ tags:
 - [[Tests for group_config.py — V9-4A TeamsConfig, GroupConfig, ProjectConfig.]] - `rationale_for` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 - [[persist_user_collab_mode()]] - `imports` [EXTRACTED]
-- [[teams()_1]] - `contains` [EXTRACTED]
+- [[teams()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/GroupConfig

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A modelpipeline warm-up failure at startup must NOT down the gateway.…]] - `rationale_for` [EXTRACTED]
-- [[_boom()_9]] - `indirect_call` [INFERRED]
+- [[_boom()_11]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

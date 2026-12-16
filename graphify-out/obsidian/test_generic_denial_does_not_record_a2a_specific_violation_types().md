@@ -20,7 +20,7 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[_StubForwarder_2]] - `calls` [EXTRACTED]
 - [[_jsonrpc()_2]] - `calls` [EXTRACTED]
-- [[asyncio_73]] - `references` [EXTRACTED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

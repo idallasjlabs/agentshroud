@@ -17,7 +17,7 @@ tags:
 - [[_StubForwarder_1]] - `references` [EXTRACTED]
 - [[_base_policy_engine()]] - `calls` [EXTRACTED]
 - [[_jsonrpc()]] - `calls` [EXTRACTED]
-- [[asyncio_53]] - `references` [EXTRACTED]
+- [[asyncio_51]] - `references` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AProxy

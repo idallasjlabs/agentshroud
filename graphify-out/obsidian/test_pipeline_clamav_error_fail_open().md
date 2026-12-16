@@ -17,7 +17,7 @@ tags:
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[_b64_payload()]] - `calls` [EXTRACTED]
 - [[_make_pipeline()]] - `calls` [EXTRACTED]
-- [[asyncio_7]] - `references` [EXTRACTED]
+- [[asyncio_6]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_clamav_pipelinepy

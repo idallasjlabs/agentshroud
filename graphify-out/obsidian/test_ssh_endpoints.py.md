@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "test_security_integration.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_security_integrationpy
 ---
 
 # test_ssh_endpoints.py
@@ -40,9 +40,9 @@ tags:
 - [[ledger.py_2]] - `imports_from` [EXTRACTED]
 - [[proxy.py]] - `imports_from` [EXTRACTED]
 - [[queue.py]] - `imports_from` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[ssh_config()]] - `contains` [EXTRACTED]
 - [[ssh_config.py_2]] - `imports_from` [EXTRACTED]
 - [[test_config_with_ssh()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

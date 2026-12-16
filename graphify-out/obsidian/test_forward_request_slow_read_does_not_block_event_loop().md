@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A real production incident a stalled chunked response from a local model…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_81]] - `references` [EXTRACTED]
+- [[asyncio_84]] - `references` [EXTRACTED]
 - [[canary()_1]] - `contains` [EXTRACTED]
 - [[close()_5]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_83]] - `contains` [EXTRACTED]

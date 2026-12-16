@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalRequest]] - `uses` [INFERRED]
 - [[Test submitting an approval request]] - `rationale_for` [EXTRACTED]
-- [[asyncio_35]] - `references` [EXTRACTED]
+- [[asyncio_33]] - `references` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ApprovalRequest

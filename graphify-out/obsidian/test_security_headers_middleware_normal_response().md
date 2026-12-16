@@ -12,7 +12,7 @@ tags:
 # test_security_headers_middleware_normal_response()
 
 ## Connections
-- [[asyncio_44]] - `references` [EXTRACTED]
+- [[asyncio_43]] - `references` [EXTRACTED]
 - [[mock_call_next()_4]] - `contains` [EXTRACTED]
 - [[mock_call_next()_3]] - `indirect_call` [INFERRED]
 - [[security_headers_middleware adds expected security headers.]] - `rationale_for` [EXTRACTED]

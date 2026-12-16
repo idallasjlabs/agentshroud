@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test global exception handler]] - `rationale_for` [EXTRACTED]
-- [[asyncio_44]] - `references` [EXTRACTED]
+- [[asyncio_43]] - `references` [EXTRACTED]
 - [[global_exception_handler()]] - `calls` [EXTRACTED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e.py"
 type: "code"
-community: "lifespan.py"
+community: "test_e2e.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/test_e2epy
 ---
 
 # test_forward_pii_sanitized_and_ledger_entry()
@@ -16,7 +16,7 @@ tags:
 - [[Forward content → PII sanitized → ledger entry created → event bus fired.]] - `rationale_for` [EXTRACTED]
 - [[Role]] - `uses` [INFERRED]
 - [[TrustLevel]] - `uses` [INFERRED]
-- [[asyncio_5]] - `references` [EXTRACTED]
+- [[asyncio_83]] - `references` [EXTRACTED]
 - [[test_e2e.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

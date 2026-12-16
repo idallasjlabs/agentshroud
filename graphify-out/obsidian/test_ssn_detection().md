@@ -12,7 +12,7 @@ tags:
 # test_ssn_detection()
 
 ## Connections
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_12]] - `references` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_sanitizerpy

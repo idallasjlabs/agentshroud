@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[ForwardError]] - `uses` [INFERRED]
-- [[asyncio_34]] - `references` [EXTRACTED]
+- [[asyncio_32]] - `references` [EXTRACTED]
 - [[mock_stream()_9]] - `contains` [EXTRACTED]
 - [[mock_stream()_11]] - `indirect_call` [INFERRED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]

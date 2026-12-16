@@ -16,7 +16,7 @@ tags:
 - [[ApprovalRequest]] - `imports` [EXTRACTED]
 - [[ForwardRequest]] - `imports` [EXTRACTED]
 - [[Simplified unit tests for main.py to achieve 90% coverage Focuses on easily…]] - `rationale_for` [EXTRACTED]
-- [[fastapi_2]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[global_exception_handler()]] - `imports` [EXTRACTED]
 - [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]

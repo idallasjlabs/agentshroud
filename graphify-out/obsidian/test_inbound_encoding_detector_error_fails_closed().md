@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ws_e_rt2_inbound_encoding.py"
 type: "code"
-community: "test_e2e_proxy.py"
+community: "test_ws_e_rt2_inbound_encoding.py"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_e2e_proxypy
+  - community/test_ws_e_rt2_inbound_encodingpy
 ---
 
 # test_inbound_encoding_detector_error_fails_closed()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[EncodingDetector]] - `uses` [INFERRED]
 - [[If the encoding detector raises, non-owner traffic is blocked (fail-closed).]] - `rationale_for` [EXTRACTED]
-- [[_make_pipeline()_3]] - `calls` [EXTRACTED]
+- [[_make_pipeline()_4]] - `calls` [EXTRACTED]
 - [[analyze()_1]] - `contains` [EXTRACTED]
-- [[asyncio_29]] - `references` [EXTRACTED]
+- [[asyncio_72]] - `references` [EXTRACTED]
 - [[test_ws_e_rt2_inbound_encoding.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy
+#graphify/code #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy

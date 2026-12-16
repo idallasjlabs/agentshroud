@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "code"
-community: "test_security.py"
+community: "ForwardRequest"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_securitypy
+  - community/ForwardRequest
 ---
 
 # test_shortcut_content_types_accepted()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Every content_type an iOS Shortcut can emit is accepted with source=shortcut. -…]] - `rationale_for` [EXTRACTED]
 - [[ForwardRequest]] - `uses` [INFERRED]
-- [[parametrize_7]] - `references` [EXTRACTED]
+- [[parametrize_5]] - `references` [EXTRACTED]
 - [[test_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_securitypy
+#graphify/code #graphify/EXTRACTED #community/ForwardRequest

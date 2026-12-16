@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "test_filter_xml_blocks.py"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/test_filter_xml_blockspy
 ---
 
 # test_strips_leading_trailing_whitespace()
@@ -15,4 +15,4 @@ tags:
 - [[Result is stripped of leadingtrailing whitespace.]] - `rationale_for` [EXTRACTED]
 - [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/test_filter_xml_blockspy

@@ -19,7 +19,7 @@ tags:
 - [[HermesA2AForwarder]] - `uses` [INFERRED]
 - [[Negative control for the SSRF suite above — a genuinely public callback URL…]] - `rationale_for` [EXTRACTED]
 - [[_jsonrpc()_1]] - `calls` [EXTRACTED]
-- [[asyncio_72]] - `references` [EXTRACTED]
+- [[asyncio_74]] - `references` [EXTRACTED]
 - [[test_a2a_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2APolicyConfig

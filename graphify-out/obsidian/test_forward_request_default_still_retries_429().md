@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Without the interactive flag the 3-retry loop is unchanged (guards the hermes-…]] - `rationale_for` [EXTRACTED]
 - [[_no_sleep()]] - `indirect_call` [INFERRED]
-- [[asyncio_81]] - `references` [EXTRACTED]
+- [[asyncio_84]] - `references` [EXTRACTED]
 - [[fake_urlopen()_80]] - `contains` [EXTRACTED]
 - [[fake_urlopen()_81]] - `indirect_call` [INFERRED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "test_security_audit.py"
+community: "test_security_integration.py"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_security_integrationpy
 ---
 
 # test_full_pipeline_clean_message()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Clean message flows through entire pipeline without issues.]] - `rationale_for` [EXTRACTED]
 - [[EgressAction]] - `uses` [INFERRED]
-- [[asyncio_8]] - `references` [EXTRACTED]
+- [[asyncio_87]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

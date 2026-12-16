@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[Live regression 2026-08-07 Hermes's own internal LLM failover (Anthropic…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_34]] - `references` [EXTRACTED]
+- [[asyncio_32]] - `references` [EXTRACTED]
 - [[mock_stream()_10]] - `contains` [EXTRACTED]
 - [[mock_stream()_11]] - `indirect_call` [INFERRED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
