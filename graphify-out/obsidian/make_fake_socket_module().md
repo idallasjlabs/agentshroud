@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "test_dns_canvas_coverage.py"
+community: "make_fake_socket_module"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dns_canvas_coveragepy
+  - community/make_fake_socket_module
 ---
 
 # make_fake_socket_module()
@@ -23,4 +23,4 @@ tags:
 - [[settimeout()]] - `contains` [EXTRACTED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dns_canvas_coveragepy
+#graphify/code #graphify/EXTRACTED #community/make_fake_socket_module

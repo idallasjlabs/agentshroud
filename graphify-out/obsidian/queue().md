@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ApprovalQueue]] - `uses` [INFERRED]
 - [[ApprovalQueueConfig]] - `uses` [INFERRED]
-- [[fixture_20]] - `references` [EXTRACTED]
+- [[fixture_16]] - `references` [EXTRACTED]
 - [[test_approval_stress.py]] - `contains` [EXTRACTED]
 - [[test_full_oauth_and_tool_calls_with_sdk_client()]] - `indirect_call` [INFERRED]
 

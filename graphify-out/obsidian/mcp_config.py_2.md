@@ -12,7 +12,7 @@ tags:
 # mcp_config.py
 
 ## Connections
-- [[Enum_17]] - `imports_from` [EXTRACTED]
+- [[Enum_16]] - `imports_from` [EXTRACTED]
 - [[MCPProxyConfig]] - `contains` [EXTRACTED]
 - [[MCPServerConfig]] - `contains` [EXTRACTED]
 - [[MCPToolConfig]] - `contains` [EXTRACTED]

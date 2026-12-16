@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "a2a_policy.py"
+community: "test_module_stats.py"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/a2a_policypy
+  - community/test_module_statspy
 ---
 
 # record_decision()
 
 ## Connections
 - [[dot-_audit()]] - `calls` [EXTRACTED]
-- [[dot-can_use_tool()]] - `calls` [EXTRACTED]
+- [[dot-can_use_tool()_1]] - `calls` [EXTRACTED]
 - [[dot-can_use_tool_from_origin()]] - `calls` [EXTRACTED]
 - [[dot-check()]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_1]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[test_module_stats.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/a2a_policypy
+#graphify/code #graphify/EXTRACTED #community/test_module_statspy

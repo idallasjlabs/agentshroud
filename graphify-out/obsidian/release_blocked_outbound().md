@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "AuthRequired"
+community: "ingest_api/main.py"
 location: "L2254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/ingest_api/mainpy
 ---
 
 # release_blocked_outbound()
@@ -18,4 +18,4 @@ tags:
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[post]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuthRequired
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

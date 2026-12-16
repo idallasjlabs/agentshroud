@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "StatusResponse"
+community: "BaseModel"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StatusResponse
+  - community/BaseModel
 ---
 
 # health_check()
@@ -16,4 +16,4 @@ tags:
 - [[get_7]] - `references` [EXTRACTED]
 - [[health.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StatusResponse
+#graphify/code #graphify/EXTRACTED #community/BaseModel

@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/check_benchmark_regression.py"
+source_file: "scripts/gemini-review.py"
 type: "code"
-community: "check_benchmark_regression.py"
-location: "L141"
+community: "gemini-review.py"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_benchmark_regressionpy
+  - community/gemini-reviewpy
 ---
 
 # main()
 
 ## Connections
-- [[check()]] - `calls` [EXTRACTED]
-- [[check_benchmark_regression.py]] - `contains` [EXTRACTED]
+- [[call_gemini()]] - `calls` [EXTRACTED]
+- [[gemini-review.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/gemini-reviewpy

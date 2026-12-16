@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "soc/models.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/soc/modelspy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_engine_health_mapping()]] - `references` [EXTRACTED]
-- [[dot-test_engine_status_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_string_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_type_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/soc/modelspy

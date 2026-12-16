@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_v1_models_synthetic.py"
+community: "app"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_v1_models_syntheticpy
+  - community/app
 ---
 
 # parametrize
 
 ## Connections
-- [[test_v1_models_get_returns_synthetic_200()]] - `references` [EXTRACTED]
+- [[test_endpoint_survives_adversarial_body()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_v1_models_syntheticpy
+#graphify/code #graphify/EXTRACTED #community/app

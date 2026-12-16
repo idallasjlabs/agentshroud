@@ -1,19 +1,20 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "scripts/generate-job-schedule.py"
 type: "code"
-community: "SecureBrowser"
-location: "L409"
+community: "generate-job-schedule.py"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/generate-job-schedulepy
 ---
 
 # main()
 
 ## Connections
-- [[CLI interface for SecureBrowser]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser]] - `calls` [EXTRACTED]
-- [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
+- [[generate-job-schedule.py]] - `contains` [EXTRACTED]
+- [[load_hermes_jobs()]] - `calls` [EXTRACTED]
+- [[load_openclaw_jobs()]] - `calls` [EXTRACTED]
+- [[render_html()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/generate-job-schedulepy

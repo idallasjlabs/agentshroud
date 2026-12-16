@@ -24,7 +24,7 @@ tags:
 - [[dot-test_edge_gateway_event_is_forwarded()]] - `calls` [EXTRACTED]
 - [[dot-test_fan_out_honours_edge_subscription()]] - `calls` [EXTRACTED]
 - [[dot-test_unmapped_gateway_event_still_dropped()]] - `calls` [EXTRACTED]
-- [[Any_6]] - `references` [EXTRACTED]
+- [[Any_32]] - `references` [EXTRACTED]
 - [[GatewayEvent]] - `calls` [EXTRACTED]
 - [[Helper to create a GatewayEvent with current timestamp]] - `rationale_for` [EXTRACTED]
 - [[_alert_event()]] - `calls` [EXTRACTED]

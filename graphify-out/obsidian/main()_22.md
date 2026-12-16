@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: ".llm_settings/scripts/mcp_oauth_preflight.py"
 type: "code"
-community: "test_cli_coverage.py"
-location: "L519"
+community: "mcp_oauth_preflight.py"
+location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_cli_coveragepy
+  - community/mcp_oauth_preflightpy
 ---
 
 # main()
 
 ## Connections
-- [[cli()]] - `calls` [EXTRACTED]
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[test_main_entrypoint_runs_cli_group()]] - `calls` [EXTRACTED]
+- [[cmd_oauth()]] - `calls` [EXTRACTED]
+- [[cmd_reachability()]] - `calls` [EXTRACTED]
+- [[mcp_oauth_preflight.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_cli_coveragepy
+#graphify/code #graphify/EXTRACTED #community/mcp_oauth_preflightpy

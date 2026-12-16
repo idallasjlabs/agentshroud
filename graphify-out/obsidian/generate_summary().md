@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "code"
-community: "test_daily_cve_report.py"
+community: "parse_trivy_output"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_daily_cve_reportpy
+  - community/parse_trivy_output
 ---
 
 # generate_summary()
 
 ## Connections
-- [[Any_3]] - `references` [EXTRACTED]
+- [[Any_36]] - `references` [EXTRACTED]
 - [[Generate a summary dict suitable for the health report. Args report Parsed…]] - `rationale_for` [EXTRACTED]
 - [[daily_cve_report.py]] - `imports` [EXTRACTED]
 - [[format_cve_report()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 - [[trivy_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

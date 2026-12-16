@@ -16,7 +16,7 @@ tags:
 - [[PatternRule]] - `contains` [EXTRACTED]
 - [[Prompt Injection Defense — detect and block prompt injection attempts. Scoring…]] - `rationale_for` [EXTRACTED]
 - [[PromptGuard]] - `contains` [EXTRACTED]
-- [[ScanResult_1]] - `contains` [EXTRACTED]
+- [[ScanResult]] - `contains` [EXTRACTED]
 - [[SystemPromptFingerprint]] - `contains` [EXTRACTED]
 - [[ThreatAction]] - `contains` [EXTRACTED]
 - [[context_integrity.py]] - `imports_from` [EXTRACTED]

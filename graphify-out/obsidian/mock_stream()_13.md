@@ -1,18 +1,19 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "mock_stream"
-location: "L1194"
+community: "_call_llm_stream"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mock_stream
+  - community/_call_llm_stream
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_stream_resp()_1]] - `calls` [EXTRACTED]
-- [[test_call_agent_stream_empty_stream_yields_nothing()]] - `contains` [EXTRACTED]
+- [[_mock_llm_stream_resp()]] - `calls` [EXTRACTED]
+- [[_openai_delta_lines()]] - `calls` [EXTRACTED]
+- [[test_call_llm_stream_sends_correct_model_and_max_tokens()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mock_stream
+#graphify/code #graphify/EXTRACTED #community/_call_llm_stream

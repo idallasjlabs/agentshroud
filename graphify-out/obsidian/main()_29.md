@@ -1,24 +1,19 @@
 ---
-source_file: "gateway/inbound_edge/descriptors.py"
+source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "descriptors.py"
-location: "L432"
+community: "export-bot-conversations.py"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/descriptorspy
+  - community/export-bot-conversationspy
 ---
 
 # main()
 
 ## Connections
-- [[_keychain_has()]] - `calls` [EXTRACTED]
-- [[_keychain_read()]] - `calls` [EXTRACTED]
-- [[_keychain_store()]] - `calls` [EXTRACTED]
-- [[build_manifest()]] - `calls` [EXTRACTED]
-- [[canonical_bytes()]] - `calls` [EXTRACTED]
-- [[descriptors.py]] - `contains` [EXTRACTED]
-- [[test_cli_verify_ok_and_bad_stdin()]] - `calls` [EXTRACTED]
-- [[verify_descriptors()]] - `calls` [EXTRACTED]
+- [[_parse_since()_2]] - `calls` [EXTRACTED]
+- [[export()]] - `calls` [EXTRACTED]
+- [[export-telegram-history.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/descriptorspy
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

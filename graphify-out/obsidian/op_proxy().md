@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "AuthRequired"
+community: "ingest_api/main.py"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/ingest_api/mainpy
 ---
 
 # op_proxy()
@@ -21,4 +21,4 @@ tags:
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[post]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuthRequired
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

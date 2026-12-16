@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "LLMProxy"
+community: "test_llm_proxy.py"
 location: "L638"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/LLMProxy
+  - community/test_llm_proxypy
 ---
 
 # mock_forward()
@@ -16,4 +16,4 @@ tags:
 - [[test_backend_unavailable_warning_rate_limited()]] - `indirect_call` [INFERRED]
 - [[test_cloud_backend_connect_failure_still_returns_502()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/LLMProxy
+#graphify/code #graphify/INFERRED #community/test_llm_proxypy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[PromptGuard]] - `uses` [INFERRED]
-- [[fixture_123]] - `references` [EXTRACTED]
+- [[fixture_128]] - `references` [EXTRACTED]
 - [[test_context_integrity.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ContextGuard

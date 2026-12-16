@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "AuthRequired"
+community: "ingest_api/main.py"
 location: "L3997"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuthRequired
+  - community/ingest_api/mainpy
 ---
 
 # get_user_permissions()
@@ -15,9 +15,9 @@ tags:
 - [[Action]] - `uses` [INFERRED]
 - [[AuthRequired]] - `references` [EXTRACTED]
 - [[Get permissions summary for a user (admin+ only).]] - `rationale_for` [EXTRACTED]
-- [[Request_4]] - `references` [EXTRACTED]
+- [[Request_9]] - `references` [EXTRACTED]
 - [[Resource]] - `uses` [INFERRED]
 - [[get]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuthRequired
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

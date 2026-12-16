@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "create_auth_dependency"
+community: "ingest_api/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/create_auth_dependency
+  - community/ingest_api/mainpy
 ---
 
 # health.py
@@ -16,7 +16,7 @@ tags:
 - [[StatusResponse]] - `imports` [EXTRACTED]
 - [[auth_dep()_2]] - `contains` [EXTRACTED]
 - [[create_auth_dependency()]] - `imports` [EXTRACTED]
-- [[fastapi_2]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[get_engine()]] - `imports` [EXTRACTED]
 - [[health_check()]] - `contains` [EXTRACTED]
 - [[health_check_detail()]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[state.py]] - `imports_from` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/create_auth_dependency
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

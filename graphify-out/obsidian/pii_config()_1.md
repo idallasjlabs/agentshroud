@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[PIIConfig]] - `uses` [INFERRED]
-- [[fixture_96]] - `references` [EXTRACTED]
+- [[fixture_93]] - `references` [EXTRACTED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_watchtowerpy

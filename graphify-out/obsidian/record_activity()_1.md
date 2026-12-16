@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "asyncio"
-location: "L5609"
+community: "FakeRBAC"
+location: "L5642"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/FakeRBAC
 ---
 
 # record_activity()
 
 ## Connections
-- [[dot-test_non_owner_activity_is_tracked_for_unknown_user()]] - `contains` [EXTRACTED]
+- [[dot-test_owner_activity_is_tracked_with_flag()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asyncio
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

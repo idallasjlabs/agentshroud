@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[Mock async Telegram sendMessage to capture DM and group notifications.]] - `rationale_for` [EXTRACTED]
-- [[_send()]] - `indirect_call` [INFERRED]
-- [[fixture_77]] - `references` [EXTRACTED]
+- [[_send()_1]] - `indirect_call` [INFERRED]
+- [[fixture_78]] - `references` [EXTRACTED]
 - [[test_group_approval_routing.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

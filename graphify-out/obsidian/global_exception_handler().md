@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Catch-all error handler Never leaks stack traces or internal details to client.…]] - `rationale_for` [EXTRACTED]
 - [[Exception_15]] - `references` [EXTRACTED]
-- [[Request_4]] - `references` [EXTRACTED]
+- [[Request_9]] - `references` [EXTRACTED]
 - [[exception_handler]] - `references` [EXTRACTED]
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[test_global_exception_handler()]] - `calls` [EXTRACTED]

@@ -1,19 +1,23 @@
 ---
-source_file: ".llm_settings/scripts/mcp_oauth_preflight.py"
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "mcp_oauth_preflight.py"
-location: "L497"
+community: "migrate-cve-registry-ghsa.py"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp_oauth_preflightpy
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # main()
 
 ## Connections
-- [[cmd_oauth()]] - `calls` [EXTRACTED]
-- [[cmd_reachability()]] - `calls` [EXTRACTED]
-- [[mcp_oauth_preflight.py]] - `contains` [EXTRACTED]
+- [[build_id_plan()]] - `calls` [EXTRACTED]
+- [[compute_stats()]] - `calls` [EXTRACTED]
+- [[gather_advisories()]] - `calls` [EXTRACTED]
+- [[load_registry()]] - `calls` [EXTRACTED]
+- [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
+- [[render_manual_review()]] - `calls` [EXTRACTED]
+- [[rewrite_registry_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp_oauth_preflightpy
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

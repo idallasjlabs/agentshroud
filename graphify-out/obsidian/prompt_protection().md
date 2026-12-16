@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Create a PromptProtection instance for testing.]] - `rationale_for` [EXTRACTED]
 - [[PromptProtection]] - `uses` [INFERRED]
-- [[fixture_125]] - `references` [EXTRACTED]
+- [[fixture_131]] - `references` [EXTRACTED]
 - [[list_security_modules()]] - `indirect_call` [INFERRED]
 - [[test_prompt_protection.py]] - `contains` [EXTRACTED]
 

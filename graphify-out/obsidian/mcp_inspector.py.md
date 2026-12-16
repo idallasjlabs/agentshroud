@@ -12,7 +12,7 @@ tags:
 # mcp_inspector.py
 
 ## Connections
-- [[Enum_37]] - `imports_from` [EXTRACTED]
+- [[Enum_36]] - `imports_from` [EXTRACTED]
 - [[FindingType]] - `contains` [EXTRACTED]
 - [[InspectionFinding]] - `contains` [EXTRACTED]
 - [[InspectionResult]] - `contains` [EXTRACTED]

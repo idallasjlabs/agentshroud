@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "._make_proxy"
+community: "FakeKeychain"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/FakeKeychain
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_command_is_dropped_and_quarantined()]] - `references` [EXTRACTED]
-- [[dot-test_ordinary_message_is_still_forwarded()]] - `references` [EXTRACTED]
+- [[dot-test_unsafe_service_names_are_refused()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/FakeKeychain

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_pipeline_receives_trust_level"
-location: "L394"
+community: "asyncio"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_pipeline_receives_trust_level
+  - community/asyncio
 ---
 
 # process_outbound()
 
 ## Connections
-- [[dot-test_pipeline_receives_trust_level()]] - `contains` [EXTRACTED]
+- [[dot-test_form_outbound_pipeline_block_non_owner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_pipeline_receives_trust_level
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "generate_summary"
+community: "get_wazuh_summary"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_summary
+  - community/get_wazuh_summary
 ---
 
 # read_alerts()
 
 ## Connections
-- [[Any_69]] - `references` [EXTRACTED]
-- [[Path_59]] - `references` [EXTRACTED]
+- [[Any_67]] - `references` [EXTRACTED]
+- [[Path_60]] - `references` [EXTRACTED]
 - [[Read Wazuh alerts from the alert directory. Args alert_dir Directory…]] - `rationale_for` [EXTRACTED]
 - [[datetime_9]] - `references` [EXTRACTED]
 - [[get_falco_summary()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[wazuh_alerts()]] - `calls` [EXTRACTED]
 - [[wazuh_client.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_summary
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

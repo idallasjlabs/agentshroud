@@ -1,18 +1,19 @@
 ---
-source_file: "skills/openclaw/skill-creator/scripts/package_skill.py"
+source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "package_skill"
-location: "L99"
+community: "sync-cve-registry.py"
+location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/package_skill
+  - community/sync-cve-registrypy
 ---
 
 # main()
 
 ## Connections
-- [[package_skill()]] - `calls` [EXTRACTED]
-- [[package_skill.py]] - `contains` [EXTRACTED]
+- [[_run_nvd_sync()]] - `calls` [EXTRACTED]
+- [[run_ghsa_sync()]] - `calls` [EXTRACTED]
+- [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/package_skill
+#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

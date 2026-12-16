@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "lifespan.py"
+community: "PIIConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/PIIConfig
 ---
 
 # middleware.py
@@ -64,7 +64,7 @@ tags:
 - [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[XMLLeakFilter]] - `imports` [EXTRACTED]
 - [[agent_isolation.py]] - `imports_from` [EXTRACTED]
-- [[alert_dispatcher.py]] - `imports_from` [EXTRACTED]
+- [[alert_dispatcher.py_2]] - `imports_from` [EXTRACTED]
 - [[approval_hardening.py]] - `imports_from` [EXTRACTED]
 - [[browser_security.py]] - `imports_from` [EXTRACTED]
 - [[consent_framework.py]] - `imports_from` [EXTRACTED]
@@ -111,4 +111,4 @@ tags:
 - [[tool_result_sanitizer_enhanced.py]] - `imports_from` [EXTRACTED]
 - [[xml_leak_filter.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/PIIConfig
