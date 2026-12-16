@@ -16,7 +16,7 @@ tags:
 - [[TestGhsaIngestScheduler]] - `method` [EXTRACTED]
 - [[_fake_ingest()_1]] - `indirect_call` [INFERRED]
 - [[_sleep()_2]] - `indirect_call` [INFERRED]
-- [[asyncio_64]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 - [[list_cve_agents()]] - `calls` [EXTRACTED]
 - [[now()_3]] - `contains` [EXTRACTED]
 

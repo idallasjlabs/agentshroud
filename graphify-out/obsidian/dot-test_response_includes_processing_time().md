@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Response should include processing_time_ms.]] - `rationale_for` [EXTRACTED]
 - [[TestMCPProxyEndpoint]] - `method` [EXTRACTED]
-- [[asyncio_9]] - `references` [EXTRACTED]
+- [[asyncio_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

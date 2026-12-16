@@ -15,7 +15,7 @@ tags:
 - [[TestRunAndSendCveReport]] - `method` [EXTRACTED]
 - [[_fake_send()_8]] - `indirect_call` [INFERRED]
 - [[_make_report()]] - `calls` [EXTRACTED]
-- [[asyncio_64]] - `references` [EXTRACTED]
+- [[asyncio_62]] - `references` [EXTRACTED]
 - [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asyncio

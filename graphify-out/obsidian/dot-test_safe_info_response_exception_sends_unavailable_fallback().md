@@ -16,6 +16,6 @@ tags:
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `method` [EXTRACTED]
 - [[always_raise()]] - `indirect_call` [INFERRED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

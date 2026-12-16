@@ -12,10 +12,10 @@ tags:
 # .test_proxy_request_tracks_getupdates_stats_for_forwarded_message()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 - [[fake_forward()_2]] - `indirect_call` [INFERRED]
 - [[proxy_request should increment inbound getUpdates stats when messages pass…]] - `rationale_for` [EXTRACTED]
 

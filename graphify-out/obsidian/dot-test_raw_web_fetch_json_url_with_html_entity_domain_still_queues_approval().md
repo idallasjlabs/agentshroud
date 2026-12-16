@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval"
+community: "TestOutboundPipelineIntegration"
 location: "L3593"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval()
@@ -15,7 +15,7 @@ tags:
 - [[HTML-entity encoded domains in leaked JSON should normalize before approval.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_2]] - `contains` [EXTRACTED]
+- [[asyncio_47]] - `references` [EXTRACTED]
+- [[check_async()_58]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

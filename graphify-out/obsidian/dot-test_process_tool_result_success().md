@@ -17,6 +17,6 @@ tags:
 - [[RedactionResult]] - `calls` [EXTRACTED]
 - [[Test successful tool result processing]] - `rationale_for` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `method` [EXTRACTED]
-- [[asyncio]] - `references` [EXTRACTED]
+- [[asyncio_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "RBACConfig"
+community: "TestRBACIntegration"
 location: "L405"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/TestRBACIntegration
 ---
 
 # .test_rbac_handles_missing_user_id()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test RBAC handling when user ID is missing.]] - `rationale_for` [EXTRACTED]
 - [[TestRBACIntegration]] - `method` [EXTRACTED]
-- [[asyncio_63]] - `references` [EXTRACTED]
+- [[asyncio_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/TestRBACIntegration

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Path"
+community: "test_skill_guard.py"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/test_skill_guardpy
 ---
 
 # .test_reload_allows_clean_skill()
@@ -17,4 +17,4 @@ tags:
 - [[TestReloadIntegration]] - `method` [EXTRACTED]
 - [[_write_tree()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

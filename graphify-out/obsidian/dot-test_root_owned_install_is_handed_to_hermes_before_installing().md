@@ -12,7 +12,7 @@ tags:
 # .test_root_owned_install_is_handed_to_hermes_before_installing()
 
 ## Connections
-- [[TestUpgrade_1]] - `method` [EXTRACTED]
+- [[TestUpgrade]] - `method` [EXTRACTED]
 - [[_run()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run

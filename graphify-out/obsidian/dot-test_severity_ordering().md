@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_skill_guard.py"
+source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "TestAggregation"
-location: "L313"
+community: "SecurityEvent"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAggregation
+  - community/SecurityEvent
 ---
 
 # .test_severity_ordering()
 
 ## Connections
-- [[TestAggregation]] - `method` [EXTRACTED]
+- [[TestSecurityEvent]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAggregation
+#graphify/code #graphify/EXTRACTED #community/SecurityEvent

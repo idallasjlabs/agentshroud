@@ -12,6 +12,6 @@ tags:
 # .test_set_and_get()
 
 ## Connections
-- [[TestTrustLevels]] - `method` [EXTRACTED]
+- [[TestTrustLevels_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestTrustLevels

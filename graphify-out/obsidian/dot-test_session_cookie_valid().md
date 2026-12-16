@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "RBACConfig"
+community: "soc/auth.py"
 location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/soc/authpy
 ---
 
 # .test_session_cookie_valid()
@@ -16,4 +16,4 @@ tags:
 - [[_resolve_caller()]] - `calls` [EXTRACTED]
 - [[issue_session_token()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/soc/authpy

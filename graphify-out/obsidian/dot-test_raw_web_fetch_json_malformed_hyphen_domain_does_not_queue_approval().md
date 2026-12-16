@@ -15,7 +15,7 @@ tags:
 - [[Malformed domain labels should be rejected before approval queueing.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_17]] - `contains` [EXTRACTED]
+- [[asyncio_47]] - `references` [EXTRACTED]
+- [[check_async()_15]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval

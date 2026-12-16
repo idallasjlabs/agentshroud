@@ -15,7 +15,7 @@ tags:
 - [[A successful WSS connection resets the attempt counter to 0.]] - `rationale_for` [EXTRACTED]
 - [[TestComputeBackoff]] - `method` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_79]] - `references` [EXTRACTED]
+- [[asyncio_75]] - `references` [EXTRACTED]
 - [[fake_backoff()]] - `indirect_call` [INFERRED]
 - [[fake_connect_and_handle()]] - `indirect_call` [INFERRED]
 - [[fake_get_wss_url()]] - `indirect_call` [INFERRED]

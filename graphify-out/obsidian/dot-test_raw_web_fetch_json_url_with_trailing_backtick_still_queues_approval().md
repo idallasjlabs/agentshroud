@@ -15,7 +15,7 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[Trailing markdown backtick in leaked URL should normalize for approval.]] - `rationale_for` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_9]] - `contains` [EXTRACTED]
+- [[asyncio_47]] - `references` [EXTRACTED]
+- [[check_async()_7]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval

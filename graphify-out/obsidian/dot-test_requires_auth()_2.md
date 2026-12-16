@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_op_proxy.py"
+source_file: "gateway/tests/test_intel_endpoint.py"
 type: "code"
-community: "_is_op_reference_allowed"
-location: "L184"
+community: "test_intel_endpoint.py"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/test_intel_endpointpy
 ---
 
 # .test_requires_auth()
 
 ## Connections
-- [[Endpoint returns 401 without auth override._1]] - `rationale_for` [EXTRACTED]
-- [[TestOpProxyEndpoint]] - `method` [EXTRACTED]
-- [[auth_dep()_3]] - `indirect_call` [INFERRED]
+- [[TestSubmitAuth]] - `method` [EXTRACTED]
+- [[_draft()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/test_intel_endpointpy

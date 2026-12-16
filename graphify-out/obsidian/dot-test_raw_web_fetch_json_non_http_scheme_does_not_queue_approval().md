@@ -15,7 +15,7 @@ tags:
 - [[Non-http schemes should never queue web-fetch approvals.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_67]] - `references` [EXTRACTED]
-- [[check_async()_59]] - `contains` [EXTRACTED]
+- [[asyncio_47]] - `references` [EXTRACTED]
+- [[check_async()_54]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_sanitizer

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "scanner_integration.py"
+community: "compute_scorecard"
 location: "L1010"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/compute_scorecard
 ---
 
 # .test_scorecard_domain_ids_are_sequential()
@@ -16,4 +16,4 @@ tags:
 - [[TestComputeScorecard_1]] - `method` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/compute_scorecard
