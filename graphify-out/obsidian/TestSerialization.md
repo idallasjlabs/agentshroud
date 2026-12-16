@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "middleware.py"
+community: "UserSessionManager"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/UserSessionManager
 ---
 
 # TestSerialization
@@ -16,4 +16,4 @@ tags:
 - [[UserSession]] - `uses` [INFERRED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/UserSessionManager

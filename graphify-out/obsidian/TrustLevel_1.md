@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "TrustLevel"
+community: "ToolACLEnforcer"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustLevel
+  - community/ToolACLEnforcer
 ---
 
 # TrustLevel
 
 ## Connections
-- [[dot-__init__()_6]] - `references` [EXTRACTED]
+- [[dot-__init__()_5]] - `references` [EXTRACTED]
 - [[dot-_force_demotion()]] - `calls` [EXTRACTED]
 - [[dot-_promotion_allowed()]] - `references` [EXTRACTED]
 - [[dot-_score_to_level()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[TestActionGating]] - `uses` [INFERRED]
 - [[TestAgentRegistration]] - `uses` [INFERRED]
 - [[TestBackwardCompat]] - `uses` [INFERRED]
-- [[TestConfig]] - `uses` [INFERRED]
+- [[TestConfig_1]] - `uses` [INFERRED]
 - [[TestCrossBotTrustPivot]] - `uses` [INFERRED]
 - [[TestEnforcementMode]] - `uses` [INFERRED]
 - [[TestEnumMapping]] - `uses` [INFERRED]
@@ -34,7 +34,7 @@ tags:
 - [[TestHermesTrustSeeding]] - `uses` [INFERRED]
 - [[TestToolACLComposition]] - `uses` [INFERRED]
 - [[TestToolGating]] - `uses` [INFERRED]
-- [[TestTrustLevels]] - `uses` [INFERRED]
+- [[TestTrustLevels_1]] - `uses` [INFERRED]
 - [[TestTrustManager]] - `uses` [INFERRED]
 - [[TestTrustProgression]] - `uses` [INFERRED]
 - [[TestTypedViolations]] - `uses` [INFERRED]
@@ -54,4 +54,4 @@ tags:
 - [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustLevel
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

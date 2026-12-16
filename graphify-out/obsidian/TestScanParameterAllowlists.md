@@ -12,8 +12,8 @@ tags:
 # TestScanParameterAllowlists
 
 ## Connections
-- [[dot-setup_method()_16]] - `method` [EXTRACTED]
-- [[dot-teardown_method()_3]] - `method` [EXTRACTED]
+- [[dot-setup_method()_10]] - `method` [EXTRACTED]
+- [[dot-teardown_method()_1]] - `method` [EXTRACTED]
 - [[dot-test_clamav_default_target_passes_allowlist()]] - `method` [EXTRACTED]
 - [[dot-test_clamav_invalid_target_returns_400()]] - `method` [EXTRACTED]
 - [[dot-test_openscap_default_profile_passes_regex()]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "ProxyResult"
+community: "TestMCPProxyEndpoint"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/TestMCPProxyEndpoint
 ---
 
 # TestMCPProxyEndpoint
@@ -20,9 +20,9 @@ tags:
 - [[dot-test_invalid_header_identity_rejected()]] - `method` [EXTRACTED]
 - [[dot-test_missing_required_fields_returns_422()]] - `method` [EXTRACTED]
 - [[dot-test_owner_body_identity_rejected_without_header()]] - `method` [EXTRACTED]
-- [[dot-test_requires_auth()_1]] - `method` [EXTRACTED]
+- [[dot-test_requires_auth()]] - `method` [EXTRACTED]
 - [[dot-test_response_includes_processing_time()]] - `method` [EXTRACTED]
 - [[ProxyResult]] - `uses` [INFERRED]
 - [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProxyResult
+#graphify/code #graphify/EXTRACTED #community/TestMCPProxyEndpoint

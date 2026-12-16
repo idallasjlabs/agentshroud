@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "ApprovalRequest"
+community: "PIIConfig"
 location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/PIIConfig
 ---
 
 # TestMiddlewareIntegration
@@ -23,8 +23,8 @@ tags:
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[RedactionDetail]] - `uses` [INFERRED]
-- [[RedactionResult_1]] - `uses` [INFERRED]
+- [[RedactionResult]] - `uses` [INFERRED]
 - [[Test integration with MiddlewareManager]] - `rationale_for` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

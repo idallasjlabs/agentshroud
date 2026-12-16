@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "TestMCPProxyIntegration"
+community: "EnhancedApprovalQueue"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMCPProxyIntegration
+  - community/EnhancedApprovalQueue
 ---
 
 # TestMCPProxyIntegration
@@ -21,4 +21,4 @@ tags:
 - [[Test MCP proxy integration with approval queue.]] - `rationale_for` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMCPProxyIntegration
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_url_analyzer.py"
 type: "code"
-community: "TestMalformedURLs"
+community: "URLAnalyzer"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMalformedURLs
+  - community/URLAnalyzer
 ---
 
 # TestMalformedURLs
@@ -18,4 +18,4 @@ tags:
 - [[Edge cases and malformed URLs.]] - `rationale_for` [EXTRACTED]
 - [[test_url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMalformedURLs
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

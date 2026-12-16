@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "url_analyzer.py"
+community: "URLAnalyzer"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/url_analyzerpy
+  - community/URLAnalyzer
 ---
 
 # URLVerdict
 
 ## Connections
-- [[Enum_3]] - `inherits` [EXTRACTED]
+- [[Enum_2]] - `inherits` [EXTRACTED]
 - [[TestDataExfiltration]] - `uses` [INFERRED]
 - [[TestLegitimateURLsAllowed]] - `uses` [INFERRED]
 - [[TestPIIInURLs]] - `uses` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/url_analyzerpy
+#graphify/code #graphify/EXTRACTED #community/URLAnalyzer

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "hermes_dashboard_ws_proxy"
+community: "test_main_endpoints.py"
 location: "L538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes_dashboard_ws_proxy
+  - community/test_main_endpointspy
 ---
 
 # TestHermesDashboardWsProxy
@@ -21,4 +21,4 @@ tags:
 - [[hermes_dashboard_ws_proxy WebSocket counterpart of hermes_dashboard_proxy.…]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy
+#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy

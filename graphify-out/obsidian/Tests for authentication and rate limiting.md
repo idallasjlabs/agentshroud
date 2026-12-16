@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "rationale"
-community: "fastapi.md"
+community: "test_security.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/fastapimd
+  - community/test_securitypy
 ---
 
 # Tests for authentication and rate limiting
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_auth.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/fastapimd
+#graphify/rationale #graphify/EXTRACTED #community/test_securitypy

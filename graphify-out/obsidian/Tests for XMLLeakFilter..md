@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "MiddlewareManager"
+community: "middleware.py"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/middlewarepy
 ---
 
 # Tests for XMLLeakFilter.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_xml_leak_filter.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/rationale #graphify/EXTRACTED #community/middlewarepy

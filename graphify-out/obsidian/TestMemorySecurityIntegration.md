@@ -12,8 +12,8 @@ tags:
 # TestMemorySecurityIntegration
 
 ## Connections
-- [[dot-setup_method()_23]] - `method` [EXTRACTED]
-- [[dot-teardown_method()_4]] - `method` [EXTRACTED]
+- [[dot-setup_method()_19]] - `method` [EXTRACTED]
+- [[dot-teardown_method()_2]] - `method` [EXTRACTED]
 - [[dot-test_integrated_memory_protection()]] - `method` [EXTRACTED]
 - [[dot-test_status_reporting()]] - `method` [EXTRACTED]
 - [[MemoryIntegrityMonitor]] - `uses` [INFERRED]

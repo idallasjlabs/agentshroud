@@ -12,7 +12,7 @@ tags:
 # UpdateDisplayNameRequest
 
 ## Connections
-- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[BaseModel_11]] - `inherits` [EXTRACTED]
 - [[socrouter.py]] - `contains` [EXTRACTED]
 - [[update_display_name()]] - `references` [EXTRACTED]
 

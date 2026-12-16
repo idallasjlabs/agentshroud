@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "test_prompt_protection.py"
+community: "TestPromptProtection"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_prompt_protectionpy
+  - community/TestPromptProtection
 ---
 
 # Tests for System Prompt Protection module.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_prompt_protection.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_prompt_protectionpy
+#graphify/rationale #graphify/EXTRACTED #community/TestPromptProtection

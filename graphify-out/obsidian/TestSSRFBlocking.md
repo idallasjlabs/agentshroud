@@ -22,7 +22,7 @@ tags:
 - [[dot-test_ipv4_mapped_ipv6_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_ipv6_loopback_blocked()]] - `method` [EXTRACTED]
 - [[dot-test_localhost_blocked()]] - `method` [EXTRACTED]
-- [[dot-test_public_ip_allowed()]] - `method` [EXTRACTED]
+- [[dot-test_public_ip_allowed()_1]] - `method` [EXTRACTED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestSSRFBlocking

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "ApprovalStore"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/ApprovalStore
 ---
 
 # Tests for SQLite-backed approval queue persistence.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_approval_store.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/ApprovalStore

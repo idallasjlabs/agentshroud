@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "ContributorManager"
+community: "test_soc_realtime_coverage.py"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ContributorManager
+  - community/test_soc_realtime_coveragepy
 ---
 
 # TestLockdownLevelWiring
@@ -23,4 +23,4 @@ tags:
 - [[Role]] - `uses` [INFERRED]
 - [[test_soc_contributors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ContributorManager
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

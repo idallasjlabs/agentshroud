@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "lifespan.py"
+community: "ToolResultInjectionScanner"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ToolResultInjectionScanner
 ---
 
 # ToolResultInjectionScanner
 
 ## Connections
-- [[dot-__init__()_189]] - `calls` [EXTRACTED]
-- [[dot-__init__()_133]] - `method` [EXTRACTED]
+- [[dot-__init__()_212]] - `calls` [EXTRACTED]
+- [[dot-__init__()_189]] - `method` [EXTRACTED]
 - [[dot-_detect_encoded_injection()]] - `method` [EXTRACTED]
 - [[dot-_detect_unicode_obfuscation()]] - `method` [EXTRACTED]
-- [[dot-scan_tool_result()_1]] - `method` [EXTRACTED]
-- [[dot-setup_method()_6]] - `calls` [EXTRACTED]
+- [[dot-scan_tool_result()_3]] - `method` [EXTRACTED]
+- [[dot-setup_method()_28]] - `calls` [EXTRACTED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
 - [[Scanner for detecting prompt injection in tool results.]] - `rationale_for` [EXTRACTED]
 - [[TestToolResultInjectionScanner]] - `uses` [INFERRED]
@@ -25,8 +25,8 @@ tags:
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
+- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[scanner()]] - `uses` [INFERRED]
 - [[test_tool_injection_encoded_check_uses_full_ruleset()]] - `calls` [EXTRACTED]
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

@@ -1,21 +1,17 @@
 ---
-source_file: "docs/project/legal/TRADEMARK.md"
+source_file: "docker/config/hermes/agents/hermes-soul.md"
 type: "document"
-community: "README.md"
-location: "L1"
+community: "AgentShroud Hermes — System Identity"
+location: "L81"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/READMEmd
+  - community/AgentShroud_Hermes__System_Identity
 ---
 
 # Trademark Notice
 
 ## Connections
-- [[Contact]] - `contains` [EXTRACTED]
-- [[Standard Footer]] - `contains` [EXTRACTED]
-- [[TRADEMARK]] - `contains` [EXTRACTED]
-- [[Trademark Details]] - `contains` [EXTRACTED]
-- [[Usage Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud Hermes — System Identity]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/READMEmd
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Hermes__System_Identity

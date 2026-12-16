@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "TestHermesTrustSeeding"
+community: "ToolACLEnforcer"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestHermesTrustSeeding
+  - community/ToolACLEnforcer
 ---
 
 # TestHermesTrustSeeding
@@ -17,4 +17,4 @@ tags:
 - [[TrustLevel_1]] - `uses` [INFERRED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHermesTrustSeeding
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

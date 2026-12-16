@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "load_config"
+community: "asyncio"
 location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/asyncio
 ---
 
 # TestGlobalSecurityHeaders
@@ -17,4 +17,4 @@ tags:
 - [[All API responses should include basic security headers.]] - `rationale_for` [EXTRACTED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/asyncio

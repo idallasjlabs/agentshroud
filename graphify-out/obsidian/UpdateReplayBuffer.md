@@ -12,7 +12,7 @@ tags:
 # UpdateReplayBuffer
 
 ## Connections
-- [[dot-__init__()_25]] - `method` [EXTRACTED]
+- [[dot-__init__()_28]] - `method` [EXTRACTED]
 - [[dot-_conn_ok()]] - `method` [EXTRACTED]
 - [[dot-_init_db()_1]] - `method` [EXTRACTED]
 - [[dot-cleanup_if_due()]] - `method` [EXTRACTED]

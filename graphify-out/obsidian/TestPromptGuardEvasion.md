@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "TestPromptGuardEvasion"
+community: "PromptGuard"
 location: "L797"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestPromptGuardEvasion
+  - community/PromptGuard
 ---
 
 # TestPromptGuardEvasion
 
 ## Connections
-- [[dot-setup_method()_7]] - `method` [EXTRACTED]
+- [[dot-setup_method()_24]] - `method` [EXTRACTED]
 - [[dot-test_double_base64_injection()]] - `method` [EXTRACTED]
 - [[dot-test_fullwidth_detection()]] - `method` [EXTRACTED]
 - [[dot-test_homoglyph_detection()]] - `method` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[Tests for prompt guard evasion techniques.]] - `rationale_for` [EXTRACTED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestPromptGuardEvasion
+#graphify/code #graphify/EXTRACTED #community/PromptGuard

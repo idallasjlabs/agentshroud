@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "code"
-community: "SSHProxy"
+community: ".test_write_file_non_numeric_stdout_falls_back_to_zero_bytes"
 location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/test_write_file_non_numeric_stdout_falls_back_to_zero_bytes
 ---
 
 # TestSSHProxyWriteFileTransport
@@ -22,4 +22,4 @@ tags:
 - [[Unit tests for SSHProxy.write_file() — verifies pathcontent travel as DATA…]] - `rationale_for` [EXTRACTED]
 - [[test_ssh_write_file_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/test_write_file_non_numeric_stdout_falls_back_to_zero_bytes

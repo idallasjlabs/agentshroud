@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "AuditExporter"
+community: ".export_events"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AuditExporter
+  - community/export_events
 ---
 
 # TextIO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[dot-export_events()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AuditExporter
+#graphify/code #graphify/EXTRACTED #community/export_events

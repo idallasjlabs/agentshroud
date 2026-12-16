@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "ProxyResult"
+community: "TestMCPProxyEndpoint"
 location: "L90"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/TestMCPProxyEndpoint
 ---
 
 # Tool call with no parameters should be accepted.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_empty_parameters_allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/TestMCPProxyEndpoint

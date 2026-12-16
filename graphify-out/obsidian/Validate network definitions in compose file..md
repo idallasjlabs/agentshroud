@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "rationale"
-community: "._validate_network_definitions"
+community: "NetworkValidator"
 location: "L177"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_validate_network_definitions
+  - community/NetworkValidator
 ---
 
 # Validate network definitions in compose file.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_validate_network_definitions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_validate_network_definitions
+#graphify/rationale #graphify/EXTRACTED #community/NetworkValidator

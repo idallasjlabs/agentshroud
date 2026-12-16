@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "parse_trivy_output"
+community: "test_security_toolchain.py"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parse_trivy_output
+  - community/test_security_toolchainpy
 ---
 
 # TestTrivyParser
@@ -24,4 +24,4 @@ tags:
 - [[dot-test_parse_unknown_severity()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parse_trivy_output
+#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy

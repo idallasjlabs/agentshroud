@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_injection.py"
 type: "code"
-community: "TestUnicodeObfuscation"
+community: "ToolResultInjectionScanner"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestUnicodeObfuscation
+  - community/ToolResultInjectionScanner
 ---
 
 # TestUnicodeObfuscation
@@ -17,4 +17,4 @@ tags:
 - [[InjectionSeverity]] - `uses` [INFERRED]
 - [[test_tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestUnicodeObfuscation
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

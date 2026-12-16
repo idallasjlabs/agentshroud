@@ -12,7 +12,7 @@ tags:
 # TestParanoidConfig
 
 ## Connections
-- [[dot-config()_3]] - `method` [EXTRACTED]
+- [[dot-config()_1]] - `method` [EXTRACTED]
 - [[dot-test_approval_queue_enabled()]] - `method` [EXTRACTED]
 - [[dot-test_container_hardening()]] - `method` [EXTRACTED]
 - [[dot-test_drift_detector_enabled()]] - `method` [EXTRACTED]

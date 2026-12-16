@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "TestToolResultInjectionScanner"
+community: "ToolResultInjectionScanner"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestToolResultInjectionScanner
+  - community/ToolResultInjectionScanner
 ---
 
 # TestToolResultInjectionScanner
 
 ## Connections
-- [[dot-setup_method()_6]] - `method` [EXTRACTED]
-- [[dot-test_base64_encoded_injection()]] - `method` [EXTRACTED]
+- [[dot-setup_method()_28]] - `method` [EXTRACTED]
+- [[dot-test_base64_encoded_injection()_1]] - `method` [EXTRACTED]
 - [[dot-test_clean_content_passes_through()]] - `method` [EXTRACTED]
 - [[dot-test_ignore_instructions_injection_high_severity()]] - `method` [EXTRACTED]
 - [[dot-test_xml_function_injection_detection()]] - `method` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[ToolResultInjectionScanner]] - `uses` [INFERRED]
 - [[test_tool_injection_scan.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestToolResultInjectionScanner
+#graphify/code #graphify/EXTRACTED #community/ToolResultInjectionScanner

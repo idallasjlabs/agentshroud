@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "code"
-community: "TestMultiTurnTracker"
+community: "MultiTurnTracker"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultiTurnTracker
+  - community/MultiTurnTracker
 ---
 
 # TestMultiTurnTracker
@@ -23,7 +23,7 @@ tags:
 - [[dot-test_file_reference_detection()]] - `method` [EXTRACTED]
 - [[dot-test_global_stats()]] - `method` [EXTRACTED]
 - [[dot-test_infrastructure_detection()]] - `method` [EXTRACTED]
-- [[dot-test_initialization()]] - `method` [EXTRACTED]
+- [[dot-test_initialization()_1]] - `method` [EXTRACTED]
 - [[dot-test_pii_fragment_detection()]] - `method` [EXTRACTED]
 - [[dot-test_repeated_query_detection()]] - `method` [EXTRACTED]
 - [[dot-test_sequential_extraction_detection()]] - `method` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[Test cases for MultiTurnTracker class.]] - `rationale_for` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultiTurnTracker
+#graphify/code #graphify/EXTRACTED #community/MultiTurnTracker

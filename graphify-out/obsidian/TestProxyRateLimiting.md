@@ -12,7 +12,7 @@ tags:
 # TestProxyRateLimiting
 
 ## Connections
-- [[dot-test_rate_limit_enforced()_2]] - `method` [EXTRACTED]
+- [[dot-test_rate_limit_enforced()_1]] - `method` [EXTRACTED]
 - [[MCPToolCall]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 

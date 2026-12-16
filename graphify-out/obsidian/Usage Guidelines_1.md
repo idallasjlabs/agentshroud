@@ -1,19 +1,17 @@
 ---
-source_file: "branding/colors/palette.md"
+source_file: "docs/project/legal/TRADEMARK.md"
 type: "document"
-community: "AgentShroud Color Palette"
-location: "L87"
+community: "AgentShroud™ Brand Guidelines"
+location: "L23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Color_Palette
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Usage Guidelines
 
 ## Connections
-- [[Accessibility_2]] - `contains` [EXTRACTED]
-- [[AgentShroud Color Palette]] - `contains` [EXTRACTED]
-- [[Applications]] - `contains` [EXTRACTED]
+- [[Trademark Notice_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Color_Palette
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
