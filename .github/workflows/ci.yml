@@ -23,6 +23,13 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest]
         python-version: ["3.11", "3.13"]
+        # GitHub's hosted macOS pool is small: runs queued 3 macOS jobs (2 test +
+        # benchmark) and jobs routinely sat unassigned until cancelled. Ubuntu
+        # covers both Pythons and owns the coverage gate; macOS keeps one
+        # platform-parity run on 3.11.
+        exclude:
+          - os: macos-latest
+            python-version: "3.13"
 
     steps:
       - uses: actions/checkout@v7
