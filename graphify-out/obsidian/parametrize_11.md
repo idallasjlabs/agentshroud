@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_run_lock"
+community: "TestComplianceMaths"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_run_lock
+  - community/TestComplianceMaths
 ---
 
 # parametrize
 
 ## Connections
-- [[test_lock_without_an_owner_falls_back_to_its_age()]] - `references` [EXTRACTED]
+- [[dot-test_compliance_levels()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_run_lock
+#graphify/code #graphify/EXTRACTED #community/TestComplianceMaths

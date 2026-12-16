@@ -1,20 +1,20 @@
 ---
-source_file: "gateway/inbound_edge/edge_app.py"
+source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "test_edge_service_routes.py"
-location: "L532"
+community: "export-bot-conversations.py"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_service_routespy
+  - community/export-bot-conversationspy
 ---
 
 # main()
 
 ## Connections
-- [[create_app()]] - `calls` [EXTRACTED]
-- [[edge_app.py]] - `contains` [EXTRACTED]
-- [[settings_from_env()]] - `calls` [EXTRACTED]
-- [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
+- [[_parse_since()_2]] - `calls` [EXTRACTED]
+- [[export-bot-conversations.py]] - `contains` [EXTRACTED]
+- [[export_hermes()]] - `calls` [EXTRACTED]
+- [[export_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

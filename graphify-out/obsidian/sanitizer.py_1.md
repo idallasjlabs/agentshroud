@@ -2,17 +2,25 @@
 source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
 type: "document"
 community: "sanitizer.py"
-location: "L1"
+location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
   - community/sanitizerpy
 ---
 
-# sanitizer.py.md
+# sanitizer.py
 
 ## Connections
-- [[Architecture Overview_2]] - `references` [EXTRACTED]
-- [[sanitizer.py_2]] - `contains` [EXTRACTED]
+- [[Config Keys Read_6]] - `contains` [EXTRACTED]
+- [[Environment Variables Used_8]] - `contains` [EXTRACTED]
+- [[Function Details_25]] - `contains` [EXTRACTED]
+- [[Imports From  Exports To_6]] - `contains` [EXTRACTED]
+- [[Key Classes  Functions_28]] - `contains` [EXTRACTED]
+- [[Known Issues  Notes_7]] - `contains` [EXTRACTED]
+- [[Purpose_149]] - `contains` [EXTRACTED]
+- [[Related_32]] - `contains` [EXTRACTED]
+- [[Responsibilities_32]] - `contains` [EXTRACTED]
+- [[sanitizer.py]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/sanitizerpy

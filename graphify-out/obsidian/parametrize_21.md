@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "facades.py"
+community: "test_soc_realtime_coverage.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/test_soc_realtime_coveragepy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
+- [[dot-test_engine_health_mapping()]] - `references` [EXTRACTED]
+- [[dot-test_engine_status_mapping()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

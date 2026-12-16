@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_docs_accuracy.py"
+community: "test_edge_facades.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_docs_accuracypy
+  - community/test_edge_facadespy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_module_has_implementation()]] - `references` [EXTRACTED]
+- [[test_searxng_proxy_direct_only_for_internal_container_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_docs_accuracypy
+#graphify/code #graphify/EXTRACTED #community/test_edge_facadespy

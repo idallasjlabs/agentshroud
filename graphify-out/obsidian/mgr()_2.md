@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "MCPProxy"
+community: "test_mcp_proxy.py"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPProxy
+  - community/test_mcp_proxypy
 ---
 
 # mgr()
 
 ## Connections
 - [[MCPPermissionManager]] - `uses` [INFERRED]
-- [[fixture_58]] - `references` [EXTRACTED]
+- [[fixture_53]] - `references` [EXTRACTED]
 - [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPProxy
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

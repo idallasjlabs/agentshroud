@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
 community: "_make_sanitizer"
-location: "L394"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # process_outbound()
 
 ## Connections
-- [[dot-test_pipeline_receives_trust_level()]] - `contains` [EXTRACTED]
+- [[dot-test_outbound_owner_exempt_from_fail_closed()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_sanitizer

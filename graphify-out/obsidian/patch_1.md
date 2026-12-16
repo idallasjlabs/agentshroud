@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "CanaryConfig"
+community: "patch"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryConfig
+  - community/patch
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_incident_logging()]] - `references` [EXTRACTED]
+- [[dot-test_cleanup_old_denied_requests()]] - `references` [EXTRACTED]
+- [[dot-test_cooldown_period_enforcement()]] - `references` [EXTRACTED]
+- [[dot-test_different_requests_not_in_cooldown()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryConfig
+#graphify/code #graphify/EXTRACTED #community/patch

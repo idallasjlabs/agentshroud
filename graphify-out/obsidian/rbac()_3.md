@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[_make_rbac()]] - `calls` [EXTRACTED]
-- [[fixture_88]] - `references` [EXTRACTED]
+- [[fixture_76]] - `references` [EXTRACTED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

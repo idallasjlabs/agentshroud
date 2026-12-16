@@ -20,7 +20,7 @@ tags:
 - [[Internal State (`_stats`)]] - `contains` [EXTRACTED]
 - [[Key Classes]] - `contains` [EXTRACTED]
 - [[Module-level Constants]] - `contains` [EXTRACTED]
-- [[Purpose_123]] - `contains` [EXTRACTED]
+- [[Purpose_122]] - `contains` [EXTRACTED]
 - [[Related_11]] - `contains` [EXTRACTED]
 - [[Responsibilities_14]] - `contains` [EXTRACTED]
 - [[Security Notes_5]] - `contains` [EXTRACTED]

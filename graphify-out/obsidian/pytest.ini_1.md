@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Contents]] - `contains` [EXTRACTED]
 - [[Coverage Requirements]] - `contains` [EXTRACTED]
-- [[Purpose_19]] - `contains` [EXTRACTED]
-- [[Related Notes_23]] - `contains` [EXTRACTED]
+- [[Purpose_18]] - `contains` [EXTRACTED]
+- [[Related Notes_22]] - `contains` [EXTRACTED]
 - [[Test Execution]] - `contains` [EXTRACTED]
 - [[Test Locations]] - `contains` [EXTRACTED]
 - [[Why `tmppytest_cache`]] - `contains` [EXTRACTED]

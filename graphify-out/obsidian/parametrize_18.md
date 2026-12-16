@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_integration.py"
+community: "HeuristicClassifier"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/HeuristicClassifier
 ---
 
 # parametrize
 
 ## Connections
-- [[test_hyphenated_sk_keys_are_blocked()]] - `references` [EXTRACTED]
+- [[dot-test_classic_payloads_individually()]] - `references` [EXTRACTED]
+- [[dot-test_classifier_flags_payloads()]] - `references` [EXTRACTED]
+- [[dot-test_high_confidence_payloads()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

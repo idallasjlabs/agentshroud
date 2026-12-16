@@ -12,8 +12,8 @@ tags:
 # latest_day_cost()
 
 ## Connections
-- [[Any_74]] - `references` [EXTRACTED]
-- [[main()_32]] - `calls` [EXTRACTED]
+- [[Any_70]] - `references` [EXTRACTED]
+- [[main()_33]] - `calls` [EXTRACTED]
 - [[model_usage.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/model_usagepy

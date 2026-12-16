@@ -12,7 +12,7 @@ tags:
 # now()
 
 ## Connections
-- [[fixture_32]] - `references` [EXTRACTED]
+- [[fixture_31]] - `references` [EXTRACTED]
 - [[test_audit_archive.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/archive_old_events

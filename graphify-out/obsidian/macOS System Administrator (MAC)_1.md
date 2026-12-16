@@ -12,7 +12,7 @@ tags:
 # macOS System Administrator (MAC)
 
 ## Connections
-- [[Purpose_60]] - `contains` [EXTRACTED]
+- [[Purpose_59]] - `contains` [EXTRACTED]
 - [[Related Skills_24]] - `contains` [EXTRACTED]
 - [[Usage_30]] - `contains` [EXTRACTED]
 - [[mac-app-discoveryREADME]] - `contains` [EXTRACTED]

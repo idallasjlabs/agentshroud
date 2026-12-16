@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "test_voice_latency_guard.py"
-location: "L1313"
+community: "AgentTarget"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_latency_guardpy
+  - community/AgentTarget
 ---
 
 # mock_stream()
 
 ## Connections
-- [[test_call_agent_stream_generic_http_error_falls_back()]] - `contains` [EXTRACTED]
+- [[_mock_stream_response()]] - `calls` [EXTRACTED]
+- [[test_stream_ignores_lines_without_data_prefix()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

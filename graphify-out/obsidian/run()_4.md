@@ -1,24 +1,18 @@
 ---
-source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
+source_file: "gateway/tests/test_telegram_proxy_multibot.py"
 type: "code"
-community: "jira_weekly_review.py"
-location: "L281"
+community: "TestMultiBotContextvarRouting"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/jira_weekly_reviewpy
+  - community/TestMultiBotContextvarRouting
 ---
 
 # run()
 
 ## Connections
-- [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - `rationale_for` [EXTRACTED]
-- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
-- [[build_weekly_summary()]] - `calls` [EXTRACTED]
-- [[extract_scrum_items()]] - `calls` [EXTRACTED]
-- [[fetch_op_secret()_1]] - `calls` [EXTRACTED]
-- [[jira_weekly_review.py]] - `contains` [EXTRACTED]
-- [[post_comment()]] - `calls` [EXTRACTED]
-- [[resolve_cloud_id()_1]] - `calls` [EXTRACTED]
+- [[dot-test_proxy_request_contextvar_visible_inside_impl()]] - `contains` [EXTRACTED]
+- [[impl_capture()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy
+#graphify/code #graphify/EXTRACTED #community/TestMultiBotContextvarRouting

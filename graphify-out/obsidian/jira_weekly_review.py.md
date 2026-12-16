@@ -22,11 +22,11 @@ tags:
 - [[build_op_proxy_request()_1]] - `contains` [EXTRACTED]
 - [[build_tenant_info_url()_1]] - `contains` [EXTRACTED]
 - [[build_weekly_summary()]] - `contains` [EXTRACTED]
-- [[datetime_3]] - `imports_from` [EXTRACTED]
+- [[datetime_4]] - `imports_from` [EXTRACTED]
 - [[extract_scrum_items()]] - `contains` [EXTRACTED]
 - [[fetch_op_secret()_1]] - `contains` [EXTRACTED]
 - [[post_comment()]] - `contains` [EXTRACTED]
 - [[resolve_cloud_id()_1]] - `contains` [EXTRACTED]
-- [[run()_4]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy

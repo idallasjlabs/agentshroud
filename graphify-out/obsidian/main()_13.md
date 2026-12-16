@@ -1,21 +1,18 @@
 ---
-source_file: "gateway/skills/scan.py"
+source_file: "docker/bots/hermes/render_md_email.py"
 type: "code"
-community: "scan.py"
-location: "L68"
+community: "render_md_email.py"
+location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanpy
+  - community/render_md_emailpy
 ---
 
 # main()
 
 ## Connections
-- [[Recommendation]] - `uses` [INFERRED]
-- [[SkillGuard]] - `calls` [EXTRACTED]
-- [[_build_tree()]] - `calls` [EXTRACTED]
-- [[_print_findings()]] - `calls` [EXTRACTED]
-- [[scan.py]] - `contains` [EXTRACTED]
+- [[render()]] - `calls` [EXTRACTED]
+- [[render_md_email.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanpy
+#graphify/code #graphify/EXTRACTED #community/render_md_emailpy

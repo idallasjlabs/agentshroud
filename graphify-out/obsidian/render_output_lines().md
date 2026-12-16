@@ -12,7 +12,7 @@ tags:
 # render_output_lines()
 
 ## Connections
-- [[dot-new()]] - `calls` [EXTRACTED]
+- [[dot-new()_2]] - `calls` [EXTRACTED]
 - [[OutputFormat]] - `references` [EXTRACTED]
 - [[String]] - `references` [EXTRACTED]
 - [[Value_3]] - `references` [EXTRACTED]

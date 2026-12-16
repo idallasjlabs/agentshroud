@@ -1,23 +1,24 @@
 ---
-source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
+source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "code"
-community: "jira_dev_ticket.py"
-location: "L356"
+community: "jira_weekly_review.py"
+location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/jira_dev_ticketpy
+  - community/jira_weekly_reviewpy
 ---
 
 # run()
 
 ## Connections
-- [[Parse argv, resolve credentials, dispatch the subcommand. Returns exit code.]] - `rationale_for` [EXTRACTED]
-- [[_build_arg_parser()]] - `calls` [EXTRACTED]
-- [[add_comment()]] - `calls` [EXTRACTED]
-- [[create_issue()]] - `calls` [EXTRACTED]
-- [[fetch_credentials()]] - `calls` [EXTRACTED]
-- [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
-- [[transition_issue()]] - `calls` [EXTRACTED]
+- [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - `rationale_for` [EXTRACTED]
+- [[build_comment_payload()_1]] - `calls` [EXTRACTED]
+- [[build_weekly_summary()]] - `calls` [EXTRACTED]
+- [[extract_scrum_items()]] - `calls` [EXTRACTED]
+- [[fetch_op_secret()_1]] - `calls` [EXTRACTED]
+- [[jira_weekly_review.py]] - `contains` [EXTRACTED]
+- [[post_comment()]] - `calls` [EXTRACTED]
+- [[resolve_cloud_id()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy

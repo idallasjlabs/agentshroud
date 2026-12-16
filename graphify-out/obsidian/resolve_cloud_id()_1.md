@@ -15,6 +15,6 @@ tags:
 - [[Resolve a site domain to its Atlassian cloud ID via the public, unauthenticated…_1]] - `rationale_for` [EXTRACTED]
 - [[build_tenant_info_url()_1]] - `calls` [EXTRACTED]
 - [[jira_weekly_review.py]] - `contains` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy

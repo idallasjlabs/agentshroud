@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Create a mock alert callback for testing.]] - `rationale_for` [EXTRACTED]
-- [[fixture_31]] - `references` [EXTRACTED]
+- [[fixture_30]] - `references` [EXTRACTED]
 - [[test_multi_turn_tracker.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestResponseConsistency

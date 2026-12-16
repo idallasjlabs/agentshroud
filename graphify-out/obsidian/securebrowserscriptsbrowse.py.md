@@ -12,8 +12,8 @@ tags:
 # securebrowser/scripts/browse.py
 
 ## Connections
-- [[Enum_10]] - `imports_from` [EXTRACTED]
-- [[RiskLevel_5]] - `contains` [EXTRACTED]
+- [[Enum_9]] - `imports_from` [EXTRACTED]
+- [[RiskLevel_4]] - `contains` [EXTRACTED]
 - [[SecureBrowser_3]] - `contains` [EXTRACTED]
 - [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…_3]] - `rationale_for` [EXTRACTED]
 - [[SecurityConfig_3]] - `contains` [EXTRACTED]

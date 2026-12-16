@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ServiceManager"
+community: "test_api_contract_fuzz.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/test_api_contract_fuzzpy
 ---
 
 # parametrize
 
 ## Connections
-- [[dot-test_engine_health_mapping()]] - `references` [EXTRACTED]
-- [[dot-test_engine_status_mapping()]] - `references` [EXTRACTED]
+- [[test_endpoint_survives_adversarial_body()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/test_api_contract_fuzzpy

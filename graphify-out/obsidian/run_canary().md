@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[CanaryCheck]] - `calls` [EXTRACTED]
-- [[CanaryResult_1]] - `calls` [EXTRACTED]
+- [[CanaryResult]] - `calls` [EXTRACTED]
 - [[Run the canary verification system. Args pipeline SecurityPipeline instance…]] - `rationale_for` [EXTRACTED]
 - [[canary.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `indirect_call` [INFERRED]

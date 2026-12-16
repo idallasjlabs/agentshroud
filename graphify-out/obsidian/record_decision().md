@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "test_module_stats.py"
+community: "a2a_policy.py"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_module_statspy
+  - community/a2a_policypy
 ---
 
 # record_decision()
@@ -16,8 +16,8 @@ tags:
 - [[dot-can_use_tool()]] - `calls` [EXTRACTED]
 - [[dot-can_use_tool_from_origin()]] - `calls` [EXTRACTED]
 - [[dot-check()]] - `calls` [EXTRACTED]
-- [[dot-evaluate()]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_1]] - `calls` [EXTRACTED]
+- [[dot-evaluate()]] - `calls` [EXTRACTED]
 - [[dot-test_record_decision_helper()]] - `calls` [EXTRACTED]
 - [[dot-test_record_decision_never_raises()]] - `calls` [EXTRACTED]
 - [[Ergonomic recorder for enforcement points — never raises. ``sanitized=True``…]] - `rationale_for` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[test_module_stats.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_module_statspy
+#graphify/code #graphify/EXTRACTED #community/a2a_policypy

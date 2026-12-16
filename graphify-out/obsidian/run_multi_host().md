@@ -23,7 +23,7 @@ tags:
 - [[MultiHostResult]] - `calls` [EXTRACTED]
 - [[Run ``command`` on each host via ``runner`` and aggregate the results. A runner…]] - `rationale_for` [EXTRACTED]
 - [[classify()_1]] - `calls` [EXTRACTED]
-- [[main()_35]] - `calls` [EXTRACTED]
+- [[main()_36]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[tail()]] - `calls` [EXTRACTED]
 - [[test_multi_host_test.py]] - `imports` [EXTRACTED]

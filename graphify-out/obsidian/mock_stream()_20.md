@@ -2,7 +2,7 @@
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
 community: "mock_stream"
-location: "L1428"
+location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # mock_stream()
 
 ## Connections
-- [[_mock_stream_resp()_1]] - `calls` [EXTRACTED]
-- [[_sse_body()_1]] - `calls` [EXTRACTED]
-- [[test_ws_one_sentence_reply_unchanged()]] - `contains` [EXTRACTED]
+- [[_mock_llm_stream_resp()]] - `calls` [EXTRACTED]
+- [[test_call_llm_stream_flushes_trailing_fragment()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mock_stream

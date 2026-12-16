@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_voice_gateway.py"
+source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "code"
-community: "_call_llm_stream"
-location: "L750"
+community: "test_voice_latency_guard.py"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_call_llm_stream
+  - community/test_voice_latency_guardpy
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_llm_stream_resp()]] - `calls` [EXTRACTED]
-- [[_openai_delta_lines()]] - `calls` [EXTRACTED]
-- [[test_owner_user_id_propagated_as_header()]] - `contains` [EXTRACTED]
+- [[_mock_stream_resp()]] - `calls` [EXTRACTED]
+- [[_sse_body()]] - `calls` [EXTRACTED]
+- [[test_call_agent_records_latency_on_success()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_call_llm_stream
+#graphify/code #graphify/EXTRACTED #community/test_voice_latency_guardpy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[SubagentMonitor]] - `uses` [INFERRED]
-- [[fixture_124]] - `references` [EXTRACTED]
+- [[fixture_116]] - `references` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SubagentMonitor

@@ -1,25 +1,25 @@
 ---
 source_file: ""
 type: "code"
-community: "run_trivy_scan"
+community: "patch"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_trivy_scan
+  - community/patch
 ---
 
 # patch
 
 ## Connections
-- [[dot-test_run_binary_not_found()]] - `references` [EXTRACTED]
-- [[dot-test_run_empty_stdout_is_error_not_clean()]] - `references` [EXTRACTED]
-- [[dot-test_run_image_scan_type()]] - `references` [EXTRACTED]
-- [[dot-test_run_nonzero_exit_code_is_error()]] - `references` [EXTRACTED]
-- [[dot-test_run_not_found()]] - `references` [EXTRACTED]
-- [[dot-test_run_parse_error()]] - `references` [EXTRACTED]
-- [[dot-test_run_success()]] - `references` [EXTRACTED]
-- [[dot-test_run_timeout()]] - `references` [EXTRACTED]
-- [[dot-test_run_whitespace_only_stdout_is_error()]] - `references` [EXTRACTED]
-- [[dot-test_update_db_not_found()]] - `references` [EXTRACTED]
+- [[dot-test_cpu_limit_exceeded()]] - `references` [EXTRACTED]
+- [[dot-test_cpu_limit_fails_closed_on_psutil_error()]] - `references` [EXTRACTED]
+- [[dot-test_cpu_limit_ok_when_under()]] - `references` [EXTRACTED]
+- [[dot-test_disk_write_limit_exceeded()]] - `references` [EXTRACTED]
+- [[dot-test_disk_write_limit_under_threshold()]] - `references` [EXTRACTED]
+- [[dot-test_get_usage_stats_system_wide()]] - `references` [EXTRACTED]
+- [[dot-test_memory_limit_fails_closed_on_error()]] - `references` [EXTRACTED]
+- [[dot-test_memory_limit_ok_and_exceeded()]] - `references` [EXTRACTED]
+- [[dot-test_start_request_tracking_records_baseline()]] - `references` [EXTRACTED]
+- [[dot-test_start_request_tracking_survives_psutil_error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_trivy_scan
+#graphify/code #graphify/EXTRACTED #community/patch

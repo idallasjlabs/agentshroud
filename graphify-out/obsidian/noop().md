@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "asyncio"
+community: "._make_proxy"
 location: "L9397"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/asyncio
+  - community/_make_proxy
 ---
 
 # noop()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_status_in_group_sends_short_ack_not_full_status()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/asyncio
+#graphify/code #graphify/INFERRED #community/_make_proxy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Sample protected content for testing.]] - `rationale_for` [EXTRACTED]
-- [[fixture_6]] - `references` [EXTRACTED]
+- [[fixture_125]] - `references` [EXTRACTED]
 - [[test_prompt_protection.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run

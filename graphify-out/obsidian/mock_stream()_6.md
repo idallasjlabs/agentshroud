@@ -1,22 +1,19 @@
 ---
-source_file: "gateway/tests/test_voice_latency_guard.py"
+source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "test_voice_latency_guard.py"
-location: "L130"
+community: "AgentTarget"
+location: "L91"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_voice_latency_guardpy
+  - graphify/EXTRACTED
+  - community/AgentTarget
 ---
 
 # mock_stream()
 
 ## Connections
-- [[_mock_stream_resp()]] - `calls` [EXTRACTED]
-- [[_sse_body()]] - `calls` [EXTRACTED]
-- [[test_call_agent_default_body_has_no_metadata()]] - `indirect_call` [INFERRED]
-- [[test_call_agent_no_memory_on_adds_ephemeral_tag()]] - `indirect_call` [INFERRED]
-- [[test_call_agent_records_latency_on_read_timeout()]] - `indirect_call` [INFERRED]
-- [[test_call_agent_records_latency_on_success()]] - `indirect_call` [INFERRED]
+- [[_mock_stream_response()]] - `calls` [EXTRACTED]
+- [[_sse_lines()]] - `calls` [EXTRACTED]
+- [[test_stream_payload_sets_stream_true()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_latency_guardpy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

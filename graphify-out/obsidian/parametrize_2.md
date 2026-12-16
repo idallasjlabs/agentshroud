@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_security_audit.py"
+community: "test_hermes_model_resolver.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_auditpy
+  - community/test_hermes_model_resolverpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_apt_repo_signatures_are_verified()]] - `references` [EXTRACTED]
-- [[test_clamav_comes_from_forky_and_nothing_else_does()]] - `references` [EXTRACTED]
+- [[test_provider_for_model()]] - `references` [EXTRACTED]
+- [[test_strip_provider_prefix()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_auditpy
+#graphify/code #graphify/EXTRACTED #community/test_hermes_model_resolverpy

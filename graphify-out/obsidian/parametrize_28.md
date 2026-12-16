@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_check_benchmark_regression.py"
+community: "_run"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_check_benchmark_regressionpy
+  - community/_run
 ---
 
 # parametrize
 
 ## Connections
-- [[test_missing_expected_metric_exits_nonzero()]] - `references` [EXTRACTED]
+- [[dot-test_non_sha_pin_is_refused_before_touching_hermes()]] - `references` [EXTRACTED]
+- [[dot-test_pulse_off_passes()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_check_benchmark_regressionpy
+#graphify/code #graphify/EXTRACTED #community/_run

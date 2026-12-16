@@ -1,12 +1,12 @@
 ---
-source_file: "gateway/tests/test_block_credentials.py"
+source_file: "gateway/tests/test_filter_xml_blocks.py"
 type: "code"
-community: "test_block_credentials.py"
+community: "ingest_api/main.py"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_block_credentialspy
+  - community/ingest_api/mainpy
 ---
 
 # sanitizer()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[PIISanitizer]] - `uses` [INFERRED]
-- [[fixture_108]] - `references` [EXTRACTED]
-- [[test_block_credentials.py]] - `contains` [EXTRACTED]
+- [[fixture_129]] - `references` [EXTRACTED]
+- [[test_filter_xml_blocks.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_block_credentialspy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

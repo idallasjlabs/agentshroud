@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "run"
 location: "L1241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/run
 ---
 
 # list_security_modules()
@@ -20,4 +20,4 @@ tags:
 - [[ingest_apimain.py]] - `contains` [EXTRACTED]
 - [[prompt_protection()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/run

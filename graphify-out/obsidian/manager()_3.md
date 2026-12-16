@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[GroupWorkspaceManager]] - `uses` [INFERRED]
-- [[fixture_96]] - `references` [EXTRACTED]
+- [[fixture_84]] - `references` [EXTRACTED]
 - [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager
