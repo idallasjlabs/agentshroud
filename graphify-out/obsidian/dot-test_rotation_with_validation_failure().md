@@ -15,6 +15,6 @@ tags:
 - [[MockValidator]] - `calls` [EXTRACTED]
 - [[Test rotation workflow with validation failure and rollback.]] - `rationale_for` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `method` [EXTRACTED]
-- [[asyncio_37]] - `references` [EXTRACTED]
+- [[asyncio_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/KeyRotationManager

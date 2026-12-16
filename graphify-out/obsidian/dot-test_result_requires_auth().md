@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestMCPResultEndpoint]] - `method` [EXTRACTED]
 - [[Unauthenticated request is rejected.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_11]] - `references` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyResult

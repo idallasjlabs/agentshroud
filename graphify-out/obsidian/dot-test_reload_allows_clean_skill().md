@@ -12,8 +12,8 @@ tags:
 # .test_reload_allows_clean_skill()
 
 ## Connections
-- [[Path_34]] - `references` [EXTRACTED]
-- [[TestClient]] - `references` [EXTRACTED]
+- [[Path_32]] - `references` [EXTRACTED]
+- [[TestClient_1]] - `references` [EXTRACTED]
 - [[TestReloadIntegration]] - `method` [EXTRACTED]
 - [[_write_tree()]] - `calls` [EXTRACTED]
 

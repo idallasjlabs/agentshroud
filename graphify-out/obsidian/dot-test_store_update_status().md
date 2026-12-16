@@ -15,6 +15,6 @@ tags:
 - [[ApprovalQueueItem]] - `calls` [EXTRACTED]
 - [[Status updates persist.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_16]] - `references` [EXTRACTED]
+- [[asyncio_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

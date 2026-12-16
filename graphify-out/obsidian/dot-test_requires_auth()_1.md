@@ -12,8 +12,8 @@ tags:
 # .test_requires_auth()
 
 ## Connections
-- [[Endpoint returns 401 without auth override.]] - `rationale_for` [EXTRACTED]
+- [[Endpoint returns 401 without auth override._1]] - `rationale_for` [EXTRACTED]
 - [[TestOpProxyEndpoint]] - `method` [EXTRACTED]
-- [[auth_dep()_1]] - `indirect_call` [INFERRED]
+- [[auth_dep()_4]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed

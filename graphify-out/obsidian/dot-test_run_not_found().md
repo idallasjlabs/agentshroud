@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestClamAVRun]] - `method` [EXTRACTED]
 - [[patch_4]] - `references` [EXTRACTED]
-- [[run_clamscan()]] - `calls` [EXTRACTED]
+- [[run_clamscan()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run_trivy_scan

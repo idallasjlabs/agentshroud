@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "_wrap_response"
+community: "FakeRBAC"
 location: "L7606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_wrap_response
+  - community/FakeRBAC
 ---
 
 # .test_safe_info_response_exception_sends_unavailable_fallback()
@@ -16,6 +16,6 @@ tags:
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestCollaboratorPromptClassifiers]] - `method` [EXTRACTED]
 - [[always_raise()]] - `indirect_call` [INFERRED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_55]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_wrap_response
+#graphify/code #graphify/EXTRACTED #community/FakeRBAC

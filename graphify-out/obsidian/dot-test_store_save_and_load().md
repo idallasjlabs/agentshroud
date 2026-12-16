@@ -15,6 +15,6 @@ tags:
 - [[ApprovalQueueItem]] - `calls` [EXTRACTED]
 - [[Items saved to store can be reloaded.]] - `rationale_for` [EXTRACTED]
 - [[TestApprovalStorePersistence]] - `method` [EXTRACTED]
-- [[asyncio_16]] - `references` [EXTRACTED]
+- [[asyncio_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue

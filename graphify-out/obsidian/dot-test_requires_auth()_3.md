@@ -12,7 +12,7 @@ tags:
 # .test_requires_auth()
 
 ## Connections
-- [[Endpoint returns 401 without auth override._1]] - `rationale_for` [EXTRACTED]
+- [[Endpoint returns 401 without auth override._2]] - `rationale_for` [EXTRACTED]
 - [[TestEmailSend]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 

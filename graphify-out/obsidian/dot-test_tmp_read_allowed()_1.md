@@ -1,8 +1,8 @@
 ---
-source_file: "gateway/tests/test_file_sandbox.py"
+source_file: "gateway/tests/test_security_audit.py"
 type: "code"
 community: "FileSandbox"
-location: "L66"
+location: "L542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .test_tmp_read_allowed()
 
 ## Connections
-- [[TestNormalFileOperations]] - `method` [EXTRACTED]
+- [[Reading from tmp should be allowed.]] - `rationale_for` [EXTRACTED]
+- [[TestFileSandbox]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FileSandbox

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "ResourceLimits"
+community: "ResourceGuard"
 location: "L1033"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ResourceLimits
+  - community/ResourceGuard
 ---
 
 # .test_resource_guard_init()
@@ -16,4 +16,4 @@ tags:
 - [[ResourceLimits]] - `calls` [EXTRACTED]
 - [[TestResourceProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ResourceLimits
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

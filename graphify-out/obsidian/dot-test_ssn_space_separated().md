@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[SSN with spaces 123 45 6789.]] - `rationale_for` [EXTRACTED]
 - [[TestPIIDetection]] - `method` [EXTRACTED]
-- [[asyncio_27]] - `references` [EXTRACTED]
+- [[asyncio_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestPIIDetection

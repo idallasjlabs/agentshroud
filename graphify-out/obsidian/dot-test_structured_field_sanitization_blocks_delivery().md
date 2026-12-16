@@ -16,7 +16,7 @@ tags:
 - [[If the pipeline wants to redact inside blocks JSON, delivery is blocked…]] - `rationale_for` [EXTRACTED]
 - [[TestMultiFieldOutboundScanning]] - `method` [EXTRACTED]
 - [[_make_proxy()_3]] - `calls` [EXTRACTED]
-- [[asyncio_57]] - `references` [EXTRACTED]
+- [[asyncio_54]] - `references` [EXTRACTED]
 - [[scan()_3]] - `contains` [EXTRACTED]
 - [[scan()_2]] - `indirect_call` [INFERRED]
 

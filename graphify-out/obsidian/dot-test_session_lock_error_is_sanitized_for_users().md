@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_session_lock_error_is_sanitized_for_users"
+community: "asyncio"
 location: "L544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_session_lock_error_is_sanitized_for_users
+  - community/asyncio
 ---
 
 # .test_session_lock_error_is_sanitized_for_users()
@@ -15,6 +15,6 @@ tags:
 - [[Internal session lock errors should be rewritten to safe user guidance.]] - `rationale_for` [EXTRACTED]
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
-- [[asyncio_47]] - `references` [EXTRACTED]
+- [[asyncio_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_session_lock_error_is_sanitized_for_users
+#graphify/code #graphify/EXTRACTED #community/asyncio

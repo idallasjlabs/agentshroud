@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "TestSocialEngineeringDetection"
+community: "BrowserSecurityGuard"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSocialEngineeringDetection
+  - community/BrowserSecurityGuard
 ---
 
 # .test_suspicious_domain_blocked()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCredentialProtection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSocialEngineeringDetection
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

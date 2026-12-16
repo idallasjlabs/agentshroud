@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestCheckClamd]] - `method` [EXTRACTED]
-- [[__init__()_14]] - `contains` [EXTRACTED]
+- [[__init__()_15]] - `contains` [EXTRACTED]
 - [[close()_2]] - `contains` [EXTRACTED]
 - [[connect()_3]] - `contains` [EXTRACTED]
 - [[settimeout()_2]] - `contains` [EXTRACTED]
