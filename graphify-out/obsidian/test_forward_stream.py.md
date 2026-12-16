@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "test_forward_stream.py"
+community: "AgentTarget"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/AgentTarget
 ---
 
 # test_forward_stream.py
@@ -28,7 +28,7 @@ tags:
 - [[_sentences_from_deltas()]] - `imports` [EXTRACTED]
 - [[_target()]] - `contains` [EXTRACTED]
 - [[auth_dep()_3]] - `imports` [EXTRACTED]
-- [[auth_dep()_1]] - `imports` [EXTRACTED]
+- [[auth_dep()_4]] - `imports` [EXTRACTED]
 - [[forward.py]] - `imports_from` [EXTRACTED]
 - [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
 - [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - `contains` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[test_sentences_from_deltas_single_delta_full_sentence()]] - `contains` [EXTRACTED]
 - [[test_sentences_from_deltas_splits_on_boundaries()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

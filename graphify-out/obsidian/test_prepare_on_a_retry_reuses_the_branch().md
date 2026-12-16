@@ -12,7 +12,7 @@ tags:
 # test_prepare_on_a_retry_reuses_the_branch()
 
 ## Connections
-- [[_g()]] - `calls` [EXTRACTED]
+- [[_g()_1]] - `calls` [EXTRACTED]
 - [[_prepare()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 

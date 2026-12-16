@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Message with PII gets sanitized and logged correctly.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_45]] - `references` [EXTRACTED]
+- [[asyncio_44]] - `references` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_security_integrationpy

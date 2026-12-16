@@ -12,7 +12,7 @@ tags:
 # test_prepare_without_origin_main_leaves_the_checkout_alone()
 
 ## Connections
-- [[_g()]] - `calls` [EXTRACTED]
+- [[_g()_1]] - `calls` [EXTRACTED]
 - [[_prepare()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 

@@ -25,7 +25,7 @@ tags:
 - [[api.py_2]] - `imports_from` [EXTRACTED]
 - [[citation_verifier.py]] - `imports_from` [EXTRACTED]
 - [[client()_13]] - `contains` [EXTRACTED]
-- [[fastapi_2]] - `imports_from` [EXTRACTED]
+- [[fastapi]] - `imports_from` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `imports` [EXTRACTED]
 - [[require_auth()]] - `imports` [EXTRACTED]
 

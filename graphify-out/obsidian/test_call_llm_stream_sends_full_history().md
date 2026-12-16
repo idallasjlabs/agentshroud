@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[The full messages history (system + prior turns) is sent in the request body.]] - `rationale_for` [EXTRACTED]
 - [[_call_llm_stream()]] - `calls` [EXTRACTED]
-- [[asyncio_48]] - `references` [EXTRACTED]
+- [[asyncio_49]] - `references` [EXTRACTED]
 - [[mock_stream()_2]] - `contains` [EXTRACTED]
-- [[mock_stream()_25]] - `indirect_call` [INFERRED]
+- [[mock_stream()_18]] - `indirect_call` [INFERRED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_call_llm_stream

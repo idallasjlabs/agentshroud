@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "test_middleware_coverage.py"
+community: "_req"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_middleware_coveragepy
+  - community/_req
 ---
 
 # test_middleware_coverage.py
@@ -43,15 +43,15 @@ tags:
 - [[TestSetConfig]] - `contains` [EXTRACTED]
 - [[TestToolChainAnalyzer_1]] - `contains` [EXTRACTED]
 - [[UserSessionManager]] - `imports` [EXTRACTED]
-- [[_FakeRBAC_2]] - `contains` [EXTRACTED]
-- [[_bot()_1]] - `contains` [EXTRACTED]
+- [[_FakeRBAC]] - `contains` [EXTRACTED]
+- [[_bot()]] - `contains` [EXTRACTED]
 - [[_req()_1]] - `contains` [EXTRACTED]
 - [[_scan_result()]] - `contains` [EXTRACTED]
 - [[_tool_req()]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports_from` [EXTRACTED]
+- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[mm()]] - `contains` [EXTRACTED]
 - [[session_manager.py]] - `imports_from` [EXTRACTED]
-- [[temp_workspace()_1]] - `contains` [EXTRACTED]
+- [[temp_workspace()]] - `contains` [EXTRACTED]
 - [[usm()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_middleware_coveragepy
+#graphify/code #graphify/EXTRACTED #community/_req

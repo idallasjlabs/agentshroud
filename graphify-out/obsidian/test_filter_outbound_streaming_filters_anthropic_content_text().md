@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[LLMProxy]] - `uses` [INFERRED]
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
-- [[asyncio_50]] - `references` [EXTRACTED]
+- [[asyncio_51]] - `references` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

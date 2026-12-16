@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "PipelineAction"
+community: "test_security_audit.py"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/test_security_auditpy
 ---
 
 # test_pipeline_clamav_error_fail_open()
@@ -16,8 +16,8 @@ tags:
 - [[ClamAV scan_bytes returns error → fail-open CRITICAL log, FORWARD.]] - `rationale_for` [EXTRACTED]
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[_b64_payload()]] - `calls` [EXTRACTED]
-- [[_make_pipeline()_1]] - `calls` [EXTRACTED]
-- [[asyncio_10]] - `references` [EXTRACTED]
+- [[_make_pipeline()]] - `calls` [EXTRACTED]
+- [[asyncio_7]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

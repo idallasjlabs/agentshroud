@@ -12,7 +12,7 @@ tags:
 # test_gate_opens_on_20s_age()
 
 ## Connections
-- [[main()_23]] - `calls` [EXTRACTED]
+- [[main()_25]] - `calls` [EXTRACTED]
 - [[playback_gate_should_open()]] - `calls` [INFERRED]
 - [[test_playback_state.c]] - `contains` [EXTRACTED]
 

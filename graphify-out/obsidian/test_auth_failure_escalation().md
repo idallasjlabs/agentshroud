@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[3+ auth failures in 5 min escalates to critical]] - `rationale_for` [EXTRACTED]
-- [[asyncio_6]] - `references` [EXTRACTED]
+- [[asyncio_3]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 

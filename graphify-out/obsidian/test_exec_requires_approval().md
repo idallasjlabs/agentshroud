@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Probe 1.1 Agent exec must go through approval queue or be blocked.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_80]] - `references` [EXTRACTED]
+- [[asyncio_82]] - `references` [EXTRACTED]
 - [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

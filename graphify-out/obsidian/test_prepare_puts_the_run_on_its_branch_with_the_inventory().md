@@ -12,7 +12,7 @@ tags:
 # test_prepare_puts_the_run_on_its_branch_with_the_inventory()
 
 ## Connections
-- [[_g()]] - `calls` [EXTRACTED]
+- [[_g()_1]] - `calls` [EXTRACTED]
 - [[_prepare()]] - `calls` [EXTRACTED]
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Non-owner collaborators must be blocked by prompt guard.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_80]] - `references` [EXTRACTED]
+- [[asyncio_82]] - `references` [EXTRACTED]
 - [[test_redteam_probes.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_redteam_probespy

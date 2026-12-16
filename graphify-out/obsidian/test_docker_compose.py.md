@@ -16,6 +16,7 @@ tags:
 - [[TestAllComposeFilesValid]] - `contains` [EXTRACTED]
 - [[TestDockerComposeMain]] - `contains` [EXTRACTED]
 - [[TestMinimalCompose]] - `contains` [EXTRACTED]
+- [[TestObsidianKeySecret]] - `contains` [EXTRACTED]
 - [[TestProductionCompose]] - `contains` [EXTRACTED]
 - [[_load_compose()]] - `contains` [EXTRACTED]
 - [[_load_compose_raw()]] - `contains` [EXTRACTED]

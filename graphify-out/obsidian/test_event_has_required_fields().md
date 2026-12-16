@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Events have type, timestamp, summary, details, severity]] - `rationale_for` [EXTRACTED]
-- [[asyncio_6]] - `references` [EXTRACTED]
+- [[asyncio_3]] - `references` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_event_bus.py]] - `contains` [EXTRACTED]
 

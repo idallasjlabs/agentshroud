@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[RateLimitConfig]] - `uses` [INFERRED]
 - [[RateLimitGuard]] - `uses` [INFERRED]
-- [[_make_pipeline()_3]] - `calls` [EXTRACTED]
-- [[asyncio_23]] - `references` [EXTRACTED]
+- [[_make_pipeline()_2]] - `calls` [EXTRACTED]
+- [[asyncio_25]] - `references` [EXTRACTED]
 - [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimitGuard

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "MCPToolCall"
+community: "test_mcp_proxy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/test_mcp_proxypy
 ---
 
 # test_mcp_proxy.py
@@ -35,7 +35,7 @@ tags:
 - [[TestHashChainIntegration]] - `contains` [EXTRACTED]
 - [[TestInjectionDetection]] - `contains` [EXTRACTED]
 - [[TestInspectorEdgeCases]] - `contains` [EXTRACTED]
-- [[TestPIIDetection_2]] - `contains` [EXTRACTED]
+- [[TestPIIDetection_1]] - `contains` [EXTRACTED]
 - [[TestPassthroughMode]] - `contains` [EXTRACTED]
 - [[TestPrivacyPolicyEvents]] - `contains` [EXTRACTED]
 - [[TestProcessingTime]] - `contains` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[passthrough_proxy()]] - `contains` [EXTRACTED]
-- [[proxy()_1]] - `contains` [EXTRACTED]
+- [[proxy()_2]] - `contains` [EXTRACTED]
 - [[strict_inspector()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

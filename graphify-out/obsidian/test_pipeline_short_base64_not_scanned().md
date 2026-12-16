@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "PipelineAction"
+community: "test_security_audit.py"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/test_security_auditpy
 ---
 
 # test_pipeline_short_base64_not_scanned()
@@ -15,8 +15,8 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[PipelineAction]] - `uses` [INFERRED]
 - [[Short base64 (64 groups of 4) skips ClamAV scan.]] - `rationale_for` [EXTRACTED]
-- [[_make_pipeline()_1]] - `calls` [EXTRACTED]
-- [[asyncio_10]] - `references` [EXTRACTED]
+- [[_make_pipeline()]] - `calls` [EXTRACTED]
+- [[asyncio_7]] - `references` [EXTRACTED]
 - [[test_clamav_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/test_security_auditpy

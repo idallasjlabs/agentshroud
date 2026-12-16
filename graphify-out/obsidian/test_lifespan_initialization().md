@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "ApprovalRequest"
+community: "test_main_simple.py"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/test_main_simplepy
 ---
 
 # test_lifespan_initialization()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Test FastAPI lifespan initialization]] - `rationale_for` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
-- [[asyncio_38]] - `references` [EXTRACTED]
+- [[asyncio_47]] - `references` [EXTRACTED]
 - [[lifespan()]] - `calls` [INFERRED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/EXTRACTED #community/test_main_simplepy

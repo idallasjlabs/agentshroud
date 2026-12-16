@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Test that status endpoint works without authentication]] - `rationale_for` [EXTRACTED]
-- [[asyncio_7]] - `references` [EXTRACTED]
+- [[asyncio_4]] - `references` [EXTRACTED]
 - [[test_integration.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_integrationpy
