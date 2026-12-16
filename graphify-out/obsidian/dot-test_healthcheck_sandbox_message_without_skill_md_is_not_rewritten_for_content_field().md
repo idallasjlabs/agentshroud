@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field"
+community: "TestOutboundPipelineIntegration"
 location: "L1615"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

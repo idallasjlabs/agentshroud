@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Test handling 4-hour time-limited approval callback.]] - `rationale_for` [EXTRACTED]
 - [[TestEgressTelegramNotify]] - `method` [EXTRACTED]
-- [[asyncio_29]] - `references` [EXTRACTED]
+- [[asyncio_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

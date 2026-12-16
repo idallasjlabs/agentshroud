@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_form_outbound_fails_closed_for_non_owner"
+community: "_make_sanitizer"
 location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_form_outbound_fails_closed_for_non_owner
+  - community/_make_sanitizer
 ---
 
 # .test_form_outbound_fails_closed_for_non_owner()
@@ -16,6 +16,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
-- [[process_outbound()_5]] - `contains` [EXTRACTED]
+- [[process_outbound()_15]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_form_outbound_fails_closed_for_non_owner
+#graphify/code #graphify/EXTRACTED #community/_make_sanitizer

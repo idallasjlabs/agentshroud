@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "TeamsConfig"
+community: "SharedMemoryManager"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/SharedMemoryManager
 ---
 
 # .test_group_write_io_failure_returns_false()
@@ -16,4 +16,4 @@ tags:
 - [[TestWriteFailurePath]] - `method` [EXTRACTED]
 - [[_boom()_12]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

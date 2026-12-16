@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "TestExecute"
+community: "SSHProxy"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestExecute
+  - community/SSHProxy
 ---
 
 # .test_execute_success()
@@ -15,6 +15,6 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[SSHProxy]] - `references` [EXTRACTED]
 - [[TestExecute]] - `method` [EXTRACTED]
-- [[asyncio_39]] - `references` [EXTRACTED]
+- [[asyncio_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestExecute
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

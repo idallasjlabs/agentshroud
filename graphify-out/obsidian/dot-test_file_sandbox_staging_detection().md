@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "code"
-community: "middleware.py"
+community: "FileSandboxConfig"
 location: "L579"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/FileSandboxConfig
 ---
 
 # .test_file_sandbox_staging_detection()
@@ -17,4 +17,4 @@ tags:
 - [[FileSandboxConfig]] - `calls` [INFERRED]
 - [[TestExfiltrationDetection]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/FileSandboxConfig

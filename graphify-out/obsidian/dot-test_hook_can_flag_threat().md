@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "TestSocialEngineeringDetection"
+community: "BrowserSecurityGuard"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSocialEngineeringDetection
+  - community/BrowserSecurityGuard
 ---
 
 # .test_hook_can_flag_threat()
@@ -15,4 +15,4 @@ tags:
 - [[TestScreenshotAnalysis]] - `method` [EXTRACTED]
 - [[ThreatAssessment]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSocialEngineeringDetection
+#graphify/code #graphify/EXTRACTED #community/BrowserSecurityGuard

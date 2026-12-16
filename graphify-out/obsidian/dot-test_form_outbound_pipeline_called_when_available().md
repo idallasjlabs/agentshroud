@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "_make_sanitizer"
+community: ".test_form_outbound_pipeline_called_when_available"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/test_form_outbound_pipeline_called_when_available
 ---
 
 # .test_form_outbound_pipeline_called_when_available()
@@ -16,6 +16,6 @@ tags:
 - [[TestOutboundPipelineIntegration]] - `method` [EXTRACTED]
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
-- [[process_outbound()_16]] - `contains` [EXTRACTED]
+- [[process_outbound()_7]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/code #graphify/EXTRACTED #community/test_form_outbound_pipeline_called_when_available

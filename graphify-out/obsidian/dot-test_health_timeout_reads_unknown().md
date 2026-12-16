@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestAgentsRegistry]] - `method` [EXTRACTED]
-- [[_bot()]] - `calls` [EXTRACTED]
+- [[_bot()_1]] - `calls` [EXTRACTED]
 - [[_rows()_1]] - `calls` [EXTRACTED]
 - [[_timeout()_1]] - `indirect_call` [INFERRED]
 

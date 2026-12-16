@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "ProgressiveLockdown"
+community: "test_progressive_lockdown.py"
 location: "L632"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProgressiveLockdown
+  - community/test_progressive_lockdownpy
 ---
 
 # .test_falco_critical_escalates_instance_shared_with_telegram()
@@ -16,6 +16,6 @@ tags:
 - [[PassthroughPipeline]] - `calls` [EXTRACTED]
 - [[ProgressiveLockdown]] - `calls` [EXTRACTED]
 - [[TestLifespanWiring]] - `method` [EXTRACTED]
-- [[asyncio_17]] - `references` [EXTRACTED]
+- [[asyncio_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown
+#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy

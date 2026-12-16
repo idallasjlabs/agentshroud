@@ -16,6 +16,6 @@ tags:
 - [[TestEndpointUsesService]] - `method` [EXTRACTED]
 - [[app()]] - `indirect_call` [INFERRED]
 - [[auth_dep()_3]] - `indirect_call` [INFERRED]
-- [[send()_1]] - `contains` [EXTRACTED]
+- [[send()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/app

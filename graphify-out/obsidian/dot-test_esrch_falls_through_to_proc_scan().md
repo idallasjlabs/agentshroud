@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "_patch_open"
+community: "ServiceManager"
 location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_open
+  - community/ServiceManager
 ---
 
 # .test_esrch_falls_through_to_proc_scan()
@@ -18,4 +18,4 @@ tags:
 - [[_kill()_1]] - `indirect_call` [INFERRED]
 - [[_patch_open()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_open
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_json_without_content_type_is_still_filtered"
+community: "TestOutboundPipelineIntegration"
 location: "L1861"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_json_without_content_type_is_still_filtered
+  - community/TestOutboundPipelineIntegration
 ---
 
 # .test_json_without_content_type_is_still_filtered()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_json_without_content_type_is_still_filtered
+#graphify/code #graphify/EXTRACTED #community/TestOutboundPipelineIntegration

@@ -12,12 +12,12 @@ tags:
 # .test_egress_callback_non_dict_result_is_handled()
 
 ## Connections
-- [[FakeRBAC_1]] - `calls` [EXTRACTED]
+- [[FakeRBAC]] - `calls` [EXTRACTED]
 - [[Malformed callback payloads should not crash inbound processing.]] - `rationale_for` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
 - [[answer_callback()_1]] - `contains` [EXTRACTED]
 - [[approve()_1]] - `contains` [EXTRACTED]
-- [[asyncio_59]] - `references` [EXTRACTED]
+- [[asyncio_14]] - `references` [EXTRACTED]
 - [[deny()_1]] - `contains` [EXTRACTED]
 - [[handle_callback()_1]] - `contains` [EXTRACTED]
 

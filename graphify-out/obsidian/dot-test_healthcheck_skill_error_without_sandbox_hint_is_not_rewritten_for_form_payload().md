@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload"
+community: "asyncio"
 location: "L1665"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload
+  - community/asyncio
 ---
 
 # .test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload
+#graphify/code #graphify/EXTRACTED #community/asyncio

@@ -12,7 +12,7 @@ tags:
 # .test_installs_only_by_immutable_ref()
 
 ## Connections
-- [[TestUpgrade]] - `method` [EXTRACTED]
+- [[TestUpgrade_1]] - `method` [EXTRACTED]
 - [[_run()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_run

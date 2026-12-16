@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: ".test_form_payload_with_draft_field_is_filtered"
+community: "asyncio"
 location: "L2546"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_form_payload_with_draft_field_is_filtered
+  - community/asyncio
 ---
 
 # .test_form_payload_with_draft_field_is_filtered()
@@ -17,4 +17,4 @@ tags:
 - [[_make_sanitizer()]] - `calls` [EXTRACTED]
 - [[asyncio_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_form_payload_with_draft_field_is_filtered
+#graphify/code #graphify/EXTRACTED #community/asyncio

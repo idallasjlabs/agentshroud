@@ -18,9 +18,9 @@ tags:
 - [[__aexit__()_6]] - `contains` [EXTRACTED]
 - [[__aiter__()_1]] - `contains` [EXTRACTED]
 - [[__anext__()_1]] - `contains` [EXTRACTED]
-- [[__init__()_19]] - `contains` [EXTRACTED]
+- [[__init__()_18]] - `contains` [EXTRACTED]
 - [[_make_client()]] - `calls` [EXTRACTED]
-- [[asyncio_77]] - `references` [EXTRACTED]
+- [[asyncio_79]] - `references` [EXTRACTED]
 - [[hello messages are silently consumed without calling handle_event.]] - `rationale_for` [EXTRACTED]
 - [[send()_5]] - `contains` [EXTRACTED]
 

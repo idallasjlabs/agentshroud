@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "get_engine"
+community: "patch"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_engine
+  - community/patch
 ---
 
 # .test_invalid_runtime()
 
 ## Connections
-- [[TestGetEngine_1]] - `method` [EXTRACTED]
+- [[TestGetEngine]] - `method` [EXTRACTED]
 - [[get_engine()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_engine
+#graphify/code #graphify/EXTRACTED #community/patch
