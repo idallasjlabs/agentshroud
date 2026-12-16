@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "fastapi.md"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/fastapimd
 ---
 
 # Health check endpoint for the AgentShroud Gateway
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[health.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/fastapimd

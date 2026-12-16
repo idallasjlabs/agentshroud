@@ -12,6 +12,6 @@ tags:
 # Initialize RBAC manager with configuration.
 
 ## Connections
-- [[dot-__init__()_163]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_171]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/RBACConfig

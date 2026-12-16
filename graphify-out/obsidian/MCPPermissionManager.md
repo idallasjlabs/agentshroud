@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "MCPPermissionManager"
+community: "MCPProxy"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/MCPProxy
 ---
 
 # MCPPermissionManager
 
 ## Connections
-- [[dot-__init__()_87]] - `references` [EXTRACTED]
-- [[dot-__init__()_84]] - `method` [EXTRACTED]
+- [[dot-__init__()_89]] - `references` [EXTRACTED]
+- [[dot-__init__()_86]] - `method` [EXTRACTED]
 - [[dot-_load_privacy_policy()]] - `method` [EXTRACTED]
 - [[dot-_recompile_private_data_patterns()]] - `method` [EXTRACTED]
 - [[dot-_record_private_access_attempt()]] - `method` [EXTRACTED]
@@ -48,10 +48,10 @@ tags:
 - [[mcp_permissions.py]] - `contains` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[mgr()_2]] - `uses` [INFERRED]
-- [[proxy()_1]] - `uses` [INFERRED]
+- [[proxy()_2]] - `uses` [INFERRED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[test_mcp_permissions.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

@@ -12,6 +12,6 @@ tags:
 # Main connection loop.
 
 ## Connections
-- [[dot-run()_7]] - `rationale_for` [EXTRACTED]
+- [[dot-run()_8]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

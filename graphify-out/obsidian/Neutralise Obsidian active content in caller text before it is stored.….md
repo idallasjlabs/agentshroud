@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "ObsidianVault"
+community: "facades.py"
 location: "L326"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ObsidianVault
+  - community/facadespy
 ---
 
 # Neutralise Obsidian active content in caller text before it is stored.…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_vault_inert()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ObsidianVault
+#graphify/rationale #graphify/EXTRACTED #community/facadespy

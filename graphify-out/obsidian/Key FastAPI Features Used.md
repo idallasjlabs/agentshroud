@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "ApprovalRequest"
+community: "fastapi.md"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/fastapimd
 ---
 
 # Key FastAPI Features Used
 
 ## Connections
-- [[FastAPI_3]] - `contains` [EXTRACTED]
+- [[FastAPI_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/document #graphify/EXTRACTED #community/fastapimd

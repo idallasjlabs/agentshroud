@@ -12,6 +12,6 @@ tags:
 # Initialize the key rotation manager.
 
 ## Connections
-- [[dot-__init__()_151]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_160]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

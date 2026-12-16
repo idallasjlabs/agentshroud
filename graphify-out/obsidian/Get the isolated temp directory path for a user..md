@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "middleware.py"
+community: "PathIsolationManager"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/PathIsolationManager
 ---
 
 # Get the isolated temp directory path for a user.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-_get_user_temp_dir()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/PathIsolationManager

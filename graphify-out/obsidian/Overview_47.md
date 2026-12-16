@@ -1,18 +1,17 @@
 ---
-source_file: "docs/ssh-capability.md"
+source_file: "docs/requirements/use-cases.md"
 type: "document"
-community: "SSH Capability Architecture Document"
-location: "L3"
+community: "Use Cases"
+location: "L4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SSH_Capability_Architecture_Document
+  - community/Use_Cases
 ---
 
 # Overview
 
 ## Connections
-- [[SSH Capability Architecture Document]] - `contains` [EXTRACTED]
-- [[SSH Capability — Architecture Document]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Proxy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SSH_Capability_Architecture_Document
+#graphify/document #graphify/EXTRACTED #community/Use_Cases

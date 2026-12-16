@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/05-behavior.md"
 type: "concept"
-community: "03-data.md"
+community: "05-behavior.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/03-datamd
+  - community/05-behaviormd
 ---
 
 # Logic Flow — Request Execution
@@ -15,4 +15,4 @@ tags:
 - [[Sequence Diagram — Telegram Message to Response]] - `references` [INFERRED]
 - [[State Machine — Approval Queue Item Lifecycle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/03-datamd
+#graphify/concept #graphify/EXTRACTED #community/05-behaviormd

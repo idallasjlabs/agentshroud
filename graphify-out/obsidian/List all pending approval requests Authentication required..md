@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "decide_approval"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/decide_approval
 ---
 
 # List all pending approval requests Authentication required.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[list_pending_approvals()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/decide_approval

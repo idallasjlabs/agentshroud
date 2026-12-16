@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "rationale"
-community: "lifespan.py"
+community: "SSHResult"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/SSHResult
 ---
 
 # Omitting cwd passes cwd=None to proxy.execute().
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_ssh_exec_cwd_none_forwards_none()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lifespanpy
+#graphify/rationale #graphify/EXTRACTED #community/SSHResult

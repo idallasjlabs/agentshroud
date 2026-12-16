@@ -12,7 +12,7 @@ tags:
 # MCP Auth Reset (MCPM-AUTH-RESET)
 
 ## Connections
-- [[Purpose_75]] - `contains` [EXTRACTED]
+- [[Purpose_76]] - `contains` [EXTRACTED]
 - [[Related Skills_40]] - `contains` [EXTRACTED]
 - [[Usage_46]] - `contains` [EXTRACTED]
 - [[hermesskillsi-mcpm-auth-resetREADME]] - `contains` [EXTRACTED]

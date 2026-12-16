@@ -12,7 +12,7 @@ tags:
 # InjectionRule
 
 ## Connections
-- [[dot-__init__()_189]] - `references` [EXTRACTED]
+- [[dot-__init__()_199]] - `references` [EXTRACTED]
 - [[Rule for detecting injection patterns in tool results.]] - `rationale_for` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 

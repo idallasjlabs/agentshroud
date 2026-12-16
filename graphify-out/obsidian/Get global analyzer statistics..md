@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "test_tool_chain_analyzer.py"
+community: "Any"
 location: "L560"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_tool_chain_analyzerpy
+  - community/Any
 ---
 
 # Get global analyzer statistics.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_global_stats()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_tool_chain_analyzerpy
+#graphify/rationale #graphify/EXTRACTED #community/Any

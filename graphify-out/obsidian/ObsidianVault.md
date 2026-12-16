@@ -12,8 +12,8 @@ tags:
 # ObsidianVault
 
 ## Connections
-- [[dot-__init__()_221]] - `references` [EXTRACTED]
-- [[dot-__init__()_30]] - `method` [EXTRACTED]
+- [[dot-__init__()_168]] - `references` [EXTRACTED]
+- [[dot-__init__()_32]] - `method` [EXTRACTED]
 - [[dot-_append()]] - `method` [EXTRACTED]
 - [[dot-_check()_1]] - `method` [EXTRACTED]
 - [[dot-_client()]] - `method` [EXTRACTED]

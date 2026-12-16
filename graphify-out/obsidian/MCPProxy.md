@@ -1,28 +1,28 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "MCPToolCall"
+community: "MCPProxy"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPToolCall
+  - community/MCPProxy
 ---
 
 # MCPProxy
 
 ## Connections
-- [[dot-__init__()_87]] - `method` [EXTRACTED]
+- [[dot-__init__()_89]] - `method` [EXTRACTED]
 - [[dot-_emit_privacy_event()]] - `method` [EXTRACTED]
 - [[dot-_execute_tool_call()]] - `method` [EXTRACTED]
 - [[dot-_extract_egress_targets()]] - `method` [EXTRACTED]
 - [[dot-_sanitize_admin_private_data()]] - `method` [EXTRACTED]
 - [[dot-check_approval_required()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_11]] - `method` [EXTRACTED]
+- [[dot-get_stats()_10]] - `method` [EXTRACTED]
 - [[dot-mcp_proxy_with_approval()]] - `calls` [EXTRACTED]
 - [[dot-process_tool_call()]] - `method` [EXTRACTED]
 - [[dot-process_tool_result()_1]] - `method` [EXTRACTED]
-- [[dot-set_event_bus()_2]] - `method` [EXTRACTED]
+- [[dot-set_event_bus()_1]] - `method` [EXTRACTED]
 - [[dot-shutdown()]] - `method` [EXTRACTED]
 - [[dot-test_disabled_server_blocked()]] - `calls` [EXTRACTED]
 - [[dot-test_egress_allows_non_url_tool_call()]] - `calls` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[make_proxy()]] - `calls` [EXTRACTED]
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
 - [[passthrough_proxy()]] - `uses` [INFERRED]
-- [[proxy()_1]] - `uses` [INFERRED]
+- [[proxy()_2]] - `uses` [INFERRED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports` [EXTRACTED]
 - [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_real_queue_high_risk_never_executes_without_approval()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPToolCall
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

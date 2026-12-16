@@ -12,6 +12,6 @@ tags:
 # Imports From / Exports To
 
 ## Connections
-- [[middleware.py_1]] - `contains` [EXTRACTED]
+- [[middleware.py_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/middlewarepy

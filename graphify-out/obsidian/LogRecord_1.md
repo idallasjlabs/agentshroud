@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "BufferHandler"
+community: "lifespan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BufferHandler
+  - community/lifespanpy
 ---
 
 # LogRecord
 
 ## Connections
-- [[dot-emit()_1]] - `references` [EXTRACTED]
+- [[dot-filter()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BufferHandler
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

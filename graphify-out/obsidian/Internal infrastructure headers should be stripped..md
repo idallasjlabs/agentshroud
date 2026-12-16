@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "deep_security_test"
+community: "TestInfoLeakage"
 location: "L440"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/TestInfoLeakage
 ---
 
 # Internal infrastructure headers should be stripped.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_metadata_guard_strips_internal_headers()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/TestInfoLeakage

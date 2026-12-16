@@ -12,6 +12,6 @@ tags:
 
 ## Connections
 - [[icon_on_canvas()]] - `references` [EXTRACTED]
-- [[save()_1]] - `references` [EXTRACTED]
+- [[save()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

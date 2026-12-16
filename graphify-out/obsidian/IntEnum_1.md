@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "EgressEvent"
+community: "scan.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressEvent
+  - community/scanpy
 ---
 
 # IntEnum
 
 ## Connections
-- [[AlertSeverity]] - `inherits` [EXTRACTED]
+- [[Recommendation]] - `inherits` [EXTRACTED]
+- [[Severity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/EXTRACTED #community/scanpy

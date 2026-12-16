@@ -14,7 +14,7 @@ tags:
 - [[dot-agentsskillsi-crSKILL]] - `contains` [EXTRACTED]
 - [[dot-agentsskillsi-mcpm-aws-profileREADME]] - `contains` [EXTRACTED]
 - [[MCP AWS Profile Configuration Skill]] - `references` [INFERRED]
-- [[Purpose_26]] - `contains` [EXTRACTED]
+- [[Purpose_27]] - `contains` [EXTRACTED]
 - [[Related Skills_1]] - `contains` [EXTRACTED]
 - [[Usage_4]] - `contains` [EXTRACTED]
 

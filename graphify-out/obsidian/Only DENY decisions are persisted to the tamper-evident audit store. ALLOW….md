@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "TestInteractiveApproval"
+community: "asyncio"
 location: "L271"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestInteractiveApproval
+  - community/asyncio
 ---
 
 # Only DENY decisions are persisted to the tamper-evident audit store. ALLOW…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditStorePersistence]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestInteractiveApproval
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "MemoryLifecycleManager"
+community: "middleware.py"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MemoryLifecycleManager
+  - community/middlewarepy
 ---
 
 # MemoryLifecycleManager
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_171]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_134]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_actions()]] - `method` [EXTRACTED]
 - [[dot-_cleanup_old_threats()]] - `method` [EXTRACTED]
 - [[dot-archive_file()]] - `method` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-run_lifecycle_maintenance()]] - `method` [EXTRACTED]
 - [[dot-sanitize_content()]] - `method` [EXTRACTED]
 - [[dot-scan_content_for_threats()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_18]] - `calls` [EXTRACTED]
 - [[dot-setup_method()_19]] - `calls` [EXTRACTED]
 - [[dot-validate_memory_write()]] - `method` [EXTRACTED]
 - [[Manages memory file lifecycle and content security.]] - `rationale_for` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MemoryLifecycleManager
+#graphify/code #graphify/EXTRACTED #community/middlewarepy

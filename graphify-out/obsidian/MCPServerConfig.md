@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "MCPPermissionManager"
+community: "MCPProxy"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/MCPProxy
 ---
 
 # MCPServerConfig
 
 ## Connections
-- [[dot-__init__()_86]] - `references` [EXTRACTED]
 - [[dot-__init__()_88]] - `references` [EXTRACTED]
+- [[dot-__init__()_90]] - `references` [EXTRACTED]
 - [[dot-from_dict()_4]] - `calls` [EXTRACTED]
 - [[dot-get_or_create()]] - `references` [EXTRACTED]
 - [[dot-infer_permission_level()]] - `references` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

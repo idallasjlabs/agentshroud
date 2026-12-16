@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "MCPPermissionManager"
+community: "MCPProxy"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPermissionManager
+  - community/MCPProxy
 ---
 
 # HttpSseConnection
 
 ## Connections
-- [[dot-__init__()_86]] - `method` [EXTRACTED]
+- [[dot-__init__()_88]] - `method` [EXTRACTED]
 - [[dot-get_or_create()]] - `calls` [EXTRACTED]
 - [[dot-send_request()_1]] - `method` [EXTRACTED]
 - [[dot-stop()_3]] - `method` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPermissionManager
+#graphify/code #graphify/EXTRACTED #community/MCPProxy

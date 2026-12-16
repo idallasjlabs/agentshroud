@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "rationale"
-community: "call_pipeline.py"
+community: "EdgeStore"
 location: "L199"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/call_pipelinepy
+  - community/EdgeStore
 ---
 
 # Load and validate every ``*.yaml``/``*.yml`` profile in ``directory``. Raises…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[load_profiles()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/call_pipelinepy
+#graphify/rationale #graphify/EXTRACTED #community/EdgeStore

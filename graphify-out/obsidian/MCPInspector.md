@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "MCPInspector"
+community: "test_mcp_proxy.py"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPInspector
+  - community/test_mcp_proxypy
 ---
 
 # MCPInspector
 
 ## Connections
-- [[dot-__init__()_87]] - `references` [EXTRACTED]
-- [[dot-__init__()_206]] - `method` [EXTRACTED]
+- [[dot-__init__()_89]] - `references` [EXTRACTED]
+- [[dot-__init__()_216]] - `method` [EXTRACTED]
 - [[dot-_redact_pii()]] - `method` [EXTRACTED]
 - [[dot-_scan_text()]] - `method` [EXTRACTED]
 - [[dot-_scan_value()]] - `method` [EXTRACTED]
@@ -29,10 +29,10 @@ tags:
 - [[make_proxy()]] - `calls` [EXTRACTED]
 - [[mcp_inspector.py]] - `contains` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports` [EXTRACTED]
-- [[proxy()_1]] - `uses` [INFERRED]
+- [[proxy()_2]] - `uses` [INFERRED]
 - [[proxy__init__.py]] - `imports` [EXTRACTED]
 - [[strict_inspector()]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPInspector
+#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy

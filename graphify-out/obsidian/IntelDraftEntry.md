@@ -12,7 +12,7 @@ tags:
 # IntelDraftEntry
 
 ## Connections
-- [[BaseModel_4]] - `inherits` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[One unverified competitor claim + its candidate source URLs.]] - `rationale_for` [EXTRACTED]
 - [[api.py_2]] - `contains` [EXTRACTED]
 

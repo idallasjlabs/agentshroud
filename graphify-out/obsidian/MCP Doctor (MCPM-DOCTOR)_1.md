@@ -12,7 +12,7 @@ tags:
 # MCP Doctor (MCPM-DOCTOR)
 
 ## Connections
-- [[Purpose_102]] - `contains` [EXTRACTED]
+- [[Purpose_103]] - `contains` [EXTRACTED]
 - [[Related Skills_67]] - `contains` [EXTRACTED]
 - [[Usage_73]] - `contains` [EXTRACTED]
 - [[openclawskillsi-mcpm-doctorREADME]] - `contains` [EXTRACTED]

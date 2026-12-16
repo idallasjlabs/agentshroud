@@ -12,7 +12,7 @@ tags:
 # KillSwitchConfig
 
 ## Connections
-- [[dot-__init__()_83]] - `references` [EXTRACTED]
+- [[dot-__init__()_85]] - `references` [EXTRACTED]
 - [[dot-_make_monitor()]] - `calls` [EXTRACTED]
 - [[dot-from_env()]] - `method` [EXTRACTED]
 - [[dot-test_anomaly_detection_excessive_tool_calls()]] - `calls` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[dot-test_init()]] - `calls` [EXTRACTED]
 - [[dot-test_killswitch_dry_run_disabled()]] - `calls` [EXTRACTED]
 - [[dot-test_verify_killswitch_script_not_exists()]] - `calls` [EXTRACTED]
-- [[dot-to_dict()_8]] - `method` [EXTRACTED]
+- [[dot-to_dict()_4]] - `method` [EXTRACTED]
 - [[Configuration for kill switch monitoring and verification.]] - `rationale_for` [EXTRACTED]
 - [[KillSwitchMonitor]] - `uses` [INFERRED]
 - [[TestKillSwitchConfig]] - `uses` [INFERRED]

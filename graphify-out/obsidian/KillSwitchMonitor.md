@@ -12,8 +12,8 @@ tags:
 # KillSwitchMonitor
 
 ## Connections
-- [[dot-__init__()_212]] - `calls` [EXTRACTED]
-- [[dot-__init__()_83]] - `method` [EXTRACTED]
+- [[dot-__init__()_132]] - `calls` [EXTRACTED]
+- [[dot-__init__()_85]] - `method` [EXTRACTED]
 - [[dot-_check_request_rate()]] - `method` [EXTRACTED]
 - [[dot-_check_system_resources()]] - `method` [EXTRACTED]
 - [[dot-_check_token_usage()]] - `method` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[dot-_test_script_permissions()]] - `method` [EXTRACTED]
 - [[dot-_test_script_syntax()]] - `method` [EXTRACTED]
 - [[dot-anomaly_detection()]] - `method` [EXTRACTED]
-- [[dot-get_status()_1]] - `method` [EXTRACTED]
+- [[dot-get_status()_2]] - `method` [EXTRACTED]
 - [[dot-heartbeat_check()]] - `method` [EXTRACTED]
 - [[dot-test_all_pass_when_script_valid()]] - `calls` [EXTRACTED]
 - [[dot-test_anomaly_detection_excessive_tool_calls()]] - `calls` [EXTRACTED]
@@ -70,7 +70,7 @@ tags:
 - [[killswitch_monitor.py]] - `contains` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_killswitch_monitor.py]] - `imports` [EXTRACTED]
 - [[test_killswitch_monitor_behavior.py]] - `imports` [EXTRACTED]
 - [[test_observatory_mode.py]] - `imports` [EXTRACTED]

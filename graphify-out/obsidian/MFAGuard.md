@@ -12,9 +12,9 @@ tags:
 # MFAGuard
 
 ## Connections
-- [[dot-__init__()_185]] - `references` [EXTRACTED]
-- [[dot-__init__()_91]] - `references` [EXTRACTED]
-- [[dot-__init__()_186]] - `method` [EXTRACTED]
+- [[dot-__init__()_35]] - `references` [EXTRACTED]
+- [[dot-__init__()_195]] - `references` [EXTRACTED]
+- [[dot-__init__()_196]] - `method` [EXTRACTED]
 - [[dot-_decode_secret()]] - `method` [EXTRACTED]
 - [[dot-_prune_used()]] - `method` [EXTRACTED]
 - [[dot-_totp_for_counter()]] - `method` [EXTRACTED]

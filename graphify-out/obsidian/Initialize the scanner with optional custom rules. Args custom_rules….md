@@ -12,6 +12,6 @@ tags:
 # Initialize the scanner with optional custom rules. Args: custom_rules:…
 
 ## Connections
-- [[dot-__init__()_189]] - `rationale_for` [EXTRACTED]
+- [[dot-__init__()_199]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ToolResultInjectionScanner
