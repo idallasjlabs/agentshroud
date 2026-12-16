@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "middleware.py"
+community: "CanaryConfig"
 location: "L263"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/CanaryConfig
 ---
 
 # Test that incidents are logged when enabled.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_incident_logging()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/CanaryConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "PIIConfig"
+community: "PIISanitizer"
 location: "L352"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PIIConfig
+  - community/PIISanitizer
 ---
 
 # TestBenchmarkBaseline
@@ -22,4 +22,4 @@ tags:
 - [[TrustManager]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PIIConfig
+#graphify/code #graphify/INFERRED #community/PIISanitizer

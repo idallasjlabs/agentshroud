@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "SecurityConfig"
+community: "test_all_modules_enforce.py"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecurityConfig
+  - community/test_all_modules_enforcepy
 ---
 
 # TestEnforceDefaults
@@ -26,4 +26,4 @@ tags:
 - [[Test that core security modules default to enforce mode.]] - `rationale_for` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecurityConfig
+#graphify/code #graphify/EXTRACTED #community/test_all_modules_enforcepy

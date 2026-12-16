@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "TeamsConfig"
+community: "SharedMemoryManager"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/SharedMemoryManager
 ---
 
 # TestUserPrivateMemory
@@ -17,4 +17,4 @@ tags:
 - [[dot-test_user_memory_isolated_between_users()]] - `method` [EXTRACTED]
 - [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/SharedMemoryManager

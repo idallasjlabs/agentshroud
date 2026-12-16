@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "test_file_sandbox.py"
+community: "FileSandboxConfig"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandboxpy
+  - community/FileSandboxConfig
 ---
 
 # TestNormalFileOperations
@@ -22,4 +22,4 @@ tags:
 - [[FileSandboxConfig]] - `uses` [INFERRED]
 - [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandboxpy
+#graphify/code #graphify/EXTRACTED #community/FileSandboxConfig

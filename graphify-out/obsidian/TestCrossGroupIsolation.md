@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_workspace_manager.py"
 type: "code"
-community: "TeamsConfig"
+community: "GroupWorkspaceManager"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/GroupWorkspaceManager
 ---
 
 # TestCrossGroupIsolation
@@ -19,4 +19,4 @@ tags:
 - [[GroupAccessDenied]] - `uses` [INFERRED]
 - [[test_group_workspace_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TeamsConfig
+#graphify/code #graphify/EXTRACTED #community/GroupWorkspaceManager

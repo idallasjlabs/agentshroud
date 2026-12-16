@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "EncryptedStore"
+community: "_secure_zero"
 location: "L766"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EncryptedStore
+  - community/_secure_zero
 ---
 
 # TestSecureZero
@@ -20,4 +20,4 @@ tags:
 - [[Tests for key material zeroing (C2 fix).]] - `rationale_for` [EXTRACTED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EncryptedStore
+#graphify/code #graphify/EXTRACTED #community/_secure_zero

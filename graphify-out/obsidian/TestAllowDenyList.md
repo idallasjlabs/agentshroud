@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "MCPToolCall"
+community: "MCPProxy"
 location: "L1155"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/MCPToolCall
+  - community/MCPProxy
 ---
 
 # TestAllowDenyList
@@ -20,4 +20,4 @@ tags:
 - [[MCPToolCall]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/MCPToolCall
+#graphify/code #graphify/INFERRED #community/MCPProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_file_sandbox_message_gate.py"
 type: "code"
-community: "test_file_sandbox_message_gate.py"
+community: "MiddlewareResult"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_file_sandbox_message_gatepy
+  - community/MiddlewareResult
 ---
 
 # TestIsToolCallRequest
@@ -22,4 +22,4 @@ tags:
 - [[Unit tests for the _is_tool_call_request helper (TDD RED phase).]] - `rationale_for` [EXTRACTED]
 - [[test_file_sandbox_message_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_file_sandbox_message_gatepy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareResult

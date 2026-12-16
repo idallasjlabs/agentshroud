@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "GroupRoleResolver"
+community: "TestOwnerGroupContext"
 location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/TestOwnerGroupContext
 ---
 
 # TestOwnerGroupContext
@@ -17,4 +17,4 @@ tags:
 - [[Owner must have unrestricted access even in group context.]] - `rationale_for` [EXTRACTED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/code #graphify/EXTRACTED #community/TestOwnerGroupContext

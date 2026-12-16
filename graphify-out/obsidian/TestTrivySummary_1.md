@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "test_security_toolchain.py"
+community: "parse_trivy_output"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_toolchainpy
+  - community/parse_trivy_output
 ---
 
 # TestTrivySummary
 
 ## Connections
-- [[dot-test_summary_clean()_1]] - `method` [EXTRACTED]
+- [[dot-test_summary_clean()_2]] - `method` [EXTRACTED]
 - [[dot-test_summary_critical()]] - `method` [EXTRACTED]
-- [[dot-test_summary_error()]] - `method` [EXTRACTED]
+- [[dot-test_summary_error()_1]] - `method` [EXTRACTED]
 - [[dot-test_summary_top_cves_ids()]] - `method` [EXTRACTED]
 - [[dot-test_summary_warning_high_only()]] - `method` [EXTRACTED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_toolchainpy
+#graphify/code #graphify/EXTRACTED #community/parse_trivy_output

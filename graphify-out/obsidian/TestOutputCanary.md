@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "code"
-community: "middleware.py"
+community: "TestOutputCanary"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TestOutputCanary
 ---
 
 # TestOutputCanary
 
 ## Connections
-- [[dot-setup_method()_33]] - `method` [EXTRACTED]
+- [[dot-setup_method()_6]] - `method` [EXTRACTED]
 - [[dot-test_canary_cleanup()]] - `method` [EXTRACTED]
 - [[dot-test_canary_generation_per_session()]] - `method` [EXTRACTED]
 - [[dot-test_clean_response_passes()]] - `method` [EXTRACTED]
@@ -26,9 +26,9 @@ tags:
 - [[dot-test_status_reporting()_1]] - `method` [EXTRACTED]
 - [[dot-test_unicode_normalization_resistance()]] - `method` [EXTRACTED]
 - [[dot-test_zero_width_character_detection()]] - `method` [EXTRACTED]
-- [[CanaryConfig_1]] - `uses` [INFERRED]
+- [[CanaryConfig]] - `uses` [INFERRED]
 - [[OutputCanary]] - `uses` [INFERRED]
 - [[Test cases for the Output Canary System.]] - `rationale_for` [EXTRACTED]
 - [[test_output_canary.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/middlewarepy
+#graphify/code #graphify/EXTRACTED #community/TestOutputCanary

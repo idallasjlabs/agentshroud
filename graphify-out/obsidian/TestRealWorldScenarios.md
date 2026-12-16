@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "PIIConfig"
+community: "MiddlewareManager"
 location: "L440"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/PIIConfig
+  - community/MiddlewareManager
 ---
 
 # TestRealWorldScenarios
@@ -22,4 +22,4 @@ tags:
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/PIIConfig
+#graphify/code #graphify/INFERRED #community/MiddlewareManager

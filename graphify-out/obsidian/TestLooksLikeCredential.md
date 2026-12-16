@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "TestLooksLikeCredential"
+community: "test_env_guard_class.py"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLooksLikeCredential
+  - community/test_env_guard_classpy
 ---
 
 # TestLooksLikeCredential
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_short_value_is_not_credential()]] - `method` [EXTRACTED]
 - [[test_env_guard_class.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLooksLikeCredential
+#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy

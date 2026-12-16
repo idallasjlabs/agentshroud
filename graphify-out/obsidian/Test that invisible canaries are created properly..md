@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "middleware.py"
+community: "TestOutputCanary"
 location: "L173"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/TestOutputCanary
 ---
 
 # Test that invisible canaries are created properly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_invisible_canary_creation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/TestOutputCanary

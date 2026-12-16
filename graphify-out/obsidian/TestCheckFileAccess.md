@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "TestCheckFileAccess"
+community: "test_env_guard_class.py"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestCheckFileAccess
+  - community/test_env_guard_classpy
 ---
 
 # TestCheckFileAccess
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_blocks_wildcard_proc_pid_environ()]] - `method` [EXTRACTED]
 - [[test_env_guard_class.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestCheckFileAccess
+#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy

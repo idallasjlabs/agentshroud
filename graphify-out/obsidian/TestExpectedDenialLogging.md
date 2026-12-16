@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "GatewayBackedProvider"
+community: "test_edge_service_routes.py"
 location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GatewayBackedProvider
+  - community/test_edge_service_routespy
 ---
 
 # TestExpectedDenialLogging
@@ -21,4 +21,4 @@ tags:
 - [[K1 final on prod the SDK's Mcp-Param check lists tools internally and logs the…]] - `rationale_for` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GatewayBackedProvider
+#graphify/code #graphify/EXTRACTED #community/test_edge_service_routespy

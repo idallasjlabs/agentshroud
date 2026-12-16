@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "GitGuard"
+community: "FileSandboxConfig"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/FileSandboxConfig
 ---
 
 # TestKeyVaultWired
@@ -16,4 +16,4 @@ tags:
 - [[dot-test_pipeline_scans_outbound_for_key_leaks()]] - `method` [EXTRACTED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/FileSandboxConfig

@@ -12,7 +12,7 @@ tags:
 # TestPromptGuard
 
 ## Connections
-- [[dot-setup_method()_23]] - `method` [EXTRACTED]
+- [[dot-setup_method()_24]] - `method` [EXTRACTED]
 - [[dot-test_base64_encoded_injection()]] - `method` [EXTRACTED]
 - [[dot-test_benign_base64()]] - `method` [EXTRACTED]
 - [[dot-test_clean_input()]] - `method` [EXTRACTED]

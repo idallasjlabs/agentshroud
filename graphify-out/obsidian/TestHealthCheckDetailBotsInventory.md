@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "test_main_endpoints.py"
+community: "hermes_dashboard_ws_proxy"
 location: "L757"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_main_endpointspy
+  - community/hermes_dashboard_ws_proxy
 ---
 
 # TestHealthCheckDetailBotsInventory
@@ -16,4 +16,4 @@ tags:
 - [[health_check_detail's per-bot inventory must key the Docker lookup by each…]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_main_endpointspy
+#graphify/code #graphify/EXTRACTED #community/hermes_dashboard_ws_proxy

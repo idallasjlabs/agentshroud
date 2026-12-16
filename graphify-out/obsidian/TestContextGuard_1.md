@@ -12,7 +12,7 @@ tags:
 # TestContextGuard
 
 ## Connections
-- [[dot-guard()]] - `method` [EXTRACTED]
+- [[dot-guard()_1]] - `method` [EXTRACTED]
 - [[dot-test_clean_conversation()]] - `method` [EXTRACTED]
 - [[dot-test_context_window_stuffing()]] - `method` [EXTRACTED]
 - [[dot-test_conversation_history_manipulation()]] - `method` [EXTRACTED]

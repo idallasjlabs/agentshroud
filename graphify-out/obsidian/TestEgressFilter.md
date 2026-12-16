@@ -12,7 +12,7 @@ tags:
 # TestEgressFilter
 
 ## Connections
-- [[dot-setup_method()_6]] - `method` [EXTRACTED]
+- [[dot-setup_method()_5]] - `method` [EXTRACTED]
 - [[dot-test_allowed_domain()]] - `method` [EXTRACTED]
 - [[dot-test_allowed_ip()]] - `method` [EXTRACTED]
 - [[dot-test_allowed_specific_ip()]] - `method` [EXTRACTED]

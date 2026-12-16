@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "TestFilterOutboundResponse"
+community: "_req"
 location: "L872"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFilterOutboundResponse
+  - community/_req
 ---
 
 # TestFilterOutboundResponse
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_no_filter_passthrough()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFilterOutboundResponse
+#graphify/code #graphify/EXTRACTED #community/_req

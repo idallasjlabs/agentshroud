@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "_tool_req"
+community: "_req"
 location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_tool_req
+  - community/_req
 ---
 
 # TestToolChainAnalyzer
@@ -18,4 +18,4 @@ tags:
 - [[dot-test_blocked_without_chain_match()]] - `method` [EXTRACTED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_tool_req
+#graphify/code #graphify/EXTRACTED #community/_req
