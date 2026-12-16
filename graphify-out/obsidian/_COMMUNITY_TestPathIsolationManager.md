@@ -1,13 +1,16 @@
 ---
 type: community
-members: 35
+members: 42
 ---
 
 # TestPathIsolationManager
 
-**Members:** 35 nodes
+**Members:** 42 nodes
 
 ## Members
+- [[dot-config()_4]] - code - gateway/tests/test_path_isolation.py
+- [[dot-manager()_2]] - code - gateway/tests/test_path_isolation.py
+- [[dot-temp_dir()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_allow_own_namespace_access()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_already_isolated_paths_not_rewritten()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_block_base_directory_access()]] - code - gateway/tests/test_path_isolation.py
@@ -16,14 +19,17 @@ members: 35
 - [[dot-test_dont_cleanup_active_user_directories()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_end_user_session()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_get_active_users()]] - code - gateway/tests/test_path_isolation.py
-- [[dot-test_get_stats()_2]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_get_stats()_1]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_get_user_temp_path()]] - code - gateway/tests/test_path_isolation.py
-- [[dot-test_initialization()_4]] - code - gateway/tests/test_path_isolation.py
+- [[dot-test_initialization()_5]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_path_rewriting_nested_paths()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_path_rewriting_no_rewrite_needed()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_path_rewriting_temp_files()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_register_user_session()]] - code - gateway/tests/test_path_isolation.py
 - [[dot-test_user_id_sanitization()]] - code - gateway/tests/test_path_isolation.py
+- [[Create path isolation manager for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create temporary directory for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create test configuration._1]] - rationale - gateway/tests/test_path_isolation.py
 - [[Test allowing access to own namespace.]] - rationale - gateway/tests/test_path_isolation.py
 - [[Test blocking cross-user namespace access.]] - rationale - gateway/tests/test_path_isolation.py
 - [[Test blocking direct access to base agentshroud directory.]] - rationale - gateway/tests/test_path_isolation.py
@@ -42,7 +48,8 @@ members: 35
 - [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
 - [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
 - [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
-- [[patch_5]] - code
+- [[fixture_100]] - code
+- [[patch_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,10 +59,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_dot-config]]
-- 1 edge to [[_COMMUNITY_PathIsolationManager]]
-- 1 edge to [[_COMMUNITY_PathRewriteResult]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 5 edges to [[_COMMUNITY_middleware.py]]
 
 ## Top bridge nodes
-- [[TestPathIsolationManager]] - degree 23, connects to 4 communities
+- [[TestPathIsolationManager]] - degree 23, connects to 1 community
+- [[dot-config()_4]] - degree 4, connects to 1 community
+- [[dot-manager()_2]] - degree 4, connects to 1 community

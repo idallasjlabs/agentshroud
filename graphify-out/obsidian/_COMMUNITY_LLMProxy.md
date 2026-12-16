@@ -14,7 +14,7 @@ members: 129
 - [[dot-_emit_failover_notice()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_enforce_tool_acl()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_failover_request()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_filter_outbound()_1]] - code - gateway/proxy/llm_proxy.py
+- [[dot-_filter_outbound()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_filter_outbound_streaming()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_filter_streaming_event()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_flatten_fieldflare_schema()]] - code - gateway/proxy/llm_proxy.py
@@ -34,12 +34,12 @@ members: 129
 - [[dot-_scan_request_data()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_strip_fieldflare_unsupported_fields()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-_widen_optional_tool_param_types()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-get_stats()_11]] - code - gateway/proxy/llm_proxy.py
+- [[dot-get_stats()_9]] - code - gateway/proxy/llm_proxy.py
 - [[dot-proxy_messages()]] - code - gateway/proxy/llm_proxy.py
 - [[dot-proxy_messages_streaming()]] - code - gateway/proxy/llm_proxy.py
 - [[A Gemma model that is NOT Turbo Fieldflare's exact ID still falls through to…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Add 'null' as an accepted type for every non-required tool parameter, in place.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Any_25]] - code
+- [[Any_28]] - code
 - [[Apply XML and credential filters to text.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Apply outbound text filters to known streaming response formats. Also enforces…]] - rationale - gateway/proxy/llm_proxy.py
 - [[Attempt a cloud→local failover dispatch. Returns (status, headers, body) from…]] - rationale - gateway/proxy/llm_proxy.py
@@ -148,15 +148,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 33 edges to [[_COMMUNITY__make_proxy_1]]
 - 27 edges to [[_COMMUNITY_test_llm_proxy.py]]
+- 14 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
 - 12 edges to [[_COMMUNITY_dot-_suppress_qwen3_thinking]]
-- 11 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
-- 9 edges to [[_COMMUNITY_ResourceGuard]]
+- 7 edges to [[_COMMUNITY_ResourceGuard]]
 - 6 edges to [[_COMMUNITY_test_gemini_openai_translator.py]]
-- 5 edges to [[_COMMUNITY_is_quota_exhausted]]
+- 4 edges to [[_COMMUNITY_is_overloaded]]
 - 4 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
 - 3 edges to [[_COMMUNITY_test_proxy_gemini_translation_failure_falls_through_gracefully]]
+- 2 edges to [[_COMMUNITY_VRAMHeadroomError]]
 - 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
-- 2 edges to [[_COMMUNITY_is_overloaded]]
 - 1 edge to [[_COMMUNITY__FakeStreamClient]]
 - 1 edge to [[_COMMUNITY__FakeStreamResponse]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
@@ -164,8 +164,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_BotConfig]]
 
 ## Top bridge nodes
-- [[LLMProxy]] - degree 117, connects to 9 communities
-- [[test_llm_proxy_local_parity.py]] - degree 83, connects to 5 communities
-- [[dot-proxy_messages()]] - degree 29, connects to 5 communities
-- [[_stream()]] - degree 15, connects to 5 communities
+- [[LLMProxy]] - degree 117, connects to 8 communities
+- [[test_llm_proxy_local_parity.py]] - degree 83, connects to 6 communities
+- [[dot-proxy_messages()]] - degree 29, connects to 4 communities
+- [[_stream()]] - degree 15, connects to 4 communities
 - [[dot-_failover_request()]] - degree 13, connects to 2 communities

@@ -13,7 +13,7 @@ members: 17
 - [[Contributing to AgentShroud™]] - document - CONTRIBUTING.md
 - [[Development Scripts]] - document - scripts/README.md
 - [[Development Setup]] - document - CONTRIBUTING.md
-- [[Implementation Status_1]] - document - scripts/README.md
+- [[Implementation Status]] - document - scripts/README.md
 - [[Maintenance Scripts]] - document - scripts/README.md
 - [[Pull Request Process]] - document - CONTRIBUTING.md
 - [[Questions]] - document - CONTRIBUTING.md

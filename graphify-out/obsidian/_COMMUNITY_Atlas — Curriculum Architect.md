@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Atlas — Curriculum Architect]] - document - .agents/skills/atlas/README.md
-- [[Purpose_48]] - document - .agents/skills/atlas/README.md
+- [[Purpose_45]] - document - .agents/skills/atlas/README.md
 - [[Related Skills_10]] - document - .agents/skills/atlas/README.md
 - [[Usage_16]] - document - .agents/skills/atlas/README.md
 - [[atlasREADME]] - document - .agents/skills/atlas/README.md

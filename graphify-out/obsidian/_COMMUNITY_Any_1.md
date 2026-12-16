@@ -1,26 +1,39 @@
 ---
 type: community
-members: 13
+members: 26
 ---
 
 # Any
 
-**Members:** 13 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[dot-__init__()_11]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-_load_default_patterns()]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-get_global_stats()]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-get_session_stats()]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-sanitize_tool_params()]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-score_reversibility()]] - code - gateway/security/tool_chain_analyzer.py
-- [[Any_2]] - code
-- [[Get global analyzer statistics.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Get statistics for a session.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Initialize the tool chain analyzer. Args config Configuration dictionary with…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Load default suspicious chain patterns.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Return a reversibility score for the given tool call (1.0 = safe, 0.1 =…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Scan tool parameters for injection payloads and return sanitized copy.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[dot-_check_request_rate()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_check_system_resources()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_check_token_usage()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_check_tool_call_rate()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_count_recent_events()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_get_system_stats()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_log_heartbeat_result()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_send_anomaly_alert()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-_send_heartbeat_alert()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-anomaly_detection()]] - code - gateway/security/killswitch_monitor.py
+- [[dot-get_status()_1]] - code - gateway/security/killswitch_monitor.py
+- [[dot-heartbeat_check()]] - code - gateway/security/killswitch_monitor.py
+- [[Any_55]] - code
+- [[Check if request rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if system resource usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if the agent is responding within expected parameters. Returns Dict…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if token usage is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Check if tool call rate is abnormal.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Count events in the last N seconds.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Detect unusual patterns that might indicate rogue behavior. Args tool_calls…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Get current kill switch monitor status. Returns Dict containing current status…]] - rationale - gateway/security/killswitch_monitor.py
+- [[Get current system statistics.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Log heartbeat result to file.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Send alert for anomaly detection.]] - rationale - gateway/security/killswitch_monitor.py
+- [[Send alert for heartbeat failure.]] - rationale - gateway/security/killswitch_monitor.py
+- [[deque]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ToolChainAnalyzer]]
-- 3 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
-- 2 edges to [[_COMMUNITY_dot-analyze_tool_call]]
+- 13 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 8 edges to [[_COMMUNITY_dot-verify_killswitch]]
+- 1 edge to [[_COMMUNITY_KillSwitchConfig]]
 
 ## Top bridge nodes
-- [[dot-__init__()_11]] - degree 5, connects to 2 communities
-- [[dot-_load_default_patterns()]] - degree 4, connects to 2 communities
-- [[dot-sanitize_tool_params()]] - degree 4, connects to 2 communities
-- [[dot-score_reversibility()]] - degree 4, connects to 2 communities
-- [[Any_2]] - degree 6, connects to 1 community
+- [[Any_55]] - degree 20, connects to 2 communities
+- [[dot-anomaly_detection()]] - degree 11, connects to 1 community
+- [[dot-_count_recent_events()]] - degree 7, connects to 1 community
+- [[dot-_get_system_stats()]] - degree 7, connects to 1 community
+- [[dot-heartbeat_check()]] - degree 6, connects to 1 community

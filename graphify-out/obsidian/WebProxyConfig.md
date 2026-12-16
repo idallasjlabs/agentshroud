@@ -12,8 +12,8 @@ tags:
 # WebProxyConfig
 
 ## Connections
-- [[dot-__init__()_230]] - `calls` [EXTRACTED]
-- [[dot-__init__()_119]] - `references` [EXTRACTED]
+- [[dot-__init__()_229]] - `calls` [EXTRACTED]
+- [[dot-__init__()_177]] - `references` [EXTRACTED]
 - [[dot-allowlist_config()]] - `calls` [EXTRACTED]
 - [[dot-get_domain_settings()]] - `method` [EXTRACTED]
 - [[dot-is_domain_allowed()]] - `method` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[WebProxy]] - `uses` [INFERRED]
 - [[_allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[config()_4]] - `uses` [INFERRED]
-- [[http_proxy.py]] - `imports` [EXTRACTED]
+- [[http_proxy.py_2]] - `imports` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `uses` [INFERRED]

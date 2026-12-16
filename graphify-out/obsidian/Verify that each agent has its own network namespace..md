@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: ".verify_shared_nothing"
+community: "AgentRegistry"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/verify_shared_nothing
+  - community/AgentRegistry
 ---
 
 # Verify that each agent has its own network namespace.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-verify_network_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/verify_shared_nothing
+#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry

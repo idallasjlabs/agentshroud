@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Blue Team Security Auditor (SEC-DEFENSE)]] - document - .agents/skills/sec-defense/README.md
-- [[Purpose_67]] - document - .agents/skills/sec-defense/README.md
+- [[Purpose_64]] - document - .agents/skills/sec-defense/README.md
 - [[Related Skills_29]] - document - .agents/skills/sec-defense/README.md
 - [[Usage_35]] - document - .agents/skills/sec-defense/README.md
 - [[sec-defenseREADME]] - document - .agents/skills/sec-defense/README.md

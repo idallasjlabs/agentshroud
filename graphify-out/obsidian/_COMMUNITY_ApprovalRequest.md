@@ -1,128 +1,84 @@
 ---
 type: community
-members: 400
+members: 296
 ---
 
 # ApprovalRequest
 
-**Members:** 400 nodes
+**Members:** 296 nodes
 
 ## Members
 - [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
-- [[dot-__init__()_213]] - code - gateway/approval_queue/group_router.py
-- [[dot-__init__()_214]] - code - gateway/security/tool_result_sanitizer.py
-- [[dot-__init__()_215]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-__init__()_90]] - code - gateway/approval_queue/group_router.py
+- [[dot-__init__()_91]] - code - gateway/approval_queue/queue.py
 - [[dot-_append_audit_event()]] - code - gateway/approval_queue/queue.py
-- [[dot-_apply_enforcement()]] - code - gateway/ingest_api/sanitizer.py
 - [[dot-_build_group_reply_text()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_build_owner_dm_text()]] - code - gateway/approval_queue/group_router.py
-- [[dot-_close_middleware_after()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-_default_send()]] - code - gateway/approval_queue/group_router.py
 - [[dot-_expire_stale()]] - code - gateway/approval_queue/queue.py
-- [[dot-_extract_dict_content()]] - code - gateway/security/tool_result_sanitizer.py
-- [[dot-_extract_scannable_content()]] - code - gateway/security/tool_result_sanitizer.py
-- [[dot-_get_sanitizer_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
-- [[dot-_log_redaction_audit()]] - code - gateway/security/tool_result_sanitizer.py
+- [[dot-_load_pending_store()]] - code - gateway/approval_queue/queue.py
 - [[dot-_persist_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[dot-_reconstruct_result()]] - code - gateway/security/tool_result_sanitizer.py
-- [[dot-_resolve_threshold()]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-_sanitize_presidio()]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-_sanitize_regex()]] - code - gateway/ingest_api/sanitizer.py
 - [[dot-broadcast()_1]] - code - gateway/approval_queue/queue.py
 - [[dot-cleanup_decided()]] - code - gateway/approval_queue/queue.py
 - [[dot-connect()_2]] - code - gateway/approval_queue/queue.py
 - [[dot-decide()_1]] - code - gateway/approval_queue/queue.py
-- [[dot-default_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-disconnect()_1]] - code - gateway/approval_queue/queue.py
 - [[dot-extract_group_chat_id()]] - code - gateway/approval_queue/group_router.py
-- [[dot-get_config_for_tool()]] - code - gateway/security/tool_result_sanitizer.py
 - [[dot-get_item()_2]] - code - gateway/approval_queue/queue.py
-- [[dot-get_pending()]] - code - gateway/approval_queue/enhanced_queue.py
 - [[dot-get_pending()_1]] - code - gateway/approval_queue/queue.py
 - [[dot-is_group_context()]] - code - gateway/approval_queue/group_router.py
-- [[dot-load_all()_1]] - code - gateway/approval_queue/store.py
-- [[dot-load_pending()]] - code - gateway/approval_queue/store.py
-- [[dot-mock_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-route_approval()]] - code - gateway/approval_queue/group_router.py
-- [[dot-sanitize()_3]] - code - gateway/ingest_api/sanitizer.py
-- [[dot-sanitize_tool_result()]] - code - gateway/security/tool_result_sanitizer.py
-- [[dot-sanitizer()_3]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-save()_2]] - code - gateway/approval_queue/store.py
 - [[dot-send_json()_1]] - code - gateway/tests/test_approval_queue.py
-- [[dot-set_config()]] - code - gateway/ingest_api/middleware.py
 - [[dot-submit()_1]] - code - gateway/approval_queue/queue.py
 - [[dot-test_100_concurrent_submissions()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_both_owner_dm_and_group_notified()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_concurrent_submit_and_decide()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_default_config()_8]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_default_send_stub_returns_ok()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_dm_approval_no_group_side_effect()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_dm_approval_routes_only_to_owner()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_double_decide_raises()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_email_content_scanning()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_empty_content_handling()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_expired_request_cannot_be_decided()]] - code - gateway/tests/test_approval_stress.py
 - [[dot-test_extract_chat_id_from_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_extract_chat_id_returns_none_for_non_group()]] - code - gateway/tests/test_group_approval_routing.py
-- [[dot-test_extract_scannable_content_dict()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_extract_scannable_content_list()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_extract_scannable_content_string()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_get_pending_expires_stale()]] - code - gateway/tests/test_approval_stress.py
 - [[dot-test_group_chat_receives_thread_reply()]] - code - gateway/tests/test_group_approval_routing.py
-- [[dot-test_icloud_contact_scanning()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_initialization()_5]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_is_group_context_false_for_collab_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_is_group_context_false_for_default()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_is_group_context_true_for_group_agent_id()]] - code - gateway/tests/test_group_approval_routing.py
-- [[dot-test_middleware_set_config_disabled()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_middleware_set_config_missing()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_owner_dm_contains_action_type()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_owner_dm_references_group_chat_id()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_owner_receives_dm_for_group_approval()]] - code - gateway/tests/test_group_approval_routing.py
-- [[dot-test_process_tool_result_no_sanitizer()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_process_tool_result_sanitizer_error()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_process_tool_result_success()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_route_approval_auto_detects_group_context()]] - code - gateway/tests/test_group_approval_routing.py
 - [[dot-test_router_works_without_send_fn()]] - code - gateway/tests/test_group_approval_routing.py
-- [[dot-test_sanitize_dict_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_sanitize_disabled()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_sanitize_string_with_pii()]] - code - gateway/tests/test_tool_result_pii.py
 - [[dot-test_store_expires_old_items()]] - code - gateway/tests/test_approval_stress.py
 - [[dot-test_store_persists_across_reopen()]] - code - gateway/tests/test_approval_stress.py
 - [[dot-test_store_save_and_load()]] - code - gateway/tests/test_approval_stress.py
 - [[dot-test_store_update_status()]] - code - gateway/tests/test_approval_stress.py
-- [[dot-test_tool_result_config_default_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_tool_specific_config()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-test_tool_specific_configuration()]] - code - gateway/tests/test_tool_result_pii.py
-- [[dot-tool_config()]] - code - gateway/tests/test_tool_result_pii.py
 - [[100 concurrent approval requests.]] - rationale - gateway/tests/test_approval_stress.py
 - [[A WebSocket stand-in whose send_json never returns — models a dead client…]] - rationale - gateway/tests/test_approval_queue.py
 - [[A pending approval request in the queue]] - rationale - gateway/ingest_api/models.py
 - [[A single group-context approval triggers both owner DM AND group reply.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Accept a WebSocket connection and add to connected set Args websocket…]] - rationale - gateway/approval_queue/queue.py
 - [[Add an action to the approval queue Args request Approval request from agent…]] - rationale - gateway/approval_queue/queue.py
-- [[Any_80]] - code
-- [[Any_81]] - code
-- [[Any_82]] - code
-- [[Apply monitorenforce + redactblock semantics to a redaction result.]] - rationale - gateway/ingest_api/sanitizer.py
+- [[Add security headers to all responses (defense-in-depth). Also catches Python…]] - rationale - gateway/ingest_api/main.py
+- [[Any_32]] - code
+- [[Any_33]] - code
 - [[Approval Queue Stress Tests — concurrent requests and timeouts.]] - rationale - gateway/tests/test_approval_stress.py
+- [[Approval queue configuration]] - rationale - gateway/ingest_api/config.py
 - [[Approval system routes. Human approval system endpoints - approve - Submit…]] - rationale - gateway/ingest_api/routes/approval.py
 - [[ApprovalDecision]] - code - gateway/ingest_api/models.py
 - [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
+- [[ApprovalQueueConfig]] - code - gateway/ingest_api/config.py
 - [[ApprovalQueueItem]] - code - gateway/ingest_api/models.py
 - [[ApprovalRequest]] - code - gateway/ingest_api/models.py
 - [[Approve or reject a pending action Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[AuditStore same idempotency contract as ApprovalStore.]] - rationale - gateway/tests/test_approval_store.py
-- [[Auth dependency that uses the app state config._2]] - rationale - gateway/ingest_api/routes/approval.py
-- [[AuthRequired_3]] - code
+- [[Auth dependency that uses the app state config._3]] - rationale - gateway/ingest_api/routes/approval.py
+- [[AuthRequired_2]] - code
 - [[Auto-expire old requests.]] - rationale - gateway/tests/test_approval_stress.py
-- [[BaseModel_10]] - code
+- [[BaseModel_3]] - code
 - [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
 - [[Build the group thread reply notification text.]] - rationale - gateway/approval_queue/group_router.py
 - [[Build the owner DM notification text.]] - rationale - gateway/approval_queue/group_router.py
-- [[CLAUDE.md §7.8 mandates a 0.9 minimum PII confidence — guard the floor. The…]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Catch-all error handler Never leaks stack traces or internal details to client.…]] - rationale - gateway/ingest_api/main.py
 - [[Check all pending items and expire those past timeout Returns List of expired…]] - rationale - gateway/approval_queue/queue.py
 - [[Cover the no-op _default_send stub used when no transport is injected.]] - rationale - gateway/tests/test_group_approval_routing.py
@@ -130,69 +86,55 @@ members: 400
 - [[Create approval queue instance for testing]] - rationale - gateway/tests/test_approval_queue.py
 - [[DM approval must not send any message to a group chat ID.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[DM-context approvals must not trigger group notifications.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Deciding an item persists the new status.]] - rationale - gateway/tests/test_approval_store.py
 - [[Deciding on already-decided request raises ValueError.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Detect PII in content and apply the enforcement action Args content Text to…]] - rationale - gateway/ingest_api/sanitizer.py
 - [[EmailSendResponse]] - code - gateway/ingest_api/models.py
-- [[Exception_21]] - code
-- [[Expired items are marked expired during load_pending.]] - rationale - gateway/tests/test_approval_store.py
+- [[Exception_10]] - code
+- [[Execute SSH command with validation and approval]] - rationale - gateway/ingest_api/main.py
 - [[Expired request raises ValueError on decide.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Extract text content from various tool result formats for PII scanning]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Extract the raw chat_id from a group-{chat_id} agent_id.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Extract the raw chat_id from a group-{chat_id} agent_id. Returns None if the…]] - rationale - gateway/approval_queue/group_router.py
+- [[FastAPI_3]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[Fetch a single queue item by ID Args request_id Request UUID Returns…]] - rationale - gateway/approval_queue/queue.py
-- [[Get PII config for a specific tool, applying overrides if configured]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[ForwardResponse]] - code - gateway/ingest_api/models.py
 - [[Get all pending (not expired, not decided) items First expires any stale items.…]] - rationale - gateway/approval_queue/queue.py
-- [[Get all pending approval items.]] - rationale - gateway/approval_queue/enhanced_queue.py
-- [[Get or create a PIISanitizer instance for the specified tool]] - rationale - gateway/security/tool_result_sanitizer.py
 - [[Group-aware Approval Router (v1.2.0 Workstream A). When an approval request…]] - rationale - gateway/approval_queue/group_router.py
 - [[GroupApprovalRouter]] - code - gateway/approval_queue/group_router.py
 - [[GroupApprovalRouter must correctly distinguish group vs DM context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[GroupApprovalRouter wired with a mock Telegram send function.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[GroupApprovalRouter._default_send returns {ok True} without raising.]] - rationale - gateway/tests/test_group_approval_routing.py
+- [[Health check endpoint for the AgentShroud Gateway]] - rationale - gateway/ingest_api/routes/health.py
 - [[In-memory approval queue with WebSocket notifications Actions requiring…]] - rationale - gateway/approval_queue/queue.py
-- [[Individual redaction record]] - rationale - gateway/ingest_api/models.py
-- [[Insert or replace an approval item.]] - rationale - gateway/approval_queue/store.py
-- [[Items saved by one store instance are visible to another.]] - rationale - gateway/tests/test_approval_store.py
+- [[Initialize approval queue Args config Approval queue configuration mfa_guard…]] - rationale - gateway/approval_queue/queue.py
 - [[Items saved to store can be reloaded.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Items survive store closereopen cycle.]] - rationale - gateway/tests/test_approval_stress.py
-- [[LedgerQueryResponse]] - code - gateway/ingest_api/models.py
+- [[Key FastAPI Features Used]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[List all pending approval requests Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Load all items (for auditdebugging).]] - rationale - gateway/approval_queue/store.py
-- [[Load all pending (non-expired, non-decided) items. Items whose expires_at is in…]] - rationale - gateway/approval_queue/store.py
-- [[Log PII redaction for audit trail without logging actual PII]] - rationale - gateway/security/tool_result_sanitizer.py
+- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
+- [[Log all incoming requests Never logs request bodies (may contain PII).]] - rationale - gateway/ingest_api/main.py
 - [[Mock async Telegram sendMessage to capture DM and group notifications.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[No-op send stub — used when no transport is injected.]] - rationale - gateway/approval_queue/group_router.py
 - [[Owner DM message text must reference the originating group chat_id.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Owner DM must describe the action_type that requires approval.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Owner must receive a DM when an approval originates from a group chat.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[PII configuration with per-tool overrides]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Paginated ledger query results]] - rationale - gateway/ingest_api/models.py
-- [[Path_65]] - code
 - [[Persist queue items to disk for restart durability (best effort). Uses atomic…]] - rationale - gateway/approval_queue/queue.py
 - [[Process an approval decision Args request_id Request UUID approved Whether…]] - rationale - gateway/approval_queue/queue.py
+- [[Purpose_122]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[Queue persistence across restart.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
 - [[Queue store file should persist items and status transitions.]] - rationale - gateway/tests/test_approval_queue.py
-- [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…]] - rationale - gateway/tests/test_approval_store.py
-- [[Reconstruct the tool result with sanitized content]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Recursively extract string content from dictionary]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[RedactionDetail]] - code - gateway/ingest_api/models.py
-- [[RedactionResult_1]] - code - gateway/ingest_api/models.py
+- [[Reject request bodies larger than 1MB before parsing. Checks Content-Length…]] - rationale - gateway/ingest_api/main.py
+- [[Related Notes_58]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[Remove a WebSocket connection from connected set Args websocket WebSocket…]] - rationale - gateway/approval_queue/queue.py
 - [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.…]] - rationale - gateway/approval_queue/queue.py
-- [[Request_8]] - code
+- [[Request_4]] - code
 - [[Request for human approval of a sensitive action Submitted by an agent when…]] - rationale - gateway/ingest_api/models.py
 - [[Request to execute an SSH command]] - rationale - gateway/ingest_api/models.py
-- [[Request to write file content to an allowlisted SSH host. Unlike…]] - rationale - gateway/ingest_api/models.py
+- [[Response after content is ingested, sanitized, and logged]] - rationale - gateway/ingest_api/models.py
 - [[Response from POST emailsend.]] - rationale - gateway/ingest_api/models.py
 - [[Response from POST sshwrite_file. success reflects whether the remote write…]] - rationale - gateway/ingest_api/models.py
-- [[Result of PII sanitization]] - rationale - gateway/ingest_api/models.py
+- [[Response from SSH command execution]] - rationale - gateway/ingest_api/models.py
 - [[Return (router, sent_list) tuple for assertion convenience.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Return True if agent_id represents a Telegram group workspace.]] - rationale - gateway/approval_queue/group_router.py
-- [[Return the effective confidence threshold for one call (raise-only). The…]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Route an approval notification to the appropriate recipients. Routing logic -…]] - rationale - gateway/approval_queue/group_router.py
 - [[Router with no send_message_fn uses the default stub (no network calls).]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Routes approval notifications to owner DM and (optionally) group thread. Args…]] - rationale - gateway/approval_queue/group_router.py
@@ -200,15 +142,10 @@ members: 400
 - [[SCRUM-110 writes go through a temp file + os.replace so a crash mid-write can…]] - rationale - gateway/tests/test_approval_queue.py
 - [[SCRUM-154 a dead WebSocket client must never wedge the approval lock.…_1]] - rationale - gateway/tests/test_approval_queue.py
 - [[SSHExecRequest]] - code - gateway/ingest_api/models.py
-- [[SSHWriteFileRequest]] - code - gateway/ingest_api/models.py
+- [[SSHExecResponse]] - code - gateway/ingest_api/models.py
 - [[SSHWriteFileResponse]] - code - gateway/ingest_api/models.py
-- [[Sanitize a tool result for PII before it reaches the agent Args tool_name…]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Sanitize using Microsoft Presidio Wraps synchronous Presidio calls in…]] - rationale - gateway/ingest_api/sanitizer.py
-- [[Sanitize using regex patterns (fallback mode) Detects - US_SSN XXX-XX-XXXX -…]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Send a JSON message to all connected WebSocket clients Silently removes clients…]] - rationale - gateway/approval_queue/queue.py
-- [[Set configuration and initialize tool result sanitizer]] - rationale - gateway/ingest_api/middleware.py
 - [[Simplified unit tests for main.py to achieve 90% coverage Focuses on easily…]] - rationale - gateway/tests/test_main_simple.py
-- [[Simulates a full restart cycle save, close, reopen, verify.]] - rationale - gateway/tests/test_approval_store.py
 - [[Status updates persist.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Store marks expired items on load.]] - rationale - gateway/tests/test_approval_stress.py
 - [[Submit 100 requests concurrently — all should succeed.]] - rationale - gateway/tests/test_approval_stress.py
@@ -225,86 +162,50 @@ members: 400
 - [[Test WebSocket client disconnection]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test approving a pending request]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test broadcast handles failed client sends]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test content extraction from dictionary results]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test content extraction from list results]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test content extraction from string results]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test deciding on already-decided request raises ValueError]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test deciding on an expired request raises ValueError]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test deciding on nonexistent request raises KeyError]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test default configuration]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test getting a specific item by ID]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test getting all pending requests]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test getting nonexistent item returns None]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
 - [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
-- [[Test handling of empty or whitespace-only content]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test integration with MiddlewareManager]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test middleware configuration with disabled tool result PII]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test middleware configuration with missing tool_result_pii config]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test realistic tool result scenarios]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test rejecting a pending request]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test request logging middleware]] - rationale - gateway/tests/test_main_simple.py
-- [[Test sanitizer initialization]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test sanitizer when disabled]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test sanitizing dictionary content with PII]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test sanitizing string content with PII]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test scanning email content for sensitive data]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test scanning iCloud contact data for PII]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test submitting an approval request]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test successful tool result processing]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test that concurrent decision attempts are handled correctly]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test that different tools get different PII configurations]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Test that get_pending excludes decided requests]] - rationale - gateway/tests/test_approval_queue.py
 - [[Test that requests expire after timeout]] - rationale - gateway/tests/test_approval_queue.py
-- [[Test the ToolResultPIIConfig configuration class]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test the ToolResultSanitizer class]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test tool result processing when sanitizer not configured]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test tool result processing when sanitizer raises an exception]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test tool-specific configuration overrides]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[TestApprovalStorePersistence]] - code - gateway/tests/test_approval_stress.py
 - [[TestApprovalTimeout]] - code - gateway/tests/test_approval_stress.py
 - [[TestAutoExpire]] - code - gateway/tests/test_approval_stress.py
 - [[TestConcurrentApprovalRequests]] - code - gateway/tests/test_approval_stress.py
-- [[TestConfidenceFloor]] - code - gateway/tests/test_tool_result_pii.py
 - [[TestDMApprovalOwnerOnly]] - code - gateway/tests/test_group_approval_routing.py
 - [[TestGroupApprovalOwnerDM]] - code - gateway/tests/test_group_approval_routing.py
 - [[TestGroupApprovalRouterContextDetection]] - code - gateway/tests/test_group_approval_routing.py
 - [[TestGroupApprovalRouterDefaultSend]] - code - gateway/tests/test_group_approval_routing.py
-- [[TestMiddlewareIntegration]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestRealWorldScenarios]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestToolResultPIIConfig]] - code - gateway/tests/test_tool_result_pii.py
-- [[TestToolResultSanitizer_1]] - code - gateway/tests/test_tool_result_pii.py
-- [[Tests for SQLite-backed approval queue persistence.]] - rationale - gateway/tests/test_approval_store.py
-- [[Tests for Tool Result PII Sanitization Comprehensive tests for the tool result…]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[Tests for approval queue]] - rationale - gateway/tests/test_approval_queue.py
 - [[The originating group chat must receive a thread-reply notification.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[Timeout handling for approval requests.]] - rationale - gateway/tests/test_approval_stress.py
-- [[Tool Result PII Sanitizer Wraps the existing PIISanitizer for tool-result-…]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Tool result PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Tool result PII sanitizer with per-tool configuration]] - rationale - gateway/security/tool_result_sanitizer.py
-- [[Tool result sanitizer instance for tests]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[ToolResultPIIConfig]] - code - gateway/security/tool_result_sanitizer.py
-- [[ToolResultSanitizer]] - code - gateway/security/tool_result_sanitizer.py
-- [[Track every MiddlewareManager instantiated in this class and close its sqlite-…]] - rationale - gateway/tests/test_tool_result_pii.py
 - [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
-- [[WebSocket_6]] - code
+- [[WebSocket_4]] - code
 - [[When group_chat_id is None, only the owner receives a notification.]] - rationale - gateway/tests/test_group_approval_routing.py
+- [[Where Used_5]] - document - docs/vault/05 - Dependencies/fastapi.md
 - [[_HangingWebSocket_1]] - code - gateway/tests/test_approval_queue.py
-- [[_analyze_and_anonymize()]] - code - gateway/ingest_api/sanitizer.py
-- [[_make_item()]] - code - gateway/tests/test_approval_store.py
-- [[_send()_1]] - code - gateway/tests/test_group_approval_routing.py
+- [[_body_stream()]] - code - gateway/ingest_api/main.py
+- [[_execute_and_record()]] - code - gateway/ingest_api/main.py
+- [[_send()]] - code - gateway/tests/test_group_approval_routing.py
 - [[agent_id starting with 'collab-' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[agent_id starting with 'group-' is recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[agent_id='default' is NOT recognized as group context.]] - rationale - gateway/tests/test_group_approval_routing.py
 - [[approval.py]] - code - gateway/ingest_api/routes/approval.py
-- [[approval_queue()_1]] - code - gateway/tests/test_approval_queue.py
-- [[asyncio_78]] - code
-- [[asyncio_79]] - code
-- [[asyncio_80]] - code
-- [[asyncio_81]] - code
-- [[asyncio_82]] - code
-- [[asyncio_83]] - code
-- [[auth_dep()_3]] - code - gateway/ingest_api/routes/approval.py
+- [[approval_queue()]] - code - gateway/tests/test_approval_queue.py
+- [[approval_queuestore.py]] - code - gateway/approval_queue/store.py
+- [[asyncio_35]] - code
+- [[asyncio_36]] - code
+- [[asyncio_37]] - code
+- [[asyncio_38]] - code
+- [[auth_dep()_4]] - code - gateway/ingest_api/routes/approval.py
 - [[broadcast() bounds each client's send with a timeout — defense in depth so an…]] - rationale - gateway/tests/test_approval_queue.py
 - [[cleanup_decided() must not remove pending items regardless of age.]] - rationale - gateway/tests/test_approval_queue.py
 - [[cleanup_decided() should not remove decided items newer than threshold.]] - rationale - gateway/tests/test_approval_queue.py
@@ -314,22 +215,26 @@ members: 400
 - [[decide_approve()]] - code - gateway/tests/test_approval_queue.py
 - [[decide_reject()]] - code - gateway/tests/test_approval_queue.py
 - [[disconnecting_stream()]] - code - gateway/tests/test_main_simple.py
+- [[enhanced_queue.py]] - code - gateway/approval_queue/enhanced_queue.py
 - [[exception_handler]] - code
 - [[extract_group_chat_id returns None for non-group agent IDs.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[fixture_122]] - code
-- [[fixture_123]] - code
-- [[fixture_124]] - code
-- [[fixture_125]] - code
-- [[fixture_126]] - code
-- [[get_8]] - code
+- [[fastapi_2]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[fixture_61]] - code
+- [[fixture_62]] - code
+- [[fixture_63]] - code
+- [[get_3]] - code
 - [[get_pending should expire stale items.]] - rationale - gateway/tests/test_approval_stress.py
 - [[global_exception_handler()]] - code - gateway/ingest_api/main.py
 - [[group_router.py]] - code - gateway/approval_queue/group_router.py
+- [[health.py]] - code - gateway/ingest_api/routes/health.py
 - [[ingest_apimodels.py]] - code - gateway/ingest_api/models.py
 - [[limit_request_body re-injects a fully-read chunked body and calls downstream.]] - rationale - gateway/tests/test_main_simple.py
 - [[limit_request_body rejects chunked bodies over 1MB with 413.]] - rationale - gateway/tests/test_main_simple.py
 - [[limit_request_body returns a clean 400 when the client drops mid-upload.…]] - rationale - gateway/tests/test_main_simple.py
+- [[limit_request_body()]] - code - gateway/ingest_api/main.py
 - [[list_pending_approvals()]] - code - gateway/ingest_api/routes/approval.py
+- [[log_requests()]] - code - gateway/ingest_api/main.py
+- [[middleware]] - code
 - [[mock_call_next()]] - code - gateway/tests/test_main_simple.py
 - [[mock_call_next()_1]] - code - gateway/tests/test_main_simple.py
 - [[mock_call_next()_2]] - code - gateway/tests/test_main_simple.py
@@ -340,7 +245,7 @@ members: 400
 - [[mock_send_message()]] - code - gateway/tests/test_group_approval_routing.py
 - [[oversized_stream()]] - code - gateway/tests/test_main_simple.py
 - [[owner_chat_id receives a DM notification for every group-context approval.]] - rationale - gateway/tests/test_group_approval_routing.py
-- [[post_6]] - code
+- [[post_2]] - code
 - [[queue()]] - code - gateway/tests/test_approval_stress.py
 - [[queue.py]] - code - gateway/approval_queue/queue.py
 - [[queue_config()]] - code - gateway/tests/test_approval_queue.py
@@ -350,17 +255,16 @@ members: 400
 - [[security_headers_middleware adds expected security headers.]] - rationale - gateway/tests/test_main_simple.py
 - [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - rationale - gateway/tests/test_main_simple.py
 - [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is…]] - rationale - gateway/tests/test_main_simple.py
+- [[security_headers_middleware()]] - code - gateway/ingest_api/main.py
 - [[small_stream()]] - code - gateway/tests/test_main_simple.py
-- [[store()_2]] - code - gateway/tests/test_approval_store.py
-- [[store()_3]] - code - gateway/tests/test_approval_stress.py
+- [[ssh_exec()]] - code - gateway/ingest_api/main.py
+- [[store()_1]] - code - gateway/tests/test_approval_stress.py
 - [[submit_approval_request()]] - code - gateway/ingest_api/routes/approval.py
 - [[submit_one()]] - code - gateway/tests/test_approval_stress.py
 - [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
 - [[test_approval_queue.py]] - code - gateway/tests/test_approval_queue.py
 - [[test_approval_request_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_approval_store.py]] - code - gateway/tests/test_approval_store.py
 - [[test_approval_stress.py]] - code - gateway/tests/test_approval_stress.py
-- [[test_audit_store_initialize_is_idempotent()]] - code - gateway/tests/test_approval_store.py
 - [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - code - gateway/tests/test_approval_queue.py
 - [[test_broadcast_with_failed_client()]] - code - gateway/tests/test_approval_queue.py
 - [[test_cleanup_decided_keeps_pending_items()]] - code - gateway/tests/test_approval_queue.py
@@ -373,8 +277,6 @@ members: 400
 - [[test_decide_approval_reject()]] - code - gateway/tests/test_approval_queue.py
 - [[test_decide_expired_request()]] - code - gateway/tests/test_approval_queue.py
 - [[test_decide_nonexistent_request()]] - code - gateway/tests/test_approval_queue.py
-- [[test_decide_persists()]] - code - gateway/tests/test_approval_store.py
-- [[test_expired_items_on_reload()]] - code - gateway/tests/test_approval_store.py
 - [[test_forward_request_valid()]] - code - gateway/tests/test_main_simple.py
 - [[test_forward_request_validation_empty_content()]] - code - gateway/tests/test_main_simple.py
 - [[test_forward_request_validation_invalid_source()]] - code - gateway/tests/test_main_simple.py
@@ -385,14 +287,12 @@ members: 400
 - [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
 - [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
 - [[test_group_approval_routing.py]] - code - gateway/tests/test_group_approval_routing.py
-- [[test_initialize_is_idempotent()]] - code - gateway/tests/test_approval_store.py
 - [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
 - [[test_limit_request_body_chunked_body_over_limit_rejected()]] - code - gateway/tests/test_main_simple.py
 - [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - code - gateway/tests/test_main_simple.py
 - [[test_limit_request_body_client_disconnect_returns_clean_response()]] - code - gateway/tests/test_main_simple.py
 - [[test_log_requests_middleware()]] - code - gateway/tests/test_main_simple.py
 - [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
-- [[test_persist_and_reload()]] - code - gateway/tests/test_approval_store.py
 - [[test_persist_pending_store_writes_atomically()]] - code - gateway/tests/test_approval_queue.py
 - [[test_request_expiration()]] - code - gateway/tests/test_approval_queue.py
 - [[test_security_headers_middleware_catches_exception_group()]] - code - gateway/tests/test_main_simple.py
@@ -400,14 +300,10 @@ members: 400
 - [[test_security_headers_middleware_reraises_non_group()]] - code - gateway/tests/test_main_simple.py
 - [[test_store_persists_submit_and_decision()]] - code - gateway/tests/test_approval_queue.py
 - [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
-- [[test_store_survives_restart()]] - code - gateway/tests/test_approval_store.py
 - [[test_submit_approval_request()]] - code - gateway/tests/test_approval_queue.py
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - code - gateway/tests/test_approval_queue.py
-- [[test_tool_result_pii.py]] - code - gateway/tests/test_tool_result_pii.py
 - [[test_websocket_connect()]] - code - gateway/tests/test_approval_queue.py
 - [[test_websocket_disconnect()]] - code - gateway/tests/test_approval_queue.py
-- [[tool_result_sanitizer.py]] - code - gateway/security/tool_result_sanitizer.py
-- [[tracker()_1]] - code - gateway/tests/test_tool_result_pii.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -417,32 +313,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_EdgeStore]]
 - 39 edges to [[_COMMUNITY_lifespan.py]]
-- 30 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 20 edges to [[_COMMUNITY_load_config]]
-- 13 edges to [[_COMMUNITY_test_mfa_guard.py]]
-- 12 edges to [[_COMMUNITY_MiddlewareManager]]
-- 11 edges to [[_COMMUNITY_forward.py]]
-- 10 edges to [[_COMMUNITY_fastapi]]
-- 7 edges to [[_COMMUNITY_AsyncMock]]
-- 6 edges to [[_COMMUNITY_TestConfigValidation]]
-- 5 edges to [[_COMMUNITY_AgentTarget]]
-- 4 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_test_security_integration.py]]
-- 2 edges to [[_COMMUNITY_AuditStore]]
-- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 2 edges to [[_COMMUNITY_test_dashboard.py]]
-- 1 edge to [[_COMMUNITY_app]]
+- 32 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 29 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 22 edges to [[_COMMUNITY_test_mfa_guard.py]]
+- 14 edges to [[_COMMUNITY_test_edge_e2e_sdk.py]]
+- 14 edges to [[_COMMUNITY_ApprovalStore]]
+- 13 edges to [[_COMMUNITY_AgentTarget]]
+- 12 edges to [[_COMMUNITY_test_forward_stream.py]]
+- 9 edges to [[_COMMUNITY_test_security.py]]
+- 7 edges to [[_COMMUNITY_PIIConfig]]
+- 6 edges to [[_COMMUNITY_test_security_integration.py]]
+- 5 edges to [[_COMMUNITY_StatusResponse]]
+- 4 edges to [[_COMMUNITY_test_edge_pipeline.py]]
+- 3 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 3 edges to [[_COMMUNITY_app]]
+- 2 edges to [[_COMMUNITY_MCPPolicyEngine]]
+- 2 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_test_main_endpoints.py]]
+- 2 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 2 edges to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_get_engine]]
 - 1 edge to [[_COMMUNITY_lifespan]]
-- 1 edge to [[_COMMUNITY_BotConfig]]
-- 1 edge to [[_COMMUNITY_test_forward_routing.py]]
-- 1 edge to [[_COMMUNITY_test_router.py]]
-- 1 edge to [[_COMMUNITY_test_forward_stream.py]]
+- 1 edge to [[_COMMUNITY_aiosqlite]]
+- 1 edge to [[_COMMUNITY_management.py]]
+- 1 edge to [[_COMMUNITY_MCPPermissionManager]]
+- 1 edge to [[_COMMUNITY__engine]]
+- 1 edge to [[_COMMUNITY_EdgeOAuthService]]
+- 1 edge to [[_COMMUNITY_version_routes.py]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
+- 1 edge to [[_COMMUNITY_test_edge_fuzz.py]]
+- 1 edge to [[_COMMUNITY_test_edge_service_routes.py]]
+- 1 edge to [[_COMMUNITY_test_intel_endpoint.py]]
+- 1 edge to [[_COMMUNITY_test_skill_guard.py]]
+- 1 edge to [[_COMMUNITY_dot-from_source]]
+- 1 edge to [[_COMMUNITY_test_soc_edge.py]]
+- 1 edge to [[_COMMUNITY_dashboard_endpoints.py]]
 
 ## Top bridge nodes
-- [[ingest_apimodels.py]] - degree 45, connects to 13 communities
-- [[BaseModel_10]] - degree 17, connects to 6 communities
-- [[queue.py]] - degree 16, connects to 6 communities
-- [[ApprovalQueue]] - degree 41, connects to 5 communities
-- [[approval.py]] - degree 18, connects to 5 communities
+- [[fastapi_2]] - degree 32, connects to 22 communities
+- [[ingest_apimodels.py]] - degree 45, connects to 12 communities
+- [[enhanced_queue.py]] - degree 23, connects to 8 communities
+- [[ApprovalQueueConfig]] - degree 50, connects to 7 communities
+- [[health.py]] - degree 13, connects to 6 communities

@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Project Management (PM)]] - document - docker/config/hermes/skills/i-pm/README.md
-- [[Purpose_84]] - document - docker/config/hermes/skills/i-pm/README.md
+- [[Purpose_81]] - document - docker/config/hermes/skills/i-pm/README.md
 - [[Related Skills_46]] - document - docker/config/hermes/skills/i-pm/README.md
 - [[Usage_52]] - document - docker/config/hermes/skills/i-pm/README.md
 - [[hermesskillsi-pmREADME]] - document - docker/config/hermes/skills/i-pm/README.md

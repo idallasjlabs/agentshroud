@@ -21,7 +21,7 @@ members: 19
 - [[Preflight  Baseline_1]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Rollback Instructions_1]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Security Findings_2]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Summary_32]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Summary_27]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Time spent_4]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Upgrade Table_2]] - document - reports/upgrade-2026-09-06-prod.md
 - [[Verification evidence_1]] - document - reports/upgrade-2026-09-06-prod.md

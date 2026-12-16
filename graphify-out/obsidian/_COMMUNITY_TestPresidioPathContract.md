@@ -8,7 +8,7 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[dot-__init__()_21]] - code - gateway/tests/test_differential_pii_detector.py
+- [[dot-__init__()_23]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-_detector_with_fake()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_bare_city_name_not_flagged_but_street_address_is()]] - code - gateway/tests/test_differential_pii_detector.py
 - [[dot-test_core_ssn_unioned_when_presidio_misses_it()]] - code - gateway/tests/test_differential_pii_detector.py
@@ -19,7 +19,7 @@ members: 12
 - [[TestPresidioPathContract]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_FakeRecognizerResult]] - code - gateway/tests/test_differential_pii_detector.py
 - [[_analyze()]] - code - gateway/tests/test_differential_pii_detector.py
-- [[_boom()_3]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_boom()_1]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 

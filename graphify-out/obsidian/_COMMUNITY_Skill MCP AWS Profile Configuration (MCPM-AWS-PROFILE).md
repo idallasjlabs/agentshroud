@@ -31,7 +31,7 @@ members: 41
 - [[Option 1 Interactive Configuration]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
 - [[Option 2 Manual Configuration]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
 - [[Organization]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[Purpose_45]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
+- [[Purpose_42]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
 - [[Quick Reference_1]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
 - [[Related Skills_6]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
 - [[Related Skills_7]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md

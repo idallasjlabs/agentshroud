@@ -8,7 +8,7 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[dot-__init__()_175]] - code - gateway/security/key_rotation.py
+- [[dot-__init__()_151]] - code - gateway/security/key_rotation.py
 - [[dot-_generate_new_credential()]] - code - gateway/security/key_rotation.py
 - [[dot-_read_credential_from_1password()]] - code - gateway/security/key_rotation.py
 - [[dot-_retire_old_credential_after_grace_period()]] - code - gateway/security/key_rotation.py
@@ -24,7 +24,7 @@ members: 36
 - [[dot-register_validator()]] - code - gateway/security/key_rotation.py
 - [[dot-rotate_credential()]] - code - gateway/security/key_rotation.py
 - [[dot-validate()_2]] - code - gateway/security/key_rotation.py
-- [[Any_61]] - code
+- [[Any_59]] - code
 - [[Calculate overall credential health score.]] - rationale - gateway/security/key_rotation.py
 - [[Check all credentials and rotate those that are due.]] - rationale - gateway/security/key_rotation.py
 - [[Clean up any credentials past their grace period.]] - rationale - gateway/security/key_rotation.py
@@ -57,13 +57,12 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_CredentialInfo]]
 - 4 edges to [[_COMMUNITY_management.py]]
 - 3 edges to [[_COMMUNITY_test_key_rotation.py]]
-- 1 edge to [[_COMMUNITY_dot-__init__]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[KeyRotationManager]] - degree 33, connects to 7 communities
+- [[KeyRotationManager]] - degree 33, connects to 6 communities
 - [[dot-register_credential()]] - degree 5, connects to 1 community
 - [[dot-validate()_2]] - degree 3, connects to 1 community
-- [[dot-__init__()_175]] - degree 3, connects to 1 community
+- [[dot-__init__()_151]] - degree 3, connects to 1 community
 - [[dot-register_validator()]] - degree 3, connects to 1 community

@@ -39,7 +39,7 @@ members: 32
 - [[Verify README.md claims match actual implementation.]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[Verify SECURITY.md content.]] - rationale - gateway/tests/test_docs_accuracy.py
 - [[_read_file()]] - code - gateway/tests/test_docs_accuracy.py
-- [[fixture_79]] - code
+- [[fixture_75]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_87]] - document - docker/config/hermes/skills/i-sad/README.md
+- [[Purpose_84]] - document - docker/config/hermes/skills/i-sad/README.md
 - [[Related Skills_49]] - document - docker/config/hermes/skills/i-sad/README.md
 - [[System Audit Documentation_1]] - document - docker/config/hermes/skills/i-sad/README.md
 - [[Usage_55]] - document - docker/config/hermes/skills/i-sad/README.md

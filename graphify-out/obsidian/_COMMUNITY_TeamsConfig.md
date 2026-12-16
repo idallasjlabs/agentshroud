@@ -1,163 +1,218 @@
 ---
 type: community
-members: 150
+members: 205
 ---
 
 # TeamsConfig
 
-**Members:** 150 nodes
+**Members:** 205 nodes
 
 ## Members
-- [[dot-_handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_handle_groupinfo_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-_handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[dot-coerce_members()]] - code - gateway/security/group_config.py
+- [[dot-__init__()_119]] - code - gateway/security/group_workspace.py
+- [[dot-__init__()_120]] - code - gateway/security/shared_memory.py
+- [[dot-_is_authorized_group_writer()]] - code - gateway/security/shared_memory.py
+- [[dot-_is_owner()_1]] - code - gateway/security/group_workspace.py
+- [[dot-_require_memory()]] - code - gateway/security/group_workspace.py
+- [[dot-_strip_private_content()]] - code - gateway/security/shared_memory.py
+- [[dot-append_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[dot-append_group_memory()]] - code - gateway/security/group_workspace.py
+- [[dot-append_to_group_memory()]] - code - gateway/security/shared_memory.py
+- [[dot-append_to_user_memory()]] - code - gateway/security/shared_memory.py
+- [[dot-can_access()]] - code - gateway/security/group_workspace.py
+- [[dot-contains_private_content()]] - code - gateway/security/shared_memory.py
+- [[dot-dm_workspace_id()]] - code - gateway/security/group_workspace.py
 - [[dot-get_all_member_ids()]] - code - gateway/security/group_config.py
+- [[dot-get_group_memory()]] - code - gateway/security/shared_memory.py
 - [[dot-get_group_safe_response_prefix()]] - code - gateway/security/group_config.py
+- [[dot-get_merged_memory_for_user()]] - code - gateway/security/shared_memory.py
+- [[dot-get_topic_scoped_memory()]] - code - gateway/security/shared_memory.py
 - [[dot-get_user_collab_mode()]] - code - gateway/security/group_config.py
 - [[dot-get_user_groups()]] - code - gateway/security/group_config.py
+- [[dot-get_user_groups_by_id()]] - code - gateway/security/rbac_config.py
+- [[dot-get_user_memory()]] - code - gateway/security/shared_memory.py
 - [[dot-get_user_projects()]] - code - gateway/security/group_config.py
-- [[dot-is_admin()]] - code - gateway/security/group_config.py
-- [[dot-is_group_admin()]] - code - gateway/security/group_config.py
-- [[dot-is_member()]] - code - gateway/security/group_config.py
-- [[dot-matches_topic()]] - code - gateway/security/group_config.py
+- [[dot-group_workspace_id()]] - code - gateway/security/group_workspace.py
+- [[dot-is_group_admin()_1]] - code - gateway/security/group_config.py
+- [[dot-is_owner()]] - code - gateway/security/rbac_config.py
 - [[dot-model_post_init()]] - code - gateway/security/group_config.py
-- [[dot-normalise_topics()]] - code - gateway/security/group_config.py
-- [[dot-test_addtogroup_success()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_already_member()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_apply_persisted_overrides_skips_user_overrides_key()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_collab_outside_scope_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_collab_unavailable_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_contains_allowed_tools()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_contains_group_and_project()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_empty_prefix_string_not_returned()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_empty_teams_parses()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_get_all_member_ids()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_get_user_collab_mode_falls_back_to_group()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_get_user_groups_member()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_get_user_groups_multi_group()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_get_user_groups_non_member()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_get_user_projects_member()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_get_user_projects_non_member()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_group_config_safe_response_prefix_field()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_group_config_safe_response_prefix_set()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_is_group_admin_correct()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_is_group_admin_unknown_group()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_is_group_admin_wrong_user()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_local_only_mode()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_member_sees_group()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_member_sees_project()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_no_duplicate_projects()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_no_groups_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_no_groups_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_no_permission()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_no_prefix_by_default()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_no_projects_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_no_projects_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_not_member()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_parses_groups()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_parses_projects()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_persist_user_collab_mode()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_persist_user_collab_mode_update()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_prefix_not_returned_for_non_member()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_prefix_returned_for_member()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_project_scoped_mode()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_rmfromgroup_success()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_setmode_success_group()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_setmode_success_user()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_shows_admin()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_shows_projects()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_unknown_group()]] - code - gateway/tests/test_collaborator_responses.py
-- [[dot-test_unknown_user_returns_local_only()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_unknown_user_returns_none()]] - code - gateway/tests/test_group_config.py
-- [[dot-test_user_override_takes_precedence_over_group()]] - code - gateway/tests/test_group_config.py
-- [[dot-validate_mode()]] - code - gateway/security/group_config.py
-- [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
-- [[A team group with members, admin, projects, and collab mode.]] - rationale - gateway/security/group_config.py
-- [[BaseModel_2]] - code
-- [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Calling persist_user_collab_mode twice updates the stored value.]] - rationale - gateway/tests/test_group_config.py
-- [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Format a user's group memberships for display.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Group and Project configuration models for v0.9.0 Team Collaboration. Defines…]] - rationale - gateway/security/group_config.py
-- [[GroupConfig]] - code - gateway/security/group_config.py
-- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Handle groupinfo group_id.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[dot-proxy()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-read_dm_memory()]] - code - gateway/security/group_workspace.py
+- [[dot-read_group_memory()]] - code - gateway/security/group_workspace.py
+- [[dot-resolve_workspace()]] - code - gateway/security/group_workspace.py
+- [[dot-test_active_group_appears_first()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_append_to_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_append_to_user_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_cross_group_member_blocked()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_disabled_gate_returns_none_manager()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_disabled_manager_denies_group_resolve()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_disabled_manager_still_allows_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_dm_context_needs_no_membership()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_dm_context_resolves_to_user_namespace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_dm_workspace_id_differs_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_empty_author_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_enabled_default_true()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_get_group_memory_empty_initially()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_get_user_memory_returns_string()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_group_a_write_invisible_from_group_b()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_group_keyed_by_raw_chat_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_group_write_invisible_from_dm()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_group_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_hermes_dashboard_forwarder_bind_address_is_documented()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_hermes_dashboard_stays_loopback_and_gateway_uses_the_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_manager_is_wired()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_member_allowed_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_member_authorized()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_member_can_access_group_workspace()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_member_contextvar_preserved()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_member_of_a_cannot_read_group_b_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_member_of_a_denied_group_b()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_member_resolves_to_shared_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_members_share_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_memory_helpers_require_shared_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_missing_rbac_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_multiple_appends_accumulate()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_no_rbac_owner_check_is_false()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_no_teams_config_fails_closed()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_non_member_blocked_in_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_non_member_contextvar_isolated_to_none()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_owner_allowed_in_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_owner_sees_all_groups()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_rbac_without_is_owner_callable()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_run_standalone_sets_matching_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[dot-test_stranger_cannot_access()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_stranger_cannot_read_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_stranger_cannot_write_group_memory()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_stranger_resolve_raises()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_system_owner_can_access_any_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_topic_scoped_excludes_non_matching_project_scoped_group()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_topic_scoped_includes_local_only_group()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_topic_scoped_returns_matching_group()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_two_members_of_same_group_share_one_workspace_id()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_unknown_group_denied()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[dot-test_unknown_user_sees_only_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_user_does_not_see_other_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_user_memory_isolated_between_users()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_user_sees_own_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_user_sees_their_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[dot-test_user_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[dot-test_workspace_ids_are_distinct_per_group()]] - code - gateway/tests/test_group_workspace_manager.py
+- [[An emptyNone author is never authorized.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[Append a timestamped entry to the group shared memory file. Authorization…]] - rationale - gateway/security/shared_memory.py
+- [[Append content to user's private memory file. Authorization (RT-5, WS-E HIGH)…]] - rationale - gateway/security/shared_memory.py
+- [[Append to a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Append to a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[BT-M1 The Hermes TCP dashboard forwarder (port 9119) binds on 0.0.0.0. This is…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-M1 Verify the forwarder bind address — currently 0.0.0.0 (accepted risk).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BaseModel_7]] - code
+- [[Build merged memory context for bot prompt injection. Includes 1. User's own…]] - rationale - gateway/security/shared_memory.py
+- [[Canonical workspace id for a direct-message context ``dm-{user_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Canonical workspace id for a group chat_id ``group-{chat_id}``.]] - rationale - gateway/security/group_workspace.py
+- [[Check if user is the owner (any platform).]] - rationale - gateway/security/rbac_config.py
+- [[Group Shared Memory Manager (v0.9.0 Tranche 1) Provides a high-level API for…]] - rationale - gateway/security/shared_memory.py
+- [[Group workspace manager — SCRUM-67 WS-A. Turns a Telegram GROUP into a shared…]] - rationale - gateway/security/group_workspace.py
+- [[GroupAccessDenied]] - code - gateway/security/group_workspace.py
+- [[GroupWorkspaceManager]] - code - gateway/security/group_workspace.py
+- [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor hermes-…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[High-level shared-memory API wrapping UserSessionManager storage.]] - rationale - gateway/security/shared_memory.py
+- [[If the underlying session store raises, the authorized write reports failure…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[Isolated temporary workspace for session manager.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 - [[Merge group_overrides.json additions into the in-memory TeamsConfig.]] - rationale - gateway/security/group_config.py
-- [[Per-user collab_mode override persists to group_overrides.json and takes…]] - rationale - gateway/tests/test_group_config.py
-- [[Per-user override beats group-derived collab_mode.]] - rationale - gateway/tests/test_group_config.py
-- [[Persist a per-user collab mode override set via the SOC dashboard. Stored under…]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
-- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
-- [[ProjectConfig]] - code - gateway/security/group_config.py
-- [[Result of the shared outbound text security scan. processed a scan path…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
+- [[No RBAC principal → cannot authorize → deny (fail-closed).]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[PermissionError]] - code
+- [[Raised when a user is not permitted to access a group workspace. Subclasses…]] - rationale - gateway/security/group_workspace.py
+- [[Read a group's shared memory, gated by member access (fail-closed).]] - rationale - gateway/security/group_workspace.py
+- [[Read a user's private DM memory (isolated from every group).]] - rationale - gateway/security/group_workspace.py
+- [[Read raw group shared memory. Returns empty string if not yet created.]] - rationale - gateway/security/shared_memory.py
+- [[Read raw private memory for a user. Args user_id The user whose memory to…]] - rationale - gateway/security/shared_memory.py
+- [[Remove private-looking content from shared memory before serving to non-owner…]] - rationale - gateway/security/shared_memory.py
+- [[Resolve and access-control shared group workspaces. Args teams_config…]] - rationale - gateway/security/group_workspace.py
+- [[Resolve the workspacecontext for an inbound message, fail-closed. Returns…]] - rationale - gateway/security/group_workspace.py
+- [[Resolved workspacecontext identity for a single inbound message. Attributes…]] - rationale - gateway/security/group_workspace.py
+- [[Return True if ``author_id`` may WRITE to ``group_id`` shared memory. RT-5…]] - rationale - gateway/security/shared_memory.py
+- [[Return True if text contains patterns matching privatesensitive content.]] - rationale - gateway/security/shared_memory.py
+- [[Return True if user_id is the system owner (oversight override).]] - rationale - gateway/security/group_workspace.py
+- [[Return True if user_id may access the workspace for ``group_chat_id``. A DM…]] - rationale - gateway/security/group_workspace.py
 - [[Return all groups the user belongs to.]] - rationale - gateway/security/group_config.py
 - [[Return all projects accessible to the user via group membership.]] - rationale - gateway/security/group_config.py
 - [[Return deduplicated list of all user IDs across all groups.]] - rationale - gateway/security/group_config.py
+- [[Return member IDs of a group, or empty list if no teams config.]] - rationale - gateway/security/rbac_config.py
+- [[Return memory from groups whose focus_topics match the query text. For…]] - rationale - gateway/security/shared_memory.py
 - [[Return the effective collab_mode for a user. Resolution order 1. Per-user…]] - rationale - gateway/security/group_config.py
 - [[Return the safe_response_prefix for the first group that the user belongs to…]] - rationale - gateway/security/group_config.py
-- [[Shared collaborator response templates for Telegram and Slack proxies.…]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Session Manager - Per-User Session Isolation Implements per-user session…]] - rationale - gateway/security/session_manager.py
+- [[SharedMemoryManager]] - code - gateway/security/shared_memory.py
+- [[Simulate the chokepoint a non-member's active group id is cleared.]] - rationale - gateway/tests/test_group_workspace_manager.py
+- [[TDD — SCRUM-67 WS-A Group workspace manager. Enforces that a Telegram GROUP…]] - rationale - gateway/tests/test_group_workspace_manager.py
+- [[TDD — WS-E finding RT-5 (HIGH) shared-memory write access control. Before this…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
+- [[TDD — Workstream A (v1.2.0) Group memory namespace isolation. Tests that -…]] - rationale - gateway/tests/test_group_isolation.py
 - [[TeamsConfig]] - code - gateway/security/group_config.py
-- [[Telegram API Reverse Proxy — intercepts all bot ↔ Telegram traffic. The gateway…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[TestAdminChecks]] - code - gateway/tests/test_group_config.py
-- [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestCollabMode]] - code - gateway/tests/test_group_config.py
-- [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestErrorFormatters]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestFormatGroupInfo]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestFormatGroupsList]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestGroupSafeResponsePrefix]] - code - gateway/tests/test_group_config.py
-- [[TestMembershipQueries]] - code - gateway/tests/test_group_config.py
-- [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
-- [[TestProjectQueries]] - code - gateway/tests/test_group_config.py
-- [[TestTeamsConfigParsing]] - code - gateway/tests/test_group_config.py
-- [[TestUserCollabModeOverride]] - code - gateway/tests/test_group_config.py
-- [[Tests for gatewayproxycollaborator_responses.py — response template…]] - rationale - gateway/tests/test_collaborator_responses.py
-- [[Tests for group_config.py — V9-4A TeamsConfig, GroupConfig, ProjectConfig.]] - rationale - gateway/tests/test_group_config.py
+- [[TestAuthorizationHelper]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[TestConfigGate]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestCrossGroupIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDefensiveGuards]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestDmIsolation]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
+- [[TestHermesDashboardBridgeReachability]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesDashboardForwarderBinding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestInboundChokepointWiring]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestMembersShareGroupWorkspace]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestMergedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestNonMemberDenied]] - code - gateway/tests/test_group_workspace_manager.py
+- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
+- [[TestTopicScopedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestUserPrivateMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestWriteFailurePath]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[Tests for gatewaysecurityshared_memory.py — V9-T1 Group shared memory +…]] - rationale - gateway/tests/test_shared_memory.py
 - [[Top-level teams configuration parsed from agentshroud.yaml `teams` section.]] - rationale - gateway/security/group_config.py
-- [[Without a per-user override, group-derived mode is returned.]] - rationale - gateway/tests/test_group_config.py
-- [[_OutboundScan]] - code - gateway/proxy/telegram_proxy.py
-- [[__user_overrides__ key must not be treated as a group_id.]] - rationale - gateway/tests/test_group_config.py
+- [[WorkspaceContext]] - code - gateway/security/group_workspace.py
 - [[_apply_persisted_overrides()]] - code - gateway/security/group_config.py
-- [[_ipv4_first_getaddrinfo()]] - code - gateway/proxy/telegram_proxy.py
-- [[_load_overrides()]] - code - gateway/security/group_config.py
-- [[_save_overrides()]] - code - gateway/security/group_config.py
-- [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
-- [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
-- [[field_validator]] - code
-- [[fixture_28]] - code
-- [[fixture_29]] - code
-- [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_already_member()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_group_info()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_groups_list()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_no_permission()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_not_member()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_projects_list()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
-- [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
-- [[group_config.py]] - code - gateway/security/group_config.py
-- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
-- [[persist_group_create()]] - code - gateway/security/group_config.py
-- [[persist_group_delete()]] - code - gateway/security/group_config.py
-- [[persist_group_member_add()]] - code - gateway/security/group_config.py
-- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
-- [[persist_user_collab_mode writes under __user_overrides__ key.]] - rationale - gateway/tests/test_group_config.py
-- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
-- [[project()]] - code - gateway/tests/test_collaborator_responses.py
-- [[teams()_1]] - code - gateway/tests/test_collaborator_responses.py
-- [[teams()_2]] - code - gateway/tests/test_group_config.py
-- [[telegram_proxy.py]] - code - gateway/proxy/telegram_proxy.py
-- [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
-- [[test_group_config.py]] - code - gateway/tests/test_group_config.py
+- [[_boom()_12]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[_boom()_13]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[fixture_80]] - code
+- [[fixture_81]] - code
+- [[fixture_82]] - code
+- [[fixture_83]] - code
+- [[fixture_84]] - code
+- [[group_workspace.py]] - code - gateway/security/group_workspace.py
+- [[manager()_3]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()]] - code - gateway/tests/test_group_isolation.py
+- [[rbac()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[rbac()_2]] - code - gateway/tests/test_shared_memory.py
+- [[rbac()_3]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[run-standalone.sh is the actual deploy path for Hermes (docker run, not compose…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()_1]] - code - gateway/tests/test_group_isolation.py
+- [[session_manager()_2]] - code - gateway/tests/test_group_workspace_manager.py
+- [[session_manager()_3]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()_4]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[session_manager.py]] - code - gateway/security/session_manager.py
+- [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
+- [[shared_memory()]] - code - gateway/tests/test_group_isolation.py
+- [[shared_memory()_1]] - code - gateway/tests/test_group_workspace_manager.py
+- [[shared_memory()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[shared_memory.py]] - code - gateway/security/shared_memory.py
+- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
+- [[teams()_2]] - code - gateway/tests/test_group_isolation.py
+- [[teams()_3]] - code - gateway/tests/test_group_workspace_manager.py
+- [[test_group_isolation.py]] - code - gateway/tests/test_group_isolation.py
+- [[test_group_workspace_manager.py]] - code - gateway/tests/test_group_workspace_manager.py
+- [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
+- [[test_shared_memory_write_acl.py]] - code - gateway/tests/test_shared_memory_write_acl.py
+- [[tmp_workspace()]] - code - gateway/tests/test_group_isolation.py
+- [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
+- [[trust_manager()_2]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[v1.2.0 Security Regression Tests Every test in this file corresponds to a…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -167,30 +222,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 17 edges to [[_COMMUNITY_RBACConfig]]
-- 14 edges to [[_COMMUNITY_socrouter.py]]
-- 6 edges to [[_COMMUNITY_GroupWorkspaceManager]]
-- 6 edges to [[_COMMUNITY_middleware.py]]
-- 3 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_SharedMemoryManager]]
-- 2 edges to [[_COMMUNITY_load_config]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_BotConfig]]
-- 1 edge to [[_COMMUNITY_ApprovalMode]]
-- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
-- 1 edge to [[_COMMUNITY_DelegationPrivilege]]
-- 1 edge to [[_COMMUNITY_RateLimiter]]
-- 1 edge to [[_COMMUNITY_read_secret]]
-- 1 edge to [[_COMMUNITY_dot-_make_proxy]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_test_progressive_lockdown.py]]
-- 1 edge to [[_COMMUNITY_test_telegram_pipeline.py]]
+- 20 edges to [[_COMMUNITY_telegram_proxy.py]]
+- 19 edges to [[_COMMUNITY_RBACConfig]]
+- 18 edges to [[_COMMUNITY_UserSessionManager]]
+- 5 edges to [[_COMMUNITY_lifespan.py]]
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 4 edges to [[_COMMUNITY_AgentRegistry]]
+- 3 edges to [[_COMMUNITY_test_tool_acl.py]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_PrivacyPolicyEnforcer]]
+- 2 edges to [[_COMMUNITY_GroupRoleResolver]]
+- 2 edges to [[_COMMUNITY_socrouter.py]]
+- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryWriteACL]]
+- 1 edge to [[_COMMUNITY_TestBotIdIsolationInSharedMemory]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryNamespaceIsolation]]
+- 1 edge to [[_COMMUNITY_TestHermesEgressAllowlist]]
+- 1 edge to [[_COMMUNITY_TestGroupMemoryInvisibleFromDM]]
+- 1 edge to [[_COMMUNITY_TestCrossBotTrustPivot]]
+- 1 edge to [[_COMMUNITY_TestSessionPathSeparation]]
+- 1 edge to [[_COMMUNITY_TestUserMemoryWriteACL]]
+- 1 edge to [[_COMMUNITY_test_file_sandbox_message_gate.py]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_test_middleware_coverage.py]]
+- 1 edge to [[_COMMUNITY_ProgressiveTrustConfig]]
 
 ## Top bridge nodes
-- [[telegram_proxy.py]] - degree 39, connects to 15 communities
-- [[TeamsConfig]] - degree 40, connects to 7 communities
-- [[group_config.py]] - degree 27, connects to 7 communities
-- [[persist_group_collab_mode()]] - degree 8, connects to 2 communities
-- [[GroupConfig]] - degree 18, connects to 1 community
+- [[test_security_regressions_v1_2.py]] - degree 19, connects to 8 communities
+- [[TeamsConfig]] - degree 40, connects to 6 communities
+- [[test_group_isolation.py]] - degree 20, connects to 6 communities
+- [[session_manager.py]] - degree 19, connects to 5 communities
+- [[test_shared_memory_write_acl.py]] - degree 16, connects to 5 communities

@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_117]] - document - docker/config/openclaw/skills/i-sec/README.md
+- [[Purpose_114]] - document - docker/config/openclaw/skills/i-sec/README.md
 - [[Related Skills_79]] - document - docker/config/openclaw/skills/i-sec/README.md
 - [[Security Review (SEC)_1]] - document - docker/config/openclaw/skills/i-sec/README.md
 - [[Usage_85]] - document - docker/config/openclaw/skills/i-sec/README.md

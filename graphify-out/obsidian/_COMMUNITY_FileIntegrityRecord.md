@@ -11,8 +11,8 @@ members: 11
 - [[dot-from_dict()_1]] - code - gateway/security/memory_integrity.py
 - [[dot-get_integrity_status()]] - code - gateway/security/memory_integrity.py
 - [[dot-get_recent_alerts()]] - code - gateway/security/memory_integrity.py
-- [[dot-to_dict()_3]] - code - gateway/security/memory_integrity.py
-- [[Any_8]] - code
+- [[dot-to_dict()_4]] - code - gateway/security/memory_integrity.py
+- [[Any_11]] - code
 - [[Convert to dictionary for JSON serialization.]] - rationale - gateway/security/memory_integrity.py
 - [[Create from dictionary for JSON deserialization.]] - rationale - gateway/security/memory_integrity.py
 - [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py

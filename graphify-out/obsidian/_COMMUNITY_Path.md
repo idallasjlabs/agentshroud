@@ -8,7 +8,7 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[Path_35]] - code
+- [[Path_31]] - code
 - [[_block()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_lock_script()]] - code - gateway/tests/test_docker_overload_guards.py
 - [[_run_apply_guard()]] - code - gateway/tests/test_docker_overload_guards.py
@@ -38,7 +38,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[_tool()]] - degree 8, connects to 5 communities
-- [[Path_35]] - degree 8, connects to 3 communities
+- [[Path_31]] - degree 8, connects to 3 communities
 - [[_run_apply_guard()]] - degree 8, connects to 2 communities
 - [[_lock_script()]] - degree 4, connects to 2 communities
 - [[test_docker_output_and_exit_code_pass_through()]] - degree 4, connects to 2 communities

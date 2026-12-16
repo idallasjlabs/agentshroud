@@ -40,7 +40,7 @@ members: 37
 - [[Test op reference building.]] - rationale - gateway/tests/test_key_rotation.py
 - [[TestCredentialRotationPolicy]] - code - gateway/tests/test_key_rotation.py
 - [[TestKeyRotationConfig]] - code - gateway/tests/test_key_rotation.py
-- [[fixture_71]] - code
+- [[fixture_68]] - code
 - [[key_rotation.py]] - code - gateway/security/key_rotation.py
 - [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
 - [[manager()_1]] - code - gateway/tests/test_key_rotation_internals.py
@@ -56,16 +56,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_CredentialInfo]]
 - 12 edges to [[_COMMUNITY_test_key_rotation.py]]
-- 9 edges to [[_COMMUNITY_asyncio_2]]
+- 9 edges to [[_COMMUNITY_asyncio_1]]
 - 8 edges to [[_COMMUNITY_KeyRotationManager]]
 - 4 edges to [[_COMMUNITY_management.py]]
+- 2 edges to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_TestStatusHelpers]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[key_rotation.py]] - degree 13, connects to 5 communities
 - [[KeyRotationConfig]] - degree 26, connects to 4 communities
 - [[test_key_rotation_internals.py]] - degree 17, connects to 4 communities
+- [[key_rotation.py]] - degree 13, connects to 4 communities
 - [[CredentialValidator]] - degree 8, connects to 3 communities
 - [[RotationStatus]] - degree 8, connects to 3 communities

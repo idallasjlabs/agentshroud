@@ -25,7 +25,7 @@ members: 32
 - [[Option A Default AWS Profile_3]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Option B Named Profile_3]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Related Skills_95]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[Role_120]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
+- [[Role_118]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Security Best Practices_4]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
 - [[Step 1 Generate New Personal Access Token_3]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md

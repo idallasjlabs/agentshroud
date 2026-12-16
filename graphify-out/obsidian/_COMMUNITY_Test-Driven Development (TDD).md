@@ -8,7 +8,7 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_119]] - document - docker/config/openclaw/skills/i-tdd/README.md
+- [[Purpose_116]] - document - docker/config/openclaw/skills/i-tdd/README.md
 - [[Related Skills_81]] - document - docker/config/openclaw/skills/i-tdd/README.md
 - [[Test-Driven Development (TDD)]] - document - docker/config/openclaw/skills/i-tdd/README.md
 - [[Usage_87]] - document - docker/config/openclaw/skills/i-tdd/README.md

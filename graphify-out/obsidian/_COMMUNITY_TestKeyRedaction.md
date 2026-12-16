@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_KeyVault]]
+- 1 edge to [[_COMMUNITY_test_key_vault.py]]
 
 ## Top bridge nodes
 - [[TestKeyRedaction]] - degree 5, connects to 1 community

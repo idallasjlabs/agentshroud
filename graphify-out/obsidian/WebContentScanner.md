@@ -12,15 +12,15 @@ tags:
 # WebContentScanner
 
 ## Connections
-- [[dot-__init__()_119]] - `references` [EXTRACTED]
-- [[dot-__init__()_130]] - `method` [EXTRACTED]
+- [[dot-__init__()_177]] - `references` [EXTRACTED]
+- [[dot-__init__()_107]] - `method` [EXTRACTED]
 - [[dot-_scan_encoded_payloads()]] - `method` [EXTRACTED]
 - [[dot-_scan_hidden_content()]] - `method` [EXTRACTED]
 - [[dot-_scan_pii()]] - `method` [EXTRACTED]
 - [[dot-_scan_prompt_injection()]] - `method` [EXTRACTED]
 - [[dot-_scan_xml_dtd()]] - `method` [EXTRACTED]
 - [[dot-_scan_zero_width()]] - `method` [EXTRACTED]
-- [[dot-scan()_4]] - `method` [EXTRACTED]
+- [[dot-scan()_2]] - `method` [EXTRACTED]
 - [[dot-setUp()_1]] - `calls` [EXTRACTED]
 - [[dot-test_finding_severity_is_critical()]] - `calls` [EXTRACTED]
 - [[Scan web content for prompt injection, PII, and hidden payloads. All findings…]] - `rationale_for` [EXTRACTED]

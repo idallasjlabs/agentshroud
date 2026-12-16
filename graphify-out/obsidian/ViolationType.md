@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-record_violation()]] - `references` [EXTRACTED]
 - [[A2AProxy]] - `uses` [INFERRED]
-- [[Enum_29]] - `inherits` [EXTRACTED]
+- [[Enum_28]] - `inherits` [EXTRACTED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 - [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
 - [[TestTypedViolations]] - `uses` [INFERRED]

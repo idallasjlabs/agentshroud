@@ -23,14 +23,14 @@ members: 38
 - [[ConfigIntegrityMonitor]] - code - gateway/security/config_integrity.py
 - [[Format Telegram alert text for detected config changes.]] - rationale - gateway/security/config_integrity.py
 - [[Load the last known baseline from disk. Returns empty dict if not found.]] - rationale - gateway/security/config_integrity.py
-- [[Path_29]] - code
+- [[Path_28]] - code
 - [[Persist the current hashes as the new baseline.]] - rationale - gateway/security/config_integrity.py
 - [[Return (bot_config_dir, baseline_path) rooted in an isolated tmp dir.]] - rationale - gateway/tests/test_config_integrity_monitor.py
 - [[Return hex SHA256 of a file, or None if the file does not exist.]] - rationale - gateway/security/config_integrity.py
 - [[_write_openclaw()]] - code - gateway/tests/test_config_integrity_monitor.py
 - [[config_integrity.py]] - code - gateway/security/config_integrity.py
 - [[dirs()]] - code - gateway/tests/test_config_integrity_monitor.py
-- [[fixture_52]] - code
+- [[fixture_45]] - code
 - [[test_added_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
 - [[test_baseline_advances_only_when_clean()]] - code - gateway/tests/test_config_integrity_monitor.py
 - [[test_config_integrity_monitor.py]] - code - gateway/tests/test_config_integrity_monitor.py

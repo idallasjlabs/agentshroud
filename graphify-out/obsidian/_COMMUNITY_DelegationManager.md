@@ -1,13 +1,15 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # DelegationManager
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
+- [[dot-__init__()_9]] - code - gateway/security/delegation.py
+- [[dot-_load()]] - code - gateway/security/delegation.py
 - [[dot-_require_owner()]] - code - gateway/security/delegation.py
 - [[dot-_revoke_by_user_privilege()]] - code - gateway/security/delegation.py
 - [[dot-_save()]] - code - gateway/security/delegation.py
@@ -30,12 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_DelegationPrivilege]]
 - 4 edges to [[_COMMUNITY_dot-_cleanup_expired]]
-- 3 edges to [[_COMMUNITY_Delegation]]
-- 2 edges to [[_COMMUNITY_test_delegation.py]]
-- 2 edges to [[_COMMUNITY_TestAccessControl]]
+- 3 edges to [[_COMMUNITY_delegation.py]]
+- 3 edges to [[_COMMUNITY_socrouter.py]]
+- 2 edges to [[_COMMUNITY_Delegation]]
 - 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_delegation.py]]
+- 1 edge to [[_COMMUNITY_mgr]]
 - 1 edge to [[_COMMUNITY_lifespan]]
 
 ## Top bridge nodes

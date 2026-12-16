@@ -26,7 +26,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_test_daily_cve_report.py]]
-- 1 edge to [[_COMMUNITY_asyncio_4]]
+- 1 edge to [[_COMMUNITY_asyncio_6]]
 
 ## Top bridge nodes
 - [[TestRunningImageResolution]] - degree 5, connects to 1 community

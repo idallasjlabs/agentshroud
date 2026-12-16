@@ -1,21 +1,15 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # Browser Extension
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[1. URL Forwarder]] - document - browser-extension/README.md
-- [[2. Page Clipper]] - document - browser-extension/README.md
-- [[3. Form Fill Request (Reverse Flow)]] - document - browser-extension/README.md
-- [[4. Tab Session Exporter]] - document - browser-extension/README.md
-- [[5. Reading List Queue]] - document - browser-extension/README.md
 - [[Browser Extension_1]] - document - browser-extension/README.md
 - [[Browser Support]] - document - browser-extension/README.md
-- [[Features_5]] - document - browser-extension/README.md
 - [[ForwardRequest handler (forward endpoint)]] - code - gateway/ingest_api/routes/forward.py
 - [[Gateway wiring]] - document - browser-extension/README.md
 - [[Privacy Features]] - document - browser-extension/README.md
@@ -33,9 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Features]]
 - 1 edge to [[_COMMUNITY_Credential Security Policy]]
 - 1 edge to [[_COMMUNITY_background.js]]
 
 ## Top bridge nodes
-- [[Browser Extension_1]] - degree 6, connects to 1 community
+- [[Browser Extension_1]] - degree 6, connects to 2 communities
 - [[browser-extensionREADME]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 122
+members: 136
 ---
 
 # MCPPermissionManager
 
-**Members:** 122 nodes
+**Members:** 136 nodes
 
 ## Members
 - [[dot-__ge__()]] - code - gateway/proxy/mcp_config.py
@@ -37,30 +37,40 @@ members: 122
 - [[dot-get_trust_level()]] - code - gateway/proxy/mcp_permissions.py
 - [[dot-infer_permission_level()]] - code - gateway/proxy/mcp_permissions.py
 - [[dot-is_running()]] - code - gateway/proxy/mcp_proxy.py
-- [[dot-kill()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-kill()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-level_value()]] - code - gateway/proxy/mcp_config.py
 - [[dot-record_private_data_redaction()]] - code - gateway/proxy/mcp_permissions.py
 - [[dot-remove()]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-set_trust_level()]] - code - gateway/proxy/mcp_permissions.py
+- [[dot-stop()_3]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-stop()_4]] - code - gateway/proxy/mcp_proxy.py
-- [[dot-stop()_5]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-stop_all()]] - code - gateway/proxy/mcp_proxy.py
 - [[dot-terminate()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-test_admin_ge_read()]] - code - gateway/tests/test_mcp_permissions.py
+- [[dot-test_execute_lt_admin()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-test_from_dict_basic()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_from_dict_defaults()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_from_dict_http_transport()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_get_or_create_by_transport_and_caching()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-test_level_values()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-test_missing_aiohttp_raises_runtime_error()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-test_read_le_read()]] - code - gateway/tests/test_mcp_permissions.py
+- [[dot-test_read_lt_write()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-test_send_request_and_session_reuse()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_start_send_and_stop()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_start_without_env_passes_none()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_stop_all_clears_pool()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[dot-test_stop_kills_on_wait_timeout()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[dot-test_trust_0_read_only()]] - code - gateway/tests/test_mcp_permissions.py
+- [[dot-test_trust_1_write()]] - code - gateway/tests/test_mcp_permissions.py
+- [[dot-test_trust_2_execute()]] - code - gateway/tests/test_mcp_permissions.py
+- [[dot-test_trust_3_admin()]] - code - gateway/tests/test_mcp_permissions.py
+- [[dot-test_write_lt_execute()]] - code - gateway/tests/test_mcp_permissions.py
 - [[dot-wait()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[AgentShroud Proxy — security pipeline for all OpenClaw traffic.]] - rationale - gateway/proxy/__init__.py
 - [[Aggregate recent private-data redaction events.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Aggregate recent private-tool violations for SOC reporting.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Any_28]] - code
+- [[Any_31]] - code
 - [[Audit signal for blocked admin-private tool access attempts.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Audit signal when admin-private data is redacted from tool results.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Block non-owner tool calls that reference admin-private data pathscontent.]] - rationale - gateway/proxy/mcp_permissions.py
@@ -93,10 +103,12 @@ members: 122
 - [[Pool of connections to MCP servers.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[PrivateAccessAttempt]] - code - gateway/proxy/mcp_permissions.py
 - [[PrivateRedactionEvent]] - code - gateway/proxy/mcp_permissions.py
+- [[ProxyResult]] - code - gateway/proxy/mcp_proxy.py
 - [[RateLimitEntry]] - code - gateway/proxy/mcp_permissions.py
 - [[Record admin-private data redaction event for compliance audit.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Record blocked private-tool access attempts for SOCaudit views.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Result of a permission check.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[Result of proxying an MCP tool call.]] - rationale - gateway/proxy/mcp_proxy.py
 - [[Return configured admin-private data redaction patterns.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Return privacy policy file load status for dashboardaudit APIs.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[Return recent blocked private-tool attempts for auditing.]] - rationale - gateway/proxy/mcp_permissions.py
@@ -109,17 +121,19 @@ members: 122
 - [[TestConfigParsing]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestConnectionPool]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[TestHttpSseConnection]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestPermissionLevel]] - code - gateway/tests/test_mcp_permissions.py
 - [[TestStdioConnection]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestTrustMapping]] - code - gateway/tests/test_mcp_permissions.py
 - [[Tests for MCP permission system.]] - rationale - gateway/tests/test_mcp_permissions.py
 - [[Top-level MCP proxy configuration.]] - rationale - gateway/proxy/mcp_config.py
 - [[Track rate limit state for a tool+agent combo.]] - rationale - gateway/proxy/mcp_permissions.py
 - [[_walk()]] - code - gateway/proxy/mcp_permissions.py
-- [[config()]] - code - gateway/tests/test_mcp_permissions.py
-- [[config()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[config()_2]] - code - gateway/tests/test_mcp_permissions.py
+- [[config()_3]] - code - gateway/tests/test_mcp_proxy.py
 - [[fake_exec()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[fake_exec()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[fake_exec()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[fixture_62]] - code
+- [[fixture_59]] - code
 - [[make_config()]] - code - gateway/tests/test_mcp_proxy_coverage.py
 - [[mcp_audit.py]] - code - gateway/proxy/mcp_audit.py
 - [[mcp_config.py_2]] - code - gateway/proxy/mcp_config.py
@@ -127,7 +141,7 @@ members: 122
 - [[mcp_proxy.py]] - code - gateway/proxy/mcp_proxy.py
 - [[mgr()_2]] - code - gateway/tests/test_mcp_permissions.py
 - [[proxy__init__.py]] - code - gateway/proxy/__init__.py
-- [[str_8]] - code
+- [[str_7]] - code
 - [[test_mcp_permissions.py]] - code - gateway/tests/test_mcp_permissions.py
 - [[test_mcp_proxy_coverage.py]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
@@ -139,20 +153,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 15 edges to [[_COMMUNITY_MCPToolCall]]
+- 38 edges to [[_COMMUNITY_MCPToolCall]]
 - 14 edges to [[_COMMUNITY_make_proxy]]
+- 12 edges to [[_COMMUNITY_MCPInspector]]
 - 7 edges to [[_COMMUNITY_MCPAuditTrail]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 6 edges to [[_COMMUNITY_lifespan.py]]
+- 4 edges to [[_COMMUNITY_lifespan]]
 - 4 edges to [[_COMMUNITY_TestToolPermission]]
 - 4 edges to [[_COMMUNITY_RBACConfig]]
 - 4 edges to [[_COMMUNITY_dot-_extract_egress_targets]]
-- 4 edges to [[_COMMUNITY_EdgeStore]]
-- 3 edges to [[_COMMUNITY_ProxyResult]]
-- 3 edges to [[_COMMUNITY_TestPermissionLevel]]
+- 3 edges to [[_COMMUNITY_TestMCPProxyEndpoint]]
+- 3 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
+- 3 edges to [[_COMMUNITY_TestMCPResultEndpoint]]
 - 2 edges to [[_COMMUNITY_TestInferPermission]]
-- 2 edges to [[_COMMUNITY_TestTrustMapping]]
-- 2 edges to [[_COMMUNITY_lifespan]]
 - 2 edges to [[_COMMUNITY_dot-_fake_aiohttp]]
 - 2 edges to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY_TestServerAccess]]
@@ -160,11 +173,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_TestTrustLevels]]
 - 1 edge to [[_COMMUNITY_TestRateLimiting]]
 - 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_load_config]]
+- 1 edge to [[_COMMUNITY_ApprovalRequest]]
 
 ## Top bridge nodes
 - [[mcp_proxy.py]] - degree 30, connects to 8 communities
-- [[test_mcp_permissions.py]] - degree 18, connects to 8 communities
-- [[MCPPermissionManager]] - degree 41, connects to 5 communities
+- [[test_mcp_permissions.py]] - degree 18, connects to 6 communities
 - [[test_mcp_proxy_coverage.py]] - degree 38, connects to 5 communities
-- [[proxy__init__.py]] - degree 24, connects to 4 communities
+- [[ProxyResult]] - degree 13, connects to 5 communities
+- [[MCPPermissionManager]] - degree 41, connects to 4 communities

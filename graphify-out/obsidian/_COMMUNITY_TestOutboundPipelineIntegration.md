@@ -110,11 +110,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 78 edges to [[_COMMUNITY__make_sanitizer]]
-- 75 edges to [[_COMMUNITY_asyncio_6]]
+- 75 edges to [[_COMMUNITY_asyncio_7]]
 - 12 edges to [[_COMMUNITY__mock_forward]]
 - 2 edges to [[_COMMUNITY_dot-test_forward_to_telegram_handles_http_error_non_json]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
 - 1 edge to [[_COMMUNITY_dot-test_collaborator_egress_approval_banner_is_redacted_json]]
 - 1 edge to [[_COMMUNITY_dot-test_outbound_owner_exempt_from_fail_closed]]
 - 1 edge to [[_COMMUNITY_dot-test_memory_provider_error_is_rewritten_for_json_message_field]]
@@ -171,6 +170,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-test_memory_provider_guidance_phrase_is_rewritten_generic]]
 - 1 edge to [[_COMMUNITY_dot-test_truncated_model_sentence_is_rewritten_to_active_model_hint]]
 - 1 edge to [[_COMMUNITY_dot-test_memory_provider_error_with_explicit_memory_command_keeps_memory_guidance]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
 
 ## Top bridge nodes
 - [[TestOutboundPipelineIntegration]] - degree 185, connects to 62 communities

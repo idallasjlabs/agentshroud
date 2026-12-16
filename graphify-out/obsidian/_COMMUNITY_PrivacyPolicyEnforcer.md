@@ -8,14 +8,14 @@ members: 66
 **Members:** 66 nodes
 
 ## Members
-- [[dot-__init__()_207]] - code - gateway/security/privacy_policy.py
+- [[dot-__init__()_198]] - code - gateway/security/privacy_policy.py
 - [[dot-_get_role_value()]] - code - gateway/security/privacy_policy.py
 - [[dot-_user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
 - [[dot-contains_private_data()]] - code - gateway/security/privacy_policy.py
 - [[dot-default()]] - code - gateway/security/privacy_policy.py
 - [[dot-filter_response()_1]] - code - gateway/security/privacy_policy.py
-- [[dot-from_dict()_8]] - code - gateway/security/privacy_policy.py
 - [[dot-from_dict()_9]] - code - gateway/security/privacy_policy.py
+- [[dot-from_dict()_10]] - code - gateway/security/privacy_policy.py
 - [[dot-is_service_allowed()]] - code - gateway/security/privacy_policy.py
 - [[dot-should_alert()]] - code - gateway/security/privacy_policy.py
 - [[dot-should_audit()]] - code - gateway/security/privacy_policy.py
@@ -69,10 +69,10 @@ members: 66
 - [[_make_rbac()_1]] - code - gateway/tests/test_privacy_policy.py
 - [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
 - [[enforcer()_3]] - code - gateway/tests/test_privacy_policy.py
-- [[fixture_117]] - code
+- [[fixture_119]] - code
 - [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
 - [[rbac()_6]] - code - gateway/tests/test_privacy_policy.py
-- [[str_19]] - code
+- [[str_18]] - code
 - [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
 
 ## Live Query (requires Dataview plugin)
@@ -84,14 +84,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_RBACConfig]]
-- 3 edges to [[_COMMUNITY_TeamsConfig]]
 - 3 edges to [[_COMMUNITY_lifespan]]
+- 2 edges to [[_COMMUNITY_TeamsConfig]]
 - 2 edges to [[_COMMUNITY_lifespan.py]]
 - 1 edge to [[_COMMUNITY_test_soc_bots.py]]
+- 1 edge to [[_COMMUNITY_telegram_proxy.py]]
 
 ## Top bridge nodes
+- [[test_privacy_policy.py]] - degree 18, connects to 3 communities
 - [[PrivacyPolicyEnforcer]] - degree 23, connects to 2 communities
-- [[test_privacy_policy.py]] - degree 18, connects to 2 communities
 - [[PrivacyPolicy]] - degree 13, connects to 2 communities
 - [[_make_rbac()_1]] - degree 8, connects to 2 communities
 - [[dot-default()]] - degree 7, connects to 2 communities

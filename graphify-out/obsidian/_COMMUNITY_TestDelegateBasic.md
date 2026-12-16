@@ -22,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DelegationPrivilege]]
 - 1 edge to [[_COMMUNITY_test_delegation.py]]
+- 1 edge to [[_COMMUNITY_socrouter.py]]
 
 ## Top bridge nodes
 - [[TestDelegateBasic]] - degree 6, connects to 2 communities

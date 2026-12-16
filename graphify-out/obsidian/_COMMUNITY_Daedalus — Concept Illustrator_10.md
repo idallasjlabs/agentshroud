@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Daedalus — Concept Illustrator_10]] - document - docker/config/openclaw/skills/i-daedalus/README.md
-- [[Purpose_98]] - document - docker/config/openclaw/skills/i-daedalus/README.md
+- [[Purpose_95]] - document - docker/config/openclaw/skills/i-daedalus/README.md
 - [[Related Skills_60]] - document - docker/config/openclaw/skills/i-daedalus/README.md
 - [[Usage_66]] - document - docker/config/openclaw/skills/i-daedalus/README.md
 - [[openclawskillsi-daedalusREADME]] - document - docker/config/openclaw/skills/i-daedalus/README.md

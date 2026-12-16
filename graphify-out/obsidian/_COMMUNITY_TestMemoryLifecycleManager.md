@@ -8,7 +8,7 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-teardown_method()_6]] - code - gateway/tests/test_memory_lifecycle.py
+- [[dot-teardown_method()_5]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_content_sanitization()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_daily_notes_retention()]] - code - gateway/tests/test_memory_lifecycle.py
 - [[dot-test_lifecycle_maintenance()]] - code - gateway/tests/test_memory_lifecycle.py

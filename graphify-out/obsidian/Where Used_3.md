@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/spacy.md"
+source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "spaCy"
-location: "L27"
+community: "Pydantic"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/spaCy
+  - community/Pydantic
 ---
 
 # Where Used
 
 ## Connections
-- [[spaCy_1]] - `contains` [EXTRACTED]
+- [[Pydantic]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/spaCy
+#graphify/document #graphify/EXTRACTED #community/Pydantic

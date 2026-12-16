@@ -44,7 +44,7 @@ members: 37
 - [[Whether credential age warrants a warning.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential is currently in grace period.]] - rationale - gateway/security/key_rotation.py
 - [[Whether credential needs rotation based on age.]] - rationale - gateway/security/key_rotation.py
-- [[fixture_17]] - code
+- [[fixture_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,7 +57,7 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_KeyRotationConfig]]
 - 8 edges to [[_COMMUNITY_test_key_rotation.py]]
 - 4 edges to [[_COMMUNITY_KeyRotationManager]]
-- 3 edges to [[_COMMUNITY_asyncio_2]]
+- 3 edges to [[_COMMUNITY_asyncio_1]]
 
 ## Top bridge nodes
 - [[CredentialInfo]] - degree 25, connects to 4 communities

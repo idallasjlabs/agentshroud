@@ -16,7 +16,7 @@ members: 26
 - [[Credential Security Policy]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Emergency Override]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[FAQ_2]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Implementation Status_2]] - document - browser-extension/README.md
+- [[Implementation Status_1]] - document - browser-extension/README.md
 - [[Implementation Steps]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Implementation Strategy]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Option 1 Gateway-Level Filtering]] - rationale - docs/security/CREDENTIAL-SECURITY-POLICY.md
@@ -50,6 +50,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Security Modules (58)]]
 
 ## Top bridge nodes
-- [[Implementation Status_2]] - degree 11, connects to 2 communities
+- [[Implementation Status_1]] - degree 11, connects to 2 communities
 - [[CREDENTIAL-SECURITY-POLICY]] - degree 7, connects to 2 communities
 - [[Access Control (7)]] - degree 2, connects to 1 community

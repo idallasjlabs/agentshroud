@@ -15,7 +15,7 @@ members: 12
 - [[Environment Variables Set]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
 - [[Image Labels (OCI)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
 - [[Pre-installed Tools]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Related Notes_6]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[Related Notes_5]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
 - [[Runtime Command]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
 - [[Security Hardening]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
 - [[Stage 1 Builder (`python3.13-slim AS builder`)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md

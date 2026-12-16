@@ -8,8 +8,8 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-__init__()_46]] - code - gateway/security/audit_export.py
-- [[dot-__init__()_47]] - code - gateway/security/audit_export.py
+- [[dot-__init__()_24]] - code - gateway/security/audit_export.py
+- [[dot-__init__()_25]] - code - gateway/security/audit_export.py
 - [[dot-_default_jsonld_context()]] - code - gateway/security/audit_export.py
 - [[dot-export_config()]] - code - gateway/tests/test_audit_export.py
 - [[AuditExportConfig]] - code - gateway/security/audit_export.py
@@ -33,4 +33,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[AuditExportConfig]] - degree 10, connects to 3 communities
 - [[dot-export_config()]] - degree 4, connects to 2 communities
-- [[dot-__init__()_47]] - degree 3, connects to 2 communities
+- [[dot-__init__()_25]] - degree 3, connects to 2 communities

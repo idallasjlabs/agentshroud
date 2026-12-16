@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_2]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
-- [[Purpose_79]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
+- [[Purpose_76]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
 - [[Related Skills_41]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
 - [[Usage_47]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md
 - [[hermesskillsi-mcpm-aws-profileREADME]] - document - docker/config/hermes/skills/i-mcpm-aws-profile/README.md

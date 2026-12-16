@@ -13,7 +13,7 @@ members: 7
 - [[dot-test_filter_by_agent()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_filter_by_server()]] - code - gateway/tests/test_mcp_proxy.py
 - [[dot-test_filter_by_tool()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_generate_report()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[dot-test_generate_report()]] - code - gateway/tests/test_mcp_proxy.py
 - [[TestAuditQueries]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_mcp_proxy.py]]
+- 1 edge to [[_COMMUNITY_MCPToolCall]]
 
 ## Top bridge nodes
 - [[TestAuditQueries]] - degree 7, connects to 1 community

@@ -8,15 +8,15 @@ members: 79
 **Members:** 79 nodes
 
 ## Members
-- [[dot-__init__()_161]] - code - gateway/proxy/a2a_proxy.py
-- [[dot-__init__()_162]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_163]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-__init__()_164]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-_audit()_1]] - code - gateway/proxy/a2a_proxy.py
+- [[dot-__init__()_141]] - code - gateway/proxy/a2a_proxy.py
+- [[dot-__init__()_142]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_143]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-__init__()_144]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-_audit()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-_record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
-- [[dot-forward()_2]] - code - gateway/tests/test_a2a_proxy.py
-- [[dot-log_event()_2]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-forward()_1]] - code - gateway/tests/test_a2a_proxy.py
+- [[dot-log_event()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[dot-parse_jsonrpc_request()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-process_agent_card_request()]] - code - gateway/proxy/a2a_proxy.py
 - [[dot-process_inbound_request()]] - code - gateway/proxy/a2a_proxy.py
@@ -28,7 +28,7 @@ members: 79
 - [[A2AProxy]] - code - gateway/proxy/a2a_proxy.py
 - [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
 - [[An unparseable request must be rejected through the same…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Any_58]] - code
+- [[Any_56]] - code
 - [[Flatten an A2A Message's `parts` array to plain text for PII scanning. Returns…]] - rationale - gateway/proxy/a2a_proxy.py
 - [[GET .well-knownagent-card.json must pass through with NO authpeer…]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[GET .well-knownagent-card.json — never policy-gated (the A2A spec requires…]] - rationale - gateway/proxy/a2a_proxy.py
@@ -48,8 +48,8 @@ members: 79
 - [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_jsonrpc()]] - code - gateway/tests/test_a2a_proxy.py
 - [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
-- [[asyncio_54]] - code
-- [[fixture_94]] - code
+- [[asyncio_55]] - code
+- [[fixture_93]] - code
 - [[forwarder()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[proxy()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
