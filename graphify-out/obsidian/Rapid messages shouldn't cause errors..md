@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "FileSandbox"
+community: "ContextGuard"
 location: "L367"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/ContextGuard
 ---
 
 # Rapid messages shouldn't cause errors.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_rapid_fire_messages()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/ContextGuard

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lifespan.py"
+community: "ingest_api/main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lifespanpy
+  - community/ingest_api/mainpy
 ---
 
 # Path
 
 ## Connections
-- [[dot-_can_create_directory()]] - `references` [EXTRACTED]
+- [[_load_contributor_logs()]] - `references` [EXTRACTED]
+- [[_parse_collaborator_log_dirs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

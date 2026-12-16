@@ -1,22 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "forward.py"
+community: "EdgeOAuthService"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/forwardpy
+  - community/EdgeOAuthService
 ---
 
 # Request
 
 ## Connections
-- [[_process_inbound()]] - `references` [EXTRACTED]
-- [[auth_dep()_3]] - `references` [EXTRACTED]
-- [[email_send()]] - `references` [EXTRACTED]
-- [[email_send_owner()]] - `references` [EXTRACTED]
-- [[forward_content()]] - `references` [EXTRACTED]
-- [[forward_content_stream()]] - `references` [EXTRACTED]
-- [[telegram_webhook()]] - `references` [EXTRACTED]
+- [[edge_rpc()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/forwardpy
+#graphify/code #graphify/EXTRACTED #community/EdgeOAuthService

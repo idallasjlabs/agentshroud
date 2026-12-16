@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "RBACConfig"
+community: "Role"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Role
 ---
 
 # RBAC Tests - Role-Based Access Control Tests Tests for the AgentShroud RBAC…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_rbac.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RBACConfig
+#graphify/rationale #graphify/EXTRACTED #community/Role

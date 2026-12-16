@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "EdgeStore"
+community: "parse_clamscan_output"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EdgeStore
+  - community/parse_clamscan_output
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_119]] - `references` [EXTRACTED]
+- [[save_report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/EXTRACTED #community/parse_clamscan_output

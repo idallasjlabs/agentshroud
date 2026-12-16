@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "RBACConfig"
+community: "Role"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RBACConfig
+  - community/Role
 ---
 
 # RBACManager
 
 ## Connections
-- [[dot-__init__()_174]] - `references` [EXTRACTED]
-- [[dot-__init__()_173]] - `method` [EXTRACTED]
+- [[dot-__init__()_171]] - `references` [EXTRACTED]
+- [[dot-__init__()_170]] - `method` [EXTRACTED]
 - [[dot-_build_permission_matrix()]] - `method` [EXTRACTED]
 - [[dot-_build_tool_permissions()]] - `method` [EXTRACTED]
 - [[dot-audit_privilege_change()]] - `method` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[dot-is_privilege_escalation()]] - `method` [EXTRACTED]
 - [[dot-list_users_and_roles()]] - `method` [EXTRACTED]
 - [[dot-set_user_role()_1]] - `method` [EXTRACTED]
-- [[dot-setup_method()_28]] - `calls` [EXTRACTED]
+- [[dot-setup_method()_22]] - `calls` [EXTRACTED]
 - [[dot-test_invalid_action_resource_combinations()]] - `calls` [EXTRACTED]
 - [[dot-test_invalid_user_id()]] - `calls` [EXTRACTED]
 - [[dot-test_permission_check_with_context()]] - `calls` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[socrouter.py]] - `imports` [EXTRACTED]
 - [[test_rbac.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RBACConfig
+#graphify/code #graphify/EXTRACTED #community/Role

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "TeamsConfig"
+community: "Role"
 location: "L284"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TeamsConfig
+  - community/Role
 ---
 
 # Persist a runtime collab mode change for a group.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[persist_group_collab_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig
+#graphify/rationale #graphify/EXTRACTED #community/Role

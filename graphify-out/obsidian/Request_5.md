@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "create_auth_dependency"
+community: "server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/create_auth_dependency
+  - community/serverpy
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()_2]] - `references` [EXTRACTED]
+- [[firmware_bin()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/create_auth_dependency
+#graphify/code #graphify/EXTRACTED #community/serverpy

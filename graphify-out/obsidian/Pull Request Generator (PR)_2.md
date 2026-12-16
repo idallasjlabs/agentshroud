@@ -12,7 +12,7 @@ tags:
 # Pull Request Generator (PR)
 
 ## Connections
-- [[Purpose_106]] - `contains` [EXTRACTED]
+- [[Purpose_107]] - `contains` [EXTRACTED]
 - [[Related Skills_71]] - `contains` [EXTRACTED]
 - [[Usage_77]] - `contains` [EXTRACTED]
 - [[openclawskillsi-prREADME]] - `contains` [EXTRACTED]

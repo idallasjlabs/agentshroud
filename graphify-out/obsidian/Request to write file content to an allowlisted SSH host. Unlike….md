@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "ForwardRequest"
 location: "L266"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/ForwardRequest
 ---
 
 # Request to write file content to an allowlisted SSH host. Unlike…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SSHWriteFileRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/ForwardRequest

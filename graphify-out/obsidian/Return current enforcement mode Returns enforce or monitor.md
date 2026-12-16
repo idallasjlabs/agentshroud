@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "PromptGuard"
 location: "L484"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/PromptGuard
 ---
 
 # Return current enforcement mode Returns: "enforce" or "monitor"
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-get_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

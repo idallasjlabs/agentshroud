@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "ingest_api/main.py"
+community: "PromptGuard"
 location: "L594"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/PromptGuard
 ---
 
 # Remove Claude XML function call blocks from responses Strips out internal…
 
 ## Connections
-- [[dot-filter_xml_blocks()_2]] - `rationale_for` [EXTRACTED]
+- [[dot-filter_xml_blocks()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/rationale #graphify/EXTRACTED #community/PromptGuard

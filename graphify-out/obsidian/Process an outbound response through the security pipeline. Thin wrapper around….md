@@ -12,6 +12,6 @@ tags:
 # Process an outbound response through the security pipeline. Thin wrapper around…
 
 ## Connections
-- [[dot-process_outbound()_3]] - `rationale_for` [EXTRACTED]
+- [[dot-process_outbound()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/SecurityPipeline

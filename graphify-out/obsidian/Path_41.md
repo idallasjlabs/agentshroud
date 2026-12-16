@@ -1,16 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "MemoryIntegrityMonitor"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/MemoryIntegrityMonitor
 ---
 
 # Path
 
 ## Connections
-- [[load_snapshot()]] - `references` [EXTRACTED]
+- [[dot-__init__()_135]] - `references` [EXTRACTED]
+- [[dot-_compute_file_hash()]] - `references` [EXTRACTED]
+- [[dot-_detect_modification_source()]] - `references` [EXTRACTED]
+- [[dot-scan_file()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/EXTRACTED #community/MemoryIntegrityMonitor

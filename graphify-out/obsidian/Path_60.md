@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_config_hot_reload.py"
+community: "get_wazuh_summary"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_config_hot_reloadpy
+  - community/get_wazuh_summary
 ---
 
 # Path
 
 ## Connections
-- [[_load()]] - `references` [EXTRACTED]
-- [[_write()_3]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy
+#graphify/code #graphify/EXTRACTED #community/get_wazuh_summary

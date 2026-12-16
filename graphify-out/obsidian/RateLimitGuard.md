@@ -12,11 +12,11 @@ tags:
 # RateLimitGuard
 
 ## Connections
-- [[dot-__init__()_65]] - `method` [EXTRACTED]
+- [[dot-__init__()_60]] - `method` [EXTRACTED]
 - [[dot-_burst_limit()]] - `method` [EXTRACTED]
 - [[dot-_sustained_limit()]] - `method` [EXTRACTED]
 - [[dot-check()_2]] - `method` [EXTRACTED]
-- [[dot-get_stats()_5]] - `method` [EXTRACTED]
+- [[dot-get_stats()_3]] - `method` [EXTRACTED]
 - [[Adaptive per-agent  per-tool sliding-window rate limiter with burst detection.]] - `rationale_for` [EXTRACTED]
 - [[lifespan()]] - `uses` [INFERRED]
 - [[lifespan.py]] - `imports` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md"
+source_file: "docs/vault/05 - Dependencies/pydantic.md"
 type: "document"
-community: "http_proxy.py"
-location: "L12"
+community: "Pydantic"
+location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/http_proxypy
+  - community/Pydantic
 ---
 
 # Purpose
 
 ## Connections
-- [[http_proxy.py_1]] - `contains` [EXTRACTED]
+- [[Pydantic_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/http_proxypy
+#graphify/document #graphify/EXTRACTED #community/Pydantic

@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "generate_summary"
+community: "generate_branding_assets.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_summary
+  - community/generate_branding_assetspy
 ---
 
 # Path
 
 ## Connections
-- [[read_alerts()_1]] - `references` [EXTRACTED]
+- [[ensure()]] - `references` [EXTRACTED]
+- [[save()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_summary
+#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy

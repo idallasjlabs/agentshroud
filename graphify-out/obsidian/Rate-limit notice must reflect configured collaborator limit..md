@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "asyncio"
+community: "fake_urlopen"
 location: "L6845"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/fake_urlopen
 ---
 
 # Rate-limit notice must reflect configured collaborator limit.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dot-test_rate_limit_notice_mentions_configured_limit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/fake_urlopen

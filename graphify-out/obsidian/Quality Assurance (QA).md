@@ -12,7 +12,7 @@ tags:
 # Quality Assurance (QA)
 
 ## Connections
-- [[Purpose_109]] - `contains` [EXTRACTED]
+- [[Purpose_110]] - `contains` [EXTRACTED]
 - [[Related Skills_74]] - `contains` [EXTRACTED]
 - [[Usage_80]] - `contains` [EXTRACTED]
 - [[openclawskillsi-qaREADME]] - `contains` [EXTRACTED]

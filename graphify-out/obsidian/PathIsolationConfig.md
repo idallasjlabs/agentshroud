@@ -12,7 +12,7 @@ tags:
 # PathIsolationConfig
 
 ## Connections
-- [[dot-__init__()_13]] - `calls` [EXTRACTED]
+- [[dot-__init__()_185]] - `calls` [EXTRACTED]
 - [[dot-__init__()_218]] - `references` [EXTRACTED]
 - [[dot-config()_4]] - `calls` [EXTRACTED]
 - [[dot-test_custom_config()_3]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "MiddlewareManager"
+community: "PIIConfig"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MiddlewareManager
+  - community/PIIConfig
 ---
 
 # RedactionResult
@@ -23,7 +23,7 @@ tags:
 - [[dot-test_sanitize_dict_with_pii()]] - `calls` [EXTRACTED]
 - [[dot-test_sanitize_string_with_pii()]] - `calls` [EXTRACTED]
 - [[dot-test_tool_specific_configuration()]] - `calls` [EXTRACTED]
-- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[BaseModel_10]] - `inherits` [EXTRACTED]
 - [[PIISanitizer]] - `uses` [INFERRED]
 - [[Result of PII sanitization]] - `rationale_for` [EXTRACTED]
 - [[TestMiddlewareIntegration]] - `uses` [INFERRED]
@@ -31,8 +31,8 @@ tags:
 - [[TestToolResultSanitizer]] - `uses` [INFERRED]
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[ingest_apimodels.py]] - `contains` [EXTRACTED]
-- [[sanitizer.py_2]] - `imports` [EXTRACTED]
+- [[sanitizer.py]] - `imports` [EXTRACTED]
 - [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MiddlewareManager
+#graphify/code #graphify/EXTRACTED #community/PIIConfig

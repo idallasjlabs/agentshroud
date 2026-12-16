@@ -12,7 +12,7 @@ tags:
 # PatternRule
 
 ## Connections
-- [[dot-__init__()_168]] - `references` [EXTRACTED]
+- [[dot-__init__()_165]] - `references` [EXTRACTED]
 - [[dot-test_custom_pattern()]] - `calls` [EXTRACTED]
 - [[TestPromptGuard_1]] - `uses` [INFERRED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "get_trivy_image_summaries"
+community: "export-bot-conversations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_trivy_image_summaries
+  - community/export-bot-conversationspy
 ---
 
 # Path
 
 ## Connections
-- [[_write_image_report()]] - `references` [EXTRACTED]
+- [[export()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_trivy_image_summaries
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

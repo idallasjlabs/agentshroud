@@ -1,16 +1,23 @@
 ---
 source_file: ""
 type: "code"
-community: "api.py"
+community: "Path"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Path
 ---
 
 # Path
 
 ## Connections
-- [[_skills_reload_paths()]] - `references` [EXTRACTED]
+- [[_age()]] - `references` [EXTRACTED]
+- [[_bash()_1]] - `references` [EXTRACTED]
+- [[_block()]] - `references` [EXTRACTED]
+- [[_dev_launcher()]] - `references` [EXTRACTED]
+- [[_lock_script()]] - `references` [EXTRACTED]
+- [[_run_apply_guard()]] - `references` [EXTRACTED]
+- [[_tool()]] - `references` [EXTRACTED]
+- [[_wait_dev()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Path

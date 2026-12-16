@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "NetworkValidator"
+community: "FalcoAlertWatcher"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetworkValidator
+  - community/FalcoAlertWatcher
 ---
 
 # Path
 
 ## Connections
-- [[tmp_compose()]] - `references` [EXTRACTED]
+- [[dot-__init__()_177]] - `references` [EXTRACTED]
+- [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetworkValidator
+#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher

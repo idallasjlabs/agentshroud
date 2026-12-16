@@ -12,7 +12,7 @@ tags:
 # PrivacyPolicy
 
 ## Connections
-- [[dot-__init__()_205]] - `references` [EXTRACTED]
+- [[dot-__init__()_206]] - `references` [EXTRACTED]
 - [[dot-default()]] - `method` [EXTRACTED]
 - [[dot-from_dict()_10]] - `method` [EXTRACTED]
 - [[Privacy policy configuration. Loaded from agentshroud.yaml `privacy` section.]] - `rationale_for` [EXTRACTED]

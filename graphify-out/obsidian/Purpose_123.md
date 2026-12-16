@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md"
 type: "document"
-community: "test_soc_realtime_coverage.py"
-location: "L15"
+community: "http_proxy.py"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/http_proxypy
 ---
 
 # Purpose
 
 ## Connections
-- [[FastAPI_3]] - `contains` [EXTRACTED]
+- [[http_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/document #graphify/EXTRACTED #community/http_proxypy

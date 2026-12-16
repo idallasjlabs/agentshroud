@@ -12,7 +12,7 @@ tags:
 # ProxyAction
 
 ## Connections
-- [[Enum_42]] - `inherits` [EXTRACTED]
+- [[Enum_41]] - `inherits` [EXTRACTED]
 - [[TestDomainDenylist]] - `uses` [INFERRED]
 - [[TestPassthroughMode_1]] - `uses` [INFERRED]
 - [[TestWebProxySecurityIntegration]] - `uses` [INFERRED]

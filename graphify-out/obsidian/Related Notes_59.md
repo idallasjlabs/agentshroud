@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/09 - Diagrams/Full System Flowchart.md"
 type: "document"
-community: "test_soc_realtime_coverage.py"
-location: "L46"
+community: "Architecture Overview.md"
+location: "L129"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Architecture_Overviewmd
 ---
 
 # Related Notes
 
 ## Connections
-- [[FastAPI_3]] - `contains` [EXTRACTED]
+- [[Full System Flowchart_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
