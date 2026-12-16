@@ -12,13 +12,13 @@ tags:
 # .test_owner_addcollab_requires_target()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Owner addcollab without target should return usage guidance.]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()_1]] - `calls` [EXTRACTED]
+- [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 - [[fake_owner_notice()_5]] - `contains` [EXTRACTED]
 - [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
 

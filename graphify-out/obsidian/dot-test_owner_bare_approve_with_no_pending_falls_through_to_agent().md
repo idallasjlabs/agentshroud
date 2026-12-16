@@ -12,13 +12,13 @@ tags:
 # .test_owner_bare_approve_with_no_pending_falls_through_to_agent()
 
 ## Connections
-- [[FakeRBAC]] - `calls` [EXTRACTED]
+- [[FakeRBAC_1]] - `calls` [EXTRACTED]
 - [[Owner approve with no target and NO pending collaborator request must not be…]] - `rationale_for` [EXTRACTED]
 - [[PassthroughPipeline_1]] - `calls` [EXTRACTED]
 - [[TestInboundPipelineOnGetUpdates]] - `method` [EXTRACTED]
-- [[_make_update()_1]] - `calls` [EXTRACTED]
+- [[_make_update()]] - `calls` [EXTRACTED]
 - [[_wrap_response()]] - `calls` [EXTRACTED]
-- [[asyncio_14]] - `references` [EXTRACTED]
+- [[asyncio_60]] - `references` [EXTRACTED]
 - [[fake_owner_notice()_11]] - `contains` [EXTRACTED]
 - [[fake_owner_notice()_7]] - `indirect_call` [INFERRED]
 

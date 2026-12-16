@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "UserSessionManager"
+community: "lifespan.py"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/lifespanpy
 ---
 
 # .test_middleware_file_path_isolation()
@@ -16,4 +16,4 @@ tags:
 - [[TestMiddlewareSessionEnforcement]] - `method` [EXTRACTED]
 - [[asyncio_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

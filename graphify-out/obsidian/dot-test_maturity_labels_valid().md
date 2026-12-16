@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "scanner_integration.py"
+community: "compute_scorecard"
 location: "L903"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/compute_scorecard
 ---
 
 # .test_maturity_labels_valid()
@@ -16,4 +16,4 @@ tags:
 - [[TestComputeScorecard_1]] - `method` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/compute_scorecard

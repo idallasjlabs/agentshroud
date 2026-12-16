@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ServiceManager]] - `calls` [EXTRACTED]
 - [[TestListServices]] - `method` [EXTRACTED]
-- [[_boom()_6]] - `contains` [EXTRACTED]
-- [[_boom()_4]] - `indirect_call` [INFERRED]
+- [[_boom()_5]] - `contains` [EXTRACTED]
+- [[_boom()_3]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

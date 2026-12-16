@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[TestMain_1]] - `method` [EXTRACTED]
 - [[_runner()]] - `indirect_call` [INFERRED]
-- [[main()_35]] - `calls` [EXTRACTED]
+- [[main()_36]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/main

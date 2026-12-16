@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[TestHandleEvent]] - `method` [EXTRACTED]
-- [[asyncio_60]] - `references` [EXTRACTED]
+- [[asyncio_57]] - `references` [EXTRACTED]
 - [[handle_event ignores non-message event types.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_make_proxy

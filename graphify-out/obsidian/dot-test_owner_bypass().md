@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/tests/test_middleware_coverage.py"
+source_file: "gateway/tests/test_enhanced_approval.py"
 type: "code"
-community: "TestAnalyzeRequestForRBAC"
-location: "L775"
+community: "TestMCPProxyIntegration"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestAnalyzeRequestForRBAC
+  - community/TestMCPProxyIntegration
 ---
 
 # .test_owner_bypass()
 
 ## Connections
-- [[TestIsPathAllowedForUser]] - `method` [EXTRACTED]
+- [[MCPToolCall]] - `calls` [EXTRACTED]
+- [[Test owner bypass for high-tier tools.]] - `rationale_for` [EXTRACTED]
+- [[TestMCPProxyIntegration]] - `method` [EXTRACTED]
+- [[asyncio_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestAnalyzeRequestForRBAC
+#graphify/code #graphify/EXTRACTED #community/TestMCPProxyIntegration
