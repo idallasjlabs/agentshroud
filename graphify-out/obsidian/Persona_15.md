@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: ".agents/skills/vulcan/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L15"
+community: "Community 1160"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1160
 ---
 
 # Persona
 
 ## Connections
-- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1160

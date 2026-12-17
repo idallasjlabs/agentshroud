@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L15"
+community: "Community 577"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_577
 ---
 
 # Persona
 
 ## Connections
-- [[Athena — Knowledge Distiller_6]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_577

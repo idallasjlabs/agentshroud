@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/mac-app-discovery.md"
+source_file: "docker/config/hermes/skills/i-mac/SKILL.md"
 type: "document"
-community: "Community 498"
-location: "L352"
+community: "Community 238"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_498
+  - community/Community_238
 ---
 
 # Performance Notes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mac App Discovery Skill_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_498
+#graphify/document #graphify/EXTRACTED #community/Community_238

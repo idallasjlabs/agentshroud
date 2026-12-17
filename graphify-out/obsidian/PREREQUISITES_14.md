@@ -1,19 +1,17 @@
 ---
-source_file: "docs/reference/PREREQUISITES.md"
+source_file: "skills/openclaw/himalaya/SKILL.md"
 type: "document"
-community: "STPA-Sec Analysis of AgentShroud"
-location: "L1"
+community: "Community 786"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/STPA-Sec_Analysis_of_AgentShroud
+  - community/Community_786
 ---
 
-# PREREQUISITES.md
+# Prerequisites
 
 ## Connections
-- [[AgentShroud Prerequisites]] - `contains` [EXTRACTED]
-- [[Secrets Backend Auto-Detection]] - `references` [EXTRACTED]
-- [[Separation of Concerns  Isolated Bot Accounts]] - `references` [EXTRACTED]
+- [[Himalaya Email CLI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/STPA-Sec_Analysis_of_AgentShroud
+#graphify/document #graphify/EXTRACTED #community/Community_786

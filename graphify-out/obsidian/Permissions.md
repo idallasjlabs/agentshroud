@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_README.md"
-type: "document"
-community: "8. Teamwork Graph CLI (Atlassian, non-MCP)"
-location: "L427"
+source_file: "browser-extension/manifest.json"
+type: "code"
+community: "Community 562"
+location: "L6"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/8_Teamwork_Graph_CLI_Atlassian_non-MCP
+  - community/Community_562
 ---
 
-# Permissions
+# permissions
 
 ## Connections
-- [[8. Teamwork Graph CLI (Atlassian, non-MCP)]] - `contains` [EXTRACTED]
+- [[manifest.json]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/8_Teamwork_Graph_CLI_Atlassian_non-MCP
+#graphify/code #graphify/EXTRACTED #community/Community_562

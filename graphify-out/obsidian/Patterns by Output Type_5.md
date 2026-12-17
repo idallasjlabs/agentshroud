@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-bs.agent.md"
+source_file: ".opencode/agents/i-bs.md"
 type: "document"
-community: "Community 671"
-location: "L61"
+community: "Community 565"
+location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_671
+  - community/Community_565
 ---
 
 # Patterns by Output Type
@@ -15,4 +15,4 @@ tags:
 - [[Color Token Definition_5]] - `contains` [EXTRACTED]
 - [[Skill Branding Specialist (BS)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_671
+#graphify/document #graphify/EXTRACTED #community/Community_565

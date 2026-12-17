@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-hermes/SKILL.md"
+source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Community 1373"
-location: "L14"
+community: "Community 1113"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1373
+  - community/Community_1113
 ---
 
 # Persona
 
 ## Connections
-- [[Hermes — Reference Verifier_3]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1373
+#graphify/document #graphify/EXTRACTED #community/Community_1113

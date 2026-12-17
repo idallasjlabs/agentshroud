@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/hermes.md"
+source_file: ".omp/agents/socrates.md"
 type: "document"
-community: "Community 1429"
+community: "Community 588"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1429
+  - community/Community_588
 ---
 
 # Persona
 
 ## Connections
-- [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1429
+#graphify/document #graphify/EXTRACTED #community/Community_588

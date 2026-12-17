@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/mnemosyne.md"
+source_file: ".opencode/agents/daedalus.md"
 type: "document"
-community: "Community 1433"
+community: "Community 1018"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1433
+  - community/Community_1018
 ---
 
 # Persona
 
 ## Connections
-- [[Mnemosyne — Retention Engineer_6]] - `contains` [EXTRACTED]
+- [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1433
+#graphify/document #graphify/EXTRACTED #community/Community_1018

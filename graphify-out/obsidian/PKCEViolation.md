@@ -1,22 +1,37 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "OAuthSecurityValidator"
+community: "Community 278"
 location: "L35"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/OAuthSecurityValidator
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # PKCEViolation
 
 ## Connections
-- [[dot-validate_request()]] - `calls` [EXTRACTED]
+- [[.validate_request()]] - `calls` [EXTRACTED]
 - [[OAuthError]] - `inherits` [EXTRACTED]
-- [[TestAuth]] - `uses` [INFERRED]
+- [[TestAuditTrail_1]] - `uses` [INFERRED]
+- [[TestAuth_1]] - `uses` [INFERRED]
+- [[TestClientValidation]] - `uses` [INFERRED]
+- [[TestConsentCookieBinding]] - `uses` [INFERRED]
+- [[TestContainerSecurity]] - `uses` [INFERRED]
+- [[TestContextGuard_1]] - `uses` [INFERRED]
+- [[TestCryptography]] - `uses` [INFERRED]
+- [[TestFileSandbox]] - `uses` [INFERRED]
+- [[TestLoggingSecurity]] - `uses` [INFERRED]
+- [[TestNetworkSecurity]] - `uses` [INFERRED]
+- [[TestPIIDetection_1]] - `uses` [INFERRED]
 - [[TestPKCE]] - `uses` [INFERRED]
+- [[TestPromptGuard]] - `uses` [INFERRED]
+- [[TestRedirectURI]] - `uses` [INFERRED]
+- [[TestResourceProtection]] - `uses` [INFERRED]
+- [[TestStateValidation]] - `uses` [INFERRED]
+- [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
 - [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OAuthSecurityValidator
+#graphify/code #graphify/INFERRED #community/Community_278

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/job-schedule.html"
 type: "concept"
-community: "Local-Model Job Quality Matrix"
+community: "Community 237"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Local-Model_Job_Quality_Matrix
+  - graphify/INFERRED
+  - community/Community_237
 ---
 
 # Per-Bot Status Badge Vocabulary
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Job Schedule Dashboard]] - `implements` [EXTRACTED]
 - [[Local-Model Job Quality Matrix]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix
+#graphify/concept #graphify/INFERRED #community/Community_237

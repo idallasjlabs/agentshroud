@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPIIDetection"
+community: "Community 278"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPIIDetection
+  - community/Community_278
 ---
 
 # PII with Unicode characters nearby.
 
 ## Connections
-- [[dot-test_unicode_pii()]] - `rationale_for` [EXTRACTED]
+- [[.test_unicode_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPIIDetection
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-athena.agent.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L19"
+community: "Community 1175"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1175
 ---
 
 # Persona
 
 ## Connections
-- [[Athena — Knowledge Distiller_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1175

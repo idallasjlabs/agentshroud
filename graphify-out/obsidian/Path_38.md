@@ -1,16 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "EdgeStore"
+community: "Community 877"
+location: "L324"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EdgeStore
+  - graphify/INFERRED
+  - community/Community_877
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_118]] - `references` [EXTRACTED]
+- [[HostResult]] - `uses` [INFERRED]
+- [[HostStatus]] - `uses` [INFERRED]
+- [[MultiHostResult]] - `uses` [INFERRED]
+- [[_run_wrapper()]] - `references` [EXTRACTED]
+- [[_write_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EdgeStore
+#graphify/code #graphify/INFERRED #community/Community_877

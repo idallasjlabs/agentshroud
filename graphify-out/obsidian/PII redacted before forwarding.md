@@ -1,11 +1,11 @@
 ---
 source_file: "docs/vault/00 - START HERE/System Overview.md"
 type: "rationale"
-community: "AgentShroud — System Overview"
+community: "Community 730"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud__System_Overview
+  - community/Community_730
 ---
 
 # PII redacted before forwarding
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Security Perimeter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud__System_Overview
+#graphify/rationale #graphify/EXTRACTED #community/Community_730

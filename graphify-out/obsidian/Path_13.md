@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "EnhancedApprovalQueue"
+community: "Community 541"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnhancedApprovalQueue
+  - community/Community_541
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_34]] - `references` [EXTRACTED]
+- [[.__init__()_96]] - `references` [EXTRACTED]
+- [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/Community_541

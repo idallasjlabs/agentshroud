@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/socrates.md"
+source_file: "docker/config/openclaw/skills/i-mnemosyne/SKILL.md"
 type: "document"
-community: "Community 725"
-location: "L15"
+community: "Community 1193"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_725
+  - community/Community_1193
 ---
 
 # Persona
 
 ## Connections
-- [[Socrates — Dialogue Architect_10]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_725
+#graphify/document #graphify/EXTRACTED #community/Community_1193

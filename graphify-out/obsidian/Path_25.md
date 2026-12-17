@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "code"
-community: "Community 580"
+community: "Community 278"
+location: "L27"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_580
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # Path
 
 ## Connections
-- [[read_alerts()_1]] - `references` [EXTRACTED]
+- [[AlertDispatcher]] - `uses` [INFERRED]
+- [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/INFERRED #community/Community_278

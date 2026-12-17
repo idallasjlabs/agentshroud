@@ -1,17 +1,18 @@
 ---
-source_file: ""
+source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "FalcoAlertWatcher"
+community: "Community 292"
+location: "L464"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_292
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_177]] - `references` [EXTRACTED]
-- [[read_alerts()]] - `references` [EXTRACTED]
+- [[gather_advisories()]] - `calls` [EXTRACTED]
+- [[load_snapshot()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/Community_292

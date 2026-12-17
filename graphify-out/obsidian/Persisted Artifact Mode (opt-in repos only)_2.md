@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-pca.agent.md"
+source_file: ".cursor/agents/i-pca.md"
 type: "document"
-community: "Community 809"
-location: "L20"
+community: "Community 701"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_809
+  - community/Community_701
 ---
 
 # Persisted Artifact Mode (opt-in repos only)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Pre-Change Analysis (PCA)_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_809
+#graphify/document #graphify/EXTRACTED #community/Community_701

@@ -1,16 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 1110"
+community: "Community 110"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1110
+  - community/Community_110
 ---
 
 # Path
 
 ## Connections
-- [[_run()_5]] - `references` [EXTRACTED]
+- [[.__init__()_112]] - `references` [EXTRACTED]
+- [[.archive_file()]] - `references` [EXTRACTED]
+- [[.validate_memory_write()]] - `references` [EXTRACTED]
+- [[MemoryLifecycleConfig]] - `uses` [INFERRED]
+- [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1110
+#graphify/code #graphify/EXTRACTED #community/Community_110

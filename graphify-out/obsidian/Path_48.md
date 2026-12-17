@@ -1,22 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_wazuh_watchdog.py"
 type: "code"
-community: "Community 664"
+community: "Community 349"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/Community_349
 ---
 
 # Path
 
 ## Connections
-- [[store()_3]] - `references` [EXTRACTED]
-- [[test_audit_store_initialize_is_idempotent()]] - `references` [EXTRACTED]
-- [[test_decide_persists()]] - `references` [EXTRACTED]
-- [[test_expired_items_on_reload()]] - `references` [EXTRACTED]
-- [[test_initialize_is_idempotent()_1]] - `references` [EXTRACTED]
-- [[test_persist_and_reload()]] - `references` [EXTRACTED]
-- [[test_store_survives_restart()]] - `references` [EXTRACTED]
+- [[_run()_6]] - `references` [EXTRACTED]
+- [[_run_4b()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/Community_349

@@ -1,16 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "UserSessionManager"
+community: "Community 54"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_54
 ---
 
 # Path
 
 ## Connections
-- [[dot-__init__()_12]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[_parse()]] - `references` [EXTRACTED]
+- [[load_profiles()]] - `references` [EXTRACTED]
+- [[test_command_center_has_agents_and_edge_tabs()]] - `calls` [EXTRACTED]
+- [[test_command_center_shows_deployment_and_connection()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_54

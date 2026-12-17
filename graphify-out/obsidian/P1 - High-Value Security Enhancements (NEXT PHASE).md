@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
 type: "document"
-community: "Phase Review: P0 - Core Pipeline Wiring"
+community: "Community 469"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_Review_P0_-_Core_Pipeline_Wiring
+  - community/Community_469
 ---
 
 # P1 - High-Value Security Enhancements (NEXT PHASE)
 
 ## Connections
-- [[3. Remaining Work — Prioritized by Value_1]] - `contains` [EXTRACTED]
+- [[3. Remaining Work — Prioritized by Value_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_Review_P0_-_Core_Pipeline_Wiring
+#graphify/document #graphify/EXTRACTED #community/Community_469

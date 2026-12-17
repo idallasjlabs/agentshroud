@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_network_validator_gate.py"
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "Community 586"
+location: "L33"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - graphify/INFERRED
+  - community/Community_586
 ---
 
 # Path
 
 ## Connections
-- [[load_snapshot()]] - `references` [EXTRACTED]
+- [[NetworkValidator]] - `uses` [INFERRED]
+- [[tmp_compose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/INFERRED #community/Community_586

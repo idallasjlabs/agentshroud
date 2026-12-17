@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/vulcan.md"
+source_file: ".cursor/agents/oracle.md"
 type: "document"
-community: "Community 1340"
-location: "L15"
+community: "Community 1191"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1340
+  - community/Community_1191
 ---
 
 # Persona
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1340
+#graphify/document #graphify/EXTRACTED #community/Community_1191

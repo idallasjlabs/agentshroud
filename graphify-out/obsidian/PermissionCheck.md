@@ -1,25 +1,28 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "PermissionCheck"
+community: "Community 79"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionCheck
+  - community/Community_79
 ---
 
 # PermissionCheck
 
 ## Connections
-- [[dot-check_agent_server_access()]] - `calls` [EXTRACTED]
-- [[dot-check_all()]] - `references` [EXTRACTED]
-- [[dot-check_rate_limit()]] - `calls` [EXTRACTED]
-- [[dot-check_tool_parameters()]] - `calls` [EXTRACTED]
-- [[dot-check_tool_permission()_1]] - `calls` [EXTRACTED]
+- [[.check_agent_server_access()]] - `references` [EXTRACTED]
+- [[.check_all()]] - `references` [EXTRACTED]
+- [[.check_rate_limit()]] - `references` [EXTRACTED]
+- [[.check_tool_parameters()]] - `references` [EXTRACTED]
+- [[.check_tool_permission()]] - `references` [EXTRACTED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
 - [[PermissionLevel]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
 - [[Result of a permission check.]] - `rationale_for` [EXTRACTED]
+- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[mcp_permissions.py]] - `contains` [EXTRACTED]
-- [[proxy__init__.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionCheck
+#graphify/code #graphify/EXTRACTED #community/Community_79

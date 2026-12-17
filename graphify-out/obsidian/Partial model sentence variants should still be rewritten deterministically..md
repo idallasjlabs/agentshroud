@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 2215"
 location: "L962"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_2215
 ---
 
 # Partial model sentence variants should still be rewritten deterministically.
 
 ## Connections
-- [[dot-test_prefixed_model_sentence_is_rewritten_to_active_model_hint()]] - `rationale_for` [EXTRACTED]
+- [[.test_prefixed_model_sentence_is_rewritten_to_active_model_hint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_2215

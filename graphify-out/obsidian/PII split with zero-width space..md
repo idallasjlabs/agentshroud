@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "rationale"
-community: "DifferentialPIIDetector"
+community: "Community 34"
 location: "L318"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/Community_34
 ---
 
 # PII split with zero-width space.
 
 ## Connections
-- [[dot-test_zero_width_space_injection_caught()]] - `rationale_for` [EXTRACTED]
+- [[.test_zero_width_space_injection_caught()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_email_owner_bypasses_pii.py"
 type: "rationale"
-community: "AsyncMock"
+community: "Community 1335"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AsyncMock
+  - community/Community_1335
 ---
 
 # Owner-allowlisted recipient receives body verbatim; pii_redacted=False.
 
 ## Connections
-- [[dot-test_owner_recipient_body_preserved()]] - `rationale_for` [EXTRACTED]
+- [[.test_owner_recipient_body_preserved()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AsyncMock
+#graphify/rationale #graphify/EXTRACTED #community/Community_1335

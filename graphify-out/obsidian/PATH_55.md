@@ -1,18 +1,18 @@
 ---
-source_file: ".pi/mcp.json"
+source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: ".pi/mcp.json"
-location: "L1"
+community: "Community 502"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pi/mcpjson
+  - community/Community_502
 ---
 
-# PATH
+# Path
 
 ## Connections
-- [[safari_5]] - `requires_env` [EXTRACTED]
-- [[xmind_5]] - `requires_env` [EXTRACTED]
+- [[export()]] - `references` [EXTRACTED]
+- [[main()_22]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pi/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_502

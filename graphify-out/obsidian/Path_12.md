@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/security/config_integrity.py"
 type: "code"
-community: "export-email-reports.py"
+community: "Community 187"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-email-reportspy
+  - community/Community_187
 ---
 
 # Path
 
 ## Connections
-- [[export_bot()]] - `references` [EXTRACTED]
+- [[.__init__()_79]] - `references` [EXTRACTED]
+- [[._hash_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-email-reportspy
+#graphify/code #graphify/EXTRACTED #community/Community_187

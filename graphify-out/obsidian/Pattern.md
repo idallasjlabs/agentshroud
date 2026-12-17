@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/security/heuristic_classifier.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 434"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Community_434
 ---
 
 # Pattern
 
 ## Connections
-- [[_tag_pattern()]] - `references` [EXTRACTED]
+- [[._score_signal()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/Community_434
