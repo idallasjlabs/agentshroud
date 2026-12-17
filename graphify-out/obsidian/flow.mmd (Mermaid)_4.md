@@ -1,17 +1,17 @@
 ---
 source_file: ".omp/agents/daedalus.md"
 type: "document"
-community: "Community 1182"
+community: "Community 1017"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1182
+  - community/Community_1017
 ---
 
 # flow.mmd (Mermaid)
 
 ## Connections
-- [[Output Format_34]] - `contains` [EXTRACTED]
+- [[Output Format_59]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1182
+#graphify/document #graphify/EXTRACTED #community/Community_1017

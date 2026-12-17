@@ -12,6 +12,6 @@ tags:
 # flow.mmd (Mermaid)
 
 ## Connections
-- [[Output Format_92]] - `contains` [EXTRACTED]
+- [[Output Format_88]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1145

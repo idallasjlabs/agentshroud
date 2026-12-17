@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
 type: "document"
-community: "wazuh_client.py"
+community: "Community 718"
 location: "L58"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/wazuh_clientpy
+  - community/Community_718
 ---
 
 # get_fim_events(alerts) / get_rootkit_events(alerts)
 
 ## Connections
-- [[Function Details_32]] - `contains` [EXTRACTED]
+- [[Function Details_51]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy
+#graphify/document #graphify/EXTRACTED #community/Community_718

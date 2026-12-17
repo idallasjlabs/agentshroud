@@ -1,16 +1,16 @@
 ---
 source_file: "skills/openclaw/gifgrep/SKILL.md"
 type: "concept"
-community: "gifgrep/SKILL.md"
+community: "Community 2025"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gifgrep/SKILLmd
+  - community/Community_2025
 ---
 
 # gifgrep CLI
 
 ## Connections
-- [[gifgrepSKILL]] - `implements` [EXTRACTED]
+- [[SKILL_218]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/gifgrep/SKILLmd
+#graphify/concept #graphify/EXTRACTED #community/Community_2025

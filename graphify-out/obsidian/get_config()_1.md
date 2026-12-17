@@ -1,27 +1,20 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "test_soc_bots.py"
-location: "L2459"
+community: "Community 22"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_botspy
+  - community/Community_22
 ---
 
 # get_config()
 
 ## Connections
-- [[dot-test_bot_id_returns_per_bot_config()]] - `calls` [EXTRACTED]
-- [[dot-test_config_none_returns_empty_dict()]] - `calls` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_global_config()]] - `calls` [EXTRACTED]
-- [[dot-test_unknown_bot_id_returns_error()]] - `calls` [EXTRACTED]
-- [[Action]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[_app_state()_1]] - `calls` [EXTRACTED]
-- [[get_10]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
+- [[Get current configuration.]] - `rationale_for` [EXTRACTED]
+- [[Path_49]] - `calls` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
+- [[export_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_botspy
+#graphify/code #graphify/EXTRACTED #community/Community_22

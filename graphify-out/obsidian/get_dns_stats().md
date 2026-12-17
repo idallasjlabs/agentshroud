@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L4051"
+community: "Community 1"
+location: "L4057"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1
 ---
 
 # get_dns_stats()
 
 ## Connections
 - [[AuthRequired]] - `references` [EXTRACTED]
-- [[Get DNS blocklist statistics. Returns current DNS filtering statistics from the…]] - `rationale_for` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
-- [[ingest_apimain.py]] - `contains` [EXTRACTED]
+- [[Get DNS blocklist statistics.      Returns current DNS filtering statistics from]] - `rationale_for` [EXTRACTED]
+- [[HTTPException]] - `calls` [EXTRACTED]
+- [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 37"
-location: "L758"
+community: "Community 44"
+location: "L852"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_44
 ---
 
 # health_check_detail's per-bot inventory must key the Docker lookup by     each b
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestHealthCheckDetailBotsInventory]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_37
+#graphify/rationale #graphify/EXTRACTED #community/Community_44

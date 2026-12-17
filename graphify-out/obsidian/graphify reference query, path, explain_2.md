@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/hermes/skills/graphify/references/query.md"
+source_file: "docker/config/openclaw/skills/graphify/references/query.md"
 type: "document"
-community: "graphify reference: extra exports and benchmark"
+community: "Community 339"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/Community_339
 ---
 
 # graphify reference: query, path, explain
@@ -16,6 +16,6 @@ tags:
 - [[For graphify path_2]] - `contains` [EXTRACTED]
 - [[Step 0 — Constrained query expansion (REQUIRED before traversal)_2]] - `contains` [EXTRACTED]
 - [[Step 1 — Traversal_2]] - `contains` [EXTRACTED]
-- [[hermesskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
+- [[query_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/document #graphify/EXTRACTED #community/Community_339

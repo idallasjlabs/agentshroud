@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/graphify/references/update.md"
+source_file: ".agents/skills/graphify/references/update.md"
 type: "document"
-community: "graphify reference: extra exports and benchmark"
+community: "Community 419"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/Community_419
 ---
 
 # graphify reference: incremental update and cluster-only
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[For --cluster-only]] - `contains` [EXTRACTED]
 - [[For --update (incremental re-extraction)]] - `contains` [EXTRACTED]
-- [[openclawskillsgraphifyreferencesquery]] - `contains` [EXTRACTED]
-- [[openclawskillsgraphifyreferencesupdate]] - `contains` [EXTRACTED]
+- [[query]] - `contains` [EXTRACTED]
+- [[update]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/document #graphify/EXTRACTED #community/Community_419

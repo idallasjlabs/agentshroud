@@ -1,16 +1,16 @@
 ---
 source_file: "skills/openclaw/gog/SKILL.md"
 type: "concept"
-community: "gog/SKILL.md"
+community: "Community 2035"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gog/SKILLmd
+  - community/Community_2035
 ---
 
 # gog CLI (Google Workspace)
 
 ## Connections
-- [[gogSKILL]] - `implements` [EXTRACTED]
+- [[SKILL_220]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/gog/SKILLmd
+#graphify/concept #graphify/EXTRACTED #community/Community_2035

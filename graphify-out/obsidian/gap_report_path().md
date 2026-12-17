@@ -1,20 +1,20 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "Community 90"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/Community_90
 ---
 
 # gap_report_path()
 
 ## Connections
-- [[Path_76]] - `references` [EXTRACTED]
-- [[Per-agent gap report path. This used to be the single constant…]] - `rationale_for` [EXTRACTED]
-- [[main()_38]] - `calls` [EXTRACTED]
+- [[Path_59]] - `references` [EXTRACTED]
+- [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - `rationale_for` [EXTRACTED]
+- [[main()_30]] - `calls` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

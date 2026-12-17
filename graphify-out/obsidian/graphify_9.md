@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/graphify.md"
 type: "document"
-community: "Community 955"
+community: "Community 474"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_955
+  - community/Community_474
 ---
 
 # /graphify
@@ -23,4 +23,4 @@ tags:
 - [[What graphify is for_5]] - `contains` [EXTRACTED]
 - [[graphify_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_955
+#graphify/document #graphify/EXTRACTED #community/Community_474

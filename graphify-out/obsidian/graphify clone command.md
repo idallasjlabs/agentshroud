@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/references/github-and-merge.md"
 type: "concept"
-community: "graphify clone command"
+community: "Community 2142"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/graphify_clone_command
+  - community/Community_2142
 ---
 
 # graphify clone command
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[graphify merge-graphs command]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/graphify_clone_command
+#graphify/concept #graphify/EXTRACTED #community/Community_2142

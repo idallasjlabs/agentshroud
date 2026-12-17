@@ -1,20 +1,20 @@
 ---
 source_file: "scripts/generate_branding_assets.py"
 type: "code"
-community: "generate_branding_assets.py"
+community: "Community 573"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_branding_assetspy
+  - community/Community_573
 ---
 
 # generate_svg_logos()
 
 ## Connections
-- [[Create SVG files that embed the logo PNGs as base64 data URIs. These are…]] - `rationale_for` [EXTRACTED]
+- [[Create SVG files that embed the logo PNGs as base64 data URIs.      These are sc]] - `rationale_for` [EXTRACTED]
 - [[ensure()]] - `calls` [EXTRACTED]
 - [[generate_branding_assets.py]] - `contains` [EXTRACTED]
-- [[main()_31]] - `calls` [EXTRACTED]
+- [[main()_25]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy
+#graphify/code #graphify/EXTRACTED #community/Community_573

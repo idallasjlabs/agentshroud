@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_env_guard_class.py"
+source_file: "gateway/tests/test_context_integrity.py"
 type: "code"
-community: "test_env_guard_class.py"
-location: "L23"
+community: "Community 802"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_env_guard_classpy
+  - community/Community_802
 ---
 
 # guard()
 
 ## Connections
-- [[EnvironmentGuard]] - `uses` [INFERRED]
-- [[fixture_49]] - `references` [EXTRACTED]
-- [[test_env_guard_class.py]] - `contains` [EXTRACTED]
+- [[PromptGuard]] - `calls` [EXTRACTED]
+- [[test_context_integrity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_env_guard_classpy
+#graphify/code #graphify/EXTRACTED #community/Community_802

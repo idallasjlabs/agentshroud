@@ -1,12 +1,12 @@
 ---
 source_file: ".github/ISSUE_TEMPLATE/gsd.md"
 type: "document"
-community: "gsd.md"
+community: "Community 1369"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/gsdmd
+  - community/Community_1369
 ---
 
 # gsd.md
@@ -16,6 +16,6 @@ tags:
 - [[Blast Radius]] - `contains` [EXTRACTED]
 - [[Effort]] - `contains` [EXTRACTED]
 - [[Outcome]] - `contains` [EXTRACTED]
-- [[Problem_2]] - `contains` [EXTRACTED]
+- [[Problem]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/gsdmd
+#graphify/document #graphify/EXTRACTED #community/Community_1369

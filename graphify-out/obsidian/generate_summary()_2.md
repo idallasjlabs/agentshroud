@@ -1,24 +1,24 @@
 ---
-source_file: "gateway/security/falco_monitor.py"
+source_file: "gateway/security/trivy_report.py"
 type: "code"
-community: "FalcoAlertWatcher"
-location: "L268"
+community: "Community 66"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FalcoAlertWatcher
+  - community/Community_66
 ---
 
 # generate_summary()
 
 ## Connections
-- [[Any_63]] - `references` [EXTRACTED]
-- [[Generate a summary dict suitable for the health report. Args alerts List of…]] - `rationale_for` [EXTRACTED]
-- [[categorize_alerts()]] - `calls` [EXTRACTED]
-- [[falco_alerts()]] - `calls` [EXTRACTED]
-- [[falco_monitor.py]] - `contains` [EXTRACTED]
-- [[is_agentshroud_rule()]] - `calls` [EXTRACTED]
+- [[Any_70]] - `references` [EXTRACTED]
+- [[Generate a summary dict suitable for the health report.      Args         repor_1]] - `rationale_for` [EXTRACTED]
+- [[daily_cve_report.py]] - `imports` [EXTRACTED]
+- [[format_cve_report()]] - `calls` [EXTRACTED]
+- [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[test_security_toolchain.py]] - `imports` [EXTRACTED]
+- [[trivy_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FalcoAlertWatcher
+#graphify/code #graphify/EXTRACTED #community/Community_66

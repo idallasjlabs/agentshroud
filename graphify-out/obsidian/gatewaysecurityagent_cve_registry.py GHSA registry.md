@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/prefetch-ghsa-registry.sh"
 type: "concept"
-community: "gateway/security/agent_cve_registry.py GHSA registry"
+community: "Community 2449"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gateway/security/agent_cve_registrypy_GHSA_registry
+  - community/Community_2449
 ---
 
 # gateway/security/agent_cve_registry.py GHSA registry
 
-#graphify/concept #graphify/EXTRACTED #community/gateway/security/agent_cve_registrypy_GHSA_registry
+#graphify/concept #graphify/EXTRACTED #community/Community_2449

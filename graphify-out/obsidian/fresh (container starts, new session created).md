@@ -1,17 +1,17 @@
 ---
 source_file: "docs/diagrams/images/diagram-17-state-bot-session.svg"
 type: "concept"
-community: "active"
+community: "Community 1727"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/active
+  - community/Community_1727
 ---
 
 # fresh (container starts, new session created)
 
 ## Connections
-- [[active_1]] - `calls` [EXTRACTED]
+- [[active]] - `calls` [EXTRACTED]
 - [[reset (new session UUID created, previous archived)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/active
+#graphify/concept #graphify/EXTRACTED #community/Community_1727

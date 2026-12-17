@@ -1,18 +1,18 @@
 ---
-source_file: ".cursor/mcp.json"
+source_file: ".github/mcp.json"
 type: "code"
-community: ".cursor/mcp.json"
+community: "Community 521"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cursor/mcpjson
+  - community/Community_521
 ---
 
 # github-agentshroud
 
 ## Connections
-- [[dot-cursormcp.json]] - `contains` [EXTRACTED]
-- [[dot-llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh]] - `references` [EXTRACTED]
+- [[.llm_settingsmcp-serversgithubagentshroudgithub-mcp-wrapper.sh_1]] - `references` [EXTRACTED]
+- [[mcp.json_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cursor/mcpjson
+#graphify/code #graphify/EXTRACTED #community/Community_521

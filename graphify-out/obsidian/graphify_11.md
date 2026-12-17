@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 375"
+community: "Community 483"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_375
+  - community/Community_483
 ---
 
 # /graphify
@@ -23,4 +23,4 @@ tags:
 - [[What You Must Do When Invoked_7]] - `contains` [EXTRACTED]
 - [[What graphify is for_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_375
+#graphify/document #graphify/EXTRACTED #community/Community_483

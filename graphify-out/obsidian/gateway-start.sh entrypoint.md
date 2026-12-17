@@ -1,11 +1,11 @@
 ---
 source_file: "docker/scripts/gateway-start.sh"
 type: "code"
-community: "gateway-start.sh entrypoint"
+community: "Community 2160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gateway-startsh_entrypoint
+  - community/Community_2160
 ---
 
 # gateway-start.sh entrypoint
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[security-entrypoint.sh boot scan flow]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gateway-startsh_entrypoint
+#graphify/code #graphify/EXTRACTED #community/Community_2160

@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_skill_guard.py"
+source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "test_skill_guard.py"
-location: "L46"
+community: "Community 181"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_skill_guardpy
+  - community/Community_181
 ---
 
 # guard()
 
 ## Connections
-- [[SkillGuard]] - `uses` [INFERRED]
-- [[fixture_56]] - `references` [EXTRACTED]
-- [[test_skill_guard.py]] - `contains` [EXTRACTED]
+- [[EnvironmentGuard]] - `calls` [EXTRACTED]
+- [[test_env_guard_class.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_181
