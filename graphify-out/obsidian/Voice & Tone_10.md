@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-tw.md"
+source_file: "docker/config/openclaw/workspace/BRAND.md"
 type: "document"
-community: "Community 440"
-location: "L203"
+community: "Community 859"
+location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_440
+  - community/Community_859
 ---
 
 # Voice & Tone
 
 ## Connections
-- [[Writing Style Rules_7]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_440
+#graphify/document #graphify/EXTRACTED #community/Community_859

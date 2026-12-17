@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "PromptGuard"
+community: "Community 390"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PromptGuard
+  - community/Community_390
 ---
 
 # Verifying a tampered prompt should return False.
 
 ## Connections
-- [[dot-test_tamper_detected()]] - `rationale_for` [EXTRACTED]
+- [[.test_tamper_detected()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_390

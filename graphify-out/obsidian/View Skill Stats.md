@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "document"
-community: "Publish SecureBrowser to ClawHub - Step-by-Step Guide"
+community: "Community 962"
 location: "L271"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Publish_SecureBrowser_to_ClawHub_-_Step-by-Step_Guide
+  - community/Community_962
 ---
 
 # View Skill Stats
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[📊 Track Success]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Publish_SecureBrowser_to_ClawHub_-_Step-by-Step_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_962

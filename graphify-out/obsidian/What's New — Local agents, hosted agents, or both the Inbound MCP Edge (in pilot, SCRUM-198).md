@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 195"
+community: "Community 1283"
 location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_1283
 ---
 
 # What's New — Local agents, hosted agents, or both: the Inbound MCP Edge (in pilot, SCRUM-198)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[README_37]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_195
+#graphify/document #graphify/EXTRACTED #community/Community_1283

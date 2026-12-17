@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "CLAUDE.md"
 type: "document"
-community: "14. Decision-Making Hierarchy"
-location: "L463"
+community: "Community 276"
+location: "L507"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/14_Decision-Making_Hierarchy
+  - community/Community_276
 ---
 
-# When to Clarify
+# When to clarify
 
 ## Connections
-- [[14. Decision-Making Hierarchy]] - `contains` [EXTRACTED]
+- [[9) GOVERNANCE & DECISION-MAKING]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/14_Decision-Making_Hierarchy
+#graphify/document #graphify/EXTRACTED #community/Community_276

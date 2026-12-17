@@ -1,18 +1,18 @@
 ---
-source_file: ".omp/agents/graphify.md"
+source_file: "docker/config/hermes/skills/graphify/SKILL.md"
 type: "document"
-community: "Community 593"
-location: "L48"
+community: "Community 404"
+location: "L47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_593
+  - community/Community_404
 ---
 
 # What You Must Do When Invoked
 
 ## Connections
-- [[graphify_6]] - `contains` [EXTRACTED]
+- [[graphify_10]] - `contains` [EXTRACTED]
 - [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_6]] - `contains` [EXTRACTED]
 - [[Step 1 - Ensure graphify is installed_6]] - `contains` [EXTRACTED]
 - [[Step 2 - Detect files_6]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[Step 9 - Save manifest, update cost tracker, clean up, and report_6]] - `contains` [EXTRACTED]
 - [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_593
+#graphify/document #graphify/EXTRACTED #community/Community_404

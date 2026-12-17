@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/github/SKILL.md"
+source_file: "skills/openclaw/weather/SKILL.md"
 type: "document"
-community: "GitHub Skill"
-location: "L35"
+community: "Community 998"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GitHub_Skill
+  - community/Community_998
 ---
 
 # When to Use
 
 ## Connections
-- [[GitHub Skill]] - `contains` [EXTRACTED]
+- [[Weather Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GitHub_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_998

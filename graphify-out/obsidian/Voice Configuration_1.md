@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/apollo/SKILL.md"
 type: "document"
-community: "Technical Specification"
+community: "Community 800"
 location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/Community_800
 ---
 
 # Voice Configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technical Specification_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/Community_800

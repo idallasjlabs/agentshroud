@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "1.4 Implementation Plan"
+community: "Community 1199"
 location: "L365"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/14_Implementation_Plan
+  - community/Community_1199
 ---
 
 # Workflow 2: Continuous Development
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 5 Distributed Workflows]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/14_Implementation_Plan
+#graphify/document #graphify/EXTRACTED #community/Community_1199

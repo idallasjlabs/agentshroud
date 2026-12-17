@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "rationale"
-community: "test_security_integration.py"
+community: "Community 60"
 location: "L411"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_60
 ---
 
 # When require_approval=false, non-auto-approved commands execute directly.
 
 ## Connections
-- [[dot-test_non_auto_approved_executes_directly()]] - `rationale_for` [EXTRACTED]
+- [[.test_non_auto_approved_executes_directly()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_60

@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "SOCWebSocketHandler"
+community: "Community 1"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/Community_1
 ---
 
 # WebSocket
 
 ## Connections
-- [[dot-__init__()_59]] - `references` [EXTRACTED]
-- [[ws_soc_endpoint()]] - `references` [EXTRACTED]
+- [[approval_websocket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/code #graphify/EXTRACTED #community/Community_1

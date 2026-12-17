@@ -1,24 +1,20 @@
 ---
-source_file: ".agents/skills/vulcan/SKILL.md"
+source_file: ".agents/skills/vulcan/README.md"
 type: "document"
-community: "Vulcan — Subject Matter Auditor"
-location: "L6"
+community: "Community 1577"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vulcan__Subject_Matter_Auditor
+  - community/Community_1577
 ---
 
 # Vulcan — Subject Matter Auditor
 
 ## Connections
-- [[Input Requirements_17]] - `contains` [EXTRACTED]
-- [[Output Format_25]] - `contains` [EXTRACTED]
-- [[Persona_17]] - `contains` [EXTRACTED]
-- [[Quality Checklist_17]] - `contains` [EXTRACTED]
-- [[Role_50]] - `contains` [EXTRACTED]
-- [[System Prompt_17]] - `contains` [EXTRACTED]
-- [[User Prompt Template_9]] - `contains` [EXTRACTED]
-- [[vulcanSKILL]] - `contains` [EXTRACTED]
+- [[Purpose_36]] - `contains` [EXTRACTED]
+- [[README_36]] - `contains` [EXTRACTED]
+- [[Related Skills_42]] - `contains` [EXTRACTED]
+- [[Usage_42]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_1577
