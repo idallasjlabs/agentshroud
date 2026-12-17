@@ -1,19 +1,18 @@
 ---
-source_file: "docs/planning/reviews/phase-review-2026-03-05.md"
+source_file: "docs/planning/reviews/phase-review-2026-03-05-r2.md"
 type: "document"
-community: "2. Security Analysis"
-location: "L30"
+community: "Community 366"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_Security_Analysis
+  - community/Community_366
 ---
 
 # 🔴 ERRORS (must fix)
 
 ## Connections
-- [[2. Findings]] - `contains` [EXTRACTED]
-- [[E1 YAML indentation error in `docker-compose.pi.yml`]] - `contains` [EXTRACTED]
-- [[E2 YAML indentation error in `docker-compose.trillian.yml`]] - `contains` [EXTRACTED]
+- [[3. Round 2 Findings]] - `contains` [EXTRACTED]
+- [[E1 Tailscale sidecar on internal-only network cannot reach control plane]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_Security_Analysis
+#graphify/document #graphify/EXTRACTED #community/Community_366

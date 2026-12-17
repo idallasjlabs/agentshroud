@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "document"
-community: "📋 Detailed Step-by-Step"
+community: "Community 1526"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_Detailed_Step-by-Step
+  - community/Community_1526
 ---
 
 # 📋 Detailed Step-by-Step
@@ -20,4 +20,4 @@ tags:
 - [[Step 5 Verify Publication]] - `contains` [EXTRACTED]
 - [[Step 6 Test Installation (Optional)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_Detailed_Step-by-Step
+#graphify/document #graphify/EXTRACTED #community/Community_1526

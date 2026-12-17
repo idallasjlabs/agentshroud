@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
 type: "document"
-community: "Release Notes - AgentShroud v0.9.0"
+community: "Community 184"
 location: "L242"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Release_Notes_-_AgentShroud_v090
+  - community/Community_184
 ---
 
 # 🔒 Security Testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Testing and Quality Assurance]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Release_Notes_-_AgentShroud_v090
+#graphify/document #graphify/EXTRACTED #community/Community_184

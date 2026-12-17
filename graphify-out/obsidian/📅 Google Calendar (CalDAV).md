@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/GOOGLE-SERVICES-SETUP.md"
 type: "document"
-community: "Google Services Setup - Calendar, Contacts, Keep"
+community: "Community 197"
 location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
+  - community/Community_197
 ---
 
 # 📅 Google Calendar (CalDAV)
@@ -17,4 +17,4 @@ tags:
 - [[Python Integration]] - `contains` [EXTRACTED]
 - [[Server Settings]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep
+#graphify/document #graphify/EXTRACTED #community/Community_197
