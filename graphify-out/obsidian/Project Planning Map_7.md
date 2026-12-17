@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-mm.md"
+source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 410"
-location: "L192"
+community: "Community 328"
+location: "L190"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_410
+  - community/Community_328
 ---
 
 # Project Planning Map
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_410
+#graphify/document #graphify/EXTRACTED #community/Community_328

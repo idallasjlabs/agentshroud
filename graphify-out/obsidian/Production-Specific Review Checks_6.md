@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-cr.md"
+source_file: "docker/config/hermes/skills/i-cr/SKILL.md"
 type: "document"
-community: "Community 1523"
-location: "L26"
+community: "Community 127"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1523
+  - community/Community_127
 ---
 
 # Production-Specific Review Checks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Code Review (CR)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1523
+#graphify/document #graphify/EXTRACTED #community/Community_127

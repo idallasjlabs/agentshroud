@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
+source_file: ".agents/skills/apollo/README.md"
 type: "document"
-community: "router.py"
-location: "L12"
+community: "Community 1422"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/routerpy
+  - community/Community_1422
 ---
 
 # Purpose
 
 ## Connections
-- [[router.py]] - `contains` [EXTRACTED]
+- [[Apollo — Audio Systems Producer_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/routerpy
+#graphify/document #graphify/EXTRACTED #community/Community_1422

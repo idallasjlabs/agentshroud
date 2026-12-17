@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "detect_runtime"
+community: "Community 279"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detect_runtime
+  - community/Community_279
 ---
 
 # PrerequisiteCheck
 
 ## Connections
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
 - [[check_prerequisites()]] - `calls` [EXTRACTED]
-- [[installer.py_2]] - `contains` [EXTRACTED]
+- [[installer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detect_runtime
+#graphify/code #graphify/EXTRACTED #community/Community_279

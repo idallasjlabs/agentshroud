@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "rationale"
-community: "sunday-upgrade-apply.sh"
+community: "Community 77"
 location: "L704-L750"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/sunday-upgrade-applysh
+  - community/Community_77
 ---
 
 # Prove the outcome, never the steps (CLAUDE.md 0.0)
@@ -16,4 +16,4 @@ tags:
 - [[phase_apply()]] - `references` [EXTRACTED]
 - [[phase_baseline()]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/sunday-upgrade-applysh
+#graphify/rationale #graphify/EXTRACTED #community/Community_77

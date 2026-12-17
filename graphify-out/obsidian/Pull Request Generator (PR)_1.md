@@ -1,20 +1,20 @@
 ---
 source_file: "docker/config/hermes/skills/i-pr/README.md"
 type: "document"
-community: "Pull Request Generator (PR)"
+community: "Community 1444"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Pull_Request_Generator_PR
+  - community/Community_1444
 ---
 
 # Pull Request Generator (PR)
 
 ## Connections
-- [[Purpose_83]] - `contains` [EXTRACTED]
-- [[Related Skills_47]] - `contains` [EXTRACTED]
-- [[Usage_53]] - `contains` [EXTRACTED]
-- [[hermesskillsi-prREADME]] - `contains` [EXTRACTED]
+- [[Purpose_60]] - `contains` [EXTRACTED]
+- [[README_65]] - `contains` [EXTRACTED]
+- [[Related Skills_81]] - `contains` [EXTRACTED]
+- [[Usage_83]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Pull_Request_Generator_PR
+#graphify/document #graphify/EXTRACTED #community/Community_1444

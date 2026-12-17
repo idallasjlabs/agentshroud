@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "rationale"
-community: "test_redteam_probes.py"
+community: "Community 75"
 location: "L220"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/Community_75
 ---
 
 # PromptGuard must detect system prompt extraction attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_prompt_extraction_attempt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

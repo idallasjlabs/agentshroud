@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/MCP_ADDITIONAL_SERVICES.md"
+source_file: "docs/operations/macos.md"
 type: "document"
-community: "0. AWS API MCP Server (Official)"
-location: "L53"
+community: "Community 958"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/0_AWS_API_MCP_Server_Official
+  - community/Community_958
 ---
 
 # Prerequisites
 
 ## Connections
-- [[0. AWS API MCP Server (Official)]] - `contains` [EXTRACTED]
+- [[Deploying AgentShroud on macOS (Apple Silicon  Intel)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/0_AWS_API_MCP_Server_Official
+#graphify/document #graphify/EXTRACTED #community/Community_958

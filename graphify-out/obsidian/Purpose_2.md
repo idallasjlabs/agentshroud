@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
+source_file: ".agents/skills/atlas/README.md"
 type: "document"
-community: "web_proxy.py"
-location: "L12"
+community: "Community 1424"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/web_proxypy
+  - community/Community_1424
 ---
 
 # Purpose
 
 ## Connections
-- [[web_proxy.py_1]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/web_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_1424

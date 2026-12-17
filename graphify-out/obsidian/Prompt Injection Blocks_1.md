@@ -1,18 +1,17 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Prompt Injection Blocks.md"
 type: "document"
-community: "Prompt Injection Blocks"
+community: "Community 1171"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Prompt_Injection_Blocks
+  - community/Community_1171
 ---
 
 # Prompt Injection Blocks.md
 
 ## Connections
-- [[Data Flow]] - `references` [EXTRACTED]
 - [[Prompt Injection Blocks_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Prompt_Injection_Blocks
+#graphify/document #graphify/EXTRACTED #community/Community_1171

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
+source_file: ".agents/skills/athena/README.md"
 type: "document"
-community: "mcp_config.py"
-location: "L12"
+community: "Community 1423"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/mcp_configpy
+  - community/Community_1423
 ---
 
 # Purpose
 
 ## Connections
-- [[mcp_config.py_1]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/mcp_configpy
+#graphify/document #graphify/EXTRACTED #community/Community_1423

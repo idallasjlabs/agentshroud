@@ -1,30 +1,46 @@
 ---
 source_file: "gateway/security/progressive_trust_config.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "Community 6"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - graphify/INFERRED
+  - community/Community_6
 ---
 
 # ProgressiveTrustConfig
 
 ## Connections
-- [[dot-__init__()_102]] - `references` [EXTRACTED]
-- [[dot-get_next_trust_level()]] - `method` [EXTRACTED]
-- [[dot-get_previous_trust_level()]] - `method` [EXTRACTED]
-- [[dot-get_trust_level_order()]] - `method` [EXTRACTED]
-- [[dot-is_tool_allowed()_1]] - `method` [EXTRACTED]
+- [[.get_next_trust_level()]] - `method` [EXTRACTED]
+- [[.get_previous_trust_level()]] - `method` [EXTRACTED]
+- [[.get_trust_level_order()]] - `method` [EXTRACTED]
+- [[.is_tool_allowed()]] - `method` [EXTRACTED]
+- [[A2APeerTestDouble]] - `uses` [INFERRED]
 - [[Configuration for the progressive trust system.]] - `rationale_for` [EXTRACTED]
+- [[ProgressiveTrustConfig_1]] - `uses` [INFERRED]
+- [[ProgressiveTrustConfig_2]] - `uses` [INFERRED]
+- [[Request_8]] - `uses` [INFERRED]
+- [[Response_1]] - `uses` [INFERRED]
+- [[TestBackwardCompat]] - `uses` [INFERRED]
 - [[TestEnforcementMode]] - `uses` [INFERRED]
+- [[TestEnforcementModeResolver]] - `uses` [INFERRED]
+- [[TestEnumMapping]] - `uses` [INFERRED]
+- [[TestGatedPromotion]] - `uses` [INFERRED]
 - [[TestProgressiveTrustConfigUnit]] - `uses` [INFERRED]
 - [[TestToolACLComposition]] - `uses` [INFERRED]
 - [[TestToolGating]] - `uses` [INFERRED]
-- [[TrustManager]] - `uses` [INFERRED]
+- [[TestTypedViolations]] - `uses` [INFERRED]
+- [[TrustConfig]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustLevel_2]] - `uses` [INFERRED]
+- [[TrustManager_2]] - `uses` [INFERRED]
+- [[TrustManager_4]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
+- [[ViolationType_1]] - `uses` [INFERRED]
+- [[_StubForwarder_1]] - `uses` [INFERRED]
 - [[_fast_ladder()]] - `calls` [EXTRACTED]
-- [[lifespan()]] - `uses` [INFERRED]
+- [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[progressive_trust_config.py]] - `contains` [EXTRACTED]
 - [[test_a2a_integration.py]] - `imports` [EXTRACTED]
@@ -33,8 +49,8 @@ tags:
 - [[test_a2a_task_ownership_violation_has_a_configured_penalty_heavier_than_generic_policy()]] - `calls` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `imports` [EXTRACTED]
 - [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
-- [[trust_manager()_3]] - `uses` [INFERRED]
-- [[trust_manager()_4]] - `uses` [INFERRED]
+- [[trust_manager()]] - `calls` [EXTRACTED]
+- [[trust_manager()_1]] - `calls` [EXTRACTED]
 - [[trust_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/Community_6

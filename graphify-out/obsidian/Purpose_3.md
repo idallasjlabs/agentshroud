@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
+source_file: ".agents/skills/aws/README.md"
 type: "document"
-community: "compose_generator.py"
-location: "L12"
+community: "Community 1425"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/compose_generatorpy
+  - community/Community_1425
 ---
 
 # Purpose
 
 ## Connections
-- [[compose_generator.py_1]] - `contains` [EXTRACTED]
+- [[AWS Cloud Management & FinOps]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/compose_generatorpy
+#graphify/document #graphify/EXTRACTED #community/Community_1425

@@ -1,19 +1,23 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "test_mcp_proxy.py"
+community: "Community 79"
 location: "L165"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_mcp_proxypy
+  - graphify/INFERRED
+  - community/Community_79
 ---
 
 # PrivateRedactionEvent
 
 ## Connections
-- [[dot-record_private_data_redaction()]] - `calls` [EXTRACTED]
+- [[.record_private_data_redaction()]] - `calls` [EXTRACTED]
 - [[Audit signal when admin-private data is redacted from tool results.]] - `rationale_for` [EXTRACTED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
 - [[mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mcp_proxypy
+#graphify/code #graphify/INFERRED #community/Community_79
