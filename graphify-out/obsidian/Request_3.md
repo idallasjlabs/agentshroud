@@ -1,22 +1,20 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: "ForwardRequest"
+community: "Community 1"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_1
 ---
 
 # Request
 
 ## Connections
-- [[_process_inbound()]] - `references` [EXTRACTED]
 - [[auth_dep()_1]] - `references` [EXTRACTED]
-- [[email_send()]] - `references` [EXTRACTED]
-- [[email_send_owner()]] - `references` [EXTRACTED]
-- [[forward_content()]] - `references` [EXTRACTED]
-- [[forward_content_stream()]] - `references` [EXTRACTED]
-- [[telegram_webhook()]] - `references` [EXTRACTED]
+- [[decide_approval()]] - `references` [EXTRACTED]
+- [[list_pending_approvals()]] - `references` [EXTRACTED]
+- [[submit_approval_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/Community_1

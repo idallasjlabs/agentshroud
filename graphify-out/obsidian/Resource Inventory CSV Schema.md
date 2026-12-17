@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/aws.md"
 type: "document"
-community: "AWS Cloud Management & FinOps Agent"
+community: "Community 202"
 location: "L352"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/Community_202
 ---
 
 # Resource Inventory CSV Schema
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AWS Cloud Management & FinOps Agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_202

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "rationale"
-community: "ObsidianVault"
+community: "Community 88"
 location: "L261"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ObsidianVault
+  - community/Community_88
 ---
 
 # Return ``path`` if it is a clean vault-relative path, else raise.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_vault_norm()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ObsidianVault
+#graphify/rationale #graphify/EXTRACTED #community/Community_88

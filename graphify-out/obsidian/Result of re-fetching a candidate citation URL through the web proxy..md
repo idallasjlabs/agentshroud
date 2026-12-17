@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "rationale"
-community: "test_intel_endpoint.py"
+community: "Community 87"
 location: "L47"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_intel_endpointpy
+  - community/Community_87
 ---
 
 # Result of re-fetching a candidate citation URL through the web proxy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FetchOutcome]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_intel_endpointpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_87

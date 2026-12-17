@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "voice_gateway/server.py"
 type: "code"
-community: "chatbot/main.py"
+community: "Community 1159"
+location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chatbot/mainpy
+  - community/Community_1159
 ---
 
 # Request
 
 ## Connections
-- [[chat()]] - `references` [EXTRACTED]
+- [[firmware_bin()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chatbot/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1159

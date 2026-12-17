@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "Role"
+community: "Community 301"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_301
 ---
 
 # Return True if changing from_role → to_role represents an escalation.
 
 ## Connections
-- [[dot-is_privilege_escalation()]] - `rationale_for` [EXTRACTED]
+- [[.is_privilege_escalation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_301

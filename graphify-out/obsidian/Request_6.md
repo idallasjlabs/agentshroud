@@ -1,16 +1,17 @@
 ---
-source_file: ""
+source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "soc_dashboard"
+community: "Community 1"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc_dashboard
+  - community/Community_1
 ---
 
 # Request
 
 ## Connections
-- [[soc_dashboard()]] - `references` [EXTRACTED]
+- [[auth_dep()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc_dashboard
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -12,11 +12,11 @@ tags:
 # RemediationPlan
 
 ## Connections
-- [[.to_dict()_9]] - `method` [EXTRACTED]
-- [[What a version bump would and would not remediate. Every ``under_review``…]] - `rationale_for` [EXTRACTED]
+- [[.to_dict()_15]] - `method` [EXTRACTED]
+- [[What a version bump would and would not remediate.      Every ``under_review`` a]] - `rationale_for` [EXTRACTED]
 - [[_print_plan()]] - `references` [EXTRACTED]
 - [[apply_remediation()]] - `references` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[plan_remediation()]] - `calls` [EXTRACTED]
+- [[plan_remediation()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

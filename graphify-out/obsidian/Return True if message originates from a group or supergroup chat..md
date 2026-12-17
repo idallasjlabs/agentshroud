@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "._is_group_message"
+community: "Community 81"
 location: "L714"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_is_group_message
+  - community/Community_81
 ---
 
 # Return True if message originates from a group or supergroup chat.
 
 ## Connections
-- [[dot-_is_group_message()]] - `rationale_for` [EXTRACTED]
+- [[._is_group_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_is_group_message
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

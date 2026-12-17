@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 1946"
+community: "Community 1093"
 location: "L7790"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1946
+  - community/Community_1093
 ---
 
 # Repeated rate-limited messages within the cooldown window send at most one notic
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_stranger_rate_limit_cooldown_suppresses_repeated_notices()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1946
+#graphify/rationale #graphify/EXTRACTED #community/Community_1093

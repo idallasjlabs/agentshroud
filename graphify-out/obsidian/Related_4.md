@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/main.py.md"
 type: "document"
-community: "config.py"
-location: "L66"
+community: "Community 405"
+location: "L464"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/configpy
+  - community/Community_405
 ---
 
 # Related
 
 ## Connections
-- [[config.py_1]] - `contains` [EXTRACTED]
+- [[main.py_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/document #graphify/EXTRACTED #community/Community_405

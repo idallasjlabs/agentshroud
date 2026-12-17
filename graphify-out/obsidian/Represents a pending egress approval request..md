@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "rationale"
-community: "ApprovalMode"
+community: "Community 14"
 location: "L47"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalMode
+  - community/Community_14
 ---
 
 # Represents a pending egress approval request.
 
 ## Connections
-- [[EgressRequest_1]] - `rationale_for` [EXTRACTED]
+- [[EgressRequest]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalMode
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

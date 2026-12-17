@@ -1,20 +1,17 @@
 ---
-source_file: ""
+source_file: "chatbot/main.py"
 type: "code"
-community: "ingest_api/main.py"
+community: "Community 63"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_63
 ---
 
 # Request
 
 ## Connections
-- [[auth_dep()]] - `references` [EXTRACTED]
-- [[dashboard_stats()]] - `references` [EXTRACTED]
-- [[dashboard_ws_token()]] - `references` [EXTRACTED]
-- [[get_collaborators()]] - `references` [EXTRACTED]
-- [[serve_dashboard()]] - `references` [EXTRACTED]
+- [[chat()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_63

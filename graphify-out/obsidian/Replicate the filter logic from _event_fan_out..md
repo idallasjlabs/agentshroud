@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_websocket.py"
 type: "rationale"
-community: "SOCWebSocketHandler"
+community: "Community 212"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/Community_212
 ---
 
 # Replicate the filter logic from _event_fan_out.
 
 ## Connections
-- [[dot-_matches()]] - `rationale_for` [EXTRACTED]
+- [[._matches()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/rationale #graphify/EXTRACTED #community/Community_212

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "rationale"
-community: "FakeKeychain"
+community: "Community 80"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FakeKeychain
+  - community/Community_80
 ---
 
 # Reproducible half of a descriptor release: hashes in the committed manifest.
 
 ## Connections
-- [[dot-test_committed_manifest_matches_the_code()]] - `rationale_for` [EXTRACTED]
+- [[.test_committed_manifest_matches_the_code()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FakeKeychain
+#graphify/rationale #graphify/EXTRACTED #community/Community_80

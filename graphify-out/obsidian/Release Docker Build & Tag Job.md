@@ -1,12 +1,12 @@
 ---
 source_file: ".github/workflows/release.yml"
 type: "code"
-community: "sync-version.sh"
+community: "Community 1614"
 location: "62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sync-versionsh
+  - community/Community_1614
 ---
 
 # Release Docker build & tag job
@@ -15,4 +15,4 @@ tags:
 - [[Release GitHub Release job (CHANGELOG notes extraction)]] - `references` [EXTRACTED]
 - [[Release test job (py3.13, tagversion sync checks)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sync-versionsh
+#graphify/code #graphify/EXTRACTED #community/Community_1614
