@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ui_face.c"
 type: "code"
-community: "app_main.c"
+community: "Community 164"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app_mainc
+  - community/Community_164
 ---
 
 # _state_to_emotion()
@@ -15,6 +15,6 @@ tags:
 - [[_apply_state_cb()]] - `calls` [EXTRACTED]
 - [[face_emotion_t]] - `references` [EXTRACTED]
 - [[ui_face.c]] - `contains` [EXTRACTED]
-- [[ws_vg_state_t]] - `references` [EXTRACTED]
+- [[ws_vg_state_t_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app_mainc
+#graphify/code #graphify/EXTRACTED #community/Community_164

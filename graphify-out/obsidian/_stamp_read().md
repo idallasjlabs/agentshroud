@@ -1,18 +1,17 @@
 ---
 source_file: "docker/scripts/security-scheduler.sh"
 type: "code"
-community: "security-scheduler.sh"
+community: "Community 1507"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/security-schedulersh
+  - community/Community_1507
 ---
 
 # _stamp_read()
 
 ## Connections
 - [[security-scheduler.sh]] - `defines` [EXTRACTED]
-- [[security-scheduler.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/security-schedulersh
+#graphify/code #graphify/EXTRACTED #community/Community_1507

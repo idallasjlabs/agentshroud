@@ -1,20 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 3"
-location: "L153"
+community: "Community 148"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_148
 ---
 
 # _string_leaves()
 
 ## Connections
 - [[._p0()]] - `calls` [EXTRACTED]
-- [[Any_49]] - `references` [EXTRACTED]
-- [[_string_leaves()]] - `calls` [EXTRACTED]
+- [[Any_6]] - `references` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_148

@@ -1,24 +1,23 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "ObsidianVault"
+community: "Community 88"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ObsidianVault
+  - community/Community_88
 ---
 
 # _vault_project()
 
 ## Connections
-- [[dot-_hub_insert()]] - `calls` [EXTRACTED]
-- [[dot-_project()]] - `calls` [EXTRACTED]
-- [[dot-_project_add_task()]] - `calls` [EXTRACTED]
-- [[dot-_project_archive()]] - `calls` [EXTRACTED]
-- [[Any_88]] - `references` [EXTRACTED]
+- [[._hub_insert()]] - `calls` [EXTRACTED]
+- [[._project()]] - `calls` [EXTRACTED]
+- [[._project_add_task()]] - `calls` [EXTRACTED]
+- [[._project_archive()]] - `calls` [EXTRACTED]
+- [[Any_10]] - `references` [EXTRACTED]
 - [[VaultPathError]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
-- [[test_folder_pinning_helpers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ObsidianVault
+#graphify/code #graphify/EXTRACTED #community/Community_88
