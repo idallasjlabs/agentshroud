@@ -1,17 +1,19 @@
 ---
 source_file: "AGENTS.md"
 type: "document"
-community: "AGENTS.md — Codex CLI Guidance"
+community: "Community 1357"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AGENTSmd__Codex_CLI_Guidance
+  - community/Community_1357
 ---
 
 # AGENTS.md
 
 ## Connections
-- [[AGENTS.md — Codex CLI Guidance]] - `contains` [EXTRACTED]
+- [[AGENTS_1]] - `contains` [EXTRACTED]
+- [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]] - `contains` [EXTRACTED]
+- [[Guidance for ChatGPT Codex CLI when working in this repository.]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AGENTSmd__Codex_CLI_Guidance
+#graphify/document #graphify/EXTRACTED #community/Community_1357

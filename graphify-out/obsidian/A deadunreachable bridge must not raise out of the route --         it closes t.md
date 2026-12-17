@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "rationale"
-community: "Community 1658"
-location: "L642"
+community: "Community 886"
+location: "L736"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1658
+  - community/Community_886
 ---
 
 # A dead/unreachable bridge must not raise out of the route --         it closes t
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_upstream_connect_failure_closes_gracefully()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1658
+#graphify/rationale #graphify/EXTRACTED #community/Community_886

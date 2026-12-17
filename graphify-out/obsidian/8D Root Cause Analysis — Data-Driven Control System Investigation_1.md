@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-eightd/SKILL.md"
+source_file: ".agents/skills/eightd-root-cause-analysis/SKILL.md"
 type: "document"
-community: "The 8D Investigation Process"
+community: "Community 384"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Community_384
 ---
 
 # 8D Root Cause Analysis — Data-Driven Control System Investigation
@@ -14,12 +14,11 @@ tags:
 ## Connections
 - [[Agent Interaction Protocol_1]] - `contains` [EXTRACTED]
 - [[Architecture Context_1]] - `contains` [EXTRACTED]
-- [[Critical Rules_1]] - `contains` [EXTRACTED]
-- [[Input Requirements_49]] - `contains` [EXTRACTED]
-- [[Learning System (Continuous Improvement)_2]] - `contains` [EXTRACTED]
-- [[Overview_24]] - `contains` [EXTRACTED]
+- [[Critical Rules_3]] - `contains` [EXTRACTED]
+- [[Input Requirements_14]] - `contains` [EXTRACTED]
+- [[Learning System and XML Configuration Parsing_1]] - `contains` [EXTRACTED]
+- [[Overview_1]] - `contains` [EXTRACTED]
+- [[SKILL_6]] - `contains` [EXTRACTED]
 - [[The 8D Investigation Process_1]] - `contains` [EXTRACTED]
-- [[XML Configuration File Parsing_2]] - `contains` [EXTRACTED]
-- [[openclawskillsi-eightdSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/document #graphify/EXTRACTED #community/Community_384

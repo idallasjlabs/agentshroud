@@ -1,20 +1,20 @@
 ---
 source_file: ".agents/skills/eightd-root-cause-analysis/README.md"
 type: "document"
-community: "8D Root Cause Analysis"
+community: "Community 1487"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/8D_Root_Cause_Analysis
+  - community/Community_1487
 ---
 
 # 8D Root Cause Analysis
 
 ## Connections
-- [[Purpose_50]] - `contains` [EXTRACTED]
-- [[Related Skills_14]] - `contains` [EXTRACTED]
-- [[Usage_20]] - `contains` [EXTRACTED]
-- [[eightd-root-cause-analysisREADME]] - `contains` [EXTRACTED]
+- [[Purpose_6]] - `contains` [EXTRACTED]
+- [[README_6]] - `contains` [EXTRACTED]
+- [[Related Skills_9]] - `contains` [EXTRACTED]
+- [[Usage_10]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/8D_Root_Cause_Analysis
+#graphify/document #graphify/EXTRACTED #community/Community_1487

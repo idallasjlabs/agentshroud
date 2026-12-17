@@ -1,11 +1,11 @@
 ---
 source_file: "SECURITY.md"
 type: "concept"
-community: "AgentShroud Operations Cheat Sheet"
+community: "Community 913"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Operations_Cheat_Sheet
+  - community/Community_913
 ---
 
 # 7-Layer Security Architecture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud™ Security Policy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Operations_Cheat_Sheet
+#graphify/concept #graphify/EXTRACTED #community/Community_913

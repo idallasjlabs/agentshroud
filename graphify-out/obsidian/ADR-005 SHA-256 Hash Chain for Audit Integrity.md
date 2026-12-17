@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[ADR-005-sha256-hash-chain-audit-integrity]] - `contains` [EXTRACTED]
-- [[Consequences_3]] - `contains` [EXTRACTED]
+- [[Consequences_4]] - `contains` [EXTRACTED]
 - [[Context_5]] - `contains` [EXTRACTED]
 - [[Decision_6]] - `contains` [EXTRACTED]
-- [[Status_6]] - `contains` [EXTRACTED]
+- [[Status_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_778

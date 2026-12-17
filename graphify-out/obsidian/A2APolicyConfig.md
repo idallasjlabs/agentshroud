@@ -1,45 +1,43 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "A2APolicyConfig"
+community: "Community 1608"
 location: "L175"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2APolicyConfig
+  - community/Community_1608
 ---
 
 # A2APolicyConfig
 
 ## Connections
-- [[dot-__init__()_200]] - `calls` [EXTRACTED]
-- [[dot-__post_init__()_5]] - `method` [EXTRACTED]
-- [[dot-from_dict()_9]] - `method` [EXTRACTED]
-- [[dot-test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
-- [[Declarative A2A security policy. Loaded from the ``a2a_policy`` section of…]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_66]] - `references` [EXTRACTED]
+- [[.__post_init__()_2]] - `method` [EXTRACTED]
+- [[.from_dict()_2]] - `method` [EXTRACTED]
+- [[.test_bare_config_denies_every_peer()]] - `calls` [EXTRACTED]
+- [[A2AMethod_1]] - `uses` [INFERRED]
+- [[A2APeerTestDouble]] - `uses` [INFERRED]
+- [[A2APolicyConfig_1]] - `uses` [INFERRED]
+- [[A2APolicyEngine_2]] - `uses` [INFERRED]
+- [[A2APolicyEngine_3]] - `uses` [INFERRED]
+- [[A2AProxy_1]] - `uses` [INFERRED]
+- [[Declarative A2A security policy.      Loaded from the ``a2a_policy`` section of]] - `rationale_for` [EXTRACTED]
+- [[Request_8]] - `uses` [INFERRED]
+- [[Response_1]] - `uses` [INFERRED]
 - [[TestDefaultA2APolicyIsFailClosed]] - `uses` [INFERRED]
-- [[_base_config()]] - `uses` [INFERRED]
-- [[_base_policy_engine()]] - `uses` [INFERRED]
+- [[TrustManager_2]] - `uses` [INFERRED]
+- [[_Event]] - `uses` [INFERRED]
+- [[_LegacyStubApprovalQueue]] - `uses` [INFERRED]
+- [[_StubApprovalQueue]] - `uses` [INFERRED]
+- [[_StubAuditStore]] - `uses` [INFERRED]
+- [[_StubForwarder]] - `uses` [INFERRED]
+- [[_StubForwarder_1]] - `uses` [INFERRED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[test_a2a_integration.py]] - `imports` [EXTRACTED]
 - [[test_a2a_policy.py]] - `imports` [EXTRACTED]
 - [[test_a2a_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `imports` [EXTRACTED]
-- [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `uses` [INFERRED]
-- [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `uses` [INFERRED]
-- [[test_default_action_allow_lets_unlisted_peers_through_to_risk_tier_check()]] - `uses` [INFERRED]
-- [[test_deny_wins_over_allow_for_a_peer_on_both_lists()]] - `uses` [INFERRED]
-- [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `uses` [INFERRED]
-- [[test_full_round_trip_denied_request_never_reaches_the_peer()]] - `uses` [INFERRED]
-- [[test_generic_denial_does_not_record_a2a_specific_violation_types()]] - `uses` [INFERRED]
-- [[test_legitimate_callback_url_is_forwarded_over_real_http()]] - `uses` [INFERRED]
-- [[test_owner_bypass_defaults_false_and_does_not_bypass_a2a_high_risk()]] - `uses` [INFERRED]
-- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - `uses` [INFERRED]
-- [[test_process_inbound_request_task_ownership_violation_blocked()]] - `uses` [INFERRED]
-- [[test_proxy_without_trust_manager_does_not_raise()]] - `uses` [INFERRED]
-- [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `uses` [INFERRED]
-- [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - `uses` [INFERRED]
-- [[test_task_ownership_violation_records_a2a_violation_type()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/A2APolicyConfig
+#graphify/code #graphify/INFERRED #community/Community_1608
