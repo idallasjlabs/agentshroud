@@ -12,15 +12,15 @@ members: 16
 - [[ADR-005 SHA-256 Hash Chain Audit Integrity]] - concept - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
 - [[ADR-005 SHA-256 Hash Chain for Audit Integrity]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
 - [[AuditEntry (data entity)]] - concept - docs/data/data-dictionary.md
-- [[Consequences_3]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Consequences_4]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
 - [[Context_5]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
 - [[Decision_6]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
-- [[Hash Chain Structure_2]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Hash Chain Structure]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
 - [[Implementation Details]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
 - [[Ledger DB (SQLiteaiosqlite)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
-- [[Negative Consequences_2]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
-- [[Positive Consequences_2]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
-- [[Status_6]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Negative Consequences_4]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Positive Consequences_4]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
+- [[Status_4]] - document - docs/architecture/adr/ADR-005-sha256-hash-chain-audit-integrity.md
 - [[audit_entries SQLite table]] - code - docs/data/schema-documentation.md
 - [[ledger.py (audit trail, SHA-256 hashing)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
 - [[mcp_audit_entries SQLite table]] - code - docs/data/schema-documentation.md

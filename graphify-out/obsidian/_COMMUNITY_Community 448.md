@@ -1,38 +1,35 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 448
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.cursoragentseightd-root-cause-analysis]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Agent Interaction Protocol_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Architecture Context_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Critical Rules_15]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D0 — Planning & Scoping_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D1 — Team & Expertise Identification_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D2 — Problem Description (Data Collection & Characterization)_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D3 — Interim Containment Assessment_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D5 — Permanent Corrective Action Definition_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D6 — Implementation Verification_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D7 — Systemic Prevention_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[D8 — Documentation & Recognition_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[How to Collaborate with the AWS Agent_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[How to Interact with the Human Investigator_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Input Requirements_58]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Learning System and XML Configuration Parsing_2]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Overview_22]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Step 1 Collect the Error Event Data_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Step 2 Collect ALL Data in the Time Window_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Step 3 Collect Alarms and Events_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Step 4 Build the IS  IS NOT Matrix_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[Step 5 Establish Baseline_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
-- [[The 8D Investigation Process_4]] - document - .cursor/agents/eightd-root-cause-analysis.md
+- [[AgentShroud Security Scripts Reference]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Alerting]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Automation Examples]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Best Practices_16]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[CICD Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Daily Security Check (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Logging]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 1 freeze]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 2 shutdown]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 3 disconnect (⚠️ DANGEROUS)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Monitoring Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[PrometheusGrafana]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[SECURITY_SCRIPTS_REFERENCE]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Script Permissions]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Troubleshooting_43]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Weekly Compliance Scan (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[killswitch.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[killswitch.sh doesn't confirm]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[scan.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[scan.sh reports missing OpenSCAP]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[verify-security.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[verify-security.sh fails]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,37 +1,70 @@
 ---
 type: community
-members: 24
+members: 57
 ---
 
 # Community 485
 
-**Members:** 24 nodes
+**Members:** 57 nodes
 
 ## Members
+- [[.__init__()_132]] - code - gateway/security/session_security.py
+- [[._fingerprint()]] - code - gateway/security/session_security.py
+- [[.cleanup_expired()_3]] - code - gateway/security/session_security.py
+- [[.create_session()]] - code - gateway/security/session_security.py
+- [[.destroy_session()]] - code - gateway/security/session_security.py
+- [[.generate_instruction_nonce()]] - code - gateway/security/session_security.py
+- [[.manager()_2]] - code - gateway/tests/test_session_security.py
+- [[.register_event_source()]] - code - gateway/security/session_security.py
 - [[.rotate_session()]] - code - gateway/security/session_security.py
-- [[.test_agent_registry_module()]] - code - gateway/tests/test_security_audit.py
-- [[.test_consent_framework_loads()]] - code - gateway/tests/test_security_audit.py
-- [[.test_oauth_confused_deputy()]] - code - gateway/tests/test_security_audit.py
-- [[.test_oauth_pkce_violation()]] - code - gateway/tests/test_security_audit.py
-- [[.test_reject_empty_token()]] - code - gateway/tests/test_security_audit.py
-- [[.test_reject_garbage_token()]] - code - gateway/tests/test_security_audit.py
-- [[.test_reject_malformed_jwt()]] - code - gateway/tests/test_security_audit.py
-- [[.test_reject_none_algorithm()]] - code - gateway/tests/test_security_audit.py
-- [[.test_session_binding()]] - code - gateway/tests/test_security_audit.py
-- [[.test_session_different_fingerprints()]] - code - gateway/tests/test_security_audit.py
-- [[.test_session_rate_limit()]] - code - gateway/tests/test_security_audit.py
-- [[.test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
-- [[.test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
-- [[Agent registry should be importable.]] - rationale - gateway/tests/test_security_audit.py
-- [[Different fingerprints should create different sessions.]] - rationale - gateway/tests/test_security_audit.py
-- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
-- [[Reject JWTs with alg=none (classic attack).]] - rationale - gateway/tests/test_security_audit.py
-- [[Session]] - code - gateway/security/session_security.py
-- [[Session must bind to user identity.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test authentication and authorization enforcement.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestAuth_1]] - code - gateway/tests/test_security_audit.py
-- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
-- [[t_session()]] - code - gateway/ingest_api/main.py
+- [[.test_cleanup_expired()]] - code - gateway/tests/test_session_security.py
+- [[.test_create_session()]] - code - gateway/tests/test_session_security.py
+- [[.test_destroy_session()]] - code - gateway/tests/test_session_security.py
+- [[.test_different_ips_not_rate_limited()]] - code - gateway/tests/test_session_security.py
+- [[.test_expired_session_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.test_nonce_expired_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.test_nonce_first_use_passes()]] - code - gateway/tests/test_session_security.py
+- [[.test_nonce_generation_unique()]] - code - gateway/tests/test_session_security.py
+- [[.test_nonce_replay_blocked()]] - code - gateway/tests/test_session_security.py
+- [[.test_rate_limit_exceeded()]] - code - gateway/tests/test_session_security.py
+- [[.test_rate_limit_resets_after_window()]] - code - gateway/tests/test_session_security.py
+- [[.test_rotate_session()]] - code - gateway/tests/test_session_security.py
+- [[.test_rotated_session_valid()]] - code - gateway/tests/test_session_security.py
+- [[.test_session_bound_to_identity()]] - code - gateway/tests/test_session_security.py
+- [[.test_session_id_is_cryptographically_random()]] - code - gateway/tests/test_session_security.py
+- [[.test_unknown_event_source_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.test_unknown_session_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.test_unregistered_session_event_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.test_valid_event_source_accepted()]] - code - gateway/tests/test_session_security.py
+- [[.test_valid_session_accepted()]] - code - gateway/tests/test_session_security.py
+- [[.test_wrong_ip_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.test_wrong_user_agent_rejected()]] - code - gateway/tests/test_session_security.py
+- [[.validate_event()]] - code - gateway/security/session_security.py
+- [[.validate_nonce()]] - code - gateway/security/session_security.py
+- [[.validate_session()]] - code - gateway/security/session_security.py
+- [[A freshly generated nonce validates on first use.]] - rationale - gateway/tests/test_session_security.py
+- [[A nonce with a timestamp outside the 5-min window is rejected.]] - rationale - gateway/tests/test_session_security.py
+- [[Any_66]] - code - gateway/security/session_security.py
+- [[Each call generates a distinct nonce.]] - rationale - gateway/tests/test_session_security.py
+- [[EventInjectionError]] - code - gateway/security/session_security.py
+- [[Generate a single-use, time-bound nonce for an instruction.          Format ``]] - rationale - gateway/security/session_security.py
+- [[RateLimitExceeded]] - code - gateway/security/session_security.py
+- [[Replaying the same nonce is rejected.]] - rationale - gateway/tests/test_session_security.py
+- [[Return True if the nonce is valid (not replayed, within 5-min window).]] - rationale - gateway/security/session_security.py
+- [[SessionBindingError]] - code - gateway/security/session_security.py
+- [[SessionError]] - code - gateway/security/session_security.py
+- [[SessionExpired]] - code - gateway/security/session_security.py
+- [[SessionManager]] - code - gateway/security/session_security.py
+- [[TestEventInjection]] - code - gateway/tests/test_session_security.py
+- [[TestInstructionNonce]] - code - gateway/tests/test_session_security.py
+- [[TestRateLimiting_2]] - code - gateway/tests/test_session_security.py
+- [[TestSessionCleanup]] - code - gateway/tests/test_session_security.py
+- [[TestSessionCreation]] - code - gateway/tests/test_session_security.py
+- [[TestSessionRotation]] - code - gateway/tests/test_session_security.py
+- [[TestSessionValidation]] - code - gateway/tests/test_session_security.py
+- [[manager()_3]] - code - gateway/tests/test_session_security.py
+- [[session_security.py]] - code - gateway/security/session_security.py
+- [[test_session_security.py]] - code - gateway/tests/test_session_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,21 +74,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 105]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 950]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 579]]
-- 2 edges to [[_COMMUNITY_Community 517]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 575]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 14 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[Session]] - degree 14, connects to 7 communities
-- [[TestAuth_1]] - degree 21, connects to 5 communities
-- [[.rotate_session()]] - degree 3, connects to 2 communities
-- [[.test_trust_level_enforcement()]] - degree 3, connects to 1 community
-- [[.test_trust_recovery()]] - degree 3, connects to 1 community
+- [[SessionManager]] - degree 37, connects to 1 community
+- [[SessionError]] - degree 16, connects to 1 community
+- [[session_security.py]] - degree 8, connects to 1 community
+- [[.create_session()]] - degree 5, connects to 1 community
+- [[.rotate_session()]] - degree 3, connects to 1 community

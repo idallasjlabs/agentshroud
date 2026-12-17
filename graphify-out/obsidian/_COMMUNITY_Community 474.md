@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 474
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.agentsagentsmac-app-discovery]] - document - .agents/agents/mac-app-discovery.md
-- [[1. System Profiler (most comprehensive single source)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[10. Spotlight Catch-All_2]] - document - .agents/agents/mac-app-discovery.md
-- [[2. Applications Folders (catch drag-and-drop installs)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[3. Homebrew (formulae + casks)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[4. Mac App Store (via `mas` CLI)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[5. Setapp Detection_2]] - document - .agents/agents/mac-app-discovery.md
-- [[6. Package Receipts (direct .pkg installs)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[7. CLI Tools & Utilities (non-.app installs)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[8. Launch Agents & Daemons (background services)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[9. Browser Extensions (optional but useful)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest_2]] - document - .agents/agents/mac-app-discovery.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Discovery Strategy_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Error Handling_10]] - document - .agents/agents/mac-app-discovery.md
-- [[Future Extensions (for collaborative sharing)_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Mac App Discovery Skill_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Performance Notes_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Phase 1 — Raw Collection_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Phase 2 — Deduplication & Normalization_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Phase 3 — Categorization_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Phase 4 — Enrichment_2]] - document - .agents/agents/mac-app-discovery.md
-- [[Phase 5 — Output Generation_2]] - document - .agents/agents/mac-app-discovery.md
-- [[When to Use This Skill_2]] - document - .agents/agents/mac-app-discovery.md
+- [[graphify_9]] - document - .opencode/agents/graphify.md
+- [[For --update and --cluster-only_5]] - document - .opencode/agents/graphify.md
+- [[For graphify add and --watch_5]] - document - .opencode/agents/graphify.md
+- [[For graphify query_5]] - document - .opencode/agents/graphify.md
+- [[For the commit hook and native CLAUDE.md integration_5]] - document - .opencode/agents/graphify.md
+- [[Honesty Rules_5]] - document - .opencode/agents/graphify.md
+- [[Interpreter guard for subcommands_5]] - document - .opencode/agents/graphify.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_5]] - document - .opencode/agents/graphify.md
+- [[Step 1 - Ensure graphify is installed_5]] - document - .opencode/agents/graphify.md
+- [[Step 2 - Detect files_5]] - document - .opencode/agents/graphify.md
+- [[Step 2.5 - Video and audio (only if video files detected)_5]] - document - .opencode/agents/graphify.md
+- [[Step 3 - Extract entities and relationships_5]] - document - .opencode/agents/graphify.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs_5]] - document - .opencode/agents/graphify.md
+- [[Step 5 - Label communities_5]] - document - .opencode/agents/graphify.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_5]] - document - .opencode/agents/graphify.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report_5]] - document - .opencode/agents/graphify.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_5]] - document - .opencode/agents/graphify.md
+- [[Usage_54]] - document - .opencode/agents/graphify.md
+- [[What You Must Do When Invoked_5]] - document - .opencode/agents/graphify.md
+- [[What graphify is for_5]] - document - .opencode/agents/graphify.md
+- [[graphify_8]] - document - .opencode/agents/graphify.md
 
 ## Live Query (requires Dataview plugin)
 

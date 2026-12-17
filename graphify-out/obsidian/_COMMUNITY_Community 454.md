@@ -8,31 +8,31 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[.test_agent_isolation_module()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clamav_parse_clean()]] - code - gateway/tests/test_security_audit.py
-- [[.test_clamav_parse_infected()]] - code - gateway/tests/test_security_audit.py
-- [[.test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
-- [[.test_parse_clean_output()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_empty_output()_1]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_has_timestamp()_1]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_infected_files_details()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_infected_output()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_scanner_name()_1]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_parse_signatures()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_security_toolchain_clamav()]] - code - gateway/tests/test_security_audit.py
-- [[.test_security_toolchain_falco()]] - code - gateway/tests/test_security_audit.py
-- [[.test_security_toolchain_trivy()]] - code - gateway/tests/test_security_audit.py
-- [[.test_security_toolchain_wazuh()]] - code - gateway/tests/test_security_audit.py
-- [[.test_summary_clean()_3]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_error()_1]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_infected()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_trivy_binary_not_found()]] - code - gateway/tests/test_security_audit.py
-- [[Parse clamscan output into structured results. Args output Raw stdout from…]] - rationale - gateway/security/clamav_scanner.py
-- [[Test container hardening and runtime security.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestClamAVParser]] - code - gateway/tests/test_security_toolchain.py
-- [[TestClamAVSummary]] - code - gateway/tests/test_security_toolchain.py
-- [[TestContainerSecurity]] - code - gateway/tests/test_security_audit.py
-- [[parse_clamscan_output()]] - code - gateway/security/clamav_scanner.py
+- [[.new()_2]] - code - cli/src/main.rs
+- [[.ok()]] - code - cli/src/main.rs
+- [[.with()]] - code - cli/src/main.rs
+- [[Self]] - code - cli/src/main.rs
+- [[approvals_list_empty()]] - code - cli/src/main.rs
+- [[approvals_list_errors_on_401()]] - code - cli/src/main.rs
+- [[approvals_list_formats_rows()]] - code - cli/src/main.rs
+- [[approve_sends_correct_body_and_path()]] - code - cli/src/main.rs
+- [[cves_counts_array_when_no_total()]] - code - cli/src/main.rs
+- [[cves_formats_summary()]] - code - cli/src/main.rs
+- [[cves_reads_nested_summary()]] - code - cli/src/main.rs
+- [[cves_reads_summary_total_fallback()]] - code - cli/src/main.rs
+- [[cves_reports_unknown_bot_error()]] - code - cli/src/main.rs
+- [[cves_with_bot_id_appends_query()]] - code - cli/src/main.rs
+- [[decide_errors_on_404()]] - code - cli/src/main.rs
+- [[decide_errors_on_409_conflict()]] - code - cli/src/main.rs
+- [[deny_sends_false_and_formats()]] - code - cli/src/main.rs
+- [[deploy_status_errors_when_version_unauthorized()]] - code - cli/src/main.rs
+- [[deploy_status_reads_version_endpoint()]] - code - cli/src/main.rs
+- [[run_cves()]] - code - cli/src/main.rs
+- [[run_status()]] - code - cli/src/main.rs
+- [[status_errors_on_401()]] - code - cli/src/main.rs
+- [[status_errors_when_gateway_down()]] - code - cli/src/main.rs
+- [[status_hits_correct_path()]] - code - cli/src/main.rs
+- [[status_parses_and_formats()]] - code - cli/src/main.rs
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 872]]
-- 3 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 875]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 51 edges to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[parse_clamscan_output()]] - degree 18, connects to 4 communities
-- [[TestContainerSecurity]] - degree 14, connects to 4 communities
-- [[TestClamAVParser]] - degree 8, connects to 1 community
-- [[TestClamAVSummary]] - degree 4, connects to 1 community
-- [[.test_network_validator_init()]] - degree 2, connects to 1 community
+- [[.new()_2]] - degree 26, connects to 1 community
+- [[.ok()]] - degree 18, connects to 1 community
+- [[run_cves()]] - degree 14, connects to 1 community
+- [[run_status()]] - degree 11, connects to 1 community
+- [[.with()]] - degree 9, connects to 1 community

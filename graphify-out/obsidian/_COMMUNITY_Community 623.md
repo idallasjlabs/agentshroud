@@ -1,33 +1,27 @@
 ---
 type: community
-members: 20
+members: 14
 ---
 
 # Community 623
 
-**Members:** 20 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.__init__()_182]] - code - gateway/tests/test_forward_routing.py
-- [[._post_forward()]] - code - gateway/tests/test_forward_routing.py
-- [[.process_inbound()_9]] - code - gateway/tests/test_forward_routing.py
-- [[.process_outbound()_6]] - code - gateway/tests/test_forward_routing.py
-- [[.test_empty_user_id_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_no_user_id_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_non_owner_user_id_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_owner_id_without_trusted_header_does_not_elevate_trust()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_owner_user_id_elevates_trust_to_full()]] - code - gateway/tests/test_forward_routing.py
-- [[A collaborator's user_id must NOT trigger the owner elevation.]] - rationale - gateway/tests/test_forward_routing.py
-- [[An empty string user_id must not match the owner.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Minimal app_state for owner-trust tests.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Pipeline mock that records the user_trust_level passed to process_outbound.…]] - rationale - gateway/tests/test_forward_routing.py
-- [[Requests with no user_id must not be elevated to FULL.]] - rationale - gateway/tests/test_forward_routing.py
-- [[SCRUM-46 verify forward.py elevates trust to FULL for the owner's user_id. The…]] - rationale - gateway/tests/test_forward_routing.py
-- [[TestOwnerTrustElevation]] - code - gateway/tests/test_forward_routing.py
-- [[WS-E SCRUM-7374 a spoofed owner user_id in the body WITHOUT the trusted…]] - rationale - gateway/tests/test_forward_routing.py
-- [[When request.user_id matches _owner_user_id (with the trusted header),…]] - rationale - gateway/tests/test_forward_routing.py
-- [[_TrustCaptor]] - code - gateway/tests/test_forward_routing.py
-- [[_make_trust_app_state()]] - code - gateway/tests/test_forward_routing.py
+- [[.test_status_response_model()]] - code - gateway/tests/test_enhanced_status.py
+- [[.test_status_response_monitor_mode()]] - code - gateway/tests/test_enhanced_status.py
+- [[.test_status_response_optional_fields()]] - code - gateway/tests/test_enhanced_status.py
+- [[AuthRequired_4]] - code - gateway/ingest_api/routes/health.py
+- [[Detailed health check endpoint — authentication required.      Returns full syst]] - rationale - gateway/ingest_api/routes/health.py
+- [[Health check response with v0.8.0 security dashboard data]] - rationale - gateway/ingest_api/models.py
+- [[StatusResponse]] - code - gateway/ingest_api/models.py
+- [[Test enhanced status endpoint with observatory mode and egress info.]] - rationale - gateway/tests/test_enhanced_status.py
+- [[Test status response in monitor mode.]] - rationale - gateway/tests/test_enhanced_status.py
+- [[Test that StatusResponse model accepts new fields.]] - rationale - gateway/tests/test_enhanced_status.py
+- [[Test that new fields are optional (backward compat).]] - rationale - gateway/tests/test_enhanced_status.py
+- [[TestEnhancedStatus]] - code - gateway/tests/test_enhanced_status.py
+- [[health_check_detail()]] - code - gateway/ingest_api/routes/health.py
+- [[test_enhanced_status.py]] - code - gateway/tests/test_enhanced_status.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[_make_trust_app_state()]] - degree 6, connects to 3 communities
-- [[_TrustCaptor]] - degree 11, connects to 1 community
-- [[TestOwnerTrustElevation]] - degree 8, connects to 1 community
-- [[._post_forward()]] - degree 8, connects to 1 community
+- [[StatusResponse]] - degree 10, connects to 3 communities
+- [[health_check_detail()]] - degree 4, connects to 1 community

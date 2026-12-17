@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 489
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.__init__()_40]] - code - gateway/security/memory_integrity.py
-- [[._compute_file_hash()]] - code - gateway/security/memory_integrity.py
-- [[._detect_modification_source()]] - code - gateway/security/memory_integrity.py
-- [[._is_in_write_window()]] - code - gateway/security/memory_integrity.py
-- [[._load_integrity_database()]] - code - gateway/security/memory_integrity.py
-- [[._load_write_windows()]] - code - gateway/security/memory_integrity.py
-- [[._save_integrity_database()]] - code - gateway/security/memory_integrity.py
-- [[._save_write_windows()]] - code - gateway/security/memory_integrity.py
-- [[.register_expected_write()]] - code - gateway/security/memory_integrity.py
-- [[.scan_all_monitored_files()]] - code - gateway/security/memory_integrity.py
-- [[.scan_file()]] - code - gateway/security/memory_integrity.py
-- [[Attempt to detect the source of a file modification. Detection strategy (in…]] - rationale - gateway/security/memory_integrity.py
-- [[Check if a file is currently in a write grace window.]] - rationale - gateway/security/memory_integrity.py
-- [[Compute SHA-256 hash of a file.]] - rationale - gateway/security/memory_integrity.py
-- [[Load active write windows from disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
-- [[MemoryIntegrityMonitor]] - code - gateway/security/memory_integrity.py
-- [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
-- [[Path_14]] - code
-- [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
-- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan a single file for integrity changes.]] - rationale - gateway/security/memory_integrity.py
-- [[Scan all configured monitored files and directories.]] - rationale - gateway/security/memory_integrity.py
+- [[.__init__()_212]] - code - gateway/tests/test_soc_contributors.py
+- [[.get_user_role()_3]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_defaults_to_normal_when_no_lockdown_state()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_does_not_crash_if_lockdown_missing()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_real_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_suspended_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_list_contributors_populates_paused_per_user()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_load_paused_ids_defaults_to_empty_set_on_error()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_non_paused_user_reports_paused_false()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_paused_is_independent_of_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_paused_user_reports_paused_true()]] - code - gateway/tests/test_soc_contributors.py
+- [[Bug 2 contributors.py must call get_status(), not the nonexistent get_level().]] - rationale - gateway/tests/test_soc_contributors.py
+- [[Constraint check paused (owner-initiated) and lockdown_level         (auto-esca]] - rationale - gateway/tests/test_soc_contributors.py
+- [[SCRUM-203 the app-wide instance on app_state.progressive_lockdown wins.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[TestLockdownLevelWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[TestPausedFieldWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[_FakeRBAC_1]] - code - gateway/tests/test_soc_contributors.py
+- [[_load_paused_ids must never crash record-building if the persisted         store]] - rationale - gateway/tests/test_soc_contributors.py
+- [[paused feature ContributorRecord.paused reflects the persisted paused set.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[test_soc_contributors.py]] - code - gateway/tests/test_soc_contributors.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,19 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 343]]
-- 4 edges to [[_COMMUNITY_Community 1160]]
-- 3 edges to [[_COMMUNITY_Community 806]]
-- 2 edges to [[_COMMUNITY_Community 396]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 13 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 226]]
+- 4 edges to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[MemoryIntegrityMonitor]] - degree 29, connects to 9 communities
-- [[.scan_file()]] - degree 9, connects to 1 community
-- [[._detect_modification_source()]] - degree 6, connects to 1 community
-- [[.__init__()_40]] - degree 5, connects to 1 community
-- [[._load_integrity_database()]] - degree 4, connects to 1 community
+- [[_FakeRBAC_1]] - degree 15, connects to 3 communities
+- [[TestLockdownLevelWiring]] - degree 10, connects to 3 communities
+- [[TestPausedFieldWiring]] - degree 10, connects to 3 communities
+- [[test_soc_contributors.py]] - degree 6, connects to 3 communities
+- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - degree 5, connects to 2 communities

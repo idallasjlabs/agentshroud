@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 675
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.ompagentsi-bs]] - document - .omp/agents/i-bs.md
-- [[Anti-Patterns to Flag_62]] - document - .omp/agents/i-bs.md
-- [[Brand Audit Checklist_6]] - document - .omp/agents/i-bs.md
-- [[Brand System Components_6]] - document - .omp/agents/i-bs.md
-- [[Color Token Definition_6]] - document - .omp/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce_6]] - document - .omp/agents/i-bs.md
-- [[Deck  Slide Master Rules_6]] - document - .omp/agents/i-bs.md
-- [[Dependencies_48]] - document - .omp/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)_6]] - document - .omp/agents/i-bs.md
-- [[File & Directory Conventions_6]] - document - .omp/agents/i-bs.md
-- [[HTML  CSS Brand Variables_6]] - document - .omp/agents/i-bs.md
-- [[Patterns by Output Type_6]] - document - .omp/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_6]] - document - .omp/agents/i-bs.md
-- [[Role_263]] - document - .omp/agents/i-bs.md
-- [[Rules_65]] - document - .omp/agents/i-bs.md
-- [[Skill Branding Specialist (BS)_6]] - document - .omp/agents/i-bs.md
-- [[Typography Scale_6]] - document - .omp/agents/i-bs.md
-- [[Validate contrast ratio_6]] - document - .omp/agents/i-bs.md
-- [[Voice & Tone Guide_6]] - document - .omp/agents/i-bs.md
+- [[._no_docker()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_always_includes_every_configured_bot_image()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_always_includes_gateway_image()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_deduplication()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_env_var_adds_extra_targets()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_env_var_empty_string_ignored()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_gateway_container_name_is_env_overridable()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_whitespace_stripped_from_env_var()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Build the list of container image targets for Trivy image scanning.      Prefers]] - rationale - gateway/security/daily_cve_report.py
+- [[Deployments that rename the gateway container (dev runs         agentshroud-marv]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Empty AGENTSHROUD_TRIVY_IMAGES adds no extra entries beyond         gateway + th]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Pin _running_image to the docker-unavailable fallback path so these         test]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Regression guard AGENTSHROUD_TRIVY_IMAGES used to be the ONLY         source of]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Resolve the image tag a container is ACTUALLY running, via docker CLI.      The]] - rationale - gateway/security/daily_cve_report.py
+- [[TestBuildImageTargets]] - code - gateway/tests/test_daily_cve_report.py
+- [[_build_image_targets()]] - code - gateway/security/daily_cve_report.py
+- [[_running_image()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +32,13 @@ members: 19
 TABLE source_file, type FROM #community/Community_675
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 277]]
+
+## Top bridge nodes
+- [[_build_image_targets()]] - degree 13, connects to 3 communities
+- [[TestBuildImageTargets]] - degree 9, connects to 1 community
+- [[_running_image()]] - degree 3, connects to 1 community

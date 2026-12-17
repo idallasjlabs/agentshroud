@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 517
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.__init__()_195]] - code - gateway/security/session_security.py
-- [[._fingerprint()]] - code - gateway/security/session_security.py
-- [[.cleanup_expired()_3]] - code - gateway/security/session_security.py
-- [[.create_session()]] - code - gateway/security/session_security.py
-- [[.destroy_session()]] - code - gateway/security/session_security.py
-- [[.generate_instruction_nonce()]] - code - gateway/security/session_security.py
-- [[.manager()_1]] - code - gateway/tests/test_session_security.py
-- [[.register_event_source()]] - code - gateway/security/session_security.py
-- [[.test_cleanup_expired()]] - code - gateway/tests/test_session_security.py
-- [[.test_destroy_session()]] - code - gateway/tests/test_session_security.py
-- [[.test_different_ips_not_rate_limited()]] - code - gateway/tests/test_session_security.py
-- [[.test_rate_limit_exceeded()]] - code - gateway/tests/test_session_security.py
-- [[.test_rate_limit_resets_after_window()]] - code - gateway/tests/test_session_security.py
-- [[.validate_nonce()]] - code - gateway/security/session_security.py
-- [[Generate a single-use, time-bound nonce for an instruction. Format…]] - rationale - gateway/security/session_security.py
-- [[Return True if the nonce is valid (not replayed, within 5-min window). Side-…]] - rationale - gateway/security/session_security.py
-- [[SessionManager]] - code - gateway/security/session_security.py
-- [[TestRateLimiting_3]] - code - gateway/tests/test_session_security.py
-- [[TestSessionCleanup]] - code - gateway/tests/test_session_security.py
-- [[Tests for session_security module. TDD Written before implementation.]] - rationale - gateway/tests/test_session_security.py
-- [[fixture_127]] - code
-- [[manager()_3]] - code - gateway/tests/test_session_security.py
-- [[test_session_security.py]] - code - gateway/tests/test_session_security.py
+- [[.test_any_error_since_boot_blocks_regardless_of_successes()]] - code - gateway/tests/test_soak_status.py
+- [[.test_below_threshold_not_soaked()]] - code - gateway/tests/test_soak_status.py
+- [[.test_empty_heartbeat_file_skip_alone_is_not_soaked()]] - code - gateway/tests/test_soak_status.py
+- [[.test_empty_heartbeat_file_skip_does_not_mask_a_real_error()]] - code - gateway/tests/test_soak_status.py
+- [[.test_empty_heartbeat_file_skip_is_benign_not_blocking()]] - code - gateway/tests/test_soak_status.py
+- [[.test_empty_job_list()]] - code - gateway/tests/test_soak_status.py
+- [[.test_missing_state_key_does_not_crash()]] - code - gateway/tests/test_soak_status.py
+- [[.test_no_runs_since_boot_not_soaked()]] - code - gateway/tests/test_soak_status.py
+- [[.test_one_success_since_boot_meets_default_threshold()]] - code - gateway/tests/test_soak_status.py
+- [[.test_other_skipped_status_counts_as_not_ok()]] - code - gateway/tests/test_soak_status.py
+- [[.test_runs_before_boot_are_ignored()]] - code - gateway/tests/test_soak_status.py
+- [[2026-09-19 root cause 'heartbeat skipped empty-heartbeat-file' is         Open]] - rationale - gateway/tests/test_soak_status.py
+- [[A benign heartbeat skip must not hide an actual failing job.]] - rationale - gateway/tests/test_soak_status.py
+- [[A job that last succeeded before this boot proves nothing about         THIS dep]] - rationale - gateway/tests/test_soak_status.py
+- [[A skip for any OTHER reason (not the known-benign empty-heartbeat-         file]] - rationale - gateway/tests/test_soak_status.py
+- [[An actively-failing job since redeploy must block soak even if         other job]] - rationale - gateway/tests/test_soak_status.py
+- [[TestClassify_1]] - code - gateway/tests/test_soak_status.py
+- [[The benign skip alone proves nothing — still need a real success.]] - rationale - gateway/tests/test_soak_status.py
+- [[_job()]] - code - gateway/tests/test_soak_status.py
+- [[test_soak_status.py]] - code - gateway/tests/test_soak_status.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +35,3 @@ members: 23
 TABLE source_file, type FROM #community/Community_517
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 579]]
-- 3 edges to [[_COMMUNITY_Community 1329]]
-- 2 edges to [[_COMMUNITY_Community 485]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 1888]]
-- 1 edge to [[_COMMUNITY_Community 1992]]
-
-## Top bridge nodes
-- [[SessionManager]] - degree 26, connects to 6 communities
-- [[test_session_security.py]] - degree 9, connects to 4 communities
-- [[.create_session()]] - degree 5, connects to 2 communities
-- [[TestRateLimiting_3]] - degree 6, connects to 1 community
-- [[TestSessionCleanup]] - degree 5, connects to 1 community

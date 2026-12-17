@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 422
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.cursoragentsi-tw]] - document - .cursor/agents/i-tw.md
-- [[API  Function Reference_3]] - document - .cursor/agents/i-tw.md
-- [[Anti-Patterns to Flag_44]] - document - .cursor/agents/i-tw.md
-- [[Architecture Decision Record (ADR)_3]] - document - .cursor/agents/i-tw.md
-- [[Changelog Entry_3]] - document - .cursor/agents/i-tw.md
-- [[Core Discipline Understand → Structure → Write → Validate_3]] - document - .cursor/agents/i-tw.md
-- [[Dependencies_35]] - document - .cursor/agents/i-tw.md
-- [[Document Structure_3]] - document - .cursor/agents/i-tw.md
-- [[Document-Type Patterns_3]] - document - .cursor/agents/i-tw.md
-- [[Expected output_3]] - document - .cursor/agents/i-tw.md
-- [[Expected ok_3]] - document - .cursor/agents/i-tw.md
-- [[Expected INFO Re-queued 3 jobs_3]] - document - .cursor/agents/i-tw.md
-- [[Formatting_3]] - document - .cursor/agents/i-tw.md
-- [[If not → escalate to field team via ops-alerts_3]] - document - .cursor/agents/i-tw.md
-- [[Query the control DB_3]] - document - .cursor/agents/i-tw.md
-- [[README — Entry Point for a Repo or Service_3]] - document - .cursor/agents/i-tw.md
-- [[Role_200]] - document - .cursor/agents/i-tw.md
-- [[Rules_46]] - document - .cursor/agents/i-tw.md
-- [[Runbook — Operational Decision Tree_3]] - document - .cursor/agents/i-tw.md
-- [[Skill Technical Writer (TW)_3]] - document - .cursor/agents/i-tw.md
-- [[Validation Checklist_14]] - document - .cursor/agents/i-tw.md
-- [[Voice & Tone_6]] - document - .cursor/agents/i-tw.md
-- [[What Belongs Where_3]] - document - .cursor/agents/i-tw.md
-- [[Writing Style Rules_3]] - document - .cursor/agents/i-tw.md
-- [[INFO Extracted 1,204 records → s3my-bucketlanding..._3]] - document - .cursor/agents/i-tw.md
-- [[→ {site site1, test_mode True, output_prefix _testsite1}_3]] - document - .cursor/agents/i-tw.md
+- [[CVE Mitigations]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Configuration_15]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Early Return on Block]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Fail-Open ClamAV]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Guard Presence and Startup Behavior]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Important Behaviors]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Inbound (`process_inbound`)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Key Classes_1]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Key Thresholds]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Monitor vs. Enforce Mode]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Outbound (`process_outbound`)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Overview_28]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Owner Exemption]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Owner Exemption — Logging Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Pipeline Stages]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Related_19]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Stats Counter]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`AuditChain.append_block()` — Guaranteed Persistence Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`AuditChain`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`PipelineAction` (Enum)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`PipelineResult` (Dataclass)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[`SecurityPipeline`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[pipeline.py — Security Pipeline]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[pipeline.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 
 ## Live Query (requires Dataview plugin)
 

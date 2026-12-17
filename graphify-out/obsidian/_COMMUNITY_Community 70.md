@@ -1,79 +1,67 @@
 ---
 type: community
-members: 66
+members: 54
 ---
 
 # Community 70
 
-**Members:** 66 nodes
+**Members:** 54 nodes
 
 ## Members
-- [[.__init__()_12]] - code - gateway/security/privacy_policy.py
-- [[._get_role_value()]] - code - gateway/security/privacy_policy.py
-- [[._user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
-- [[.contains_private_data()]] - code - gateway/security/privacy_policy.py
-- [[.default()]] - code - gateway/security/privacy_policy.py
-- [[.filter_response()_1]] - code - gateway/security/privacy_policy.py
-- [[.from_dict()_1]] - code - gateway/security/privacy_policy.py
-- [[.from_dict()_2]] - code - gateway/security/privacy_policy.py
-- [[.is_service_allowed()]] - code - gateway/security/privacy_policy.py
-- [[.should_alert()]] - code - gateway/security/privacy_policy.py
-- [[.should_audit()]] - code - gateway/security/privacy_policy.py
-- [[.test_admin_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_audit_disabled_globally()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_clean_response_not_modified()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_allowed_shared_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_api_key_redacted()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_collaborator_email_content_redacted()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_contains_private_data_clean_text()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_contains_private_data_detects_email()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_default_policy_marks_gmail_private()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_extra_pattern_redacted()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_extra_redact_patterns_loaded()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_from_dict_adds_new_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_from_dict_overrides_existing()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_from_dict_unknown_privacy_defaults_to_private()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_group_member_allowed_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_invalid_extra_pattern_does_not_crash()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_non_group_member_blocked_from_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_owner_can_access_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_owner_response_not_filtered()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_alert_non_owner()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_audit_private_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_not_alert_owner()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_should_not_audit_unknown_service()]] - code - gateway/tests/test_privacy_policy.py
-- [[.test_unknown_service_allowed_by_default()]] - code - gateway/tests/test_privacy_policy.py
-- [[Enum_5]] - code
-- [[Evaluates access control and filters responses per privacy policy.]] - rationale - gateway/security/privacy_policy.py
-- [[Parse from a YAMLdict representation. Example YAML privacy services gmail…]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy Policy Enforcer (v0.9.0 Tranche 2) Admin-defined configuration…]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy classification for a service.]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy policy configuration. Loaded from agentshroud.yaml `privacy` section.]] - rationale - gateway/security/privacy_policy.py
-- [[Privacy policy for a single service.]] - rationale - gateway/security/privacy_policy.py
-- [[PrivacyPolicy]] - code - gateway/security/privacy_policy.py
-- [[PrivacyPolicyEnforcer]] - code - gateway/security/privacy_policy.py
-- [[Return True if an access attempt to this service should be logged.]] - rationale - gateway/security/privacy_policy.py
-- [[Return True if text appears to contain admin-private data.]] - rationale - gateway/security/privacy_policy.py
-- [[Return True if the owner should be alerted about this access attempt.]] - rationale - gateway/security/privacy_policy.py
-- [[Return True if user_id may access the named service.]] - rationale - gateway/security/privacy_policy.py
-- [[Return a default policy with all known private services locked down.]] - rationale - gateway/security/privacy_policy.py
-- [[ServicePolicy]] - code - gateway/security/privacy_policy.py
-- [[ServicePrivacy]] - code - gateway/security/privacy_policy.py
-- [[Strip admin-private content from a response before delivering to user. Args…]] - rationale - gateway/security/privacy_policy.py
-- [[TestAuditAndAlert]] - code - gateway/tests/test_privacy_policy.py
-- [[TestPrivacyPolicyParsing]] - code - gateway/tests/test_privacy_policy.py
-- [[TestResponseFiltering]] - code - gateway/tests/test_privacy_policy.py
-- [[TestServiceAccessControl]] - code - gateway/tests/test_privacy_policy.py
-- [[Tests for gatewaysecurityprivacy_policy.py — V9-T2 Privacy policy…]] - rationale - gateway/tests/test_privacy_policy.py
-- [[_make_rbac()]] - code - gateway/tests/test_privacy_policy.py
-- [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
-- [[enforcer()]] - code - gateway/tests/test_privacy_policy.py
-- [[fixture_13]] - code
-- [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
-- [[rbac()]] - code - gateway/tests/test_privacy_policy.py
-- [[str_4]] - code
-- [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
+- [[.__init__()_59]] - code - gateway/proxy/web_content_scanner.py
+- [[._scan_encoded_payloads()]] - code - gateway/proxy/web_content_scanner.py
+- [[._scan_hidden_content()]] - code - gateway/proxy/web_content_scanner.py
+- [[._scan_pii()]] - code - gateway/proxy/web_content_scanner.py
+- [[._scan_prompt_injection()]] - code - gateway/proxy/web_content_scanner.py
+- [[._scan_xml_dtd()]] - code - gateway/proxy/web_content_scanner.py
+- [[._scan_zero_width()]] - code - gateway/proxy/web_content_scanner.py
+- [[._triage()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.flagged()_1]] - code - gateway/proxy/web_content_scanner.py
+- [[.scan()_1]] - code - gateway/proxy/web_content_scanner.py
+- [[.setUp()_1]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_billion_laughs_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_case_insensitive()_3]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_detected_in_svg()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_detected_when_mislabelled_as_text()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_doctype_internal_subset_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_entity_declaration_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_external_dtd_reference_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_finding_severity_is_critical()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_json_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_libxml2_dtd_uaf_classifies_as_xxe_not_dos()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_plain_html_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_plain_xml_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_unrelated_classes_unchanged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_web_proxy_blocks_on_dangerous_xml()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_xxe_class_is_covered_by_the_gateway_control()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[A document with no DTD is untouched — this must not break feeds.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[A single finding from content scanning.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[An attacker controls the Content-Type header, so sniff the body.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[ContentFinding]] - code - gateway/proxy/web_content_scanner.py
+- [[Detect DTDentity constructs that drive XML parser memory-safety bugs.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Detect zero-width character sequences (steganographic attacks).]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Entity declarations carry both XXE and billion-laughs.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[HTML5's bare !DOCTYPE html has no internal subset and is harmless.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[It calls itself DoS; the generic DOS profile is containment-only.          Left]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[No internal subset, but still pulls a remote DTD.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[Proves enforcement, not just detection.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[Result of scanning web content.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan HTML for hidden instructions in comments, invisible elements, meta tags.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan content for security issues.          Args             content The web co]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan for base64-encoded or otherwise obfuscated payloads.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan for prompt injection patterns.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan response content for PII.]] - rationale - gateway/proxy/web_content_scanner.py
+- [[Scan web content for prompt injection, PII, and hidden payloads.      All findin]] - rationale - gateway/proxy/web_content_scanner.py
+- [[ScanResult]] - code - gateway/proxy/web_content_scanner.py
+- [[TestDangerousXMLDetection]] - code - gateway/tests/test_xml_dtd_control.py
+- [[TestDangerousXMLIsBlockedNotFlagged]] - code - gateway/tests/test_xml_dtd_control.py
+- [[TestTriageClassLevelCoverage]] - code - gateway/tests/test_xml_dtd_control.py
+- [[The '' block inside DOCTYPE is what xmlParseInternalSubset parses.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[The distinction this whole control rests on.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[The durable statement is at the CLASS level, not per-CVE.      A register entry]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[The new rule runs first, so prove it does not swallow neighbours.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[WebContentScanner]] - code - gateway/proxy/web_content_scanner.py
+- [[test_xml_dtd_control.py]] - code - gateway/tests/test_xml_dtd_control.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,15 +71,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 62]]
+- 7 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 714]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[PrivacyPolicyEnforcer]] - degree 23, connects to 2 communities
-- [[test_privacy_policy.py]] - degree 18, connects to 2 communities
-- [[PrivacyPolicy]] - degree 13, connects to 2 communities
-- [[_make_rbac()]] - degree 8, connects to 2 communities
-- [[.default()]] - degree 7, connects to 2 communities
+- [[WebContentScanner]] - degree 34, connects to 6 communities
+- [[TestDangerousXMLDetection]] - degree 14, connects to 1 community
+- [[ScanResult]] - degree 10, connects to 1 community
+- [[ContentFinding]] - degree 8, connects to 1 community
+- [[TestTriageClassLevelCoverage]] - degree 8, connects to 1 community

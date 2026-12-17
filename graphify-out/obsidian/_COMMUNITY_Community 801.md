@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 801
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_apple_script_custom_services()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_depends_on()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_has_security_opts()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_healthcheck()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_apple_script()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_custom_services()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_docker_compose()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_generate_podman_compose()]] - code - gateway/tests/test_runtime_engines.py
-- [[Definition of a single service for compose generation.]] - rationale - gateway/runtime/compose_generator.py
-- [[Generate a compose YAML file for Docker or Podman. Args services List of…]] - rationale - gateway/runtime/compose_generator.py
-- [[Generate a shell script to start services with Apple Containers. Apple…]] - rationale - gateway/runtime/compose_generator.py
-- [[ServiceDef]] - code - gateway/runtime/compose_generator.py
-- [[TestComposeGenerator]] - code - gateway/tests/test_runtime_engines.py
-- [[compose_generator.py]] - code - gateway/runtime/compose_generator.py
-- [[generate_apple_script()]] - code - gateway/runtime/compose_generator.py
-- [[generate_compose()]] - code - gateway/runtime/compose_generator.py
+- [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
+- [[author_4]] - code - skills/custom/browser-fetch/skill.json
+- [[dependencies]] - code - skills/custom/browser-fetch/skill.json
+- [[description_6]] - code - skills/custom/browser-fetch/skill.json
+- [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
+- [[keywords_4]] - code - skills/custom/browser-fetch/skill.json
+- [[name_6]] - code - skills/custom/browser-fetch/skill.json
+- [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
+- [[playwright]] - code - skills/custom/browser-fetch/skill.json
+- [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
+- [[security]] - code - skills/custom/browser-fetch/skill.json
+- [[skill.json]] - code - skills/custom/browser-fetch/skill.json
+- [[tools_1]] - code - skills/custom/browser-fetch/skill.json
+- [[version_8]] - code - skills/custom/browser-fetch/skill.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +29,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_801
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 275]]
-
-## Top bridge nodes
-- [[TestComposeGenerator]] - degree 10, connects to 1 community
-- [[generate_compose()]] - degree 10, connects to 1 community
-- [[ServiceDef]] - degree 8, connects to 1 community
-- [[generate_apple_script()]] - degree 6, connects to 1 community

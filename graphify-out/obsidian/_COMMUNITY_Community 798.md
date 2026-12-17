@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 798
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[ANTHROPIC_BASE_URL_1]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[ANTHROPIC_BASE_URL]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[Configuration_4]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
-- [[Description]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[Description_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
-- [[GATEWAY_URL_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
-- [[GATEWAY_URL]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
-- [[How It Works]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[Related Notes_1]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[Related Notes_2]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
-- [[SDK Patch]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[Set In]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[Typical Value]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
-- [[Usage Contexts]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
-- [[Value]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
-- [[Why It's Critical]] - document - docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md
+- [[API Call Structure]] - document - .agents/agents/apollo.md
+- [[Apollo — Audio Systems Producer]] - document - .agents/agents/apollo.md
+- [[Audio Quality Settings]] - document - .agents/agents/apollo.md
+- [[Error Handling]] - document - .agents/agents/apollo.md
+- [[Input Requirements]] - document - .agents/agents/apollo.md
+- [[Output]] - document - .agents/agents/apollo.md
+- [[Primary API Text-to-Dialogue]] - document - .agents/agents/apollo.md
+- [[Quality Checklist]] - document - .agents/agents/apollo.md
+- [[Quick Mode Create Podcast API]] - document - .agents/agents/apollo.md
+- [[Role_3]] - document - .agents/agents/apollo.md
+- [[Script Parsing]] - document - .agents/agents/apollo.md
+- [[Technical Specification]] - document - .agents/agents/apollo.md
+- [[Voice Configuration]] - document - .agents/agents/apollo.md
+- [[apollo]] - document - .agents/agents/apollo.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +29,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_798
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[ANTHROPIC_BASE_URL]] - degree 3, connects to 1 community

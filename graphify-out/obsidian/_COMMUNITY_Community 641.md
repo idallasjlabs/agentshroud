@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[.agentsskillsi-qaREADME]] - document - .agents/skills/i-qa/README.md
 - [[Incident Response (SKILL)]] - document - .agents/skills/i-production/SKILL.md
-- [[Production Safety Checklist (PROD-SAFETY)]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Production Safety Checklist (PROD-SAFETY)_1]] - document - docker/config/hermes/skills/i-ps/README.md
 - [[Production Safety Checklist (SKILL)]] - document - .agents/skills/i-ps/SKILL.md
-- [[Purpose_68]] - document - .agents/skills/i-qa/README.md
-- [[Purpose_69]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Purpose_70]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Purpose_22]] - document - .agents/skills/i-qa/README.md
+- [[Purpose_62]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Purpose_63]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[Quality Assurance (QA)]] - document - .agents/skills/i-qa/README.md
 - [[Quality Assurance (QA)_1]] - document - docker/config/hermes/skills/i-qa/README.md
 - [[Quality Assurance (README)]] - document - .agents/skills/i-qa/README.md
 - [[Quality Assurance (SKILL)]] - document - .agents/skills/i-qa/SKILL.md
-- [[Related Skills_20]] - document - .agents/skills/i-qa/README.md
-- [[Related Skills_21]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Related Skills_22]] - document - docker/config/hermes/skills/i-qa/README.md
-- [[Usage_22]] - document - .agents/skills/i-qa/README.md
-- [[Usage_23]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[Usage_24]] - document - docker/config/hermes/skills/i-qa/README.md
-- [[hermesskillsi-psREADME]] - document - docker/config/hermes/skills/i-ps/README.md
-- [[hermesskillsi-qaREADME]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[README_22]] - document - .agents/skills/i-qa/README.md
+- [[README_67]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[README_68]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Related Skills_28]] - document - .agents/skills/i-qa/README.md
+- [[Related Skills_83]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Related Skills_84]] - document - docker/config/hermes/skills/i-qa/README.md
+- [[Usage_28]] - document - .agents/skills/i-qa/README.md
+- [[Usage_85]] - document - docker/config/hermes/skills/i-ps/README.md
+- [[Usage_86]] - document - docker/config/hermes/skills/i-qa/README.md
 
 ## Live Query (requires Dataview plugin)
 

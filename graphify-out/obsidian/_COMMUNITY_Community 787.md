@@ -9,7 +9,7 @@ members: 16
 
 ## Members
 - [[Dead-code  unwired security modules surfaced (No-Security-Theater flags)]] - document - docs/security/ws-e-audit-v1.2.md
-- [[Executive Summary_11]] - document - docs/security/ws-e-audit-v1.2.md
+- [[Executive Summary_13]] - document - docs/security/ws-e-audit-v1.2.md
 - [[IEC 62443 risk justification for ACCEPTED items]] - document - docs/security/ws-e-audit-v1.2.md
 - [[MFA note]] - document - docs/security/ws-e-audit-v1.2.md
 - [[Part 1 — Blue-Team Posture Review (SCRUM-72)]] - document - docs/security/ws-e-audit-v1.2.md
@@ -33,9 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 969]]
 - 1 edge to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 482]]
+- 1 edge to [[_COMMUNITY_Community 848]]
 
 ## Top bridge nodes
 - [[WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)]] - degree 14, connects to 2 communities

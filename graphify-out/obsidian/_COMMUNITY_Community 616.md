@@ -38,8 +38,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 237]]
 - 1 edge to [[_COMMUNITY_Community 1138]]
+- 1 edge to [[_COMMUNITY_Community 237]]
 
 ## Top bridge nodes
 - [[Governed Voice Path (device to gateway to Hermes)]] - degree 4, connects to 1 community

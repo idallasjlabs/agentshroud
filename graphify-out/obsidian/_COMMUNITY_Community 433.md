@@ -1,39 +1,36 @@
 ---
 type: community
-members: 26
+members: 23
 ---
 
 # Community 433
 
-**Members:** 26 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[._export_cef()]] - code - gateway/security/audit_export.py
-- [[._export_json()]] - code - gateway/security/audit_export.py
-- [[._export_jsonld()]] - code - gateway/security/audit_export.py
-- [[.export_events()]] - code - gateway/security/audit_export.py
-- [[.test_export_cef()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_filtering()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_json()]] - code - gateway/tests/test_audit_export.py
-- [[.test_export_json_ld()]] - code - gateway/tests/test_audit_export.py
-- [[.test_tamper_detection()]] - code - gateway/tests/test_audit_export.py
-- [[.test_verify_export_integrity()]] - code - gateway/tests/test_audit_export.py
-- [[AuditExporter]] - code - gateway/security/audit_export.py
-- [[Export audit events in the specified format. Args start_time ISO timestamp to…]] - rationale - gateway/security/audit_export.py
-- [[Export events in Common Event Format (CEF). CEF Format CEFVersionDevice…]] - rationale - gateway/security/audit_export.py
-- [[Export events in JSON-LD format with security ontology.]] - rationale - gateway/security/audit_export.py
-- [[Export events in standard JSON format.]] - rationale - gateway/security/audit_export.py
-- [[Exports audit events in various compliance formats.]] - rationale - gateway/security/audit_export.py
-- [[Test AuditExporter functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test CEF export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test JSON export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test JSON-LD export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test export integrity verification.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test export with filters.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test tamper detection in exports.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditExporter]] - code - gateway/tests/test_audit_export.py
-- [[TextIO]] - code
-- [[escape_cef()]] - code - gateway/security/audit_export.py
+- [[Buffered streaming filter (`_filter_outbound_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Claude Opus intercept]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Configuration_14]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Constructor dependencies (dependency injection)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Environment variables]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover chain]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover controls]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover notifications]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Header pass-through policy]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Key Classes  Functions_10]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[LLM Providers]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Model prefix routing (`LOCAL_MODEL_ROUTES`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Overview_27]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Provider prefix normalization]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Quota Failover]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Related_13]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Retry policy (`_forward_request`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Stats tracked]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Streaming]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[True-streaming path (`proxy_messages_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[`think` tag stripping]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[llm_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[llm_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,18 +38,3 @@ members: 26
 TABLE source_file, type FROM #community/Community_433
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 541]]
-- 6 edges to [[_COMMUNITY_Community 581]]
-- 3 edges to [[_COMMUNITY_Community 1397]]
-- 3 edges to [[_COMMUNITY_Community 392]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 1575]]
-
-## Top bridge nodes
-- [[AuditExporter]] - degree 21, connects to 5 communities
-- [[TestAuditExporter]] - degree 13, connects to 3 communities
-- [[._export_cef()]] - degree 5, connects to 1 community
-- [[._export_json()]] - degree 4, connects to 1 community
-- [[._export_jsonld()]] - degree 4, connects to 1 community

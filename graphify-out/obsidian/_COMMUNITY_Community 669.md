@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 669
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Hermes API forwarder must include an HTTP-method peek to drop non-HTTP…]] - rationale - gateway/tests/test_telegram_executor.py
-- [[Non-HTTP bytes (e.g. TLS ClientHello) must be dropped without proxying.]] - rationale - gateway/tests/test_telegram_executor.py
-- [[Regression guards for gateway lifespan startup fixes. Covers -…]] - rationale - gateway/tests/test_telegram_executor.py
-- [[__init__()_22]] - code - gateway/tests/test_telegram_executor.py
-- [[_fake_open_connection()]] - code - gateway/tests/test_telegram_executor.py
-- [[_fake_reader_factory()]] - code - gateway/tests/test_telegram_executor.py
-- [[asyncio_85]] - code
-- [[close()_3]] - code - gateway/tests/test_telegram_executor.py
-- [[close()_4]] - code - gateway/tests/test_telegram_executor.py
-- [[drain()]] - code - gateway/tests/test_telegram_executor.py
-- [[drain()_1]] - code - gateway/tests/test_telegram_executor.py
-- [[get_extra_info()]] - code - gateway/tests/test_telegram_executor.py
-- [[lifespan startup must install ThreadPoolExecutor(max_workers=64).]] - rationale - gateway/tests/test_telegram_executor.py
-- [[test_hermes_forwarder_drops_non_http()]] - code - gateway/tests/test_telegram_executor.py
-- [[test_lifespan_hermes_forwarder_has_http_peek()]] - code - gateway/tests/test_telegram_executor.py
-- [[test_lifespan_installs_64_worker_executor()]] - code - gateway/tests/test_telegram_executor.py
-- [[test_telegram_executor.py]] - code - gateway/tests/test_telegram_executor.py
-- [[write()_1]] - code - gateway/tests/test_telegram_executor.py
-- [[write()_2]] - code - gateway/tests/test_telegram_executor.py
+- [[Atlas — Curriculum Architect_6]] - document - .opencode/agents/atlas.md
+- [[CPA Curriculum Frontmatter Addition_5]] - document - .opencode/agents/atlas.md
+- [[Coverage Types_5]] - document - .opencode/agents/atlas.md
+- [[Episode Closing_5]] - document - .opencode/agents/atlas.md
+- [[Exam Weight Integration_5]] - document - .opencode/agents/atlas.md
+- [[Gleim Unit Mapping_5]] - document - .opencode/agents/atlas.md
+- [[Input Requirements_52]] - document - .opencode/agents/atlas.md
+- [[Mandatory Acronym Expansion_5]] - document - .opencode/agents/atlas.md
+- [[OKE Channel — CPA Exam Context_5]] - document - .opencode/agents/atlas.md
+- [[Output Format_72]] - document - .opencode/agents/atlas.md
+- [[Persona_41]] - document - .opencode/agents/atlas.md
+- [[Quality Checklist_47]] - document - .opencode/agents/atlas.md
+- [[Role_186]] - document - .opencode/agents/atlas.md
+- [[System Prompt_41]] - document - .opencode/agents/atlas.md
+- [[User Prompt Template_21]] - document - .opencode/agents/atlas.md
+- [[User Prompt Template — OKE Channel_5]] - document - .opencode/agents/atlas.md
+- [[atlas_3]] - document - .opencode/agents/atlas.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +32,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_669
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[test_telegram_executor.py]] - degree 6, connects to 1 community

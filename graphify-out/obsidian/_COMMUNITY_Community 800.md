@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 800
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Container Properties_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Environment Variables_4]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Health Check_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Key Endpoints]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Logs_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Networks]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Ports_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Related Notes_4]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Resource Limits_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Secrets_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Security Hardening_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Summary_2]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[Volumes_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[agentshroud-gateway_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[agentshroud-gateway]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
-- [[tmpfs Mounts_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[API Call Structure_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Apollo — Audio Systems Producer_2]] - document - .agents/skills/apollo/SKILL.md
+- [[Audio Quality Settings_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Error Handling_2]] - document - .agents/skills/apollo/SKILL.md
+- [[Input Requirements_10]] - document - .agents/skills/apollo/SKILL.md
+- [[Output_2]] - document - .agents/skills/apollo/SKILL.md
+- [[Primary API Text-to-Dialogue_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Quality Checklist_9]] - document - .agents/skills/apollo/SKILL.md
+- [[Quick Mode Create Podcast API_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Role_39]] - document - .agents/skills/apollo/SKILL.md
+- [[SKILL]] - document - .agents/skills/apollo/SKILL.md
+- [[Script Parsing_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Technical Specification_1]] - document - .agents/skills/apollo/SKILL.md
+- [[Voice Configuration_1]] - document - .agents/skills/apollo/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +29,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_800
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[agentshroud-gateway]] - degree 2, connects to 1 community

@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 432
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__init__()_86]] - code - gateway/proxy/webhook_receiver.py
-- [[._can_create_directory()]] - code - gateway/proxy/webhook_receiver.py
-- [[._extract_message()]] - code - gateway/proxy/webhook_receiver.py
-- [[._extract_user_id()_1]] - code - gateway/proxy/webhook_receiver.py
-- [[._extract_username()]] - code - gateway/proxy/webhook_receiver.py
-- [[._prepare_session_payload()]] - code - gateway/proxy/webhook_receiver.py
-- [[._replace_message()]] - code - gateway/proxy/webhook_receiver.py
-- [[.get_stats()_5]] - code - gateway/proxy/webhook_receiver.py
-- [[.process_webhook()]] - code - gateway/proxy/webhook_receiver.py
-- [[.test_extract_user_id_slack()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_extract_user_id_slack_missing_event()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_extract_user_id_telegram_unchanged()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_extract_username_slack()]] - code - gateway/tests/test_slack_proxy.py
-- [[.test_extract_username_slack_fallback_to_user_id()]] - code - gateway/tests/test_slack_proxy.py
-- [[Any_34]] - code
-- [[Check if we can create the given directory path.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Extract display name from webhook payload.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Extract message text from webhook payload (Telegram format).]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Extract user ID from webhook payload based on source platform.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Path_23]] - code
-- [[Prepare payload with session context injection.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Process an incoming webhook through the security pipeline.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Receives webhooks and routes them through the security pipeline. In production,…]] - rationale - gateway/proxy/webhook_receiver.py
-- [[Replace message text in payload with sanitized version.]] - rationale - gateway/proxy/webhook_receiver.py
-- [[TestWebhookReceiverSlackExtraction]] - code - gateway/tests/test_slack_proxy.py
-- [[WebhookReceiver]] - code - gateway/proxy/webhook_receiver.py
+- [[.session_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_conversation_history_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_memory_file_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_owner_access_control()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_context_generation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_creation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_isolation_directories()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_listing_authorization()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_prompt_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_trust_level_per_user()]] - code - gateway/tests/test_session_isolation.py
+- [[Create a session manager with temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that conversation histories are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that each user gets isolated directories.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that memory files are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owner can access all sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session context is properly generated.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session listing respects authorization.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session prompts include isolation instructions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that trust levels are tracked per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that user sessions are created properly.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test the UserSessionManager for per-user isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[TestUserSessionManager]] - code - gateway/tests/test_session_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,19 +41,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 401]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 1986]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 752]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[WebhookReceiver]] - degree 30, connects to 9 communities
-- [[.__init__()_86]] - degree 4, connects to 2 communities
-- [[.process_webhook()]] - degree 9, connects to 1 community
-- [[TestWebhookReceiverSlackExtraction]] - degree 7, connects to 1 community
+- [[TestUserSessionManager]] - degree 17, connects to 4 communities
+- [[.session_manager()]] - degree 3, connects to 1 community

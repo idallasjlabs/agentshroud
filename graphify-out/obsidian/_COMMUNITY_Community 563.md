@@ -8,7 +8,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[Accessibility_2]] - document - branding/colors/palette.md
+- [[Accessibility]] - document - branding/colors/palette.md
 - [[AgentShroud Blue (Primary)]] - document - branding/colors/palette.md
 - [[AgentShroud Color Palette]] - document - branding/colors/palette.md
 - [[Applications]] - document - branding/colors/palette.md
@@ -26,7 +26,7 @@ members: 21
 - [[Semantic Colors]] - document - branding/colors/palette.md
 - [[Steel Blue]] - document - branding/colors/palette.md
 - [[Text]] - document - branding/colors/palette.md
-- [[Usage Guidelines_2]] - document - branding/colors/palette.md
+- [[Usage Guidelines_1]] - document - branding/colors/palette.md
 - [[Variations]] - document - branding/colors/palette.md
 - [[palette]] - document - branding/colors/palette.md
 

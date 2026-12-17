@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 542
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Test replacement for asyncio.wait_for — awaits coroutine directly._1]] - rationale - gateway/tests/test_image_verifier.py
-- [[Test replacement for asyncio.wait_for — raises TimeoutError. Closes the un-…_1]] - rationale - gateway/tests/test_image_verifier.py
-- [[Tests for gatewaysecurityimage_verifier.py. Covers - verify_image cosign…]] - rationale - gateway/tests/test_image_verifier.py
-- [[Verify an image signature using cosign keyless OIDC verification. Args…]] - rationale - gateway/security/image_verifier.py
-- [[Verify multiple image signatures concurrently. Returns Dict mapping image_ref…]] - rationale - gateway/security/image_verifier.py
-- [[_instant_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
-- [[_mock_verify()]] - code - gateway/tests/test_image_verifier.py
-- [[_mock_verify()_1]] - code - gateway/tests/test_image_verifier.py
-- [[_timeout_wait_for()_1]] - code - gateway/tests/test_image_verifier.py
-- [[asyncio_78]] - code
-- [[image_verifier.py]] - code - gateway/security/image_verifier.py
-- [[test_cosign_fails_bad_signature()]] - code - gateway/tests/test_image_verifier.py
-- [[test_cosign_not_found()]] - code - gateway/tests/test_image_verifier.py
-- [[test_cosign_success()]] - code - gateway/tests/test_image_verifier.py
-- [[test_cosign_timeout()]] - code - gateway/tests/test_image_verifier.py
-- [[test_image_verifier.py]] - code - gateway/tests/test_image_verifier.py
-- [[test_verify_images_exception_handled()]] - code - gateway/tests/test_image_verifier.py
-- [[test_verify_images_mixed()]] - code - gateway/tests/test_image_verifier.py
-- [[verify_image()]] - code - gateway/security/image_verifier.py
-- [[verify_images()]] - code - gateway/security/image_verifier.py
-- [[verify_images exception from one task is caught, others continue.]] - rationale - gateway/tests/test_image_verifier.py
-- [[verify_images one succeeds, one fails → results keyed by ref.]] - rationale - gateway/tests/test_image_verifier.py
+- [[Anti-Patterns to Flag_24]] - document - .github/agents/i-bs.agent.md
+- [[Brand Audit Checklist_3]] - document - .github/agents/i-bs.agent.md
+- [[Brand System Components_3]] - document - .github/agents/i-bs.agent.md
+- [[Color Token Definition_3]] - document - .github/agents/i-bs.agent.md
+- [[Core Discipline Audit → Define → Apply → Enforce_3]] - document - .github/agents/i-bs.agent.md
+- [[Deck  Slide Master Rules_3]] - document - .github/agents/i-bs.agent.md
+- [[Dependencies_18]] - document - .github/agents/i-bs.agent.md
+- [[Diagram Theme Block (Mermaid)_3]] - document - .github/agents/i-bs.agent.md
+- [[File & Directory Conventions_3]] - document - .github/agents/i-bs.agent.md
+- [[HTML  CSS Brand Variables_3]] - document - .github/agents/i-bs.agent.md
+- [[Patterns by Output Type_3]] - document - .github/agents/i-bs.agent.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_3]] - document - .github/agents/i-bs.agent.md
+- [[Role_116]] - document - .github/agents/i-bs.agent.md
+- [[Rules_24]] - document - .github/agents/i-bs.agent.md
+- [[Skill Branding Specialist (BS)_3]] - document - .github/agents/i-bs.agent.md
+- [[Typography Scale_3]] - document - .github/agents/i-bs.agent.md
+- [[Validate contrast ratio_3]] - document - .github/agents/i-bs.agent.md
+- [[Voice & Tone Guide_3]] - document - .github/agents/i-bs.agent.md
+- [[i-bs.agent]] - document - .github/agents/i-bs.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +34,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_542
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[verify_images()]] - degree 7, connects to 1 community
-- [[test_cosign_fails_bad_signature()]] - degree 5, connects to 1 community
-- [[test_cosign_success()]] - degree 5, connects to 1 community

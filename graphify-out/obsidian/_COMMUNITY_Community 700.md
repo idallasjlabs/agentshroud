@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 700
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Architecture_12]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Audit Methodology]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Colima VM Networking]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Container Security Audit — AgentShroud v0.8.0]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Controls Summary]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Findings & Mitigations]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[Items Pending Image Rebuild]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[container-security-audit-v0.8.0]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🔴 C1 SSH Config Bypass (`-F devnull`)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🔴 C2 Raw TCP to Host Port 22]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🔴 C3 PID1 Environment Readable (`proc1environ`)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H1 Writable `~.ssh` Directory]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H2 Secrets in Environment Variables]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H3 `resolv.conf` Leaks DNS Architecture]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟠 H4 All Internal Container Ports Reachable]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟡 M1 `apt` Available (Permissions Blocked)]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟡 M2 `perl` and `bash` Available as Interpreters]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
-- [[🟡 M3 `proc1ns` Namespace Files Visible]] - document - docs/planning/v0.8/container-security-audit-v0.8.0.md
+- [[1. Scope of Change_3]] - document - .github/agents/i-pca.agent.md
+- [[2. What Changes and Why_3]] - document - .github/agents/i-pca.agent.md
+- [[3. Scalability Gate_3]] - document - .github/agents/i-pca.agent.md
+- [[4. Blast Radius_6]] - document - .github/agents/i-pca.agent.md
+- [[5. Known Limits and Assumptions_3]] - document - .github/agents/i-pca.agent.md
+- [[6. Alternatives Considered_3]] - document - .github/agents/i-pca.agent.md
+- [[7. Open Questions_3]] - document - .github/agents/i-pca.agent.md
+- [[8. Verification Plan_3]] - document - .github/agents/i-pca.agent.md
+- [[9. Current Production Status Reviewed_3]] - document - .github/agents/i-pca.agent.md
+- [[Closing Gate_3]] - document - .github/agents/i-pca.agent.md
+- [[Output Format Rules_3]] - document - .github/agents/i-pca.agent.md
+- [[Output Sections (ALL required)_3]] - document - .github/agents/i-pca.agent.md
+- [[Persisted Artifact Mode (opt-in repos only)_3]] - document - .github/agents/i-pca.agent.md
+- [[Role_133]] - document - .github/agents/i-pca.agent.md
+- [[Skill Pre-Change Analysis (PCA)_3]] - document - .github/agents/i-pca.agent.md
+- [[i-pca.agent]] - document - .github/agents/i-pca.agent.md
 
 ## Live Query (requires Dataview plugin)
 

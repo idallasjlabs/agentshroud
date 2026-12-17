@@ -1,88 +1,75 @@
 ---
 type: community
-members: 75
+members: 62
 ---
 
 # Community 55
 
-**Members:** 75 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[.__post_init__()]] - code - gateway/proxy/mcp_proxy.py
-- [[.__post_init__()_1]] - code - gateway/proxy/mcp_proxy.py
-- [[._execute_tool_call()]] - code - gateway/proxy/mcp_proxy.py
-- [[.test_admin_private_data_not_redacted_for_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_admin_private_data_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_audit_entry_created()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_chain_includes_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_chain_valid_after_calls()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_clean_call_allowed()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_clean_result_passes()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_egress_allows_non_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_egress_denied_blocks_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_elevated_agent_can_execute()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_error_result_logged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_execute_none_content_result_does_not_unbind()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_execute_with_content_still_inspects()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_gateway_contributor_paths_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_gateway_data_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_injection_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_memory_markers_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_mixed_allowed_blocked_chain()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_passthrough_allows_everything()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_passthrough_still_audits()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_pii_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_pii_redacted_in_result()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_private_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_private_redaction_emits_privacy_event()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_private_tool_violation_emits_event()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_processing_time_recorded()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_rate_limit_enforced()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_read_only_agent_can_read()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_read_only_agent_denied_execute()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_result_audit_logged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_result_processing_time()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_session_store_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_stats_blocked_counted()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_stats_tracking()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_tool_call_generates_id_and_timestamp()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_tool_result_timestamp_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[.test_unknown_server_default_allow()]] - code - gateway/tests/test_mcp_proxy.py
-- [[.test_workspace_contributor_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[A policy-permitted call passes the policy gate (inspectionpermission layers…]] - rationale - gateway/tests/test_mcp_policy.py
-- [[Actually execute the tool call against the MCP server.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[MCPToolCall]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPToolResult]] - code - gateway/proxy/mcp_proxy.py
-- [[Mix of allowed, blocked, and result entries all in one chain.]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Regression result_inspection was possibly-unbound when the executed tool…]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Represents an MCP tool result.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Represents an MCP tool_use request.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[TestChainIntegrityMultiple]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestDataclasses]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestExecuteResultInspectionBinding]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestHashChainIntegration]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestPassthroughMode]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestPrivacyPolicyEvents]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProcessingTime]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyInterception]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyPermissions]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyRateLimiting]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyResultProcessing]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyStats]] - code - gateway/tests/test_mcp_proxy.py
-- [[__init__()]] - code - gateway/tests/test_mcp_proxy.py
-- [[_fake_execute()]] - code - gateway/tests/test_mcp_proxy.py
-- [[_fake_execute()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[_ok()]] - code - gateway/tests/test_mcp_policy.py
-- [[asyncio_2]] - code
-- [[check_async()]] - code - gateway/tests/test_mcp_proxy.py
-- [[check_async()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_2]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_3]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_4]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_5]] - code - gateway/tests/test_mcp_proxy.py
-- [[test_mcp_proxy_allows_policy_permitted_call()]] - code - gateway/tests/test_mcp_policy.py
+- [[.__init__()_123]] - code - gateway/security/privacy_policy.py
+- [[._get_role_value()]] - code - gateway/security/privacy_policy.py
+- [[._user_in_allowed_groups()]] - code - gateway/security/privacy_policy.py
+- [[.contains_private_data()]] - code - gateway/security/privacy_policy.py
+- [[.default()]] - code - gateway/security/privacy_policy.py
+- [[.filter_response()_1]] - code - gateway/security/privacy_policy.py
+- [[.from_dict()_9]] - code - gateway/security/privacy_policy.py
+- [[.from_dict()_10]] - code - gateway/security/privacy_policy.py
+- [[.is_service_allowed()]] - code - gateway/security/privacy_policy.py
+- [[.should_alert()]] - code - gateway/security/privacy_policy.py
+- [[.should_audit()]] - code - gateway/security/privacy_policy.py
+- [[.test_admin_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_audit_disabled_globally()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_clean_response_not_modified()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_allowed_shared_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_api_key_redacted()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_blocked_from_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_collaborator_email_content_redacted()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_contains_private_data_clean_text()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_contains_private_data_detects_email()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_default_policy_marks_gmail_private()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_extra_pattern_redacted()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_extra_redact_patterns_loaded()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_from_dict_adds_new_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_from_dict_overrides_existing()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_from_dict_unknown_privacy_defaults_to_private()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_group_member_allowed_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_invalid_extra_pattern_does_not_crash()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_non_group_member_blocked_from_group_only_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_owner_can_access_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_owner_response_not_filtered()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_alert_non_owner()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_audit_private_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_not_alert_owner()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_should_not_audit_unknown_service()]] - code - gateway/tests/test_privacy_policy.py
+- [[.test_unknown_service_allowed_by_default()]] - code - gateway/tests/test_privacy_policy.py
+- [[Evaluates access control and filters responses per privacy policy.]] - rationale - gateway/security/privacy_policy.py
+- [[Parse from a YAMLdict representation.          Example YAML             privac]] - rationale - gateway/security/privacy_policy.py
+- [[Privacy classification for a service.]] - rationale - gateway/security/privacy_policy.py
+- [[Privacy policy configuration.      Loaded from agentshroud.yaml `privacy` secti]] - rationale - gateway/security/privacy_policy.py
+- [[Privacy policy for a single service.]] - rationale - gateway/security/privacy_policy.py
+- [[PrivacyPolicy]] - code - gateway/security/privacy_policy.py
+- [[PrivacyPolicyEnforcer]] - code - gateway/security/privacy_policy.py
+- [[RBACConfig_2]] - code - gateway/tests/test_privacy_policy.py
+- [[Return True if an access attempt to this service should be logged.]] - rationale - gateway/security/privacy_policy.py
+- [[Return True if text appears to contain admin-private data.]] - rationale - gateway/security/privacy_policy.py
+- [[Return True if the owner should be alerted about this access attempt.]] - rationale - gateway/security/privacy_policy.py
+- [[Return True if user_id may access the named service.]] - rationale - gateway/security/privacy_policy.py
+- [[Return a default policy with all known private services locked down.]] - rationale - gateway/security/privacy_policy.py
+- [[ServicePolicy]] - code - gateway/security/privacy_policy.py
+- [[ServicePrivacy]] - code - gateway/security/privacy_policy.py
+- [[Strip admin-private content from a response before delivering to user.]] - rationale - gateway/security/privacy_policy.py
+- [[TestAuditAndAlert]] - code - gateway/tests/test_privacy_policy.py
+- [[TestPrivacyPolicyParsing]] - code - gateway/tests/test_privacy_policy.py
+- [[TestResponseFiltering]] - code - gateway/tests/test_privacy_policy.py
+- [[TestServiceAccessControl]] - code - gateway/tests/test_privacy_policy.py
+- [[_make_rbac()]] - code - gateway/tests/test_privacy_policy.py
+- [[default_policy()]] - code - gateway/tests/test_privacy_policy.py
+- [[enforcer()_2]] - code - gateway/tests/test_privacy_policy.py
+- [[privacy_policy.py]] - code - gateway/security/privacy_policy.py
+- [[rbac()_3]] - code - gateway/tests/test_privacy_policy.py
+- [[test_privacy_policy.py]] - code - gateway/tests/test_privacy_policy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,20 +79,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 21]]
-- 13 edges to [[_COMMUNITY_Community 80]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 299]]
-- 4 edges to [[_COMMUNITY_Community 112]]
-- 3 edges to [[_COMMUNITY_Community 1239]]
-- 3 edges to [[_COMMUNITY_Community 228]]
-- 3 edges to [[_COMMUNITY_Community 710]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 301]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 1662]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[MCPToolCall]] - degree 59, connects to 8 communities
-- [[MCPToolResult]] - degree 37, connects to 6 communities
-- [[TestProxyInterception]] - degree 12, connects to 4 communities
-- [[.test_egress_allows_non_url_tool_call()]] - degree 9, connects to 3 communities
-- [[.test_egress_denied_blocks_url_tool_call()]] - degree 8, connects to 3 communities
+- [[PrivacyPolicyEnforcer]] - degree 26, connects to 3 communities
+- [[TestResponseFiltering]] - degree 15, connects to 3 communities
+- [[test_privacy_policy.py]] - degree 14, connects to 3 communities
+- [[TestServiceAccessControl]] - degree 14, connects to 3 communities
+- [[TestPrivacyPolicyParsing]] - degree 12, connects to 3 communities

@@ -1,37 +1,33 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Community 499
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.opencodeagentsi-hdev]] - document - .opencode/agents/i-hdev.md
-- [[Guardrails_38]] - document - .opencode/agents/i-hdev.md
-- [[Invocation_22]] - document - .opencode/agents/i-hdev.md
-- [[Jira ticket — every development batch gets one_14]] - document - .opencode/agents/i-hdev.md
-- [[Mode A — Single task_14]] - document - .opencode/agents/i-hdev.md
-- [[Mode B — Comprehensive review sweep_16]] - document - .opencode/agents/i-hdev.md
-- [[Reviewers and fixer available to you_14]] - document - .opencode/agents/i-hdev.md
-- [[Role_219]] - document - .opencode/agents/i-hdev.md
-- [[Skill Hermes Dev Workflow (HDEV)_7]] - document - .opencode/agents/i-hdev.md
-- [[Step 1 — Sync and confirm clean state_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 10 — Notify the owner_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 12 — Clean up_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 2 — Create a branch + worktree_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 2b — Create the Jira ticket_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 3 — Write and edit code_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 4 — Test and lint_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 5 — Multi-LLM review_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 6 — Build and validate containers_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 7 — Update documentation and website_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 8 — Update the knowledge graph_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 9 — Push and open the PR_14]] - document - .opencode/agents/i-hdev.md
-- [[Step 9b — Update the Jira ticket with the PR link_14]] - document - .opencode/agents/i-hdev.md
-- [[Tools you have for this workflow_14]] - document - .opencode/agents/i-hdev.md
+- [[A. AWS Glue Jobs_4]] - document - .omp/agents/i-qa.md
+- [[B. AWS Step Functions_4]] - document - .omp/agents/i-qa.md
+- [[C. AWS Athena_4]] - document - .omp/agents/i-qa.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_4]] - document - .omp/agents/i-qa.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_4]] - document - .omp/agents/i-qa.md
+- [[F. IAM Policies_4]] - document - .omp/agents/i-qa.md
+- [[G. Tailscale  Network_4]] - document - .omp/agents/i-qa.md
+- [[General Rules_4]] - document - .omp/agents/i-qa.md
+- [[H. Service Control for Production Testing_4]] - document - .omp/agents/i-qa.md
+- [[H.1 Pause Glue Jobs Before Testing_4]] - document - .omp/agents/i-qa.md
+- [[H.2 Pause Step Functions Before Testing_4]] - document - .omp/agents/i-qa.md
+- [[H.3 Database Tables for Test Data_4]] - document - .omp/agents/i-qa.md
+- [[H.4 Cleanup Verification Checklist_4]] - document - .omp/agents/i-qa.md
+- [[Objective_9]] - document - .omp/agents/i-qa.md
+- [[Output Format_63]] - document - .omp/agents/i-qa.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_4]] - document - .omp/agents/i-qa.md
+- [[Role_172]] - document - .omp/agents/i-qa.md
+- [[Skill Quality Assurance (QA)_4]] - document - .omp/agents/i-qa.md
+- [[Testing Hierarchy_4]] - document - .omp/agents/i-qa.md
+- [[i-qa_2]] - document - .omp/agents/i-qa.md
 
 ## Live Query (requires Dataview plugin)
 

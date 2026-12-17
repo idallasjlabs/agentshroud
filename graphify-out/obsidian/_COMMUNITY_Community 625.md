@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 625
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.test_fail_closed_replaces_caption_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_form_markdown_exfil_link_scrubbed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_form_owner_id_redaction_continues_to_pipeline_scan()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_form_unknown_tool_call_quarantined()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_caption_pipeline_block_replaces_caption()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_json_caption_sanitized_in_place()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_multipart_markdown_exfil_link_scrubbed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Fail-closed substitution must target the resolved text field. Regression the…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Markdown exfil links are stripped from form bodies (parity with JSON).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Markdown exfil links are stripped from multipart captions (parity).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Owner-ID-redacted form text must still reach the pipeline scan. Regression the…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Pipeline-blocked caption payloads must have the caption replaced.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Pipeline-sanitized sendPhoto captions must replace the caption itself.…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Regression tests for the JSONformmultipart scan unification. Each test pins a…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestOutboundScanUnification]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Unknown raw tool-call JSON in form bodies is quarantined for audit. Tightening…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_18]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_19]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_20]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_21]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_auto_revert_timer_logic()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_get_module_mode_pinned_modules()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_module_mode_resolution()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_observatory_mode_state_initialization()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_observatory_mode_validation()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_pinned_modules_validation()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_security_pipeline_set_global_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_security_pipeline_set_global_mode_missing_components()]] - code - gateway/tests/test_observatory_mode.py
+- [[Test Observatory Mode configuration and endpoints.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test SecurityPipeline.set_global_mode method.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test auto-revert timer functionality.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test module mode resolution with pinned modules.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test set_global_mode handles missing components gracefully.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test that observatory mode state is properly initialized.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test that pinned modules always return enforce even in monitor mode.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test validation of observatory mode parameters.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test validation of pinned module names.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[TestObservatoryMode]] - code - gateway/tests/test_observatory_mode.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 363]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 549]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[.test_json_caption_pipeline_block_replaces_caption()]] - degree 6, connects to 3 communities
-- [[.test_multipart_markdown_exfil_link_scrubbed()]] - degree 5, connects to 3 communities
-- [[TestOutboundScanUnification]] - degree 10, connects to 2 communities
-- [[.test_fail_closed_replaces_caption_payload()]] - degree 5, connects to 2 communities
-- [[.test_form_owner_id_redaction_continues_to_pipeline_scan()]] - degree 5, connects to 2 communities
+- [[TestObservatoryMode]] - degree 15, connects to 5 communities
+- [[.test_security_pipeline_set_global_mode()]] - degree 3, connects to 1 community
+- [[.test_security_pipeline_set_global_mode_missing_components()]] - degree 3, connects to 1 community

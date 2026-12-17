@@ -1,37 +1,33 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Community 496
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.ompagentsi-hdev]] - document - .omp/agents/i-hdev.md
-- [[Guardrails_36]] - document - .omp/agents/i-hdev.md
-- [[Invocation_20]] - document - .omp/agents/i-hdev.md
-- [[Jira ticket — every development batch gets one_12]] - document - .omp/agents/i-hdev.md
-- [[Mode A — Single task_12]] - document - .omp/agents/i-hdev.md
-- [[Mode B — Comprehensive review sweep_14]] - document - .omp/agents/i-hdev.md
-- [[Reviewers and fixer available to you_12]] - document - .omp/agents/i-hdev.md
-- [[Role_217]] - document - .omp/agents/i-hdev.md
-- [[Skill Hermes Dev Workflow (HDEV)_6]] - document - .omp/agents/i-hdev.md
-- [[Step 1 — Sync and confirm clean state_12]] - document - .omp/agents/i-hdev.md
-- [[Step 10 — Notify the owner_12]] - document - .omp/agents/i-hdev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_12]] - document - .omp/agents/i-hdev.md
-- [[Step 12 — Clean up_12]] - document - .omp/agents/i-hdev.md
-- [[Step 2 — Create a branch + worktree_12]] - document - .omp/agents/i-hdev.md
-- [[Step 2b — Create the Jira ticket_12]] - document - .omp/agents/i-hdev.md
-- [[Step 3 — Write and edit code_12]] - document - .omp/agents/i-hdev.md
-- [[Step 4 — Test and lint_12]] - document - .omp/agents/i-hdev.md
-- [[Step 5 — Multi-LLM review_12]] - document - .omp/agents/i-hdev.md
-- [[Step 6 — Build and validate containers_12]] - document - .omp/agents/i-hdev.md
-- [[Step 7 — Update documentation and website_12]] - document - .omp/agents/i-hdev.md
-- [[Step 8 — Update the knowledge graph_12]] - document - .omp/agents/i-hdev.md
-- [[Step 9 — Push and open the PR_12]] - document - .omp/agents/i-hdev.md
-- [[Step 9b — Update the Jira ticket with the PR link_12]] - document - .omp/agents/i-hdev.md
-- [[Tools you have for this workflow_12]] - document - .omp/agents/i-hdev.md
+- [[A. AWS Glue Jobs]] - document - .agents/agents/i-qa.md
+- [[B. AWS Step Functions]] - document - .agents/agents/i-qa.md
+- [[C. AWS Athena]] - document - .agents/agents/i-qa.md
+- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)]] - document - .agents/agents/i-qa.md
+- [[E. MySQL — On-Site Zabbix Databases (200+ sites)]] - document - .agents/agents/i-qa.md
+- [[F. IAM Policies]] - document - .agents/agents/i-qa.md
+- [[G. Tailscale  Network]] - document - .agents/agents/i-qa.md
+- [[General Rules]] - document - .agents/agents/i-qa.md
+- [[H. Service Control for Production Testing]] - document - .agents/agents/i-qa.md
+- [[H.1 Pause Glue Jobs Before Testing]] - document - .agents/agents/i-qa.md
+- [[H.2 Pause Step Functions Before Testing]] - document - .agents/agents/i-qa.md
+- [[H.3 Database Tables for Test Data]] - document - .agents/agents/i-qa.md
+- [[H.4 Cleanup Verification Checklist]] - document - .agents/agents/i-qa.md
+- [[Objective_1]] - document - .agents/agents/i-qa.md
+- [[Output Format_6]] - document - .agents/agents/i-qa.md
+- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT]] - document - .agents/agents/i-qa.md
+- [[Role_27]] - document - .agents/agents/i-qa.md
+- [[Skill Quality Assurance (QA)]] - document - .agents/agents/i-qa.md
+- [[Testing Hierarchy]] - document - .agents/agents/i-qa.md
+- [[i-qa]] - document - .agents/agents/i-qa.md
 
 ## Live Query (requires Dataview plugin)
 

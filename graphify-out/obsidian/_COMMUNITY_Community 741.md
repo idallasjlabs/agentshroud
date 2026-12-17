@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_6]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[CPA Curriculum Frontmatter Addition_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Coverage Types_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Episode Closing_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Exam Weight Integration_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Gleim Unit Mapping_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Input Requirements_54]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Mandatory Acronym Expansion_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Output Format_80]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Persona_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Quality Checklist_52]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[Role_175]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[System Prompt_46]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[User Prompt Template_18]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[User Prompt Template — OKE Channel_4]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
-- [[openclawskillsi-atlasSKILL]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Atlas — Curriculum Architect_10]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[CPA Curriculum Frontmatter Addition_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Coverage Types_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Episode Closing_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Exam Weight Integration_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Gleim Unit Mapping_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Input Requirements_72]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Mandatory Acronym Expansion_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[OKE Channel — CPA Exam Context_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Output Format_99]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Persona_57]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Quality Checklist_65]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[Role_259]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[SKILL_143]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[System Prompt_57]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[User Prompt Template_29]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
+- [[User Prompt Template — OKE Channel_7]] - document - docker/config/openclaw/skills/i-atlas/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,4 +37,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Atlas — Curriculum Architect_6]] - degree 11, connects to 1 community
+- [[Atlas — Curriculum Architect_10]] - degree 11, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 590
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[.test_already_at_pin_is_a_distinct_no_op()]] - code - gateway/tests/test_update_conduit_push.py
@@ -19,15 +19,13 @@ members: 21
 - [[.test_script_is_executable_in_git()]] - code - gateway/tests/test_update_conduit_push.py
 - [[.test_upgrades_to_the_pin_and_reports_from_to()]] - code - gateway/tests/test_update_conduit_push.py
 - [[.test_versions_env_pins_conduit_push_to_a_full_sha()]] - code - gateway/tests/test_update_conduit_push.py
-- [[Path_2]] - code
+- [[Path_47]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestPinIsValidated]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestProvesTheOutcome]] - code - gateway/tests/test_update_conduit_push.py
 - [[TestRepoPin]] - code - gateway/tests/test_update_conduit_push.py
-- [[TestUpgrade]] - code - gateway/tests/test_update_conduit_push.py
-- [[_run()]] - code - gateway/tests/test_update_conduit_push.py
+- [[TestUpgrade_1]] - code - gateway/tests/test_update_conduit_push.py
+- [[_run()_5]] - code - gateway/tests/test_update_conduit_push.py
 - [[_versions_file()]] - code - gateway/tests/test_update_conduit_push.py
-- [[parametrize]] - code
-- [[scriptsupdate-conduit-push.sh — pinned installer for Hermes's conduit_push…]] - rationale - gateway/tests/test_update_conduit_push.py
 - [[test_update_conduit_push.py]] - code - gateway/tests/test_update_conduit_push.py
 
 ## Live Query (requires Dataview plugin)

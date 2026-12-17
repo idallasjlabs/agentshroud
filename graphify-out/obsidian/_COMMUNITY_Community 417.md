@@ -8,9 +8,9 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
-- [[1Password Integration_2]] - document - docs/api/integration-guide.md
+- [[1Password Integration]] - document - docs/api/integration-guide.md
 - [[CICD Pipeline Integration]] - document - docs/api/integration-guide.md
-- [[Configuration_20]] - document - docs/api/integration-guide.md
+- [[Configuration_8]] - document - docs/api/integration-guide.md
 - [[Docker Security Scanning]] - document - docs/api/integration-guide.md
 - [[Generic AI Agent Integration]] - document - docs/api/integration-guide.md
 - [[GitHub Actions Integration]] - document - docs/api/integration-guide.md
@@ -26,8 +26,8 @@ members: 26
 - [[OpenClaw Integration (Primary Target)]] - document - docs/api/integration-guide.md
 - [[OpenSCAP]] - document - docs/vault/05 - Dependencies/openscap.md
 - [[Prometheus Metrics]] - document - docs/api/integration-guide.md
-- [[Purpose_170]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Related Notes_70]] - document - docs/vault/05 - Dependencies/openscap.md
+- [[Purpose_189]] - document - docs/vault/05 - Dependencies/openscap.md
+- [[Related Notes_44]] - document - docs/vault/05 - Dependencies/openscap.md
 - [[Relationship to Other Security Tools]] - document - docs/vault/05 - Dependencies/openscap.md
 - [[Service Account Setup]] - document - docs/api/integration-guide.md
 - [[Webhook Alerts]] - document - docs/api/integration-guide.md
@@ -43,7 +43,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1134]]
+- 2 edges to [[_COMMUNITY_Community 1006]]
 - 1 edge to [[_COMMUNITY_Community 371]]
 
 ## Top bridge nodes

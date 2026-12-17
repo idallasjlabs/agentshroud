@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 723
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.ompagentssocrates]] - document - .omp/agents/socrates.md
-- [[Dialogue Adaptations_6]] - document - .omp/agents/socrates.md
-- [[Dialogue Techniques_6]] - document - .omp/agents/socrates.md
-- [[EXPERT_6]] - document - .omp/agents/socrates.md
-- [[ElevenLabs v3 Audio Tags_6]] - document - .omp/agents/socrates.md
-- [[Episode Closing (Mandatory for OKE)_6]] - document - .omp/agents/socrates.md
-- [[Expert Persona_6]] - document - .omp/agents/socrates.md
-- [[HOST_6]] - document - .omp/agents/socrates.md
-- [[Input Requirements_75]] - document - .omp/agents/socrates.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_6]] - document - .omp/agents/socrates.md
-- [[Output Format_109]] - document - .omp/agents/socrates.md
-- [[Persona_59]] - document - .omp/agents/socrates.md
-- [[Quality Checklist_67]] - document - .omp/agents/socrates.md
-- [[Role_283]] - document - .omp/agents/socrates.md
-- [[Socrates — Dialogue Architect_9]] - document - .omp/agents/socrates.md
-- [[Speaker Definitions_6]] - document - .omp/agents/socrates.md
-- [[System Prompt_59]] - document - .omp/agents/socrates.md
-- [[User Prompt Template_27]] - document - .omp/agents/socrates.md
+- [[Guardrails_2]] - document - .agents/agents/i-crpr.md
+- [[Invocation]] - document - .agents/agents/i-crpr.md
+- [[Role_12]] - document - .agents/agents/i-crpr.md
+- [[Skill Create PR with Pre-Flight Audit (CRPR)]] - document - .agents/agents/i-crpr.md
+- [[Step 0 — Pre-flight checks]] - document - .agents/agents/i-crpr.md
+- [[Step 1 — Check for an in-progress merge]] - document - .agents/agents/i-crpr.md
+- [[Step 2 — Merge without committing]] - document - .agents/agents/i-crpr.md
+- [[Step 3 — Audit the pending merge]] - document - .agents/agents/i-crpr.md
+- [[Step 3a — Present and resolve confirmed regressions]] - document - .agents/agents/i-crpr.md
+- [[Step 3b — Re-audit to confirm clean]] - document - .agents/agents/i-crpr.md
+- [[Step 3c — Commit the merge]] - document - .agents/agents/i-crpr.md
+- [[Step 4 — Push the branch]] - document - .agents/agents/i-crpr.md
+- [[Step 5 — Generate the PR description]] - document - .agents/agents/i-crpr.md
+- [[Step 6 — Create the PR]] - document - .agents/agents/i-crpr.md
+- [[i-crpr]] - document - .agents/agents/i-crpr.md
 
 ## Live Query (requires Dataview plugin)
 

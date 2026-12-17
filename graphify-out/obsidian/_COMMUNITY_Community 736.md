@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 736
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[additionalProperties_5]] - code - config/inbound-edge/schema.json
-- [[daily_calls]] - code - config/inbound-edge/schema.json
-- [[daily_delegations]] - code - config/inbound-edge/schema.json
-- [[limits]] - code - config/inbound-edge/schema.json
-- [[maximum_4]] - code - config/inbound-edge/schema.json
-- [[maximum_5]] - code - config/inbound-edge/schema.json
-- [[maximum_6]] - code - config/inbound-edge/schema.json
-- [[minimum_3]] - code - config/inbound-edge/schema.json
-- [[minimum_4]] - code - config/inbound-edge/schema.json
-- [[minimum_5]] - code - config/inbound-edge/schema.json
-- [[per_client_per_minute]] - code - config/inbound-edge/schema.json
-- [[properties_4]] - code - config/inbound-edge/schema.json
-- [[required_4]] - code - config/inbound-edge/schema.json
-- [[type_32]] - code - config/inbound-edge/schema.json
-- [[type_33]] - code - config/inbound-edge/schema.json
-- [[type_34]] - code - config/inbound-edge/schema.json
-- [[type_35]] - code - config/inbound-edge/schema.json
+- [[Guardrails_13]] - document - .cursor/agents/i-crpr.md
+- [[Invocation_7]] - document - .cursor/agents/i-crpr.md
+- [[Role_85]] - document - .cursor/agents/i-crpr.md
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 0 — Pre-flight checks_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 1 — Check for an in-progress merge_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 2 — Merge without committing_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 3 — Audit the pending merge_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 3a — Present and resolve confirmed regressions_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 3b — Re-audit to confirm clean_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 3c — Commit the merge_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 4 — Push the branch_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 5 — Generate the PR description_2]] - document - .cursor/agents/i-crpr.md
+- [[Step 6 — Create the PR_2]] - document - .cursor/agents/i-crpr.md
+- [[i-crpr_1]] - document - .cursor/agents/i-crpr.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_736
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 784]]
-- 1 edge to [[_COMMUNITY_Community 1819]]
-- 1 edge to [[_COMMUNITY_Community 1821]]
-
-## Top bridge nodes
-- [[properties_4]] - degree 6, connects to 2 communities
-- [[limits]] - degree 5, connects to 1 community

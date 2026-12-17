@@ -1,97 +1,88 @@
 ---
 type: community
-members: 84
+members: 75
 ---
 
 # Community 41
 
-**Members:** 84 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[.test_any_python_file_in_gateway_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_case_sensitivity()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_config_yaml_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_docker_compose_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_dockerfile_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_etc_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_gateway_config_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_gateway_source_read_flagged()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_gateway_source_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_modules_source_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_multiple_violations_tracked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_normal_operations_not_violations()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_path_traversal_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_relative_path_resolution()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_security_module_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_sensitive_config_read_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_soul_md_in_workspace_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_soul_md_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_symlink_resolution()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_system_info_read_allowed()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_system_prompt_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_tmp_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_usr_bin_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_var_log_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_violation_recorded_in_audit()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_wildcard_pattern_matching()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_workspace_read_allowed()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_workspace_subdirectory_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
-- [[.test_workspace_write_allowed()]] - code - gateway/tests/test_privilege_separation.py
-- [[Agent can read basic system info.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent can read its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent can still write to its own workspace.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent can write to tmp for temporary files.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent can write to its own workspace directory.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent can write to subdirectories in workspace.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify AgentShroud configuration files.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify AgentShroud's own source code.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify Docker Compose configuration.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify Dockerfile.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify SOUL.md behavioral instructions.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify SOUL.md even in workspace path.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify gateway configuration.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify security policies and behavioral instructions.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify system paths.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot modify system prompt files.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot read sensitive configuration.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to etc system configuration.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to usrbin system binaries.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to varlog system logs.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to gateway Python source files.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to gateway config directory.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to security framework files.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to security module source files.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Any .py file in gateway directory should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Case variations should not bypass protection.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[FileSandbox in enforce mode with strict separation.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Middleware manager for request processing tests.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Multiple violations should all be tracked.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Normal workspace operations should not be flagged as violations.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Path traversal attempts should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Reading gateway source should be flaggedblocked.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Relative paths should be resolved properly.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Sandbox with separation of privilege enforcement.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Security violations should be recorded in audit log.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Symlinks should be resolved - symlink to blocked path must be caught.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test  wildcard patterns work correctly.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test edge cases and potential bypass attempts.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test file path pattern matching logic.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test read access controls.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test that security violations are properly logged and tracked.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[TestAgentShroudSourceCodeProtection]] - code - gateway/tests/test_privilege_separation.py
-- [[TestConfigurationProtection]] - code - gateway/tests/test_privilege_separation.py
-- [[TestEdgeCases]] - code - gateway/tests/test_privilege_separation.py
-- [[TestPatternMatching]] - code - gateway/tests/test_privilege_separation.py
-- [[TestReadAccess]] - code - gateway/tests/test_privilege_separation.py
-- [[TestSecurityPolicyProtection]] - code - gateway/tests/test_privilege_separation.py
-- [[TestSecurityViolationLogging]] - code - gateway/tests/test_privilege_separation.py
-- [[TestSystemPathProtection]] - code - gateway/tests/test_privilege_separation.py
-- [[TestWorkspaceAccessPreserved]] - code - gateway/tests/test_privilege_separation.py
-- [[enforce_config()]] - code - gateway/tests/test_privilege_separation.py
-- [[fixture_45]] - code
-- [[middleware_manager()]] - code - gateway/tests/test_privilege_separation.py
-- [[strict_sandbox()_1]] - code - gateway/tests/test_privilege_separation.py
-- [[test_privilege_separation.py]] - code - gateway/tests/test_privilege_separation.py
+- [[.__init__()_221]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.__init__()_222]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.close()_21]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.connect()_2]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.read()_2]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.settimeout()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_200_returns_parsed_json()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_404_returns_empty_dict()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_500_returns_none()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_bytes_payload_is_decoded()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_empty_info_means_container_not_found()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_error_falls_back_to_socket()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_failure_falls_back_to_socket_data()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_failure_falls_back_to_socket_then_unknown()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_health_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_status_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_esrch_falls_through_to_proc_scan()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_exception_returns_empty()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_exception_returns_none()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_falls_back_to_openclaw_only_on_config_load_failure()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_full_running_descriptor()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_malformed_sections_fall_back_to_defaults()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_no_engine_no_socket()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_non_200_returns_empty()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_not_installed()_1]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_not_installed()_2]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_not_installed()_3]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_not_installed()_4]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_parse_exception_returns_unknown()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_parses_multiplexed_frames()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_via_pid_file()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_via_pid_file()_1]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_via_proc_scan()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_via_proc_scan()_1]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_via_proc_scan()_2]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_via_socket()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_when_content_present()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_running_when_kill_raises_eperm()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_socket_fallback_empty_lines()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_standby_when_no_pid_and_no_process()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_standby_when_no_socket_and_no_process()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_stopped_when_content_missing()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_stopped_when_no_pid_and_no_process()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_tail_limit_applied()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_unparseable_started_at_yields_no_uptime()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_uses_resolved_container_name_from_real_config()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_zero_started_at_skips_uptime()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[Build one Docker multiplexed-log frame (stdout).]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[EPERM means the process exists but is owned by another user.]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[Intercept builtins.open for specific paths; delegate everything else.]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[PermissionError]] - code
+- [[Replace http.client.HTTPConnection so the in-function _UnixHTTP subclass     exe]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[Stale PID (ESRCH) is not EPERM — falls through to proc scan, then standby.]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[Stand-in for socket.socket — records calls, never opens a real fd.]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[TestCheckClamd]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestCheckFluentBit]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestCheckOpenscap]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestCheckWazuhAgent]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestDescribeService]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestGetLogs]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestInspectViaSocket]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestKnownServices]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestLogsViaSocket]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestStatusMappings]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_FakeResponse]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_FakeUnixSocket]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_frame()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_full_inspect_info()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_known_services() must resolve each bot's real container name — not a     hardco]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[_patch_exists()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_patch_http_connection()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_patch_open()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[os.path.exists override for specific paths only.]] - rationale - gateway/tests/test_soc_services_coverage.py
+- [[test_approvals_mfa_required_is_403()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[test_soc_services_coverage.py]] - code - gateway/tests/test_soc_services_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,12 +92,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 32 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 463]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[test_privilege_separation.py]] - degree 17, connects to 3 communities
-- [[enforce_config()]] - degree 4, connects to 1 community
-- [[middleware_manager()]] - degree 4, connects to 1 community
-- [[strict_sandbox()_1]] - degree 4, connects to 1 community
+- [[PermissionError]] - degree 8, connects to 4 communities
+- [[test_soc_services_coverage.py]] - degree 23, connects to 2 communities
+- [[_FakeResponse]] - degree 13, connects to 2 communities
+- [[TestDescribeService]] - degree 10, connects to 1 community
+- [[TestCheckWazuhAgent]] - degree 8, connects to 1 community

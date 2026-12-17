@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 734
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect_9]] - document - .agents/skills/atlas/SKILL.md
-- [[CPA Curriculum Frontmatter Addition_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Coverage Types_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Episode Closing_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Exam Weight Integration_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Gleim Unit Mapping_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Input Requirements_78]] - document - .agents/skills/atlas/SKILL.md
-- [[Mandatory Acronym Expansion_6]] - document - .agents/skills/atlas/SKILL.md
-- [[OKE Channel — CPA Exam Context_6]] - document - .agents/skills/atlas/SKILL.md
-- [[Output Format_112]] - document - .agents/skills/atlas/SKILL.md
-- [[Persona_62]] - document - .agents/skills/atlas/SKILL.md
-- [[Quality Checklist_70]] - document - .agents/skills/atlas/SKILL.md
-- [[Role_287]] - document - .agents/skills/atlas/SKILL.md
-- [[System Prompt_62]] - document - .agents/skills/atlas/SKILL.md
-- [[User Prompt Template_30]] - document - .agents/skills/atlas/SKILL.md
-- [[User Prompt Template — OKE Channel_6]] - document - .agents/skills/atlas/SKILL.md
-- [[atlasSKILL]] - document - .agents/skills/atlas/SKILL.md
+- [[Check A — Substantive change on the losing side_2]] - document - .cursor/agents/i-ab.md
+- [[Check B — Tied to a real ticket_2]] - document - .cursor/agents/i-ab.md
+- [[Check C — Still broken at HEAD (not self-healed)_2]] - document - .cursor/agents/i-ab.md
+- [[Guardrails_12]] - document - .cursor/agents/i-ab.md
+- [[Invocation Forms_2]] - document - .cursor/agents/i-ab.md
+- [[Jira  PR Comment Format_2]] - document - .cursor/agents/i-ab.md
+- [[Role_81]] - document - .cursor/agents/i-ab.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_2]] - document - .cursor/agents/i-ab.md
+- [[Step 1 — Verify the script exists_2]] - document - .cursor/agents/i-ab.md
+- [[Step 2 — Determine the target_2]] - document - .cursor/agents/i-ab.md
+- [[Step 3 — Run the audit script_2]] - document - .cursor/agents/i-ab.md
+- [[Step 4 — Triage each finding_2]] - document - .cursor/agents/i-ab.md
+- [[Step 5 — Classify findings_2]] - document - .cursor/agents/i-ab.md
+- [[Step 6 — Output the report_2]] - document - .cursor/agents/i-ab.md
+- [[i-ab_1]] - document - .cursor/agents/i-ab.md
 
 ## Live Query (requires Dataview plugin)
 

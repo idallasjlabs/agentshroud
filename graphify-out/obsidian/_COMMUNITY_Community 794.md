@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 794
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Configuration  Environment Variables_4]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Function Details_10]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Key Differences from DockerEngine]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.__init__(cli)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine._detect_compose()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.compose_up(file, detach)  compose_down(file)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.generate_systemd(name)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.health_check()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.ps(all)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[PodmanEngine.run(image, name, , volumes, ...)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Purpose_13]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Related_12]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[Responsibilities_12]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[podman_engine.py_1]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
-- [[podman_engine.py]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[.test_five_all_sdl_configs_present()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_one_baseline_no_configs()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_returns_false_on_import_error()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.test_returns_true_when_attr_set()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestAppStateHas_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[TestScoreSecureDevelopment_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[clean_clamav()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[clean_falco()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[clean_openscap_with_zero_fails()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[clean_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[not_run_clamav()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[not_run_falco()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[not_run_openscap()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[not_run_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[test_scorecard_scoring.py]] - code - gateway/tests/test_scorecard_scoring.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +30,20 @@ members: 16
 TABLE source_file, type FROM #community/Community_794
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 795]]
+- 2 edges to [[_COMMUNITY_Community 1156]]
+- 2 edges to [[_COMMUNITY_Community 1337]]
+- 1 edge to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 1716]]
+- 1 edge to [[_COMMUNITY_Community 1575]]
+- 1 edge to [[_COMMUNITY_Community 1717]]
+- 1 edge to [[_COMMUNITY_Community 1400]]
+- 1 edge to [[_COMMUNITY_Community 1718]]
+- 1 edge to [[_COMMUNITY_Community 1576]]
+- 1 edge to [[_COMMUNITY_Community 1761]]
+- 1 edge to [[_COMMUNITY_Community 1401]]
+
+## Top bridge nodes
+- [[test_scorecard_scoring.py]] - degree 27, connects to 12 communities

@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 649
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[1. Check MCP Configuration_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[2. Test GitHub MCP Server_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[3. Test Atlassian MCP Server_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[4. Test AWS API MCP Server_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Common Issues & Fixes_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Capabilities_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Diagnostic Workflow_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue AWS credentials not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Atlassian OAuth token expired_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue Docker not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue GitHub MCP authentication failed_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue npx not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Issue uvx not found_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Output Format_99]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Related Skills_117]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Role_256]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_4]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[When to Invoke_20]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
-- [[hermesskillsi-mcpm-doctorSKILL]] - document - docker/config/hermes/skills/i-mcpm-doctor/SKILL.md
+- [[Follow-up (within 48 hours)_3]] - document - .github/agents/i-production.agent.md
+- [[Glue Job Rollback_3]] - document - .github/agents/i-production.agent.md
+- [[Immediate (within 2 hours)_3]] - document - .github/agents/i-production.agent.md
+- [[Incident Response Workflow_3]] - document - .github/agents/i-production.agent.md
+- [[Phase 1 ASSESS (Max 5 minutes)_3]] - document - .github/agents/i-production.agent.md
+- [[Phase 2 COMMUNICATE (Concurrent with assess)_3]] - document - .github/agents/i-production.agent.md
+- [[Phase 3 MITIGATE (Rollback First!)_3]] - document - .github/agents/i-production.agent.md
+- [[Post-Incident_3]] - document - .github/agents/i-production.agent.md
+- [[Post-Mortem Template_3]] - document - .github/agents/i-production.agent.md
+- [[RDS Rollback (Point-in-Time or Snapshot)_3]] - document - .github/agents/i-production.agent.md
+- [[Role_136]] - document - .github/agents/i-production.agent.md
+- [[S3 Data Rollback_3]] - document - .github/agents/i-production.agent.md
+- [[Severity Matrix_3]] - document - .github/agents/i-production.agent.md
+- [[Skill Incident Response (INCIDENT)_3]] - document - .github/agents/i-production.agent.md
+- [[Step Function Rollback_3]] - document - .github/agents/i-production.agent.md
+- [[Zabbix Rollback_3]] - document - .github/agents/i-production.agent.md
+- [[i-production.agent]] - document - .github/agents/i-production.agent.md
 
 ## Live Query (requires Dataview plugin)
 

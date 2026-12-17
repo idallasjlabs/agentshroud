@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 672
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[1. Check MCP Configuration_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[2. Test GitHub MCP Server_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[3. Test Atlassian MCP Server_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[4. Test AWS API MCP Server_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Common Issues & Fixes_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Diagnostic Capabilities_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Diagnostic Workflow_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Issue AWS credentials not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Issue Atlassian OAuth token expired_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Issue Docker not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Issue GitHub MCP authentication failed_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Issue npx not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Issue uvx not found_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Output Format_100]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Related Skills_132]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Role_260]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_5]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[When to Invoke_21]] - document - .github/agents/i-mcpm-doctor.agent.md
-- [[i-mcpm-doctor.agent]] - document - .github/agents/i-mcpm-doctor.agent.md
+- [[Additional Options]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Downloads directory]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Editor for composing]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Folder Aliases]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Gmail Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Himalaya Configuration Reference]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Minimal IMAP + SMTP Setup]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Multiple Accounts_1]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Notmuch Backend (local mail)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[OAuth2 Authentication (for providers that support it)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Password Options]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Password from command (recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Raw password (testing only, not recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[Signature]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[System keyring (requires keyring feature)]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[configuration]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[iCloud Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
 
 ## Live Query (requires Dataview plugin)
 

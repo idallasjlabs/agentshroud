@@ -8,9 +8,10 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[Guardrails_29]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Invocation_13]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[Role_205]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Guardrails_38]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Invocation_22]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[Role_263]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
+- [[SKILL_153]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
 - [[Step 0 — Pre-flight checks_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
 - [[Step 1 — Check for an in-progress merge_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
@@ -22,7 +23,6 @@ members: 15
 - [[Step 4 — Push the branch_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
 - [[Step 5 — Generate the PR description_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
 - [[Step 6 — Create the PR_7]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
-- [[openclawskillsi-crprSKILL]] - document - docker/config/openclaw/skills/i-crpr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

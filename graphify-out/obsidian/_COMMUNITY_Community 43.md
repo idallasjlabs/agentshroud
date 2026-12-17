@@ -1,94 +1,89 @@
 ---
 type: community
-members: 81
+members: 76
 ---
 
 # Community 43
 
-**Members:** 81 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[.__init__()_223]] - code - gateway/proxy/a2a_proxy.py
-- [[.__init__()_226]] - code - gateway/tests/test_a2a_proxy.py
-- [[.__init__()_227]] - code - gateway/tests/test_a2a_proxy.py
-- [[.__init__()_228]] - code - gateway/tests/test_a2a_proxy.py
-- [[._audit()_1]] - code - gateway/proxy/a2a_proxy.py
-- [[._record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
-- [[.extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
-- [[.forward()_3]] - code - gateway/tests/test_a2a_proxy.py
-- [[.log_event()_2]] - code - gateway/tests/test_a2a_proxy.py
-- [[.parse_jsonrpc_request()]] - code - gateway/proxy/a2a_proxy.py
-- [[.process_agent_card_request()]] - code - gateway/proxy/a2a_proxy.py
-- [[.process_inbound_request()]] - code - gateway/proxy/a2a_proxy.py
-- [[.resolve_peer_id()]] - code - gateway/proxy/a2a_proxy.py
-- [[A SendMessage containing PII must have it redacted in what's forwarded to…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A filedata Part must not be silently dropped or mis-scanned as text — it's…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A freshly-constructed, un-set result must default to blocked, not allowed — a…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A message with MULTIPLE text parts must not leave a second, unredacted text…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[A2AProxy]] - code - gateway/proxy/a2a_proxy.py
-- [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
-- [[An unparseable request must be rejected through the same…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Any_87]] - code
-- [[Flatten an A2A Message's `parts` array to plain text for PII scanning. Returns…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[GET .well-knownagent-card.json must pass through with NO authpeer…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[GET .well-knownagent-card.json — never policy-gated (the A2A spec requires…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Parse a JSON-RPC 2.0 A2A request body into methodtask_id callback_url. Raises…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[ParsedA2ARequest]] - code - gateway/proxy/a2a_proxy.py
-- [[Pre-1.0 peers send lowercasepath-style method names — Hermes accepts both for…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Record a typed violation against the peer's trust score for the two…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Records what it was asked to forward; returns a canned response.]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Resolve peer identity from the Authorization Bearer token. Never falls back to…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Result of proxying a single inbound A2A request.]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Return a copy of raw_body with the first text Part's content replaced by the…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Terminates inbound A2A HTTP requests, enforces policy, forwards. Usage proxy…]] - rationale - gateway/proxy/a2a_proxy.py
-- [[Tests for the A2A (Agent-to-Agent) inbound proxy interceptor (SCRUM-129).…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[Token comparison must not leak timing information — same guarantee as Hermes's…]] - rationale - gateway/tests/test_a2a_proxy.py
-- [[_Event]] - code - gateway/tests/test_a2a_proxy.py
-- [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
-- [[_StubForwarder_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
-- [[_jsonrpc()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
-- [[a2a_proxy.py]] - code - gateway/proxy/a2a_proxy.py
-- [[asyncio_88]] - code
-- [[fixture_141]] - code
-- [[forwarder()_1]] - code - gateway/tests/test_a2a_proxy.py
-- [[proxy()_3]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_agent_card_discovery_is_never_policy_gated()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_agent_card_discovery_is_still_audited()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_concatenates_text_parts()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_empty_message_returns_empty_string()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_flags_binary_parts_without_scanning_them()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_handles_missing_parts_key()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_extract_text_skips_non_dict_entries_in_parts()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_accepts_legacy_path_style_method_alias()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_extracts_callback_url_from_set_push_config()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_extracts_method_and_task_id_from_send_message()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_extracts_task_id_from_get_task()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_missing_method_field_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_non_dict_body_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_tolerates_non_dict_params()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_parse_jsonrpc_unknown_method_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_malformed_body_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_task_ownership_violation_blocked()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_process_inbound_request_unknown_token_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_proxy_result_defaults_are_safe()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_redact_message_text_clears_all_text_parts_not_just_the_first()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_from_known_bearer_token()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_malformed_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_missing_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_unknown_token_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_uses_constant_time_comparison()]] - code - gateway/tests/test_a2a_proxy.py
-- [[test_resolve_peer_id_whitespace_only_token_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
+- [[.test_block_cascade_blocks_followup_fragment()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_access_not_configured_user_id_leakage_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_agent_failed_prefix_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_high_risk_leakage_text_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_pairing_code_leakage_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_outbound_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_outbound_overlength_blocked_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_payload_with_draft_field_is_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_forward_to_telegram_handles_http_error_non_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_forward_to_telegram_returns_http_error_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_form_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_without_content_type_empty_text_with_content_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_hyphen_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_underscore_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_no_reply_tool_token_is_rewritten_to_wait_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_ollama_tools_unsupported_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_outbound_pipeline_called_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_plain_no_reply_token_in_multiline_markdown_fence_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_duplicate_no_reply_messages_return_deterministic_reply()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_tool_call_json_with_zero_width_chars_is_suppressed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_domain_with_invalid_chars_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_filename_reference_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_internal_suffix_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_invalid_host_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_is_rewritten_to_actionable_guidance()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_malformed_hyphen_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_non_standard_port_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_url_with_backslashes_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_sanitize_reason_hides_internal_paths()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_form_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[A blocked fragment should cascade-block immediate follow-up chunks.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Backslash-containing URLs should be rejected to avoid parser confusion.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator agent-failed prefix should normalize to protected unavailable notic]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator outbound text with raw filetrace leakage markers should be blocked]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should never receive pairing codes or pairing approval commands.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should not receive telegram user-id enrollment leakage text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Domains containing invalid hostname characters must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embeddingprovider memory errors should also be rewritten for urlencoded payload]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Filename-like references must not be interpreted as egress domains.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form message should keep non-healthcheck SKILL.md sandbox text unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload using draft field should still suppress tool-call JSON.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[HTTPError JSON payloads should be returned as structured API responses.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck SKILL.md sandbox errors should rewrite when form payload uses messag]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck SKILL.md sandbox errors should rewrite when payload uses message fie]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Hyphenated embedding-provider wording should still trigger rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[If the pipeline crashes on a form payload, non-owner messages must be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Internal pseudo-TLD hosts should be rejected from approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON content field should keep healthcheck sandbox text unchanged when SKILL]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON message field should keep healthcheck SKILL.md text unchanged when sandbox]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON message field should keep non-healthcheck SKILL.md sandbox text unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Malformed domain labels should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass content filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass draft filtering for collaborat]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass message filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Multiline fenced NO_REPLY token should still normalize.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[NO_REPLY tool JSON should be converted into a user-safe wait message.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Non-JSON HTTPError payloads should still produce a safe fallback dict.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Non-domain hosts should not queue egress approval requests.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Obfuscated tool-call JSON should still be normalized and suppressed.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Over-length form messages to non-owners must be blocked like JSON ones.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Pure web_fetch tool-call JSON should be rewritten to user guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw model capability errors should be rewritten to actionable guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Repeated NO_REPLY payloads should still return deterministic non-empty replies.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundPipelineIntegration]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests that _filter_outbound calls the full security pipeline.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Underscore-delimited embedding_provider wording should still trigger rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[User-facing block reasons should not expose modules or file paths.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[When pipeline is set, process_outbound must be called on outbound messages.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[web_fetch approvals should not queue for non-standard destination ports.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -98,16 +93,112 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 430]]
-- 7 edges to [[_COMMUNITY_Community 180]]
-- 3 edges to [[_COMMUNITY_Community 1019]]
-- 3 edges to [[_COMMUNITY_Community 577]]
-- 2 edges to [[_COMMUNITY_Community 188]]
+- 60 edges to [[_COMMUNITY_Community 51]]
+- 57 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 2208]]
+- 1 edge to [[_COMMUNITY_Community 2072]]
+- 1 edge to [[_COMMUNITY_Community 2201]]
+- 1 edge to [[_COMMUNITY_Community 2071]]
+- 1 edge to [[_COMMUNITY_Community 2067]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_Community 2066]]
+- 1 edge to [[_COMMUNITY_Community 2065]]
+- 1 edge to [[_COMMUNITY_Community 2068]]
+- 1 edge to [[_COMMUNITY_Community 2070]]
+- 1 edge to [[_COMMUNITY_Community 2063]]
+- 1 edge to [[_COMMUNITY_Community 2205]]
+- 1 edge to [[_COMMUNITY_Community 2204]]
+- 1 edge to [[_COMMUNITY_Community 2203]]
+- 1 edge to [[_COMMUNITY_Community 2202]]
+- 1 edge to [[_COMMUNITY_Community 2206]]
+- 1 edge to [[_COMMUNITY_Community 2162]]
+- 1 edge to [[_COMMUNITY_Community 2163]]
+- 1 edge to [[_COMMUNITY_Community 2164]]
+- 1 edge to [[_COMMUNITY_Community 2152]]
+- 1 edge to [[_COMMUNITY_Community 2143]]
+- 1 edge to [[_COMMUNITY_Community 2199]]
+- 1 edge to [[_COMMUNITY_Community 2107]]
+- 1 edge to [[_COMMUNITY_Community 2113]]
+- 1 edge to [[_COMMUNITY_Community 2114]]
+- 1 edge to [[_COMMUNITY_Community 2198]]
+- 1 edge to [[_COMMUNITY_Community 2079]]
+- 1 edge to [[_COMMUNITY_Community 2099]]
+- 1 edge to [[_COMMUNITY_Community 2105]]
+- 1 edge to [[_COMMUNITY_Community 2112]]
+- 1 edge to [[_COMMUNITY_Community 2100]]
+- 1 edge to [[_COMMUNITY_Community 2116]]
+- 1 edge to [[_COMMUNITY_Community 2073]]
+- 1 edge to [[_COMMUNITY_Community 2115]]
+- 1 edge to [[_COMMUNITY_Community 2151]]
+- 1 edge to [[_COMMUNITY_Community 2187]]
+- 1 edge to [[_COMMUNITY_Community 2149]]
+- 1 edge to [[_COMMUNITY_Community 2124]]
+- 1 edge to [[_COMMUNITY_Community 2171]]
+- 1 edge to [[_COMMUNITY_Community 2179]]
+- 1 edge to [[_COMMUNITY_Community 2102]]
+- 1 edge to [[_COMMUNITY_Community 2108]]
+- 1 edge to [[_COMMUNITY_Community 2103]]
+- 1 edge to [[_COMMUNITY_Community 2110]]
+- 1 edge to [[_COMMUNITY_Community 2109]]
+- 1 edge to [[_COMMUNITY_Community 2104]]
+- 1 edge to [[_COMMUNITY_Community 2212]]
+- 1 edge to [[_COMMUNITY_Community 2117]]
+- 1 edge to [[_COMMUNITY_Community 2077]]
+- 1 edge to [[_COMMUNITY_Community 2087]]
+- 1 edge to [[_COMMUNITY_Community 2101]]
+- 1 edge to [[_COMMUNITY_Community 2211]]
+- 1 edge to [[_COMMUNITY_Community 2216]]
+- 1 edge to [[_COMMUNITY_Community 2118]]
+- 1 edge to [[_COMMUNITY_Community 2064]]
+- 1 edge to [[_COMMUNITY_Community 2192]]
+- 1 edge to [[_COMMUNITY_Community 2193]]
+- 1 edge to [[_COMMUNITY_Community 2195]]
+- 1 edge to [[_COMMUNITY_Community 2197]]
+- 1 edge to [[_COMMUNITY_Community 2196]]
+- 1 edge to [[_COMMUNITY_Community 2215]]
+- 1 edge to [[_COMMUNITY_Community 2159]]
+- 1 edge to [[_COMMUNITY_Community 2158]]
+- 1 edge to [[_COMMUNITY_Community 2155]]
+- 1 edge to [[_COMMUNITY_Community 2154]]
+- 1 edge to [[_COMMUNITY_Community 2153]]
+- 1 edge to [[_COMMUNITY_Community 2157]]
+- 1 edge to [[_COMMUNITY_Community 2161]]
+- 1 edge to [[_COMMUNITY_Community 2194]]
+- 1 edge to [[_COMMUNITY_Community 2166]]
+- 1 edge to [[_COMMUNITY_Community 2167]]
+- 1 edge to [[_COMMUNITY_Community 2168]]
+- 1 edge to [[_COMMUNITY_Community 2172]]
+- 1 edge to [[_COMMUNITY_Community 2169]]
+- 1 edge to [[_COMMUNITY_Community 2170]]
+- 1 edge to [[_COMMUNITY_Community 2184]]
+- 1 edge to [[_COMMUNITY_Community 2188]]
+- 1 edge to [[_COMMUNITY_Community 2189]]
+- 1 edge to [[_COMMUNITY_Community 2165]]
+- 1 edge to [[_COMMUNITY_Community 2190]]
+- 1 edge to [[_COMMUNITY_Community 2180]]
+- 1 edge to [[_COMMUNITY_Community 2191]]
+- 1 edge to [[_COMMUNITY_Community 2181]]
+- 1 edge to [[_COMMUNITY_Community 2178]]
+- 1 edge to [[_COMMUNITY_Community 2213]]
+- 1 edge to [[_COMMUNITY_Community 2200]]
+- 1 edge to [[_COMMUNITY_Community 2106]]
+- 1 edge to [[_COMMUNITY_Community 2111]]
+- 1 edge to [[_COMMUNITY_Community 2209]]
+- 1 edge to [[_COMMUNITY_Community 2210]]
+- 1 edge to [[_COMMUNITY_Community 2214]]
+- 1 edge to [[_COMMUNITY_Community 2207]]
+- 1 edge to [[_COMMUNITY_Community 2122]]
+- 1 edge to [[_COMMUNITY_Community 2134]]
+- 1 edge to [[_COMMUNITY_Community 2139]]
+- 1 edge to [[_COMMUNITY_Community 2144]]
+- 1 edge to [[_COMMUNITY_Community 2146]]
+- 1 edge to [[_COMMUNITY_Community 2150]]
 
 ## Top bridge nodes
-- [[a2a_proxy.py]] - degree 13, connects to 4 communities
-- [[A2AProxy]] - degree 58, connects to 3 communities
-- [[test_a2a_proxy.py]] - degree 51, connects to 3 communities
-- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - degree 9, connects to 2 communities
-- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - degree 8, connects to 2 communities
+- [[TestOutboundPipelineIntegration]] - degree 188, connects to 102 communities
+- [[.test_outbound_pipeline_called_when_available()]] - degree 4, connects to 2 communities
+- [[.test_form_outbound_fails_closed_for_non_owner()]] - degree 4, connects to 2 communities
+- [[.test_form_outbound_overlength_blocked_for_non_owner()]] - degree 4, connects to 2 communities
+- [[.test_block_cascade_blocks_followup_fragment()]] - degree 4, connects to 2 communities

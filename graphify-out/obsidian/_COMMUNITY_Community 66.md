@@ -1,81 +1,71 @@
 ---
 type: community
-members: 68
+members: 58
 ---
 
 # Community 66
 
-**Members:** 68 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[.test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_clean_when_installed_but_no_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_infected_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_not_run_when_no_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[Apply mandatory gate overrides to domain scores. Returns updated scores dict.…]] - rationale - gateway/security/scanner_integration.py
-- [[Generate a summary dict suitable for the health report. Args alerts List of…_1]] - rationale - gateway/security/wazuh_client.py
-- [[Read and return the Docker daemon config from daemon.json, or {} if unavailable.]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if app_state has a non-None attribute with the given name.]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if clamd Unix socket tmpclamd.ctl is connectable.]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if running inside a Docker container (.dockerenv present).]] - rationale - gateway/security/scanner_integration.py
-- [[Return True if the named Docker container is currently in 'running' state. Uses…]] - rationale - gateway/security/scanner_integration.py
-- [[Return docker-compose.yml text for containerized-deployment evidence checks.]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest ClamAV scan summary from saved reports. When ClamAV is installed…]] - rationale - gateway/security/scanner_integration.py
-- [[Return scriptssecurity-scan.sh text, or empty string.]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 13 Identity & Authentication (0-5). IEC 62443 FR1. 1=API token…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 14 Access Control & Authorization (0-5). IEC 62443 FR2. 1=role…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 15 Data Confidentiality & Encryption (0-5). IEC 62443 FR4. 1=TLS…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 16 Resource Availability & Limits (0-5). IEC 62443 FR7. 1=memory…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 17 Image Signing & Provenance (0-5). NIST 800-190 §3.1. 0=no…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 18 Registry Security (0-5). NIST 800-190 §3.2. 0=public registry,…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 19 Host OS Hardening (0-5). NIST 800-190 §3.5. 0=no info,…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 20 Docker Daemon Configuration (0-5). CIS Sections 2 & 3.…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 22 Prompt Injection Defense (0-5). OWASP ASI-07, MITRE AML.T0051.…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 23 Agent Goal & Behavior Integrity (0-5). OWASP ASI-01, NIST AI…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 24 Tool Use Safety & Validation (0-5). OWASP ASI-02, CSA MAESTRO.…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 25 Least Agency Enforcement (0-5). OWASP ASI-05, NIST AI Agent…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 26 Agent Identity & NHI (0-5). OWASP ASI-09, NIST AI Agent…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 27 Memory Integrity (0-5). OWASP ASI-08, MITRE ATLAS.…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 28 Inter-Agent Trust & Orchestration Security (0-5). OWASP…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 30 AI Observability & Audit Trail (0-5). NIST AI RMF MEASURE, IEC…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 31 Human-in-the-Loop Controls (0-5). NIST AI RMF MANAGE, ISO…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 32 Rogue Agent Containment & Killswitch (0-5). OWASP ASI-03, CSA…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 33 Data Exfiltration Prevention (0-5). OWASP ASI-06, MITRE ATLAS,…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 7 Network Segmentation (0-5). 3=Docker network architecture…]] - rationale - gateway/security/scanner_integration.py
-- [[TestGetClamavSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreNetworkSegmentation_1]] - code - gateway/tests/test_scanner_integration.py
-- [[_app_state_has()]] - code - gateway/security/scanner_integration.py
-- [[_evaluate_mandatory_gates()]] - code - gateway/security/scanner_integration.py
-- [[_is_clamd_running()]] - code - gateway/security/scanner_integration.py
-- [[_is_container_running()]] - code - gateway/security/scanner_integration.py
-- [[_is_containerized()]] - code - gateway/security/scanner_integration.py
-- [[_read_compose_text()]] - code - gateway/security/scanner_integration.py
-- [[_read_docker_daemon_config()]] - code - gateway/security/scanner_integration.py
-- [[_score_access_control_authorization()]] - code - gateway/security/scanner_integration.py
-- [[_score_agent_behavior_integrity()]] - code - gateway/security/scanner_integration.py
-- [[_score_agent_identity_nhi()]] - code - gateway/security/scanner_integration.py
-- [[_score_ai_observability()]] - code - gateway/security/scanner_integration.py
-- [[_score_data_confidentiality_encryption()]] - code - gateway/security/scanner_integration.py
-- [[_score_data_exfiltration_prevention()]] - code - gateway/security/scanner_integration.py
-- [[_score_docker_daemon_config()]] - code - gateway/security/scanner_integration.py
-- [[_score_host_os_hardening()]] - code - gateway/security/scanner_integration.py
-- [[_score_human_in_the_loop()]] - code - gateway/security/scanner_integration.py
-- [[_score_identity_authentication()]] - code - gateway/security/scanner_integration.py
-- [[_score_image_signing_provenance()]] - code - gateway/security/scanner_integration.py
-- [[_score_inter_agent_trust()]] - code - gateway/security/scanner_integration.py
-- [[_score_least_agency()]] - code - gateway/security/scanner_integration.py
-- [[_score_memory_integrity()]] - code - gateway/security/scanner_integration.py
-- [[_score_network_segmentation()]] - code - gateway/security/scanner_integration.py
-- [[_score_prompt_injection_defense()]] - code - gateway/security/scanner_integration.py
-- [[_score_registry_security()]] - code - gateway/security/scanner_integration.py
-- [[_score_resource_availability()]] - code - gateway/security/scanner_integration.py
-- [[_score_rogue_agent_containment()]] - code - gateway/security/scanner_integration.py
-- [[_score_tool_use_safety()]] - code - gateway/security/scanner_integration.py
-- [[_security_scan_sh_text()]] - code - gateway/security/scanner_integration.py
-- [[connect()_3]] - code - gateway/security/scanner_integration.py
-- [[generate_summary()_3]] - code - gateway/security/wazuh_client.py
-- [[get_clamav_summary()]] - code - gateway/security/scanner_integration.py
-- [[scanner_integration.py]] - code - gateway/security/scanner_integration.py
+- [[.test_affected_packages_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_cve_ids()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_header()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_package_names()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_severity_counts()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_error_report_shows_error_message()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_fixed_version_shown()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_alert_when_registry_current()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_telegram_send_when_no_token()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_error_on_github_api_failure()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_false_when_checked_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_false_when_file_missing()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_false_when_file_missing()_1]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_false_when_file_missing()_2]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_false_when_ingested_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_false_when_sent_yesterday()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_summary_without_token()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_true_when_checked_today()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_true_when_ingested_today()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_returns_true_when_sent_today()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_sends_alert_when_new_cves_found()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_sends_telegram_on_success()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_short_text_passes_through_unchanged()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_status_clean_when_no_critical_high()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_status_critical_when_critical_present()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_total_vulnerability_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_trivy_error_still_sends_error_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_truncates_over_length_text()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_zero_count_severity_omitted()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Background loop sends one CVE report per day at ``report_hour`` UTC.      Runs]] - rationale - gateway/security/daily_cve_report.py
+- [[Build a minimal parsed Trivy report.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Check if a Trivy report was already sent today (disk-based, secondary to _sent_d]] - rationale - gateway/security/daily_cve_report.py
+- [[Format a Trivy scan result into a Telegram-ready Markdown message.      Args]] - rationale - gateway/security/daily_cve_report.py
+- [[Generate a summary dict suitable for the health report.      Args         repor_1]] - rationale - gateway/security/trivy_report.py
+- [[Keep the alerted-advisory state file out of varlog in every test.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[Run a Trivy scan, format the report, and send via Telegram.      Args         b]] - rationale - gateway/security/daily_cve_report.py
+- [[Send a message via Telegram Bot API. Returns True on success.      ``text`` is d]] - rationale - gateway/security/daily_cve_report.py
+- [[TestAlreadyCheckedUpstreamToday]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestAlreadyIngestedGhsaToday]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestAlreadySentToday]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestFormatCveReport]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunAndSendCveReport]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunAndSendCveReportFailedDeliveryNotMarkedSent]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestRunUpstreamCveCheck]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestSendTelegramTruncation]] - code - gateway/tests/test_daily_cve_report.py
+- [[_already_sent_today()]] - code - gateway/security/daily_cve_report.py
+- [[_isolated_alert_state()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_make_error_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_make_report()]] - code - gateway/tests/test_daily_cve_report.py
+- [[_send_telegram()]] - code - gateway/security/daily_cve_report.py
+- [[cve_report_scheduler()]] - code - gateway/security/daily_cve_report.py
+- [[daily_cve_report.py]] - code - gateway/security/daily_cve_report.py
+- [[format_cve_report()]] - code - gateway/security/daily_cve_report.py
+- [[generate_summary()_2]] - code - gateway/security/trivy_report.py
+- [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
+- [[test_daily_cve_report.py]] - code - gateway/tests/test_daily_cve_report.py
+- [[trivy_report.py]] - code - gateway/security/trivy_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,28 +75,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 189]]
-- 13 edges to [[_COMMUNITY_Community 233]]
-- 8 edges to [[_COMMUNITY_Community 515]]
-- 6 edges to [[_COMMUNITY_Community 578]]
-- 5 edges to [[_COMMUNITY_Community 580]]
-- 4 edges to [[_COMMUNITY_Community 177]]
-- 3 edges to [[_COMMUNITY_Community 1400]]
-- 3 edges to [[_COMMUNITY_Community 1401]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 1097]]
-- 2 edges to [[_COMMUNITY_Community 516]]
-- 2 edges to [[_COMMUNITY_Community 803]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 872]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 1322]]
-- 1 edge to [[_COMMUNITY_Community 1174]]
-- 1 edge to [[_COMMUNITY_Community 220]]
+- 11 edges to [[_COMMUNITY_Community 440]]
+- 10 edges to [[_COMMUNITY_Community 342]]
+- 5 edges to [[_COMMUNITY_Community 675]]
+- 5 edges to [[_COMMUNITY_Community 277]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 676]]
+- 3 edges to [[_COMMUNITY_Community 784]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 711]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1097]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 580]]
+- 1 edge to [[_COMMUNITY_Community 516]]
+- 1 edge to [[_COMMUNITY_Community 929]]
+- 1 edge to [[_COMMUNITY_Community 1395]]
+- 1 edge to [[_COMMUNITY_Community 1550]]
+- 1 edge to [[_COMMUNITY_Community 1245]]
 
 ## Top bridge nodes
-- [[scanner_integration.py]] - degree 71, connects to 17 communities
-- [[generate_summary()_3]] - degree 13, connects to 7 communities
-- [[get_clamav_summary()]] - degree 12, connects to 4 communities
-- [[_score_network_segmentation()]] - degree 9, connects to 2 communities
-- [[_evaluate_mandatory_gates()]] - degree 6, connects to 2 communities
+- [[test_daily_cve_report.py]] - degree 34, connects to 11 communities
+- [[daily_cve_report.py]] - degree 27, connects to 9 communities
+- [[run_and_send_cve_report()]] - degree 16, connects to 5 communities
+- [[trivy_report.py]] - degree 8, connects to 4 communities
+- [[generate_summary()_2]] - degree 8, connects to 3 communities

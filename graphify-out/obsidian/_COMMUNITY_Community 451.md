@@ -1,38 +1,35 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 451
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[After Phase 3A3B]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Before Phase 3A]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Container Status]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Created (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Deployment Readiness]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Development Environment_1]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Disconnect Mode]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Files ModifiedCreated]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Freeze Mode]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Kill Switch Testing]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Manual Testing (Next Session)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Modified (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Next Steps (Not in Phase 3A3B)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[OpenClaw Bot Logs (Recent)]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3A Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3A.8 Note DM Policy]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3A3B Implementation Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Phase 3B.1 Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Production Environment]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Remaining Work]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Security Improvements Delivered]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Security Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Shutdown Mode]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[Testing Recommendations]] - document - docs/security/VERIFICATION_RESULTS.md
-- [[VERIFICATION_RESULTS]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[.test_admin_allowed_at_trust_3()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_denied_at_trust_2()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_private_tool_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_private_tool_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_exec_denied_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_memory_dot_search_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_memory_get_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_privacy_policy_overrides_patterns()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_privacy_policy_status_when_missing_file()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_agentshroud_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_gateway_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_nested_private_reference()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_session_store_path()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_workspace_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_redaction_event_summary()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_read_tool_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_write_tool_allowed_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_write_tool_denied_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestToolPermission]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[VERIFICATION_RESULTS]] - degree 2, connects to 1 community
+- [[TestToolPermission]] - degree 27, connects to 3 communities
+- [[.test_privacy_policy_overrides_patterns()]] - degree 2, connects to 1 community
+- [[.test_privacy_policy_status_when_missing_file()]] - degree 2, connects to 1 community

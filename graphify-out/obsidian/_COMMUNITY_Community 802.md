@@ -1,29 +1,45 @@
 ---
 type: community
-members: 16
+members: 32
 ---
 
 # Community 802
 
-**Members:** 16 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[._log_verification_result()]] - code - gateway/security/killswitch_monitor.py
-- [[._send_verification_alert()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_docker_available()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_killswitch_mode()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_script_exists()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_script_permissions()]] - code - gateway/security/killswitch_monitor.py
-- [[._test_script_syntax()]] - code - gateway/security/killswitch_monitor.py
-- [[.verify_killswitch()]] - code - gateway/security/killswitch_monitor.py
-- [[Log verification result to file.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Send alert for verification failure.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test a specific kill switch mode. Args mode The kill switch mode to test…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if Docker is available.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script exists.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has correct permissions.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Test if the kill switch script has valid syntax.]] - rationale - gateway/security/killswitch_monitor.py
-- [[Verify that the kill switch mechanism works without actually killing. Args…]] - rationale - gateway/security/killswitch_monitor.py
+- [[.__init__()_82]] - code - gateway/security/context_integrity.py
+- [[.get_segment_provenance()]] - code - gateway/security/context_guard.py
+- [[.score_context()]] - code - gateway/security/context_integrity.py
+- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_empty_context_scores_clean()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Any_45]] - code - gateway/security/context_integrity.py
+- [[Compute a 0.0–1.0 integrity score for the given context segments.          Args]] - rationale - gateway/security/context_integrity.py
+- [[ContextIntegrityScorer]] - code - gateway/security/context_integrity.py
+- [[ContextSegment]] - code - gateway/security/context_guard.py
+- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Empty segment list should not penalize the score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[HMAC-SHA256 fingerprint for a registered system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[IntegrityScore]] - code - gateway/security/context_integrity.py
+- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Return ordered list of provenance records for the session.]] - rationale - gateway/security/context_guard.py
+- [[Rolling context integrity score for a session.]] - rationale - gateway/security/context_integrity.py
+- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Scores the integrity of a session's context.      Usage          scorer = Cont]] - rationale - gateway/security/context_integrity.py
+- [[SystemPromptFingerprint]] - code - gateway/security/prompt_guard.py
+- [[Tagged provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
+- [[TestContextIntegrityScorer]] - code - gateway/tests/test_context_integrity.py
+- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
+- [[context_integrity.py]] - code - gateway/security/context_integrity.py
+- [[guard()_1]] - code - gateway/tests/test_context_integrity.py
+- [[scorer()]] - code - gateway/tests/test_context_integrity.py
+- [[test_context_integrity.py]] - code - gateway/tests/test_context_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,12 +49,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 458]]
-- 8 edges to [[_COMMUNITY_Community 423]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 914]]
+- 3 edges to [[_COMMUNITY_Community 390]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 1684]]
+- 2 edges to [[_COMMUNITY_Community 1386]]
+- 1 edge to [[_COMMUNITY_Community 1331]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 283]]
+- 1 edge to [[_COMMUNITY_Community 1091]]
 
 ## Top bridge nodes
-- [[.verify_killswitch()]] - degree 10, connects to 2 communities
-- [[._log_verification_result()]] - degree 4, connects to 2 communities
-- [[._send_verification_alert()]] - degree 4, connects to 2 communities
-- [[._test_docker_available()]] - degree 4, connects to 2 communities
-- [[._test_killswitch_mode()]] - degree 4, connects to 2 communities
+- [[SystemPromptFingerprint]] - degree 13, connects to 5 communities
+- [[ContextSegment]] - degree 15, connects to 3 communities
+- [[ContextIntegrityScorer]] - degree 12, connects to 2 communities
+- [[TestContextIntegrityScorer]] - degree 11, connects to 1 community
+- [[IntegrityScore]] - degree 8, connects to 1 community

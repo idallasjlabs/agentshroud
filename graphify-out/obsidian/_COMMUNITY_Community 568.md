@@ -38,11 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 967]]
-- 1 edge to [[_COMMUNITY_Community 507]]
-- 1 edge to [[_COMMUNITY_Community 597]]
 - 1 edge to [[_COMMUNITY_Community 658]]
+- 1 edge to [[_COMMUNITY_Community 597]]
+- 1 edge to [[_COMMUNITY_Community 507]]
 - 1 edge to [[_COMMUNITY_Community 925]]
+- 1 edge to [[_COMMUNITY_Community 967]]
 
 ## Top bridge nodes
 - [[raspberry-pi]] - degree 7, connects to 2 communities

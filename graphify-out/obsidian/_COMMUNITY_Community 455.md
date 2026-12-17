@@ -1,38 +1,35 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 455
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.__init__()_139]] - code - gateway/security/collaborator_tracker.py
-- [[._coerce_timestamp()]] - code - gateway/security/collaborator_tracker.py
-- [[.get_activity()]] - code - gateway/security/collaborator_tracker.py
-- [[.get_activity_summary()]] - code - gateway/security/collaborator_tracker.py
-- [[.get_health()_1]] - code - gateway/security/collaborator_tracker.py
-- [[.test_failed_write_makes_unhealthy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_initial_state_healthy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[10-digit real UID must still be written to JSONL and markdown.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[Best-effort float timestamp coercion for resilient log reads.]] - rationale - gateway/security/collaborator_tracker.py
-- [[CollaboratorActivityTracker]] - code - gateway/security/collaborator_tracker.py
-- [[CollaboratorActivityTracker.get_health() must return accurate counters.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Owner's Telegram first_name with pipe chars is replaced by owner_display_name.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[Path_37]] - code
-- [[Return a health snapshot suitable for statusdetail.]] - rationale - gateway/security/collaborator_tracker.py
-- [[Return activity entries sorted newest-first. Args since Unix timestamp — only…]] - rationale - gateway/security/collaborator_tracker.py
-- [[Return aggregated statistics over all recorded activity. Returns Dict with…]] - rationale - gateway/security/collaborator_tracker.py
-- [[Short numeric UIDs ( 7 digits) must be silently dropped before any write.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[TestTrackerGetHealth]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Tracks collaborator messages at the gateway level. Records every inbound…]] - rationale - gateway/security/collaborator_tracker.py
-- [[UIDs matching test_user prefix must be silently dropped.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_fixture_uid_writes_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_owner_display_name_overrides_pipe()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_real_uid_writes_unblocked()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_test_user_prefix_blocked()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[.test_append_on_unlocatable_list_exits_nonzero()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_append_targets_correct_agent_list()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_cvss_none_when_absent()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_dedup_by_cve_id()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_dedup_by_ghsa_id()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_dry_run_writes_nothing()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_duplicate_within_same_feed_page_registered_once()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_entry_to_py_handles_none_cvss()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_entry_to_py_roundtrips()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_every_agent_list_accepts_an_append()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_fetch_paginates_via_link_cursor()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_id_numbering_continues_from_max()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_idempotent_on_rerun()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_never_fabricates_ids_skips_advisory_without_ghsa()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_new_advisory_becomes_under_review()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_per_agent_prefix_applied()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_string_literals_match_black_quote_preference()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[CI runs black on gateway; an appended registry block must already be clean.]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[TestProcessGhsaAdvisories]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[TestSerialization_2]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[_adv()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[_sync()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 197]]
-- 5 edges to [[_COMMUNITY_Community 662]]
-- 4 edges to [[_COMMUNITY_Community 1398]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 12 edges to [[_COMMUNITY_Community 988]]
+- 5 edges to [[_COMMUNITY_Community 1402]]
+- 4 edges to [[_COMMUNITY_Community 1403]]
+- 4 edges to [[_COMMUNITY_Community 1338]]
+- 4 edges to [[_COMMUNITY_Community 1250]]
+- 3 edges to [[_COMMUNITY_Community 1404]]
 
 ## Top bridge nodes
-- [[CollaboratorActivityTracker]] - degree 28, connects to 5 communities
-- [[TestTrackerGetHealth]] - degree 5, connects to 1 community
-- [[test_fixture_uid_writes_blocked()]] - degree 3, connects to 1 community
-- [[test_owner_display_name_overrides_pipe()]] - degree 3, connects to 1 community
-- [[test_real_uid_writes_unblocked()]] - degree 3, connects to 1 community
+- [[_sync()]] - degree 41, connects to 6 communities
+- [[_adv()]] - degree 18, connects to 1 community
+- [[TestProcessGhsaAdvisories]] - degree 10, connects to 1 community
+- [[TestSerialization_2]] - degree 6, connects to 1 community
+- [[.test_append_targets_correct_agent_list()]] - degree 4, connects to 1 community

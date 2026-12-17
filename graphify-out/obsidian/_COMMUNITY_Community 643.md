@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 643
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.cursoragentsi-bs]] - document - .cursor/agents/i-bs.md
-- [[Anti-Patterns to Flag_60]] - document - .cursor/agents/i-bs.md
-- [[Brand Audit Checklist_4]] - document - .cursor/agents/i-bs.md
-- [[Brand System Components_4]] - document - .cursor/agents/i-bs.md
-- [[Color Token Definition_4]] - document - .cursor/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce_4]] - document - .cursor/agents/i-bs.md
-- [[Deck  Slide Master Rules_4]] - document - .cursor/agents/i-bs.md
-- [[Dependencies_46]] - document - .cursor/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)_4]] - document - .cursor/agents/i-bs.md
-- [[File & Directory Conventions_4]] - document - .cursor/agents/i-bs.md
-- [[HTML  CSS Brand Variables_4]] - document - .cursor/agents/i-bs.md
-- [[Patterns by Output Type_4]] - document - .cursor/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]] - document - .cursor/agents/i-bs.md
-- [[Role_253]] - document - .cursor/agents/i-bs.md
-- [[Rules_63]] - document - .cursor/agents/i-bs.md
-- [[Skill Branding Specialist (BS)_4]] - document - .cursor/agents/i-bs.md
-- [[Typography Scale_4]] - document - .cursor/agents/i-bs.md
-- [[Validate contrast ratio_4]] - document - .cursor/agents/i-bs.md
-- [[Voice & Tone Guide_4]] - document - .cursor/agents/i-bs.md
+- [[Atlas — Curriculum Architect]] - document - .agents/agents/atlas.md
+- [[CPA Curriculum Frontmatter Addition]] - document - .agents/agents/atlas.md
+- [[Coverage Types]] - document - .agents/agents/atlas.md
+- [[Episode Closing]] - document - .agents/agents/atlas.md
+- [[Exam Weight Integration]] - document - .agents/agents/atlas.md
+- [[Gleim Unit Mapping]] - document - .agents/agents/atlas.md
+- [[Input Requirements_2]] - document - .agents/agents/atlas.md
+- [[Mandatory Acronym Expansion]] - document - .agents/agents/atlas.md
+- [[OKE Channel — CPA Exam Context]] - document - .agents/agents/atlas.md
+- [[Output Format_1]] - document - .agents/agents/atlas.md
+- [[Persona_1]] - document - .agents/agents/atlas.md
+- [[Quality Checklist_2]] - document - .agents/agents/atlas.md
+- [[Role_5]] - document - .agents/agents/atlas.md
+- [[System Prompt_1]] - document - .agents/agents/atlas.md
+- [[User Prompt Template_1]] - document - .agents/agents/atlas.md
+- [[User Prompt Template — OKE Channel]] - document - .agents/agents/atlas.md
+- [[atlas]] - document - .agents/agents/atlas.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 717
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[._json_resp()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[._page()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[.test_403_without_token_still_raises()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[.test_fetch_paginates_via_link_cursor()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[.test_other_http_errors_are_not_retried()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[.test_token_refused_retries_public_endpoint_without_token()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[.test_transient_read_timeout_is_retried()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[TestFetch]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[__enter__()_5]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[__exit__()_5]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[__init__()_26]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[_fake_urlopen()_5]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[_fake_urlopen()_6]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[_fake_urlopen()_7]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[_fake_urlopen()_8]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[_fake_urlopen()_9]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[aquasecuritytrivy 403s the Actions token but serves the public feed.]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
-- [[read()_12]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[Allowlist Behavior]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Audit Log]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Configuration (DNSFilterConfig)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[DNSFilter._detect_tunneling(domain)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[DNSFilter.check(domain, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[EntropyCalculator.shannon_entropy(s)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Environment Variables_9]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Function Details_32]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Key Classes  Functions_35]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Mode Enforce vs Monitor_4]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Purpose_153]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Related_39]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Responsibilities_37]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Threat Model_8]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[dns_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[dns_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +31,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_717
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 882]]
-- 3 edges to [[_COMMUNITY_Community 1422]]
-- 2 edges to [[_COMMUNITY_Community 1176]]
-- 1 edge to [[_COMMUNITY_Community 1420]]
-
-## Top bridge nodes
-- [[.test_fetch_paginates_via_link_cursor()]] - degree 9, connects to 2 communities
-- [[.test_transient_read_timeout_is_retried()]] - degree 3, connects to 2 communities
-- [[_fake_urlopen()_9]] - degree 7, connects to 1 community
-- [[TestFetch]] - degree 6, connects to 1 community
-- [[.test_token_refused_retries_public_endpoint_without_token()]] - degree 5, connects to 1 community

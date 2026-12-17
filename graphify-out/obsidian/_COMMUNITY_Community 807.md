@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 807
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_ws_activity_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
-- [[TestWebSocketHandshakeAuth]] - code - gateway/tests/test_security_fixes.py
-- [[WS wsactivity accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals rejects the master auth token -- R3-L4 removed the master-…]] - rationale - gateway/tests/test_security_fixes.py
-- [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
+- [[1. Scope of Change_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[2. What Changes and Why_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[3. Scalability Gate_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[4. Blast Radius_14]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[5. Known Limits and Assumptions_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[6. Alternatives Considered_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[7. Open Questions_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[8. Verification Plan_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[Closing Gate_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[Output Format Rules_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[Output Sections (ALL required)_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[Role_277]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[SKILL_177]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
+- [[Skill Pre-Change Analysis (PCA)_7]] - document - docker/config/openclaw/skills/i-pca/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +29,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_807
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-
-## Top bridge nodes
-- [[TestWebSocketHandshakeAuth]] - degree 9, connects to 1 community
-- [[.test_ws_activity_accepts_valid_token()]] - degree 3, connects to 1 community
-- [[.test_ws_approvals_accepts_valid_token()]] - degree 3, connects to 1 community

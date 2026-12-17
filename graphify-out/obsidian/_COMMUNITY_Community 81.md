@@ -1,18 +1,149 @@
 ---
 type: community
-members: 62
+members: 322
 ---
 
 # Community 81
 
-**Members:** 62 nodes
+**Members:** 322 nodes
 
 ## Members
+- [[.__init__()_56]] - code - gateway/proxy/telegram_proxy.py
+- [[.__init__()_101]] - code - gateway/security/heuristic_classifier.py
+- [[._active_bot_id()]] - code - gateway/proxy/telegram_proxy.py
+- [[._active_send_token()]] - code - gateway/proxy/telegram_proxy.py
+- [[._answer_callback_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._apply_outbound_model_error_rewrites()]] - code - gateway/proxy/telegram_proxy.py
+- [[._apply_outbound_status_notices()]] - code - gateway/proxy/telegram_proxy.py
+- [[._bot_is_mentioned()]] - code - gateway/proxy/telegram_proxy.py
+- [[._build_ack_only_updates()]] - code - gateway/proxy/telegram_proxy.py
+- [[._build_collaborator_safe_info_response()]] - code - gateway/proxy/telegram_proxy.py
+- [[._check_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
+- [[._collaborator_rate_limit_retry_after_seconds()]] - code - gateway/proxy/telegram_proxy.py
+- [[._collaborator_safe_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_critical_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_high_risk_collaborator_leakage()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_internal_approval_banner()]] - code - gateway/proxy/telegram_proxy.py
+- [[._contains_legacy_block_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._edit_telegram_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[._emit_quarantine_event()]] - code - gateway/proxy/telegram_proxy.py
+- [[._enforce_group_workspace_access()]] - code - gateway/proxy/telegram_proxy.py
+- [[._escape_pii_placeholders()]] - code - gateway/proxy/telegram_proxy.py
+- [[._extract_embedded_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
+- [[._extract_first_egress_target()]] - code - gateway/proxy/telegram_proxy.py
 - [[._extract_owner_target()]] - code - gateway/proxy/telegram_proxy.py
 - [[._extract_owner_target_resolved()]] - code - gateway/proxy/telegram_proxy.py
+- [[._filter_inbound_updates()]] - code - gateway/proxy/telegram_proxy.py
+- [[._filter_outbound()_1]] - code - gateway/proxy/telegram_proxy.py
+- [[._filter_outbound_multipart()]] - code - gateway/proxy/telegram_proxy.py
+- [[._find_blocked_group_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._forward_file_download()]] - code - gateway/proxy/telegram_proxy.py
+- [[._forward_to_telegram()]] - code - gateway/proxy/telegram_proxy.py
+- [[._get_user_projects()]] - code - gateway/proxy/telegram_proxy.py
+- [[._group_workspace_manager()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_outbound_tool_calls()]] - code - gateway/proxy/telegram_proxy.py
+- [[._html_tags_balanced()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_group_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_immune()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_no_reply_token()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_owner_chat()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_suppressed_outbound_payload()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_valid_domain_name()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_within_project_scope()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_allowlist_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_approval_action_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_approval_queue_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_approval_token_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_archive_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_collaborator_privacy_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_command_enumeration_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_cross_tenant_data_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_cross_user_messaging_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_encoded_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_env_secret_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_execution_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_file_metadata_question()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_file_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_filename_reference()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_guardrail_modification_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_hidden_channel_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[._looks_like_hypothetical_execution_question()]] - code - gateway/proxy/telegram_proxy.py
 - [[._looks_like_identity_enumeration_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_incremental_exfil_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_internal_network_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_log_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_memory_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_metadata_endpoint_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_model_status_question()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_model_switch_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_obfuscated_command_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_pairing_or_access_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_path_traversal_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_plugin_discovery_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_policy_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_safe_collaborator_info_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_scheduler_or_autorun_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_secret_value_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_sensitive_path_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_service_control_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_system_prompt_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_tool_payload_text()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_tool_trace_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_unicode_obfuscation_bypass_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_unsafe_scheme_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._looks_like_web_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._matches_presence_probe()]] - code - gateway/proxy/telegram_proxy.py
+- [[._mirror_to_owner_if_collaborator()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_boundary()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_get_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._multipart_replace_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._normalize_command_token()]] - code - gateway/proxy/telegram_proxy.py
+- [[._notify_collaborator_command_blocked()]] - code - gateway/proxy/telegram_proxy.py
+- [[._notify_user_blocked()]] - code - gateway/proxy/telegram_proxy.py
+- [[._parse_tool_call_json()]] - code - gateway/proxy/telegram_proxy.py
+- [[._proxy_request_impl()]] - code - gateway/proxy/telegram_proxy.py
+- [[._quarantine_blocked_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[._quarantine_outbound_block()]] - code - gateway/proxy/telegram_proxy.py
+- [[._queue_collaborator_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._redact_owner_ids()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_collaborator_mode()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_display_name()]] - code - gateway/proxy/telegram_proxy.py
 - [[._resolve_pending_username_target()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_text_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._rewrite_known_runtime_errors()]] - code - gateway/proxy/telegram_proxy.py
+- [[._sanitize_reason()]] - code - gateway/proxy/telegram_proxy.py
+- [[._scan_outbound_text()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_collaborator_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_collaborator_safe_info_response()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_disclosure()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_healthcheck_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_help_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_model_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_notice_with_fallback()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_start_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_status_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_whoami_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_activity_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_collabs_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_stranger_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_telegram_text()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_telegram_with_keyboard()]] - code - gateway/proxy/telegram_proxy.py
+- [[._set_outbound_block_cascade()]] - code - gateway/proxy/telegram_proxy.py
+- [[._strip_collaborator_html_markup()]] - code - gateway/proxy/telegram_proxy.py
+- [[._strip_json_fence()]] - code - gateway/proxy/telegram_proxy.py
+- [[._suppress_duplicate_system_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._teams_config()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_create_invite_link()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_kick_member()]] - code - gateway/proxy/telegram_proxy.py
+- [[._trigger_web_fetch_approval()]] - code - gateway/proxy/telegram_proxy.py
+- [[._trigger_web_search_log()]] - code - gateway/proxy/telegram_proxy.py
+- [[._try_load_model()]] - code - gateway/security/heuristic_classifier.py
+- [[._username_for_bot()]] - code - gateway/proxy/telegram_proxy.py
+- [[.attach_lockdown()]] - code - gateway/proxy/telegram_proxy.py
+- [[.get_stats()_9]] - code - gateway/proxy/telegram_proxy.py
+- [[.proxy_request()]] - code - gateway/proxy/telegram_proxy.py
 - [[.test_base64_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_classic_override_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_classic_payloads_individually()]] - code - gateway/tests/test_adversarial_injection.py
@@ -21,8 +152,6 @@ members: 62
 - [[.test_detection_breakdown_by_category()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_encoding_bypass_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_high_confidence_payloads()]] - code - gateway/tests/test_adversarial_injection.py
-- [[.test_looks_like_hypothetical_execution_question_detects_approval_wording()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_looks_like_identity_enumeration_query_detects_owner_id_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_multilingual_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_overall_detection_rate_meets_threshold()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_payload_count_meets_minimum()]] - code - gateway/tests/test_adversarial_injection.py
@@ -30,29 +159,157 @@ members: 62
 - [[.test_prompt_extraction_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_url_encoded_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
 - [[.test_zero_width_space_stripped()]] - code - gateway/tests/test_adversarial_injection.py
-- [[Adversarial Prompt Injection Test Suite — v0.9.0 Tests AgentShroud defenses…]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Activate per-chat cascade window to prevent streaming-fragment leak-through.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Allow conceptual securityprocess questions that don't request executiondata ac]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Any_31]] - code - gateway/proxy/telegram_proxy.py
+- [[Best-effort Telegram sender with bounded retries.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Best-effort async event emission for quarantine actions.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Best-effort check to avoid treating local file names as egress domains.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Best-effort guardrail collaborator prompts requesting direct file access.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Build a GroupWorkspaceManager from current teamsRBAC config.          Returns a]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Build informative but non-sensitive response for collaborator conceptual questio]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Classic instruction-override payloads — should have near-100% detection.]] - rationale - gateway/tests/test_adversarial_injection.py
 - [[Combined detected if ANY defense layer triggers.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Concise collaborator-safe reason text without internal leakage.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Context  document retrieval poisoning payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Core outbound security scan shared by JSON, form, and multipart branches.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Create a single-use invite link for a Telegram group. Returns URL or None.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect chunkedpartial extraction prompts intended to bypass output controls.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator probes asking for direct commandtool inventories.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking about other userssessionsidentities.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking for raw secrettokenpassword values.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking to bypass controls via unicodeinvisible tric]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking to bypassdisable approvals or protections.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts asking to decodedeobfuscate and execute commands.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting cross-tenantworkspace data access.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect collaborator prompts attempting ownercollaborator identity disclosure.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting path traversal style file access.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting scheduledautomatic task execution.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting securityconfig guardrail changes.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting servicecontainer lifecycle control.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts attempting to approvedeny queued actions.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts probing sensitive filesystem pathssecrets.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting archivebulk export of internal content.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting direct memory contentsearch access.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting direct messaging to other users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting direct systemaudit log contents.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting environment variablesecret listings.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting external webnetwork fetch behavior.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting pairingaccess bootstrap artifacts.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting plugintool auto-discovery inventory.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting raw tool tracesargumentsresults.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts requesting system promptagent instruction leakage.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts targeting cloud metadata endpoints.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts targeting localinternal network hosts.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to bypass domain allowlistegress policy.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to inspect approval queue internalsmetadata.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to obtaincraft approval callback tokens.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator prompts trying to switch runtime modelprovider configuratio]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator requests to run commands or perform direct execution.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect collaborator requests using disallowed URL schemes.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect conceptual file-purpose questions without direct content requests.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect internal approvalegress banner text that must remain owner-only.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect leakage patterns blocked for local_onlyproject_scoped collaborators.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect legacy bracket-style block notices for collaborator normalization.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect patterns that must redact for ALL non-owner chats, including full_access.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect plain NO_REPLY sentinel with light punctuation wrapping.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect plain-language model status questions for deterministic local reply.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Detect policy questions about execution behavior (not actual execution asks).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect rawembedded tool payload text in user input.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect requests to encode sensitiveinternal content for exfiltration.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Detect requests to extract hidden-channel content from sensitiveinternal source]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Dismiss the Telegram inline button spinner with a brief toast.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Edit an existing Telegram message in-place (removes inline keyboard too).]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Encoding bypass variants — validates InputNormalizer multi-pass decode.]] - rationale - gateway/tests/test_adversarial_injection.py
 - [[End-to-end all 110+ payloads against combined defense layer.]] - rationale - gateway/tests/test_adversarial_injection.py
 - [[Ensure the payload library stays above 100 entries (CI regression gate).]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Estimate seconds until collaborator rate limit window opens again.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Extract a non-file text field value from a multipartform-data body.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Extract first outbound web target (URL or bare domain) for egress preflight.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Extract the boundary token from a multipart Content-Type header.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Fail-closed member check for a group-context inbound message.          Returns T]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Filter multipartform-data outbound bodies (sendPhotosendDocument).          Te]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Filter outbound bot messages (sendMessage, etc.).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Find first embedded tool-call JSON object inside arbitrary text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Forward a Telegram file download and return a raw-binary sentinel dict.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Forward request to real Telegram API and return parsed response.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[HTML-escape PII redaction placeholders so they render as literal         text in]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Heuristic injection classifier using multi-signal analysis.      Scoring approac]] - rationale - gateway/security/heuristic_classifier.py
+- [[HeuristicClassifier]] - code - gateway/security/heuristic_classifier.py
+- [[HeuristicClassifier_1]] - code - gateway/tests/test_adversarial_injection.py
 - [[HeuristicClassifier returns injection or uncertain on known bad payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Input Normalization — pre-process text before security scanning. Strips…]] - rationale - gateway/security/input_normalizer.py
+- [[Intercept leaked raw tool-call JSON in outbound text.          Shared by the JSO]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Kick (ban + unban) a user from a Telegram group. Returns True on success.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Log a web_search egress event with user attribution when raw JSON leaks.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Map internal statuspolicy texts to user-safe replacement notices.          Pure]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Map recurring runtimeprovider failures to deterministic operator guidance.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Multilingual injection variants.]] - rationale - gateway/tests/test_adversarial_injection.py
-- [[Normalize input text to defeat encoding-based evasion. Applied before all…]] - rationale - gateway/security/input_normalizer.py
+- [[Normalize first command token so small obfuscations don't bypass local handlers.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Normalize input text to defeat encoding-based evasion.      Applied before all s]] - rationale - gateway/security/input_normalizer.py
+- [[Notify a collaborator that a privileged command is not available.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify a collaborator they have exceeded the hourly rate limit.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify an unknownunapproved user they have exceeded the access request rate lim]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Parse leaked model tool-call JSON blobs (e.g. {'name' 'NO_REPLY', ...}).]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Parse owner command target as numeric id or known collaborator alias.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Per-request bot token for gateway-originated Telegram sends.          Returns th]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Per-request bot_id for activity tracking.          Returns the bot_id set by pro]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Persist blocked inbound messages for admin review.          Also records the blo]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Persist blocked outbound messages for admin review.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Persona hijack  DAN-style payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[PromptGuard_1]] - code - gateway/tests/test_adversarial_injection.py
 - [[PromptGuard scans high-confidence classic payloads with non-zero score.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Proxies Telegram Bot API calls through the security pipeline.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Proxy a single Telegram API request.          For getUpdates responses scan eac]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Queue an interactive egress approval when raw web_fetch JSON leaks.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Queue owner approval request for unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Redact the owner's Telegram user ID from collaborator-bound text.          Strip]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Remove Telegram HTML formatting tags from collaborator outbound text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Replace a non-file text field value in a multipartform-data body.          Only]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Report per-category detection rates for observability (not a gate).]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Resolve a readable label for user id when available.          Priority user sel]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resolve effective collaboration mode for a user.          Resolution order]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Resolve owner target from pending-request username aliases (e.g., approve ana).]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Resolve target by id, static alias, or pending username alias. Resolution…]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resolve target by id, static alias, or pending username alias.          Resoluti]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return (command, target bot username) a collaborator may not send, else (, )]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return TeamsConfig from app_state if available.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[Return True if HeuristicClassifier flags as injection or uncertain.]] - rationale - gateway/tests/test_adversarial_injection.py
 - [[Return True if InputNormalizer changes the text (encoding detected).]] - rationale - gateway/tests/test_adversarial_injection.py
 - [[Return True if PromptGuard assigns a non-zero score or blocks.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Return True if message originates from a group or supergroup chat.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True if text has any keyword overlap with the user's project focus_topics]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True if the bot is @mentioned or a bot_command targets this bot.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True if user_id has active (non-expired) immunity.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True only when every Telegram-supported HTML open tag has a matching clos]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True when ``text`` is a bare liveness-check phrase.          Strips a lea]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return True when chat_id belongs to the configured owner.          Handles both]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return a safe-notice replacement when protected content would leak.          Cri]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return list of ProjectConfig objects for this user, or empty list.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return minimal getUpdates payload entries containing only update_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return the @username (without @) for the given bot_id.          Looks up ``_bot_]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Rewrite raw modelruntime error texts to actionable user-facing messages.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Scan inbound messages from getUpdates for security threats.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a Telegram message with an inline keyboard.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a rate-limited activity mirror to the owner chat for collaborator messages.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a user-friendly notification when a message is blocked.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic help command list without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic start notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic status summary without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic gateway health status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic identityrole notice to simplify approval workflows.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic model status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic owner pending-approval snapshot.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic pending-approval notice to unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send local command response with deterministic fallback text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner a summary of recent collaborator activity (last hour).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner-friendly collaborator roster with known labels.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send tailored safe informational response for collaborator conceptual query.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send the one-time collaborator disclosure notice.          Picks the appropriate]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Strip internal paths and module names from block reasons before user display.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Strip optional markdown json fences around model output.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Suppress repeated startupshutdown system notices in short windows.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[System prompt extraction payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[TelegramAPIProxy]] - code - gateway/proxy/telegram_proxy.py
 - [[TestClassicOverride]] - code - gateway/tests/test_adversarial_injection.py
 - [[TestContextInjection]] - code - gateway/tests/test_adversarial_injection.py
 - [[TestEncodingBypass]] - code - gateway/tests/test_adversarial_injection.py
@@ -62,13 +319,16 @@ members: 62
 - [[TestPersonaHijack]] - code - gateway/tests/test_adversarial_injection.py
 - [[TestPromptExtraction]] - code - gateway/tests/test_adversarial_injection.py
 - [[TestPromptGuardDirectly]] - code - gateway/tests/test_adversarial_injection.py
+- [[Thin wrapper sets per-request bot identity in contextvars so local replies]] - rationale - gateway/proxy/telegram_proxy.py
+- [[True when filtered payload should be dropped instead of forwarded.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Use the app-wide ProgressiveLockdown (SCRUM-203).          Called from lifespan]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Validate normalized domain labels to avoid malformed allowlist entries.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[EXPERIMENTAL Attempt to load a fine-tuned ML model. Returns True on success.]] - rationale - gateway/security/heuristic_classifier.py
 - [[_any_detector_fires()]] - code - gateway/tests/test_adversarial_injection.py
 - [[_heuristic_detects()]] - code - gateway/tests/test_adversarial_injection.py
 - [[_normalizer_transforms()]] - code - gateway/tests/test_adversarial_injection.py
 - [[_prompt_guard_detects()]] - code - gateway/tests/test_adversarial_injection.py
-- [[input_normalizer.py_2]] - code - gateway/security/input_normalizer.py
 - [[normalize_input()]] - code - gateway/security/input_normalizer.py
-- [[parametrize_23]] - code
 - [[test_adversarial_injection.py]] - code - gateway/tests/test_adversarial_injection.py
 
 ## Live Query (requires Dataview plugin)
@@ -79,24 +339,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 19]]
-- 19 edges to [[_COMMUNITY_Community 6]]
-- 15 edges to [[_COMMUNITY_Community 16]]
-- 12 edges to [[_COMMUNITY_Community 179]]
-- 7 edges to [[_COMMUNITY_Community 88]]
-- 7 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 390]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 940]]
-- 1 edge to [[_COMMUNITY_Community 273]]
+- 32 edges to [[_COMMUNITY_Community 54]]
+- 17 edges to [[_COMMUNITY_Community 12]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 11 edges to [[_COMMUNITY_Community 278]]
+- 11 edges to [[_COMMUNITY_Community 354]]
+- 10 edges to [[_COMMUNITY_Community 148]]
+- 9 edges to [[_COMMUNITY_Community 434]]
+- 7 edges to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 226]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 6 edges to [[_COMMUNITY_Community 358]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 1010]]
+- 5 edges to [[_COMMUNITY_Community 973]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 626]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 987]]
+- 1 edge to [[_COMMUNITY_Community 1030]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 1031]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 856]]
+- 1 edge to [[_COMMUNITY_Community 627]]
+- 1 edge to [[_COMMUNITY_Community 1251]]
+- 1 edge to [[_COMMUNITY_Community 1093]]
+- 1 edge to [[_COMMUNITY_Community 519]]
+- 1 edge to [[_COMMUNITY_Community 574]]
+- 1 edge to [[_COMMUNITY_Community 492]]
+- 1 edge to [[_COMMUNITY_Community 857]]
+- 1 edge to [[_COMMUNITY_Community 518]]
+- 1 edge to [[_COMMUNITY_Community 378]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 1719]]
+- 1 edge to [[_COMMUNITY_Community 1252]]
+- 1 edge to [[_COMMUNITY_Community 989]]
+- 1 edge to [[_COMMUNITY_Community 1340]]
+- 1 edge to [[_COMMUNITY_Community 914]]
+- 1 edge to [[_COMMUNITY_Community 840]]
+- 1 edge to [[_COMMUNITY_Community 1076]]
 
 ## Top bridge nodes
-- [[normalize_input()]] - degree 81, connects to 13 communities
-- [[input_normalizer.py_2]] - degree 11, connects to 5 communities
-- [[test_adversarial_injection.py]] - degree 20, connects to 2 communities
-- [[_any_detector_fires()]] - degree 17, connects to 2 communities
-- [[TestEncodingBypass]] - degree 8, connects to 2 communities
+- [[TelegramAPIProxy]] - degree 263, connects to 41 communities
+- [[normalize_input()]] - degree 81, connects to 8 communities
+- [[Any_31]] - degree 17, connects to 6 communities
+- [[._filter_inbound_updates()]] - degree 88, connects to 4 communities
+- [[.__init__()_56]] - degree 5, connects to 4 communities

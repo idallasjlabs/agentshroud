@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 644
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.cursoragentsi-mcpm-doctor]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[1. Check MCP Configuration_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue Docker not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue npx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Issue uvx not found_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Output Format_98]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Related Skills_116]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Role_254]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)_3]] - document - .cursor/agents/i-mcpm-doctor.md
-- [[When to Invoke_19]] - document - .cursor/agents/i-mcpm-doctor.md
+- [[Follow-up (within 48 hours)]] - document - .agents/agents/i-production.md
+- [[Glue Job Rollback]] - document - .agents/agents/i-production.md
+- [[Immediate (within 2 hours)]] - document - .agents/agents/i-production.md
+- [[Incident Response Workflow]] - document - .agents/agents/i-production.md
+- [[Phase 1 ASSESS (Max 5 minutes)]] - document - .agents/agents/i-production.md
+- [[Phase 2 COMMUNICATE (Concurrent with assess)]] - document - .agents/agents/i-production.md
+- [[Phase 3 MITIGATE (Rollback First!)]] - document - .agents/agents/i-production.md
+- [[Post-Incident]] - document - .agents/agents/i-production.md
+- [[Post-Mortem Template]] - document - .agents/agents/i-production.md
+- [[RDS Rollback (Point-in-Time or Snapshot)]] - document - .agents/agents/i-production.md
+- [[Role_25]] - document - .agents/agents/i-production.md
+- [[S3 Data Rollback]] - document - .agents/agents/i-production.md
+- [[Severity Matrix]] - document - .agents/agents/i-production.md
+- [[Skill Incident Response (INCIDENT)]] - document - .agents/agents/i-production.md
+- [[Step Function Rollback]] - document - .agents/agents/i-production.md
+- [[Zabbix Rollback]] - document - .agents/agents/i-production.md
+- [[i-production]] - document - .agents/agents/i-production.md
 
 ## Live Query (requires Dataview plugin)
 

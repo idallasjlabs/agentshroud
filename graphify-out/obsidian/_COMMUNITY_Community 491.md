@@ -1,20 +1,18 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Community 491
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[CompletedProcess_7]] - code
-- [[Deployment mode (AGENTSHROUD_DEPLOYMENT) local agents, hosted (cloud) agents,…]] - rationale - gateway/tests/test_deployment_mode.py
+- [[CompletedProcess_3]] - code - gateway/tests/test_deployment_mode.py
 - [[Run scriptsasb's real _deployment_setup and report the variables it leaves.]] - rationale - gateway/tests/test_deployment_mode.py
-- [[The dedicated Funnel node is public exposure, so it never starts by mode alone…]] - rationale - gateway/tests/test_deployment_mode.py
+- [[The dedicated Funnel node is public exposure, so it never starts by mode     alo]] - rationale - gateway/tests/test_deployment_mode.py
 - [[_asb_setup()]] - code - gateway/tests/test_deployment_mode.py
 - [[_bash()]] - code - gateway/tests/test_deployment_mode.py
-- [[parametrize_34]] - code
 - [[test_asb_and_post_deploy_check_use_the_library()]] - code - gateway/tests/test_deployment_mode.py
 - [[test_asb_build_and_up_carry_the_deployment_flags()]] - code - gateway/tests/test_deployment_mode.py
 - [[test_asb_cloud_mode_drops_local_agents_even_for_full()]] - code - gateway/tests/test_deployment_mode.py

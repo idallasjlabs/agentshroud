@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[.agentsskillsi-psSKILL]] - document - .agents/skills/i-ps/SKILL.md
-- [[1. Change Documentation]] - document - .agents/skills/i-ps/SKILL.md
-- [[2. Testing Evidence]] - document - .agents/skills/i-ps/SKILL.md
-- [[3. Backups & Rollback]] - document - .agents/skills/i-ps/SKILL.md
-- [[4. Blast Radius_7]] - document - .agents/skills/i-ps/SKILL.md
-- [[5. Observability]] - document - .agents/skills/i-ps/SKILL.md
-- [[6. Security]] - document - .agents/skills/i-ps/SKILL.md
-- [[7. Communication]] - document - .agents/skills/i-ps/SKILL.md
-- [[8. Service Control Commands]] - document - .agents/skills/i-ps/SKILL.md
-- [[Emergency Stop (P1 Incidents Only)]] - document - .agents/skills/i-ps/SKILL.md
-- [[If Something Goes Wrong]] - document - .agents/skills/i-ps/SKILL.md
-- [[Immediate (0–15 min)]] - document - .agents/skills/i-ps/SKILL.md
-- [[Invoke Before]] - document - .agents/skills/i-ps/SKILL.md
-- [[Pause Before Testing (Copy-Paste Ready)]] - document - .agents/skills/i-ps/SKILL.md
-- [[Post-Deployment Verification]] - document - .agents/skills/i-ps/SKILL.md
-- [[Pre-Deployment Checklist]] - document - .agents/skills/i-ps/SKILL.md
-- [[Resume After Testing (MANDATORY)]] - document - .agents/skills/i-ps/SKILL.md
-- [[Role_155]] - document - .agents/skills/i-ps/SKILL.md
-- [[Short-Term (15 min – 24 hr)]] - document - .agents/skills/i-ps/SKILL.md
-- [[Sign-Off]] - document - .agents/skills/i-ps/SKILL.md
-- [[Skill Production Safety Checklist (PROD-SAFETY)]] - document - .agents/skills/i-ps/SKILL.md
+- [[1. Change Documentation_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[2. Testing Evidence_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[3. Backups & Rollback_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[4. Blast Radius_3]] - document - .agents/skills/i-ps/SKILL.md
+- [[5. Observability_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[6. Security_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[7. Communication_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[8. Service Control Commands_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Emergency Stop (P1 Incidents Only)_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[If Something Goes Wrong_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Immediate (0–15 min)_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Invoke Before_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Pause Before Testing (Copy-Paste Ready)_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Post-Deployment Verification_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Pre-Deployment Checklist_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Resume After Testing (MANDATORY)_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Role_62]] - document - .agents/skills/i-ps/SKILL.md
+- [[SKILL_44]] - document - .agents/skills/i-ps/SKILL.md
+- [[Short-Term (15 min – 24 hr)_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Sign-Off_1]] - document - .agents/skills/i-ps/SKILL.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_1]] - document - .agents/skills/i-ps/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,4 +41,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[Skill Production Safety Checklist (PROD-SAFETY)]] - degree 7, connects to 1 community
+- [[Skill Production Safety Checklist (PROD-SAFETY)_1]] - degree 7, connects to 1 community

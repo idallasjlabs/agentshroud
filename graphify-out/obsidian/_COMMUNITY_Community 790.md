@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 790
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Config Keys Read_4]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Environment Variables Used_4]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Function Details_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Imports From  Exports To_4]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Key Classes  Functions_8]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Known Issues  Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Purpose_9]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Related_8]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Responsibilities_8]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[_sanitize_presidio(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[_sanitize_regex(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[block_credentials(content, source)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[filter_xml_blocks(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[sanitize(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[sanitizer.py_1]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[sanitizer.py]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[_botParam()]] - code - gateway/soc/static/soc.js
+- [[_get()]] - code - gateway/soc/static/soc.js
+- [[_loadAgentCves()]] - code - gateway/soc/static/soc.js
+- [[_loadConfig()]] - code - gateway/soc/static/soc.js
+- [[_loadEgress()]] - code - gateway/soc/static/soc.js
+- [[_loadScorecard()]] - code - gateway/soc/static/soc.js
+- [[_loadServices()]] - code - gateway/soc/static/soc.js
+- [[_renderAgentCveTable()]] - code - gateway/soc/static/soc.js
+- [[_renderComplianceBadges()]] - code - gateway/soc/static/soc.js
+- [[_renderEgressHistory()]] - code - gateway/soc/static/soc.js
+- [[_renderEgressRules()]] - code - gateway/soc/static/soc.js
+- [[_renderPendingEgress()]] - code - gateway/soc/static/soc.js
+- [[_renderScorecard()]] - code - gateway/soc/static/soc.js
+- [[_renderServices()]] - code - gateway/soc/static/soc.js
+- [[_renderTrivyCveTable()]] - code - gateway/soc/static/soc.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 17 edges to [[_COMMUNITY_Community 180]]
+- 7 edges to [[_COMMUNITY_Community 1025]]
+- 2 edges to [[_COMMUNITY_Community 1148]]
+- 2 edges to [[_COMMUNITY_Community 1545]]
+- 1 edge to [[_COMMUNITY_Community 1329]]
 
 ## Top bridge nodes
-- [[sanitizer.py]] - degree 2, connects to 1 community
+- [[_get()]] - degree 15, connects to 5 communities
+- [[_botParam()]] - degree 9, connects to 3 communities
+- [[_loadServices()]] - degree 5, connects to 2 communities
+- [[_renderScorecard()]] - degree 4, connects to 2 communities
+- [[_loadEgress()]] - degree 6, connects to 1 community

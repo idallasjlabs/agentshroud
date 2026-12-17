@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 613
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Accomplishments This Phase_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[2. Security Value Audit_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[3. Remaining Work — Prioritized by Value_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[4. Risks & Gaps_3]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[AgentShroud Phase Review — 2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[Critical]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[Design Decisions to Reconsider]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[High]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[Medium]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[Summary_49]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[featureterminal-control-center (1 commit)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[featureweb-control-center (2 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p0pipeline-wiring (4 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p1middleware-modules (3 commits, builds on p0)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p2network-modules (3 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[p3infra-modules (0 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[phase-review-2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[⚠️ Partial Value  Needs Hardening]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[✅ Genuine Security Value_1]] - document - docs/planning/reviews/phase-review-2026-02-23.md
-- [[🚫 Security Theater]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Blob Wire Format]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Configuration_20]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.__init__(master_secret, secret_path, iterations, key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.decrypt(blob)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.encrypt(data)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[EncryptedStore.rotate(blobs, new_secret, new_key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Function Details_37]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Key Classes  Functions_40]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Key Rotation Workflow]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Mode Enforce vs Monitor_7]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Purpose_158]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Related_44]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Responsibilities_42]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Threat Model_13]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[_secure_zero(buffer)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[encrypted_store.py_2]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[encrypted_store.py_1]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
 
 ## Live Query (requires Dataview plugin)
 

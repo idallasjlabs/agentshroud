@@ -1,85 +1,72 @@
 ---
 type: community
-members: 72
+members: 59
 ---
 
 # Community 61
 
-**Members:** 72 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[.__init__()_84]] - code - gateway/security/metadata_guard.py
-- [[.check_for_exif()]] - code - gateway/security/metadata_guard.py
-- [[.check_oversized_headers()]] - code - gateway/security/metadata_guard.py
-- [[.get_document_tag()]] - code - gateway/security/metadata_guard.py
-- [[.guard()_3]] - code - gateway/tests/test_metadata_guard.py
-- [[.sanitize_filename()]] - code - gateway/security/metadata_guard.py
-- [[.sanitize_headers()]] - code - gateway/security/metadata_guard.py
-- [[.sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
-- [[.setup_method()_17]] - code - gateway/tests/test_metadata_guard.py
-- [[.tag_document()]] - code - gateway/security/metadata_guard.py
-- [[.test_all_unicode_control_chars_stripped()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_browser_security_loaded()]] - code - gateway/tests/test_security_audit.py
-- [[.test_check_for_exif_detects_magic_bytes()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_check_oversized_headers_flags_large_headers()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_check_oversized_headers_passes_normal_headers()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_dns_entropy_calculator()]] - code - gateway/tests/test_security_audit.py
-- [[.test_dns_filter_config()]] - code - gateway/tests/test_security_audit.py
-- [[.test_dns_low_entropy_legit()]] - code - gateway/tests/test_security_audit.py
-- [[.test_document_tag_creation()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_document_tag_lookup_by_hash()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_document_tag_untrusted_source()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
-- [[.test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit.py
-- [[.test_get_document_tag_unknown_hash_returns_none()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_internal_ip_patterns_comprehensive()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_metadata_oversized_headers()]] - code - gateway/tests/test_security_audit.py
-- [[.test_metadata_path_traversal_stripped()]] - code - gateway/tests/test_security_audit.py
-- [[.test_metadata_sanitize_filename()]] - code - gateway/tests/test_security_audit.py
-- [[.test_network_validator_importable()]] - code - gateway/tests/test_security_audit.py
-- [[.test_oauth_redirect_mismatch()]] - code - gateway/tests/test_security_audit.py
-- [[.test_sanitize_filename_normalizes_unicode()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_sanitize_filename_strips_control_chars()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_sanitize_headers_redacts_internal_ips()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_sanitize_headers_strips_sensitive()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_sanitize_headers_truncates_on_size_limit()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_sanitize_image_metadata_preserves_non_exif()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_sanitize_image_metadata_removes_exif()]] - code - gateway/tests/test_metadata_guard.py
-- [[.test_tag_document_different_content_different_hash()]] - code - gateway/tests/test_metadata_guard.py
-- [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
-- [[Check if headers exceed size limits.]] - rationale - gateway/security/metadata_guard.py
-- [[Create and store a provenance tag for a document.]] - rationale - gateway/security/metadata_guard.py
-- [[DocumentTag]] - code - gateway/security/metadata_guard.py
-- [[Guards against metadata channel attacks and information disclosure.]] - rationale - gateway/security/metadata_guard.py
-- [[High-entropy domains (potential tunneling).]] - rationale - gateway/tests/test_security_audit.py
-- [[Legit domains have lower entropy.]] - rationale - gateway/tests/test_security_audit.py
-- [[Look up a document tag by its SHA-256 content hash.]] - rationale - gateway/security/metadata_guard.py
-- [[Metadata Channel Guard - Security Hardening Module Sanitize HTTP headers, image…]] - rationale - gateway/security/metadata_guard.py
-- [[MetadataGuard]] - code - gateway/security/metadata_guard.py
-- [[Provenance record for a document ingested into the agent context.]] - rationale - gateway/security/metadata_guard.py
-- [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
-- [[Sanitize HTTP headers by removing sensitive information.]] - rationale - gateway/security/metadata_guard.py
-- [[Sanitize filename by removing unicode control characters and normalizing.]] - rationale - gateway/security/metadata_guard.py
-- [[Test DNS filtering, SSRF prevention, and egress control.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test comprehensive internal IP pattern matching.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that EXIF metadata is removed from image data.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that all specified unicode control characters are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that header sanitization stops at size limit.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that internal IPs are redacted from headers.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that non-EXIF data is preserved.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that normal-sized headers pass.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that oversized headers are flagged.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that sensitive headers are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that unicode control characters are stripped.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[Test that unicode is normalized with NFKC.]] - rationale - gateway/tests/test_metadata_guard.py
-- [[TestDocumentTagging]] - code - gateway/tests/test_metadata_guard.py
-- [[TestMetadataGuard]] - code - gateway/tests/test_metadata_guard.py
-- [[TestNetworkSecurity]] - code - gateway/tests/test_security_audit.py
-- [[Tests for Metadata Channel Guard]] - rationale - gateway/tests/test_metadata_guard.py
-- [[fixture_63]] - code
-- [[metadata_guard.py]] - code - gateway/security/metadata_guard.py
-- [[t_metadata()]] - code - gateway/ingest_api/main.py
-- [[test_metadata_guard.py]] - code - gateway/tests/test_metadata_guard.py
+- [[.__init__()_28]] - code - gateway/ingest_api/auth.py
+- [[.check()]] - code - gateway/ingest_api/auth.py
+- [[.test_channel_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_includes_retry_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_retries_next_message_when_send_fails()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_resets_after_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_retry_after_seconds_uses_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_uses_user_id_when_chat_id_differs()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_group_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_missing_chat_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_handles_empty_or_non_string()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_handles_numeric_input_as_non_command()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_handles_uppercase_bot_mention()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_keeps_allowed_chars_only()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_lowercases_and_preserves_command_shape()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_normalizes_fullwidth_and_zero_width()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_normalizes_fullwidth_mention_punctuation()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_preserves_hyphen_and_underscore()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_strips_leading_noise_before_symbol_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_strips_mention_and_punctuation()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_unaffected_by_collaborator_rate_limiter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_private_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_supergroup_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[After the rate-limit window expires, collaborator messages go through normally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Args             max_requests Maximum requests allowed in the time window]] - rationale - gateway/ingest_api/auth.py
+- [[Check if client is within rate limit          Args             client_id Usual]] - rationale - gateway/ingest_api/auth.py
+- [[If notice send fails, cooldown should not suppress the next retry attempt.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Messages within the window are blocked; after the window passes they succeed.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner messages are never rate-limited by the collaborator limiter.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limit notice path should key retry window by user_id, not chat_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limit notice should retry without Markdown when parse-mode send fails.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limited collaborators should receive a deterministic retry-window notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[RateLimiter]] - code - gateway/ingest_api/auth.py
+- [[Repeated rate-limited messages should each receive a deterministic notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Simple token-bucket rate limiter      Limits requests per client IP to prevent r]] - rationale - gateway/ingest_api/auth.py
+- [[Test auth dependency with invalid auth scheme]] - rationale - gateway/tests/test_auth.py
+- [[Test auth dependency with invalid token]] - rationale - gateway/tests/test_auth.py
+- [[Test auth dependency with missing Authorization header]] - rationale - gateway/tests/test_auth.py
+- [[Test auth dependency with valid token]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter allows requests under limit]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter blocks requests over limit]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter cleans up old requests]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter tracks clients separately]] - rationale - gateway/tests/test_auth.py
+- [[TestCollaboratorRateLimitRecovery]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestCommandTokenNormalization]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestIsGroupMessage]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for TelegramAPIProxy._is_group_message().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for command token normalization used by local inbound handlers.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[test_auth.py]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_invalid_scheme()]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_invalid_token()]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_missing_header()]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_valid_token()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_allows_requests()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_blocks_excess_requests()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_separate_clients()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_window_cleanup()]] - code - gateway/tests/test_auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,20 +76,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 37 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 1202]]
+- 3 edges to [[_COMMUNITY_Community 626]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 1031]]
+- 1 edge to [[_COMMUNITY_Community 856]]
+- 1 edge to [[_COMMUNITY_Community 627]]
+- 1 edge to [[_COMMUNITY_Community 1251]]
+- 1 edge to [[_COMMUNITY_Community 1093]]
 
 ## Top bridge nodes
-- [[MetadataGuard]] - degree 28, connects to 7 communities
-- [[TestNetworkSecurity]] - degree 21, connects to 5 communities
-- [[metadata_guard.py]] - degree 5, connects to 1 community
-- [[.test_dns_entropy_calculator()]] - degree 3, connects to 1 community
-- [[.test_dns_low_entropy_legit()]] - degree 3, connects to 1 community
+- [[RateLimiter]] - degree 47, connects to 15 communities
+- [[TestCommandTokenNormalization]] - degree 15, connects to 3 communities
+- [[TestIsGroupMessage]] - degree 10, connects to 3 communities
+- [[TestCollaboratorRateLimitRecovery]] - degree 7, connects to 3 communities
+- [[test_auth.py]] - degree 14, connects to 2 communities

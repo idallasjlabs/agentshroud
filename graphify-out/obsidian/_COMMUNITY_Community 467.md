@@ -1,38 +1,34 @@
 ---
 type: community
-members: 25
+members: 21
 ---
 
 # Community 467
 
-**Members:** 25 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.opencodeagentseightd-root-cause-analysis]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Agent Interaction Protocol_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Architecture Context_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Critical Rules_18]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D0 — Planning & Scoping_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D1 — Team & Expertise Identification_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D2 — Problem Description (Data Collection & Characterization)_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D3 — Interim Containment Assessment_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D5 — Permanent Corrective Action Definition_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D6 — Implementation Verification_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D7 — Systemic Prevention_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[D8 — Documentation & Recognition_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[How to Collaborate with the AWS Agent_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[How to Interact with the Human Investigator_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Input Requirements_61]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Learning System and XML Configuration Parsing_5]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Overview_25]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 1 Collect the Error Event Data_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 2 Collect ALL Data in the Time Window_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 3 Collect Alarms and Events_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 4 Build the IS  IS NOT Matrix_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[Step 5 Establish Baseline_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
-- [[The 8D Investigation Process_7]] - document - .opencode/agents/eightd-root-cause-analysis.md
+- [[1. Change Documentation_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[2. Testing Evidence_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[3. Backups & Rollback_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[4. Blast Radius_15]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[5. Observability_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[6. Security_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[7. Communication_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[8. Service Control Commands_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Emergency Stop (P1 Incidents Only)_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[If Something Goes Wrong_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Immediate (0–15 min)_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Invoke Before_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Pause Before Testing (Copy-Paste Ready)_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Post-Deployment Verification_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Pre-Deployment Checklist_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Resume After Testing (MANDATORY)_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Role_281]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[SKILL_181]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Short-Term (15 min – 24 hr)_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Sign-Off_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
+- [[Skill Production Safety Checklist (PROD-SAFETY)_7]] - document - docker/config/openclaw/skills/i-ps/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

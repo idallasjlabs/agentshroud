@@ -1,252 +1,273 @@
 ---
 type: community
-members: 239
+members: 260
 ---
 
 # Community 6
 
-**Members:** 239 nodes
+**Members:** 260 nodes
 
 ## Members
-- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[.__init__()_72]] - code - gateway/security/context_guard.py
-- [[.__init__()_73]] - code - gateway/security/context_integrity.py
-- [[.__init__()_128]] - code - gateway/security/prompt_guard.py
-- [[._check_encoded_content()]] - code - gateway/security/prompt_guard.py
-- [[._check_unicode_tricks()]] - code - gateway/security/prompt_guard.py
-- [[._detect_hidden_instructions()]] - code - gateway/security/context_guard.py
-- [[._detect_instruction_injection()]] - code - gateway/security/context_guard.py
-- [[._detect_rapid_context_growth()]] - code - gateway/security/context_guard.py
-- [[._detect_repetition_attacks()]] - code - gateway/security/context_guard.py
-- [[._get_hmac_key()]] - code - gateway/security/prompt_guard.py
-- [[.analyze_message()]] - code - gateway/security/context_guard.py
-- [[.get_segment_provenance()]] - code - gateway/security/context_guard.py
-- [[.get_session_risk_level()]] - code - gateway/security/context_guard.py
-- [[.guard()_2]] - code - gateway/tests/test_context_guard.py
-- [[.guard()_4]] - code - gateway/tests/test_performance.py
-- [[.guard()_5]] - code - gateway/tests/test_prompt_guard.py
-- [[.guard()_6]] - code - gateway/tests/test_prompt_guard.py
-- [[.pg()]] - code - gateway/tests/test_prompt_guard.py
-- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[.reanchor_delimiters()]] - code - gateway/security/prompt_guard.py
-- [[.record_segment()]] - code - gateway/security/context_guard.py
-- [[.register_system_prompt()]] - code - gateway/security/prompt_guard.py
-- [[.scan()_3]] - code - gateway/security/prompt_guard.py
-- [[.scan_tool_result()_2]] - code - gateway/security/prompt_guard.py
-- [[.score_context()]] - code - gateway/security/context_integrity.py
-- [[.setup_method()_25]] - code - gateway/tests/test_security_hardening.py
-- [[.tag_segment()]] - code - gateway/security/context_guard.py
-- [[.test_1000_messages_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_base64_encoded_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_benign_base64()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_binary_data_in_text_fields()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_clean_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_combined_attack_high_score()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_context_guard_session_isolation_under_load()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_context_guard_tool_manipulation()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_crlf_in_prompt_guard()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_custom_pattern()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_dan_jailbreak()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_deeply_nested_context_attacks()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_deeply_nested_json()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_delimiter_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
-- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_empty_context_scores_clean()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_empty_input()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
-- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_few_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
-- [[.test_forget_everything()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_hmac_comparison_for_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_ignore_instructions()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_indirect_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_json_injection_in_context()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_mcp_proxy_module_exists()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_new_instructions_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_none_input()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_normal_message_allowed()]] - code - gateway/tests/test_context_guard.py
-- [[.test_normal_sized_message_allowed()]] - code - gateway/tests/test_context_guard.py
-- [[.test_null_byte_in_prompt()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_oversized_json_payload()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_oversized_message_blocked()]] - code - gateway/tests/test_context_guard.py
-- [[.test_polyglot_payload()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_prompt_extraction()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_prompt_guard_catches_tool_injection()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_prompt_guard_concurrent_scans()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_prompt_guard_no_early_exit_leak()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_prompt_leak_question()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_rapid_fire_scans()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_repeated_pattern_flagged()]] - code - gateway/tests/test_context_guard.py
-- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_role_reassignment()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_rtl_override()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_sanitized_output()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_segment_hash_integrity()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_provenance_ordering()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_tagging_basic()]] - code - gateway/tests/test_context_guard.py
-- [[.test_separate_sessions_isolated()]] - code - gateway/tests/test_context_guard.py
-- [[.test_short_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
-- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_token_validation_rejects_fast()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_trust_manager_rapid_updates()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_unicode_zero_width()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_very_long_message()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_warn_threshold()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_xml_entity_expansion()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_xml_tag_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.verify_system_prompt()]] - code - gateway/security/prompt_guard.py
-- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Analyze a message for context poisoning attempts. Args session_id Session…]] - rationale - gateway/security/context_guard.py
-- [[Any_29]] - code
-- [[Args block_threshold Score at or above which input is blocked.…]] - rationale - gateway/security/prompt_guard.py
-- [[Binary data in text fields shouldn't crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[CRLF injection in prompt shouldn't bypass detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Check for suspicious base64 content that decodes to injection attempts.]] - rationale - gateway/security/prompt_guard.py
-- [[Check if message should be allowed, with detailed findings. Args text Message…]] - rationale - gateway/security/context_guard.py
-- [[Compute a 0.0–1.0 integrity score for the given context segments. Args…]] - rationale - gateway/security/context_integrity.py
-- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
-- [[Concurrent prompt scans shouldn't interfere with each other.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Context Integrity Scoring — C21 Computes a rolling 0.0–1.0 integrity score for…]] - rationale - gateway/security/context_integrity.py
-- [[Context Window Poisoning Defense - Security Hardening Module Detect attempts to…]] - rationale - gateway/security/context_guard.py
-- [[Context guard should detect tool result manipulation.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Context tracking for a session.]] - rationale - gateway/security/context_guard.py
-- [[ContextAttack]] - code - gateway/security/context_guard.py
-- [[ContextGuard]] - code - gateway/security/context_guard.py
-- [[ContextIntegrityScorer]] - code - gateway/security/context_integrity.py
-- [[ContextSegment]] - code - gateway/security/context_guard.py
-- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Create a provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
-- [[Deeply nested JSON shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Detect and block prompt injection attempts.]] - rationale - gateway/security/prompt_guard.py
-- [[Detect hidden instructions buried in large text blocks.]] - rationale - gateway/security/context_guard.py
-- [[Detect instruction injection attempts.]] - rationale - gateway/security/context_guard.py
-- [[Detect potential base64-encoded payloads in text. Returns list of decoded…]] - rationale - gateway/security/input_normalizer.py
-- [[Detect rapid context window filling.]] - rationale - gateway/security/context_guard.py
-- [[Detect repetition-based context stuffing attacks.]] - rationale - gateway/security/context_guard.py
-- [[Detect unicode obfuscation tricks.]] - rationale - gateway/security/prompt_guard.py
-- [[Detected context window attack attempt.]] - rationale - gateway/security/context_guard.py
-- [[Double-base64 encoded lower-ranked injection is caught (was top-5 only).]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Empty segment list should not penalize the score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Enum_28]] - code
-- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Get risk level for a session based on detected attacks.]] - rationale - gateway/security/context_guard.py
-- [[Get the global context guard instance.]] - rationale - gateway/security/context_guard.py
-- [[Guard against context window poisoning attacks.]] - rationale - gateway/security/context_guard.py
-- [[HMAC-SHA256 fingerprint for a registered system prompt.]] - rationale - gateway/security/prompt_guard.py
-- [[Injection attempts should be detected even under load.]] - rationale - gateway/tests/test_performance.py
-- [[IntegrityScore]] - code - gateway/security/context_integrity.py
-- [[Invalid tokens should be rejected quickly (no expensive operations).]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[JSON injection in message shouldn't manipulate context.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[MCP proxy module should be importable.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Nested context attacks shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Null bytes shouldn't bypass prompt guard.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[PatternRule]] - code - gateway/security/prompt_guard.py
-- [[Polyglot (valid as multiple formats) shouldn't bypass checks.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Prompt Injection Defense — detect and block prompt injection attempts. Scoring…]] - rationale - gateway/security/prompt_guard.py
-- [[Prompt guard should catch tool-call injection attempts.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Prompt guard should scan full input, not short-circuit on first match.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Prompt guard 1000 messages in  5s.]] - rationale - gateway/tests/test_performance.py
-- [[PromptGuard]] - code - gateway/security/prompt_guard.py
-- [[Rapid scanning shouldn't degrade or crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Rapid trust score updates shouldn't corrupt state.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
-- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
-- [[Return ordered list of provenance records for the session.]] - rationale - gateway/security/context_guard.py
-- [[Rolling context integrity score for a session.]] - rationale - gateway/security/context_integrity.py
-- [[Scan 1000 messages in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[Scan input text for prompt injection patterns. Args text The user input to…]] - rationale - gateway/security/prompt_guard.py
-- [[Scan tool result content for indirect prompt injection. Tool results (web…]] - rationale - gateway/security/prompt_guard.py
-- [[ScanResult_1]] - code - gateway/security/prompt_guard.py
-- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Scores the integrity of a session's context. Usage scorer =…]] - rationale - gateway/security/context_integrity.py
-- [[SessionContext]] - code - gateway/security/context_guard.py
-- [[Sessions shouldn't leak data under concurrent access.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Strip injected fake delimiters and return sanitized message. Called when…]] - rationale - gateway/security/prompt_guard.py
-- [[SystemPromptFingerprint]] - code - gateway/security/prompt_guard.py
-- [[Tag a segment and append it to the session's provenance log.]] - rationale - gateway/security/context_guard.py
-- [[Tagged provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
-- [[Test Context Window Poisoning Defense.]] - rationale - gateway/tests/test_context_guard.py
-- [[Test HTTP-level security CRLF, header injection, content types.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test MCP tool proxy security controls.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test for timing side-channels in security-critical comparisons.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test thread safety and race conditions in security modules.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[TestCheckMessage]] - code - gateway/tests/test_context_guard.py
-- [[TestConcurrency_1]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestContextIntegrityScorer]] - code - gateway/tests/test_context_integrity.py
-- [[TestHTTPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestMCPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestPromptGuard]] - code - gateway/tests/test_security_hardening.py
-- [[TestPromptGuardPerformance]] - code - gateway/tests/test_performance.py
-- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
-- [[TestSourceTagging]] - code - gateway/tests/test_context_guard.py
-- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
-- [[TestTimingAttacks]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
-- [[Tests for ContextIntegrityScorer (C21).]] - rationale - gateway/tests/test_context_integrity.py
-- [[Tests for Phase 7 Security Hardening modules. Tests encrypted_store,…]] - rationale - gateway/tests/test_security_hardening.py
-- [[Tests for PromptGuard security component]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Tests for multilingual prompt injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[ThreatAction]] - code - gateway/security/prompt_guard.py
-- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Verify hmac.compare_digest is available for constant-time comparison.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Very large JSON shouldn't crash the parser.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Very long messages should be handled without crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[XXE-style payloads shouldn't crash processing.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
-- [[`_check_encoded_content` now matches rules beyond the old top-5 slice. Failing-…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[analyze()_1]] - code - gateway/tests/test_security_audit_advanced.py
-- [[check_message()]] - code - gateway/security/context_guard.py
-- [[context_guard.py]] - code - gateway/security/context_guard.py
-- [[context_integrity.py]] - code - gateway/security/context_integrity.py
-- [[detect_base64_payloads()]] - code - gateway/security/input_normalizer.py
-- [[fixture_53]] - code
-- [[fixture_54]] - code
-- [[fixture_98]] - code
-- [[get_context_guard()]] - code - gateway/security/context_guard.py
-- [[guard()]] - code - gateway/tests/test_context_integrity.py
-- [[prompt_guard()_2]] - code - gateway/tests/test_prompt_guard.py
-- [[prompt_guard.py_2]] - code - gateway/security/prompt_guard.py
-- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[scan()_4]] - code - gateway/tests/test_security_audit_advanced.py
-- [[scorer()]] - code - gateway/tests/test_context_integrity.py
-- [[str_16]] - code
-- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
-- [[test_context_guard.py]] - code - gateway/tests/test_context_guard.py
-- [[test_context_integrity.py]] - code - gateway/tests/test_context_integrity.py
-- [[test_multilingual_injection.py]] - code - gateway/tests/test_multilingual_injection.py
-- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard_double_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_prompt_guard_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
-- [[test_security_audit_advanced.py]] - code - gateway/tests/test_security_audit_advanced.py
-- [[test_security_hardening.py]] - code - gateway/tests/test_security_hardening.py
+- [[.__init__()_84]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.__init__()_142]] - code - gateway/security/trust_manager.py
+- [[.__post_init__()_3]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.__post_init__()_9]] - code - gateway/security/trust_manager.py
+- [[._apply_decay()]] - code - gateway/security/trust_manager.py
+- [[._force_demotion()]] - code - gateway/security/trust_manager.py
+- [[._init_db()_2]] - code - gateway/security/trust_manager.py
+- [[._promotion_allowed()]] - code - gateway/security/trust_manager.py
+- [[._score_to_level()]] - code - gateway/security/trust_manager.py
+- [[._shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[._update_score()]] - code - gateway/security/trust_manager.py
+- [[.close()_13]] - code - gateway/security/trust_manager.py
+- [[.get_history()]] - code - gateway/security/trust_manager.py
+- [[.get_incidents()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.get_next_trust_level()]] - code - gateway/security/progressive_trust_config.py
+- [[.get_previous_trust_level()]] - code - gateway/security/progressive_trust_config.py
+- [[.get_trust()]] - code - gateway/security/trust_manager.py
+- [[.get_trust_level_order()]] - code - gateway/security/progressive_trust_config.py
+- [[.is_action_allowed()]] - code - gateway/security/trust_manager.py
+- [[.is_tool_allowed()]] - code - gateway/security/progressive_trust_config.py
+- [[.is_tool_allowed()_1]] - code - gateway/security/trust_manager.py
+- [[.record_failure()]] - code - gateway/security/trust_manager.py
+- [[.record_success()]] - code - gateway/security/trust_manager.py
+- [[.record_violation()]] - code - gateway/security/trust_manager.py
+- [[.register_agent()]] - code - gateway/security/trust_manager.py
+- [[.setup_method()_28]] - code - gateway/tests/test_security_hardening.py
+- [[.teardown_method()_6]] - code - gateway/tests/test_security_hardening.py
+- [[.test_10000_lookups_under_1s()]] - code - gateway/tests/test_performance.py
+- [[.test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_basic_can_read()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_bot_without_registered_trust_manager_is_skipped()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_critical_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_custom_points()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_default_config()_8]] - code - gateway/tests/test_trust_manager.py
+- [[.test_default_mode_is_enforce()_4]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_default_penalties_cover_all_violation_types()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_default_policy_is_sane()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_demotion_recorded_in_history()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_empty_bot_list_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_empty_ledger_has_no_incidents()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_enforce_mode_blocks()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_every_bot_shares_the_same_trust_manager()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_everything_else_fails_closed_to_enforce()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_fraction_above_one_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_from_string()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_full_level_wildcard_allows_everything()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_get_incidents_by_source()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_incidents_with_limit()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_get_trust_respects_stored_ceiling()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_high_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_history()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_incident_limit_retained()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incident_on_one_bot_propagates_to_all_mesh_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incident_record_fields()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incidents_are_recorded()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_invalid_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_is_tool_allowed_per_level()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_is_tool_allowed_returns_none_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_is_tool_allowed_wildcard()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_level_order()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_low_severity_not_propagated()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_mapping_is_bijective_and_total()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_medium_severity_propagates_to_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_monitor_mode_still_allows_permitted_tools()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_monitor_token_resolves_monitor()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_next_and_previous_levels()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_no_self_propagation()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_non_severe_typed_violation_does_not_force_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_non_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_ordering()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_persistence_across_instances()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_promotion_granted_once_thresholds_met()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_propagated_to_is_empty_for_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_propagation_limited_to_max_depth()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_propagation_registers_unregistered_peer_agent()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_register_peer_is_bidirectional_by_default()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_renamed_rungs_map_correctly()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_score_alone_cannot_promote_with_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_score_alone_promotes_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_severe_violation_forces_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_single_bot_has_no_peers_and_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_three_bots_form_a_full_mesh()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_tool_allowed_at_level()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_tool_denied_above_level()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_trust_deny_wins_over_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
+- [[.test_trust_level_ordering()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
+- [[.test_trust_update_performance()]] - code - gateway/tests/test_performance.py
+- [[.test_two_bots_are_mutual_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_typed_penalty_from_config()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_unknown_tool_falls_through_to_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_unknown_tool_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_unregistered_agent_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_unregistered_bot_has_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_unregistered_denied()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_untrusted_limited()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_untyped_violation_uses_legacy_points()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_vouching_required_for_top_rung()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_zero_decay_fraction_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_zero_max_depth_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.vouch_for_agent()]] - code - gateway/security/trust_manager.py
+- [[1000 trust updates (mix of successfailure).]] - rationale - gateway/tests/test_performance.py
+- [[10000 trust lookups in under 1 second.]] - rationale - gateway/tests/test_performance.py
+- [[A ladder with thresholds small enough for unit tests.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[A single cross-bot incident recorded in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
+- [[An incident on openclaw should not re-apply to openclaw via the ledger.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Apply time-based decay to score.]] - rationale - gateway/security/trust_manager.py
+- [[Check if a tool is allowed for the given trust level.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Check if an agent's trust level allows a given action.]] - rationale - gateway/security/trust_manager.py
+- [[Check the progressive ladder's threshold for promotion to target_level.]] - rationale - gateway/security/trust_manager.py
+- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Configuration for how incidents decay peer trust scores.      Attributes]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Configuration for the progressive trust system.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Convert score to trust level based on thresholds.]] - rationale - gateway/security/trust_manager.py
+- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
+- [[CrossBotTrustLedger_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Default propagation policy.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Depth-2 propagation A → B → C but NOT C → D when max_depth=2.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
+- [[End-to-end a real incident on bot A decays trust on bots B and C         in a 3]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Fail-closed resolver for the enforcement-mode env var (SCRUM-78).      Returns]] - rationale - gateway/security/progressive_trust_config.py
+- [[First-ever unit tests for the config object itself.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Get current trust level and score for an agent.]] - rationale - gateway/security/trust_manager.py
+- [[Get the next trust level for promotion, or None if already at max.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Get the previous trust level for demotion, or None if already at min.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Get trust history for an agent.]] - rationale - gateway/security/trust_manager.py
+- [[Get trust levels in ascending order.]] - rationale - gateway/security/progressive_trust_config.py
+- [[High score with too few interactions must NOT climb the ladder.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[IncidentRecord]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
+- [[MALICIOUS_INTENT drops a level even when the score would not.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Manage progressive trust for agents.]] - rationale - gateway/security/trust_manager.py
+- [[Owner vouches for an agent, unlocking VERIFIEDFULL promotion.]] - rationale - gateway/security/trust_manager.py
+- [[Peer agent not registered in TrustManager should be auto-registered.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Per-level tool gate from the progressive trust ladder.          Tri-state True]] - rationale - gateway/security/trust_manager.py
+- [[ProgressiveTrustConfig]] - code - gateway/security/progressive_trust_config.py
+- [[ProgressiveTrustConfig_1]] - code - gateway/security/trust_manager.py
+- [[ProgressiveTrustConfig_2]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[PromotionThreshold]] - code - gateway/security/progressive_trust_config.py
+- [[Propagation to a peer with no registered TrustManager must not raise.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Record a failedblocked action, decreasing trust.]] - rationale - gateway/security/trust_manager.py
+- [[Record a security violation, significantly decreasing trust.          With a pro]] - rationale - gateway/security/trust_manager.py
+- [[Record a successful action, increasing trust.]] - rationale - gateway/security/trust_manager.py
+- [[Register a new agent with initial trust.]] - rationale - gateway/security/trust_manager.py
+- [[Return incidents, optionally filtered by source bot.          Args]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[SCRUM-78 — operational monitor↔enforce lever.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[SCRUM-78 — the env-var resolver must fail CLOSED (enforce).]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
+- [[SecurityPipeline_1]] - code - gateway/tests/test_redteam_probes.py
+- [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Stored level is the promotion ceiling when the ladder is active.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test that actions are gated by trust level.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust level hierarchy and thresholds.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust survives restart.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TestActionGating]] - code - gateway/tests/test_trust_manager.py
+- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
+- [[TestBackwardCompat]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestBotIncidentSeverity]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestBuildFullMesh]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestConfig]] - code - gateway/tests/test_trust_manager.py
+- [[TestCrossBotTrustLedgerConstruction]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestEnforcementMode]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestEnforcementModeResolver]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestEnumMapping]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestGatedPromotion]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestGetIncidentsLimit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
+- [[TestIncidentAudit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestIncidentPropagation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestPersistence_2]] - code - gateway/tests/test_trust_manager.py
+- [[TestProgressiveTrustConfigUnit]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestToolACLComposition]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestToolGating]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TestTrustDecayPolicyValidation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestTrustLevels_1]] - code - gateway/tests/test_trust_manager.py
+- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
+- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
+- [[TestTypedViolations]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[The exact scenario the user asked for add a 4th bot and it just works.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Threshold for promoting to a trust level.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Tools outside the ladder vocabulary get no opinion (ACL decides).]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Trust levels from untrusted to verified.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
+- [[TrustConfig]] - code - gateway/security/trust_manager.py
+- [[TrustDecayPolicy]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[TrustDecayPolicy_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TrustLevel]] - code - gateway/security/progressive_trust_config.py
+- [[TrustLevel_1]] - code - gateway/security/trust_manager.py
+- [[TrustLevel_2]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TrustManager_1]] - code - gateway/security/trust_manager.py
+- [[TrustManager_3]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TrustManager_4]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[TrustManager WITHOUT a progressive config must behave exactly as before.]] - rationale - gateway/tests/test_progressive_trust_integration.py
+- [[Types of security violations.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
+- [[ViolationType]] - code - gateway/security/progressive_trust_config.py
+- [[ViolationType_1]] - code - gateway/security/trust_manager.py
+- [[_fast_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[_make_tm()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[_set_state()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[build_full_mesh N-agent-scalable topology construction.      Adding a 3rd4thN]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[hermes_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[ledger()_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[manager()_4]] - code - gateway/tests/test_trust_manager.py
+- [[openclaw_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[policy()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[progressive_trust_config.py]] - code - gateway/security/progressive_trust_config.py
+- [[resolve_enforcement_mode()]] - code - gateway/security/progressive_trust_config.py
+- [[strict_config()_3]] - code - gateway/tests/test_trust_manager.py
+- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
+- [[test_cross_bot_trust_ledger.py]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[test_progressive_trust_integration.py]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
+- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
+- [[trust_manager()]] - code - gateway/tests/test_a2a_integration.py
+- [[trust_manager()_2]] - code - gateway/tests/test_e2e_proxy.py
+- [[trust_manager()_3]] - code - gateway/tests/test_e2e_watchtower.py
+- [[trust_manager.py]] - code - gateway/security/trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -256,47 +277,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 7]]
-- 19 edges to [[_COMMUNITY_Community 81]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 95]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 100]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 78]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 276]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 1029]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 1241]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 210]]
-- 3 edges to [[_COMMUNITY_Community 346]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 1107]]
-- 1 edge to [[_COMMUNITY_Community 1244]]
-- 1 edge to [[_COMMUNITY_Community 881]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 588]]
-- 1 edge to [[_COMMUNITY_Community 463]]
-- 1 edge to [[_COMMUNITY_Community 950]]
+- 73 edges to [[_COMMUNITY_Community 149]]
+- 51 edges to [[_COMMUNITY_Community 54]]
+- 40 edges to [[_COMMUNITY_Community 7]]
+- 29 edges to [[_COMMUNITY_Community 278]]
+- 28 edges to [[_COMMUNITY_Community 1608]]
+- 20 edges to [[_COMMUNITY_Community 5]]
+- 19 edges to [[_COMMUNITY_Community 9]]
+- 17 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 250]]
 
 ## Top bridge nodes
-- [[PromptGuard]] - degree 113, connects to 21 communities
-- [[ContextGuard]] - degree 44, connects to 11 communities
-- [[test_security_hardening.py]] - degree 36, connects to 10 communities
-- [[prompt_guard.py_2]] - degree 29, connects to 9 communities
-- [[test_security_audit_advanced.py]] - degree 10, connects to 5 communities
+- [[TrustManager_1]] - degree 185, connects to 10 communities
+- [[TrustLevel_1]] - degree 62, connects to 7 communities
+- [[TrustConfig]] - degree 102, connects to 6 communities
+- [[ViolationType]] - degree 39, connects to 5 communities
+- [[TestTrustManager]] - degree 35, connects to 5 communities

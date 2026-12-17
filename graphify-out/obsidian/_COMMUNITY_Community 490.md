@@ -1,37 +1,43 @@
 ---
 type: community
-members: 24
+members: 30
 ---
 
 # Community 490
 
-**Members:** 24 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[.add_alert_callback()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.analyzer()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.analyzer()_2]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.approve_pending_call()]] - code - gateway/security/tool_chain_analyzer.py
-- [[.test_custom_patterns()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_disabled_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_legitimate_file_path_passes()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_shell_bleed_bypass_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[Add a callback function for chain detection alerts.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Approve a pending tool call that required approval. Args session_id Session…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Create a ToolChainAnalyzer instance for testing.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Create a mock alert callback for testing._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Main tool chain analysis engine. Tracks sequences of tool calls and identifies…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Test loading custom patterns from configuration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that disabled analyzer allows all calls.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[TestShellBleedPatterns]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[ToolChainAnalyzer]] - code - gateway/security/tool_chain_analyzer.py
-- [[Verify expanded _PARAM_INJECTION_PATTERNS catch piped-interpreter and heredoc…]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[callable]] - code
-- [[fixture_99]] - code
-- [[mock_alert_callback()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[parametrize_16]] - code
-- [[tool_chain_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_bot_id_filter_matches_bot_image()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_bot_id_filter_unknown_bot_returns_all()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_when_installed_but_no_report()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_corrupt_report_file_is_skipped()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_critical_report_status_is_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_each_entry_has_image_key()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_ignores_non_image_prefixed_files()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_infected_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_not_run_when_no_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_empty_list_when_dir_missing()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_empty_when_no_image_reports()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_one_entry_per_report_file()]] - code - gateway/tests/test_scanner_integration.py
+- [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Path_41]] - code - gateway/tests/test_scanner_integration.py
+- [[Return True if clamd Unix socket tmpclamd.ctl is connectable.]] - rationale - gateway/security/scanner_integration.py
+- [[Return latest ClamAV scan summary from saved reports.      When ClamAV is instal]] - rationale - gateway/security/scanner_integration.py
+- [[Return per-image Trivy scan summaries from saved image reports.      Reads repor]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetClamavSummary]] - code - gateway/tests/test_scanner_integration.py
+- [[TestGetTrivyImageSummaries]] - code - gateway/tests/test_scanner_integration.py
+- [[Unknown bot_id with no config match falls through and returns all entries.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Write a fake image report file in the expected filename format.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[_clean_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_critical_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_is_clamd_running()]] - code - gateway/security/scanner_integration.py
+- [[_write_image_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[bot_id + config param restricts results to that bot's image.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[get_clamav_summary()]] - code - gateway/security/scanner_integration.py
+- [[get_trivy_image_summaries()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,20 +47,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 712]]
-- 6 edges to [[_COMMUNITY_Community 713]]
-- 6 edges to [[_COMMUNITY_Community 1022]]
-- 3 edges to [[_COMMUNITY_Community 192]]
-- 2 edges to [[_COMMUNITY_Community 1508]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 1758]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 13 edges to [[_COMMUNITY_Community 233]]
+- 4 edges to [[_COMMUNITY_Community 1097]]
+- 4 edges to [[_COMMUNITY_Community 580]]
+- 3 edges to [[_COMMUNITY_Community 620]]
+- 2 edges to [[_COMMUNITY_Community 684]]
+- 1 edge to [[_COMMUNITY_Community 176]]
 
 ## Top bridge nodes
-- [[ToolChainAnalyzer]] - degree 34, connects to 10 communities
-- [[TestShellBleedPatterns]] - degree 6, connects to 1 community
-- [[tool_chain_analyzer()]] - degree 4, connects to 1 community
-- [[.analyzer()]] - degree 3, connects to 1 community
-- [[.analyzer()_1]] - degree 3, connects to 1 community
+- [[get_clamav_summary()]] - degree 13, connects to 5 communities
+- [[Path_41]] - degree 18, connects to 3 communities
+- [[get_trivy_image_summaries()]] - degree 14, connects to 3 communities
+- [[_write_image_report()]] - degree 11, connects to 1 community
+- [[_clean_trivy_report()]] - degree 10, connects to 1 community

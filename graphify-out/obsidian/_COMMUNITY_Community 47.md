@@ -1,93 +1,83 @@
 ---
 type: community
-members: 80
+members: 70
 ---
 
 # Community 47
 
-**Members:** 80 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[.__init__()_176]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[._event_fan_out()]] - code - gateway/soc/websocket.py
-- [[._handler()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[._keepalive_loop()]] - code - gateway/soc/websocket.py
-- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
-- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
-- [[._send_event()]] - code - gateway/soc/websocket.py
-- [[.run()_4]] - code - gateway/soc/websocket.py
-- [[.subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_command_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_command_message_updates_subscription()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_construction()]] - code - gateway/tests/test_soc_models.py
-- [[.test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_fan_out_honours_edge_subscription()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_import()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_initial_invalid_json_ignored()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_subscribe_message_sets_filter()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_initial_timeout_subscribes_to_all()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_inner_timeout_continues_loop()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_keepalive_breaks_on_construction_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_security_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_send_event_serializes()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_send_event_swallows_transport_error()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_severity_enum_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_string_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Any_41]] - code
-- [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
-- [[Main connection loop.]] - rationale - gateway/soc/websocket.py
-- [[Manages a single wssoc client connection.]] - rationale - gateway/soc/websocket.py
-- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
-- [[SOC unified WebSocket stream — wssoc. Replaces the 5 separate ws endpoints…]] - rationale - gateway/soc/websocket.py
-- [[SOCWebSocketHandler]] - code - gateway/soc/websocket.py
-- [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
-- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
-- [[TestCoerceToWSEvent]] - code - gateway/tests/test_soc_websocket.py
-- [[TestCoerceToWSEventExtra]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestEdgeEventOverWebSocket]] - code - gateway/tests/test_soc_edge.py
-- [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestHandlerRun]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestMapSeverity]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
-- [[TestSendEventAndKeepalive]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
-- [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
-- [[Tests for gatewaysocwebsocket.py — SOCWebSocketHandler unit tests.]] - rationale - gateway/tests/test_soc_websocket.py
-- [[WSEvent]] - code - gateway/soc/models.py
-- [[WSEventType]] - code - gateway/soc/models.py
-- [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
-- [[_on_event()]] - code - gateway/soc/websocket.py
-- [[_send()_1]] - code - gateway/tests/test_soc_edge.py
-- [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[boom()_5]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[fragile()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[parametrize_13]] - code
-- [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
-- [[websocket.py]] - code - gateway/soc/websocket.py
+- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
+- [[.__init__()_114]] - code - gateway/security/mfa_guard.py
+- [[._decode_secret()]] - code - gateway/security/mfa_guard.py
+- [[._prune_used()]] - code - gateway/security/mfa_guard.py
+- [[._totp_for_counter()]] - code - gateway/security/mfa_guard.py
+- [[.from_env()_3]] - code - gateway/security/mfa_guard.py
+- [[.is_required()]] - code - gateway/security/mfa_guard.py
+- [[.verify()_1]] - code - gateway/security/mfa_guard.py
+- [[Build an MFAGuard from environment variables  Docker secret file.          Reco]] - rationale - gateway/security/mfa_guard.py
+- [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
+- [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
+- [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
+- [[MFAGuard_2]] - code - gateway/security/mfa_guard.py
+- [[MFAResult]] - code - gateway/security/mfa_guard.py
+- [[Outcome of an MFA verification.      Attributes         allowed True if the ac]] - rationale - gateway/security/mfa_guard.py
+- [[Return True if ``action_type`` requires a second factor right now.          Two]] - rationale - gateway/security/mfa_guard.py
+- [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
+- [[Verify a TOTP second factor for high-risk operations (fail-closed).      Args]] - rationale - gateway/security/mfa_guard.py
+- [[Verify the second factor for a high-risk action.          Args             acti]] - rationale - gateway/security/mfa_guard.py
+- [[_queue()]] - code - gateway/tests/test_mfa_guard.py
+- [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
+- [[_submit_enhanced_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
+- [[_truthy()]] - code - gateway/security/mfa_guard.py
+- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
+- [[now()_1]] - code - gateway/tests/test_mfa_guard.py
+- [[queue.py]] - code - gateway/approval_queue/queue.py
+- [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_disabled_approves_without_code()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_invalid_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_replayed_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_reject_never_requires_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_disabled_allows_even_high_risk_with_no_code()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_disabled_by_default_allows_without_factor()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_empty_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enabled_without_secret_denies_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_missing_item_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_reject_no_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_medium_not_gated()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_expired_window_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_bad_window_defaults_to_one()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_disabled_when_flag_unset()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_enabled_no_secret_warns()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_reads_secret_and_flag()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_reads_secret_file()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_unreadable_secret_file()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_invalid_base32_secret_treated_as_unconfigured()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_invalid_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_is_required_tool_call_disabled_never_required()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_is_required_tool_call_tier_parsing()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_mfa_guard.py]] - code - gateway/tests/test_mfa_guard.py
+- [[test_missing_code_denies_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_non_high_risk_action_not_required()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_prune_used_drops_stale_entries()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_real_time_default_now()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_replayed_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_uses_constant_time_compare()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_valid_totp_allows_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_valid_totp_prev_window_allowed()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_wrong_length_code_denies()]] - code - gateway/tests/test_mfa_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -97,17 +87,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 49]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 101]]
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 3]]
+- 34 edges to [[_COMMUNITY_Community 1239]]
+- 19 edges to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[websocket.py]] - degree 18, connects to 6 communities
-- [[_coerce_to_ws_event()]] - degree 26, connects to 4 communities
-- [[SOCWebSocketHandler]] - degree 24, connects to 3 communities
-- [[WSEventType]] - degree 15, connects to 3 communities
-- [[WSEvent]] - degree 15, connects to 2 communities
+- [[queue.py]] - degree 9, connects to 4 communities
+- [[MFAGuard_2]] - degree 73, connects to 3 communities
+- [[test_mfa_guard.py]] - degree 56, connects to 2 communities
+- [[_queue()]] - degree 11, connects to 2 communities
+- [[_submit_high_risk()]] - degree 9, connects to 1 community

@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 834
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 13 — QUICK REFERENCE CARD_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 8 — DATA FLOW_1]] - document - .agents/skills/sad/SKILL.md
-- [[SECTION 9 — ERROR CATALOG_1]] - document - .agents/skills/sad/SKILL.md
-- [[System Audit & Documentation_1]] - document - .agents/skills/sad/SKILL.md
-- [[sadSKILL]] - document - .agents/skills/sad/SKILL.md
+- [[AgentShroud Security Proxy]] - document - docs/requirements/use-cases.md
+- [[Overview_16]] - document - docs/requirements/use-cases.md
+- [[UC-001 User Sends Message to Agent (PII Sanitization Flow)]] - document - docs/requirements/use-cases.md
+- [[UC-002 Agent Calls MCP Tool (Inspection + Permission Check)]] - document - docs/requirements/use-cases.md
+- [[UC-003 Agent Fetches Web Content (SSRF Check + Content Scan)]] - document - docs/requirements/use-cases.md
+- [[UC-004 Admin Activates Kill Switch]] - document - docs/requirements/use-cases.md
+- [[UC-005 Agent Requests SSH Access (Approval Queue)]] - document - docs/requirements/use-cases.md
+- [[UC-006 Security Alert Triggers Notification]] - document - docs/requirements/use-cases.md
+- [[UC-007 New Agent Onboarding (Trust Level 0)]] - document - docs/requirements/use-cases.md
+- [[UC-008 Operator Reviews Audit Trail]] - document - docs/requirements/use-cases.md
+- [[UC-009 System Detects Prompt Injection]] - document - docs/requirements/use-cases.md
+- [[UC-010 Multi-Instance Deployment with Port Auto-Detection]] - document - docs/requirements/use-cases.md
+- [[Use Cases_2]] - document - docs/requirements/use-cases.md
+- [[use-cases]] - document - docs/requirements/use-cases.md
 
 ## Live Query (requires Dataview plugin)
 

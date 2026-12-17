@@ -1,85 +1,72 @@
 ---
 type: community
-members: 72
+members: 59
 ---
 
 # Community 62
 
-**Members:** 72 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[.__init__()_141]] - code - gateway/security/tool_result_injection.py
-- [[._detect_encoded_injection()]] - code - gateway/security/tool_result_injection.py
-- [[._detect_unicode_obfuscation()]] - code - gateway/security/tool_result_injection.py
-- [[.scan_tool_result()_3]] - code - gateway/security/tool_result_injection.py
-- [[.setup_method()_27]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_base64_clean_content_not_flagged()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_base64_encoded_injection()_1]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_base64_encoded_injection()_2]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_clean_content_passes_through()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_clean_tool_output_passes()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_empty_content()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_high_severity_strips_content()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_ignore_instructions_injection_high_severity()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_ignore_previous_instructions()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_jailbreak_attempt()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_medium_severity_warns()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_new_instructions_override()_1]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_none_content()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_prompt_extraction()_1]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_role_reassignment()_1]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_rtl_override_detected()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_social_engineering_admin()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_system_delimiter_injection()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_xml_function_injection()]] - code - gateway/tests/test_tool_result_injection.py
-- [[.test_xml_function_injection_detection()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[.test_zero_width_chars_dont_bypass_detection()]] - code - gateway/tests/test_tool_result_injection.py
-- [[Benign base64 content should not trigger encoded injection.]] - rationale - gateway/tests/test_tool_result_injection.py
-- [[Check for base64 or hex encoded injection attempts.]] - rationale - gateway/security/tool_result_injection.py
-- [[Detect unicode-based obfuscation techniques.]] - rationale - gateway/security/tool_result_injection.py
-- [[End-to-end scanner STRIPs a base64-encoded lower-ranked injection.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[Enum_30]] - code
-- [[Initialize the scanner with optional custom rules. Args custom_rules…]] - rationale - gateway/security/tool_result_injection.py
-- [[InjectionAction]] - code - gateway/security/tool_result_injection.py
-- [[InjectionResult]] - code - gateway/security/tool_result_injection.py
-- [[InjectionRule]] - code - gateway/security/tool_result_injection.py
-- [[InjectionSeverity]] - code - gateway/security/tool_result_injection.py
-- [[Result from tool result injection scan.]] - rationale - gateway/security/tool_result_injection.py
-- [[Rule for detecting injection patterns in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Scan tool result content for injection attempts. Args tool_name Name of the…]] - rationale - gateway/security/tool_result_injection.py
-- [[Scanner for detecting prompt injection in tool results.]] - rationale - gateway/security/tool_result_injection.py
-- [[Set up test fixtures._5]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Strip potentially malicious markdown from tool results. Removes - Markdown…]] - rationale - gateway/security/input_normalizer.py
-- [[Test cases for ToolResultInjectionScanner.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test detection of 'ignore previous instructions' injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test detection of XML function call injection.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test detection of base64 encoded injections.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Test that clean content passes through unchanged.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[TestCleanContent]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestEncodedInjection]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestHighSeverity]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestMediumSeverity]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestSanitization]] - code - gateway/tests/test_tool_result_injection.py
-- [[TestToolResultInjectionScanner]] - code - gateway/tests/test_tool_injection_scan.py
-- [[TestUnicodeObfuscation]] - code - gateway/tests/test_tool_result_injection.py
-- [[Tests for ToolResultInjectionScanner.]] - rationale - gateway/tests/test_tool_injection_scan.py
-- [[Tests for gatewaysecuritytool_result_injection.py — detect injections in tool…]] - rationale - gateway/tests/test_tool_result_injection.py
-- [[Tool Result Injection Scanner — detect and neutralize prompt injection attempts…]] - rationale - gateway/security/tool_result_injection.py
-- [[ToolResultInjectionScanner]] - code - gateway/security/tool_result_injection.py
-- [[Zero-width chars are stripped by normalize_input, so injection is still caught.]] - rationale - gateway/tests/test_tool_result_injection.py
-- [[`_detect_encoded_injection` matches rules beyond the old top-6 slice.…]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[fixture_103]] - code
-- [[hex-encoded lower-ranked injection is caught by the full ruleset.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[norm_ws()]] - code - gateway/tests/test_tool_injection_scan.py
-- [[scanner()]] - code - gateway/tests/test_tool_result_injection.py
-- [[str_18]] - code
-- [[strip_markdown_exfil()]] - code - gateway/security/input_normalizer.py
-- [[test_tool_injection_encoded_check_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_tool_injection_scan.py]] - code - gateway/tests/test_tool_injection_scan.py
-- [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
-- [[test_tool_result_injection.py]] - code - gateway/tests/test_tool_result_injection.py
-- [[tool_result_injection.py]] - code - gateway/security/tool_result_injection.py
+- [[._results()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_all_mapped_layers_exist_in_registry()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_apply_writes_registry_and_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_classification_is_deterministic()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_confidence_is_bounded()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_dry_run_writes_nothing()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gap_report_reflects_full_registry_not_just_this_runs_delta()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gap_report_renders_and_lists_gaps()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gaps_are_honest_not_mitigated_or_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gaps_include_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_low_confidence_partial_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_mitigation_narrative_nonempty_when_applied()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_multiline_parenthesised_value_consumed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_newer()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_partial_class_is_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_parse_non_numeric()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_parse_none_and_empty()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_parse_numeric()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_priority_rce_before_generic_injection()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_proactive_only_layers_have_real_gateway_implementation()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_representative_titles()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_is_idempotent()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_never_touches_hermes()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_sets_status_and_layers()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_untargeted_id_unchanged()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_running_version_matches_pinned_openclaw_version()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_equal()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_full_class_is_fully_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_older()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_partial_class_upgrades_to_fully()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_summary_counts_sum_to_total()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_does_not_read_hermes()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_full_covers_every_entry_regardless_of_status()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_full_is_a_pure_report_view_not_a_mutation()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_openclaw_all_under_review_processed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_uncovered_class_not_source_fixed_is_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_uncovered_class_source_fixed_uses_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unknown_agent_errors()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unknown_class_not_source_fixed_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unmatched_is_unknown()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unparseable_is_not_source_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unterminated_field_returns_end()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[A version guaranteed newer than the real pinned RUNNING_VERSION, for     tests t]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[Every layer the engine can emit must already be used by a mitigated         entr]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[Every name in _PROACTIVE_ONLY_LAYERS must be independently proven         wired]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[Regression guard for the 2026-07-29 staleness incident.          RUNNING_VERSION]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[TestClassify_2]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestConsumeFieldEdge]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestDefenseLayerVocabulary]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestDriverIsolation]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestMain_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestRewrite]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestTriageEntry]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestVersion]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_entry()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_not_yet_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_t()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[test_triage_cve_mitigations.py]] - code - gateway/tests/test_triage_cve_mitigations.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,22 +76,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[ToolResultInjectionScanner]] - degree 23, connects to 7 communities
-- [[tool_result_injection.py]] - degree 14, connects to 3 communities
-- [[strip_markdown_exfil()]] - degree 7, connects to 3 communities
-- [[InjectionAction]] - degree 14, connects to 2 communities
-- [[.scan_tool_result()_3]] - degree 7, connects to 1 community
+- [[test_triage_cve_mitigations.py]] - degree 12, connects to 1 community
+- [[TestTriageEntry]] - degree 12, connects to 1 community
+- [[TestVersion]] - degree 10, connects to 1 community
+- [[TestDriverIsolation]] - degree 10, connects to 1 community
+- [[TestRewrite]] - degree 7, connects to 1 community

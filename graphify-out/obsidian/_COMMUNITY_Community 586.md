@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 586
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.__init__()_4]] - code - gateway/tests/test_middleware_coverage.py
-- [[.check_permission()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.check_tool_permission()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.get_user_role()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_mm_fixture_without_failed_guards_attr_is_safe()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_non_critical_guard_failure_not_recorded()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_non_owner_blocked_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_not_configured_guard_does_not_fail_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_owner_exempt_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_pass_logs_role_and_allows()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_rbac_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_tool_permission_denied()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_tool_permission_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
-- [[A security-critical guard whose constructor RAISES during __init__ must NOT be…]] - rationale - gateway/tests/test_middleware_coverage.py
-- [[Deterministic stand-in for RBACManager.]] - rationale - gateway/tests/test_middleware_coverage.py
-- [[TestCriticalGuardInitFailClosed]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestProcessRequestRBAC]] - code - gateway/tests/test_middleware_coverage.py
-- [[_FakeRBAC]] - code - gateway/tests/test_middleware_coverage.py
+- [[._validate_container_runtime_config()]] - code - gateway/security/network_validator.py
+- [[.test_clean_compose_yields_zero_critical()]] - code - gateway/tests/test_network_validator_gate.py
+- [[.test_get_security_report_shape()]] - code - gateway/tests/test_network_validator_gate.py
+- [[.test_privileged_service_is_critical()]] - code - gateway/tests/test_network_validator_gate.py
+- [[.test_validator_knows_the_two_real_networks()]] - code - gateway/tests/test_network_validator_gate.py
+- [[.validate_runtime_configuration()]] - code - gateway/security/network_validator.py
+- [[A privileged container is the textbook escape-the-sandbox finding —         vali]] - rationale - gateway/tests/test_network_validator_gate.py
+- [[Convenience function to validate network security.]] - rationale - gateway/security/network_validator.py
+- [[Path_39]] - code - gateway/tests/test_network_validator_gate.py
+- [[TestExpectedNetworksAllowlist]] - code - gateway/tests/test_network_validator_gate.py
+- [[TestGateScope]] - code - gateway/tests/test_network_validator_gate.py
+- [[TestValidatorAPI]] - code - gateway/tests/test_network_validator_gate.py
+- [[Validate a single container's runtime network configuration.]] - rationale - gateway/security/network_validator.py
+- [[Validate runtime network configuration using Docker API.]] - rationale - gateway/security/network_validator.py
+- [[post-deploy-check.sh fails ONLY on critical. These tests pin that contract.]] - rationale - gateway/tests/test_network_validator_gate.py
+- [[test_network_validator_gate.py]] - code - gateway/tests/test_network_validator_gate.py
+- [[tmp_compose()]] - code - gateway/tests/test_network_validator_gate.py
+- [[validate_network_security()]] - code - gateway/security/network_validator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 249]]
-- 4 edges to [[_COMMUNITY_Community 585]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 876]]
+- 10 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[_FakeRBAC]] - degree 17, connects to 3 communities
-- [[TestCriticalGuardInitFailClosed]] - degree 9, connects to 2 communities
-- [[TestProcessRequestRBAC]] - degree 7, connects to 1 community
-- [[.test_owner_exempt_when_critical_guard_failed()]] - degree 3, connects to 1 community
-- [[.test_rbac_denied()]] - degree 3, connects to 1 community
+- [[validate_network_security()]] - degree 9, connects to 2 communities
+- [[.validate_runtime_configuration()]] - degree 5, connects to 2 communities
+- [[._validate_container_runtime_config()]] - degree 4, connects to 2 communities
+- [[test_network_validator_gate.py]] - degree 6, connects to 1 community
+- [[TestGateScope]] - degree 5, connects to 1 community

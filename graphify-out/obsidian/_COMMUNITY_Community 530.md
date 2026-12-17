@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 530
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.agentsagentsi-ti]] - document - .agents/agents/i-ti.md
-- [[ASCII Art (fallback — no renderer available)_3]] - document - .agents/agents/i-ti.md
-- [[Anti-Patterns to Flag_54]] - document - .agents/agents/i-ti.md
-- [[Architecture (C4  block) — System boundaries and components_3]] - document - .agents/agents/i-ti.md
-- [[Brand Theme Block (Mermaid)_3]] - document - .agents/agents/i-ti.md
-- [[Core Discipline Understand → Diagram → Validate → Export_3]] - document - .agents/agents/i-ti.md
-- [[Data Flow — How data moves and transforms_3]] - document - .agents/agents/i-ti.md
-- [[Dependencies_40]] - document - .agents/agents/i-ti.md
-- [[Diagram Types and Data Lakehouse Examples_3]] - document - .agents/agents/i-ti.md
-- [[ER Diagram — Table relationships and control schema_3]] - document - .agents/agents/i-ti.md
-- [[File and Directory Conventions_3]] - document - .agents/agents/i-ti.md
-- [[Gantt — Daily pipeline schedule_3]] - document - .agents/agents/i-ti.md
-- [[Online renderer_3]] - document - .agents/agents/i-ti.md
-- [[Render locally with mmdc_3]] - document - .agents/agents/i-ti.md
-- [[Rendering and Export_3]] - document - .agents/agents/i-ti.md
-- [[Role_229]] - document - .agents/agents/i-ti.md
-- [[Rules_56]] - document - .agents/agents/i-ti.md
-- [[Sequence — Order of operations between systems_3]] - document - .agents/agents/i-ti.md
-- [[Skill Technical Illustrator (TI)_3]] - document - .agents/agents/i-ti.md
-- [[State Diagram — Job or process lifecycle_3]] - document - .agents/agents/i-ti.md
-- [[Validate syntax without exporting_3]] - document - .agents/agents/i-ti.md
-- [[Validation Checklist_19]] - document - .agents/agents/i-ti.md
+- [[Anti-Patterns to Flag]] - document - .agents/agents/i-bs.md
+- [[Brand Audit Checklist]] - document - .agents/agents/i-bs.md
+- [[Brand System Components]] - document - .agents/agents/i-bs.md
+- [[Color Token Definition]] - document - .agents/agents/i-bs.md
+- [[Core Discipline Audit → Define → Apply → Enforce]] - document - .agents/agents/i-bs.md
+- [[Deck  Slide Master Rules]] - document - .agents/agents/i-bs.md
+- [[Dependencies]] - document - .agents/agents/i-bs.md
+- [[Diagram Theme Block (Mermaid)]] - document - .agents/agents/i-bs.md
+- [[File & Directory Conventions]] - document - .agents/agents/i-bs.md
+- [[HTML  CSS Brand Variables]] - document - .agents/agents/i-bs.md
+- [[Patterns by Output Type]] - document - .agents/agents/i-bs.md
+- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements]] - document - .agents/agents/i-bs.md
+- [[Role_9]] - document - .agents/agents/i-bs.md
+- [[Rules]] - document - .agents/agents/i-bs.md
+- [[Skill Branding Specialist (BS)]] - document - .agents/agents/i-bs.md
+- [[Typography Scale]] - document - .agents/agents/i-bs.md
+- [[Validate contrast ratio]] - document - .agents/agents/i-bs.md
+- [[Voice & Tone Guide]] - document - .agents/agents/i-bs.md
+- [[i-bs]] - document - .agents/agents/i-bs.md
 
 ## Live Query (requires Dataview plugin)
 

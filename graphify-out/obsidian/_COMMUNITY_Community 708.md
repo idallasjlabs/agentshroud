@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 708
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Configuration (TrustConfig)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Database Schema_2]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Default Action Trust Requirements]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Environment Variables_17]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Function Details_51]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Key Classes  Functions_54]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Mode Enforce vs Monitor_11]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Purpose_195]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Related_58]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Responsibilities_58]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Threat Model_27]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[TrustManager._apply_decay(score, last_action_time)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[TrustManager._update_score(agent_id, delta, event_type, details)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[TrustManager.get_history(agent_id, limit)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[TrustManager.get_trust(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[TrustManager.is_action_allowed(agent_id, action)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[trust_manager.py_2]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[trust_manager.py_1]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[1. Scope of Change_4]] - document - .omp/agents/i-pca.md
+- [[2. What Changes and Why_4]] - document - .omp/agents/i-pca.md
+- [[3. Scalability Gate_4]] - document - .omp/agents/i-pca.md
+- [[4. Blast Radius_8]] - document - .omp/agents/i-pca.md
+- [[5. Known Limits and Assumptions_4]] - document - .omp/agents/i-pca.md
+- [[6. Alternatives Considered_4]] - document - .omp/agents/i-pca.md
+- [[7. Open Questions_4]] - document - .omp/agents/i-pca.md
+- [[8. Verification Plan_4]] - document - .omp/agents/i-pca.md
+- [[9. Current Production Status Reviewed_4]] - document - .omp/agents/i-pca.md
+- [[Closing Gate_4]] - document - .omp/agents/i-pca.md
+- [[Output Format Rules_4]] - document - .omp/agents/i-pca.md
+- [[Output Sections (ALL required)_4]] - document - .omp/agents/i-pca.md
+- [[Persisted Artifact Mode (opt-in repos only)_4]] - document - .omp/agents/i-pca.md
+- [[Role_167]] - document - .omp/agents/i-pca.md
+- [[Skill Pre-Change Analysis (PCA)_4]] - document - .omp/agents/i-pca.md
+- [[i-pca_2]] - document - .omp/agents/i-pca.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +31,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_708
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[trust_manager.py_1]] - degree 2, connects to 1 community

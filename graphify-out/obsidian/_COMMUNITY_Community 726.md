@@ -25,7 +25,7 @@ members: 18
 - [[8. Bot Identity Separation]] - document - docs/security/SECURITY_ARCHITECTURE.md
 - [[8. Network Rate Limiter]] - document - docs/security/security-architecture.md
 - [[Layer 2 Network Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Security Controls_2]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Security Controls]] - document - docs/security/SECURITY_ARCHITECTURE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +36,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 352]]
 - 1 edge to [[_COMMUNITY_Community 598]]
+- 1 edge to [[_COMMUNITY_Community 352]]
 
 ## Top bridge nodes
-- [[Security Controls_2]] - degree 10, connects to 1 community
+- [[Security Controls]] - degree 10, connects to 1 community
 - [[2. Network Isolation]] - degree 6, connects to 1 community
 - [[Layer 2 Network Security (4 Modules)]] - degree 6, connects to 1 community

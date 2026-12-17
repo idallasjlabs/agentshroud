@@ -1,86 +1,158 @@
 ---
 type: community
-members: 73
+members: 145
 ---
 
 # Community 60
 
-**Members:** 73 nodes
+**Members:** 145 nodes
 
 ## Members
-- [[.__init__()_220]] - code - gateway/security/mfa_guard.py
-- [[._decode_secret()]] - code - gateway/security/mfa_guard.py
-- [[._prune_used()]] - code - gateway/security/mfa_guard.py
-- [[._totp_for_counter()]] - code - gateway/security/mfa_guard.py
-- [[.from_env()_2]] - code - gateway/security/mfa_guard.py
-- [[.is_required()]] - code - gateway/security/mfa_guard.py
-- [[.verify()_1]] - code - gateway/security/mfa_guard.py
-- [[Build an MFAGuard from environment variables  Docker secret file. Recognized…]] - rationale - gateway/security/mfa_guard.py
-- [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
-- [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
-- [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
-- [[MFAGuard]] - code - gateway/security/mfa_guard.py
-- [[MFAResult]] - code - gateway/security/mfa_guard.py
-- [[Outcome of an MFA verification. Attributes allowed True if the action may…]] - rationale - gateway/security/mfa_guard.py
-- [[Return True if ``action_type`` requires a second factor right now. Two classes…]] - rationale - gateway/security/mfa_guard.py
-- [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
-- [[Tests for MFAGuard — second factor for high-risk owner operations. SCRUM-93 —…]] - rationale - gateway/tests/test_mfa_guard.py
-- [[Verify a TOTP second factor for high-risk operations (fail-closed). Args…]] - rationale - gateway/security/mfa_guard.py
-- [[Verify the second factor for a high-risk action. Args action_type The action…]] - rationale - gateway/security/mfa_guard.py
-- [[_none()]] - code - gateway/tests/test_mfa_guard.py
-- [[_queue()]] - code - gateway/tests/test_mfa_guard.py
-- [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_enhanced_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
-- [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[asyncio_86]] - code
-- [[fixture_140]] - code
-- [[now()_11]] - code - gateway/tests/test_mfa_guard.py
-- [[parametrize_31]] - code
-- [[spy()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_disabled_approves_without_code()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_invalid_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_replayed_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_reject_never_requires_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_disabled_allows_even_high_risk_with_no_code()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_disabled_by_default_allows_without_factor()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_empty_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enabled_without_secret_denies_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_missing_item_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_reject_no_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_medium_not_gated()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_expired_window_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_bad_window_defaults_to_one()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_disabled_when_flag_unset()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_enabled_no_secret_warns()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_reads_secret_and_flag()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_reads_secret_file()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_unreadable_secret_file()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_invalid_base32_secret_treated_as_unconfigured()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_invalid_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_is_required_tool_call_disabled_never_required()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_is_required_tool_call_tier_parsing()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_mfa_guard.py]] - code - gateway/tests/test_mfa_guard.py
-- [[test_missing_code_denies_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_non_high_risk_action_not_required()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_prune_used_drops_stale_entries()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_real_time_default_now()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_replayed_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_uses_constant_time_compare()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_valid_totp_allows_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_valid_totp_prev_window_allowed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_wrong_length_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[.connect()_1]] - code - gateway/approval_queue/queue.py
+- [[.disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.disconnect()_1]] - code - gateway/approval_queue/queue.py
+- [[.expand_key_path()]] - code - gateway/ingest_api/ssh_config.py
+- [[.expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
+- [[.no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_cookie_not_secure_on_http()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_bad_token_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_cookie_auth_serves_html()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_no_auth_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_token_sets_cookie_and_redirects()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_json_api_has_cache_control()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_non_auto_approved_executes_directly()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ssh_exec_auto_approved()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_accepted_and_forwarded()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_invalid_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_none_forwards_none()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_relative_path_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_denied_command()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_injection_attempt()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_no_auth()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_requires_approval()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_unknown_host()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_history()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_status_has_security_headers()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_status_returns_current_version()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_valid_cookie()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_without_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[Accept a WebSocket connection and add to connected set          Args]] - rationale - gateway/approval_queue/queue.py
+- [[All API responses should include basic security headers.]] - rationale - gateway/tests/test_security_fixes.py
+- [[AppState]] - code - gateway/ingest_api/state.py
+- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
+- [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
+- [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
+- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
+- [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
+- [[Cookie secure=False on HTTP requests]] - rationale - gateway/tests/test_security_fixes.py
+- [[Create approval queue instance for testing]] - rationale - gateway/tests/test_approval_queue.py
+- [[Dashboard cookie secure flag is dynamic based on request scheme]] - rationale - gateway/tests/test_security_fixes.py
+- [[Dashboard should set httpOnly cookie and redirect to clean URL]] - rationale - gateway/tests/test_security_fixes.py
+- [[Dashboard ws-token endpoint returns token only for cookie-authed sessions]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with invalid cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with no auth returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with valid cookie serves HTML_1]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token with bad cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token with valid cookie returns token]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token without cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=valid sets cookie and redirects to dashboard]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=wrong returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET status should include security headers]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET status should return current version]] - rationale - gateway/tests/test_security_fixes.py
+- [[Gap coverage confirm a real audit-ledger row is created for BOTH a     successf]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[GatewayConfig_1]] - code - gateway/ingest_api/config.py
+- [[In-memory approval queue with WebSocket notifications      Actions requiring app]] - rationale - gateway/approval_queue/queue.py
+- [[JSON API responses should have Cache-Control no-store]] - rationale - gateway/tests/test_security_fixes.py
+- [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
+- [[MultiAgentRouter]] - code - gateway/ingest_api/router.py
+- [[Omitting cwd passes cwd=None to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Queue should restore persisted items from store file on startup.]] - rationale - gateway/tests/test_approval_queue.py
+- [[Remove a WebSocket connection from connected set          Args             webs]] - rationale - gateway/approval_queue/queue.py
+- [[Result of an SSH command execution]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Routes content to appropriate agent containers      Routing priority     1. Exp]] - rationale - gateway/ingest_api/router.py
+- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
+- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
+- [[SSHConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[SSHHostConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[SSHResult]] - code - gateway/ssh_proxy/proxy.py
+- [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
+- [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
+- [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_security_fixes.py
+- [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
+- [[TestDashboardCookieAuth]] - code - gateway/tests/test_security_fixes.py
+- [[TestDashboardSecureCookie]] - code - gateway/tests/test_security_fixes.py
+- [[TestDashboardWSToken]] - code - gateway/tests/test_security_fixes.py
+- [[TestGlobalSecurityHeaders]] - code - gateway/tests/test_security_fixes.py
+- [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
+- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHExec]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHHistory]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
+- [[TestSSHWriteFileLedgerAudit]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestTelegramProxyClientDisconnect]] - code - gateway/tests/test_security_fixes.py
+- [[TestVersionConsistency]] - code - gateway/tests/test_security_fixes.py
+- [[TestWebSocketHandshakeAuth]] - code - gateway/tests/test_security_fixes.py
+- [[Top-level SSH proxy configuration]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
+- [[Version strings should be consistent across the codebase.]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals rejects the master auth token -- R3-L4 removed the         mast]] - rationale - gateway/tests/test_security_fixes.py
+- [[WebSocket_1]] - code - gateway/approval_queue/queue.py
+- [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
+- [[When require_approval=false, non-auto-approved commands execute directly.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[__init__.py_13]] - code - gateway/ssh_proxy/__init__.py
+- [[approval_queue()]] - code - gateway/tests/test_approval_queue.py
+- [[approval_queue()_1]] - code - gateway/tests/test_security_integration.py
+- [[auth_headers()_3]] - code - gateway/tests/test_ssh_endpoints.py
+- [[client()_13]] - code - gateway/tests/test_security_fixes.py
+- [[client()_17]] - code - gateway/tests/test_ssh_endpoints.py
+- [[cwd is validated and passed to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[cwd must be an absolute path.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[cwd with shell metacharacters is rejected before execution.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
+- [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[ssh_config.py]] - code - gateway/ingest_api/ssh_config.py
+- [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
+- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
+- [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_store_restores_items_on_init()]] - code - gateway/tests/test_approval_queue.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,13 +162,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 3]]
+- 51 edges to [[_COMMUNITY_Community 38]]
+- 45 edges to [[_COMMUNITY_Community 19]]
+- 25 edges to [[_COMMUNITY_Community 141]]
+- 24 edges to [[_COMMUNITY_Community 54]]
+- 22 edges to [[_COMMUNITY_Community 1239]]
+- 19 edges to [[_COMMUNITY_Community 208]]
+- 17 edges to [[_COMMUNITY_Community 585]]
+- 16 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 463]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 95]]
+- 5 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 1356]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[MFAGuard]] - degree 50, connects to 3 communities
-- [[test_mfa_guard.py]] - degree 63, connects to 2 communities
-- [[.from_env()_2]] - degree 11, connects to 2 communities
-- [[_queue()]] - degree 10, connects to 2 communities
-- [[_submit_high_risk()]] - degree 9, connects to 2 communities
+- [[GatewayConfig_1]] - degree 63, connects to 12 communities
+- [[SSHConfig]] - degree 60, connects to 9 communities
+- [[ApprovalQueue]] - degree 51, connects to 8 communities
+- [[MultiAgentRouter]] - degree 45, connects to 6 communities
+- [[TestSSHExec]] - degree 25, connects to 5 communities

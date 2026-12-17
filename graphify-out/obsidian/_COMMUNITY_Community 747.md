@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 747
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Configuration  Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Function Details_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Key Classes  Functions_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Purpose_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Related_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Responsibilities_3]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Threat Model_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[calculate_overall_score(summaries)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[calculate_tool_score(summary)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[format_report(report)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[generate_report(summaries, db_path, save_history)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[get_trend(days, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[health_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[health_report.py]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[init_db(db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[save_to_history(score, grade, details, db_path)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[score_to_grade(score)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Guardrails_23]] - document - .omp/agents/i-crpr.md
+- [[Invocation_13]] - document - .omp/agents/i-crpr.md
+- [[Role_157]] - document - .omp/agents/i-crpr.md
+- [[Skill Create PR with Pre-Flight Audit (CRPR)_4]] - document - .omp/agents/i-crpr.md
+- [[Step 0 — Pre-flight checks_4]] - document - .omp/agents/i-crpr.md
+- [[Step 1 — Check for an in-progress merge_4]] - document - .omp/agents/i-crpr.md
+- [[Step 2 — Merge without committing_4]] - document - .omp/agents/i-crpr.md
+- [[Step 3 — Audit the pending merge_4]] - document - .omp/agents/i-crpr.md
+- [[Step 3a — Present and resolve confirmed regressions_4]] - document - .omp/agents/i-crpr.md
+- [[Step 3b — Re-audit to confirm clean_4]] - document - .omp/agents/i-crpr.md
+- [[Step 3c — Commit the merge_4]] - document - .omp/agents/i-crpr.md
+- [[Step 4 — Push the branch_4]] - document - .omp/agents/i-crpr.md
+- [[Step 5 — Generate the PR description_4]] - document - .omp/agents/i-crpr.md
+- [[Step 6 — Create the PR_4]] - document - .omp/agents/i-crpr.md
+- [[i-crpr_2]] - document - .omp/agents/i-crpr.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 397
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.test_add_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_allowlist_persistence()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approval_flow_once()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approval_flow_permanent()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approval_flow_session()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_approve_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_denial_flow()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_deny_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_existing_rule_bypass()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_get_egress_rules_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_pending_requests_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_remove_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
-- [[.test_rule_management()]] - code - gateway/tests/test_egress_approval.py
-- [[Test DELETE manageegressrules{domain} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test GET manageegresspending endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test GET manageegressrules endpoint.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test POST manageegressapprove{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test POST manageegressdeny{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test POST manageegressrules endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test adding and removing rules.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with one-time approval.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with permanent rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with session rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test denial flow with rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that allowlist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that existing rules bypass the approval queue.]] - rationale - gateway/tests/test_egress_approval.py
-- [[asyncio_19]] - code
+- [[1. System Profiler (most comprehensive single source)_3]] - document - .github/agents/i-mac.agent.md
+- [[10. Spotlight Catch-All_3]] - document - .github/agents/i-mac.agent.md
+- [[2. Applications Folders (catch drag-and-drop installs)_3]] - document - .github/agents/i-mac.agent.md
+- [[3. Homebrew (formulae + casks)_3]] - document - .github/agents/i-mac.agent.md
+- [[4. Mac App Store (via `mas` CLI)_3]] - document - .github/agents/i-mac.agent.md
+- [[5. Setapp Detection_3]] - document - .github/agents/i-mac.agent.md
+- [[6. Package Receipts (direct .pkg installs)_3]] - document - .github/agents/i-mac.agent.md
+- [[7. CLI Tools & Utilities (non-.app installs)_3]] - document - .github/agents/i-mac.agent.md
+- [[8. Launch Agents & Daemons (background services)_3]] - document - .github/agents/i-mac.agent.md
+- [[9. Browser Extensions (optional but useful)_3]] - document - .github/agents/i-mac.agent.md
+- [[A. `mac_app_catalog.json` — Machine-readable manifest_3]] - document - .github/agents/i-mac.agent.md
+- [[B. `mac_app_catalog.md` — Human-readable catalog_3]] - document - .github/agents/i-mac.agent.md
+- [[Discovery Strategy_3]] - document - .github/agents/i-mac.agent.md
+- [[Error Handling_7]] - document - .github/agents/i-mac.agent.md
+- [[Future Extensions (for collaborative sharing)_3]] - document - .github/agents/i-mac.agent.md
+- [[Mac App Discovery Skill_3]] - document - .github/agents/i-mac.agent.md
+- [[Performance Notes_3]] - document - .github/agents/i-mac.agent.md
+- [[Phase 1 — Raw Collection_3]] - document - .github/agents/i-mac.agent.md
+- [[Phase 2 — Deduplication & Normalization_3]] - document - .github/agents/i-mac.agent.md
+- [[Phase 3 — Categorization_3]] - document - .github/agents/i-mac.agent.md
+- [[Phase 4 — Enrichment_3]] - document - .github/agents/i-mac.agent.md
+- [[Phase 5 — Output Generation_3]] - document - .github/agents/i-mac.agent.md
+- [[When to Use This Skill_3]] - document - .github/agents/i-mac.agent.md
+- [[i-mac.agent]] - document - .github/agents/i-mac.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +39,3 @@ members: 27
 TABLE source_file, type FROM #community/Community_397
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 436]]
-- 7 edges to [[_COMMUNITY_Community 1020]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-
-## Top bridge nodes
-- [[asyncio_19]] - degree 19, connects to 2 communities
-- [[.test_get_egress_rules_endpoint()]] - degree 4, connects to 2 communities
-- [[.test_add_egress_rule_endpoint()]] - degree 3, connects to 1 community
-- [[.test_approve_endpoint_logic()]] - degree 3, connects to 1 community
-- [[.test_deny_endpoint_logic()]] - degree 3, connects to 1 community

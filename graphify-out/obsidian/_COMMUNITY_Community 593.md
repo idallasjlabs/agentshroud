@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 593
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.ompagentsgraphify]] - document - .omp/agents/graphify.md
-- [[graphify_6]] - document - .omp/agents/graphify.md
-- [[For --update and --cluster-only_6]] - document - .omp/agents/graphify.md
-- [[For graphify add and --watch_6]] - document - .omp/agents/graphify.md
-- [[For graphify query_6]] - document - .omp/agents/graphify.md
-- [[For the commit hook and native CLAUDE.md integration_6]] - document - .omp/agents/graphify.md
-- [[Honesty Rules_6]] - document - .omp/agents/graphify.md
-- [[Interpreter guard for subcommands_6]] - document - .omp/agents/graphify.md
-- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)_6]] - document - .omp/agents/graphify.md
-- [[Step 1 - Ensure graphify is installed_6]] - document - .omp/agents/graphify.md
-- [[Step 2 - Detect files_6]] - document - .omp/agents/graphify.md
-- [[Step 2.5 - Video and audio (only if video files detected)_6]] - document - .omp/agents/graphify.md
-- [[Step 3 - Extract entities and relationships_6]] - document - .omp/agents/graphify.md
-- [[Step 4 - Build graph, cluster, analyze, generate outputs_6]] - document - .omp/agents/graphify.md
-- [[Step 5 - Label communities_6]] - document - .omp/agents/graphify.md
-- [[Step 6 - Generate Obsidian vault (opt-in) + HTML_6]] - document - .omp/agents/graphify.md
-- [[Step 9 - Save manifest, update cost tracker, clean up, and report_6]] - document - .omp/agents/graphify.md
-- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)_6]] - document - .omp/agents/graphify.md
-- [[Usage_132]] - document - .omp/agents/graphify.md
-- [[What You Must Do When Invoked_6]] - document - .omp/agents/graphify.md
-- [[What graphify is for_6]] - document - .omp/agents/graphify.md
+- [[1. Enhanced Management Dashboard Routes (`gatewaywebmanagement.py`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[2. Responsive CSS Framework (`gatewaywebstaticagentshroud-dashboard.css`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[3. Main Dashboard Template (`gatewaywebtemplatesdashboard.html`)]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[AgentShroud Web Control Center - Implementation Summary]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[WEB_CONTROL_CENTER_SUMMARY]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[✅ Dashboard Pages Created]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[✅ Design Principles Met]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[✅ Technical Implementation]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[✨ Security Features]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[🌐 Access Points]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[🎨 Branding Compliance]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[🎯 Key Features Implemented]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[📋 Task Completed Successfully]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[📱 Device Compatibility]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[🔄 Next Steps]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[🔧 Architecture]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[🚀 What Was Built]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
+- [[🚢 Deployment Status]] - document - docs/project/WEB_CONTROL_CENTER_SUMMARY.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 487
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.__init__()_81]] - code - gateway/runtime/docker_engine.py
-- [[._cmd()]] - code - gateway/runtime/docker_engine.py
-- [[.build()]] - code - gateway/runtime/docker_engine.py
-- [[.compose_down()]] - code - gateway/runtime/docker_engine.py
-- [[.compose_up()]] - code - gateway/runtime/docker_engine.py
-- [[.exec()]] - code - gateway/runtime/docker_engine.py
-- [[.health_check()]] - code - gateway/runtime/docker_engine.py
-- [[.inspect()]] - code - gateway/runtime/docker_engine.py
-- [[.logs()]] - code - gateway/runtime/docker_engine.py
-- [[.network_create()]] - code - gateway/runtime/docker_engine.py
-- [[.network_rm()]] - code - gateway/runtime/docker_engine.py
-- [[.pause()]] - code - gateway/runtime/docker_engine.py
-- [[.pull()]] - code - gateway/runtime/docker_engine.py
-- [[.push()]] - code - gateway/runtime/docker_engine.py
-- [[.rm()]] - code - gateway/runtime/docker_engine.py
-- [[.run()_2]] - code - gateway/runtime/docker_engine.py
-- [[.setup_method()_16]] - code - gateway/tests/test_runtime_engines.py
-- [[.stop()_6]] - code - gateway/runtime/docker_engine.py
-- [[.unpause()]] - code - gateway/runtime/docker_engine.py
-- [[.volume_create()]] - code - gateway/runtime/docker_engine.py
-- [[.volume_rm()]] - code - gateway/runtime/docker_engine.py
-- [[Any_32]] - code
-- [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
-- [[DockerEngine]] - code - gateway/runtime/docker_engine.py
+- [[.__init__()_193]] - code - gateway/tests/test_key_rotation.py
+- [[.setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_register_validator()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
+- [[.validate()_2]] - code - gateway/tests/test_key_rotation.py
+- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
+- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
+- [[Set up manager with a credential that needs rotation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,11 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 1319]]
-- 1 edge to [[_COMMUNITY_Community 275]]
+- 12 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 372]]
+- 4 edges to [[_COMMUNITY_Community 444]]
 
 ## Top bridge nodes
-- [[DockerEngine]] - degree 31, connects to 4 communities
-- [[.setup_method()_16]] - degree 2, connects to 1 community
+- [[MockValidator]] - degree 14, connects to 3 communities
+- [[TestKeyRotationWorkflow]] - degree 14, connects to 3 communities
+- [[.setup_manager_with_credential()]] - degree 6, connects to 3 communities
+- [[.test_check_and_rotate_due_credentials()]] - degree 6, connects to 3 communities
+- [[.test_register_validator()]] - degree 3, connects to 1 community

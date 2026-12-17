@@ -37,8 +37,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 507]]
-- 1 edge to [[_COMMUNITY_Community 442]]
 - 1 edge to [[_COMMUNITY_Community 350]]
+- 1 edge to [[_COMMUNITY_Community 442]]
 
 ## Top bridge nodes
 - [[STPA-Sec Analysis of AgentShroud]] - degree 9, connects to 1 community

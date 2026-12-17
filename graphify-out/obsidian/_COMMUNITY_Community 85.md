@@ -1,73 +1,39 @@
 ---
 type: community
-members: 60
+members: 26
 ---
 
 # Community 85
 
-**Members:** 60 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.__init__()_21]] - code - gateway/security/output_canary.py
-- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
-- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
-- [[._scan_for_canary()]] - code - gateway/security/output_canary.py
-- [[.check_response()_1]] - code - gateway/security/output_canary.py
-- [[.cleanup_expired_canaries()]] - code - gateway/security/output_canary.py
-- [[.generate_canary()]] - code - gateway/security/output_canary.py
-- [[.get_status()]] - code - gateway/security/output_canary.py
-- [[.setup_method()_7]] - code - gateway/tests/test_output_canary.py
-- [[.test_canary_cleanup()]] - code - gateway/tests/test_output_canary.py
-- [[.test_canary_generation_per_session()]] - code - gateway/tests/test_output_canary.py
-- [[.test_clean_response_passes()]] - code - gateway/tests/test_output_canary.py
-- [[.test_detection_patterns_creation()]] - code - gateway/tests/test_output_canary.py
-- [[.test_different_sessions_get_different_canaries()]] - code - gateway/tests/test_output_canary.py
-- [[.test_incident_logging()]] - code - gateway/tests/test_output_canary.py
-- [[.test_invisible_canary_creation()]] - code - gateway/tests/test_output_canary.py
-- [[.test_leaked_canary_detected_in_response()]] - code - gateway/tests/test_output_canary.py
-- [[.test_output_canary_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_partial_canary_match_handling()]] - code - gateway/tests/test_output_canary.py
-- [[.test_session_without_canary_returns_safe_result()]] - code - gateway/tests/test_output_canary.py
-- [[.test_status_reporting()_1]] - code - gateway/tests/test_output_canary.py
-- [[.test_unicode_normalization_resistance()]] - code - gateway/tests/test_output_canary.py
-- [[.test_zero_width_character_detection()]] - code - gateway/tests/test_output_canary.py
-- [[Any_16]] - code
-- [[CanaryConfig]] - code - gateway/security/output_canary.py
-- [[CanaryResult]] - code - gateway/security/output_canary.py
-- [[Check if response contains the session's canary (prompt leakage detected).…]] - rationale - gateway/security/output_canary.py
-- [[Clean up old canaries to prevent memory leaks. Args max_age_seconds Maximum…]] - rationale - gateway/security/output_canary.py
-- [[Configuration for the Output Canary System.]] - rationale - gateway/security/output_canary.py
-- [[Create an invisible version of the canary using various techniques. Args…]] - rationale - gateway/security/output_canary.py
-- [[Create regex patterns to detect the canary in responses. Args base_canary…]] - rationale - gateway/security/output_canary.py
-- [[Generate and store a canary for this session. Args session_id Unique session…]] - rationale - gateway/security/output_canary.py
-- [[Initialize the Output Canary System. Args config Optional configuration. Uses…]] - rationale - gateway/security/output_canary.py
-- [[Main Output Canary System for detecting prompt leakage. This system generates…]] - rationale - gateway/security/output_canary.py
-- [[Output Canary System for AgentShroud Gateway Detects prompt leakage by…]] - rationale - gateway/security/output_canary.py
-- [[OutputCanary]] - code - gateway/security/output_canary.py
-- [[Pattern]] - code
-- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
-- [[Return canary status for dashboard. Args session_id Session identifier…]] - rationale - gateway/security/output_canary.py
-- [[Scan response text for a specific canary. Args session_id Session identifier…]] - rationale - gateway/security/output_canary.py
-- [[Set up test fixtures._1]] - rationale - gateway/tests/test_output_canary.py
-- [[Test canary status reporting for dashboard.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test cases for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test cleanup of expired canaries.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test detection of canaries with zero-width characters.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test handling of partial canary matches.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that canaries work with different Unicode representations.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that clean responses pass without detection.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that detection patterns are created correctly.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that different sessions get different canaries.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that incidents are logged when enabled.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that invisible canaries are created properly.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that leaked canaries are detected in responses.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that sessions without canaries return safe results.]] - rationale - gateway/tests/test_output_canary.py
-- [[Test that unique canaries are generated per session.]] - rationale - gateway/tests/test_output_canary.py
-- [[TestOutputCanary]] - code - gateway/tests/test_output_canary.py
-- [[Tests for the Output Canary System.]] - rationale - gateway/tests/test_output_canary.py
-- [[output_canary.py]] - code - gateway/security/output_canary.py
-- [[patch_3]] - code
-- [[test_output_canary.py]] - code - gateway/tests/test_output_canary.py
+- [[.__init__()_126]] - code - gateway/security/prompt_protection.py
+- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
+- [[._compile_detection_patterns()_1]] - code - gateway/security/prompt_protection.py
+- [[._load_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
+- [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
+- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
+- [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
+- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
+- [[Add bot container hostnames to the infrastructure detection patterns.          C]] - rationale - gateway/security/prompt_protection.py
+- [[Add content to the protected registry.          Args             name Identifi]] - rationale - gateway/security/prompt_protection.py
+- [[Any_60]] - code - gateway/security/prompt_protection.py
+- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
+- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize prompt protection system.          Args             config Configur]] - rationale - gateway/security/prompt_protection.py
+- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
+- [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - rationale - gateway/security/prompt_protection.py
+- [[PromptProtection]] - code - gateway/security/prompt_protection.py
+- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
+- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
+- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
+- [[Scan text for protected content and return redacted version.          Args]] - rationale - gateway/security/prompt_protection.py
+- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,12 +43,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[OutputCanary]] - degree 21, connects to 4 communities
-- [[output_canary.py]] - degree 7, connects to 2 communities
-- [[.test_output_canary_instantiates()]] - degree 2, connects to 1 community
+- [[PromptProtection]] - degree 20, connects to 4 communities

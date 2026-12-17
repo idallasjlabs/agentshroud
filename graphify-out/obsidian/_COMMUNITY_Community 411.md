@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 411
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.opencodeagentsi-ui]] - document - .opencode/agents/i-ui.md
-- [[Accessibility Requirements_7]] - document - .opencode/agents/i-ui.md
-- [[Anti-Patterns to Flag_42]] - document - .opencode/agents/i-ui.md
-- [[BEM (Block Element Modifier)_7]] - document - .opencode/agents/i-ui.md
-- [[Breakpoints (mobile-first)_7]] - document - .opencode/agents/i-ui.md
-- [[Button_7]] - document - .opencode/agents/i-ui.md
-- [[CSS Architecture Recommendations_7]] - document - .opencode/agents/i-ui.md
-- [[CSS Modules (React  Next.js)_7]] - document - .opencode/agents/i-ui.md
-- [[Component Patterns_7]] - document - .opencode/agents/i-ui.md
-- [[Component contract rules_7]] - document - .opencode/agents/i-ui.md
-- [[Component file structure_7]] - document - .opencode/agents/i-ui.md
-- [[Container Query Pattern (preferred over breakpoints for components)_7]] - document - .opencode/agents/i-ui.md
-- [[Core Discipline Structure → Component → Layout → Validate_7]] - document - .opencode/agents/i-ui.md
-- [[Dark  Light Theme Implementation_7]] - document - .opencode/agents/i-ui.md
-- [[Dashboard Grid_7]] - document - .opencode/agents/i-ui.md
-- [[Data Table_7]] - document - .opencode/agents/i-ui.md
-- [[Dependencies_33]] - document - .opencode/agents/i-ui.md
-- [[Form Field_7]] - document - .opencode/agents/i-ui.md
-- [[Modal  Dialog_7]] - document - .opencode/agents/i-ui.md
-- [[Navigation_7]] - document - .opencode/agents/i-ui.md
-- [[React  Next.js Component Architecture_7]] - document - .opencode/agents/i-ui.md
-- [[Responsive Layout System_7]] - document - .opencode/agents/i-ui.md
-- [[Role_194]] - document - .opencode/agents/i-ui.md
-- [[Rules_44]] - document - .opencode/agents/i-ui.md
-- [[Skill UI Expert (UI)_7]] - document - .opencode/agents/i-ui.md
-- [[UI Validation Checklist_7]] - document - .opencode/agents/i-ui.md
-- [[Utility-First (Tailwind  custom utilities)_7]] - document - .opencode/agents/i-ui.md
+- [[Guardrails_30]] - document - .opencode/agents/i-odev.md
+- [[Invocation_18]] - document - .opencode/agents/i-odev.md
+- [[Jira ticket — every development batch gets one_11]] - document - .opencode/agents/i-odev.md
+- [[Mode A — Single task_11]] - document - .opencode/agents/i-odev.md
+- [[Mode B — Comprehensive review sweep_13]] - document - .opencode/agents/i-odev.md
+- [[Reviewers and fixer available to you_11]] - document - .opencode/agents/i-odev.md
+- [[Role_202]] - document - .opencode/agents/i-odev.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - document - .opencode/agents/i-odev.md
+- [[Step 1 — Sync and confirm clean state_11]] - document - .opencode/agents/i-odev.md
+- [[Step 10 — Notify the owner_11]] - document - .opencode/agents/i-odev.md
+- [[Step 11 — Merge (only on explicit owner instruction)_11]] - document - .opencode/agents/i-odev.md
+- [[Step 12 — Clean up_11]] - document - .opencode/agents/i-odev.md
+- [[Step 2 — Create a branch + worktree_11]] - document - .opencode/agents/i-odev.md
+- [[Step 2b — Create the Jira ticket_11]] - document - .opencode/agents/i-odev.md
+- [[Step 3 — Write and edit code_11]] - document - .opencode/agents/i-odev.md
+- [[Step 4 — Test and lint_11]] - document - .opencode/agents/i-odev.md
+- [[Step 5 — Multi-LLM review_11]] - document - .opencode/agents/i-odev.md
+- [[Step 6 — Build and validate containers_11]] - document - .opencode/agents/i-odev.md
+- [[Step 7 — Update documentation and website_11]] - document - .opencode/agents/i-odev.md
+- [[Step 8 — Update the knowledge graph_11]] - document - .opencode/agents/i-odev.md
+- [[Step 9 — Push and open the PR_11]] - document - .opencode/agents/i-odev.md
+- [[Step 9b — Update the Jira ticket with the PR link_11]] - document - .opencode/agents/i-odev.md
+- [[Tools you have for this workflow_11]] - document - .opencode/agents/i-odev.md
+- [[i-odev_3]] - document - .opencode/agents/i-odev.md
 
 ## Live Query (requires Dataview plugin)
 

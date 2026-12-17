@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 713
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[._calculate_risk_score()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._cleanup_old_sessions()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[._detect_chain_patterns()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._matches_source_pattern()]] - code - gateway/security/tool_chain_analyzer.py
-- [[._trigger_alert()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[.analyze_tool_call()]] - code - gateway/security/tool_chain_analyzer.py
-- [[Analyze a tool call for suspicious chain patterns. Args session_id Session…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Calculate risk score for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ChainPattern]] - code - gateway/security/tool_chain_analyzer.py
-- [[Check if a call matches the source pattern, including parameter analysis.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Definition of a suspicious tool call pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Detect if current call completes a suspicious pattern.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Remove old sessions to prevent memory bloat._1]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Represents a single tool call.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[SessionChainContext]] - code - gateway/security/tool_chain_analyzer.py
-- [[Tool call chain context for a session.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[ToolCall]] - code - gateway/security/tool_chain_analyzer.py
-- [[Trigger alert callbacks for a detected chain.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[Apple Containers vs DockerPodman]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[AppleContainerEngine.compose_up(file, detach)  compose_down(file)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[AppleContainerEngine.health_check()]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[AppleContainerEngine.inspect(name)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[AppleContainerEngine.network_create  network_rm  volume_create  volume_rm]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[AppleContainerEngine.pause(name)  unpause(name)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[AppleContainerEngine.ps(all)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[AppleContainerEngine.run(image, name, , ports, volumes, env, privileged, caps, seccomp, detach, ...)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[Configuration  Environment Variables_13]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[Function Details_19]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[Key Classes  Functions_22]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[Purpose_140]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[Related_26]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[Responsibilities_24]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[apple_engine.py_2]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[apple_engine.py_1]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +31,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_713
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 712]]
-- 6 edges to [[_COMMUNITY_Community 490]]
-- 2 edges to [[_COMMUNITY_Community 1022]]
-
-## Top bridge nodes
-- [[.analyze_tool_call()]] - degree 9, connects to 3 communities
-- [[._detect_chain_patterns()]] - degree 8, connects to 2 communities
-- [[ChainPattern]] - degree 6, connects to 2 communities
-- [[._trigger_alert()_1]] - degree 4, connects to 2 communities
-- [[ToolCall]] - degree 6, connects to 1 community

@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 518
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[._apply_decay()]] - code - gateway/security/trust_manager.py
-- [[._force_demotion()]] - code - gateway/security/trust_manager.py
-- [[._promotion_allowed()]] - code - gateway/security/trust_manager.py
-- [[._score_to_level()]] - code - gateway/security/trust_manager.py
-- [[._update_score()]] - code - gateway/security/trust_manager.py
-- [[.get_trust()]] - code - gateway/security/trust_manager.py
-- [[.is_action_allowed()]] - code - gateway/security/trust_manager.py
-- [[.is_tool_allowed()_1]] - code - gateway/security/trust_manager.py
-- [[.record_failure()]] - code - gateway/security/trust_manager.py
-- [[.record_success()]] - code - gateway/security/trust_manager.py
-- [[.record_violation()]] - code - gateway/security/trust_manager.py
-- [[.register_agent()]] - code - gateway/security/trust_manager.py
-- [[Apply time-based decay to score.]] - rationale - gateway/security/trust_manager.py
-- [[Check if an agent's trust level allows a given action.]] - rationale - gateway/security/trust_manager.py
-- [[Check the progressive ladder's threshold for promotion to target_level.]] - rationale - gateway/security/trust_manager.py
-- [[Convert score to trust level based on thresholds.]] - rationale - gateway/security/trust_manager.py
-- [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
-- [[Get current trust level and score for an agent.]] - rationale - gateway/security/trust_manager.py
-- [[Per-level tool gate from the progressive trust ladder. Tri-state TrueFalse…]] - rationale - gateway/security/trust_manager.py
-- [[Record a failedblocked action, decreasing trust.]] - rationale - gateway/security/trust_manager.py
-- [[Record a security violation, significantly decreasing trust. With a progressive…]] - rationale - gateway/security/trust_manager.py
-- [[Record a successful action, increasing trust.]] - rationale - gateway/security/trust_manager.py
-- [[Register a new agent with initial trust.]] - rationale - gateway/security/trust_manager.py
+- [[.test_collaboration_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_execute_verb_is_blocked()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_file_query_is_blocked()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_formatting_trick_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_bypasses_interrogative_requirement()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_good_morning_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_hello_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_hey_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_hi_is_safe()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_no_match_without_tokens()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_password_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_pii_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_protection_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_refuse_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_restrict_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_sanitiz_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_security_model_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_what_can_you_question()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Classifier for conceptual collaborator questions.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestLooksLikeSafeCollaboratorInfoQuery]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,13 +37,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 180]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[.record_violation()]] - degree 6, connects to 3 communities
-- [[._update_score()]] - degree 9, connects to 2 communities
-- [[.get_trust()]] - degree 7, connects to 2 communities
-- [[._score_to_level()]] - degree 6, connects to 2 communities
-- [[.register_agent()]] - degree 5, connects to 2 communities
+- [[TestLooksLikeSafeCollaboratorInfoQuery]] - degree 24, connects to 2 communities

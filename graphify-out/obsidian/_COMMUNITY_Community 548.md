@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 548
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.test_0_0_0_0_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_10_255_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_10_x_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_127_0_0_1_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_127_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_169_254_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_172_16_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_172_31_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_192_168_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_decimal_ip_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_hex_ip_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ip6_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv4_mapped_ipv6_blocked()_2]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv4_mapped_ipv6_private_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_loopback_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_ipv6_ula_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[.test_localhost_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[0x7f000001 = 127.0.0.1 in hex.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[2130706433 = 127.0.0.1 in decimal.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[SSRF blocking — the one hard block.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestSSRFDetection]] - code - gateway/tests/test_url_analyzer.py
+- [[Assigning Work_2]] - document - .cursor/agents/i-pm.md
+- [[CHANGELOG.md Updates_2]] - document - .cursor/agents/i-pm.md
+- [[Continuity Files_2]] - document - .cursor/agents/i-pm.md
+- [[Definition of Done (from CLAUDE.md)_2]] - document - .cursor/agents/i-pm.md
+- [[Escalation_2]] - document - .cursor/agents/i-pm.md
+- [[Known Risks_2]] - document - .cursor/agents/i-pm.md
+- [[Project Roadmap_2]] - document - .cursor/agents/i-pm.md
+- [[Quick Status (for chatTelegram)_2]] - document - .cursor/agents/i-pm.md
+- [[README.md Updates_2]] - document - .cursor/agents/i-pm.md
+- [[Risk Management_2]] - document - .cursor/agents/i-pm.md
+- [[Role_96]] - document - .cursor/agents/i-pm.md
+- [[Skill Project Management (PM)_2]] - document - .cursor/agents/i-pm.md
+- [[Status Reporting_2]] - document - .cursor/agents/i-pm.md
+- [[Task Coordination_2]] - document - .cursor/agents/i-pm.md
+- [[Tracking Format_2]] - document - .cursor/agents/i-pm.md
+- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_2]] - document - .cursor/agents/i-pm.md
+- [[`session-notesCONTINUE.md` (always current)_2]] - document - .cursor/agents/i-pm.md
+- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_2]] - document - .cursor/agents/i-pm.md
+- [[i-pm_1]] - document - .cursor/agents/i-pm.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,10 +34,3 @@ members: 22
 TABLE source_file, type FROM #community/Community_548
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1093]]
-- 1 edge to [[_COMMUNITY_Community 1248]]
-
-## Top bridge nodes
-- [[TestSSRFDetection]] - degree 21, connects to 2 communities

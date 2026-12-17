@@ -1,40 +1,32 @@
 ---
 type: community
-members: 27
+members: 19
 ---
 
 # Community 398
 
-**Members:** 27 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.__init__()_165]] - code - gateway/tests/test_egress_filter.py
-- [[.log_event()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
-- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
-- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
-- [[FakeAuditStore_1]] - code - gateway/tests/test_egress_filter.py
-- [[Only DENY decisions are persisted to the tamper-evident audit store. ALLOW…]] - rationale - gateway/tests/test_egress_filter.py
-- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
-- [[__init__()_16]] - code - gateway/tests/test_egress_filter.py
-- [[__init__()_17]] - code - gateway/tests/test_egress_filter.py
-- [[asyncio_64]] - code
-- [[emit()_9]] - code - gateway/tests/test_egress_filter.py
-- [[get_pending_requests()_2]] - code - gateway/tests/test_egress_filter.py
-- [[get_pending_requests()_3]] - code - gateway/tests/test_egress_filter.py
-- [[get_pending_requests()_4]] - code - gateway/tests/test_egress_filter.py
-- [[notify_pending()]] - code - gateway/tests/test_egress_filter.py
-- [[notify_pending()_1]] - code - gateway/tests/test_egress_filter.py
-- [[request_approval()]] - code - gateway/tests/test_egress_filter.py
-- [[request_approval()_1]] - code - gateway/tests/test_egress_filter.py
-- [[request_approval()_2]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
-- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[Any_7]] - code - gateway/inbound_edge/descriptors.py
+- [[Canonical JSON sorted keys, no insignificant whitespace, UTF-8.]] - rationale - gateway/inbound_edge/descriptors.py
+- [[DescriptorIntegrityError]] - code - gateway/inbound_edge/descriptors.py
+- [[Ed25519PublicKey]] - code - gateway/inbound_edge/descriptors.py
+- [[The served descriptors do not match the signed manifest. Refuse to start.]] - rationale - gateway/inbound_edge/descriptors.py
+- [[Verify the manifest signature, then that ``descriptors`` match it exactly.]] - rationale - gateway/inbound_edge/descriptors.py
+- [[_keychain_has()]] - code - gateway/inbound_edge/descriptors.py
+- [[_keychain_read()]] - code - gateway/inbound_edge/descriptors.py
+- [[_keychain_store()]] - code - gateway/inbound_edge/descriptors.py
+- [[_load_public_key()]] - code - gateway/inbound_edge/descriptors.py
+- [[_text()]] - code - gateway/inbound_edge/descriptors.py
+- [[_vault_read()]] - code - gateway/inbound_edge/descriptors.py
+- [[_vault_write()]] - code - gateway/inbound_edge/descriptors.py
+- [[build_manifest()]] - code - gateway/inbound_edge/descriptors.py
+- [[canonical_bytes()]] - code - gateway/inbound_edge/descriptors.py
+- [[descriptor_hash()]] - code - gateway/inbound_edge/descriptors.py
+- [[descriptors.py]] - code - gateway/inbound_edge/descriptors.py
+- [[main()_12]] - code - gateway/inbound_edge/descriptors.py
+- [[verify_descriptors()]] - code - gateway/inbound_edge/descriptors.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,15 +36,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 137]]
-- 3 edges to [[_COMMUNITY_Community 112]]
-- 3 edges to [[_COMMUNITY_Community 165]]
-- 2 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 544]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[test_egress_filter_no_notification_on_allow()]] - degree 7, connects to 3 communities
-- [[test_egress_filter_notifies_on_deny()]] - degree 7, connects to 3 communities
-- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - degree 7, connects to 3 communities
-- [[.test_unknown_domain_allowed_when_approved()]] - degree 6, connects to 3 communities
-- [[.test_unknown_domain_denied_when_denied()]] - degree 6, connects to 3 communities
+- [[descriptors.py]] - degree 17, connects to 4 communities
+- [[DescriptorIntegrityError]] - degree 6, connects to 2 communities
+- [[canonical_bytes()]] - degree 10, connects to 1 community
+- [[verify_descriptors()]] - degree 9, connects to 1 community

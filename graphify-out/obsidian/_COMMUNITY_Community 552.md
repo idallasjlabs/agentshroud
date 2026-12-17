@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 552
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.ompagentsi-ti]] - document - .omp/agents/i-ti.md
-- [[ASCII Art (fallback — no renderer available)_6]] - document - .omp/agents/i-ti.md
-- [[Anti-Patterns to Flag_57]] - document - .omp/agents/i-ti.md
-- [[Architecture (C4  block) — System boundaries and components_6]] - document - .omp/agents/i-ti.md
-- [[Brand Theme Block (Mermaid)_6]] - document - .omp/agents/i-ti.md
-- [[Core Discipline Understand → Diagram → Validate → Export_6]] - document - .omp/agents/i-ti.md
-- [[Data Flow — How data moves and transforms_6]] - document - .omp/agents/i-ti.md
-- [[Dependencies_43]] - document - .omp/agents/i-ti.md
-- [[Diagram Types and Data Lakehouse Examples_6]] - document - .omp/agents/i-ti.md
-- [[ER Diagram — Table relationships and control schema_6]] - document - .omp/agents/i-ti.md
-- [[File and Directory Conventions_6]] - document - .omp/agents/i-ti.md
-- [[Gantt — Daily pipeline schedule_6]] - document - .omp/agents/i-ti.md
-- [[Online renderer_6]] - document - .omp/agents/i-ti.md
-- [[Render locally with mmdc_6]] - document - .omp/agents/i-ti.md
-- [[Rendering and Export_6]] - document - .omp/agents/i-ti.md
-- [[Role_233]] - document - .omp/agents/i-ti.md
-- [[Rules_59]] - document - .omp/agents/i-ti.md
-- [[Sequence — Order of operations between systems_6]] - document - .omp/agents/i-ti.md
-- [[Skill Technical Illustrator (TI)_6]] - document - .omp/agents/i-ti.md
-- [[State Diagram — Job or process lifecycle_6]] - document - .omp/agents/i-ti.md
-- [[Validate syntax without exporting_6]] - document - .omp/agents/i-ti.md
-- [[Validation Checklist_22]] - document - .omp/agents/i-ti.md
+- [[Assigning Work_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[CHANGELOG.md Updates_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Continuity Files_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Definition of Done (from CLAUDE.md)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Escalation_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Known Risks_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Project Roadmap_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Quick Status (for chatTelegram)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[README.md Updates_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Risk Management_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Role_278]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[SKILL_178]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Skill Project Management (PM)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Status Reporting_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Task Coordination_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[Tracking Format_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[`session-notesCONTINUE.md` (always current)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
+- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_7]] - document - docker/config/openclaw/skills/i-pm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

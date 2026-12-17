@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 804
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[.test_all_servers_answer()]] - code - gateway/tests/test_container_dns_check.py
@@ -15,12 +15,11 @@ members: 16
 - [[.test_dead_server_is_a_failure_that_names_it()]] - code - gateway/tests/test_container_dns_check.py
 - [[.test_never_restarts_anything()]] - code - gateway/tests/test_container_dns_check.py
 - [[.test_probe_matches_the_health_check()]] - code - gateway/tests/test_container_dns_check.py
-- [[Gateway DNS-server check in colima-health-check.sh (4c) and post-deploy-…]] - rationale - gateway/tests/test_container_dns_check.py
-- [[Path_7]] - code
+- [[Path_29]] - code - gateway/tests/test_container_dns_check.py
 - [[TestHealthCheckDnsServers]] - code - gateway/tests/test_container_dns_check.py
 - [[TestPostDeployDnsServers]] - code - gateway/tests/test_container_dns_check.py
 - [[_block()]] - code - gateway/tests/test_container_dns_check.py
-- [[_run()_4]] - code - gateway/tests/test_container_dns_check.py
+- [[_run()_2]] - code - gateway/tests/test_container_dns_check.py
 - [[_run_hc()]] - code - gateway/tests/test_container_dns_check.py
 - [[_run_pd()]] - code - gateway/tests/test_container_dns_check.py
 - [[test_container_dns_check.py]] - code - gateway/tests/test_container_dns_check.py

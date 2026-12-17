@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 754
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_affected_packages_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_cve_ids()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_header()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_package_names()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_contains_severity_counts()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_error_report_shows_error_message()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_fixed_version_shown()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_status_clean_when_no_critical_high()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_status_critical_when_critical_present()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_total_vulnerability_count_shown()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_zero_count_severity_omitted()]] - code - gateway/tests/test_daily_cve_report.py
-- [[Build a minimal parsed Trivy report.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Format a Trivy scan result into a Telegram-ready Markdown message. Args…]] - rationale - gateway/security/daily_cve_report.py
-- [[TestFormatCveReport]] - code - gateway/tests/test_daily_cve_report.py
-- [[_make_error_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_make_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[format_cve_report()]] - code - gateway/security/daily_cve_report.py
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_5]] - document - .opencode/agents/sad.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_5]] - document - .opencode/agents/sad.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_5]] - document - .opencode/agents/sad.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_5]] - document - .opencode/agents/sad.md
+- [[SECTION 13 — QUICK REFERENCE CARD_5]] - document - .opencode/agents/sad.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_5]] - document - .opencode/agents/sad.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_5]] - document - .opencode/agents/sad.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_5]] - document - .opencode/agents/sad.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_5]] - document - .opencode/agents/sad.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_5]] - document - .opencode/agents/sad.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_5]] - document - .opencode/agents/sad.md
+- [[SECTION 8 — DATA FLOW_5]] - document - .opencode/agents/sad.md
+- [[SECTION 9 — ERROR CATALOG_5]] - document - .opencode/agents/sad.md
+- [[System Audit & Documentation_5]] - document - .opencode/agents/sad.md
+- [[sad_3]] - document - .opencode/agents/sad.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_754
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 434]]
-- 2 edges to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-
-## Top bridge nodes
-- [[format_cve_report()]] - degree 17, connects to 4 communities
-- [[_make_report()]] - degree 21, connects to 2 communities
-- [[_make_error_report()]] - degree 3, connects to 2 communities
-- [[TestFormatCveReport]] - degree 12, connects to 1 community

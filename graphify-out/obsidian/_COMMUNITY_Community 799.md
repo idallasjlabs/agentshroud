@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 799
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Container Properties]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Extra Hosts]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Health Check]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Key Environment Variables]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Logs]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Network]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Ports]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Related Notes_3]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Resource Limits]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Secrets]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Security Hardening]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Summary_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[Volumes]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[agentshroud-bot_1]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[agentshroud-bot]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
-- [[tmpfs Mounts]] - document - docs/vault/06 - Containers & Services/agentshroud-bot.md
+- [[API Call Structure_3]] - document - .github/agents/i-apollo.agent.md
+- [[Apollo — Audio Systems Producer_4]] - document - .github/agents/i-apollo.agent.md
+- [[Audio Quality Settings_3]] - document - .github/agents/i-apollo.agent.md
+- [[Error Handling_6]] - document - .github/agents/i-apollo.agent.md
+- [[Input Requirements_30]] - document - .github/agents/i-apollo.agent.md
+- [[Output_6]] - document - .github/agents/i-apollo.agent.md
+- [[Primary API Text-to-Dialogue_3]] - document - .github/agents/i-apollo.agent.md
+- [[Quality Checklist_27]] - document - .github/agents/i-apollo.agent.md
+- [[Quick Mode Create Podcast API_3]] - document - .github/agents/i-apollo.agent.md
+- [[Role_113]] - document - .github/agents/i-apollo.agent.md
+- [[Script Parsing_3]] - document - .github/agents/i-apollo.agent.md
+- [[Technical Specification_3]] - document - .github/agents/i-apollo.agent.md
+- [[Voice Configuration_3]] - document - .github/agents/i-apollo.agent.md
+- [[i-apollo.agent]] - document - .github/agents/i-apollo.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +29,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_799
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[agentshroud-bot]] - degree 2, connects to 1 community

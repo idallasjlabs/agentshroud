@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 749
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Configuration  Environment Variables_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Function Details_3]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Key Classes  Functions_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Purpose_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Related_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Responsibilities_5]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.deregister(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_active(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_audit_log(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.get_flagged_events(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.kill_agent(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.kill_all(session_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[SubagentMonitor.register_spawn(session_id, agent_id, parent_id, parent_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Threat Model_3]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[subagent_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[subagent_monitor.py]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[AgentShroud Blue Team Security Auditor_4]] - document - .omp/agents/sec-defense.md
+- [[Audit Procedure_4]] - document - .omp/agents/sec-defense.md
+- [[Critical Rules_13]] - document - .omp/agents/sec-defense.md
+- [[Heat Map Legend_4]] - document - .omp/agents/sec-defense.md
+- [[Infrastructure_8]] - document - .omp/agents/sec-defense.md
+- [[Loss Categories_4]] - document - .omp/agents/sec-defense.md
+- [[Methodology_4]] - document - .omp/agents/sec-defense.md
+- [[Output Format_67]] - document - .omp/agents/sec-defense.md
+- [[Phase 1 Code-Level Module Audit_4]] - document - .omp/agents/sec-defense.md
+- [[Phase 2 Heat Map Reconstruction_4]] - document - .omp/agents/sec-defense.md
+- [[Phase 3 Integration Gap Analysis_4]] - document - .omp/agents/sec-defense.md
+- [[Phase 4 Configuration Audit_4]] - document - .omp/agents/sec-defense.md
+- [[Phase 5 Steve Hay's Specific Probes_4]] - document - .omp/agents/sec-defense.md
+- [[Unsafe Control Actions (UCAs)_4]] - document - .omp/agents/sec-defense.md
+- [[sec-defense_2]] - document - .omp/agents/sec-defense.md
 
 ## Live Query (requires Dataview plugin)
 

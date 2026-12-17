@@ -1,38 +1,34 @@
 ---
 type: community
-members: 25
+members: 21
 ---
 
 # Community 458
 
-**Members:** 25 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[._clean_old_metrics()]] - code - gateway/security/killswitch_monitor.py
-- [[.test_all_pass_when_script_valid()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_clean_old_metrics_drops_stale_entries()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_docker_unavailable_is_fail()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_dry_run_exercises_enabled_modes()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_excessive_requests_flagged()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_excessive_tokens_flagged()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_excessive_tool_calls_flagged_and_alerted()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_fail_when_script_missing_triggers_alert()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_failure_increments_and_alerts_at_threshold()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_get_status_reports_verification_due()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_get_system_stats_handles_psutil_error()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_healthy_resets_miss_counter()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_no_anomaly_when_within_limits()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_slow_when_response_exceeds_timeout()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_system_resource_cpu_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[.test_system_resource_memory_anomaly()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[KillSwitchMonitor]] - code - gateway/security/killswitch_monitor.py
-- [[Monitor and verify kill switch functionality. Provides automated verification…]] - rationale - gateway/security/killswitch_monitor.py
-- [[Remove metrics older than cutoff_time.]] - rationale - gateway/security/killswitch_monitor.py
-- [[TestAnomalyDetection]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[TestHeartbeat]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[TestStatusAndStats]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[TestVerifyKillswitch]] - code - gateway/tests/test_killswitch_monitor_behavior.py
-- [[_fake_stats()]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[graphify_1]] - document - .agents/agents/graphify.md
+- [[For --update and --cluster-only]] - document - .agents/agents/graphify.md
+- [[For graphify add and --watch]] - document - .agents/agents/graphify.md
+- [[For graphify query]] - document - .agents/agents/graphify.md
+- [[For the commit hook and native CLAUDE.md integration]] - document - .agents/agents/graphify.md
+- [[Honesty Rules]] - document - .agents/agents/graphify.md
+- [[Interpreter guard for subcommands]] - document - .agents/agents/graphify.md
+- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)]] - document - .agents/agents/graphify.md
+- [[Step 1 - Ensure graphify is installed]] - document - .agents/agents/graphify.md
+- [[Step 2 - Detect files]] - document - .agents/agents/graphify.md
+- [[Step 2.5 - Video and audio (only if video files detected)]] - document - .agents/agents/graphify.md
+- [[Step 3 - Extract entities and relationships]] - document - .agents/agents/graphify.md
+- [[Step 4 - Build graph, cluster, analyze, generate outputs]] - document - .agents/agents/graphify.md
+- [[Step 5 - Label communities]] - document - .agents/agents/graphify.md
+- [[Step 6 - Generate Obsidian vault (opt-in) + HTML]] - document - .agents/agents/graphify.md
+- [[Step 9 - Save manifest, update cost tracker, clean up, and report]] - document - .agents/agents/graphify.md
+- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)]] - document - .agents/agents/graphify.md
+- [[Usage_1]] - document - .agents/agents/graphify.md
+- [[What You Must Do When Invoked]] - document - .agents/agents/graphify.md
+- [[What graphify is for]] - document - .agents/agents/graphify.md
+- [[graphify]] - document - .agents/agents/graphify.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +36,3 @@ members: 25
 TABLE source_file, type FROM #community/Community_458
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 209]]
-- 13 edges to [[_COMMUNITY_Community 423]]
-- 8 edges to [[_COMMUNITY_Community 802]]
-- 2 edges to [[_COMMUNITY_Community 1104]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-
-## Top bridge nodes
-- [[KillSwitchMonitor]] - degree 62, connects to 10 communities
-- [[_fake_stats()]] - degree 10, connects to 1 community
-- [[TestAnomalyDetection]] - degree 8, connects to 1 community
-- [[TestVerifyKillswitch]] - degree 6, connects to 1 community
-- [[TestHeartbeat]] - degree 5, connects to 1 community

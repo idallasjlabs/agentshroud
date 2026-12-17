@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 478
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.cursoragentsi-odev]] - document - .cursor/agents/i-odev.md
-- [[Guardrails_33]] - document - .cursor/agents/i-odev.md
-- [[Invocation_17]] - document - .cursor/agents/i-odev.md
-- [[Jira ticket — every development batch gets one_9]] - document - .cursor/agents/i-odev.md
-- [[Mode A — Single task_9]] - document - .cursor/agents/i-odev.md
-- [[Mode B — Comprehensive review sweep_11]] - document - .cursor/agents/i-odev.md
-- [[Reviewers and fixer available to you_9]] - document - .cursor/agents/i-odev.md
-- [[Role_214]] - document - .cursor/agents/i-odev.md
-- [[Skill OpenClaw Dev Workflow (ODEV)_4]] - document - .cursor/agents/i-odev.md
-- [[Step 1 — Sync and confirm clean state_9]] - document - .cursor/agents/i-odev.md
-- [[Step 10 — Notify the owner_9]] - document - .cursor/agents/i-odev.md
-- [[Step 11 — Merge (only on explicit owner instruction)_9]] - document - .cursor/agents/i-odev.md
-- [[Step 12 — Clean up_9]] - document - .cursor/agents/i-odev.md
-- [[Step 2 — Create a branch + worktree_9]] - document - .cursor/agents/i-odev.md
-- [[Step 2b — Create the Jira ticket_9]] - document - .cursor/agents/i-odev.md
-- [[Step 3 — Write and edit code_9]] - document - .cursor/agents/i-odev.md
-- [[Step 4 — Test and lint_9]] - document - .cursor/agents/i-odev.md
-- [[Step 5 — Multi-LLM review_9]] - document - .cursor/agents/i-odev.md
-- [[Step 6 — Build and validate containers_9]] - document - .cursor/agents/i-odev.md
-- [[Step 7 — Update documentation and website_9]] - document - .cursor/agents/i-odev.md
-- [[Step 8 — Update the knowledge graph_9]] - document - .cursor/agents/i-odev.md
-- [[Step 9 — Push and open the PR_9]] - document - .cursor/agents/i-odev.md
-- [[Step 9b — Update the Jira ticket with the PR link_9]] - document - .cursor/agents/i-odev.md
-- [[Tools you have for this workflow_9]] - document - .cursor/agents/i-odev.md
+- [[⚠️ Moderate Risks]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[💡 Design Gaps]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🔴 Priority 1 Critical Security Gaps]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🚨 Critical Risks]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🟡 Priority 2 Operational Security Maturity]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🟢 Priority 3 Security Enhancement]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[1. Accomplishments This Phase_1]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[2. Security Value Audit — Genuine Protection vs. Security Theater]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[3. Remaining Work — Prioritized by Value_1]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[4. Risks & Gaps_1]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[AgentShroud Phase Review — 2026-02-24-b]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[Summary_31]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[phase-review-2026-02-24-b]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[⚠️ Potential Security Theater Risks]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[✅ Genuine Security Value Delivered]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🎯 Binary Detection & Graceful Degradation]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🎯 Overall Assessment GENUINE SECURITY VALUE]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[📊 Complete Security Module Integration]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🔧 Security Module Constructor Fixes — Critical Infrastructure Repairs]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🚀 New Management Endpoints — Real-Time Security Visibility]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
+- [[🛡️ Environment Resilience — TestProduction Compatibility]] - document - docs/planning/reviews/phase-review-2026-02-24-b.md
 
 ## Live Query (requires Dataview plugin)
 

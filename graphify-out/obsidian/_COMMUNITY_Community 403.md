@@ -1,40 +1,41 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 403
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[A final delta with no terminal punctuation is flushed once the SSE stream ends,…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A malformedunexpected-shape SSE chunk is skipped, not fatal — a good sentence…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Build OpenAI-shaped streaming SSE lines for a sequence of content deltas.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Build a mock httpx.Response usable as the yield value of a mocked…_1]] - rationale - gateway/tests/test_voice_gateway.py
-- [[GATEWAY_OWNER_USER_ID is sent as X-AgentShroud-User-Id header (not a body…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Request body must carry the configured model, max_tokens=150, and streamtrue…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Stream conversation history through the gateway's OpenAI-compat endpoint,…]] - rationale - voice_gateway/server.py
-- [[The full messages history (system + prior turns) is sent in the request body.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_aiter_lines()]] - code - gateway/tests/test_voice_gateway.py
-- [[_call_llm_stream posts to v1chatcompletions with streamtrue and yields each…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_llm_stream()]] - code - voice_gateway/server.py
-- [[_drain()]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_llm_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
-- [[_openai_delta_lines()]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_8]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_9]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_10]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_11]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_13]] - code - gateway/tests/test_voice_gateway.py
-- [[omlx-keepwarm.sh]] - code - scripts/omlx-keepwarm.sh
-- [[omlx-keepwarm.sh script]] - code - scripts/omlx-keepwarm.sh
-- [[test_call_llm_stream_flushes_trailing_fragment()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_sends_correct_model_and_max_tokens()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_sends_full_history()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_skips_malformed_chunks()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_yields_sentences()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_owner_user_id_propagated_as_header()]] - code - gateway/tests/test_voice_gateway.py
+- [[.__init__()_98]] - code - gateway/security/git_guard.py
+- [[._analyze_file_content()]] - code - gateway/security/git_guard.py
+- [[._analyze_script_content()]] - code - gateway/security/git_guard.py
+- [[._analyze_script_file()]] - code - gateway/security/git_guard.py
+- [[._quarantine_suspicious_files()]] - code - gateway/security/git_guard.py
+- [[._scan_git_hooks()]] - code - gateway/security/git_guard.py
+- [[._scan_package_json()]] - code - gateway/security/git_guard.py
+- [[._scan_pyproject_toml()]] - code - gateway/security/git_guard.py
+- [[._scan_setup_py()]] - code - gateway/security/git_guard.py
+- [[.scan_content()]] - code - gateway/security/git_guard.py
+- [[.scan_git_repository()]] - code - gateway/security/git_guard.py
+- [[A security finding in git hooks or install scripts.]] - rationale - gateway/security/git_guard.py
+- [[Analyze a script file for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Analyze file content for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Analyze script content string for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Args             mode 'monitor' (log findings) or 'enforce' (quarantine suspic]] - rationale - gateway/security/git_guard.py
+- [[Convenience function to scan a repository.]] - rationale - gateway/security/git_guard.py
+- [[Move suspicious files to quarantine directory.]] - rationale - gateway/security/git_guard.py
+- [[Path_14]] - code - gateway/security/git_guard.py
+- [[Scan a git repository for malicious hooks and scripts.          Args]] - rationale - gateway/security/git_guard.py
+- [[Scan arbitrary text content for malicious gitsupply-chain patterns.          Th]] - rationale - gateway/security/git_guard.py
+- [[Scan git hooks directory for malicious content.]] - rationale - gateway/security/git_guard.py
+- [[Scan package.json for suspicious install scripts.]] - rationale - gateway/security/git_guard.py
+- [[Scan pyproject.toml for suspicious build scripts.]] - rationale - gateway/security/git_guard.py
+- [[Scan setup.py for suspicious installation scripts.]] - rationale - gateway/security/git_guard.py
+- [[SecurityFinding]] - code - gateway/security/git_guard.py
+- [[git_guard.py]] - code - gateway/security/git_guard.py
+- [[scan_repository()]] - code - gateway/security/git_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,14 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 29]]
-- 8 edges to [[_COMMUNITY_Community 124]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 167]]
+- 14 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[test_call_llm_stream_flushes_trailing_fragment()]] - degree 7, connects to 3 communities
-- [[test_call_llm_stream_skips_malformed_chunks()]] - degree 7, connects to 3 communities
-- [[test_call_llm_stream_sends_correct_model_and_max_tokens()]] - degree 6, connects to 3 communities
-- [[test_call_llm_stream_sends_full_history()]] - degree 6, connects to 3 communities
-- [[test_call_llm_stream_yields_sentences()]] - degree 6, connects to 3 communities
+- [[git_guard.py]] - degree 5, connects to 2 communities
+- [[.scan_git_repository()]] - degree 10, connects to 1 community
+- [[._scan_package_json()]] - degree 7, connects to 1 community
+- [[._analyze_script_file()]] - degree 7, connects to 1 community
+- [[._analyze_file_content()]] - degree 7, connects to 1 community

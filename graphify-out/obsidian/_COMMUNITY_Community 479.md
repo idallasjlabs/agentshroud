@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 479
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.cursoragentsmac-app-discovery]] - document - .cursor/agents/mac-app-discovery.md
-- [[1. System Profiler (most comprehensive single source)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[10. Spotlight Catch-All_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[2. Applications Folders (catch drag-and-drop installs)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[3. Homebrew (formulae + casks)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[4. Mac App Store (via `mas` CLI)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[5. Setapp Detection_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[6. Package Receipts (direct .pkg installs)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[7. CLI Tools & Utilities (non-.app installs)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[8. Launch Agents & Daemons (background services)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[9. Browser Extensions (optional but useful)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Discovery Strategy_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Error Handling_14]] - document - .cursor/agents/mac-app-discovery.md
-- [[Future Extensions (for collaborative sharing)_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Mac App Discovery Skill_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Performance Notes_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 1 — Raw Collection_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 2 — Deduplication & Normalization_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 3 — Categorization_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 4 — Enrichment_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[Phase 5 — Output Generation_4]] - document - .cursor/agents/mac-app-discovery.md
-- [[When to Use This Skill_4]] - document - .cursor/agents/mac-app-discovery.md
+- [[Blocked Command Patterns (via `_contains_env_access_patterns`)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Blocked Commands]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Blocked Paths]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Environment Variables_13]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.scrub_command_output(output, command)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Function Details_38]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Global Singleton]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Key Classes  Functions_41]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Mode Enforce vs Monitor_8]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Purpose_159]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Related_45]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Responsibilities_43]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Threat Model_14]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Tracked Credential Variable Names (subset)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[check_command(cmd)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[env_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[env_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[scrub_output(text)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
 
 ## Live Query (requires Dataview plugin)
 

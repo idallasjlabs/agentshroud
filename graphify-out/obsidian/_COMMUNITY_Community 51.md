@@ -1,91 +1,77 @@
 ---
 type: community
-members: 78
+members: 64
 ---
 
 # Community 51
 
-**Members:** 78 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[.block_credentials()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.filter_xml_blocks()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.sanitize()_3]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[Anthropic-format tool_use response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Cloud mode Anthropic tool_use responses are unmodified (baseline parity).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Exception during secondary dispatch increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Full round-trip each model ref is normalized and dispatched to the correct…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Hermes sends OpenAI-compat requests; local qwen3 model routes to LM Studio.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Hermes's dashboard chat streams, so the streaming path must apply the shim too.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[If no secondary is configured and primary hits OOM, 503 is returned.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[In cloud mode, Hermes Claude model routes to Anthropic endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[OOM (503 backend_unavailable from primary local) triggers secondary local…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[OpenAI-format tool_calls response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Secondary failover for Anthropic-format (v1messages) path translates and…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Secondary model returning non-200 increments failed stat and returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[The shim must not leak onto backends that accept these fields (LM Studio).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Unknown path (not v1messages, not is_openai) returns None.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[When AGENTSHROUD_LOCAL_FAILOVER_ON_OOM=0, OOM passes through without retry.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_FakeSanitizer_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_anthropic_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_anthropic_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_7]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_8]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_9]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_10]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_11]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_12]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_13]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_14]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_15]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_16]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_17]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_18]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_19]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_20]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_21]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_22]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_23]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_24]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_fake_forward()_25]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_get_local_model strips the provider prefix for a Fieldflare ref, same as it…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_get_local_secondary_model reads AGENTSHROUD_LOCAL_SECONDARY_MODEL_REF.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_get_local_secondary_model returns None if env var is unset.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_make_proxy()_4]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_openai_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_openai_tool_use_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[asyncio_83]] - code
-- [[deepseek-r1 is routed to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[failover_local_secondary_succeeded stat increments on successful secondary…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[mlx-communitydeepseek-r1 full ID routes to mlx_lm endpoint.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[ollama prefix is stripped during proxy_messages dispatch and normalization…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[p99 timeout (TimeoutError on primary local) triggers secondary local model.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[parametrize_28]] - code
-- [[proxy_messages applies the shim only on the Fieldflare route, before forwarding.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_cloud_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_deepseek_r1_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_model_reads_fieldflare_ref()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_secondary_model_reads_env()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_get_local_secondary_model_returns_none_when_unset()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_hermes_cloud_mode_uses_anthropic_endpoint()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_hermes_openai_path_local_model_routed_correctly()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_mode_anthropic_tool_use_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_mode_openai_tool_call_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_failover_disabled_does_not_retry()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_no_secondary_falls_through_to_503()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_oom_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_p99_timeout_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_anthropic_path()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_exception_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_secondary_non_200_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_unknown_path_returns_none()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_mlx_community_deepseek_routes_to_mlxlm()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_model_ref_round_trip()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_non_fieldflare_local_route_keeps_fields()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_provider_prefix_stripped_before_normalize()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_stats_local_secondary_failover_succeeded_incremented()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.test_collaborator_caption_tool_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_caption_tool_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_empty_text_with_message_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_html_code_markup_is_stripped_and_parse_mode_removed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_legacy_protected_prefix_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_legacy_protected_prefix_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_multiturn_block_text_is_normalized_to_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_contextvar_takes_precedence_over_default()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_default_is_openclaw_when_not_injected()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_markdown_exfil_link_scrubbed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_outbound_pipeline_called_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_form_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_json_caption_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_html_parse_mode_preserved_without_redaction_placeholders()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_injected_default_overrides_openclaw()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_caption_sanitized_in_place()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_llm_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_hyphen_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_is_rewritten_to_generic_runtime_guidance()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_plain_no_reply_token_is_rewritten_to_wait_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_approval_queue_is_cooldown_deduped()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_punycode_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_userinfo_url_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_search_json_collaborator_safe_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_without_content_type_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_web_search_no_egress_filter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_web_search_query_truncation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Caption-only payloads should not bypass collaborator leak normalization.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator chat raw web_search JSON produces a safe notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator multi-turn disclosure block prose should be normalized.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator outbound HTML codepre markup should be stripped to plain text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Cooldown cache should prune expired entries when size exceeds threshold.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embedding provider wording variants should rewrite for urlencoded payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embeddingprovider errors without explicit memory command context should be gene]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form caption field should be filtered the same as textdraftmessage fields.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload empty text should not shadow message filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload legacy 'Protected' wording should normalize to canonical protected]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload timeout rewrites should also map to protected unavailable notice fo]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form-encoded sendMessage bodies must also be scanned by the pipeline.          R]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck sandbox SKILL.md errors should rewrite when form payload uses conten]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Hyphen-separated embedding-provider wording should rewrite for form payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON caption field should keep healthcheck SKILL.md text unchanged when sandbox]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Legacy 'Protected by AgentShroud' wording should normalize to canonical protecte]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Markdown exfil links are stripped from form bodies (parity with JSON).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass draft filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type must not bypass form draft leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner HTML formatting should preserve parse_mode.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Pipeline-sanitized sendPhoto captions must replace the caption itself.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Plain NO_REPLY text should still be normalized to deterministic wait guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[PunycodeIDN domains should be rejected from approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Queries longer than 200 chars are truncated in the SOC log reason.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw timeout errors should be rewritten to deterministic retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Repeated identical web_fetch leaks should not spam approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TelegramAPIProxy_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestDefaultBotId]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[URLs with credentials should not be queued for web-fetch approvals.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Uppercase HTTP schemes should normalize and queue on port 80.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_active_bot_id returns the constructor-injected default when no contextvar is se]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_trigger_web_search_log returns silently when egress_filter is None.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,13 +81,118 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 271]]
-- 1 edge to [[_COMMUNITY_Community 1592]]
+- 62 edges to [[_COMMUNITY_Community 50]]
+- 60 edges to [[_COMMUNITY_Community 43]]
+- 12 edges to [[_COMMUNITY_Community 54]]
+- 10 edges to [[_COMMUNITY_Community 456]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 1405]]
+- 2 edges to [[_COMMUNITY_Community 1719]]
+- 1 edge to [[_COMMUNITY_Community 2192]]
+- 1 edge to [[_COMMUNITY_Community 2064]]
+- 1 edge to [[_COMMUNITY_Community 2143]]
+- 1 edge to [[_COMMUNITY_Community 2152]]
+- 1 edge to [[_COMMUNITY_Community 2164]]
+- 1 edge to [[_COMMUNITY_Community 2171]]
+- 1 edge to [[_COMMUNITY_Community 2179]]
+- 1 edge to [[_COMMUNITY_Community 2187]]
+- 1 edge to [[_COMMUNITY_Community 2193]]
+- 1 edge to [[_COMMUNITY_Community 2194]]
+- 1 edge to [[_COMMUNITY_Community 2195]]
+- 1 edge to [[_COMMUNITY_Community 2196]]
+- 1 edge to [[_COMMUNITY_Community 2197]]
+- 1 edge to [[_COMMUNITY_Community 2198]]
+- 1 edge to [[_COMMUNITY_Community 2199]]
+- 1 edge to [[_COMMUNITY_Community 2200]]
+- 1 edge to [[_COMMUNITY_Community 2201]]
+- 1 edge to [[_COMMUNITY_Community 2202]]
+- 1 edge to [[_COMMUNITY_Community 2203]]
+- 1 edge to [[_COMMUNITY_Community 2204]]
+- 1 edge to [[_COMMUNITY_Community 2205]]
+- 1 edge to [[_COMMUNITY_Community 2206]]
+- 1 edge to [[_COMMUNITY_Community 2207]]
+- 1 edge to [[_COMMUNITY_Community 2208]]
+- 1 edge to [[_COMMUNITY_Community 2209]]
+- 1 edge to [[_COMMUNITY_Community 2210]]
+- 1 edge to [[_COMMUNITY_Community 2211]]
+- 1 edge to [[_COMMUNITY_Community 2212]]
+- 1 edge to [[_COMMUNITY_Community 2213]]
+- 1 edge to [[_COMMUNITY_Community 2214]]
+- 1 edge to [[_COMMUNITY_Community 2215]]
+- 1 edge to [[_COMMUNITY_Community 2216]]
+- 1 edge to [[_COMMUNITY_Community 2063]]
+- 1 edge to [[_COMMUNITY_Community 2065]]
+- 1 edge to [[_COMMUNITY_Community 2066]]
+- 1 edge to [[_COMMUNITY_Community 2067]]
+- 1 edge to [[_COMMUNITY_Community 2068]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_Community 2070]]
+- 1 edge to [[_COMMUNITY_Community 2071]]
+- 1 edge to [[_COMMUNITY_Community 2072]]
+- 1 edge to [[_COMMUNITY_Community 2073]]
+- 1 edge to [[_COMMUNITY_Community 2077]]
+- 1 edge to [[_COMMUNITY_Community 2079]]
+- 1 edge to [[_COMMUNITY_Community 2087]]
+- 1 edge to [[_COMMUNITY_Community 2099]]
+- 1 edge to [[_COMMUNITY_Community 2100]]
+- 1 edge to [[_COMMUNITY_Community 2101]]
+- 1 edge to [[_COMMUNITY_Community 2102]]
+- 1 edge to [[_COMMUNITY_Community 2103]]
+- 1 edge to [[_COMMUNITY_Community 2104]]
+- 1 edge to [[_COMMUNITY_Community 2105]]
+- 1 edge to [[_COMMUNITY_Community 2106]]
+- 1 edge to [[_COMMUNITY_Community 2107]]
+- 1 edge to [[_COMMUNITY_Community 2108]]
+- 1 edge to [[_COMMUNITY_Community 2109]]
+- 1 edge to [[_COMMUNITY_Community 2110]]
+- 1 edge to [[_COMMUNITY_Community 2111]]
+- 1 edge to [[_COMMUNITY_Community 2112]]
+- 1 edge to [[_COMMUNITY_Community 2113]]
+- 1 edge to [[_COMMUNITY_Community 2114]]
+- 1 edge to [[_COMMUNITY_Community 2115]]
+- 1 edge to [[_COMMUNITY_Community 2116]]
+- 1 edge to [[_COMMUNITY_Community 2117]]
+- 1 edge to [[_COMMUNITY_Community 2118]]
+- 1 edge to [[_COMMUNITY_Community 2122]]
+- 1 edge to [[_COMMUNITY_Community 2124]]
+- 1 edge to [[_COMMUNITY_Community 2134]]
+- 1 edge to [[_COMMUNITY_Community 2139]]
+- 1 edge to [[_COMMUNITY_Community 2144]]
+- 1 edge to [[_COMMUNITY_Community 2146]]
+- 1 edge to [[_COMMUNITY_Community 2149]]
+- 1 edge to [[_COMMUNITY_Community 2150]]
+- 1 edge to [[_COMMUNITY_Community 2151]]
+- 1 edge to [[_COMMUNITY_Community 2153]]
+- 1 edge to [[_COMMUNITY_Community 2154]]
+- 1 edge to [[_COMMUNITY_Community 2155]]
+- 1 edge to [[_COMMUNITY_Community 2157]]
+- 1 edge to [[_COMMUNITY_Community 2158]]
+- 1 edge to [[_COMMUNITY_Community 2159]]
+- 1 edge to [[_COMMUNITY_Community 2161]]
+- 1 edge to [[_COMMUNITY_Community 2162]]
+- 1 edge to [[_COMMUNITY_Community 2163]]
+- 1 edge to [[_COMMUNITY_Community 2165]]
+- 1 edge to [[_COMMUNITY_Community 2166]]
+- 1 edge to [[_COMMUNITY_Community 2167]]
+- 1 edge to [[_COMMUNITY_Community 2168]]
+- 1 edge to [[_COMMUNITY_Community 2169]]
+- 1 edge to [[_COMMUNITY_Community 2170]]
+- 1 edge to [[_COMMUNITY_Community 2172]]
+- 1 edge to [[_COMMUNITY_Community 2178]]
+- 1 edge to [[_COMMUNITY_Community 2180]]
+- 1 edge to [[_COMMUNITY_Community 2181]]
+- 1 edge to [[_COMMUNITY_Community 2184]]
+- 1 edge to [[_COMMUNITY_Community 2188]]
+- 1 edge to [[_COMMUNITY_Community 2189]]
+- 1 edge to [[_COMMUNITY_Community 2190]]
+- 1 edge to [[_COMMUNITY_Community 2191]]
+- 1 edge to [[_COMMUNITY_Community 1094]]
+- 1 edge to [[_COMMUNITY_Community 1340]]
+- 1 edge to [[_COMMUNITY_Community 1252]]
 
 ## Top bridge nodes
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - degree 6, connects to 3 communities
-- [[test_local_oom_triggers_secondary_failover()]] - degree 8, connects to 2 communities
-- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - degree 7, connects to 2 communities
-- [[test_non_fieldflare_local_route_keeps_fields()]] - degree 7, connects to 2 communities
-- [[_make_proxy()_4]] - degree 27, connects to 1 community
+- [[TelegramAPIProxy_3]] - degree 220, connects to 108 communities
+- [[TestDefaultBotId]] - degree 9, connects to 2 communities
+- [[.test_form_outbound_pipeline_called_when_available()]] - degree 4, connects to 2 communities
+- [[.test_plain_no_reply_token_is_rewritten_to_wait_message()]] - degree 4, connects to 2 communities
+- [[.test_collaborator_legacy_protected_prefix_is_normalized_json()]] - degree 4, connects to 2 communities

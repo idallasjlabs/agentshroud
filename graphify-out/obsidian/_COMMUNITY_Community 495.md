@@ -1,37 +1,33 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Community 495
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Guardrails_35]] - document - .github/agents/i-odev.agent.md
-- [[Invocation_19]] - document - .github/agents/i-odev.agent.md
-- [[Jira ticket — every development batch gets one_11]] - document - .github/agents/i-odev.agent.md
-- [[Mode A — Single task_11]] - document - .github/agents/i-odev.agent.md
-- [[Mode B — Comprehensive review sweep_13]] - document - .github/agents/i-odev.agent.md
-- [[Reviewers and fixer available to you_11]] - document - .github/agents/i-odev.agent.md
-- [[Role_216]] - document - .github/agents/i-odev.agent.md
-- [[Skill OpenClaw Dev Workflow (ODEV)_5]] - document - .github/agents/i-odev.agent.md
-- [[Step 1 — Sync and confirm clean state_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 10 — Notify the owner_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 11 — Merge (only on explicit owner instruction)_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 12 — Clean up_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 2 — Create a branch + worktree_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 2b — Create the Jira ticket_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 3 — Write and edit code_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 4 — Test and lint_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 5 — Multi-LLM review_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 6 — Build and validate containers_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 7 — Update documentation and website_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 8 — Update the knowledge graph_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 9 — Push and open the PR_11]] - document - .github/agents/i-odev.agent.md
-- [[Step 9b — Update the Jira ticket with the PR link_11]] - document - .github/agents/i-odev.agent.md
-- [[Tools you have for this workflow_11]] - document - .github/agents/i-odev.agent.md
-- [[i-odev.agent]] - document - .github/agents/i-odev.agent.md
+- [[Auto-Restart_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Crash Diagnosis]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Crash Recovery_2]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Crash Recovery_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Data Recovery]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Immediate Assessment]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Ledger Database_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[OOM Kill (Exit Code 137)_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 1 Simple Restart (most common fix)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 2 Full Stop and Start]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 3 Rebuild and Restart]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 4 Volume-Safe Reset]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 5 Nuclear Reset (DATA LOSS WARNING)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Pending Approvals]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Post-Recovery Verification]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Python Exception (Exit Code 1)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Recovery Procedures]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Recurring Crashes]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Related Notes_65]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Segfault (Exit Code 139)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
 
 ## Live Query (requires Dataview plugin)
 

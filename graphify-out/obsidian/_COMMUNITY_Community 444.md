@@ -1,38 +1,35 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 444
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.agentsagentseightd-root-cause-analysis]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Agent Interaction Protocol_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Architecture Context_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Critical Rules_13]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D0 — Planning & Scoping_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D1 — Team & Expertise Identification_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D2 — Problem Description (Data Collection & Characterization)_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D3 — Interim Containment Assessment_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D5 — Permanent Corrective Action Definition_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D6 — Implementation Verification_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D7 — Systemic Prevention_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[D8 — Documentation & Recognition_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[How to Collaborate with the AWS Agent_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[How to Interact with the Human Investigator_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Input Requirements_56]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Learning System and XML Configuration Parsing]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Overview_20]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Step 1 Collect the Error Event Data_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Step 2 Collect ALL Data in the Time Window_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Step 3 Collect Alarms and Events_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Step 4 Build the IS  IS NOT Matrix_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[Step 5 Establish Baseline_2]] - document - .agents/agents/eightd-root-cause-analysis.md
-- [[The 8D Investigation Process_2]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[.__init__()_104]] - code - gateway/security/key_rotation.py
+- [[._read_credential_from_1password()]] - code - gateway/security/key_rotation.py
+- [[.register_validator()]] - code - gateway/security/key_rotation.py
+- [[.test_generate_returns_typed_token()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_scheduled_rotation_disabled_short_circuits()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_store_nonzero_returncode_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_store_rejects_malformed_reference()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_store_success()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_store_timeout_is_false()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_validate_with_validator_that_raises_fails_closed()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[.test_validate_without_registered_validator_passes()]] - code - gateway/tests/test_key_rotation_internals.py
+- [[Initialize the key rotation manager.]] - rationale - gateway/security/key_rotation.py
+- [[KeyRotationConfig]] - code - gateway/security/key_rotation.py
+- [[KeyRotationManager]] - code - gateway/security/key_rotation.py
+- [[Manages automated rotation of credentials with zero downtime.]] - rationale - gateway/security/key_rotation.py
+- [[Register a validator for a credential type.]] - rationale - gateway/security/key_rotation.py
+- [[Safely read a credential from 1Password using op CLI.]] - rationale - gateway/security/key_rotation.py
+- [[TestCheckAndRotateDisabled]] - code - gateway/tests/test_key_rotation_internals.py
+- [[TestGenerateAndValidate]] - code - gateway/tests/test_key_rotation_internals.py
+- [[TestStoreIn1Password]] - code - gateway/tests/test_key_rotation_internals.py
+- [[manager()_2]] - code - gateway/tests/test_key_rotation_internals.py
+- [[test_key_rotation_internals.py]] - code - gateway/tests/test_key_rotation_internals.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,3 +37,20 @@ members: 25
 TABLE source_file, type FROM #community/Community_444
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 23 edges to [[_COMMUNITY_Community 23]]
+- 12 edges to [[_COMMUNITY_Community 457]]
+- 11 edges to [[_COMMUNITY_Community 278]]
+- 7 edges to [[_COMMUNITY_Community 793]]
+- 6 edges to [[_COMMUNITY_Community 372]]
+- 6 edges to [[_COMMUNITY_Community 182]]
+- 4 edges to [[_COMMUNITY_Community 487]]
+- 2 edges to [[_COMMUNITY_Community 1557]]
+
+## Top bridge nodes
+- [[KeyRotationManager]] - degree 55, connects to 8 communities
+- [[test_key_rotation_internals.py]] - degree 14, connects to 4 communities
+- [[TestStoreIn1Password]] - degree 10, connects to 2 communities
+- [[TestGenerateAndValidate]] - degree 9, connects to 2 communities
+- [[TestCheckAndRotateDisabled]] - degree 7, connects to 2 communities

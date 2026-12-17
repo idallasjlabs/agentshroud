@@ -1,37 +1,33 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Community 501
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[.opencodeagentsmac-app-discovery]] - document - .opencode/agents/mac-app-discovery.md
-- [[1. System Profiler (most comprehensive single source)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[10. Spotlight Catch-All_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[2. Applications Folders (catch drag-and-drop installs)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[3. Homebrew (formulae + casks)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[4. Mac App Store (via `mas` CLI)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[5. Setapp Detection_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[6. Package Receipts (direct .pkg installs)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[7. CLI Tools & Utilities (non-.app installs)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[8. Launch Agents & Daemons (background services)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[9. Browser Extensions (optional but useful)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Discovery Strategy_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Error Handling_17]] - document - .opencode/agents/mac-app-discovery.md
-- [[Future Extensions (for collaborative sharing)_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Mac App Discovery Skill_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Performance Notes_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 1 — Raw Collection_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 2 — Deduplication & Normalization_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 3 — Categorization_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 4 — Enrichment_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[Phase 5 — Output Generation_7]] - document - .opencode/agents/mac-app-discovery.md
-- [[When to Use This Skill_7]] - document - .opencode/agents/mac-app-discovery.md
+- [[1. Purpose and Scope]] - document - docs/requirements/system-requirements.md
+- [[1.1 Purpose]] - document - docs/requirements/system-requirements.md
+- [[1.2 Scope]] - document - docs/requirements/system-requirements.md
+- [[1.3 Intended Audience]] - document - docs/requirements/system-requirements.md
+- [[2. Functional Requirements]] - document - docs/requirements/system-requirements.md
+- [[2.1 Core Security Modules]] - document - docs/requirements/system-requirements.md
+- [[3. Non-Functional Requirements]] - document - docs/requirements/system-requirements.md
+- [[4. Constraints and Assumptions]] - document - docs/requirements/system-requirements.md
+- [[4.1 Technical Constraints]] - document - docs/requirements/system-requirements.md
+- [[4.2 Operational Constraints]] - document - docs/requirements/system-requirements.md
+- [[4.3 Assumptions]] - document - docs/requirements/system-requirements.md
+- [[5. Compliance Requirements]] - document - docs/requirements/system-requirements.md
+- [[5.1 Security Standards]] - document - docs/requirements/system-requirements.md
+- [[5.2 Audit Requirements]] - document - docs/requirements/system-requirements.md
+- [[6. Risk Assessment]] - document - docs/requirements/system-requirements.md
+- [[6.1 Security Risks]] - document - docs/requirements/system-requirements.md
+- [[6.2 Operational Risks]] - document - docs/requirements/system-requirements.md
+- [[AgentShroud v0.9.0_1]] - document - docs/requirements/system-requirements.md
+- [[System Requirements Specification (SRS)]] - document - docs/requirements/system-requirements.md
+- [[system-requirements]] - document - docs/requirements/system-requirements.md
 
 ## Live Query (requires Dataview plugin)
 

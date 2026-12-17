@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 743
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. MCP Proxy Wrapper (Bot Side)]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[10. Approval Queue]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[11. Ledger Recording]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[2. Authentication (Gateway Entry)]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[3. Middleware Manager]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[4. Input Normalization]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[5. PII Sanitization]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[6. Prompt Injection Defense]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[7. Egress Filter]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[8. Security Pipeline]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[9. Proxy Routing]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Data Flow_1]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Layer-by-Layer Breakdown]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Overview_34]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Related Notes_74]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Request Flow Diagram]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Response Path]] - document - docs/vault/01 - Architecture/Data Flow.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 13 — QUICK REFERENCE CARD_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 8 — DATA FLOW_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SECTION 9 — ERROR CATALOG_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[SKILL_120]] - document - docker/config/hermes/skills/i-sad/SKILL.md
+- [[System Audit & Documentation_6]] - document - docker/config/hermes/skills/i-sad/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/Community_743
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[Data Flow_1]] - degree 6, connects to 1 community

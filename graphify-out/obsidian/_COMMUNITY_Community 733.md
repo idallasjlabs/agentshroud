@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 733
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.agentsagentsi-production]] - document - .agents/agents/i-production.md
-- [[Follow-up (within 48 hours)_6]] - document - .agents/agents/i-production.md
-- [[Glue Job Rollback_6]] - document - .agents/agents/i-production.md
-- [[Immediate (within 2 hours)_6]] - document - .agents/agents/i-production.md
-- [[Incident Response Workflow_6]] - document - .agents/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)_6]] - document - .agents/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)_6]] - document - .agents/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)_6]] - document - .agents/agents/i-production.md
-- [[Post-Incident_6]] - document - .agents/agents/i-production.md
-- [[Post-Mortem Template_6]] - document - .agents/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)_6]] - document - .agents/agents/i-production.md
-- [[Role_286]] - document - .agents/agents/i-production.md
-- [[S3 Data Rollback_6]] - document - .agents/agents/i-production.md
-- [[Severity Matrix_6]] - document - .agents/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)_6]] - document - .agents/agents/i-production.md
-- [[Step Function Rollback_6]] - document - .agents/agents/i-production.md
-- [[Zabbix Rollback_6]] - document - .agents/agents/i-production.md
+- [[.injector()]] - code - gateway/tests/test_credential_isolation.py
+- [[.injector()_1]] - code - gateway/tests/test_credential_isolation.py
+- [[.injector_with_secrets()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_has_credential()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_inject_anthropic_key()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_inject_openai_key()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_leak_detection_disabled()_1]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_no_injection_unknown_domain()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_no_injection_when_disabled()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_no_secrets_loaded_from_empty_dir()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_status_report()]] - code - gateway/tests/test_credential_isolation.py
+- [[Agent container should have no secrets.]] - rationale - gateway/tests/test_credential_isolation.py
+- [[CredentialInjector]] - code - gateway/tests/test_credential_injector.py
+- [[Test the CredentialInjector module.]] - rationale - gateway/tests/test_credential_isolation.py
+- [[TestCredentialInjector]] - code - gateway/tests/test_credential_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +30,19 @@ members: 17
 TABLE source_file, type FROM #community/Community_733
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 1086]]
+- 2 edges to [[_COMMUNITY_Community 1087]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 1149]]
+- 1 edge to [[_COMMUNITY_Community 1243]]
+- 1 edge to [[_COMMUNITY_Community 805]]
+- 1 edge to [[_COMMUNITY_Community 1332]]
+- 1 edge to [[_COMMUNITY_Community 1334]]
+
+## Top bridge nodes
+- [[CredentialInjector]] - degree 13, connects to 6 communities
+- [[TestCredentialInjector]] - degree 11, connects to 1 community
+- [[.injector()_1]] - degree 2, connects to 1 community
+- [[.test_leak_detection_disabled()_1]] - degree 2, connects to 1 community

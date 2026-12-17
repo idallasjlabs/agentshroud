@@ -17,20 +17,20 @@ members: 23
 - [[Data Ledger]] - document - gateway/README.md
 - [[Dependency Graph_1]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
 - [[Dependency Graph]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Features_5]] - document - gateway/README.md
+- [[Features_4]] - document - gateway/README.md
 - [[Gateway Layer]] - document - gateway/README.md
 - [[Gateway Module Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
 - [[Gateway Startup Initialization Order]] - concept - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Implementation Status_3]] - document - gateway/README.md
+- [[Implementation Status_2]] - document - gateway/README.md
 - [[Ingest API]] - document - gateway/README.md
 - [[Key Initialization Order (main.py lifespan)]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
 - [[PII Sanitizer]] - document - gateway/README.md
 - [[Python Package Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Related Notes_69]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Setup_11]] - document - gateway/README.md
-- [[Structure_2]] - document - gateway/README.md
+- [[README_127]] - document - gateway/README.md
+- [[Related Notes_70]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
+- [[Setup_8]] - document - gateway/README.md
+- [[Structure_1]] - document - gateway/README.md
 - [[Tech Stack_1]] - document - gateway/README.md
-- [[gatewayREADME]] - document - gateway/README.md
 
 ## Live Query (requires Dataview plugin)
 

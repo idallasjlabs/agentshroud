@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 776
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[_RETRY_TEST()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_SPACE()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_bounce()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_enforce_for()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_guard_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_hc()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_head_check()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_lock_try()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_mk()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_render_build()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_up_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_ver_verdict()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[_wait_result()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[check()_1]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[hc_run()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[test_colima_and_sdk_patch_fallback_resolution.sh]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
-- [[test_colima_and_sdk_patch_fallback_resolution.sh script]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[Configuration  Environment Variables_22]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Function Details_39]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Key Classes  Functions_42]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Priority Mapping]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Purpose_160]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Related_46]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Responsibilities_44]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Threat Model_15]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[categorize_alerts(alerts)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[falco_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[falco_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[generate_summary(alerts)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[is_agentshroud_rule(rule_name)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[parse_alert(raw)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[read_alerts(alert_dir, since, agentshroud_only)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
 
 ## Live Query (requires Dataview plugin)
 

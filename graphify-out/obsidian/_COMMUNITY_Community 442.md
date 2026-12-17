@@ -13,18 +13,18 @@ members: 26
 - [[AgentShroud Prerequisites]] - document - docs/reference/PREREQUISITES.md
 - [[Annually]] - document - docs/reference/PREREQUISITES.md
 - [[Base Images]] - document - docs/reference/PREREQUISITES.md
-- [[Common Issues_1]] - document - docs/reference/PREREQUISITES.md
-- [[Configuration_12]] - document - docs/reference/PREREQUISITES.md
+- [[Common Issues]] - document - docs/reference/PREREQUISITES.md
+- [[Configuration_13]] - document - docs/reference/PREREQUISITES.md
 - [[Monthly]] - document - docs/reference/PREREQUISITES.md
 - [[Network Security]] - document - docs/reference/PREREQUISITES.md
-- [[Overview_13]] - document - docs/reference/PREREQUISITES.md
+- [[Overview_15]] - document - docs/reference/PREREQUISITES.md
 - [[Quarterly]] - document - docs/reference/PREREQUISITES.md
 - [[Secrets Management]] - document - docs/reference/PREREQUISITES.md
 - [[Software]] - document - docs/reference/PREREQUISITES.md
-- [[Verification_4]] - document - docs/reference/PREREQUISITES.md
+- [[Verification_16]] - document - docs/reference/PREREQUISITES.md
 - [[✅ Setup Checklist]] - document - docs/reference/PREREQUISITES.md
 - [[✅ Your Current Setup Status]] - document - docs/reference/PREREQUISITES.md
-- [[🆘 Troubleshooting_1]] - document - docs/reference/PREREQUISITES.md
+- [[🆘 Troubleshooting]] - document - docs/reference/PREREQUISITES.md
 - [[🎯 Philosophy Separation of Concerns]] - document - docs/reference/PREREQUISITES.md
 - [[🎯 You're Not Missing Anything!]] - document - docs/reference/PREREQUISITES.md
 - [[📊 Cost Breakdown]] - document - docs/reference/PREREQUISITES.md
@@ -43,8 +43,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1347]]
 - 1 edge to [[_COMMUNITY_Community 657]]
+- 1 edge to [[_COMMUNITY_Community 1347]]
 - 1 edge to [[_COMMUNITY_Community 1261]]
 
 ## Top bridge nodes

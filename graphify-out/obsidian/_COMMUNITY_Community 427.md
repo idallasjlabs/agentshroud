@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 427
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[1. Prior Review Verification]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[2. New Blue Team Changes Since Round 1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[3. Round 2 Findings]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[4. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[4a. Blue Team Fixes — ✅ EXCELLENT]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[4b. Remaining Risk Tailscale Networking (E1)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[4c. Test Coverage Improvements]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[5. Summary]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[6. Verdict_2]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[7. Fix Log]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[AgentShroud Phase Review — 2026-03-05 (Round 2)]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[E1 Tailscale sidecar on internal-only network cannot reach control plane]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I1 Missing trailing newlines in route files]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I2 Duplicated constants between `main.py` and `routesforward.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I3 `managednsblocklist` reads pihole password inline]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I4 `AppState` class missing dynamically-set attributes]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[I5 Inline import on hot path in LLM proxy]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[W1 Duplicate `import time` in `dashboard.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[W2 Redundant function-level `import threading` in `lifespan.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[W3 Redundant function-level `import fnmatch` in `main.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[W4 Tailscale image not pinned to SHA256 digest]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[W5 Hardcoded owner ID fallback `'1234567890'` in `lifespan.py`]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[phase-review-2026-03-05-r2]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[🔴 ERRORS (must fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[🟡 WARNINGS (should fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
-- [[🟢 INFO (nice to have)_1]] - document - docs/planning/reviews/phase-review-2026-03-05-r2.md
+- [[._add_disclosure_event()]] - code - gateway/security/multi_turn_tracker.py
+- [[._analyze_agent_response()]] - code - gateway/security/multi_turn_tracker.py
+- [[._analyze_user_message()]] - code - gateway/security/multi_turn_tracker.py
+- [[._check_thresholds()]] - code - gateway/security/multi_turn_tracker.py
+- [[._cleanup_old_sessions()]] - code - gateway/security/multi_turn_tracker.py
+- [[._normalize_query()]] - code - gateway/security/multi_turn_tracker.py
+- [[._score_message_patterns()]] - code - gateway/security/multi_turn_tracker.py
+- [[._score_response_patterns()]] - code - gateway/security/multi_turn_tracker.py
+- [[._trigger_alert()]] - code - gateway/security/multi_turn_tracker.py
+- [[.track_message()]] - code - gateway/security/multi_turn_tracker.py
+- [[A single disclosure event in a session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Add a disclosure event to the session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Analyze agent response for potential information leaks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Analyze user message for disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Check session score against thresholds and take action.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Context tracking for a single session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[DisclosureEvent]] - code - gateway/security/multi_turn_tracker.py
+- [[Normalize query for repeated query detection.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Remove old sessions to prevent memory bloat.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Score agent response for potential leaks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Score message based on disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[SessionContext_1]] - code - gateway/security/multi_turn_tracker.py
+- [[Track a message and response pair for disclosure analysis.          Args]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Trigger alert callbacks.]] - rationale - gateway/security/multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,3 +39,14 @@ members: 26
 TABLE source_file, type FROM #community/Community_427
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 278]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+
+## Top bridge nodes
+- [[._add_disclosure_event()]] - degree 8, connects to 2 communities
+- [[._trigger_alert()]] - degree 5, connects to 2 communities
+- [[SessionContext_1]] - degree 10, connects to 1 community
+- [[.track_message()]] - degree 7, connects to 1 community
+- [[._analyze_user_message()]] - degree 7, connects to 1 community

@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 512
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[._maybe_record_trust_violation()]] - code - gateway/proxy/pipeline.py
-- [[._process_inbound_core()]] - code - gateway/proxy/pipeline.py
-- [[._process_outbound_core()]] - code - gateway/proxy/pipeline.py
-- [[.append()]] - code - gateway/proxy/pipeline.py
-- [[.append_block()]] - code - gateway/proxy/pipeline.py
-- [[.append_owner_bypass()]] - code - gateway/proxy/pipeline.py
-- [[.entries()_1]] - code - gateway/proxy/pipeline.py
-- [[.get_stats()_15]] - code - gateway/proxy/pipeline.py
-- [[.process_inbound()_8]] - code - gateway/proxy/pipeline.py
-- [[.process_outbound()_5]] - code - gateway/proxy/pipeline.py
-- [[.to_dict()_10]] - code - gateway/proxy/pipeline.py
-- [[An entry in the SHA-256 hash chain audit ledger.]] - rationale - gateway/proxy/pipeline.py
-- [[Any_70]] - code
-- [[Append to the chain with guaranteed SQLite persistence. Used exclusively for…]] - rationale - gateway/proxy/pipeline.py
-- [[AuditChainEntry]] - code - gateway/proxy/pipeline.py
-- [[PipelineResult]] - code - gateway/proxy/pipeline.py
-- [[Process an inbound message through the full security pipeline.]] - rationale - gateway/proxy/pipeline.py
-- [[Process an inbound message through the full security pipeline. Thin wrapper…]] - rationale - gateway/proxy/pipeline.py
-- [[Process an outbound response through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
-- [[Process an outbound response through the security pipeline. Thin wrapper around…]] - rationale - gateway/proxy/pipeline.py
-- [[Record a trust-score violation and propagate cross-bot decay. Called once,…]] - rationale - gateway/proxy/pipeline.py
-- [[Record an owner guard-bypass in the tamper-evident chain (SCRUM-95). The owner…]] - rationale - gateway/proxy/pipeline.py
-- [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
+- [[._filter_msg()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.setup_method()_7]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_aws_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_clean_message_unchanged()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_credit_card_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_filter_always_returns_true()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_install_log_sanitizer_no_error()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_openai_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_password_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_secret_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_ssn_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_telegram_bot_token_in_url_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_telegram_bot_token_shorter_id_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_token_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_user_path_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[Install the log sanitizer on all existing loggers.]] - rationale - gateway/security/log_sanitizer.py
+- [[TestLogSanitizer]] - code - gateway/tests/test_log_sanitizer.py
+- [[install_log_sanitizer()]] - code - gateway/security/log_sanitizer.py
+- [[log_sanitizer.py]] - code - gateway/security/log_sanitizer.py
+- [[test_log_sanitizer.py]] - code - gateway/tests/test_log_sanitizer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 272]]
-- 2 edges to [[_COMMUNITY_Community 402]]
-- 2 edges to [[_COMMUNITY_Community 101]]
+- 5 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[PipelineResult]] - degree 10, connects to 2 communities
-- [[._process_inbound_core()]] - degree 6, connects to 2 communities
-- [[._process_outbound_core()]] - degree 6, connects to 2 communities
-- [[AuditChainEntry]] - degree 6, connects to 1 community
-- [[.process_inbound()_8]] - degree 6, connects to 1 community
+- [[TestLogSanitizer]] - degree 17, connects to 1 community
+- [[install_log_sanitizer()]] - degree 5, connects to 1 community
+- [[test_log_sanitizer.py]] - degree 3, connects to 1 community
+- [[log_sanitizer.py]] - degree 2, connects to 1 community
+- [[.setup_method()_7]] - degree 2, connects to 1 community

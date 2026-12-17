@@ -1,92 +1,81 @@
 ---
 type: community
-members: 79
+members: 68
 ---
 
 # Community 49
 
-**Members:** 79 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[._describe_service()]] - code - gateway/soc/services.py
-- [[.get_service()]] - code - gateway/soc/services.py
-- [[.list_services()]] - code - gateway/soc/services.py
-- [[.test_approved_status()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
-- [[.test_construction()_1]] - code - gateway/tests/test_soc_models.py
-- [[.test_construction()_2]] - code - gateway/tests/test_soc_models.py
-- [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
-- [[.test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_engine_health_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_engine_status_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[.test_error_model()]] - code - gateway/tests/test_soc_models.py
-- [[.test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
-- [[AuditLogEntry]] - code - gateway/soc/models.py
-- [[BaseModel_12]] - code
-- [[ContributorRecord]] - code - gateway/soc/models.py
-- [[EgressRequest_1]] - code - gateway/soc/models.py
-- [[EgressStatus]] - code - gateway/soc/models.py
-- [[Enum_33]] - code
-- [[HealthStatus]] - code - gateway/soc/models.py
-- [[Platform]] - code - gateway/soc/models.py
-- [[Query Docker daemon directly via Unix socket — no CLI needed.]] - rationale - gateway/soc/services.py
-- [[ResourceUsage_1]] - code - gateway/soc/models.py
-- [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return ServiceDescriptor for each known container plus internal gateway…]] - rationale - gateway/soc/services.py
-- [[Return the gateway's own container plus each configured bot's real container…]] - rationale - gateway/soc/services.py
-- [[RiskLevel_5]] - code - gateway/soc/models.py
-- [[SCLConfirmationRequired]] - code - gateway/soc/models.py
-- [[SCLError]] - code - gateway/soc/models.py
-- [[SCLInterface]] - code - gateway/soc/models.py
-- [[SOC Contributor Manager — wraps RBACConfig + TeamsConfig → ContributorRecord.]] - rationale - gateway/soc/contributors.py
-- [[SOC Service Manager — wraps container runtime engine to produce…]] - rationale - gateway/soc/services.py
-- [[SOC unified data models. SecurityEvent, EgressRequest, ServiceDescriptor,…]] - rationale - gateway/soc/models.py
-- [[STANDBY = binary installed but cannot run in this environment; should be…]] - rationale - gateway/tests/test_soc_services.py
-- [[ServiceDescriptor]] - code - gateway/soc/models.py
-- [[ServiceStatus]] - code - gateway/soc/models.py
-- [[TestConfirmationModel]] - code - gateway/tests/test_soc_egress.py
-- [[TestContributorRecord]] - code - gateway/tests/test_soc_models.py
-- [[TestEgressRequest]] - code - gateway/tests/test_soc_models.py
-- [[TestEgressRequestModel]] - code - gateway/tests/test_soc_egress.py
-- [[TestSCLError]] - code - gateway/tests/test_soc_models.py
-- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
-- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
-- [[TestStatusMappings]] - code - gateway/tests/test_soc_services_coverage.py
-- [[Tests for SOC egress endpoints — model-level and confirmation model validation.]] - rationale - gateway/tests/test_soc_egress.py
-- [[Tests for gatewaysocmodels.py — SCL data models.]] - rationale - gateway/tests/test_soc_models.py
-- [[Tests for gatewaysocservices.py — ServiceManager unit tests.]] - rationale - gateway/tests/test_soc_services.py
-- [[UserRole]] - code - gateway/soc/models.py
-- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
-- [[_check_clamd()]] - code - gateway/soc/services.py
-- [[_check_fluent_bit()]] - code - gateway/soc/services.py
-- [[_check_openscap()]] - code - gateway/soc/services.py
-- [[_check_wazuh_agent()]] - code - gateway/soc/services.py
-- [[_engine_health_to_health()]] - code - gateway/soc/services.py
-- [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
-- [[_inspect_via_socket()]] - code - gateway/soc/services.py
-- [[_known_services()]] - code - gateway/soc/services.py
-- [[_new_uuid()]] - code - gateway/soc/models.py
-- [[_now_iso()]] - code - gateway/soc/models.py
-- [[_role_enum()]] - code - gateway/soc/contributors.py
-- [[connect()_1]] - code - gateway/soc/services.py
-- [[contributors.py]] - code - gateway/soc/contributors.py
-- [[parametrize_33]] - code
-- [[services.py]] - code - gateway/soc/services.py
-- [[socmodels.py]] - code - gateway/soc/models.py
-- [[str_21]] - code
-- [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
-- [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
-- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
+- [[.test_attachments_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_blocks_scanned_even_when_text_present()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_chat_postmessage_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_chat_update_content_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_missing_url_passthrough()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_rewrites_url()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_skips_content_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_connections_open_slack_error_passthrough()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_consume_relay_token_one_time()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_consume_relay_token_unknown()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_each_reconnect_issues_unique_token()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_user_id_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_user_id_slack_missing_event()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_user_id_telegram_unchanged()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_username_slack()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_extract_username_slack_fallback_to_user_id()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_file_upload_initial_comment_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_get_stats_returns_counters()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_is_owner_channel_empty_owner_uid_always_false()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_is_owner_channel_matches_owner_uid()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_is_owner_channel_no_match_for_other()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_no_bot_token_returns_error()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_message_method_not_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_clean_message_passes()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_high_risk_leakage_blocked_before_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_info_filter_redaction_blocks()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_pipeline_exception_fail_closed()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_owner_tailscale_hostname_blocked()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_outbound_blocked_returns_error()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_owner_channel_uses_full_trust()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_owner_pipeline_exception_fail_open()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_post_ephemeral_scanned()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_sanitized_text_replaces_original()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_structured_field_sanitization_blocks_delivery()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_system_notification_skips_pipeline()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_text_sanitization_still_applied()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_urlencoded_body_parsed()]] - code - gateway/tests/test_slack_proxy.py
+- [[A secret hidden in blocks must be caught even if `text` is benign.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Create a SlackAPIProxy with test credentials and no real IO.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Each call to apps.connections.open issues a distinct relay token.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[If the pipeline wants to redact inside blocks JSON, delivery is blocked]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Legacy attachments are scanned for leaked content.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel Tailscale hostname triggers leakage pre-check → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel clean message with no leakage passes through.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel high-risk leakage detected before pipeline → blocked.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel pipeline exception → blocked (fail-closed).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Non-owner channel pipeline passes but info_filter_redaction_count  0 → blocked]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Owner channel pipeline called with user_trust_level=FULL, message forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Owner channel pipeline exception → logged but message still forwarded.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[P0 security Slack outbound must differentiate owner vs collaborator channels.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[Plain-text sanitization keeps working (redacted text forwarded).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[TestMultiFieldOutboundScanning]] - code - gateway/tests/test_slack_proxy.py
+- [[TestOwnerChannelFiltering]] - code - gateway/tests/test_slack_proxy.py
+- [[TestProxyOutbound]] - code - gateway/tests/test_slack_proxy.py
+- [[TestSocketModeRelay]] - code - gateway/tests/test_slack_proxy.py
+- [[TestWebhookReceiverSlackExtraction]] - code - gateway/tests/test_slack_proxy.py
+- [[_make_proxy()_2]] - code - gateway/tests/test_slack_proxy.py
+- [[_pass_result()]] - code - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open Slack error response returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open pipeline is NOT invoked (not a message method).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open real WSS URL is stored and relay URL returned.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[apps.connections.open response without url field returned unchanged.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[blocksattachments and upload text must be scanned, not just `text`.      Regres]] - rationale - gateway/tests/test_slack_proxy.py
+- [[chat.postEphemeral text goes through the pipeline like postMessage.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[consume_relay_token returns None for unknown tokens.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[consume_relay_token returns the URL once then None.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[files.upload initial_commenttitle text is scanned.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[test_slack_proxy.py]] - code - gateway/tests/test_slack_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -96,20 +85,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 15]]
-- 10 edges to [[_COMMUNITY_Community 8]]
-- 10 edges to [[_COMMUNITY_Community 47]]
-- 9 edges to [[_COMMUNITY_Community 101]]
-- 8 edges to [[_COMMUNITY_Community 301]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 33 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 752]]
+- 2 edges to [[_COMMUNITY_Community 745]]
 
 ## Top bridge nodes
-- [[socmodels.py]] - degree 36, connects to 7 communities
-- [[Enum_33]] - degree 11, connects to 3 communities
-- [[str_21]] - degree 10, connects to 3 communities
-- [[test_soc_models.py]] - degree 24, connects to 2 communities
-- [[ServiceDescriptor]] - degree 21, connects to 2 communities
+- [[test_slack_proxy.py]] - degree 10, connects to 3 communities
+- [[_make_proxy()_2]] - degree 36, connects to 2 communities
+- [[TestOwnerChannelFiltering]] - degree 14, connects to 2 communities
+- [[TestProxyOutbound]] - degree 12, connects to 2 communities
+- [[TestSocketModeRelay]] - degree 10, connects to 2 communities

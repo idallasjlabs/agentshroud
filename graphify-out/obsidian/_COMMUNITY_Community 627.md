@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 627
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.ompagentsi-qa]] - document - .omp/agents/i-qa.md
-- [[A. AWS Glue Jobs_6]] - document - .omp/agents/i-qa.md
-- [[B. AWS Step Functions_6]] - document - .omp/agents/i-qa.md
-- [[C. AWS Athena_6]] - document - .omp/agents/i-qa.md
-- [[D. PostgreSQL — RDS (`fe-gsdl-poc-database`)_6]] - document - .omp/agents/i-qa.md
-- [[E. MySQL — On-Site Zabbix Databases (200+ sites)_6]] - document - .omp/agents/i-qa.md
-- [[F. IAM Policies_6]] - document - .omp/agents/i-qa.md
-- [[G. Tailscale  Network_6]] - document - .omp/agents/i-qa.md
-- [[General Rules_6]] - document - .omp/agents/i-qa.md
-- [[H. Service Control for Production Testing_6]] - document - .omp/agents/i-qa.md
-- [[H.1 Pause Glue Jobs Before Testing_6]] - document - .omp/agents/i-qa.md
-- [[H.2 Pause Step Functions Before Testing_6]] - document - .omp/agents/i-qa.md
-- [[H.3 Database Tables for Test Data_6]] - document - .omp/agents/i-qa.md
-- [[H.4 Cleanup Verification Checklist_6]] - document - .omp/agents/i-qa.md
-- [[Objective_12]] - document - .omp/agents/i-qa.md
-- [[Output Format_95]] - document - .omp/agents/i-qa.md
-- [[Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_6]] - document - .omp/agents/i-qa.md
-- [[Role_248]] - document - .omp/agents/i-qa.md
-- [[Skill Quality Assurance (QA)_6]] - document - .omp/agents/i-qa.md
-- [[Testing Hierarchy_6]] - document - .omp/agents/i-qa.md
+- [[.test_default_collab_outbound_still_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_default_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_outbound_not_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_per_user_mode_override_controls_outbound_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_project_scoped_collaborator_still_blocked_by_middleware()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Middleware block must be bypassed for full_access collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Per-user mode override is respected by the outbound filter.          A collabora]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestFullAccessMiddlewareBypass]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access bypass applies even when the message has no interrogative marker.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborator must receive the general-access disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborator outbound must pass through even when leakage filter wou]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborators must pass through middleware and secondary pipeline bl]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[local_only collaborator must receive the restricted-scope disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[local_only collaborators must still be blocked by the leakage filter.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[project_scoped collaborators are still blocked when middleware blocks (non-multi]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,3 +33,17 @@ members: 20
 TABLE source_file, type FROM #community/Community_627
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 19 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+
+## Top bridge nodes
+- [[TestFullAccessMiddlewareBypass]] - degree 13, connects to 4 communities
+- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - degree 6, connects to 2 communities
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - degree 6, connects to 2 communities
+- [[.test_project_scoped_collaborator_still_blocked_by_middleware()]] - degree 6, connects to 2 communities
+- [[.test_full_access_outbound_not_blocked_by_leakage_filter()]] - degree 4, connects to 1 community

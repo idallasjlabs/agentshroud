@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 663
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.client()_7]] - code - gateway/tests/test_api_contract.py
-- [[.test_health_endpoint_unauthenticated()]] - code - gateway/tests/test_api_contract.py
-- [[.test_no_500_on_empty_requests()]] - code - gateway/tests/test_api_contract.py
-- [[.test_openapi_schema_is_valid()]] - code - gateway/tests/test_api_contract.py
-- [[.test_openapi_snapshot_matches_live_schema()]] - code - gateway/tests/test_api_contract.py
-- [[.test_protected_endpoints_reject_unauthenticated()]] - code - gateway/tests/test_api_contract.py
-- [[.test_version_consistency()]] - code - gateway/tests/test_api_contract.py
-- [[API contract tests. Validates the FastAPI OpenAPI schema and ensures - Version…]] - rationale - gateway/tests/test_api_contract.py
-- [[API endpoints should not return 500 on malformedempty requests.]] - rationale - gateway/tests/test_api_contract.py
-- [[API version in OpenAPI schema matches gateway package version.]] - rationale - gateway/tests/test_api_contract.py
-- [[Create a FastAPI test client.]] - rationale - gateway/tests/test_api_contract.py
-- [[Healthstatus endpoint must be accessible without authentication.]] - rationale - gateway/tests/test_api_contract.py
-- [[OpenAPI schema and version consistency tests.]] - rationale - gateway/tests/test_api_contract.py
-- [[OpenAPI schema endpoint returns valid JSON schema.]] - rationale - gateway/tests/test_api_contract.py
-- [[Protected API endpoints must reject requests without auth tokens.]] - rationale - gateway/tests/test_api_contract.py
-- [[TestOpenAPIContract]] - code - gateway/tests/test_api_contract.py
-- [[The committed gatewayopenapi.json snapshot must match the live schema. This is…]] - rationale - gateway/tests/test_api_contract.py
-- [[fixture_139]] - code
-- [[test_api_contract.py]] - code - gateway/tests/test_api_contract.py
+- [[additionalProperties_3]] - code - config/inbound-edge/schema.json
+- [[daily_calls]] - code - config/inbound-edge/schema.json
+- [[daily_vault_writes]] - code - config/inbound-edge/schema.json
+- [[limits]] - code - config/inbound-edge/schema.json
+- [[max_concurrency]] - code - config/inbound-edge/schema.json
+- [[maximum_2]] - code - config/inbound-edge/schema.json
+- [[maximum_3]] - code - config/inbound-edge/schema.json
+- [[maximum_5]] - code - config/inbound-edge/schema.json
+- [[minimum_2]] - code - config/inbound-edge/schema.json
+- [[minimum_3]] - code - config/inbound-edge/schema.json
+- [[minimum_5]] - code - config/inbound-edge/schema.json
+- [[properties_2]] - code - config/inbound-edge/schema.json
+- [[required_2]] - code - config/inbound-edge/schema.json
+- [[type_14]] - code - config/inbound-edge/schema.json
+- [[type_17]] - code - config/inbound-edge/schema.json
+- [[type_18]] - code - config/inbound-edge/schema.json
+- [[type_20]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 707]]
+- 1 edge to [[_COMMUNITY_Community 1632]]
+- 1 edge to [[_COMMUNITY_Community 1634]]
+- 1 edge to [[_COMMUNITY_Community 1635]]
 
 ## Top bridge nodes
-- [[.client()_7]] - degree 4, connects to 1 community
+- [[properties_2]] - degree 7, connects to 3 communities
+- [[limits]] - degree 5, connects to 1 community

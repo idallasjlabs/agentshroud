@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 645
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.cursoragentsi-pm]] - document - .cursor/agents/i-pm.md
-- [[Assigning Work_3]] - document - .cursor/agents/i-pm.md
-- [[CHANGELOG.md Updates_3]] - document - .cursor/agents/i-pm.md
-- [[Continuity Files_3]] - document - .cursor/agents/i-pm.md
-- [[Definition of Done (from CLAUDE.md)_3]] - document - .cursor/agents/i-pm.md
-- [[Escalation_3]] - document - .cursor/agents/i-pm.md
-- [[Known Risks_3]] - document - .cursor/agents/i-pm.md
-- [[Project Roadmap_3]] - document - .cursor/agents/i-pm.md
-- [[Quick Status (for chatTelegram)_3]] - document - .cursor/agents/i-pm.md
-- [[README.md Updates_3]] - document - .cursor/agents/i-pm.md
-- [[Risk Management_3]] - document - .cursor/agents/i-pm.md
-- [[Role_255]] - document - .cursor/agents/i-pm.md
-- [[Skill Project Management (PM)_3]] - document - .cursor/agents/i-pm.md
-- [[Status Reporting_3]] - document - .cursor/agents/i-pm.md
-- [[Task Coordination_3]] - document - .cursor/agents/i-pm.md
-- [[Tracking Format_3]] - document - .cursor/agents/i-pm.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_3]] - document - .cursor/agents/i-pm.md
-- [[`session-notesCONTINUE.md` (always current)_3]] - document - .cursor/agents/i-pm.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_3]] - document - .cursor/agents/i-pm.md
+- [[Atlas — Curriculum Architect_4]] - document - .github/agents/i-atlas.agent.md
+- [[CPA Curriculum Frontmatter Addition_3]] - document - .github/agents/i-atlas.agent.md
+- [[Coverage Types_3]] - document - .github/agents/i-atlas.agent.md
+- [[Episode Closing_3]] - document - .github/agents/i-atlas.agent.md
+- [[Exam Weight Integration_3]] - document - .github/agents/i-atlas.agent.md
+- [[Gleim Unit Mapping_3]] - document - .github/agents/i-atlas.agent.md
+- [[Input Requirements_32]] - document - .github/agents/i-atlas.agent.md
+- [[Mandatory Acronym Expansion_3]] - document - .github/agents/i-atlas.agent.md
+- [[OKE Channel — CPA Exam Context_3]] - document - .github/agents/i-atlas.agent.md
+- [[Output Format_44]] - document - .github/agents/i-atlas.agent.md
+- [[Persona_25]] - document - .github/agents/i-atlas.agent.md
+- [[Quality Checklist_29]] - document - .github/agents/i-atlas.agent.md
+- [[Role_115]] - document - .github/agents/i-atlas.agent.md
+- [[System Prompt_25]] - document - .github/agents/i-atlas.agent.md
+- [[User Prompt Template_13]] - document - .github/agents/i-atlas.agent.md
+- [[User Prompt Template — OKE Channel_3]] - document - .github/agents/i-atlas.agent.md
+- [[i-atlas.agent]] - document - .github/agents/i-atlas.agent.md
 
 ## Live Query (requires Dataview plugin)
 

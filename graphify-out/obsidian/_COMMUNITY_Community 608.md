@@ -1,25 +1,24 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 608
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Any_60]] - code
+- [[Any_88]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[ModelCost]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[Summarize CodexBar local cost usage by model. Defaults to current model (most…]] - rationale - skills/openclaw/model-usage/scripts/model_usage.py
 - [[aggregate_costs()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[build_json_all()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[build_json_current()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[date]] - code
+- [[date_1]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[eprint()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[filter_by_days()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[latest_day_cost()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[load_payload()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[main()_28]] - code - skills/openclaw/model-usage/scripts/model_usage.py
+- [[main()_32]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[model_usage.py]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[parse_daily_entries()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
 - [[parse_date()]] - code - skills/openclaw/model-usage/scripts/model_usage.py

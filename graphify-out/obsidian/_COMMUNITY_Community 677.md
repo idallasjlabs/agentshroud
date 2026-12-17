@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 677
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.ompagentsi-pm]] - document - .omp/agents/i-pm.md
-- [[Assigning Work_6]] - document - .omp/agents/i-pm.md
-- [[CHANGELOG.md Updates_6]] - document - .omp/agents/i-pm.md
-- [[Continuity Files_6]] - document - .omp/agents/i-pm.md
-- [[Definition of Done (from CLAUDE.md)_6]] - document - .omp/agents/i-pm.md
-- [[Escalation_6]] - document - .omp/agents/i-pm.md
-- [[Known Risks_6]] - document - .omp/agents/i-pm.md
-- [[Project Roadmap_6]] - document - .omp/agents/i-pm.md
-- [[Quick Status (for chatTelegram)_6]] - document - .omp/agents/i-pm.md
-- [[README.md Updates_6]] - document - .omp/agents/i-pm.md
-- [[Risk Management_6]] - document - .omp/agents/i-pm.md
-- [[Role_266]] - document - .omp/agents/i-pm.md
-- [[Skill Project Management (PM)_6]] - document - .omp/agents/i-pm.md
-- [[Status Reporting_6]] - document - .omp/agents/i-pm.md
-- [[Task Coordination_6]] - document - .omp/agents/i-pm.md
-- [[Tracking Format_6]] - document - .omp/agents/i-pm.md
-- [[`session-notesCONTINUE-YYYY-MM-DD.md` (daily snapshot)_6]] - document - .omp/agents/i-pm.md
-- [[`session-notesCONTINUE.md` (always current)_6]] - document - .omp/agents/i-pm.md
-- [[`session-notesSESSION_SUMMARY_YYYY-MM-DD.md` (session report)_6]] - document - .omp/agents/i-pm.md
+- [[Configuration_17]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Environment Variables_8]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Error Handling_16]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Function Details_30]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Key Classes  Functions_33]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Mode Enforce vs Monitor_3]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Purpose_151]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Related_37]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Responsibilities_35]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Threat Model_6]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[clamav_scanner.py_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[clamav_scanner.py_1]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[generate_summary(report)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[parse_clamscan_output(output, returncode)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[run_clamscan(target, recursive, timeout, clamscan_bin, exclude_patterns)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[save_report(report, log_dir)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[update_virus_db(freshclam_bin, timeout)]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 765
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.opencodeagentsatlas]] - document - .opencode/agents/atlas.md
-- [[Atlas — Curriculum Architect_2]] - document - .opencode/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition_2]] - document - .opencode/agents/atlas.md
-- [[Coverage Types_2]] - document - .opencode/agents/atlas.md
-- [[Episode Closing_2]] - document - .opencode/agents/atlas.md
-- [[Exam Weight Integration_2]] - document - .opencode/agents/atlas.md
-- [[Gleim Unit Mapping_2]] - document - .opencode/agents/atlas.md
-- [[Input Requirements_2]] - document - .opencode/agents/atlas.md
-- [[Mandatory Acronym Expansion_2]] - document - .opencode/agents/atlas.md
-- [[OKE Channel — CPA Exam Context_2]] - document - .opencode/agents/atlas.md
-- [[Output Format_2]] - document - .opencode/agents/atlas.md
-- [[Persona_2]] - document - .opencode/agents/atlas.md
-- [[Quality Checklist_2]] - document - .opencode/agents/atlas.md
-- [[Role_5]] - document - .opencode/agents/atlas.md
-- [[System Prompt_2]] - document - .opencode/agents/atlas.md
-- [[User Prompt Template_2]] - document - .opencode/agents/atlas.md
-- [[User Prompt Template — OKE Channel_2]] - document - .opencode/agents/atlas.md
+- [[AgentShroud Blue Team Security Auditor_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Audit Procedure_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Critical Rules_4]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Heat Map Legend_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Infrastructure_2]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Loss Categories_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Methodology_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Output Format_24]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 1 Code-Level Module Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 2 Heat Map Reconstruction_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 3 Integration Gap Analysis_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 4 Configuration Audit_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Phase 5 Steve Hay's Specific Probes_1]] - document - .agents/skills/sec-defense/SKILL.md
+- [[SKILL_69]] - document - .agents/skills/sec-defense/SKILL.md
+- [[Unsafe Control Actions (UCAs)_1]] - document - .agents/skills/sec-defense/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

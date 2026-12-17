@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 841
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.cursoragentsi-crpr]] - document - .cursor/agents/i-crpr.md
-- [[Guardrails_3]] - document - .cursor/agents/i-crpr.md
-- [[Invocation_1]] - document - .cursor/agents/i-crpr.md
-- [[Role_16]] - document - .cursor/agents/i-crpr.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 0 — Pre-flight checks_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 1 — Check for an in-progress merge_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 2 — Merge without committing_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 3 — Audit the pending merge_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 3a — Present and resolve confirmed regressions_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 3b — Re-audit to confirm clean_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 3c — Commit the merge_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 4 — Push the branch_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 5 — Generate the PR description_1]] - document - .cursor/agents/i-crpr.md
-- [[Step 6 — Create the PR_1]] - document - .cursor/agents/i-crpr.md
+- [[Canary Checks]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[CanaryResult.to_dict()]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Environment Variables_7]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Function Details_29]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Key Classes  Functions_32]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Mode Enforce vs Monitor_2]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Operational Notes_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Purpose_150]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Related_36]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Responsibilities_34]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[canary.py_2]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[canary.py_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[run_canary(pipeline, forwarder)]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 
 ## Live Query (requires Dataview plugin)
 

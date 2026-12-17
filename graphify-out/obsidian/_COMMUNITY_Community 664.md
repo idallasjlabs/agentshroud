@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 664
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AuditStore same idempotency contract as ApprovalStore.]] - rationale - gateway/tests/test_approval_store.py
-- [[Deciding an item persists the new status.]] - rationale - gateway/tests/test_approval_store.py
-- [[Expired items are marked expired during load_pending.]] - rationale - gateway/tests/test_approval_store.py
-- [[Items saved by one store instance are visible to another.]] - rationale - gateway/tests/test_approval_store.py
-- [[Path_48]] - code
-- [[Re-initializing must not orphan the first aiosqlite connection. aiosqlite…_1]] - rationale - gateway/tests/test_approval_store.py
-- [[Simulates a full restart cycle save, close, reopen, verify.]] - rationale - gateway/tests/test_approval_store.py
-- [[Tests for SQLite-backed approval queue persistence.]] - rationale - gateway/tests/test_approval_store.py
-- [[_make_item()]] - code - gateway/tests/test_approval_store.py
-- [[asyncio_72]] - code
-- [[fixture_124]] - code
-- [[store()_3]] - code - gateway/tests/test_approval_store.py
-- [[test_approval_store.py]] - code - gateway/tests/test_approval_store.py
-- [[test_audit_store_initialize_is_idempotent()]] - code - gateway/tests/test_approval_store.py
-- [[test_decide_persists()]] - code - gateway/tests/test_approval_store.py
-- [[test_expired_items_on_reload()]] - code - gateway/tests/test_approval_store.py
-- [[test_initialize_is_idempotent()_1]] - code - gateway/tests/test_approval_store.py
-- [[test_persist_and_reload()]] - code - gateway/tests/test_approval_store.py
-- [[test_store_survives_restart()]] - code - gateway/tests/test_approval_store.py
+- [[_sunday_load_ignore_register()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_refresh_db_logged()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_trivy_db_fresh()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_trivy_json()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_warn_expiring_acceptances()]] - code - scripts/lib/sunday-scan.sh
+- [[die()_1]] - code - scripts/lib/sunday-scan.sh
+- [[err()]] - code - scripts/lib/sunday-scan.sh
+- [[log()_7]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_deadline_epoch()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_ensure_trivy()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_prune_rollback_anchors()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_refresh_trivy_db()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_resolve_scan_image()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_run_built_image_gate()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_run_scan_gate()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_stop_apply()]] - code - scripts/lib/sunday-scan.sh
+- [[warn()_3]] - code - scripts/lib/sunday-scan.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,12 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 392]]
+- 17 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 1498]]
+- 1 edge to [[_COMMUNITY_Community 1497]]
 
 ## Top bridge nodes
-- [[test_approval_store.py]] - degree 14, connects to 2 communities
-- [[_make_item()]] - degree 6, connects to 1 community
-- [[test_decide_persists()]] - degree 6, connects to 1 community
-- [[test_expired_items_on_reload()]] - degree 6, connects to 1 community
-- [[test_persist_and_reload()]] - degree 6, connects to 1 community
+- [[warn()_3]] - degree 14, connects to 2 communities
+- [[sunday_refresh_trivy_db()]] - degree 4, connects to 2 communities
+- [[sunday_run_scan_gate()]] - degree 7, connects to 1 community
+- [[sunday_run_built_image_gate()]] - degree 7, connects to 1 community
+- [[log()_7]] - degree 6, connects to 1 community

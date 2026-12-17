@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 725
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.opencodeagentssocrates]] - document - .opencode/agents/socrates.md
-- [[Dialogue Adaptations_7]] - document - .opencode/agents/socrates.md
-- [[Dialogue Techniques_7]] - document - .opencode/agents/socrates.md
-- [[EXPERT_7]] - document - .opencode/agents/socrates.md
-- [[ElevenLabs v3 Audio Tags_7]] - document - .opencode/agents/socrates.md
-- [[Episode Closing (Mandatory for OKE)_7]] - document - .opencode/agents/socrates.md
-- [[Expert Persona_7]] - document - .opencode/agents/socrates.md
-- [[HOST_7]] - document - .opencode/agents/socrates.md
-- [[Input Requirements_76]] - document - .opencode/agents/socrates.md
-- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_7]] - document - .opencode/agents/socrates.md
-- [[Output Format_110]] - document - .opencode/agents/socrates.md
-- [[Persona_60]] - document - .opencode/agents/socrates.md
-- [[Quality Checklist_68]] - document - .opencode/agents/socrates.md
-- [[Role_284]] - document - .opencode/agents/socrates.md
-- [[Socrates — Dialogue Architect_10]] - document - .opencode/agents/socrates.md
-- [[Speaker Definitions_7]] - document - .opencode/agents/socrates.md
-- [[System Prompt_60]] - document - .opencode/agents/socrates.md
-- [[User Prompt Template_28]] - document - .opencode/agents/socrates.md
+- [[AgentShroud Blue Team Security Auditor]] - document - .agents/agents/sec-defense.md
+- [[Audit Procedure]] - document - .agents/agents/sec-defense.md
+- [[Critical Rules_1]] - document - .agents/agents/sec-defense.md
+- [[Heat Map Legend]] - document - .agents/agents/sec-defense.md
+- [[Infrastructure]] - document - .agents/agents/sec-defense.md
+- [[Loss Categories]] - document - .agents/agents/sec-defense.md
+- [[Methodology]] - document - .agents/agents/sec-defense.md
+- [[Output Format_10]] - document - .agents/agents/sec-defense.md
+- [[Phase 1 Code-Level Module Audit]] - document - .agents/agents/sec-defense.md
+- [[Phase 2 Heat Map Reconstruction]] - document - .agents/agents/sec-defense.md
+- [[Phase 3 Integration Gap Analysis]] - document - .agents/agents/sec-defense.md
+- [[Phase 4 Configuration Audit]] - document - .agents/agents/sec-defense.md
+- [[Phase 5 Steve Hay's Specific Probes]] - document - .agents/agents/sec-defense.md
+- [[Unsafe Control Actions (UCAs)]] - document - .agents/agents/sec-defense.md
+- [[sec-defense]] - document - .agents/agents/sec-defense.md
 
 ## Live Query (requires Dataview plugin)
 

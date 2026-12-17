@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 716
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[.test_conversation_histories_are_bot_scoped()]] - code - gateway/tests/test_session_manager.py
-- [[.test_default_bot_id_is_openclaw()]] - code - gateway/tests/test_session_manager.py
-- [[.test_different_bots_get_different_memory_files()]] - code - gateway/tests/test_session_manager.py
-- [[.test_different_bots_get_different_workspace_dirs()]] - code - gateway/tests/test_session_manager.py
-- [[.test_invalid_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
-- [[.test_lazy_migration_copies_legacy_memory()]] - code - gateway/tests/test_session_manager.py
-- [[.test_legacy_session_promoted_on_load()]] - code - gateway/tests/test_session_manager.py
-- [[.test_long_bot_id_rejected()]] - code - gateway/tests/test_session_manager.py
-- [[.test_same_bot_same_user_returns_same_session()]] - code - gateway/tests/test_session_manager.py
-- [[.test_session_bot_id_stored_correctly()]] - code - gateway/tests/test_session_manager.py
-- [[.test_session_context_includes_bot_id()]] - code - gateway/tests/test_session_manager.py
-- [[.test_session_registry_uses_compound_key()]] - code - gateway/tests/test_session_manager.py
-- [[.test_workspace_paths_under_bot_namespace()]] - code - gateway/tests/test_session_manager.py
-- [[Existing plain user_id keys (no separator) are promoted to useropenclaw.]] - rationale - gateway/tests/test_session_manager.py
-- [[If legacy users{uid}MEMORY.md exists, first openclaw session copies it.]] - rationale - gateway/tests/test_session_manager.py
-- [[TestMultiBotIsolation]] - code - gateway/tests/test_session_manager.py
-- [[Verify that different bots get independent workspaces per user.]] - rationale - gateway/tests/test_session_manager.py
-- [[openclaw and hermes sessions for the same user must not share a directory.]] - rationale - gateway/tests/test_session_manager.py
+- [[ContainerConfig Defaults]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Environment Variables_5]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Function Details_26]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Integration Notes]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[IsolationVerifier.generate_compose()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[IsolationVerifier.verify_network_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[IsolationVerifier.verify_shared_nothing()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[IsolationVerifier.verify_volume_isolation()]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Key Classes  Functions_29]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Mode Enforce vs Monitor]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Purpose_147]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Related_33]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Responsibilities_31]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Threat Model_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[agent_isolation.py_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[agent_isolation.py_1]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,12 +31,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_716
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-
-## Top bridge nodes
-- [[TestMultiBotIsolation]] - degree 16, connects to 2 communities
-- [[.test_lazy_migration_copies_legacy_memory()]] - degree 3, connects to 1 community
-- [[.test_legacy_session_promoted_on_load()]] - degree 3, connects to 1 community

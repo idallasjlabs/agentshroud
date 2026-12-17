@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 737
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.cursoragentsatlas]] - document - .cursor/agents/atlas.md
-- [[Atlas — Curriculum Architect_10]] - document - .cursor/agents/atlas.md
-- [[CPA Curriculum Frontmatter Addition_7]] - document - .cursor/agents/atlas.md
-- [[Coverage Types_7]] - document - .cursor/agents/atlas.md
-- [[Episode Closing_7]] - document - .cursor/agents/atlas.md
-- [[Exam Weight Integration_7]] - document - .cursor/agents/atlas.md
-- [[Gleim Unit Mapping_7]] - document - .cursor/agents/atlas.md
-- [[Input Requirements_79]] - document - .cursor/agents/atlas.md
-- [[Mandatory Acronym Expansion_7]] - document - .cursor/agents/atlas.md
-- [[OKE Channel — CPA Exam Context_7]] - document - .cursor/agents/atlas.md
-- [[Output Format_113]] - document - .cursor/agents/atlas.md
-- [[Persona_63]] - document - .cursor/agents/atlas.md
-- [[Quality Checklist_71]] - document - .cursor/agents/atlas.md
-- [[Role_288]] - document - .cursor/agents/atlas.md
-- [[System Prompt_63]] - document - .cursor/agents/atlas.md
-- [[User Prompt Template_31]] - document - .cursor/agents/atlas.md
-- [[User Prompt Template — OKE Channel_7]] - document - .cursor/agents/atlas.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_2]] - document - .cursor/agents/sad.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_2]] - document - .cursor/agents/sad.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_2]] - document - .cursor/agents/sad.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_2]] - document - .cursor/agents/sad.md
+- [[SECTION 13 — QUICK REFERENCE CARD_2]] - document - .cursor/agents/sad.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_2]] - document - .cursor/agents/sad.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_2]] - document - .cursor/agents/sad.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_2]] - document - .cursor/agents/sad.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_2]] - document - .cursor/agents/sad.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_2]] - document - .cursor/agents/sad.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_2]] - document - .cursor/agents/sad.md
+- [[SECTION 8 — DATA FLOW_2]] - document - .cursor/agents/sad.md
+- [[SECTION 9 — ERROR CATALOG_2]] - document - .cursor/agents/sad.md
+- [[System Audit & Documentation_2]] - document - .cursor/agents/sad.md
+- [[sad_1]] - document - .cursor/agents/sad.md
 
 ## Live Query (requires Dataview plugin)
 

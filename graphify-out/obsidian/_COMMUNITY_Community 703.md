@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 703
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Alert JSONL Format]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher._send_notification(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.cleanup_seen()]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.dispatch(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.get_digest(clear)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Configuration_25]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Environment Variables_14]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Function Details_46]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Key Classes  Functions_49]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Mode Enforce vs Monitor_8]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Module-Level Constants]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Operational Notes_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Purpose_190]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Related_53]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Responsibilities_53]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Threat Model_22]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py_2]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Config Keys Read_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Database Schema]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Environment Variables Used_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Function Details_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Imports From  Exports To_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Key Classes  Functions_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Known Issues  Notes_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Purpose_113]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Related_3]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[Responsibilities_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[enforce_retention()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[initialize()]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[ledger.py_2]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[ledger.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[query(page, page_size, source, since, until, forwarded_to)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
+- [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/ledger.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +31,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_703
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[alert_dispatcher.py_1]] - degree 2, connects to 1 community

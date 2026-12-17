@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 729
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Approve Claude Code Prompt]] - document - skills/openclaw/tmux/SKILL.md
-- [[Capture Output]] - document - skills/openclaw/tmux/SKILL.md
-- [[Check All Sessions Status]] - document - skills/openclaw/tmux/SKILL.md
-- [[Check if Session Needs Input]] - document - skills/openclaw/tmux/SKILL.md
-- [[Claude Code Session Patterns]] - document - skills/openclaw/tmux/SKILL.md
-- [[Common Commands_3]] - document - skills/openclaw/tmux/SKILL.md
-- [[Example Sessions]] - document - skills/openclaw/tmux/SKILL.md
-- [[List Sessions]] - document - skills/openclaw/tmux/SKILL.md
-- [[Notes_11]] - document - skills/openclaw/tmux/SKILL.md
-- [[Send Keys]] - document - skills/openclaw/tmux/SKILL.md
-- [[Send Task to Session]] - document - skills/openclaw/tmux/SKILL.md
-- [[Sending Input Safely]] - document - skills/openclaw/tmux/SKILL.md
-- [[Session Management]] - document - skills/openclaw/tmux/SKILL.md
-- [[When NOT to Use_3]] - document - skills/openclaw/tmux/SKILL.md
-- [[When to Use_4]] - document - skills/openclaw/tmux/SKILL.md
-- [[WindowPane Navigation]] - document - skills/openclaw/tmux/SKILL.md
-- [[tmux Session Control]] - document - skills/openclaw/tmux/SKILL.md
-- [[tmuxSKILL]] - document - skills/openclaw/tmux/SKILL.md
+- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 13 — QUICK REFERENCE CARD_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 8 — DATA FLOW_3]] - document - .github/agents/i-sad.agent.md
+- [[SECTION 9 — ERROR CATALOG_3]] - document - .github/agents/i-sad.agent.md
+- [[System Audit & Documentation_3]] - document - .github/agents/i-sad.agent.md
+- [[i-sad.agent]] - document - .github/agents/i-sad.agent.md
 
 ## Live Query (requires Dataview plugin)
 

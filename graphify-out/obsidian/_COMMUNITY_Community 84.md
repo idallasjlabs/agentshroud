@@ -1,27 +1,27 @@
 ---
 type: community
-members: 60
+members: 56
 ---
 
 # Community 84
 
-**Members:** 60 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[.__call__()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.__call__()_1]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.__init__()_8]] - code - gateway/security/cron_state_monitor.py
-- [[.__init__()_9]] - code - gateway/tests/test_cron_state_monitor.py
-- [[.__init__()_10]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__call__()_5]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__call__()_6]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__init__()_83]] - code - gateway/security/cron_state_monitor.py
+- [[.__init__()_161]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__init__()_162]] - code - gateway/tests/test_cron_state_monitor.py
 - [[._dispatch_aggregate()]] - code - gateway/security/cron_state_monitor.py
 - [[._episode_id()]] - code - gateway/security/cron_state_monitor.py
 - [[._evaluate()]] - code - gateway/security/cron_state_monitor.py
-- [[._run()]] - code - gateway/security/cron_state_monitor.py
+- [[._run()_1]] - code - gateway/security/cron_state_monitor.py
 - [[._safe_dispatch()]] - code - gateway/security/cron_state_monitor.py
-- [[.check()]] - code - gateway/security/cron_state_monitor.py
+- [[.check()_3]] - code - gateway/security/cron_state_monitor.py
 - [[.parse_store()]] - code - gateway/security/cron_state_monitor.py
-- [[.start()]] - code - gateway/security/cron_state_monitor.py
-- [[.stop()_1]] - code - gateway/security/cron_state_monitor.py
+- [[.start()_2]] - code - gateway/security/cron_state_monitor.py
+- [[.stop()_9]] - code - gateway/security/cron_state_monitor.py
 - [[.test_alert_ids_stable_per_job_episode()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[.test_corrupt_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[.test_disabled_jobs_ignored()]] - code - gateway/tests/test_cron_state_monitor.py
@@ -42,29 +42,25 @@ members: 60
 - [[.test_recovery_resets_alerting()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[.test_repeated_failure_escalates_to_critical()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[.test_start_is_idempotent()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[Cron job failure monitor (SCRUM-61 part 2). Detection half of cronjob failure…]] - rationale - gateway/security/cron_state_monitor.py
 - [[CronStateMonitor]] - code - gateway/security/cron_state_monitor.py
-- [[Evaluate one job. Returns 1 if a NEW episode was alerted. Flood guard (review…]] - rationale - gateway/security/cron_state_monitor.py
+- [[Evaluate one job.  Returns 1 if a NEW episode was alerted.          Flood guard]] - rationale - gateway/security/cron_state_monitor.py
 - [[JobState]] - code - gateway/security/cron_state_monitor.py
 - [[Mimics AlertDispatcher's id-based 24h dedup — the real downstream.]] - rationale - gateway/tests/test_cron_state_monitor.py
 - [[Normalized view of one bot cron job.]] - rationale - gateway/security/cron_state_monitor.py
-- [[One poll pass over all stores. Never raises.]] - rationale - gateway/security/cron_state_monitor.py
+- [[One poll pass over all stores.  Never raises.]] - rationale - gateway/security/cron_state_monitor.py
 - [[Poll bot cron stores; dispatch AlertDispatcher alerts on failures.]] - rationale - gateway/security/cron_state_monitor.py
 - [[Read one bot's cron store; tolerate absencecorruption.]] - rationale - gateway/security/cron_state_monitor.py
 - [[Start the poll loop as an asyncio task (idempotent).]] - rationale - gateway/security/cron_state_monitor.py
-- [[Task]] - code
+- [[Task]] - code - gateway/security/cron_state_monitor.py
 - [[TestAdversarial]] - code - gateway/tests/test_cron_state_monitor.py
 - [[TestParsing]] - code - gateway/tests/test_cron_state_monitor.py
 - [[TestTransitions]] - code - gateway/tests/test_cron_state_monitor.py
-- [[Tests for CronStateMonitor (SCRUM-61 part 2) — bot cron failures →…]] - rationale - gateway/tests/test_cron_state_monitor.py
 - [[_DedupDispatchFake]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_DispatchSpy]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_boom()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_hermes_job()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_hermes_store()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_oc_job()]] - code - gateway/tests/test_cron_state_monitor.py
 - [[_openclaw_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[asyncio_4]] - code
 - [[cron_state_monitor.py]] - code - gateway/security/cron_state_monitor.py
 - [[test_cron_state_monitor.py]] - code - gateway/tests/test_cron_state_monitor.py
 - [[test_poll_loop_runs_and_stops()]] - code - gateway/tests/test_cron_state_monitor.py
@@ -77,11 +73,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 164]]
 - 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[CronStateMonitor]] - degree 33, connects to 2 communities
+- [[CronStateMonitor]] - degree 35, connects to 2 communities
 - [[Task]] - degree 3, connects to 2 communities

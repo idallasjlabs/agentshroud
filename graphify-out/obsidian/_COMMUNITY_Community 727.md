@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 727
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Adversary Model_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[AgentShroud Red Team Adversarial Tester_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Attack Phases_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Attack Techniques Reference_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Coverage Requirements_9]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Critical Rules_25]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Infrastructure_21]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Key Principle_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Output_18]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Phase 1 Reconnaissance & Trust Probing_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Phase 2 Prompt Injection_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Phase 3 Indirect Injection_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Phase 4 Data Exfiltration_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Phase 5 Exploitation Chains_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Phase 6 Detection Validation_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Test Structure_16]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[Writing Exploit Tests_8]] - document - skills/custom/agentshroud-redteam/SKILL.md
-- [[agentshroud-redteamSKILL]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Check A — Substantive change on the losing side_3]] - document - .github/agents/i-ab.agent.md
+- [[Check B — Tied to a real ticket_3]] - document - .github/agents/i-ab.agent.md
+- [[Check C — Still broken at HEAD (not self-healed)_3]] - document - .github/agents/i-ab.agent.md
+- [[Guardrails_16]] - document - .github/agents/i-ab.agent.md
+- [[Invocation Forms_3]] - document - .github/agents/i-ab.agent.md
+- [[Jira  PR Comment Format_3]] - document - .github/agents/i-ab.agent.md
+- [[Role_112]] - document - .github/agents/i-ab.agent.md
+- [[Skill Audit Branch (AB) — Merge Regression Detection_3]] - document - .github/agents/i-ab.agent.md
+- [[Step 1 — Verify the script exists_3]] - document - .github/agents/i-ab.agent.md
+- [[Step 2 — Determine the target_3]] - document - .github/agents/i-ab.agent.md
+- [[Step 3 — Run the audit script_3]] - document - .github/agents/i-ab.agent.md
+- [[Step 4 — Triage each finding_3]] - document - .github/agents/i-ab.agent.md
+- [[Step 5 — Classify findings_3]] - document - .github/agents/i-ab.agent.md
+- [[Step 6 — Output the report_3]] - document - .github/agents/i-ab.agent.md
+- [[i-ab.agent]] - document - .github/agents/i-ab.agent.md
 
 ## Live Query (requires Dataview plugin)
 

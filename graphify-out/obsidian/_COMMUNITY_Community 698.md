@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 698
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[4 Architectural Gaps (No Existing Module)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[AgentShroud v0.7.0 — Red Team Remediation Plan]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Critical Finding]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Implementation Notes_1]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Loss Categories_9]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Red Team Engagement Plan (Pending)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Source]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Sprint 1 Enforce-by-Default (R-02, R-03)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Sprint 2 Outbound Information Filter (R-01)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Sprint 3 Human-in-the-Loop (R-08, R-09)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Sprint 4 Per-User Session Isolation (R-04, R-05)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Sprint 5 Separation of Privilege (R-06, R-07)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Sprint 6 Credential Isolation (R-10, R-11, R-12)]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Tier 1 Must-Have (Deployment Blockers) — v0.7.0 Scope]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Tier 2 Should-Have (Compliance Enablers) — v0.7.x or v0.8.0]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[Tier 3 Nice-to-Have — v0.9.0+]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[v0.6.0 → v0.7.0 Delta]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
-- [[v0.7.0-remediation-plan]] - document - docs/planning/redteam/v0.7.0-remediation-plan.md
+- [[Container Properties_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Environment Variables_17]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Health Check_2]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Key Endpoints_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Logs_3]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Networks_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Ports_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Related Notes_52]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Resource Limits_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Secrets_3]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Security Hardening_4]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Summary_47]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[Volumes_2]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[agentshroud-gateway_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[agentshroud-gateway]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
+- [[tmpfs Mounts_1]] - document - docs/vault/06 - Containers & Services/agentshroud-gateway.md
 
 ## Live Query (requires Dataview plugin)
 

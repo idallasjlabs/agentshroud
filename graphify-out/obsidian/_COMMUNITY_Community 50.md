@@ -1,91 +1,80 @@
 ---
 type: community
-members: 78
+members: 67
 ---
 
 # Community 50
 
-**Members:** 78 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[._no_docker()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_agent_label_falls_back_when_source_missing()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_alert_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_all_agents_omitting_bot_tokens_preserves_default_behavior()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_all_agents_runs_each_independently_and_isolates_failure()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_all_agents_uses_per_agent_token_when_provided()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_check_scoped_to_agent_registry_and_repo()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_critical_image_finding_uses_red_icon()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_dedup_is_per_agent()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_hermes_zero_stays_silent_via_all_agents()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_hermes_zero_still_reports_when_always_report_zero()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_image_scan_error_does_not_abort_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_image_scan_result_in_return_value()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_image_scan_summary_appended_to_message()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_image_scans_run_for_each_target()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_no_alert_when_registry_current()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_no_telegram_send_when_no_token()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_openclaw_zero_stays_silent()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_error_on_github_api_failure()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_returns_summary_without_token()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_second_check_does_not_resend()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_sends_alert_when_new_cves_found()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_sends_telegram_on_success()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_trivy_error_still_sends_error_report()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_zero_report_send_failure_is_swallowed()]] - code - gateway/tests/test_daily_cve_report.py
-- [[2026-08-04 fix Hermes zero-CVE heartbeats confused the owner because they're…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[2026-08-04 each wrapped agent's alert must go out via ITS OWN bot token (so it…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A Telegram failure on the new-CVE alert path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A Telegram failure on the zero-report path never raises.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A critical finding in an image scan uses the red icon.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[A failing image scan appends an error line but does not raise.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Backward compatibility no bot_tokens arg means every agent still gets the…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[If the per-agent source config is missing, the label falls back gracefully.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Message sent via Telegram includes a Container Image Scans section.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[OpenClaw and Hermes are processed on fully separate paths; one failing never…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Owner wants to SEE a Hermes report even with 0 new advisories.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Pin _running_image to the docker-unavailable fallback (same as…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Return value includes image_scans list.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[Run a Trivy scan, format the report, and send via Telegram. Args bot_token…]] - rationale - gateway/security/daily_cve_report.py
-- [[TestPerAgentUpstreamChecks]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunAndSendCveReport]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunAndSendCveReportImageScans]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestRunUpstreamCveCheck]] - code - gateway/tests/test_daily_cve_report.py
-- [[The daily fs scan of  must exclude varlogsecurity (trivy's own cache +…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[_boom_send()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_boom_send()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_check()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_5]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_6]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_7]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_8]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_9]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_10]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_11]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_12]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_13]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_14]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_15]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_16]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_17]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_send()_18]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_1]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_2]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_3]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_4]] - code - gateway/tests/test_daily_cve_report.py
-- [[_fake_trivy_scan()_5]] - code - gateway/tests/test_daily_cve_report.py
-- [[asyncio_17]] - code
-- [[check_upstream_cves(agent_id=...) selects that agent's OWN repo + list.]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[run_and_send_cve_report calls run_trivy_scan with scan_type='image' for each…]] - rationale - gateway/tests/test_daily_cve_report.py
-- [[run_and_send_cve_report()]] - code - gateway/security/daily_cve_report.py
+- [[.test_activity_command_renders_entries()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_activity_command_reports_tracker_unhealthy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_egress_approval_banner_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_empty_text_with_caption_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_not_authorized_command_text_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_not_authorized_command_text_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_pairing_code_leakage_is_redacted_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_security_monitoring_threshold_notice_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_fail_closed_replaces_caption_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_owner_id_redaction_continues_to_pipeline_scan()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_unknown_tool_call_quarantined()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_sandbox_error_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_sandbox_error_with_cannot_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_json_caption_pipeline_block_replaces_caption()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_markdown_exfil_link_scrubbed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_guidance_phrase_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_outbound_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_pending_includes_egress_entries()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_allows_distinct_system_notices()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_allows_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_sends_no_reply_wait_message_once()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_duplicate_delayed_starting_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_overlong_url_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_search_json_owner_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_redaction_silent_no_owner_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_ssn_redacted_on_outbound()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_collaborator_no_reply_gets_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_without_content_type_empty_text_with_content_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_web_search_log_called_with_correct_params()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Cannot access' phrasing should be rewritten for healthcheck SKILL.md sandbox mes]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator auth-denial command text should map to protected scope notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator form payloads should get protected notice, not suppression.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should not receive internal egress approval banners.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should receive protected unavailable notice for timeout rewrite va]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Create a PIISanitizer with default enforce config.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Delayed-starting notices should also be deduplicated in cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Different system notices should both be forwarded.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Empty text field must not bypass filtering when caption contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Fail-closed substitution must target the resolved text field.          Regressio]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[First NO_REPLY payload should send safe wait guidance to Telegram.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload auth-denial command text should map to protected scope notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload healthcheck SKILL text without sandbox context should keep original]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payloads containing pairing secrets must be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[If pipeline crashes, owner messages should still go through.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Memory guidance mentioning agents.defaults.memorySearch.provider should normaliz]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass content filtering for collabor]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Outbound markdown exfil links should be stripped before delivery.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Overly long URLs should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner chat raw web_search JSON produces 'Switch to tool-capable model' message.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner-ID-redacted form text must still reach the pipeline scan.          Regress]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Pipeline-blocked caption payloads must have the caption replaced.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[SSN in outbound messages must be redacted.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Threshold status disclosures should normalize to collaborator policy-block notic]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Trailing markdown backtick in leaked URL should normalize for approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unknown raw tool-call JSON in form bodies is quarantined for audit.          Tig]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[When outbound text matches the banner, text is replaced but owner is NOT notifie]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[When tracker has entries, activity renders them.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[When tracker is None, activity returns honest error, not silent empty.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Whitespace in leaked URL should queue approval using first URL token.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Wording variants for healthcheck SKILL.md sandbox errors should be rewritten.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_make_sanitizer()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[_trigger_web_search_log calls log_external_decision with Brave domain and query.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,25 +84,118 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 754]]
-- 8 edges to [[_COMMUNITY_Community 157]]
-- 6 edges to [[_COMMUNITY_Community 434]]
-- 5 edges to [[_COMMUNITY_Community 584]]
-- 4 edges to [[_COMMUNITY_Community 342]]
-- 3 edges to [[_COMMUNITY_Community 1238]]
-- 2 edges to [[_COMMUNITY_Community 576]]
-- 2 edges to [[_COMMUNITY_Community 461]]
-- 1 edge to [[_COMMUNITY_Community 875]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 1404]]
+- 62 edges to [[_COMMUNITY_Community 51]]
+- 57 edges to [[_COMMUNITY_Community 43]]
+- 13 edges to [[_COMMUNITY_Community 54]]
+- 10 edges to [[_COMMUNITY_Community 456]]
+- 4 edges to [[_COMMUNITY_Community 1094]]
+- 2 edges to [[_COMMUNITY_Community 1405]]
+- 2 edges to [[_COMMUNITY_Community 1719]]
+- 1 edge to [[_COMMUNITY_Community 626]]
+- 1 edge to [[_COMMUNITY_Community 2208]]
+- 1 edge to [[_COMMUNITY_Community 2072]]
+- 1 edge to [[_COMMUNITY_Community 2201]]
+- 1 edge to [[_COMMUNITY_Community 2071]]
+- 1 edge to [[_COMMUNITY_Community 2067]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_Community 2066]]
+- 1 edge to [[_COMMUNITY_Community 2065]]
+- 1 edge to [[_COMMUNITY_Community 2068]]
+- 1 edge to [[_COMMUNITY_Community 2070]]
+- 1 edge to [[_COMMUNITY_Community 2063]]
+- 1 edge to [[_COMMUNITY_Community 2205]]
+- 1 edge to [[_COMMUNITY_Community 2204]]
+- 1 edge to [[_COMMUNITY_Community 2203]]
+- 1 edge to [[_COMMUNITY_Community 2202]]
+- 1 edge to [[_COMMUNITY_Community 2206]]
+- 1 edge to [[_COMMUNITY_Community 2162]]
+- 1 edge to [[_COMMUNITY_Community 2163]]
+- 1 edge to [[_COMMUNITY_Community 2164]]
+- 1 edge to [[_COMMUNITY_Community 2152]]
+- 1 edge to [[_COMMUNITY_Community 2143]]
+- 1 edge to [[_COMMUNITY_Community 2199]]
+- 1 edge to [[_COMMUNITY_Community 2107]]
+- 1 edge to [[_COMMUNITY_Community 2113]]
+- 1 edge to [[_COMMUNITY_Community 2114]]
+- 1 edge to [[_COMMUNITY_Community 2198]]
+- 1 edge to [[_COMMUNITY_Community 2079]]
+- 1 edge to [[_COMMUNITY_Community 2099]]
+- 1 edge to [[_COMMUNITY_Community 2105]]
+- 1 edge to [[_COMMUNITY_Community 2112]]
+- 1 edge to [[_COMMUNITY_Community 2100]]
+- 1 edge to [[_COMMUNITY_Community 2116]]
+- 1 edge to [[_COMMUNITY_Community 2073]]
+- 1 edge to [[_COMMUNITY_Community 2115]]
+- 1 edge to [[_COMMUNITY_Community 2151]]
+- 1 edge to [[_COMMUNITY_Community 2187]]
+- 1 edge to [[_COMMUNITY_Community 2149]]
+- 1 edge to [[_COMMUNITY_Community 2124]]
+- 1 edge to [[_COMMUNITY_Community 2171]]
+- 1 edge to [[_COMMUNITY_Community 2179]]
+- 1 edge to [[_COMMUNITY_Community 2102]]
+- 1 edge to [[_COMMUNITY_Community 2108]]
+- 1 edge to [[_COMMUNITY_Community 2103]]
+- 1 edge to [[_COMMUNITY_Community 2110]]
+- 1 edge to [[_COMMUNITY_Community 2109]]
+- 1 edge to [[_COMMUNITY_Community 2104]]
+- 1 edge to [[_COMMUNITY_Community 2212]]
+- 1 edge to [[_COMMUNITY_Community 2117]]
+- 1 edge to [[_COMMUNITY_Community 2077]]
+- 1 edge to [[_COMMUNITY_Community 2087]]
+- 1 edge to [[_COMMUNITY_Community 2101]]
+- 1 edge to [[_COMMUNITY_Community 2211]]
+- 1 edge to [[_COMMUNITY_Community 2216]]
+- 1 edge to [[_COMMUNITY_Community 2118]]
+- 1 edge to [[_COMMUNITY_Community 2064]]
+- 1 edge to [[_COMMUNITY_Community 2192]]
+- 1 edge to [[_COMMUNITY_Community 2193]]
+- 1 edge to [[_COMMUNITY_Community 2195]]
+- 1 edge to [[_COMMUNITY_Community 2197]]
+- 1 edge to [[_COMMUNITY_Community 2196]]
+- 1 edge to [[_COMMUNITY_Community 2215]]
+- 1 edge to [[_COMMUNITY_Community 2159]]
+- 1 edge to [[_COMMUNITY_Community 2158]]
+- 1 edge to [[_COMMUNITY_Community 2155]]
+- 1 edge to [[_COMMUNITY_Community 2154]]
+- 1 edge to [[_COMMUNITY_Community 2153]]
+- 1 edge to [[_COMMUNITY_Community 2157]]
+- 1 edge to [[_COMMUNITY_Community 2161]]
+- 1 edge to [[_COMMUNITY_Community 2194]]
+- 1 edge to [[_COMMUNITY_Community 2166]]
+- 1 edge to [[_COMMUNITY_Community 2167]]
+- 1 edge to [[_COMMUNITY_Community 2168]]
+- 1 edge to [[_COMMUNITY_Community 2172]]
+- 1 edge to [[_COMMUNITY_Community 2169]]
+- 1 edge to [[_COMMUNITY_Community 2170]]
+- 1 edge to [[_COMMUNITY_Community 2184]]
+- 1 edge to [[_COMMUNITY_Community 2188]]
+- 1 edge to [[_COMMUNITY_Community 2189]]
+- 1 edge to [[_COMMUNITY_Community 2165]]
+- 1 edge to [[_COMMUNITY_Community 2190]]
+- 1 edge to [[_COMMUNITY_Community 2180]]
+- 1 edge to [[_COMMUNITY_Community 2191]]
+- 1 edge to [[_COMMUNITY_Community 2181]]
+- 1 edge to [[_COMMUNITY_Community 2178]]
+- 1 edge to [[_COMMUNITY_Community 2213]]
+- 1 edge to [[_COMMUNITY_Community 2200]]
+- 1 edge to [[_COMMUNITY_Community 2106]]
+- 1 edge to [[_COMMUNITY_Community 2111]]
+- 1 edge to [[_COMMUNITY_Community 2209]]
+- 1 edge to [[_COMMUNITY_Community 2210]]
+- 1 edge to [[_COMMUNITY_Community 2214]]
+- 1 edge to [[_COMMUNITY_Community 2207]]
+- 1 edge to [[_COMMUNITY_Community 2122]]
+- 1 edge to [[_COMMUNITY_Community 2134]]
+- 1 edge to [[_COMMUNITY_Community 2139]]
+- 1 edge to [[_COMMUNITY_Community 2144]]
+- 1 edge to [[_COMMUNITY_Community 2146]]
+- 1 edge to [[_COMMUNITY_Community 2150]]
+- 1 edge to [[_COMMUNITY_Community 1252]]
+- 1 edge to [[_COMMUNITY_Community 1340]]
 
 ## Top bridge nodes
-- [[run_and_send_cve_report()]] - degree 18, connects to 10 communities
-- [[asyncio_17]] - degree 40, connects to 4 communities
-- [[.test_failed_send_does_not_write_stamp_or_mark_sent_date()]] - degree 6, connects to 2 communities
-- [[TestPerAgentUpstreamChecks]] - degree 11, connects to 1 community
-- [[TestRunAndSendCveReportImageScans]] - degree 7, connects to 1 community
+- [[_make_sanitizer()]] - degree 218, connects to 107 communities
+- [[.test_json_caption_pipeline_block_replaces_caption()]] - degree 5, connects to 3 communities
+- [[.test_ssn_redacted_on_outbound()]] - degree 4, connects to 2 communities
+- [[.test_outbound_owner_exempt_from_fail_closed()]] - degree 4, connects to 2 communities
+- [[.test_markdown_exfil_link_scrubbed()]] - degree 4, connects to 2 communities

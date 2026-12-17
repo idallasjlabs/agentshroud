@@ -8,9 +8,10 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[Guardrails_27]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[Invocation_12]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[Role_202]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
+- [[Guardrails_33]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
+- [[Invocation_19]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
+- [[Role_227]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
+- [[SKILL_90]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_6]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
 - [[Step 0 — Pre-flight checks_6]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
 - [[Step 1 — Check for an in-progress merge_6]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
@@ -22,7 +23,6 @@ members: 15
 - [[Step 4 — Push the branch_6]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
 - [[Step 5 — Generate the PR description_6]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
 - [[Step 6 — Create the PR_6]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[hermesskillsi-crprSKILL]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

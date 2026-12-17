@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 660
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Auto-Restart_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Crash Diagnosis]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Crash Recovery_2]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Data Recovery]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Immediate Assessment]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Ledger Database_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[OOM Kill (Exit Code 137)_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 1 Simple Restart (most common fix)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 2 Full Stop and Start]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 3 Rebuild and Restart]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 4 Volume-Safe Reset]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 5 Nuclear Reset (DATA LOSS WARNING)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Pending Approvals]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Post-Recovery Verification]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Python Exception (Exit Code 1)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Recovery Procedures]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Recurring Crashes]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Related Notes_72]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Segfault (Exit Code 139)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Config Keys Read_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Environment Variables Used_4]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Extended v0.8.0 Modules]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[FileSandbox Configuration (hardcoded in __init__)]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Imports From  Exports To_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Key Classes  Functions_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Known Issues  Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Memory Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[P1 Core Guards]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Purpose_114]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Related_5]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Responsibilities_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Security Modules Initialized]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Tool Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[middleware.py_2]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[middleware.py_1]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[process_request Flow]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +32,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_660
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[Crash Recovery_2]] - degree 9, connects to 1 community

@@ -20,8 +20,8 @@ members: 22
 - [[HashiCorp Vault Integration]] - document - docs/architecture/deployment-diagram.md
 - [[Multi-Instance Support]] - document - docs/architecture/deployment-diagram.md
 - [[Multi-Runtime Support_1]] - document - docs/architecture/deployment-diagram.md
-- [[Network Topology_3]] - document - docs/architecture/deployment-diagram.md
-- [[Overview_15]] - document - docs/architecture/deployment-diagram.md
+- [[Network Topology]] - document - docs/architecture/deployment-diagram.md
+- [[Overview_11]] - document - docs/architecture/deployment-diagram.md
 - [[Persistent Storage Architecture]] - document - docs/architecture/deployment-diagram.md
 - [[Podman Support]] - document - docs/architecture/deployment-diagram.md
 - [[Port Mappings and Auto-Detection]] - document - docs/architecture/deployment-diagram.md

@@ -1,19 +1,17 @@
 ---
 type: community
-members: 22
+members: 16
 ---
 
 # Community 540
 
-**Members:** 22 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[ASGI application auth-gated transparent reverse proxy for Canvas. Handles…]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Any_69]] - code
-- [[Build headers to forward upstream, stripping hop-by-hop and Authorization.]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Canvas Reverse Proxy with HTTP Basic Auth Gate (CVE-2026-34871 fix). Intercepts…]] - rationale - gateway/proxy/canvas_proxy.py
-- [[Canvas reverse-proxy upstream wiring regression tests. The v1.1.0 container…]] - rationale - gateway/tests/test_canvas_proxy.py
-- [[Proxy a WebSocket connection after validating auth. Auth is extracted from the…]] - rationale - gateway/proxy/canvas_proxy.py
+- [[ASGI application auth-gated transparent reverse proxy for Canvas.      Handles]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Any_22]] - code - gateway/proxy/canvas_proxy.py
+- [[Build headers to forward upstream, stripping hop-by-hop, Authorization     and e]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Proxy a WebSocket connection after validating auth.      Auth is extracted from]] - rationale - gateway/proxy/canvas_proxy.py
 - [[Proxy an HTTP request after validating Basic Auth.]] - rationale - gateway/proxy/canvas_proxy.py
 - [[Return gateway password from secret file or env var.]] - rationale - gateway/proxy/canvas_proxy.py
 - [[Validate HTTP Basic Auth credentials against the gateway password.]] - rationale - gateway/proxy/canvas_proxy.py
@@ -26,10 +24,6 @@ members: 22
 - [[_read_gateway_password()]] - code - gateway/proxy/canvas_proxy.py
 - [[canvas_proxy.py]] - code - gateway/proxy/canvas_proxy.py
 - [[canvas_proxy_app()]] - code - gateway/proxy/canvas_proxy.py
-- [[client_to_upstream()]] - code - gateway/proxy/canvas_proxy.py
-- [[test_canvas_proxy.py]] - code - gateway/tests/test_canvas_proxy.py
-- [[test_default_upstream_is_current_container_name()]] - code - gateway/tests/test_canvas_proxy.py
-- [[test_env_override_takes_precedence()]] - code - gateway/tests/test_canvas_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,13 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 345]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[canvas_proxy.py]] - degree 11, connects to 2 communities
-- [[canvas_proxy_app()]] - degree 7, connects to 2 communities
-- [[_handle_websocket()]] - degree 9, connects to 1 community
+- [[canvas_proxy_app()]] - degree 6, connects to 1 community

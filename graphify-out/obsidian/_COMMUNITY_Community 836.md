@@ -16,12 +16,12 @@ members: 15
 - [[Date Formats]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Example Clarifying User Intent]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Manage Lists]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Output Formats_1]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[Output Formats]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[SKILL_206]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[Setup_10]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[View Reminders]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When NOT to Use_1]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When to Use_2]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[apple-remindersSKILL]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[When NOT to Use]] - document - skills/openclaw/apple-reminders/SKILL.md
+- [[When to Use_1]] - document - skills/openclaw/apple-reminders/SKILL.md
 - [[remindctl CLI]] - concept - skills/openclaw/apple-reminders/SKILL.md
 
 ## Live Query (requires Dataview plugin)

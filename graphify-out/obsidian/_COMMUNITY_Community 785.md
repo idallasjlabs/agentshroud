@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 785
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.cursoragentsi-pca]] - document - .cursor/agents/i-pca.md
-- [[1. Scope of Change_1]] - document - .cursor/agents/i-pca.md
-- [[2. What Changes and Why_1]] - document - .cursor/agents/i-pca.md
-- [[3. Scalability Gate_1]] - document - .cursor/agents/i-pca.md
-- [[4. Blast Radius_1]] - document - .cursor/agents/i-pca.md
-- [[5. Known Limits and Assumptions_1]] - document - .cursor/agents/i-pca.md
-- [[6. Alternatives Considered_1]] - document - .cursor/agents/i-pca.md
-- [[7. Open Questions_1]] - document - .cursor/agents/i-pca.md
-- [[8. Verification Plan_1]] - document - .cursor/agents/i-pca.md
-- [[9. Current Production Status Reviewed_1]] - document - .cursor/agents/i-pca.md
-- [[Closing Gate_1]] - document - .cursor/agents/i-pca.md
-- [[Output Format Rules_1]] - document - .cursor/agents/i-pca.md
-- [[Output Sections (ALL required)_1]] - document - .cursor/agents/i-pca.md
-- [[Persisted Artifact Mode (opt-in repos only)_1]] - document - .cursor/agents/i-pca.md
-- [[Role_9]] - document - .cursor/agents/i-pca.md
-- [[Skill Pre-Change Analysis (PCA)_1]] - document - .cursor/agents/i-pca.md
+- [[After Pairing]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Alternative Auto-Pairing URL]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Cannot save token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Get Token Again]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[OpenClaw Control UI Pairing Instructions]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[PAIRING_INSTRUCTIONS]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Security Note]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 1 Open the Control UI]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 2 Open Settings]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 3 Enter the Gateway Token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 4 Verify Connection]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Still shows pairing required]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Token field not visible]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Troubleshooting_51]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[✅ Step-by-Step Pairing Process]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 
 ## Live Query (requires Dataview plugin)
 

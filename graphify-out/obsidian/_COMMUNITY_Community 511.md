@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 511
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[CVE Mitigations]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Configuration_23]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Early Return on Block]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Fail-Open ClamAV]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Guard Presence and Startup Behavior]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Important Behaviors]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Inbound (`process_inbound`)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Key Classes_1]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Key Thresholds]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Monitor vs. Enforce Mode]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Outbound (`process_outbound`)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Overview_30]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Owner Exemption]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Owner Exemption — Logging Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Pipeline Stages]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Related_51]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Stats Counter]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[`AuditChain.append_block()` — Guaranteed Persistence Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[`AuditChain`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[`PipelineAction` (Enum)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[`PipelineResult` (Dataclass)]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[`SecurityPipeline`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[pipeline.py — Security Pipeline]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[1. Detection — What Triggers an Incident]] - document - docs/security/incident-response.md
+- [[2. Severity Classification]] - document - docs/security/incident-response.md
+- [[3. Response Procedures]] - document - docs/security/incident-response.md
+- [[4. Kill Switch Usage Guide]] - document - docs/security/incident-response.md
+- [[5. Evidence Preservation]] - document - docs/security/incident-response.md
+- [[6. Post-Incident Review Template]] - document - docs/security/incident-response.md
+- [[7. Communication Templates]] - document - docs/security/incident-response.md
+- [[8. Contacts and Escalation]] - document - docs/security/incident-response.md
+- [[Audit Ledger Export]] - document - docs/security/incident-response.md
+- [[Decision Tree]] - document - docs/security/incident-response.md
+- [[Incident Response Playbook — AgentShroud]] - document - docs/security/incident-response.md
+- [[Internal Alert (Telegram)]] - document - docs/security/incident-response.md
+- [[P1 — Critical]] - document - docs/security/incident-response.md
+- [[P2 — High]] - document - docs/security/incident-response.md
+- [[P3 — Medium]] - document - docs/security/incident-response.md
+- [[P4 — Low]] - document - docs/security/incident-response.md
+- [[Recovering from Kill Switch]] - document - docs/security/incident-response.md
+- [[Stakeholder Notification]] - document - docs/security/incident-response.md
+- [[What to Capture]] - document - docs/security/incident-response.md
+- [[incident-response_1]] - document - docs/security/incident-response.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,9 +35,3 @@ members: 23
 TABLE source_file, type FROM #community/Community_511
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[pipeline.py — Security Pipeline]] - degree 8, connects to 1 community

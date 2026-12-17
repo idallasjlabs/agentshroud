@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 583
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Tests for scriptscheck_benchmark_regression.py (SCRUM-201). The checker used…]] - rationale - gateway/tests/test_check_benchmark_regression.py
-- [[The shipped baseline must carry every mean key the checker gates on.]] - rationale - gateway/tests/test_check_benchmark_regression.py
-- [[_current()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[_load_checker()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[_run()_13]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[parametrize_26]] - code
-- [[test_baseline_missing_mean_key_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_batch_metric_regression_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_check_benchmark_regression.py]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_empty_current_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_baseline_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_current_file_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_expected_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_missing_percentile_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_non_numeric_metric_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_percentile_regression_against_recorded_baseline_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_percentiles_without_baseline_are_reported_not_failed()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_real_baseline_has_every_gated_mean_key()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_regression_beyond_threshold_exits_nonzero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_regression_just_under_threshold_exits_zero()]] - code - gateway/tests/test_check_benchmark_regression.py
-- [[test_within_threshold_exits_zero()]] - code - gateway/tests/test_check_benchmark_regression.py
+- [[Dialogue Adaptations_2]] - document - .cursor/agents/socrates.md
+- [[Dialogue Techniques_2]] - document - .cursor/agents/socrates.md
+- [[EXPERT_2]] - document - .cursor/agents/socrates.md
+- [[ElevenLabs v3 Audio Tags_2]] - document - .cursor/agents/socrates.md
+- [[Episode Closing (Mandatory for OKE)_2]] - document - .cursor/agents/socrates.md
+- [[Expert Persona_2]] - document - .cursor/agents/socrates.md
+- [[HOST_2]] - document - .cursor/agents/socrates.md
+- [[Input Requirements_28]] - document - .cursor/agents/socrates.md
+- [[OKE Channel — CPA Exam Prep Dialogue Guidelines_2]] - document - .cursor/agents/socrates.md
+- [[Output Format_41]] - document - .cursor/agents/socrates.md
+- [[Persona_22]] - document - .cursor/agents/socrates.md
+- [[Quality Checklist_25]] - document - .cursor/agents/socrates.md
+- [[Role_110]] - document - .cursor/agents/socrates.md
+- [[Socrates — Dialogue Architect_3]] - document - .cursor/agents/socrates.md
+- [[Speaker Definitions_2]] - document - .cursor/agents/socrates.md
+- [[System Prompt_22]] - document - .cursor/agents/socrates.md
+- [[User Prompt Template_10]] - document - .cursor/agents/socrates.md
+- [[socrates_1]] - document - .cursor/agents/socrates.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 720
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Adversary Model_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[AgentShroud Red Team Adversarial Tester_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Attack Phases_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Attack Techniques Reference_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Coverage Requirements_6]] - document - .github/agents/i-sec-offense.agent.md
-- [[Critical Rules_22]] - document - .github/agents/i-sec-offense.agent.md
-- [[Infrastructure_18]] - document - .github/agents/i-sec-offense.agent.md
-- [[Key Principle_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Output_15]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 1 Reconnaissance & Trust Probing_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 2 Prompt Injection_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 3 Indirect Injection_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 4 Data Exfiltration_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 5 Exploitation Chains_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Phase 6 Detection Validation_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[Test Structure_13]] - document - .github/agents/i-sec-offense.agent.md
-- [[Writing Exploit Tests_5]] - document - .github/agents/i-sec-offense.agent.md
-- [[i-sec-offense.agent]] - document - .github/agents/i-sec-offense.agent.md
+- [[Advanced Telegram Commands]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Bot doesn't respond]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Cannot find bot]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[How Messages Flow]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Important Notes_2]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Messages delayed]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Multi-Device Access]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Next Steps_9]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Optional Restrict Bot Access]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Security Considerations_1]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Step 1 Create a Telegram Bot]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Step 2 Configure OpenClaw to Use Telegram]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Step 3 Start Chatting]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[TELEGRAM_SETUP]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Telegram Bot Setup for OpenClaw]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[Troubleshooting_53]] - document - docs/setup/TELEGRAM_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

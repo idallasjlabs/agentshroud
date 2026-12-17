@@ -18,12 +18,12 @@ members: 16
 - [[Gateway Container (`agentshroud-gateway`)_1]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Loaded at Startup via 1Password op-proxy]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Optional  Runtime]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Related Notes_71]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Related Notes_16]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Required]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Required Secrets (as Docker secret files)]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Security Notes_6]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Security Notes_7]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 - [[Set in `docker-compose.yml`]] - document - docs/vault/03 - Configuration/All Environment Variables.md
-- [[Summary_41]] - document - docs/vault/03 - Configuration/All Environment Variables.md
+- [[Summary_45]] - document - docs/vault/03 - Configuration/All Environment Variables.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,10 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1055]]
-- 1 edge to [[_COMMUNITY_Community 307]]
 - 1 edge to [[_COMMUNITY_Community 970]]
+- 1 edge to [[_COMMUNITY_Community 1055]]
 
 ## Top bridge nodes
-- [[All Environment Variables (reference)]] - degree 3, connects to 2 communities
 - [[4. Environment Variables]] - degree 7, connects to 1 community
+- [[All Environment Variables (reference)]] - degree 2, connects to 1 community

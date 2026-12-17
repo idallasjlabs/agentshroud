@@ -9,7 +9,7 @@ members: 18
 
 ## Members
 - [[AgentShroud Data Dictionary]] - document - docs/data/data-dictionary.md
-- [[ApprovalRequest_1]] - document - docs/data/data-dictionary.md
+- [[ApprovalRequest_5]] - document - docs/data/data-dictionary.md
 - [[AuditEntry]] - document - docs/data/data-dictionary.md
 - [[Core Audit Entities]] - document - docs/data/data-dictionary.md
 - [[DNSQuery_1]] - document - docs/data/data-dictionary.md
@@ -23,7 +23,7 @@ members: 18
 - [[Runtime State Entities]] - document - docs/data/data-dictionary.md
 - [[Security Management Entities]] - document - docs/data/data-dictionary.md
 - [[SessionState]] - document - docs/data/data-dictionary.md
-- [[TrustLevel_2]] - document - docs/data/data-dictionary.md
+- [[TrustLevel_3]] - document - docs/data/data-dictionary.md
 - [[URLAnalysisResult_1]] - document - docs/data/data-dictionary.md
 - [[data-dictionary]] - document - docs/data/data-dictionary.md
 

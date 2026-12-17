@@ -1,14 +1,13 @@
 ---
 type: community
-members: 21
+members: 19
 ---
 
 # Community 574
 
-**Members:** 21 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[._is_valid_domain_name()]] - code - gateway/proxy/telegram_proxy.py
 - [[.test_is_valid_domain_name_accepts_hyphenated_inner_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_is_valid_domain_name_accepts_mixed_case_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_is_valid_domain_name_accepts_numeric_inner_labels()]] - code - gateway/tests/test_telegram_proxy_outbound.py
@@ -28,7 +27,6 @@ members: 21
 - [[.test_is_valid_domain_name_strips_surrounding_whitespace()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestDomainValidationHelper]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Unit tests for domain validator used by egress approval flow.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Validate normalized domain labels to avoid malformed allowlist entries.]] - rationale - gateway/proxy/telegram_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +36,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[TestDomainValidationHelper]] - degree 20, connects to 2 communities
-- [[._is_valid_domain_name()]] - degree 20, connects to 2 communities
+- [[TestDomainValidationHelper]] - degree 23, connects to 2 communities

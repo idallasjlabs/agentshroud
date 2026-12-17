@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 620
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.__init__()_2]] - code - gateway/security/falco_monitor.py
-- [[.run()]] - code - gateway/security/falco_monitor.py
-- [[.stop()]] - code - gateway/security/falco_monitor.py
-- [[FalcoAlertWatcher]] - code - gateway/security/falco_monitor.py
-- [[Path]] - code
-- [[Poll Falco alert files until stopped.]] - rationale - gateway/security/falco_monitor.py
-- [[Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.…]] - rationale - gateway/security/falco_monitor.py
-- [[Tests for FalcoAlertWatcher — enforcement bridge from Falco alerts to…]] - rationale - gateway/tests/test_falco_watcher.py
-- [[Watcher works without a lockdown module — only logs.]] - rationale - gateway/tests/test_falco_watcher.py
-- [[_make_alert()]] - code - gateway/tests/test_falco_watcher.py
-- [[asyncio_1]] - code
-- [[counting_poll()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_critical_alert_triggers_lockdown()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_deduplication_same_alert_twice()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_falco_watcher.py]] - code - gateway/tests/test_falco_watcher.py
-- [[test_missing_alert_dir_noop()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_multiple_critical_alerts()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_no_progressive_lockdown_configured()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_stop_halts_run_loop()]] - code - gateway/tests/test_falco_watcher.py
-- [[test_warning_alert_not_blocked()]] - code - gateway/tests/test_falco_watcher.py
+- [[.test_clean_when_installed_but_no_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_not_run_when_no_report_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_generate_summary_output()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_latest_sbom()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_none_for_empty_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_none_when_no_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_two_when_sbom_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_empty_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_no_sbom_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[Return latest Trivy scan summary from saved reports.      When Trivy is installe]] - rationale - gateway/security/scanner_integration.py
+- [[Return the latest SBOM (Software Bill of Materials) as parsed JSON.]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 3 Supply Chain (0-5).      0=no SBOM, 2=SBOM exists, 3=SBOM has pa]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetSbom]] - code - gateway/tests/test_scanner_integration.py
+- [[TestGetTrivySummary]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSupplyChain]] - code - gateway/tests/test_scanner_integration.py
+- [[_score_supply_chain()]] - code - gateway/security/scanner_integration.py
+- [[get_sbom()]] - code - gateway/security/scanner_integration.py
+- [[get_trivy_summary()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 177]]
-- 3 edges to [[_COMMUNITY_Community 715]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 9 edges to [[_COMMUNITY_Community 233]]
+- 4 edges to [[_COMMUNITY_Community 1097]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 490]]
+- 2 edges to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 684]]
+- 1 edge to [[_COMMUNITY_Community 580]]
 
 ## Top bridge nodes
-- [[FalcoAlertWatcher]] - degree 20, connects to 4 communities
-- [[test_falco_watcher.py]] - degree 11, connects to 1 community
-- [[test_critical_alert_triggers_lockdown()]] - degree 5, connects to 1 community
-- [[.run()]] - degree 3, connects to 1 community
-- [[Path]] - degree 2, connects to 1 community
+- [[get_trivy_summary()]] - degree 16, connects to 7 communities
+- [[get_sbom()]] - degree 9, connects to 3 communities
+- [[_score_supply_chain()]] - degree 9, connects to 3 communities
+- [[TestGetTrivySummary]] - degree 4, connects to 1 community
+- [[TestGetSbom]] - degree 4, connects to 1 community

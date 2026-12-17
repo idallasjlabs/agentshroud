@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 780
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.agentsagentsi-pca]] - document - .agents/agents/i-pca.md
-- [[1. Scope of Change]] - document - .agents/agents/i-pca.md
-- [[2. What Changes and Why]] - document - .agents/agents/i-pca.md
-- [[3. Scalability Gate]] - document - .agents/agents/i-pca.md
-- [[4. Blast Radius]] - document - .agents/agents/i-pca.md
-- [[5. Known Limits and Assumptions]] - document - .agents/agents/i-pca.md
-- [[6. Alternatives Considered]] - document - .agents/agents/i-pca.md
-- [[7. Open Questions]] - document - .agents/agents/i-pca.md
-- [[8. Verification Plan]] - document - .agents/agents/i-pca.md
-- [[9. Current Production Status Reviewed]] - document - .agents/agents/i-pca.md
-- [[Closing Gate]] - document - .agents/agents/i-pca.md
-- [[Output Format Rules]] - document - .agents/agents/i-pca.md
-- [[Output Sections (ALL required)]] - document - .agents/agents/i-pca.md
-- [[Persisted Artifact Mode (opt-in repos only)]] - document - .agents/agents/i-pca.md
-- [[Role_8]] - document - .agents/agents/i-pca.md
-- [[Skill Pre-Change Analysis (PCA)]] - document - .agents/agents/i-pca.md
+- [[Environment Variables_14]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Function Details_41]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Invisible Characters Stripped]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Key Classes  Functions_44]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Mode Enforce vs Monitor_9]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Purpose_162]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Related_48]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Responsibilities_46]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Threat Model_17]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Usage Context]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[detect_base64_payloads(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[input_normalizer.py_2]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[input_normalizer.py_1]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[normalize_input(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[strip_markdown_exfil(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,35 +1,32 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 553
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.opencodeagentsi-ti]] - document - .opencode/agents/i-ti.md
-- [[ASCII Art (fallback — no renderer available)_7]] - document - .opencode/agents/i-ti.md
-- [[Anti-Patterns to Flag_58]] - document - .opencode/agents/i-ti.md
-- [[Architecture (C4  block) — System boundaries and components_7]] - document - .opencode/agents/i-ti.md
-- [[Brand Theme Block (Mermaid)_7]] - document - .opencode/agents/i-ti.md
-- [[Core Discipline Understand → Diagram → Validate → Export_7]] - document - .opencode/agents/i-ti.md
-- [[Data Flow — How data moves and transforms_7]] - document - .opencode/agents/i-ti.md
-- [[Dependencies_44]] - document - .opencode/agents/i-ti.md
-- [[Diagram Types and Data Lakehouse Examples_7]] - document - .opencode/agents/i-ti.md
-- [[ER Diagram — Table relationships and control schema_7]] - document - .opencode/agents/i-ti.md
-- [[File and Directory Conventions_7]] - document - .opencode/agents/i-ti.md
-- [[Gantt — Daily pipeline schedule_7]] - document - .opencode/agents/i-ti.md
-- [[Online renderer_7]] - document - .opencode/agents/i-ti.md
-- [[Render locally with mmdc_7]] - document - .opencode/agents/i-ti.md
-- [[Rendering and Export_7]] - document - .opencode/agents/i-ti.md
-- [[Role_234]] - document - .opencode/agents/i-ti.md
-- [[Rules_60]] - document - .opencode/agents/i-ti.md
-- [[Sequence — Order of operations between systems_7]] - document - .opencode/agents/i-ti.md
-- [[Skill Technical Illustrator (TI)_7]] - document - .opencode/agents/i-ti.md
-- [[State Diagram — Job or process lifecycle_7]] - document - .opencode/agents/i-ti.md
-- [[Validate syntax without exporting_7]] - document - .opencode/agents/i-ti.md
-- [[Validation Checklist_23]] - document - .opencode/agents/i-ti.md
+- [[04-runbook]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[1. First-time enablement (dev first, then prod on the owner's word)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[1. Sign the tool descriptors (owner only, interactive terminal)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[1a. Claude Duet pilot (prod, owner's Claude account)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[1b. Obsidian vault Tasks and Projects (`vault_` tools)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[2. Create the edge secrets]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[2. Killswitch]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[3. Rotating keys]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[3. Turn the edge on]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[4. Enable one vendor]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[4. Reading the audit trail]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[5. Backout]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[5. Expose publicly]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[6. Link the vendor]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[6. Troubleshooting]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Descriptor signing key]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Inbound MCP Edge — Runbook]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Service token (`edge_gateway_token`)]] - document - docs/inbound-mcp-edge/04-runbook.md
+- [[Token signing key (`edge_signing_key`)]] - document - docs/inbound-mcp-edge/04-runbook.md
 
 ## Live Query (requires Dataview plugin)
 
