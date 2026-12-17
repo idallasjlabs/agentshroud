@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mac.agent.md"
+source_file: ".opencode/agents/mac-app-discovery.md"
 type: "document"
-community: "Community 494"
-location: "L234"
+community: "Community 412"
+location: "L230"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_494
+  - community/Community_412
 ---
 
 # Phase 3 — Categorization
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Discovery Strategy_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_494
+#graphify/document #graphify/EXTRACTED #community/Community_412

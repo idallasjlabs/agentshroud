@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/sec-defense.md"
 type: "document"
-community: "Community 893"
+community: "Community 749"
 location: "L113"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_893
+  - community/Community_749
 ---
 
 # Phase 5: Steve Hay's Specific Probes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_893
+#graphify/document #graphify/EXTRACTED #community/Community_749

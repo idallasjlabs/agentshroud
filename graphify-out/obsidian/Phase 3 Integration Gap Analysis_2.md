@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/sec-defense/SKILL.md"
+source_file: ".cursor/agents/sec-defense.md"
 type: "document"
-community: "AgentShroud Blue Team Security Auditor"
-location: "L71"
+community: "Community 738"
+location: "L73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Blue_Team_Security_Auditor
+  - community/Community_738
 ---
 
 # Phase 3: Integration Gap Analysis
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Audit Procedure_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor
+#graphify/document #graphify/EXTRACTED #community/Community_738

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/mac-app-discovery.md"
+source_file: ".agents/skills/mac-app-discovery/SKILL.md"
 type: "document"
-community: "Phase 1 — Raw Collection"
-location: "L284"
+community: "Community 406"
+location: "L287"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_1__Raw_Collection
+  - community/Community_406
 ---
 
 # Phase 5 — Output Generation
@@ -16,4 +16,4 @@ tags:
 - [[B. `mac_app_catalog.md` — Human-readable catalog_1]] - `contains` [EXTRACTED]
 - [[Discovery Strategy_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_1__Raw_Collection
+#graphify/document #graphify/EXTRACTED #community/Community_406

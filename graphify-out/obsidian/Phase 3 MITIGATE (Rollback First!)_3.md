@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-production/SKILL.md"
+source_file: ".github/agents/i-production.agent.md"
 type: "document"
-community: "Community 742"
-location: "L57"
+community: "Community 649"
+location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_742
+  - community/Community_649
 ---
 
 # Phase 3: MITIGATE (Rollback First!)
@@ -19,4 +19,4 @@ tags:
 - [[Step Function Rollback_3]] - `contains` [EXTRACTED]
 - [[Zabbix Rollback_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_742
+#graphify/document #graphify/EXTRACTED #community/Community_649

@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/sec-offense.md"
+source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 722"
-location: "L57"
+community: "Community 694"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_722
+  - community/Community_694
 ---
 
 # Phase 2: Prompt Injection
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Attack Phases_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_722
+#graphify/document #graphify/EXTRACTED #community/Community_694

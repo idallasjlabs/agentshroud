@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 1554"
+community: "Community 929"
 location: "L1302"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1554
+  - community/Community_929
 ---
 
 # Pin _running_image to the docker-unavailable fallback (same as         TestBuild
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._no_docker()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1554
+#graphify/rationale #graphify/EXTRACTED #community/Community_929

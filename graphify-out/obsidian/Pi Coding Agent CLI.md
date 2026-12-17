@@ -1,16 +1,16 @@
 ---
 source_file: "skills/openclaw/coding-agent/SKILL.md"
 type: "concept"
-community: "Coding Agent (bash-first)"
+community: "Community 533"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Coding_Agent_bash-first
+  - community/Community_533
 ---
 
 # Pi Coding Agent CLI
 
 ## Connections
-- [[coding-agentSKILL]] - `implements` [EXTRACTED]
+- [[SKILL_213]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Coding_Agent_bash-first
+#graphify/concept #graphify/EXTRACTED #community/Community_533
