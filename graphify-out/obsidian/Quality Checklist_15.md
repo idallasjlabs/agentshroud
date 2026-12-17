@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: ".agents/skills/oracle/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L79"
+community: "Community 1180"
+location: "L86"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1180
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Daedalus — Concept Illustrator_7]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1180

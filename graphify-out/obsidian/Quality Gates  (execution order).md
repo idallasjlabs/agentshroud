@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-cicd.md"
 type: "document"
-community: "Skill: CI/CD Pipeline Advisor (CICD)"
+community: "Community 1294"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_CI/CD_Pipeline_Advisor_CICD
+  - community/Community_1294
 ---
 
 # Quality Gates  (execution order)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_CI/CD_Pipeline_Advisor_CICD
+#graphify/document #graphify/EXTRACTED #community/Community_1294

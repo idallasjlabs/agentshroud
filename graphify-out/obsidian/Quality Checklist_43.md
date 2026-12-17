@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-oracle.agent.md"
+source_file: ".omp/agents/socrates.md"
 type: "document"
-community: "Community 1426"
-location: "L91"
+community: "Community 588"
+location: "L159"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1426
+  - community/Community_588
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Oracle — Feedback Analyst_5]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1426
+#graphify/document #graphify/EXTRACTED #community/Community_588

@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/daedalus.md"
+source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L80"
+community: "Community 940"
+location: "L149"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_940
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Daedalus — Concept Illustrator_2]] - `contains` [EXTRACTED]
+- [[description of what this does_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_940

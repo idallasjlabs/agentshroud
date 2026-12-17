@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/hermes.md"
+source_file: ".omp/agents/vulcan.md"
 type: "document"
-community: "Community 1429"
-location: "L72"
+community: "Community 1129"
+location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1429
+  - community/Community_1129
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Hermes — Reference Verifier_5]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1429
+#graphify/document #graphify/EXTRACTED #community/Community_1129

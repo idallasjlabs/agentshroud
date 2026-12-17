@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-pm.md"
+source_file: ".github/agents/i-pm.agent.md"
 type: "document"
-community: "Community 645"
-location: "L121"
+community: "Community 545"
+location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_645
+  - community/Community_545
 ---
 
 # README.md Updates
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Status Reporting_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_645
+#graphify/document #graphify/EXTRACTED #community/Community_545

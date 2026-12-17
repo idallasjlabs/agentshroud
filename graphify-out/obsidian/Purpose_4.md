@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
+source_file: ".agents/skills/browser/README.md"
 type: "document"
-community: "config.py"
-location: "L12"
+community: "Community 1426"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/configpy
+  - community/Community_1426
 ---
 
 # Purpose
 
 ## Connections
-- [[config.py_1]] - `contains` [EXTRACTED]
+- [[Browser — Secure Browser Automation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/document #graphify/EXTRACTED #community/Community_1426

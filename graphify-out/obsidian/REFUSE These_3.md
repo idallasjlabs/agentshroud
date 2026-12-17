@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-gg.md"
+source_file: ".github/agents/i-gg.agent.md"
 type: "document"
-community: "Community 1338"
-location: "L63"
+community: "Community 1111"
+location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1338
+  - community/Community_1111
 ---
 
 # REFUSE These
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Git Workflow Guardian (GIT-GUARD)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1338
+#graphify/document #graphify/EXTRACTED #community/Community_1111

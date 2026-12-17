@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/openclaw/skills/i-qa/README.md"
+source_file: ".agents/skills/i-qa/README.md"
 type: "document"
-community: "Quality Assurance (QA)"
+community: "Community 641"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Quality_Assurance_QA
+  - community/Community_641
 ---
 
 # Quality Assurance (QA)
 
 ## Connections
-- [[Purpose_110]] - `contains` [EXTRACTED]
-- [[Related Skills_74]] - `contains` [EXTRACTED]
-- [[Usage_80]] - `contains` [EXTRACTED]
-- [[openclawskillsi-qaREADME]] - `contains` [EXTRACTED]
+- [[Purpose_22]] - `contains` [EXTRACTED]
+- [[README_22]] - `contains` [EXTRACTED]
+- [[Related Skills_28]] - `contains` [EXTRACTED]
+- [[Usage_28]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Quality_Assurance_QA
+#graphify/document #graphify/EXTRACTED #community/Community_641

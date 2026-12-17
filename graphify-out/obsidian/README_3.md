@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/aws/README.md"
 type: "document"
-community: "Community 2066"
+community: "Community 1425"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2066
+  - community/Community_1425
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AWS Cloud Management & FinOps]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2066
+#graphify/document #graphify/EXTRACTED #community/Community_1425

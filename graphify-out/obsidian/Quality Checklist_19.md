@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-daedalus.agent.md"
+source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Community 1180"
-location: "L83"
+community: "Community 941"
+location: "L151"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1180
+  - community/Community_941
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
+- [[description of what this does_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1180
+#graphify/document #graphify/EXTRACTED #community/Community_941

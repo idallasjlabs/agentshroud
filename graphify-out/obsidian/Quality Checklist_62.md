@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/socrates/SKILL.md"
+source_file: "docker/config/hermes/skills/i-vulcan/SKILL.md"
 type: "document"
-community: "Community 687"
-location: "L158"
+community: "Community 1297"
+location: "L127"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_687
+  - community/Community_1297
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Socrates — Dialogue Architect_5]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_8]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_687
+#graphify/document #graphify/EXTRACTED #community/Community_1297

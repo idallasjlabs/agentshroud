@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/athena.md"
+source_file: ".agents/agents/oracle.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L150"
+community: "Community 1175"
+location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_1175
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[description of what this does_6]] - `contains` [EXTRACTED]
+- [[Oracle — Feedback Analyst]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_1175

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-daedalus.agent.md"
+source_file: ".agents/skills/hermes/SKILL.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L83"
+community: "Community 1198"
+location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1198
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Daedalus — Concept Illustrator_5]] - `contains` [EXTRACTED]
+- [[Hermes — Reference Verifier_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1198

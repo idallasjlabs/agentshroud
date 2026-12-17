@@ -1,18 +1,17 @@
 ---
 source_file: ".agents/skills/i-production/README.md"
 type: "document"
-community: "Community 177"
+community: "Community 1420"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_1420
 ---
 
 # README.md
 
 ## Connections
 - [[Incident Response (INCIDENT)]] - `contains` [EXTRACTED]
-- [[incident-response]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_177
+#graphify/document #graphify/EXTRACTED #community/Community_1420

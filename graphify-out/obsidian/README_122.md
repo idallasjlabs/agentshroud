@@ -1,19 +1,17 @@
 ---
 source_file: "docs/integrations/README.md"
 type: "document"
-community: "Community 1262"
+community: "Community 1636"
 location: "L1"
 tags:
   - graphify/document
-  - graphify/AMBIGUOUS
-  - community/Community_1262
+  - graphify/EXTRACTED
+  - community/Community_1636
 ---
 
 # README.md
 
 ## Connections
-- [[Credential Flow Sequence Diagram (1Password op-proxy)]] - `conceptually_related_to` [AMBIGUOUS]
 - [[Integrations Documentation]] - `contains` [EXTRACTED]
-- [[Network Security  Egress Control Flowchart]] - `conceptually_related_to` [AMBIGUOUS]
 
-#graphify/document #graphify/AMBIGUOUS #community/Community_1262
+#graphify/document #graphify/EXTRACTED #community/Community_1636

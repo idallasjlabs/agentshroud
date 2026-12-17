@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/vulcan.md"
+source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 1343"
-location: "L128"
+community: "Community 937"
+location: "L154"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1343
+  - community/Community_937
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Vulcan — Subject Matter Auditor_6]] - `contains` [EXTRACTED]
+- [[description of what this does_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1343
+#graphify/document #graphify/EXTRACTED #community/Community_937

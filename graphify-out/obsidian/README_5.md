@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/daedalus/README.md"
 type: "document"
-community: "Community 2069"
+community: "Community 1428"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2069
+  - community/Community_1428
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Daedalus — Concept Illustrator_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2069
+#graphify/document #graphify/EXTRACTED #community/Community_1428

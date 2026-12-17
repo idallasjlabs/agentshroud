@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/hermes.md"
+source_file: ".github/agents/i-vulcan.agent.md"
 type: "document"
-community: "Community 1367"
-location: "L73"
+community: "Community 1113"
+location: "L132"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1367
+  - community/Community_1113
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Hermes — Reference Verifier_2]] - `contains` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1367
+#graphify/document #graphify/EXTRACTED #community/Community_1113

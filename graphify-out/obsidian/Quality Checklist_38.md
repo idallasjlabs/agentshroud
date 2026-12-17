@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/oracle.md"
+source_file: ".omp/agents/atlas.md"
 type: "document"
-community: "Community 1369"
-location: "L88"
+community: "Community 665"
+location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1369
+  - community/Community_665
 ---
 
 # Quality Checklist
 
 ## Connections
-- [[Oracle — Feedback Analyst_3]] - `contains` [EXTRACTED]
+- [[Atlas — Curriculum Architect_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1369
+#graphify/document #graphify/EXTRACTED #community/Community_665

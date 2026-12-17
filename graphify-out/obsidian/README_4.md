@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/browser/README.md"
 type: "document"
-community: "Community 2067"
+community: "Community 1426"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2067
+  - community/Community_1426
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Browser — Secure Browser Automation_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2067
+#graphify/document #graphify/EXTRACTED #community/Community_1426

@@ -1,19 +1,17 @@
 ---
-source_file: ".llm_settings/git-hooks/README.md"
+source_file: "skills/openclaw/nano-pdf/SKILL.md"
 type: "document"
-community: "Git Hooks for Secret Protection"
-location: "L5"
+community: "Community 1738"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Git_Hooks_for_Secret_Protection
+  - community/Community_1738
 ---
 
-# Quick Start
+# Quick start
 
 ## Connections
-- [[Git Hooks for Secret Protection]] - `contains` [EXTRACTED]
-- [[Install Globally (All New Repos)]] - `contains` [EXTRACTED]
-- [[Install to Current Repo]] - `contains` [EXTRACTED]
+- [[nano-pdf]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Git_Hooks_for_Secret_Protection
+#graphify/document #graphify/EXTRACTED #community/Community_1738

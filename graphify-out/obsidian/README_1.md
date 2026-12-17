@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/athena/README.md"
 type: "document"
-community: "Community 2064"
+community: "Community 1423"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2064
+  - community/Community_1423
 ---
 
 # README.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Athena — Knowledge Distiller_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2064
+#graphify/document #graphify/EXTRACTED #community/Community_1423

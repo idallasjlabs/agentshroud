@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docker/config/hermes/skills/i-bs/README.md"
 type: "document"
-community: "FastAPI"
-location: "L15"
+community: "Community 83"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FastAPI
+  - community/Community_83
 ---
 
 # Purpose
 
 ## Connections
-- [[FastAPI_1]] - `contains` [EXTRACTED]
+- [[Branding Specialist (BS)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FastAPI
+#graphify/document #graphify/EXTRACTED #community/Community_83

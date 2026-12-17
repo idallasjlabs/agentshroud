@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-ti/README.md"
 type: "document"
-community: "Community 803"
+community: "Community 977"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_803
+  - community/Community_977
 ---
 
 # README.md
@@ -15,4 +15,4 @@ tags:
 - [[Technical Illustrator (TI)]] - `contains` [EXTRACTED]
 - [[Technical Illustrator (i-ti)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_803
+#graphify/document #graphify/EXTRACTED #community/Community_977

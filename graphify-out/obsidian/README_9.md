@@ -1,18 +1,17 @@
 ---
 source_file: ".agents/skills/i-cicd/README.md"
 type: "document"
-community: "Community 1877"
+community: "Community 1413"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1877
+  - community/Community_1413
 ---
 
 # README.md
 
 ## Connections
 - [[CICD Pipeline Advisor (CICD)]] - `contains` [EXTRACTED]
-- [[CICD Pipeline Advisor (README)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1877
+#graphify/document #graphify/EXTRACTED #community/Community_1413

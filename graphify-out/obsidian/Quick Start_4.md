@@ -1,20 +1,17 @@
 ---
-source_file: "skills/custom/securebrowser/README.md"
+source_file: "skills/openclaw/video-frames/SKILL.md"
 type: "document"
-community: "SecureBrowser Skill"
-location: "L38"
+community: "Community 1721"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SecureBrowser_Skill
+  - community/Community_1721
 ---
 
-# Quick Start
+# Quick start
 
 ## Connections
-- [[1. Verify Installation]] - `contains` [EXTRACTED]
-- [[2. Configure Allowlist]] - `contains` [EXTRACTED]
-- [[3. Test Navigation]] - `contains` [EXTRACTED]
-- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
+- [[Video Frames (ffmpeg)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SecureBrowser_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_1721
