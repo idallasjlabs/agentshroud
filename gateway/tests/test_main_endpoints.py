@@ -427,6 +427,78 @@ class TestHermesDashboardPathTraversal:
 
         assert exc_info.value.status_code == 400
 
+    # Hermes's login redirect is /login?next=%2F. An encoded slash in a query
+    # VALUE cannot move the forwarded path (the upstream host and path are
+    # fixed before the query is appended), so it must not be refused; a
+    # dot-dot or backslash in the query still is (found 2026-12-17 on prod's
+    # Funnel route test: the dashboard login returned 400).
+    @pytest.mark.parametrize(
+        "query",
+        ["next=%2F", "next=%2Fsessions%2Fabc", "next=%2f&x=1"],
+    )
+    def test_encoded_slash_in_query_value_is_allowed(self, query):
+        from gateway.ingest_api.main import _QUERY_TRAVERSAL_RE
+
+        assert not _QUERY_TRAVERSAL_RE.search(query)
+
+    @pytest.mark.parametrize(
+        "query",
+        [
+            "path=../../etc/passwd",
+            "next=%2e%2e%2fetc",
+            "next=.%2e%2fetc",
+            "next=%2E.%2Fetc",
+            "f=..%5cwin",
+            "f=a\\b",
+        ],
+    )
+    def test_dotdot_or_backslash_in_query_still_rejected(self, query):
+        from gateway.ingest_api.main import _QUERY_TRAVERSAL_RE
+
+        assert _QUERY_TRAVERSAL_RE.search(query)
+
+    def test_login_redirect_query_is_forwarded(self, monkeypatch):
+        import asyncio
+
+        import httpx
+
+        from gateway.ingest_api import main as main_mod
+
+        seen = {}
+
+        class _Resp:
+            headers = httpx.Headers({"content-type": "text/html"})
+            content = b"<html>login</html>"
+            status_code = 200
+
+        class _Client:
+            def __init__(self, *a, **k):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *a):
+                return False
+
+            async def request(self, **kwargs):
+                seen["url"] = kwargs["url"]
+                return _Resp()
+
+        monkeypatch.setattr(httpx, "AsyncClient", _Client)
+        request = MagicMock()
+        request.url.query = "next=%2F"
+        request.method = "GET"
+        request.headers = {}
+
+        async def _body():
+            return b""
+
+        request.body = _body
+        resp = asyncio.run(main_mod.hermes_dashboard_proxy(path="login", request=request))
+        assert resp.status_code == 200
+        assert seen["url"] == f"{main_mod._HERMES_DASHBOARD_UPSTREAM}/login?next=%2F"
+
 
 class TestHermesDashboardProxyHeaders:
     """hermes_dashboard_proxy must relay upstream headers header-by-header.
@@ -582,6 +654,28 @@ class TestHermesDashboardWsProxy:
 
         ws.close.assert_awaited_once_with(code=1008)
         mock_connect.assert_not_called()
+
+    @pytest.mark.asyncio
+    async def test_encoded_slash_in_query_value_is_relayed(self):
+        from gateway.ingest_api.main import hermes_dashboard_ws_proxy
+
+        ws = self._mock_websocket(query="next=%2F")
+        mock_upstream = MagicMock()
+
+        async def _empty_aiter(self):
+            return
+            yield  # pragma: no cover - makes this an async generator
+
+        mock_upstream.__aiter__ = _empty_aiter
+        mock_cm = AsyncMock()
+        mock_cm.__aenter__.return_value = mock_upstream
+        mock_cm.__aexit__.return_value = False
+
+        with patch("websockets.connect", return_value=mock_cm) as mock_connect:
+            await hermes_dashboard_ws_proxy(ws, path="api/ws")
+
+        ws.accept.assert_awaited_once()
+        assert mock_connect.call_args.args[0].endswith("api/ws?next=%2F")
 
     @pytest.mark.asyncio
     async def test_connects_to_bridge_port_with_ws_scheme_and_query(self):
