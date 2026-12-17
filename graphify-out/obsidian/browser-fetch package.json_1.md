@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-browser/package.json"
 type: "document"
-community: "browser-fetch package.json"
+community: "Community 2518"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/browser-fetch_packagejson
+  - community/Community_2518
 ---
 
 # browser-fetch package.json
 
-#graphify/document #graphify/EXTRACTED #community/browser-fetch_packagejson
+#graphify/document #graphify/EXTRACTED #community/Community_2518

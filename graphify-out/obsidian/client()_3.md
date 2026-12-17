@@ -1,19 +1,18 @@
 ---
-source_file: "gateway/tests/test_email_owner_bypasses_pii.py"
+source_file: "gateway/tests/test_chat_completions_alias.py"
 type: "code"
-community: "app"
-location: "L38"
+community: "Community 1330"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_1330
 ---
 
 # client()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
-- [[fixture_39]] - `references` [EXTRACTED]
-- [[test_email_owner_bypasses_pii.py]] - `contains` [EXTRACTED]
+- [[AsyncMock]] - `calls` [INFERRED]
+- [[test_chat_completions_alias.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_1330

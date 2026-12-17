@@ -1,32 +1,30 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "plan_remediation"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/plan_remediation
+  - community/Community_86
 ---
 
 # auto_remediate_cves.py
 
 ## Connections
-- [[Automated CVE remediation — actually patch the advisories, don't just file…]] - `rationale_for` [EXTRACTED]
 - [[RemediationPlan]] - `contains` [EXTRACTED]
 - [[_print_plan()]] - `contains` [EXTRACTED]
-- [[_run()_11]] - `contains` [EXTRACTED]
+- [[_run()_7]] - `contains` [EXTRACTED]
 - [[apply_remediation()]] - `contains` [EXTRACTED]
 - [[check-vendor-compat.sh]] - `semantically_similar_to` [INFERRED]
 - [[discover_upstream_versions.py]] - `semantically_similar_to` [INFERRED]
-- [[load_registry()_1]] - `contains` [EXTRACTED]
-- [[main()_37]] - `contains` [EXTRACTED]
+- [[load_registry()]] - `contains` [EXTRACTED]
+- [[main()_17]] - `contains` [EXTRACTED]
 - [[parse_version()]] - `contains` [EXTRACTED]
 - [[plan_remediation()]] - `contains` [EXTRACTED]
 - [[read_pin()]] - `contains` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `conceptually_related_to` [EXTRACTED]
-- [[test_auto_remediate_cves.py]] - `imports_from` [EXTRACTED]
 - [[versions.env]] - `references` [EXTRACTED]
 - [[write_pin()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/plan_remediation
+#graphify/code #graphify/EXTRACTED #community/Community_86

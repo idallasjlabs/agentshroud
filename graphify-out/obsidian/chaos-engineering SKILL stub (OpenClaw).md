@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-chaos-engineering/SKILL.md"
 type: "document"
-community: "chaos-engineering SKILL stub (OpenClaw)"
+community: "Community 2796"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/chaos-engineering_SKILL_stub_OpenClaw
+  - community/Community_2796
 ---
 
 # chaos-engineering SKILL stub (OpenClaw)
 
-#graphify/document #graphify/EXTRACTED #community/chaos-engineering_SKILL_stub_OpenClaw
+#graphify/document #graphify/EXTRACTED #community/Community_2796

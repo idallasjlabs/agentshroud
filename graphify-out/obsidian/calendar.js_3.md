@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/icloud/scripts/calendar.js"
 type: "code"
-community: "Community 938"
+community: "Community 1081"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_938
+  - community/Community_1081
 ---
 
 # calendar.js
@@ -22,4 +22,4 @@ tags:
 - [[parseCalendarData()_3]] - `contains` [EXTRACTED]
 - [[{ execSync }_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_938
+#graphify/code #graphify/EXTRACTED #community/Community_1081

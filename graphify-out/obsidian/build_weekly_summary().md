@@ -1,20 +1,20 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "code"
-community: "jira_weekly_review.py"
+community: "Community 296"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/jira_weekly_reviewpy
+  - community/Community_296
 ---
 
 # build_weekly_summary()
 
 ## Connections
-- [[Compose the human-readable weekly summary posted as the comment. - commits…]] - `rationale_for` [EXTRACTED]
-- [[datetime_3]] - `references` [EXTRACTED]
+- [[Compose the human-readable weekly summary posted as the comment.      - commits]] - `rationale_for` [EXTRACTED]
+- [[datetime]] - `references` [EXTRACTED]
 - [[jira_weekly_review.py]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy
+#graphify/code #graphify/EXTRACTED #community/Community_296

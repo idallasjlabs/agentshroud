@@ -1,18 +1,18 @@
 ---
-source_file: "scripts/preflight-check.sh"
+source_file: "tests/startup_smoke/test_hermes_mcp_reconciliation.sh"
 type: "code"
-community: "Community 630"
-location: "L12"
+community: "Community 1538"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_630
+  - community/Community_1538
 ---
 
 # check()
 
 ## Connections
-- [[preflight-check.sh]] - `defines` [EXTRACTED]
-- [[preflight-check.sh script]] - `calls` [EXTRACTED]
+- [[test_hermes_mcp_reconciliation.sh]] - `defines` [EXTRACTED]
+- [[test_hermes_mcp_reconciliation.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_630
+#graphify/code #graphify/EXTRACTED #community/Community_1538

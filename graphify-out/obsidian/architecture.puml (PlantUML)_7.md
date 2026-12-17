@@ -12,6 +12,6 @@ tags:
 # architecture.puml (PlantUML)
 
 ## Connections
-- [[Output Format_93]] - `contains` [EXTRACTED]
+- [[Output Format_101]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1146

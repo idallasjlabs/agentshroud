@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/proxy/collaborator_responses.py"
 type: "code"
-community: "test_collaborator_responses.py"
+community: "Community 12"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_responsespy
+  - community/Community_12
 ---
 
 # build_project_context_injection()
 
 ## Connections
-- [[dot-test_contains_allowed_tools()]] - `calls` [EXTRACTED]
-- [[dot-test_contains_group_and_project()]] - `calls` [EXTRACTED]
+- [[.test_contains_allowed_tools()]] - `calls` [EXTRACTED]
+- [[.test_contains_group_and_project()]] - `calls` [EXTRACTED]
 - [[Build the system-prompt injection for project_scoped mode.]] - `rationale_for` [EXTRACTED]
 - [[collaborator_responses.py]] - `contains` [EXTRACTED]
 - [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_responsespy
+#graphify/code #graphify/EXTRACTED #community/Community_12

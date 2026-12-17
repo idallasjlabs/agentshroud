@@ -1,19 +1,17 @@
 ---
-source_file: "gateway/tests/test_op_proxy.py"
+source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "_is_op_reference_allowed"
-location: "L121"
+community: "Community 453"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/Community_453
 ---
 
 # client()
 
 ## Connections
-- [[auth_dep()_4]] - `indirect_call` [INFERRED]
-- [[fixture_79]] - `references` [EXTRACTED]
-- [[test_op_proxy.py]] - `contains` [EXTRACTED]
+- [[test_mcp_proxy_endpoint.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/Community_453

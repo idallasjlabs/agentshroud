@@ -1,29 +1,26 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "CompetitiveIntelReport"
+community: "Community 269"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CompetitiveIntelReport
+  - community/Community_269
 ---
 
 # citation_verifier.py
 
 ## Connections
-- [[Citation]] - `imports` [EXTRACTED]
-- [[Citation verifier for competitive-intelligence reports (SCRUM-75). IEC 62443…]] - `rationale_for` [EXTRACTED]
+- [[Citation_1]] - `imports` [EXTRACTED]
 - [[CitationVerifier]] - `contains` [EXTRACTED]
-- [[CompetitiveIntelReport]] - `imports` [EXTRACTED]
-- [[CompetitorEntry]] - `imports` [EXTRACTED]
+- [[CompetitiveIntelReport_1]] - `imports` [EXTRACTED]
+- [[CompetitorEntry_1]] - `imports` [EXTRACTED]
 - [[DraftEntry]] - `contains` [EXTRACTED]
 - [[FetchOutcome]] - `contains` [EXTRACTED]
 - [[domain_matches()]] - `imports` [EXTRACTED]
 - [[egress_config.py]] - `imports_from` [EXTRACTED]
 - [[intel_report.py]] - `imports_from` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `contains` [EXTRACTED]
-- [[test_citation_verifier.py]] - `imports_from` [EXTRACTED]
-- [[test_intel_endpoint.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CompetitiveIntelReport
+#graphify/code #graphify/EXTRACTED #community/Community_269

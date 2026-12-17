@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-10-data-dictionary.svg"
 type: "concept"
-community: "AgentShroud Data Assets (root)"
+community: "Community 1552"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AgentShroud_Data_Assets_root
+  - community/Community_1552
 ---
 
 # approval_items table (pending, approved, rejected, expired; 1h TTL)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SQLite DBs (Backed by SQLite)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Data_Assets_root
+#graphify/concept #graphify/EXTRACTED #community/Community_1552

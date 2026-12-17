@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "CanaryTripwire"
+community: "Community 306"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CanaryTripwire
+  - community/Community_306
 ---
 
 # canary_tripwire.py
@@ -16,9 +16,5 @@ tags:
 - [[CanaryResult_1]] - `contains` [EXTRACTED]
 - [[CanaryTripwire]] - `contains` [EXTRACTED]
 - [[TripwireResponse]] - `contains` [EXTRACTED]
-- [[test_canary_tripwire.py]] - `imports_from` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports_from` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CanaryTripwire
+#graphify/code #graphify/EXTRACTED #community/Community_306

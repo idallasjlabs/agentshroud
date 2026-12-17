@@ -1,17 +1,19 @@
 ---
-source_file: "gateway/tests/test_telegram_proxy_inbound.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: ".test_egress_callback_from_collaborator_is_rejected"
-location: "L5768"
+community: "Community 72"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_egress_callback_from_collaborator_is_rejected
+  - community/Community_72
 ---
 
 # approve()
 
 ## Connections
-- [[dot-test_egress_callback_from_collaborator_is_rejected()]] - `contains` [EXTRACTED]
+- [[Approve an egress request by ID.]] - `rationale_for` [EXTRACTED]
+- [[_output()]] - `calls` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_egress_callback_from_collaborator_is_rejected
+#graphify/code #graphify/EXTRACTED #community/Community_72

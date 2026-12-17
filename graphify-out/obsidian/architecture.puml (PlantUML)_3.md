@@ -1,17 +1,17 @@
 ---
 source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Community 1180"
+community: "Community 1005"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1180
+  - community/Community_1005
 ---
 
 # architecture.puml (PlantUML)
 
 ## Connections
-- [[Output Format_33]] - `contains` [EXTRACTED]
+- [[Output Format_46]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1180
+#graphify/document #graphify/EXTRACTED #community/Community_1005

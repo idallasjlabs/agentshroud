@@ -1,18 +1,18 @@
 ---
-source_file: "tests/startup_smoke/test_hermes_chown_coverage.sh"
+source_file: "tests/startup_smoke/test_bot_boot_static.sh"
 type: "code"
-community: "test_hermes_chown_coverage.sh"
-location: "L11"
+community: "Community 1749"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_hermes_chown_coveragesh
+  - community/Community_1749
 ---
 
 # check()
 
 ## Connections
-- [[test_hermes_chown_coverage.sh]] - `defines` [EXTRACTED]
-- [[test_hermes_chown_coverage.sh script]] - `calls` [EXTRACTED]
+- [[test_bot_boot_static.sh]] - `defines` [EXTRACTED]
+- [[test_bot_boot_static.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_hermes_chown_coveragesh
+#graphify/code #graphify/EXTRACTED #community/Community_1749

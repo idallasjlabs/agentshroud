@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[_environment()]] - `calls` [EXTRACTED]
 - [[_subnets()]] - `calls` [EXTRACTED]
-- [[test_edge_network_isolation.py]] - `indirect_call` [INFERRED]
+- [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_76

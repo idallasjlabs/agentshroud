@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/atlas.md"
 type: "document"
-community: "Community 1186"
+community: "Community 669"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1186
+  - community/Community_669
 ---
 
 # atlas.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Atlas — Curriculum Architect_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1186
+#graphify/document #graphify/EXTRACTED #community/Community_669

@@ -1,23 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/JavaScript/apply-patches.js.md"
 type: "document"
-community: "apply-patches.js"
-location: "L10"
+community: "Community 948"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/apply-patchesjs
+  - community/Community_948
 ---
 
-# apply-patches.js
+# apply-patches.js.md
 
 ## Connections
-- [[Behavior]] - `contains` [EXTRACTED]
-- [[Patches Applied]] - `contains` [EXTRACTED]
-- [[Purpose_7]] - `contains` [EXTRACTED]
-- [[Related Notes_7]] - `contains` [EXTRACTED]
-- [[Usage_1]] - `contains` [EXTRACTED]
-- [[Why Required]] - `contains` [EXTRACTED]
-- [[apply-patches.js]] - `contains` [EXTRACTED]
+- [[apply-patches.js_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/apply-patchesjs
+#graphify/document #graphify/EXTRACTED #community/Community_948

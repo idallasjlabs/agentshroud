@@ -1,11 +1,11 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "concept"
-community: "raspberry-pi.md"
+community: "Community 568"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/raspberry-pimd
+  - community/Community_568
 ---
 
 # agentshroud.yaml Configuration File
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[raspberry-pi]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/raspberry-pimd
+#graphify/concept #graphify/EXTRACTED #community/Community_568

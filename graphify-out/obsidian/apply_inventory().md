@@ -1,22 +1,22 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "discover_upstream_versions.py"
+community: "Community 39"
 location: "L1167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Community_39
 ---
 
 # apply_inventory()
 
 ## Connections
-- [[Any_49]] - `references` [EXTRACTED]
-- [[Path_44]] - `references` [EXTRACTED]
+- [[Any_83]] - `references` [EXTRACTED]
+- [[Path_52]] - `references` [EXTRACTED]
 - [[Write every BEHIND row's edits, without committing.]] - `rationale_for` [EXTRACTED]
 - [[_apply_row()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[run_inventory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/code #graphify/EXTRACTED #community/Community_39

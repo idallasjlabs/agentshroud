@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/tests/test_dashboard_endpoints.py"
+source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "test_dashboard_endpoints.py"
-location: "L37"
+community: "Community 19"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dashboard_endpointspy
+  - community/Community_19
 ---
 
 # auth_headers()
 
 ## Connections
-- [[fixture_87]] - `references` [EXTRACTED]
-- [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
+- [[Return Authorization headers with test token]] - `rationale_for` [EXTRACTED]
+- [[conftest.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy
+#graphify/code #graphify/EXTRACTED #community/Community_19
