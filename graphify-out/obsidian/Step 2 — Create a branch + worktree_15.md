@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-odev.md"
+source_file: "docker/config/openclaw/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 500"
-location: "L136"
+community: "Community 329"
+location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_500
+  - community/Community_329
 ---
 
 # Step 2 — Create a branch + worktree
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_15]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_500
+#graphify/document #graphify/EXTRACTED #community/Community_329

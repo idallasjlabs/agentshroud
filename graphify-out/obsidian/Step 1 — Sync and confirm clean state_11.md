@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-odev.agent.md"
+source_file: ".opencode/agents/i-odev.md"
 type: "document"
-community: "Community 495"
-location: "L129"
+community: "Community 411"
+location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_495
+  - community/Community_411
 ---
 
 # Step 1 — Sync and confirm clean state
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_495
+#graphify/document #graphify/EXTRACTED #community/Community_411

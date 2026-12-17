@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "._get_disk_io_stats"
+community: "Community 147"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_get_disk_io_stats
+  - community/Community_147
 ---
 
 # Start background monitoring task.
 
 ## Connections
-- [[dot-_start_monitoring_task()]] - `rationale_for` [EXTRACTED]
+- [[._start_monitoring_task()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_get_disk_io_stats
+#graphify/rationale #graphify/EXTRACTED #community/Community_147

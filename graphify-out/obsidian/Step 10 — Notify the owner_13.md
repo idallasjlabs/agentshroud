@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-odev.md"
+source_file: "docker/config/hermes/skills/i-odev/SKILL.md"
 type: "document"
-community: "Community 497"
-location: "L310"
+community: "Community 326"
+location: "L309"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_497
+  - community/Community_326
 ---
 
 # Step 10 — Notify the owner
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_13]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_497
+#graphify/document #graphify/EXTRACTED #community/Community_326

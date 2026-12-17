@@ -1,17 +1,13 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Startup Flow Diagram.md"
 type: "document"
-community: "Architecture Overview.md"
+community: "Community 2268"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_2268
 ---
 
 # Startup Flow Diagram (vault note)
 
-## Connections
-- [[Shutdown & Recovery]] - `references` [EXTRACTED]
-- [[Startup Sequence_1]] - `references` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Community_2268

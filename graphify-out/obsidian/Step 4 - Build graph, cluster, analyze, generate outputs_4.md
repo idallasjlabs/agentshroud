@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/graphify.md"
+source_file: ".omp/agents/graphify.md"
 type: "document"
-community: "Community 564"
-location: "L171"
+community: "Community 472"
+location: "L170"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_564
+  - community/Community_472
 ---
 
 # Step 4 - Build graph, cluster, analyze, generate outputs
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_564
+#graphify/document #graphify/EXTRACTED #community/Community_472

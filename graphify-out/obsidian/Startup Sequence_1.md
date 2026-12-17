@@ -1,37 +1,23 @@
 ---
 source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
 type: "document"
-community: "Architecture Overview.md"
-location: "L1"
+community: "Community 860"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_860
 ---
 
-# Startup Sequence.md
+# Startup Sequence
 
 ## Connections
-- [[dot-agentsagentssav]] - `references` [EXTRACTED]
-- [[dot-cursoragentssav]] - `references` [EXTRACTED]
-- [[dot-ompagentssav]] - `references` [EXTRACTED]
-- [[dot-opencodeagentssav]] - `references` [EXTRACTED]
-- [[All Environment Variables (reference)]] - `references` [EXTRACTED]
-- [[Architecture Overview_2]] - `references` [EXTRACTED]
-- [[Dockerfile.bot]] - `references` [EXTRACTED]
-- [[First Time Setup_1]] - `references` [EXTRACTED]
-- [[Home_1]] - `references` [EXTRACTED]
-- [[Restart Procedure_2]] - `references` [EXTRACTED]
-- [[Shutdown & Recovery]] - `references` [EXTRACTED]
-- [[Startup Errors_1]] - `references` [EXTRACTED]
-- [[Startup Flow Diagram (vault note)]] - `references` [EXTRACTED]
+- [[Boot Sequence (Numbered)]] - `contains` [EXTRACTED]
+- [[Common Startup Failures]] - `contains` [EXTRACTED]
+- [[First-Boot Notes]] - `contains` [EXTRACTED]
+- [[Overview_25]] - `contains` [EXTRACTED]
+- [[Related Notes_5]] - `contains` [EXTRACTED]
+- [[Startup Indicators]] - `contains` [EXTRACTED]
 - [[Startup Sequence]] - `contains` [EXTRACTED]
-- [[agentshroud-bot]] - `references` [EXTRACTED]
-- [[apply-patches.js]] - `references` [EXTRACTED]
-- [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [EXTRACTED]
-- [[i-sav.agent]] - `references` [EXTRACTED]
-- [[openclawskillsi-savSKILL]] - `references` [EXTRACTED]
-- [[savSKILL]] - `references` [EXTRACTED]
-- [[ssh-config]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Community_860
