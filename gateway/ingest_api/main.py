@@ -4841,6 +4841,11 @@ _HERMES_DASHBOARD_UPSTREAM = os.environ.get(
 )
 # CVE-2026-6829: block path traversal sequences in the reverse-proxy path/query.
 _TRAVERSAL_RE = re.compile(r"\.\.|%2e%2e|%2f|%5c", re.IGNORECASE)
+# The query gets its own check. An encoded slash in a query VALUE cannot move
+# the forwarded path (host and path are fixed before the query is appended),
+# and Hermes's own login redirect is /login?next=%2F, so %2f is allowed here.
+# Dot-dot in any encoding mix and backslash (raw or %5c) are still refused.
+_QUERY_TRAVERSAL_RE = re.compile(r"\.\.|\.%2e|%2e\.|%2e%2e|%5c|\\", re.IGNORECASE)
 
 
 @app.api_route(
@@ -4866,7 +4871,7 @@ async def hermes_dashboard_proxy(path: str, request: Request):
 
     # CVE-2026-6829: reject path traversal sequences before forwarding.
     raw_query = str(request.url.query)
-    if _TRAVERSAL_RE.search(path) or _TRAVERSAL_RE.search(raw_query):
+    if _TRAVERSAL_RE.search(path) or _QUERY_TRAVERSAL_RE.search(raw_query):
         raise HTTPException(status_code=400, detail="Path traversal not permitted")
 
     upstream_url = f"{_HERMES_DASHBOARD_UPSTREAM}/{path}"
@@ -4937,7 +4942,7 @@ async def hermes_dashboard_ws_proxy(websocket: WebSocket, path: str):
     import websockets as _websockets
 
     raw_query = str(websocket.url.query)
-    if _TRAVERSAL_RE.search(path) or _TRAVERSAL_RE.search(raw_query):
+    if _TRAVERSAL_RE.search(path) or _QUERY_TRAVERSAL_RE.search(raw_query):
         await websocket.close(code=1008)
         return
 
