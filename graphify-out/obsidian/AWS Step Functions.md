@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
 type: "concept"
-community: "AWS Step Functions"
+community: "Community 2415"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_Step_Functions
+  - community/Community_2415
 ---
 
 # AWS Step Functions
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_Step_Functions
+#graphify/concept #graphify/EXTRACTED #community/Community_2415

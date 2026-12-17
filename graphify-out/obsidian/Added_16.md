@@ -1,17 +1,20 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 839"
-location: "L1087"
+community: "Community 532"
+location: "L1101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_839
+  - community/Community_532
 ---
 
 # Added
 
 ## Connections
-- [[0.5.0 - 2026-02-21]] - `contains` [EXTRACTED]
+- [[Phase 6 Tailscale & Documentation]] - `contains` [EXTRACTED]
+- [[Phase 7 Security Hardening]] - `contains` [EXTRACTED]
+- [[Phase 8 Polish & Publish]] - `contains` [EXTRACTED]
+- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_839
+#graphify/document #graphify/EXTRACTED #community/Community_532

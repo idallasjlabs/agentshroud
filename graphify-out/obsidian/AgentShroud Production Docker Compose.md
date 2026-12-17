@@ -1,11 +1,11 @@
 ---
 source_file: "examples/docker-compose.production.yml"
 type: "document"
-community: "Docker Commands Reference"
+community: "Community 871"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Docker_Commands_Reference
+  - community/Community_871
 ---
 
 # AgentShroud Production Docker Compose
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Minimal Docker Compose]] - `conceptually_related_to` [INFERRED]
 - [[docker-commands]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Docker_Commands_Reference
+#graphify/document #graphify/INFERRED #community/Community_871

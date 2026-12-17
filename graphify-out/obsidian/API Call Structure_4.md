@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/apollo.md"
 type: "document"
-community: "Community 956"
+community: "Community 827"
 location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_956
+  - community/Community_827
 ---
 
 # API Call Structure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Technical Specification_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_956
+#graphify/document #graphify/EXTRACTED #community/Community_827

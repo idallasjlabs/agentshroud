@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/browser.md"
+source_file: ".agents/skills/browser/SKILL.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L288"
+community: "Community 267"
+location: "L286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_267
 ---
 
 # "Action requires approval but none granted"
 
 ## Connections
-- [[Troubleshooting_31]] - `contains` [EXTRACTED]
+- [[Troubleshooting_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_267

@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: ".opencode/agents/sec-offense.md"
 type: "document"
-community: "Community 720"
-location: "L11"
+community: "Community 591"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/Community_591
 ---
 
 # AgentShroud Red Team Adversarial Tester
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Adversary Model_5]] - `contains` [EXTRACTED]
 - [[Attack Phases_5]] - `contains` [EXTRACTED]
-- [[Critical Rules_22]] - `contains` [EXTRACTED]
-- [[Infrastructure_18]] - `contains` [EXTRACTED]
-- [[Output_15]] - `contains` [EXTRACTED]
+- [[Critical Rules_17]] - `contains` [EXTRACTED]
+- [[Infrastructure_11]] - `contains` [EXTRACTED]
+- [[Output_11]] - `contains` [EXTRACTED]
 - [[Writing Exploit Tests_5]] - `contains` [EXTRACTED]
-- [[i-sec-offense.agent]] - `contains` [EXTRACTED]
+- [[sec-offense_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/Community_591

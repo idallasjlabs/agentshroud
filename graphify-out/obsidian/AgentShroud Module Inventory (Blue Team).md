@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/agentshroud-blueteam/references/module-inventory.md"
 type: "document"
-community: "agentshroud-blueteam/SKILL.md"
+community: "Community 334"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/agentshroud-blueteam/SKILLmd
+  - graphify/INFERRED
+  - community/Community_334
 ---
 
 # AgentShroud Module Inventory (Blue Team)
 
 ## Connections
 - [[AgentShroud Module Inventory (Red Team)]] - `shares_data_with` [EXTRACTED]
-- [[agentshroud-blueteamSKILL]] - `references` [INFERRED]
+- [[SKILL_200]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd
+#graphify/document #graphify/INFERRED #community/Community_334

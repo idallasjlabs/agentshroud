@@ -1,11 +1,11 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "rationale"
-community: "raspberry-pi.md"
+community: "Community 568"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/raspberry-pimd
+  - community/Community_568
 ---
 
 # ARM64 Seccomp Profile Requirement
@@ -14,4 +14,4 @@ tags:
 - [[Seccomp Profile Conflict (x86_64)]] - `conceptually_related_to` [INFERRED]
 - [[raspberry-pi]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/raspberry-pimd
+#graphify/rationale #graphify/EXTRACTED #community/Community_568

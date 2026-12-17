@@ -12,7 +12,7 @@ tags:
 # AgentShroud Sunday Upgrade — 2026-09-26 (DEV run)
 
 ## Connections
-- [[Summary line]] - `contains` [EXTRACTED]
+- [[Summary line_5]] - `contains` [EXTRACTED]
 - [[upgrade-2026-09-26]] - `contains` [EXTRACTED]
 - [[§0 Preflight]] - `contains` [EXTRACTED]
 - [[§1 Environment mapping]] - `contains` [EXTRACTED]

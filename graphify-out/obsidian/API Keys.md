@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Environment Setup"
-location: "L593"
+community: "Community 291"
+location: "L228"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Environment_Setup
+  - community/Community_291
 ---
 
 # API Keys
 
 ## Connections
-- [[Environment Setup]] - `contains` [EXTRACTED]
+- [[Direct Docker Commands]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Environment_Setup
+#graphify/document #graphify/EXTRACTED #community/Community_291

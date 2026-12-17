@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1543"
-location: "L629"
+community: "Community 839"
+location: "L1014"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1543
+  - community/Community_839
 ---
 
 # Added
 
 ## Connections
-- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - `contains` [EXTRACTED]
+- [[0.7.0 - 2026-02-25]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1543
+#graphify/document #graphify/EXTRACTED #community/Community_839

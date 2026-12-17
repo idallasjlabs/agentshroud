@@ -1,11 +1,11 @@
 ---
 source_file: "branding/taglines.json"
 type: "document"
-community: "AgentShroud Tagline"
+community: "Community 2093"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Tagline
+  - community/Community_2093
 ---
 
 # AgentShroud Taglines List
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Tagline]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Tagline
+#graphify/document #graphify/EXTRACTED #community/Community_2093

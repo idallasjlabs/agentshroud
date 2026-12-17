@@ -1,17 +1,17 @@
 ---
-source_file: "docker/scripts/README.md"
+source_file: "docs/reference/QUICK_REFERENCE.md"
 type: "document"
-community: "OpenClaw Management Scripts"
-location: "L228"
+community: "Community 1072"
+location: "L98"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Management_Scripts
+  - community/Community_1072
 ---
 
 # API Keys
 
 ## Connections
-- [[Direct Docker Commands]] - `contains` [EXTRACTED]
+- [[Quick Reference Card]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Management_Scripts
+#graphify/document #graphify/EXTRACTED #community/Community_1072

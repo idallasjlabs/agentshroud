@@ -1,11 +1,11 @@
 ---
 source_file: "docs/job-schedule.html"
 type: "document"
-community: "Local-Model Job Quality Matrix"
+community: "Community 237"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Local-Model_Job_Quality_Matrix
+  - community/Community_237
 ---
 
 # AgentShroud Job Schedule Dashboard
@@ -15,4 +15,4 @@ tags:
 - [[Prefers-Color-Scheme Token Palette]] - `implements` [EXTRACTED]
 - [[Responsive Table-to-Card Collapse Pattern]] - `implements` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix
+#graphify/document #graphify/EXTRACTED #community/Community_237

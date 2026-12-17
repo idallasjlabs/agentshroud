@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/agents/i-ti.md"
 type: "document"
-community: "Skill: Technical Illustrator (TI)"
+community: "Community 437"
 location: "L210"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Technical_Illustrator_TI
+  - community/Community_437
 ---
 
 # ASCII Art (fallback — no renderer available)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Diagram Types and Data Lakehouse Examples]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI
+#graphify/document #graphify/EXTRACTED #community/Community_437

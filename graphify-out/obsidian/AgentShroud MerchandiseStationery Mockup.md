@@ -1,17 +1,17 @@
 ---
 source_file: "branding/agentshroud-mockup.png"
 type: "image"
-community: "AgentShroud Primary Logo"
+community: "Community 1364"
 tags:
   - graphify/image
   - graphify/AMBIGUOUS
-  - community/AgentShroud_Primary_Logo
+  - community/Community_1364
 ---
 
 # AgentShroud Merchandise/Stationery Mockup
 
 ## Connections
 - [[AgentShroud Primary Logo]] - `conceptually_related_to` [INFERRED]
-- [[brandingREADME]] - `references` [AMBIGUOUS]
+- [[README_38]] - `references` [AMBIGUOUS]
 
-#graphify/image #graphify/AMBIGUOUS #community/AgentShroud_Primary_Logo
+#graphify/image #graphify/AMBIGUOUS #community/Community_1364

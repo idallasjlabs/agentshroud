@@ -1,17 +1,19 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1817"
-location: "L571"
+community: "Community 532"
+location: "L1147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1817
+  - community/Community_532
 ---
 
 # Added
 
 ## Connections
-- [[1.2.0 — featesp32-s3-hermes-voice (2026-06-24)]] - `contains` [EXTRACTED]
+- [[Phase 4 SSH Capability]] - `contains` [EXTRACTED]
+- [[Phase 5 Dashboard]] - `contains` [EXTRACTED]
+- [[0.2.0 - 2026-02-17]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1817
+#graphify/document #graphify/EXTRACTED #community/Community_532

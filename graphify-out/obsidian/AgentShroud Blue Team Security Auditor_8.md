@@ -1,23 +1,22 @@
 ---
-source_file: "docker/config/openclaw/skills/i-sec-defense/SKILL.md"
+source_file: "skills/custom/agentshroud-blueteam/SKILL.md"
 type: "document"
-community: "Community 853"
+community: "Community 334"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_853
+  - community/Community_334
 ---
 
 # AgentShroud Blue Team Security Auditor
 
 ## Connections
 - [[Audit Procedure_8]] - `contains` [EXTRACTED]
-- [[Critical Rules_12]] - `contains` [EXTRACTED]
-- [[Infrastructure_13]] - `contains` [EXTRACTED]
+- [[Critical Rules_24]] - `contains` [EXTRACTED]
+- [[Infrastructure_20]] - `contains` [EXTRACTED]
 - [[Methodology_8]] - `contains` [EXTRACTED]
-- [[Output Format_84]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-sec-defenseSKILL]] - `contains` [EXTRACTED]
+- [[Output Format_112]] - `contains` [EXTRACTED]
+- [[SKILL_200]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_853
+#graphify/document #graphify/EXTRACTED #community/Community_334

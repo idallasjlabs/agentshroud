@@ -1,16 +1,16 @@
 ---
 source_file: "branding/logos/svg/logo-transparent.svg"
 type: "image"
-community: "AgentShroud™ Brand Guidelines"
+community: "Community 910"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/AgentShroud_Brand_Guidelines
+  - community/Community_910
 ---
 
 # AgentShroud Transparent Logo (SVG)
 
 ## Connections
-- [[Logo Usage_1]] - `references` [EXTRACTED]
+- [[Logo Usage]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines
+#graphify/image #graphify/EXTRACTED #community/Community_910

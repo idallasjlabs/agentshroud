@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-qa/SKILL.md"
 type: "concept"
-community: "AWS Glue Jobs"
+community: "Community 2414"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_Glue_Jobs
+  - community/Community_2414
 ---
 
 # AWS Glue Jobs
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_Glue_Jobs
+#graphify/concept #graphify/EXTRACTED #community/Community_2414
