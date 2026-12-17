@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "PIIConfig"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/Community_0
 ---
 
 # test_tool_result_pii.py
 
 ## Connections
-- [[GatewayConfig]] - `imports` [EXTRACTED]
+- [[GatewayConfig_1]] - `imports` [EXTRACTED]
 - [[MiddlewareManager]] - `imports` [EXTRACTED]
 - [[PIIConfig]] - `imports` [EXTRACTED]
 - [[RedactionDetail]] - `imports` [EXTRACTED]
@@ -23,12 +23,7 @@ tags:
 - [[TestRealWorldScenarios]] - `contains` [EXTRACTED]
 - [[TestToolResultPIIConfig]] - `contains` [EXTRACTED]
 - [[TestToolResultSanitizer]] - `contains` [EXTRACTED]
-- [[Tests for Tool Result PII Sanitization Comprehensive tests for the tool result…]] - `rationale_for` [EXTRACTED]
 - [[ToolResultPIIConfig]] - `imports` [EXTRACTED]
 - [[ToolResultSanitizer]] - `imports` [EXTRACTED]
-- [[ingest_apiconfig.py]] - `imports_from` [EXTRACTED]
-- [[ingest_apimodels.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[tool_result_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PIIConfig
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,20 +1,20 @@
 ---
 source_file: "tests/startup_smoke/test_sunday_upgrade_head_guard.sh"
 type: "code"
-community: "test_sunday_upgrade_head_guard.sh"
+community: "Community 1543"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sunday_upgrade_head_guardsh
+  - community/Community_1543
 ---
 
 # test_sunday_upgrade_head_guard.sh
 
 ## Connections
 - [[cleanup()]] - `defines` [EXTRACTED]
-- [[err()]] - `defines` [EXTRACTED]
-- [[log()_6]] - `defines` [EXTRACTED]
+- [[err()_2]] - `defines` [EXTRACTED]
+- [[log()_10]] - `defines` [EXTRACTED]
 - [[test_sunday_upgrade_head_guard.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sunday_upgrade_head_guardsh
+#graphify/code #graphify/EXTRACTED #community/Community_1543

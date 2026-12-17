@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "WebProxy"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebProxy
+  - community/Community_24
 ---
 
 # test_web_proxy.py
@@ -24,7 +24,7 @@ tags:
 - [[TestEncodedPayloads]] - `contains` [EXTRACTED]
 - [[TestHiddenContent]] - `contains` [EXTRACTED]
 - [[TestIsDomainAllowed]] - `contains` [EXTRACTED]
-- [[TestPIIDetection_1]] - `contains` [EXTRACTED]
+- [[TestPIIDetection_2]] - `contains` [EXTRACTED]
 - [[TestPassthroughMode_1]] - `contains` [EXTRACTED]
 - [[TestPromptInjectionDetection]] - `contains` [EXTRACTED]
 - [[TestRateLimiting_3]] - `contains` [EXTRACTED]
@@ -33,15 +33,11 @@ tags:
 - [[TestStats_1]] - `contains` [EXTRACTED]
 - [[TestWebProxyConfig]] - `contains` [EXTRACTED]
 - [[TestZeroWidthAttacks]] - `contains` [EXTRACTED]
-- [[Tests for Web Proxy — comprehensive security tests. Covers URL…]] - `rationale_for` [EXTRACTED]
-- [[WebProxy]] - `imports` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
 - [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[audit_chain()]] - `contains` [EXTRACTED]
 - [[config()_4]] - `contains` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `contains` [EXTRACTED]
-- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[proxy()_3]] - `contains` [EXTRACTED]
-- [[web_config.py_2]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebProxy
+#graphify/code #graphify/EXTRACTED #community/Community_24

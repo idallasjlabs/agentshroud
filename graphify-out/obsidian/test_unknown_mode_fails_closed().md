@@ -13,7 +13,6 @@ tags:
 
 ## Connections
 - [[_bash()]] - `calls` [EXTRACTED]
-- [[parametrize_34]] - `references` [EXTRACTED]
 - [[test_deployment_mode.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_491

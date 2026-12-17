@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # test_stream_skips_chunk_missing_choices_key_and_continues()
 
 ## Connections
-- [[AgentTarget]] - `uses` [INFERRED]
-- [[Live regression 2026-08-07 Hermes's own internal LLM failover (Anthropic…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_32]] - `references` [EXTRACTED]
-- [[mock_stream()_10]] - `contains` [EXTRACTED]
-- [[mock_stream()_11]] - `indirect_call` [INFERRED]
+- [[AgentTarget]] - `calls` [EXTRACTED]
+- [[Live regression 2026-08-07 Hermes's own internal LLM failover     (Anthropic cr]] - `rationale_for` [EXTRACTED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

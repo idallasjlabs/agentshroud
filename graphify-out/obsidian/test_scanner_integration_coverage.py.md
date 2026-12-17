@@ -1,28 +1,27 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "test_scanner_integration_coverage.py"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_scanner_integration_coveragepy
+  - community/Community_310
 ---
 
 # test_scanner_integration_coverage.py
 
 ## Connections
-- [[Coverage tests for gatewaysecurityscanner_integration.py. Exercises the…]] - `rationale_for` [EXTRACTED]
-- [[TestAccessControl_2]] - `contains` [EXTRACTED]
+- [[TestAccessControl_1]] - `contains` [EXTRACTED]
 - [[TestAgenticScorers]] - `contains` [EXTRACTED]
-- [[TestAggregateResults]] - `contains` [EXTRACTED]
+- [[TestAggregateResults_1]] - `contains` [EXTRACTED]
 - [[TestAiModelSupplyChain]] - `contains` [EXTRACTED]
-- [[TestAppStateHas_1]] - `contains` [EXTRACTED]
+- [[TestAppStateHas]] - `contains` [EXTRACTED]
 - [[TestClamavSummary]] - `contains` [EXTRACTED]
 - [[TestComplianceAuditing]] - `contains` [EXTRACTED]
 - [[TestComplianceMaths]] - `contains` [EXTRACTED]
 - [[TestComputeBotScorecard]] - `contains` [EXTRACTED]
-- [[TestComputeScorecard]] - `contains` [EXTRACTED]
+- [[TestComputeScorecard_1]] - `contains` [EXTRACTED]
 - [[TestContainerRuntimeIsolation]] - `contains` [EXTRACTED]
 - [[TestDaemonConfigReader]] - `contains` [EXTRACTED]
 - [[TestDataConfidentiality]] - `contains` [EXTRACTED]
@@ -35,7 +34,7 @@ tags:
 - [[TestImageSigningProvenance]] - `contains` [EXTRACTED]
 - [[TestIncidentResponse]] - `contains` [EXTRACTED]
 - [[TestIsContainerRunning]] - `contains` [EXTRACTED]
-- [[TestIsFresh_1]] - `contains` [EXTRACTED]
+- [[TestIsFresh]] - `contains` [EXTRACTED]
 - [[TestLoadLatestJson_1]] - `contains` [EXTRACTED]
 - [[TestLoggingMonitoring]] - `contains` [EXTRACTED]
 - [[TestMandatoryGates]] - `contains` [EXTRACTED]
@@ -47,19 +46,18 @@ tags:
 - [[TestRuntimeProtectionAndMalware]] - `contains` [EXTRACTED]
 - [[TestSecretsManagement]] - `contains` [EXTRACTED]
 - [[TestSocketAndPidProbes]] - `contains` [EXTRACTED]
-- [[TestSupplyChain_1]] - `contains` [EXTRACTED]
+- [[TestSupplyChain]] - `contains` [EXTRACTED]
 - [[TestTextReaders]] - `contains` [EXTRACTED]
 - [[TestTrivyImageSummaries]] - `contains` [EXTRACTED]
 - [[TestTrivySummary]] - `contains` [EXTRACTED]
 - [[TestVulnerabilityManagement]] - `contains` [EXTRACTED]
 - [[TestWazuhSummary]] - `contains` [EXTRACTED]
-- [[_FakeResp_1]] - `contains` [EXTRACTED]
+- [[_FakeResp]] - `contains` [EXTRACTED]
 - [[_age()_1]] - `contains` [EXTRACTED]
 - [[_stub_summary()]] - `contains` [EXTRACTED]
 - [[_w()]] - `contains` [EXTRACTED]
 - [[flags()]] - `contains` [EXTRACTED]
 - [[fs()]] - `contains` [EXTRACTED]
-- [[scanner_integration.py]] - `imports` [EXTRACTED]
 - [[tools()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_scanner_integration_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_310

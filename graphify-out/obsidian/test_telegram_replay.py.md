@@ -1,23 +1,21 @@
 ---
 source_file: "gateway/tests/test_telegram_replay.py"
 type: "code"
-community: "test_telegram_replay.py"
+community: "Community 121"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_telegram_replaypy
+  - community/Community_121
 ---
 
 # test_telegram_replay.py
 
 ## Connections
-- [[Tests for UpdateReplayBuffer (gatewayproxytelegram_replay.py).]] - `rationale_for` [EXTRACTED]
 - [[UpdateReplayBuffer]] - `imports` [EXTRACTED]
 - [[_cleanup_call_count_for_next_cleanup()]] - `contains` [EXTRACTED]
 - [[_update()]] - `contains` [EXTRACTED]
 - [[buf()]] - `contains` [EXTRACTED]
-- [[telegram_replay.py]] - `imports_from` [EXTRACTED]
 - [[test_cleanup_db_error_swallowed()]] - `contains` [EXTRACTED]
 - [[test_cleanup_drops_old_rows()]] - `contains` [EXTRACTED]
 - [[test_cleanup_execute_exception_swallowed()]] - `contains` [EXTRACTED]
@@ -37,4 +35,4 @@ tags:
 - [[test_record_then_pull_returns_undelivered()]] - `contains` [EXTRACTED]
 - [[test_sqlite_failure_does_not_raise()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy
+#graphify/code #graphify/EXTRACTED #community/Community_121
