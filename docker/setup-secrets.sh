@@ -146,11 +146,10 @@ op_ref_for() {
         # below, which doesn't have this field (observed 2026-09-16: Hermes
         # "online" notification listed brave_api_key as missing).
         brave_api_key)    printf 'op://%s/6j6ij5tzld6kobvit5tk6ufrhq/brave search api key' "$vault" ;;
-        # podcastindex_api_key / podcastindex_api_secret: an item exists in this
-        # vault (added 2026-09-14) but its exact item/field names are NOT yet
-        # verified from a signed-in host. Deliberately left unmapped rather than
-        # guessed — set AGENTSHROUD_OP_REF_PODCASTINDEX_API_KEY (and _SECRET),
-        # or add the refs here once confirmed.
+        # Verified by the owner 2026-12-17 (names only): item "Podcastindex",
+        # id used because the field labels contain spaces.
+        podcastindex_api_key)    printf 'op://%s/j3rv3dwwbtro7zsov4wplipe7a/api key' "$vault" ;;
+        podcastindex_api_secret) printf 'op://%s/j3rv3dwwbtro7zsov4wplipe7a/api secret' "$vault" ;;
         *) return 1 ;;
     esac
 }

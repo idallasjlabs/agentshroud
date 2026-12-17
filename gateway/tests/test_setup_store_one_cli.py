@@ -171,3 +171,28 @@ def test_unmapped_secret_still_reads_keychain_first(tmp_path):
     out, stores = _cascade(tmp_path, "openai_api_key", keychain="KC-VALUE", op_up=True)
     assert out.stdout == "KC-VALUE"
     assert stores == []
+
+
+# PodcastIndex refs, verified by the owner on 2026-12-17 (names only):
+# vault "Agent Shroud Bot Credentials", item "Podcastindex"
+# (j3rv3dwwbtro7zsov4wplipe7a), fields "api key" and "api secret".
+def _ref(tmp_path: Path, name: str) -> subprocess.CompletedProcess:
+    return subprocess.run(
+        ["bash", "-c", f'. "{SETUP}"; op_ref_for {name}'],
+        capture_output=True,
+        text=True,
+        env={"PATH": "/usr/bin:/bin", "HOME": str(tmp_path)},
+        check=False,
+    )
+
+
+def test_podcastindex_key_maps_to_its_exact_item(tmp_path):
+    out = _ref(tmp_path, "podcastindex_api_key")
+    assert out.returncode == 0
+    assert out.stdout == "op://Agent Shroud Bot Credentials/j3rv3dwwbtro7zsov4wplipe7a/api key"
+
+
+def test_podcastindex_secret_maps_to_its_exact_item(tmp_path):
+    out = _ref(tmp_path, "podcastindex_api_secret")
+    assert out.returncode == 0
+    assert out.stdout == "op://Agent Shroud Bot Credentials/j3rv3dwwbtro7zsov4wplipe7a/api secret"
