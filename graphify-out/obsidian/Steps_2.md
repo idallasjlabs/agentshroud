@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/i-integration-qa/SKILL.md"
 type: "document"
-community: "Community 1803"
+community: "Community 1622"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1803
+  - community/Community_1622
 ---
 
 # Steps
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Integration and regression QA (PRCI)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1803
+#graphify/document #graphify/EXTRACTED #community/Community_1622

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Step 5: Configure Ports"
+community: "Community 1704"
 location: "L303"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Step_5_Configure_Ports
+  - community/Community_1704
 ---
 
 # Step 5: Configure Ports
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Auto-Detection]] - `contains` [EXTRACTED]
 - [[Default Configuration]] - `contains` [EXTRACTED]
-- [[Multi-Instance Setup_1]] - `contains` [EXTRACTED]
+- [[Multi-Instance Setup]] - `contains` [EXTRACTED]
 - [[Step-by-Step Installation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Step_5_Configure_Ports
+#graphify/document #graphify/EXTRACTED #community/Community_1704

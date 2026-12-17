@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/UPGRADE_LOG.md"
+source_file: ".github/PULL_REQUEST_TEMPLATE.md"
 type: "document"
-community: "2026-03-08 — AI Engineering OS v1.0 Integration"
-location: "L5"
+community: "Community 810"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2026-03-08__AI_Engineering_OS_v10_Integration
+  - community/Community_810
 ---
 
 # Summary
 
 ## Connections
-- [[2026-05-05 (Part 2) — Agent Cleanup, Gemini Recursion Fix, `.env.example` Fixes]] - `contains` [EXTRACTED]
+- [[PULL_REQUEST_TEMPLATE]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2026-03-08__AI_Engineering_OS_v10_Integration
+#graphify/document #graphify/EXTRACTED #community/Community_810

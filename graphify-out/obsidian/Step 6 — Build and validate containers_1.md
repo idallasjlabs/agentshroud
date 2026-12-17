@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-odev/SKILL.md"
+source_file: ".agents/agents/i-odev.md"
 type: "document"
-community: "Mode A — Single task"
-location: "L208"
+community: "Community 394"
+location: "L210"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/Community_394
 ---
 
 # Step 6 — Build and validate containers
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/document #graphify/EXTRACTED #community/Community_394

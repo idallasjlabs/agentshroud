@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/graphify.md"
+source_file: ".github/agents/graphify.agent.md"
 type: "document"
-community: "Community 556"
-location: "L263"
+community: "Community 461"
+location: "L266"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_556
+  - community/Community_461
 ---
 
 # Step 6 - Generate Obsidian vault (opt-in) + HTML
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[What You Must Do When Invoked_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_556
+#graphify/document #graphify/EXTRACTED #community/Community_461

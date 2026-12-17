@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/i-crpr/SKILL.md"
+source_file: ".opencode/agents/i-crpr.md"
 type: "document"
-community: "Community 832"
-location: "L239"
+community: "Community 751"
+location: "L240"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_832
+  - community/Community_751
 ---
 
 # Step 6 — Create the PR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Create PR with Pre-Flight Audit (CRPR)_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_832
+#graphify/document #graphify/EXTRACTED #community/Community_751

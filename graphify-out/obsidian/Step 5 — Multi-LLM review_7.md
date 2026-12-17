@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-odev.md"
+source_file: ".github/agents/i-odev.agent.md"
 type: "document"
-community: "Community 473"
-location: "L191"
+community: "Community 399"
+location: "L194"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_473
+  - community/Community_399
 ---
 
 # Step 5 — Multi-LLM review
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Mode A — Single task_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_473
+#graphify/document #graphify/EXTRACTED #community/Community_399

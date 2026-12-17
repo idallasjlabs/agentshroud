@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "rationale"
-community: "ApprovalRequest"
+community: "Community 1239"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - community/Community_1239
 ---
 
 # Submit and decide requests concurrently.
 
 ## Connections
-- [[dot-test_concurrent_submit_and_decide()]] - `rationale_for` [EXTRACTED]
+- [[.test_concurrent_submit_and_decide()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/rationale #graphify/EXTRACTED #community/Community_1239

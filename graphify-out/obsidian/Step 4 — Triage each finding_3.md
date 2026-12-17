@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ab.md"
+source_file: ".github/agents/i-ab.agent.md"
 type: "document"
-community: "Community 890"
-location: "L89"
+community: "Community 727"
+location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_890
+  - community/Community_727
 ---
 
 # Step 4 — Triage each finding
@@ -17,4 +17,4 @@ tags:
 - [[Check C — Still broken at HEAD (not self-healed)_3]] - `contains` [EXTRACTED]
 - [[Skill Audit Branch (AB) — Merge Regression Detection_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_890
+#graphify/document #graphify/EXTRACTED #community/Community_727

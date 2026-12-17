@@ -1,17 +1,20 @@
 ---
-source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
+source_file: "docs/planning/RELEASE-PLAN.md"
 type: "document"
-community: "Community 1557"
-location: "L8"
+community: "Community 1932"
+location: "L434"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1557
+  - community/Community_1932
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud Session Issue Register — 2026-03-14]] - `contains` [EXTRACTED]
+- [[Key Changes (2026-03-04 1216 UTC)]] - `contains` [EXTRACTED]
+- [[Key Changes (2026-03-20)]] - `contains` [EXTRACTED]
+- [[Key Changes (2026-04-08)]] - `contains` [EXTRACTED]
+- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1557
+#graphify/document #graphify/EXTRACTED #community/Community_1932

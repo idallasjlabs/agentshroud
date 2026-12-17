@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/session-logs/SKILL.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Common Queries"
-location: "L22"
+community: "Community 504"
+location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Common_Queries
+  - community/Community_504
 ---
 
 # Structure
 
 ## Connections
-- [[session-logs]] - `contains` [EXTRACTED]
+- [[Gateway Layer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Common_Queries
+#graphify/document #graphify/EXTRACTED #community/Community_504

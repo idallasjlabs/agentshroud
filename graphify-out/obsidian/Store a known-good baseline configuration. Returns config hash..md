@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "rationale"
-community: "ContainerSnapshot"
+community: "Community 7"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerSnapshot
+  - community/Community_7
 ---
 
 # Store a known-good baseline configuration. Returns config hash.
 
 ## Connections
-- [[dot-set_baseline()]] - `rationale_for` [EXTRACTED]
+- [[.set_baseline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerSnapshot
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

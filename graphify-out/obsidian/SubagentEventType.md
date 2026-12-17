@@ -1,26 +1,38 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "SubagentMonitor"
+community: "Community 278"
 location: "L24"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SubagentMonitor
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # SubagentEventType
 
 ## Connections
-- [[dot-_log_event()]] - `references` [EXTRACTED]
-- [[Enum_32]] - `inherits` [EXTRACTED]
+- [[._log_event()]] - `references` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
 - [[TestAuditTrail_2]] - `uses` [INFERRED]
+- [[TestConcurrency_1]] - `uses` [INFERRED]
 - [[TestConcurrentLimits]] - `uses` [INFERRED]
-- [[TestKillSwitch_1]] - `uses` [INFERRED]
+- [[TestDependencySecurity]] - `uses` [INFERRED]
+- [[TestDoSPrevention]] - `uses` [INFERRED]
+- [[TestExfiltrationDetection]] - `uses` [INFERRED]
+- [[TestHTTPSecurity]] - `uses` [INFERRED]
+- [[TestInfoLeakage]] - `uses` [INFERRED]
+- [[TestKillSwitch]] - `uses` [INFERRED]
+- [[TestMCPSecurity]] - `uses` [INFERRED]
 - [[TestPermissionMonitoring]] - `uses` [INFERRED]
-- [[TestPrivilegeEscalation_1]] - `uses` [INFERRED]
-- [[str_20]] - `inherits` [EXTRACTED]
+- [[TestPrivilegeEscalation]] - `uses` [INFERRED]
+- [[TestSubagentMonitorConfig]] - `uses` [INFERRED]
+- [[TestSubagentTracking]] - `uses` [INFERRED]
+- [[TestTimingAttacks]] - `uses` [INFERRED]
+- [[TestTrustInheritance]] - `uses` [INFERRED]
+- [[TestWebSecurity]] - `uses` [INFERRED]
+- [[str]] - `inherits` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
 - [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SubagentMonitor
+#graphify/code #graphify/INFERRED #community/Community_278

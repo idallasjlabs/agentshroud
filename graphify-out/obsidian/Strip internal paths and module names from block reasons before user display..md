@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "test_round2_hardening.py"
+community: "Community 81"
 location: "L1064"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_round2_hardeningpy
+  - community/Community_81
 ---
 
 # Strip internal paths and module names from block reasons before user display.
 
 ## Connections
-- [[dot-_sanitize_reason()]] - `rationale_for` [EXTRACTED]
+- [[._sanitize_reason()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_round2_hardeningpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

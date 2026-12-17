@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/i-test-architect/SKILL.md"
+source_file: ".agents/skills/i-system-nfr/SKILL.md"
 type: "document"
-community: "Community 1808"
+community: "Community 1629"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1808
+  - community/Community_1629
 ---
 
 # Steps
 
 ## Connections
-- [[Skill Test architecture (Plan stage)]] - `contains` [EXTRACTED]
+- [[Skill System and non-functional testing (Pre-release)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1808
+#graphify/document #graphify/EXTRACTED #community/Community_1629

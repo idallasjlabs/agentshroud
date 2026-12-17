@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/cve-registry-manual-review.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "CVE Registry — Manual Review List"
-location: "L14"
+community: "Community 688"
+location: "L505"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE_Registry__Manual_Review_List
+  - community/Community_688
 ---
 
 # Summary
 
 ## Connections
-- [[CVE Registry — Manual Review List]] - `contains` [EXTRACTED]
+- [[1.2.1 — releasev1.2.1-quality-sweep (2026-06-27)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE_Registry__Manual_Review_List
+#graphify/document #graphify/EXTRACTED #community/Community_688

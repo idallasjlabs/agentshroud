@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "rationale"
-community: "SOCWebSocketHandler"
+community: "Community 90"
 location: "L58"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SOCWebSocketHandler
+  - community/Community_90
 ---
 
 # Subscribe to EventBus and forward matching events to the client.
 
 ## Connections
-- [[dot-_event_fan_out()]] - `rationale_for` [EXTRACTED]
+- [[._event_fan_out()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler
+#graphify/rationale #graphify/EXTRACTED #community/Community_90
