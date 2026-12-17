@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "AuditExporter"
+community: "Community 510"
 location: "L263"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AuditExporter
+  - community/Community_510
 ---
 
 # Test export integrity verification.
 
 ## Connections
-- [[dot-test_verify_export_integrity()]] - `rationale_for` [EXTRACTED]
+- [[.test_verify_export_integrity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AuditExporter
+#graphify/rationale #graphify/EXTRACTED #community/Community_510

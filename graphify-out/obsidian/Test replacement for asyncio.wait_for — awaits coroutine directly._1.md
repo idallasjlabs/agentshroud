@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_image_verifier.py"
 type: "rationale"
-community: "Community 542"
+community: "Community 596"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_542
+  - community/Community_596
 ---
 
 # Test replacement for asyncio.wait_for — awaits coroutine directly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_instant_wait_for()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_542
+#graphify/rationale #graphify/EXTRACTED #community/Community_596

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "run"
+community: "Community 40"
 location: "L246"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_40
 ---
 
 # Test that active user directories are not cleaned up.
 
 ## Connections
-- [[dot-test_dont_cleanup_active_user_directories()]] - `rationale_for` [EXTRACTED]
+- [[.test_dont_cleanup_active_user_directories()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: ".test_monitor_mode"
+community: "Community 881"
 location: "L303"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_monitor_mode
+  - community/Community_881
 ---
 
 # Test that monitor mode logs but doesn't redact.
 
 ## Connections
-- [[dot-test_monitor_mode()]] - `rationale_for` [EXTRACTED]
+- [[.test_monitor_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_monitor_mode
+#graphify/rationale #graphify/EXTRACTED #community/Community_881

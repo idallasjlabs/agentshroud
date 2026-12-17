@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_enhanced_status.py"
 type: "rationale"
-community: "BaseModel"
+community: "Community 623"
 location: "L8"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/BaseModel
+  - community/Community_623
 ---
 
 # Test that StatusResponse model accepts new fields.
 
 ## Connections
-- [[dot-test_status_response_model()]] - `rationale_for` [EXTRACTED]
+- [[.test_status_response_model()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/BaseModel
+#graphify/rationale #graphify/EXTRACTED #community/Community_623

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "OutputCanary"
+community: "Community 943"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/Community_943
 ---
 
 # Test that unique canaries are generated per session.
 
 ## Connections
-- [[dot-test_canary_generation_per_session()]] - `rationale_for` [EXTRACTED]
+- [[.test_canary_generation_per_session()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/Community_943

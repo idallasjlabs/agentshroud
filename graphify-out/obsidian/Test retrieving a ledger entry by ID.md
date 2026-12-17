@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "rationale"
-community: "test_security_integration.py"
+community: "Community 19"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_19
 ---
 
 # Test retrieving a ledger entry by ID
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_get_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

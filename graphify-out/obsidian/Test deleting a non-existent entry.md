@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ledger.py"
 type: "rationale"
-community: "test_security_integration.py"
+community: "Community 19"
 location: "L132"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/Community_19
 ---
 
 # Test deleting a non-existent entry
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_delete_nonexistent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

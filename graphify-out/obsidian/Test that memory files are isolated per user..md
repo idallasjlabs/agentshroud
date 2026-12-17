@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "UserSessionManager"
+community: "Community 432"
 location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/UserSessionManager
+  - community/Community_432
 ---
 
 # Test that memory files are isolated per user.
 
 ## Connections
-- [[dot-test_memory_file_isolation()]] - `rationale_for` [EXTRACTED]
+- [[.test_memory_file_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/UserSessionManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_432

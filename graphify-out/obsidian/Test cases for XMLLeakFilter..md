@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_leak_filter.py"
 type: "rationale"
-community: "TestXMLLeakFilter"
+community: "Community 356"
 location: "L17"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestXMLLeakFilter
+  - community/Community_356
 ---
 
 # Test cases for XMLLeakFilter.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestXMLLeakFilter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestXMLLeakFilter
+#graphify/rationale #graphify/EXTRACTED #community/Community_356

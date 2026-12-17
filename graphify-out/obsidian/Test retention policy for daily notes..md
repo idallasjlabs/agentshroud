@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "TestMemoryLifecycleManager"
+community: "Community 36"
 location: "L283"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMemoryLifecycleManager
+  - community/Community_36
 ---
 
 # Test retention policy for daily notes.
 
 ## Connections
-- [[dot-test_daily_notes_retention()]] - `rationale_for` [EXTRACTED]
+- [[.test_daily_notes_retention()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMemoryLifecycleManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

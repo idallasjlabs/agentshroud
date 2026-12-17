@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: ".test_trust_level_overrides"
+community: "Community 2047"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_trust_level_overrides
+  - community/Community_2047
 ---
 
 # Test that trust level overrides work correctly.
 
 ## Connections
-- [[dot-test_trust_level_overrides()]] - `rationale_for` [EXTRACTED]
+- [[.test_trust_level_overrides()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_trust_level_overrides
+#graphify/rationale #graphify/EXTRACTED #community/Community_2047

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "TestAuditStore"
+community: "Community 981"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAuditStore
+  - community/Community_981
 ---
 
 # Test hash chain maintains integrity.
 
 ## Connections
-- [[dot-test_hash_chain_integrity()]] - `rationale_for` [EXTRACTED]
+- [[.test_hash_chain_integrity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAuditStore
+#graphify/rationale #graphify/EXTRACTED #community/Community_981

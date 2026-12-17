@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "asyncio"
+community: "Community 14"
 location: "L109"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/asyncio
+  - community/Community_14
 ---
 
 # Test that session rules are not persisted to disk.
 
 ## Connections
-- [[dot-test_session_rules_not_persisted()]] - `rationale_for` [EXTRACTED]
+- [[.test_session_rules_not_persisted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/asyncio
+#graphify/rationale #graphify/EXTRACTED #community/Community_14

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_output_canary.py"
 type: "rationale"
-community: "OutputCanary"
+community: "Community 943"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OutputCanary
+  - community/Community_943
 ---
 
 # Test that leaked canaries are detected in responses.
 
 ## Connections
-- [[dot-test_leaked_canary_detected_in_response()]] - `rationale_for` [EXTRACTED]
+- [[.test_leaked_canary_detected_in_response()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OutputCanary
+#graphify/rationale #graphify/EXTRACTED #community/Community_943

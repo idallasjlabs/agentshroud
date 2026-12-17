@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "TestPromptGuard"
+community: "Community 278"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestPromptGuard
+  - community/Community_278
 ---
 
 # Test prompt injection detection with adversarial payloads.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestPromptGuard]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestPromptGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_278
