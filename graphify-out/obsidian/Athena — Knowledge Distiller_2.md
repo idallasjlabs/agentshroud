@@ -1,21 +1,21 @@
 ---
-source_file: ".cursor/agents/athena.md"
+source_file: ".agents/skills/athena/SKILL.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
-location: "L8"
+community: "Community 940"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_940
 ---
 
 # Athena — Knowledge Distiller
 
 ## Connections
-- [[dot-cursoragentsathena]] - `contains` [EXTRACTED]
-- [[Input Requirements_2]] - `contains` [EXTRACTED]
-- [[Output Format_9]] - `contains` [EXTRACTED]
-- [[Persona_2]] - `contains` [EXTRACTED]
-- [[Role_13]] - `contains` [EXTRACTED]
+- [[Input Requirements_11]] - `contains` [EXTRACTED]
+- [[Output Format_14]] - `contains` [EXTRACTED]
+- [[Persona_8]] - `contains` [EXTRACTED]
+- [[Role_40]] - `contains` [EXTRACTED]
+- [[SKILL_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_940

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/ingest_api/routes/approval.py"
+source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
-community: "decide_approval"
-location: "L34"
+community: "Community 1"
+location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/decide_approval
+  - community/Community_1
 ---
 
 # Auth dependency that uses the app state config.
 
 ## Connections
-- [[auth_dep()_3]] - `rationale_for` [EXTRACTED]
+- [[auth_dep()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/decide_approval
+#graphify/rationale #graphify/EXTRACTED #community/Community_1

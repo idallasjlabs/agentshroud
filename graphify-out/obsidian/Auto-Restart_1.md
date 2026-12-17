@@ -1,12 +1,12 @@
 ---
-source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
+source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
 type: "document"
-community: "Shutdown & Recovery"
-location: "L102"
+community: "Community 495"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shutdown__Recovery
+  - community/Community_495
 ---
 
 # Auto-Restart
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Crash Recovery_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_495

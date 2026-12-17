@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "rationale"
-community: "Community 3"
+community: "Community 2909"
 location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2909
 ---
 
 # Async SQLite store. One instance per gateway process.
 
 ## Connections
-- [[EdgeStore]] - `rationale_for` [EXTRACTED]
+- [[EdgeStore_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/Community_2909

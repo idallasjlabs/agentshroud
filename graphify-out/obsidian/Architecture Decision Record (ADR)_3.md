@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 422"
-location: "L128"
+community: "Community 361"
+location: "L131"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_361
 ---
 
 # Architecture Decision Record (ADR)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[If not → escalate to field team via ops-alerts_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/Community_361

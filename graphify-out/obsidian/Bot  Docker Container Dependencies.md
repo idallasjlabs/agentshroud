@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
 type: "document"
-community: "Gateway Python Dependencies (`gateway/requirements.txt`)"
+community: "Community 636"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gateway_Python_Dependencies_gateway/requirementstxt
+  - community/Community_636
 ---
 
 # Bot / Docker Container Dependencies
@@ -17,4 +17,4 @@ tags:
 - [[Node.js Packages (installed globally)]] - `contains` [EXTRACTED]
 - [[System Packages (apt)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gateway_Python_Dependencies_gateway/requirementstxt
+#graphify/document #graphify/EXTRACTED #community/Community_636

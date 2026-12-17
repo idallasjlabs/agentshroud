@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "ProxyResult"
+community: "Community 299"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ProxyResult
+  - community/Community_299
 ---
 
 # Best-effort privacy event emission.
 
 ## Connections
-- [[dot-_emit_privacy_event()]] - `rationale_for` [EXTRACTED]
+- [[._emit_privacy_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ProxyResult
+#graphify/rationale #graphify/EXTRACTED #community/Community_299

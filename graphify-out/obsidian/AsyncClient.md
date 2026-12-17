@@ -1,17 +1,21 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "test_collaborator_greeter.py"
+community: "Community 54"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_collaborator_greeterpy
+  - community/Community_54
 ---
 
 # AsyncClient
 
 ## Connections
-- [[dot-__init__()_69]] - `references` [EXTRACTED]
-- [[dot-_get_client()]] - `references` [EXTRACTED]
+- [[._client()]] - `references` [EXTRACTED]
+- [[.run()_1]] - `calls` [EXTRACTED]
+- [[.run()_2]] - `calls` [EXTRACTED]
+- [[.run()_3]] - `calls` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_greeterpy
+#graphify/code #graphify/EXTRACTED #community/Community_54

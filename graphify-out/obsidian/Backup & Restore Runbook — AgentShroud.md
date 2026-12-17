@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/backup-restore.md"
 type: "document"
-community: "raspberry-pi.md"
+community: "Community 568"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/raspberry-pimd
+  - community/Community_568
 ---
 
 # Backup & Restore Runbook — AgentShroud
@@ -18,4 +18,4 @@ tags:
 - [[What to Back Up]] - `contains` [EXTRACTED]
 - [[backup-restore]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/raspberry-pimd
+#graphify/document #graphify/EXTRACTED #community/Community_568

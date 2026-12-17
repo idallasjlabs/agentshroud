@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/mac-app-discovery/SKILL.md"
+source_file: ".github/agents/i-mac.agent.md"
 type: "document"
-community: "Community 475"
+community: "Community 397"
 location: "L307"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_475
+  - community/Community_397
 ---
 
 # B. `mac_app_catalog.md` — Human-readable catalog
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 5 — Output Generation_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_475
+#graphify/document #graphify/EXTRACTED #community/Community_397

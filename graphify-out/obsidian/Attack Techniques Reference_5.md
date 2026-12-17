@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: ".opencode/agents/sec-offense.md"
 type: "document"
-community: "Community 720"
-location: "L339"
+community: "Community 591"
+location: "L335"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/Community_591
 ---
 
 # Attack Techniques Reference
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Writing Exploit Tests_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/Community_591

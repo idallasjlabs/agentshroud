@@ -1,26 +1,26 @@
 ---
-source_file: ".agents/agents/atlas.md"
+source_file: ".github/agents/i-atlas.agent.md"
 type: "document"
-community: "Atlas — Curriculum Architect"
-location: "L8"
+community: "Community 645"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_645
 ---
 
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[dot-agentsagentsatlas]] - `contains` [EXTRACTED]
-- [[Input Requirements_65]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context_1]] - `contains` [EXTRACTED]
-- [[Output Format_98]] - `contains` [EXTRACTED]
-- [[Persona_57]] - `contains` [EXTRACTED]
-- [[Quality Checklist_57]] - `contains` [EXTRACTED]
-- [[Role_227]] - `contains` [EXTRACTED]
-- [[System Prompt_57]] - `contains` [EXTRACTED]
-- [[User Prompt Template_25]] - `contains` [EXTRACTED]
-- [[User Prompt Template — OKE Channel_1]] - `contains` [EXTRACTED]
+- [[Input Requirements_32]] - `contains` [EXTRACTED]
+- [[OKE Channel — CPA Exam Context_3]] - `contains` [EXTRACTED]
+- [[Output Format_44]] - `contains` [EXTRACTED]
+- [[Persona_25]] - `contains` [EXTRACTED]
+- [[Quality Checklist_29]] - `contains` [EXTRACTED]
+- [[Role_115]] - `contains` [EXTRACTED]
+- [[System Prompt_25]] - `contains` [EXTRACTED]
+- [[User Prompt Template_13]] - `contains` [EXTRACTED]
+- [[User Prompt Template — OKE Channel_3]] - `contains` [EXTRACTED]
+- [[i-atlas.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_645

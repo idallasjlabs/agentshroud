@@ -12,6 +12,6 @@ tags:
 # Atlassian: "OAuth flow failed"
 
 ## Connections
-- [[Troubleshooting_45]] - `contains` [EXTRACTED]
+- [[Troubleshooting_34]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_266

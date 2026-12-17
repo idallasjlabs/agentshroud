@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Security Verification"
+community: "Community 1392"
 location: "L965"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Verification
+  - community/Community_1392
 ---
 
 # Audit Trail Verification
 
 ## Connections
-- [[Security Verification]] - `contains` [EXTRACTED]
+- [[Security Verification_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Verification
+#graphify/document #graphify/EXTRACTED #community/Community_1392

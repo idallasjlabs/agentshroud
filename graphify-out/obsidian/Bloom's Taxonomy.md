@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/i-atlas/SKILL.md"
 type: "concept"
-community: "Atlas — Curriculum Architect"
+community: "Community 424"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Atlas__Curriculum_Architect
+  - community/Community_424
 ---
 
 # Bloom's Taxonomy
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Atlas — Curriculum Architect (SKILL)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Atlas__Curriculum_Architect
+#graphify/concept #graphify/EXTRACTED #community/Community_424

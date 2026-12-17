@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "MemoryLifecycleManager"
+community: "Community 110"
 location: "L208"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MemoryLifecycleManager
+  - community/Community_110
 ---
 
 # Archive a file to the archive directory.
 
 ## Connections
-- [[dot-archive_file()]] - `rationale_for` [EXTRACTED]
+- [[.archive_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MemoryLifecycleManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_110

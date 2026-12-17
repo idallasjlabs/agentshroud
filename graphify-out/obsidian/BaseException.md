@@ -1,18 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "telegram_egress_notify.py"
+community: "Community 20"
+location: "L939"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegram_egress_notifypy
+  - community/Community_20
 ---
 
 # BaseException
 
 ## Connections
-- [[_err_text()]] - `references` [EXTRACTED]
-- [[_is_stale_callback_error()]] - `references` [EXTRACTED]
-- [[_is_stale_edit_error()]] - `references` [EXTRACTED]
+- [[._is_connect_error()]] - `references` [EXTRACTED]
+- [[._local_backend_unavailable_response()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegram_egress_notifypy
+#graphify/code #graphify/EXTRACTED #community/Community_20

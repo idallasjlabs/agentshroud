@@ -1,17 +1,18 @@
 ---
-source_file: ".cursor/agents/i-mcpm.md"
+source_file: ".agents/skills/i-mcpm/SKILL.md"
 type: "document"
-community: "Available MCP Servers"
-location: "L130"
+community: "Community 333"
+location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Available_MCP_Servers
+  - community/Community_333
 ---
 
 # Authentication Issues
 
 ## Connections
+- [[10. Troubleshooting]] - `contains` [EXTRACTED]
 - [[MCP Troubleshooting_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Available_MCP_Servers
+#graphify/document #graphify/EXTRACTED #community/Community_333

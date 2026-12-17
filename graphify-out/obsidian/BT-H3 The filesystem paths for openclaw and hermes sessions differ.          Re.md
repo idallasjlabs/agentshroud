@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "Community 65"
+community: "Community 11"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_11
 ---
 
 # BT-H3: The filesystem paths for openclaw and hermes sessions differ.          Re
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_get_user_memory_openclaw_and_hermes_are_separate_paths()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_65
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

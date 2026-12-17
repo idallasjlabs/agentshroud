@@ -1,20 +1,20 @@
 ---
 source_file: ".omp/agents/i-mcpm-aws-profile.md"
 type: "document"
-community: "Community 215"
+community: "Community 174"
 location: "L298"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_174
 ---
 
 # Best Practices
 
 ## Connections
-- [[MCP-Specific_6]] - `contains` [EXTRACTED]
-- [[Organization_6]] - `contains` [EXTRACTED]
-- [[Security_19]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_6]] - `contains` [EXTRACTED]
+- [[MCP-Specific_4]] - `contains` [EXTRACTED]
+- [[Organization_4]] - `contains` [EXTRACTED]
+- [[Security_8]] - `contains` [EXTRACTED]
+- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_215
+#graphify/document #graphify/EXTRACTED #community/Community_174

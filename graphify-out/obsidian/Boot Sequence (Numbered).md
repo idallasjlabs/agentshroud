@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
 type: "document"
-community: "Startup Sequence"
+community: "Community 860"
 location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Startup_Sequence
+  - community/Community_860
 ---
 
 # Boot Sequence (Numbered)
@@ -17,6 +17,6 @@ tags:
 - [[Stage 3 Health Check]] - `contains` [EXTRACTED]
 - [[Stage 4 Bot Container Startup]] - `contains` [EXTRACTED]
 - [[Stage 5 Fully Operational]] - `contains` [EXTRACTED]
-- [[Startup Sequence]] - `contains` [EXTRACTED]
+- [[Startup Sequence_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Startup_Sequence
+#graphify/document #graphify/EXTRACTED #community/Community_860
