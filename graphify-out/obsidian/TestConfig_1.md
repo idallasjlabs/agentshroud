@@ -1,22 +1,28 @@
 ---
-source_file: "gateway/tests/test_trust_manager.py"
+source_file: "gateway/tests/test_web_api_coverage.py"
 type: "code"
-community: "TrustLevel"
-location: "L203"
+community: "Community 1095"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Community_1095
 ---
 
 # TestConfig
 
 ## Connections
-- [[dot-test_custom_points()]] - `method` [EXTRACTED]
-- [[dot-test_thresholds_populated()]] - `method` [EXTRACTED]
-- [[Test configuration options.]] - `rationale_for` [EXTRACTED]
-- [[TrustConfig]] - `uses` [INFERRED]
-- [[TrustLevel]] - `uses` [INFERRED]
-- [[test_trust_manager.py]] - `contains` [EXTRACTED]
+- [[.test_export_config_delegates_to_get()]] - `method` [EXTRACTED]
+- [[.test_get_config_reads_yaml()]] - `method` [EXTRACTED]
+- [[.test_get_config_when_file_missing()]] - `method` [EXTRACTED]
+- [[.test_import_config_delegates_to_update()]] - `method` [EXTRACTED]
+- [[.test_update_config_rejects_unknown_keys()]] - `method` [EXTRACTED]
+- [[.test_update_config_round_trips_bots_key()]] - `method` [EXTRACTED]
+- [[.test_update_config_without_existing_file_skips_backup()]] - `method` [EXTRACTED]
+- [[.test_update_config_writes_yaml_and_backs_up()]] - `method` [EXTRACTED]
+- [[KillSwitchAction]] - `uses` [INFERRED]
+- [[ModeRequest]] - `uses` [INFERRED]
+- [[UpdateRequest]] - `uses` [INFERRED]
+- [[test_web_api_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustLevel
+#graphify/code #graphify/EXTRACTED #community/Community_1095

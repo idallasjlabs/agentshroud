@@ -1,22 +1,28 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "TestGroupMemoryInvisibleFromDM"
+community: "Community 11"
 location: "L147"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestGroupMemoryInvisibleFromDM
+  - graphify/INFERRED
+  - community/Community_11
 ---
 
 # TestGroupMemoryInvisibleFromDM
 
 ## Connections
-- [[dot-test_group_write_invisible_from_user_dm()]] - `method` [EXTRACTED]
-- [[dot-test_merged_memory_separates_group_and_dm()]] - `method` [EXTRACTED]
-- [[dot-test_user_dm_write_invisible_from_group()]] - `method` [EXTRACTED]
-- [[dot-test_user_dm_write_invisible_from_other_group()]] - `method` [EXTRACTED]
+- [[.test_group_write_invisible_from_user_dm()]] - `method` [EXTRACTED]
+- [[.test_merged_memory_separates_group_and_dm()]] - `method` [EXTRACTED]
+- [[.test_user_dm_write_invisible_from_group()]] - `method` [EXTRACTED]
+- [[.test_user_dm_write_invisible_from_other_group()]] - `method` [EXTRACTED]
+- [[AgentRegistry]] - `uses` [INFERRED]
+- [[ContainerConfig]] - `uses` [INFERRED]
 - [[Group workspace content must not leak into any user's DM workspace.]] - `rationale_for` [EXTRACTED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[SharedMemoryManager]] - `uses` [INFERRED]
+- [[TeamsConfig]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestGroupMemoryInvisibleFromDM
+#graphify/code #graphify/INFERRED #community/Community_11

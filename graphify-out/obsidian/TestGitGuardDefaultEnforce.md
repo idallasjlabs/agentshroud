@@ -1,20 +1,25 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "GitGuard"
+community: "Community 278"
 location: "L61"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/GitGuard
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # TestGitGuardDefaultEnforce
 
 ## Connections
-- [[dot-test_default_mode_is_enforce()]] - `method` [EXTRACTED]
-- [[dot-test_scan_repository_default_enforce()]] - `method` [EXTRACTED]
+- [[.test_default_mode_is_enforce()_6]] - `method` [EXTRACTED]
+- [[.test_scan_repository_default_enforce()]] - `method` [EXTRACTED]
+- [[EgressFilterConfig]] - `uses` [INFERRED]
+- [[EnvironmentGuard]] - `uses` [INFERRED]
+- [[FileSandboxConfig]] - `uses` [INFERRED]
 - [[GitGuard]] - `uses` [INFERRED]
+- [[ResourceGuard]] - `uses` [INFERRED]
+- [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/INFERRED #community/Community_278

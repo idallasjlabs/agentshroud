@@ -1,21 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "soc/models.py"
+community: "Community 90"
 location: "L104"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/soc/modelspy
+  - graphify/EXTRACTED
+  - community/Community_90
 ---
 
 # TestContributorRecord
 
 ## Connections
-- [[dot-test_construction()_2]] - `method` [EXTRACTED]
-- [[ContributorRecord]] - `uses` [INFERRED]
-- [[Platform]] - `uses` [INFERRED]
-- [[UserRole]] - `uses` [INFERRED]
+- [[.test_construction()_1]] - `method` [EXTRACTED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/soc/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_90

@@ -1,20 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-tdd/README.md"
+source_file: "docker/config/openclaw/skills/i-tdd/README.md"
 type: "document"
-community: "Community 637"
+community: "Community 1483"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_637
+  - community/Community_1483
 ---
 
 # Test-Driven Development (TDD)
 
 ## Connections
-- [[Purpose_159]] - `contains` [EXTRACTED]
-- [[Related Skills_103]] - `contains` [EXTRACTED]
-- [[Usage_116]] - `contains` [EXTRACTED]
-- [[hermesskillsi-tddREADME]] - `contains` [EXTRACTED]
+- [[Purpose_107]] - `contains` [EXTRACTED]
+- [[README_112]] - `contains` [EXTRACTED]
+- [[Related Skills_131]] - `contains` [EXTRACTED]
+- [[Usage_133]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_637
+#graphify/document #graphify/EXTRACTED #community/Community_1483

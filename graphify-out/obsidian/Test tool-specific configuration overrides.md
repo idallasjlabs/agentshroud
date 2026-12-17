@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "PIIConfig"
+community: "Community 0"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PIIConfig
+  - community/Community_0
 ---
 
 # Test tool-specific configuration overrides
 
 ## Connections
-- [[dot-test_tool_specific_config()]] - `rationale_for` [EXTRACTED]
+- [[.test_tool_specific_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PIIConfig
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

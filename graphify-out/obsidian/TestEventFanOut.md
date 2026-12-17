@@ -1,21 +1,26 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "Community 301"
 location: "L667"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - graphify/INFERRED
+  - community/Community_301
 ---
 
 # TestEventFanOut
 
 ## Connections
-- [[dot-test_fan_out_filters_and_forwards()]] - `method` [EXTRACTED]
-- [[dot-test_fan_out_survives_coerce_exception()]] - `method` [EXTRACTED]
-- [[dot-test_none_bus_returns_immediately()]] - `method` [EXTRACTED]
+- [[.test_fan_out_filters_and_forwards()]] - `method` [EXTRACTED]
+- [[.test_fan_out_survives_coerce_exception()]] - `method` [EXTRACTED]
+- [[.test_none_bus_returns_immediately()]] - `method` [EXTRACTED]
+- [[Action_1]] - `uses` [INFERRED]
+- [[PermissionResult]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[Resource_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/INFERRED #community/Community_301

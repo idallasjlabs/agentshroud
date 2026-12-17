@@ -1,20 +1,24 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "TestHermesDashboardBridgeReachability"
+community: "Community 11"
 location: "L338"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestHermesDashboardBridgeReachability
+  - graphify/INFERRED
+  - community/Community_11
 ---
 
 # TestHermesDashboardBridgeReachability
 
 ## Connections
-- [[dot-test_hermes_dashboard_stays_loopback_and_gateway_uses_the_bridge_port()]] - `method` [EXTRACTED]
-- [[dot-test_run_standalone_sets_matching_bridge_port()]] - `method` [EXTRACTED]
-- [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor hermes-…]] - `rationale_for` [EXTRACTED]
+- [[.test_hermes_dashboard_stays_loopback_and_gateway_uses_the_bridge_port()]] - `method` [EXTRACTED]
+- [[.test_run_standalone_sets_matching_bridge_port()]] - `method` [EXTRACTED]
+- [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor     hermes-a]] - `rationale_for` [EXTRACTED]
+- [[SharedMemoryManager]] - `uses` [INFERRED]
+- [[TrustLevel_1]] - `uses` [INFERRED]
+- [[TrustManager_1]] - `uses` [INFERRED]
+- [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestHermesDashboardBridgeReachability
+#graphify/code #graphify/INFERRED #community/Community_11

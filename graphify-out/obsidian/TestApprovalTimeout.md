@@ -1,21 +1,25 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "ApprovalRequest"
+community: "Community 1239"
 location: "L91"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - graphify/INFERRED
+  - community/Community_1239
 ---
 
 # TestApprovalTimeout
 
 ## Connections
-- [[dot-test_expired_request_cannot_be_decided()]] - `method` [EXTRACTED]
-- [[dot-test_get_pending_expires_stale()]] - `method` [EXTRACTED]
-- [[ApprovalRequest]] - `uses` [INFERRED]
+- [[.test_expired_request_cannot_be_decided()]] - `method` [EXTRACTED]
+- [[.test_get_pending_expires_stale()]] - `method` [EXTRACTED]
+- [[ApprovalQueue]] - `uses` [INFERRED]
+- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
+- [[ApprovalQueueItem_3]] - `uses` [INFERRED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
+- [[ApprovalStore_1]] - `uses` [INFERRED]
 - [[Timeout handling for approval requests.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_stress.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/INFERRED #community/Community_1239

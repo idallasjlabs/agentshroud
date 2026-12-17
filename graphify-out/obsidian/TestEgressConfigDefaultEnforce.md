@@ -1,19 +1,24 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "TestEgressFilterConfig"
+community: "Community 278"
 location: "L82"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestEgressFilterConfig
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # TestEgressConfigDefaultEnforce
 
 ## Connections
-- [[dot-test_from_environment_defaults_to_enforce()]] - `method` [EXTRACTED]
+- [[.test_from_environment_defaults_to_enforce()]] - `method` [EXTRACTED]
 - [[EgressFilterConfig]] - `uses` [INFERRED]
+- [[EnvironmentGuard]] - `uses` [INFERRED]
+- [[FileSandboxConfig]] - `uses` [INFERRED]
+- [[GitGuard]] - `uses` [INFERRED]
+- [[ResourceGuard]] - `uses` [INFERRED]
+- [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressFilterConfig
+#graphify/code #graphify/INFERRED #community/Community_278

@@ -1,19 +1,23 @@
 ---
-source_file: ""
+source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "code"
-community: "test_skill_guard.py"
+community: "Community 1419"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_skill_guardpy
+  - community/Community_1419
 ---
 
 # TestClient
 
 ## Connections
-- [[dot-client()_2]] - `references` [EXTRACTED]
-- [[dot-test_reload_allows_clean_skill()]] - `references` [EXTRACTED]
-- [[dot-test_reload_blocks_dangerous_skill()]] - `references` [EXTRACTED]
-- [[dot-test_reload_fails_closed_on_unreadable_file()]] - `references` [EXTRACTED]
+- [[.client()_7]] - `references` [EXTRACTED]
+- [[.test_reload_requires_auth()]] - `calls` [EXTRACTED]
+- [[.test_reload_returns_200_with_skills_list()]] - `references` [EXTRACTED]
+- [[.test_reload_returns_500_on_source_missing()]] - `references` [EXTRACTED]
+- [[ManifestEntry]] - `uses` [INFERRED]
+- [[PlannedAction]] - `uses` [INFERRED]
+- [[SkillsManifest]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_skill_guardpy
+#graphify/code #graphify/EXTRACTED #community/Community_1419

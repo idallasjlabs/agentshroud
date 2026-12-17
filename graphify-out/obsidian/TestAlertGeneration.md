@@ -1,22 +1,25 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "EgressEvent"
+community: "Community 278"
 location: "L235"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EgressEvent
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # TestAlertGeneration
 
 ## Connections
-- [[dot-test_alert_has_description()]] - `method` [EXTRACTED]
-- [[dot-test_alert_has_severity()]] - `method` [EXTRACTED]
-- [[dot-test_alert_monitor_mode_no_block()]] - `method` [EXTRACTED]
+- [[.test_alert_has_description()]] - `method` [EXTRACTED]
+- [[.test_alert_has_severity()]] - `method` [EXTRACTED]
+- [[.test_alert_monitor_mode_no_block()]] - `method` [EXTRACTED]
+- [[AlertSeverity]] - `uses` [INFERRED]
 - [[EgressChannel]] - `uses` [INFERRED]
 - [[EgressEvent]] - `uses` [INFERRED]
+- [[EgressMonitor]] - `uses` [INFERRED]
+- [[EgressMonitorConfig]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/INFERRED #community/Community_278

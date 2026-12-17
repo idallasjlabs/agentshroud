@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_path_isolation.py"
 type: "rationale"
-community: "run"
+community: "Community 40"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_40
 ---
 
 # Test user session registration.
 
 ## Connections
-- [[dot-test_register_user_session()]] - `rationale_for` [EXTRACTED]
+- [[.test_register_user_session()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

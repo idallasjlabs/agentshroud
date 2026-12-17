@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "TestMultiTurnTracker"
+community: "Community 100"
 location: "L186"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMultiTurnTracker
+  - community/Community_100
 ---
 
 # Test threshold-based warning system.
 
 ## Connections
-- [[dot-test_threshold_warnings()]] - `rationale_for` [EXTRACTED]
+- [[.test_threshold_warnings()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMultiTurnTracker
+#graphify/rationale #graphify/EXTRACTED #community/Community_100

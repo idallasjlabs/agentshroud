@@ -1,19 +1,24 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "test_tool_acl.py"
+community: "Community 9"
 location: "L251"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_tool_aclpy
+  - graphify/INFERRED
+  - community/Community_9
 ---
 
 # TestClassificationSets
 
 ## Connections
-- [[dot-test_private_and_admin_do_not_overlap()]] - `method` [EXTRACTED]
-- [[dot-test_private_and_admin_do_not_overlap_with_collab_allowed()]] - `method` [EXTRACTED]
+- [[.test_private_and_admin_do_not_overlap()]] - `method` [EXTRACTED]
+- [[.test_private_and_admin_do_not_overlap_with_collab_allowed()]] - `method` [EXTRACTED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
+- [[TeamsConfig]] - `uses` [INFERRED]
+- [[ToolACLConfig]] - `uses` [INFERRED]
+- [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tool_aclpy
+#graphify/code #graphify/INFERRED #community/Community_9

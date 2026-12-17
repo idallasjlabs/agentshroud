@@ -1,20 +1,22 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "app"
-location: "L720"
+community: "Community 44"
+location: "L814"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_44
 ---
 
 # TestAlertsLocalhostEnforcement
 
 ## Connections
-- [[dot-test_alerts_accepted_from_localhost()]] - `method` [EXTRACTED]
-- [[dot-test_alerts_rejected_from_non_localhost()]] - `method` [EXTRACTED]
+- [[.test_alerts_accepted_from_localhost()]] - `method` [EXTRACTED]
+- [[.test_alerts_rejected_from_non_localhost()]] - `method` [EXTRACTED]
 - [[apialerts must reject non-localhost callers (S1 fix).]] - `rationale_for` [EXTRACTED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[StreamHead]] - `uses` [INFERRED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_44

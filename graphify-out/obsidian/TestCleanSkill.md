@@ -1,23 +1,25 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "SkillGuard"
+community: "Community 221"
 location: "L74"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SkillGuard
+  - graphify/INFERRED
+  - community/Community_221
 ---
 
 # TestCleanSkill
 
 ## Connections
-- [[dot-test_clean_skill_allows()]] - `method` [EXTRACTED]
-- [[dot-test_clean_skill_tree_allows()]] - `method` [EXTRACTED]
-- [[dot-test_empty_content_allows()]] - `method` [EXTRACTED]
+- [[.test_clean_skill_allows()]] - `method` [EXTRACTED]
+- [[.test_clean_skill_tree_allows()]] - `method` [EXTRACTED]
+- [[.test_empty_content_allows()]] - `method` [EXTRACTED]
 - [[Recommendation]] - `uses` [INFERRED]
+- [[ScanResult_2]] - `uses` [INFERRED]
 - [[Severity]] - `uses` [INFERRED]
 - [[SkillGuard]] - `uses` [INFERRED]
+- [[SkillScanError]] - `uses` [INFERRED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkillGuard
+#graphify/code #graphify/INFERRED #community/Community_221

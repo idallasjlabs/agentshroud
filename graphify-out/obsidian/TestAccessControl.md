@@ -1,24 +1,26 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "DelegationPrivilege"
+community: "Community 53"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationPrivilege
+  - community/Community_53
 ---
 
 # TestAccessControl
 
 ## Connections
-- [[dot-test_duration_over_max_rejected()]] - `method` [EXTRACTED]
-- [[dot-test_duration_zero_rejected()]] - `method` [EXTRACTED]
-- [[dot-test_non_owner_cannot_delegate()]] - `method` [EXTRACTED]
-- [[dot-test_non_owner_cannot_revoke()]] - `method` [EXTRACTED]
-- [[dot-test_owner_cannot_self_delegate()]] - `method` [EXTRACTED]
+- [[.test_duration_over_max_rejected()]] - `method` [EXTRACTED]
+- [[.test_duration_zero_rejected()]] - `method` [EXTRACTED]
+- [[.test_non_owner_cannot_delegate()]] - `method` [EXTRACTED]
+- [[.test_non_owner_cannot_revoke()]] - `method` [EXTRACTED]
+- [[.test_owner_cannot_self_delegate()]] - `method` [EXTRACTED]
+- [[Delegation]] - `uses` [INFERRED]
 - [[DelegationError]] - `uses` [INFERRED]
+- [[DelegationManager]] - `uses` [INFERRED]
 - [[DelegationPrivilege]] - `uses` [INFERRED]
 - [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationPrivilege
+#graphify/code #graphify/EXTRACTED #community/Community_53

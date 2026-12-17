@@ -1,20 +1,22 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "app"
+community: "Community 44"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app
+  - community/Community_44
 ---
 
 # TestApprovalEndpoints
 
 ## Connections
-- [[dot-test_approval_decision()]] - `method` [EXTRACTED]
-- [[dot-test_approval_queue_list()]] - `method` [EXTRACTED]
+- [[.test_approval_decision()]] - `method` [EXTRACTED]
+- [[.test_approval_queue_list()]] - `method` [EXTRACTED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[StreamHead]] - `uses` [INFERRED]
 - [[Test approval queue endpoints.]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app
+#graphify/code #graphify/EXTRACTED #community/Community_44

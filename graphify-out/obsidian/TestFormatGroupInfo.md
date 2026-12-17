@@ -1,19 +1,22 @@
 ---
 source_file: "gateway/tests/test_collaborator_responses.py"
 type: "code"
-community: "test_collaborator_responses.py"
+community: "Community 12"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_collaborator_responsespy
+  - graphify/INFERRED
+  - community/Community_12
 ---
 
 # TestFormatGroupInfo
 
 ## Connections
-- [[dot-test_shows_admin()]] - `method` [EXTRACTED]
-- [[dot-test_shows_projects()]] - `method` [EXTRACTED]
+- [[.test_shows_admin()]] - `method` [EXTRACTED]
+- [[.test_shows_projects()]] - `method` [EXTRACTED]
+- [[GroupConfig]] - `uses` [INFERRED]
+- [[ProjectConfig]] - `uses` [INFERRED]
+- [[TeamsConfig]] - `uses` [INFERRED]
 - [[test_collaborator_responses.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_collaborator_responsespy
+#graphify/code #graphify/INFERRED #community/Community_12

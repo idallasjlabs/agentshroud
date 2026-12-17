@@ -1,20 +1,24 @@
 ---
 source_file: "gateway/tests/test_approval_stress.py"
 type: "code"
-community: "ApprovalRequest"
+community: "Community 1239"
 location: "L240"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ApprovalRequest
+  - graphify/INFERRED
+  - community/Community_1239
 ---
 
 # TestAutoExpire
 
 ## Connections
-- [[dot-test_double_decide_raises()]] - `method` [EXTRACTED]
-- [[ApprovalRequest]] - `uses` [INFERRED]
+- [[.test_double_decide_raises()]] - `method` [EXTRACTED]
+- [[ApprovalQueue]] - `uses` [INFERRED]
+- [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
+- [[ApprovalQueueItem_3]] - `uses` [INFERRED]
+- [[ApprovalRequest_3]] - `uses` [INFERRED]
+- [[ApprovalStore_1]] - `uses` [INFERRED]
 - [[Auto-expire old requests.]] - `rationale_for` [EXTRACTED]
 - [[test_approval_stress.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
+#graphify/code #graphify/INFERRED #community/Community_1239

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestAuth"
+community: "Community 278"
 location: "L512"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/Community_278
 ---
 
 # Test trust boundaries and privilege escalation prevention.
 
 ## Connections
-- [[TestPrivilegeEscalation_1]] - `rationale_for` [EXTRACTED]
+- [[TestPrivilegeEscalation]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAuth
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

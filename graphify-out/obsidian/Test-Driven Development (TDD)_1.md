@@ -1,20 +1,20 @@
 ---
-source_file: ".agents/skills/i-tdd/README.md"
+source_file: "docker/config/hermes/skills/i-tdd/README.md"
 type: "document"
-community: "Test-Driven Development README"
+community: "Community 637"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Test-Driven_Development_README
+  - community/Community_637
 ---
 
 # Test-Driven Development (TDD)
 
 ## Connections
-- [[dot-agentsskillsi-tddREADME]] - `contains` [EXTRACTED]
-- [[Purpose_125]] - `contains` [EXTRACTED]
-- [[Related Skills_100]] - `contains` [EXTRACTED]
-- [[Usage_118]] - `contains` [EXTRACTED]
+- [[Purpose_70]] - `contains` [EXTRACTED]
+- [[README_75]] - `contains` [EXTRACTED]
+- [[Related Skills_91]] - `contains` [EXTRACTED]
+- [[Usage_93]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Test-Driven_Development_README
+#graphify/document #graphify/EXTRACTED #community/Community_637

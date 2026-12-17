@@ -1,21 +1,24 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "test_observatory_mode.py"
+community: "Community 549"
 location: "L174"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - graphify/INFERRED
+  - community/Community_549
 ---
 
 # TestAutoRevert
 
 ## Connections
-- [[dot-test_auto_revert_restores_enforce()]] - `method` [EXTRACTED]
-- [[dot-test_revert_task_created_on_put()]] - `method` [EXTRACTED]
-- [[dot-test_second_put_cancels_previous_task()]] - `method` [EXTRACTED]
+- [[.test_auto_revert_restores_enforce()]] - `method` [EXTRACTED]
+- [[.test_revert_task_created_on_put()]] - `method` [EXTRACTED]
+- [[.test_second_put_cancels_previous_task()]] - `method` [EXTRACTED]
+- [[KillSwitchConfig]] - `uses` [INFERRED]
+- [[KillSwitchMonitor]] - `uses` [INFERRED]
 - [[ModeRequest]] - `uses` [INFERRED]
+- [[SecurityPipeline]] - `uses` [INFERRED]
 - [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/INFERRED #community/Community_549
