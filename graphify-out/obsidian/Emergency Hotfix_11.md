@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-gg.md"
+source_file: ".opencode/agents/i-mc.md"
 type: "document"
-community: "Community 1341"
-location: "L71"
+community: "Community 954"
+location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1341
+  - community/Community_954
 ---
 
 # Emergency Hotfix
 
 ## Connections
-- [[Skill Git Workflow Guardian (GIT-GUARD)_4]] - `contains` [EXTRACTED]
+- [[GSDE&G Development Master Checklist_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1341
+#graphify/document #graphify/EXTRACTED #community/Community_954

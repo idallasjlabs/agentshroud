@@ -1,28 +1,52 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 3"
-location: "L88"
+community: "Community 54"
+location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_3
+  - community/Community_54
 ---
 
 # EdgeDeps
 
 ## Connections
-- [[.__init__()_121]] - `references` [EXTRACTED]
+- [[.__init__()_12]] - `references` [EXTRACTED]
+- [[Any_13]] - `uses` [INFERRED]
+- [[ApprovalContext]] - `uses` [INFERRED]
+- [[ApprovalDenied]] - `uses` [INFERRED]
+- [[ApprovalPending]] - `uses` [INFERRED]
+- [[Clock_1]] - `uses` [INFERRED]
 - [[EdgeApprovals]] - `uses` [INFERRED]
-- [[EdgeStore]] - `uses` [INFERRED]
+- [[EdgePrincipal_1]] - `uses` [INFERRED]
+- [[EdgeService]] - `uses` [INFERRED]
+- [[EdgeStore_3]] - `uses` [INFERRED]
+- [[Facade_1]] - `uses` [INFERRED]
+- [[FakeFacade]] - `uses` [INFERRED]
+- [[LockdownLevel_1]] - `uses` [INFERRED]
+- [[MemoryTokenStorage]] - `uses` [INFERRED]
+- [[TestAuditRecord]] - `uses` [INFERRED]
+- [[TestCommandCenterStats]] - `uses` [INFERRED]
+- [[TestExpectedDenialLogging]] - `uses` [INFERRED]
+- [[TestMonitorMode]] - `uses` [INFERRED]
+- [[TestObsidianVaultWrites]] - `uses` [INFERRED]
+- [[TestT1ToolAbuse]] - `uses` [INFERRED]
+- [[TestT2Exfiltration]] - `uses` [INFERRED]
+- [[TestT3Writes]] - `uses` [INFERRED]
+- [[TestT4AuthN]] - `uses` [INFERRED]
+- [[TestT9Abuse]] - `uses` [INFERRED]
+- [[TestToolListing]] - `uses` [INFERRED]
+- [[TokenRejected]] - `uses` [INFERRED]
 - [[TokenService]] - `uses` [INFERRED]
-- [[VendorProfile]] - `uses` [INFERRED]
+- [[VendorProfile_3]] - `uses` [INFERRED]
+- [[VendorProfile_2]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
-- [[edge()]] - `uses` [INFERRED]
+- [[edge()_1]] - `calls` [EXTRACTED]
 - [[service.py]] - `imports` [EXTRACTED]
-- [[stack()]] - `uses` [INFERRED]
+- [[stack()]] - `calls` [EXTRACTED]
 - [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_3
+#graphify/code #graphify/INFERRED #community/Community_54

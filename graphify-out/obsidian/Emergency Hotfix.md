@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-mc.md"
+source_file: ".agents/agents/i-gg.md"
 type: "document"
-community: "GSDE&G Development Master Checklist"
-location: "L55"
+community: "Community 1107"
+location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GSDEG_Development_Master_Checklist
+  - community/Community_1107
 ---
 
 # Emergency Hotfix
 
 ## Connections
-- [[GSDE&G Development Master Checklist]] - `contains` [EXTRACTED]
+- [[Skill Git Workflow Guardian (GIT-GUARD)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist
+#graphify/document #graphify/EXTRACTED #community/Community_1107

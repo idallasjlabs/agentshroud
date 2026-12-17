@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Egress Filter Errors.md"
 type: "document"
-community: "Egress Filter Errors"
+community: "Community 1037"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Egress_Filter_Errors
+  - community/Community_1037
 ---
 
 # Egress Filter Errors
@@ -17,6 +17,6 @@ tags:
 - [[HTTP 403 — Egress Blocked]] - `contains` [EXTRACTED]
 - [[Monitor Mode — Egress Not Enforced]] - `contains` [EXTRACTED]
 - [[RFC1918 Blocked]] - `contains` [EXTRACTED]
-- [[Related Notes_15]] - `contains` [EXTRACTED]
+- [[Related Notes_57]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Egress_Filter_Errors
+#graphify/document #graphify/EXTRACTED #community/Community_1037

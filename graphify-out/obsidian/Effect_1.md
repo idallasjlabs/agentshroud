@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md"
+source_file: "docs/vault/04 - Environment Variables/TELEGRAM_API_BASE_URL.md"
 type: "document"
-community: "OPENCLAW_SANDBOX_MODE"
+community: "Community 1165"
 location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OPENCLAW_SANDBOX_MODE
+  - community/Community_1165
 ---
 
 # Effect
 
 ## Connections
-- [[OPENCLAW_DISABLE_HOST_FILESYSTEM_1]] - `contains` [EXTRACTED]
+- [[TELEGRAM_API_BASE_URL_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OPENCLAW_SANDBOX_MODE
+#graphify/document #graphify/EXTRACTED #community/Community_1165

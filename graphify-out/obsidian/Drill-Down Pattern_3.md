@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ux.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 293"
-location: "L227"
+community: "Community 232"
+location: "L230"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_232
 ---
 
 # Drill-Down Pattern
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Dashboard UX_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_293
+#graphify/document #graphify/EXTRACTED #community/Community_232

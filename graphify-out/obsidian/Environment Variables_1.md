@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "AgentShroud Setup Guide"
+community: "Community 1147"
 location: "L698"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Setup_Guide
+  - community/Community_1147
 ---
 
 # Environment Variables
 
 ## Connections
-- [[Multi-Instance Setup]] - `contains` [EXTRACTED]
+- [[Multi-Instance Setup_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Setup_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_1147

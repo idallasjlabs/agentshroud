@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-aws.agent.md"
+source_file: ".omp/agents/aws.md"
 type: "document"
-community: "Community 280"
-location: "L130"
+community: "Community 213"
+location: "L126"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_213
 ---
 
 # EBS Performance Analysis (Critical Pattern)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Decision Framework_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_213

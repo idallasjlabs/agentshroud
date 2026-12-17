@@ -1,91 +1,19 @@
 ---
-source_file: "gateway/security/egress_filter.py"
+source_file: "gateway/proxy/http_proxy.py"
 type: "code"
-community: "EgressFilter"
-location: "L88"
+community: "Community 24"
+location: "L111"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EgressFilter
+  - graphify/INFERRED
+  - community/Community_24
 ---
 
 # EgressFilter
 
 ## Connections
-- [[dot-__init__()_230]] - `references` [EXTRACTED]
-- [[dot-__init__()_79]] - `method` [EXTRACTED]
-- [[dot-_check_impl()]] - `method` [EXTRACTED]
-- [[dot-_is_ipv6()]] - `method` [EXTRACTED]
-- [[dot-_is_private_ip()_1]] - `method` [EXTRACTED]
-- [[dot-_matches_allowlist_domain()]] - `method` [EXTRACTED]
-- [[dot-_matches_ip_list()]] - `method` [EXTRACTED]
-- [[dot-_record()]] - `method` [EXTRACTED]
-- [[dot-check()]] - `method` [EXTRACTED]
-- [[dot-check_async()]] - `method` [EXTRACTED]
-- [[dot-flush_notifications()]] - `method` [EXTRACTED]
-- [[dot-get_log()]] - `method` [EXTRACTED]
-- [[dot-get_policy()]] - `method` [EXTRACTED]
-- [[dot-get_stats()_1]] - `method` [EXTRACTED]
-- [[dot-get_top_destinations()]] - `method` [EXTRACTED]
-- [[dot-grant_timed_approval()]] - `method` [EXTRACTED]
-- [[dot-set_agent_policy()]] - `method` [EXTRACTED]
-- [[dot-set_approval_queue()]] - `method` [EXTRACTED]
-- [[dot-set_event_bus()]] - `method` [EXTRACTED]
-- [[dot-set_notifier()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_9]] - `calls` [EXTRACTED]
-- [[dot-setup_method()_7]] - `calls` [EXTRACTED]
-- [[dot-test_allowed_egress_counts_as_allowed()]] - `calls` [EXTRACTED]
-- [[dot-test_denied_egress_counts_as_blocked()]] - `calls` [EXTRACTED]
-- [[dot-test_deny_all_false()]] - `calls` [EXTRACTED]
-- [[dot-test_denylist_monitor_mode()]] - `calls` [EXTRACTED]
-- [[dot-test_denylist_overrides_allowlist()]] - `calls` [EXTRACTED]
-- [[dot-test_egress_filter_instantiates()]] - `calls` [EXTRACTED]
-- [[dot-test_empty_ports_allows_all()]] - `calls` [EXTRACTED]
-- [[dot-test_enforce_mode_blocks_unknown_domains()]] - `calls` [EXTRACTED]
-- [[dot-test_logging_differences_by_mode()]] - `calls` [EXTRACTED]
-- [[dot-test_monitor_mode_allows_unknown_domains()]] - `calls` [EXTRACTED]
-- [[dot-test_per_agent_policy()]] - `calls` [EXTRACTED]
-- [[dot-test_port_filtering()]] - `calls` [EXTRACTED]
-- [[dot-test_private_ip_blocking()]] - `calls` [EXTRACTED]
-- [[dot-test_url_parsing()]] - `calls` [EXTRACTED]
-- [[dot-test_wildcard_allowlist_matching()]] - `calls` [EXTRACTED]
-- [[AppState]] - `uses` [INFERRED]
-- [[EgressFilterConfig]] - `uses` [INFERRED]
-- [[Filter outbound connections based on allowlists with enforcemonitor modes.]] - `rationale_for` [EXTRACTED]
-- [[HTTPConnectProxy]] - `uses` [INFERRED]
-- [[TestAuditStorePersistence]] - `uses` [INFERRED]
-- [[TestEgressFilter]] - `uses` [INFERRED]
-- [[TestEgressFilterEnforcement]] - `uses` [INFERRED]
-- [[TestEgressSSRF]] - `uses` [INFERRED]
-- [[TestEgressWiringEndToEnd]] - `uses` [INFERRED]
-- [[TestEnforceMode]] - `uses` [INFERRED]
-- [[TestIPRules]] - `uses` [INFERRED]
-- [[TestInteractiveApproval]] - `uses` [INFERRED]
-- [[TestModuleInstantiationInEnforceMode]] - `uses` [INFERRED]
-- [[TestOpenClawResearchDomainsAllowlisted]] - `uses` [INFERRED]
-- [[TestSMTPIMAPPorts]] - `uses` [INFERRED]
-- [[_make_deny_all_filter()]] - `calls` [EXTRACTED]
-- [[_make_filter()]] - `calls` [EXTRACTED]
-- [[_make_full_pipeline()]] - `calls` [EXTRACTED]
-- [[egress_filter()]] - `uses` [INFERRED]
-- [[egress_filter()_1]] - `uses` [INFERRED]
-- [[egress_filter.py]] - `contains` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[http_proxy.py_2]] - `imports` [EXTRACTED]
-- [[lifespan()]] - `uses` [INFERRED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_egress_enforce.py]] - `imports` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports` [EXTRACTED]
-- [[test_egress_filter_flush_without_notifier()]] - `uses` [INFERRED]
-- [[test_egress_filter_no_notification_on_allow()]] - `uses` [INFERRED]
-- [[test_egress_filter_notifies_on_deny()]] - `uses` [INFERRED]
-- [[test_module_stats.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
+- [[.__init__()_41]] - `references` [EXTRACTED]
+- [[WebProxy_1]] - `uses` [INFERRED]
+- [[WebProxyConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressFilter
+#graphify/code #graphify/INFERRED #community/Community_24

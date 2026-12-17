@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/socrates.md"
+source_file: ".github/agents/i-socrates.agent.md"
 type: "document"
-community: "Community 690"
-location: "L30"
+community: "Community 579"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_690
+  - community/Community_579
 ---
 
 # EXPERT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Speaker Definitions_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_690
+#graphify/document #graphify/EXTRACTED #community/Community_579

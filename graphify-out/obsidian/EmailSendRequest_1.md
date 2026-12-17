@@ -1,17 +1,19 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
-type: "document"
-community: "models.py"
-location: "L70"
+source_file: "gateway/ingest_api/routes/forward.py"
+type: "code"
+community: "Community 131"
+location: "L176"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/modelspy
+  - community/Community_131
 ---
 
 # EmailSendRequest
 
 ## Connections
-- [[Model Details]] - `contains` [EXTRACTED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[email_send()]] - `references` [EXTRACTED]
+- [[email_send_owner()]] - `calls` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/modelspy
+#graphify/code #graphify/EXTRACTED #community/Community_131

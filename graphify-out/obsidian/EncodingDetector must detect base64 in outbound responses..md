@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "rationale"
-community: "test_redteam_probes.py"
+community: "Community 75"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/Community_75
 ---
 
 # EncodingDetector must detect base64 in outbound responses.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_encoding_detector_base64_outbound()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/rationale #graphify/EXTRACTED #community/Community_75

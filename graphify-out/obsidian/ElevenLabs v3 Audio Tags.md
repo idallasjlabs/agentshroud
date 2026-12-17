@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/socrates.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 577"
 location: "L90"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_577
 ---
 
 # ElevenLabs v3 Audio Tags
 
 ## Connections
-- [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_577

@@ -1,24 +1,38 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "._check_impl"
+community: "Community 5"
 location: "L36"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_check_impl
+  - graphify/INFERRED
+  - community/Community_5
 ---
 
 # EgressAttempt
 
 ## Connections
-- [[dot-_check_impl()]] - `references` [EXTRACTED]
-- [[dot-_record()]] - `calls` [EXTRACTED]
-- [[dot-check()]] - `references` [EXTRACTED]
-- [[dot-check_async()]] - `references` [EXTRACTED]
-- [[dot-get_log()]] - `references` [EXTRACTED]
+- [[._check_impl()]] - `references` [EXTRACTED]
+- [[._record()_2]] - `references` [EXTRACTED]
+- [[.check()_5]] - `references` [EXTRACTED]
+- [[.check_async()]] - `references` [EXTRACTED]
+- [[.get_log()]] - `references` [EXTRACTED]
+- [[EgressFilter_2]] - `uses` [INFERRED]
+- [[EgressFilterConfig]] - `uses` [INFERRED]
+- [[FakeAuditStore]] - `uses` [INFERRED]
+- [[TestAuditStorePersistence]] - `uses` [INFERRED]
 - [[TestEgressAttempt]] - `uses` [INFERRED]
+- [[TestEgressPolicy]] - `uses` [INFERRED]
+- [[TestEnforceMode]] - `uses` [INFERRED]
+- [[TestIPRules]] - `uses` [INFERRED]
+- [[TestInteractiveApproval]] - `uses` [INFERRED]
+- [[TestLogging]] - `uses` [INFERRED]
+- [[TestMonitorMode_2]] - `uses` [INFERRED]
+- [[TestOpenClawResearchDomainsAllowlisted]] - `uses` [INFERRED]
+- [[TestPerAgentPolicy]] - `uses` [INFERRED]
+- [[TestSMTPIMAPPorts]] - `uses` [INFERRED]
+- [[TestURLParsing]] - `uses` [INFERRED]
 - [[egress_filter.py]] - `contains` [EXTRACTED]
 - [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_check_impl
+#graphify/code #graphify/INFERRED #community/Community_5

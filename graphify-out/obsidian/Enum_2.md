@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "GitGuard"
+community: "Community 1058"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/Community_1058
 ---
 
-# Enum
+# enum
 
 ## Connections
-- [[ThreatLevel]] - `inherits` [EXTRACTED]
-- [[git_guard.py]] - `imports_from` [EXTRACTED]
+- [[mode]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/Community_1058

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "run"
+community: "Community 40"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_40
 ---
 
 # End a user session and optionally clean up their isolated directory.
 
 ## Connections
-- [[dot-end_user_session()]] - `rationale_for` [EXTRACTED]
+- [[.end_user_session()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/archive/SESSION-SUMMARY.md"
+source_file: ".github/copilot-instructions.md"
 type: "document"
-community: "Session Summary - February 14, 2026"
-location: "L453"
+community: "Community 1766"
+location: "L387"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Session_Summary_-_February_14_2026
+  - community/Community_1766
 ---
 
 # Documentation
 
 ## Connections
-- [[Key Metrics]] - `contains` [EXTRACTED]
+- [[11. Hard Guardrails (Non-Negotiables)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Session_Summary_-_February_14_2026
+#graphify/document #graphify/EXTRACTED #community/Community_1766

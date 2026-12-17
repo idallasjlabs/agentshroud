@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 24"
+community: "Community 398"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_398
 ---
 
 # Ed25519PublicKey
@@ -13,4 +14,4 @@ tags:
 ## Connections
 - [[_load_public_key()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_398

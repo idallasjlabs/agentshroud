@@ -1,17 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "docker/README.md"
 type: "document"
-community: "3. Codex CLI (TERTIARY Agent)"
-location: "L312"
+community: "Community 654"
+location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/3_Codex_CLI_TERTIARY_Agent
+  - community/Community_654
 ---
 
 # Documentation
 
 ## Connections
-- [[3. Codex CLI (TERTIARY Agent)]] - `contains` [EXTRACTED]
+- [[Files]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/3_Codex_CLI_TERTIARY_Agent
+#graphify/document #graphify/EXTRACTED #community/Community_654

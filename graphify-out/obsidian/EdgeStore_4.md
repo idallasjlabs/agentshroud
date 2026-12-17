@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "Community 50"
+community: "Community 2909"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_2909
 ---
 
 # EdgeStore
 
 ## Connections
-- [[.__init__()_23]] - `method` [EXTRACTED]
+- [[.__init__()_26]] - `method` [EXTRACTED]
 - [[._one()]] - `method` [EXTRACTED]
 - [[.add_client()]] - `method` [EXTRACTED]
 - [[.add_ticket()]] - `method` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_2909

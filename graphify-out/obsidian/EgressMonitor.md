@@ -1,30 +1,43 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "EgressEvent"
+community: "Community 278"
 location: "L85"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EgressEvent
+  - graphify/INFERRED
+  - community/Community_278
 ---
 
 # EgressMonitor
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_232]] - `calls` [EXTRACTED]
-- [[dot-__init__()_104]] - `method` [EXTRACTED]
-- [[dot-check_anomalies()]] - `method` [EXTRACTED]
-- [[dot-daily_summary()]] - `method` [EXTRACTED]
-- [[dot-get_events()]] - `method` [EXTRACTED]
-- [[dot-record()_1]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_61]] - `calls` [EXTRACTED]
+- [[.__init__()_92]] - `method` [EXTRACTED]
+- [[.check_anomalies()]] - `method` [EXTRACTED]
+- [[.daily_summary()]] - `method` [EXTRACTED]
+- [[.get_events()_1]] - `method` [EXTRACTED]
+- [[.record()_1]] - `method` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
-- [[WebProxy]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestAlertGeneration]] - `uses` [INFERRED]
+- [[TestAnomalyDetection]] - `uses` [INFERRED]
+- [[TestDailySummary]] - `uses` [INFERRED]
+- [[TestEgressMonitorConfig]] - `uses` [INFERRED]
+- [[TestEventRecording]] - `uses` [INFERRED]
+- [[TestSlowDripDetection]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
-- [[monitor()]] - `uses` [INFERRED]
+- [[monitor()]] - `calls` [EXTRACTED]
 - [[test_egress_monitor.py]] - `imports` [EXTRACTED]
-- [[web_proxy.py_2]] - `imports` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressEvent
+#graphify/code #graphify/INFERRED #community/Community_278

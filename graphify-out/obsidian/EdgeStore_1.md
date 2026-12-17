@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "Community 2048"
-location: "L114"
+community: "Community 148"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2048
+  - community/Community_148
 ---
 
 # EdgeStore
 
 ## Connections
-- [[.__init__()_17]] - `references` [EXTRACTED]
+- [[.__init__()_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2048
+#graphify/code #graphify/EXTRACTED #community/Community_148

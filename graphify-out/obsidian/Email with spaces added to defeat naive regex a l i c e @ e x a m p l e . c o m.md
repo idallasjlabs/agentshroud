@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "rationale"
-community: "DifferentialPIIDetector"
+community: "Community 34"
 location: "L305"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/Community_34
 ---
 
 # Email with spaces added to defeat naive regex: a l i c e @ e x a m p l e . c o m
 
 ## Connections
-- [[dot-test_spaced_email_caught_in_tool_result()]] - `rationale_for` [EXTRACTED]
+- [[.test_spaced_email_caught_in_tool_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "Community 70"
+community: "Community 1239"
 location: "L410"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_70
+  - community/Community_1239
 ---
 
 # EnhancedApprovalQueue
@@ -24,4 +24,4 @@ tags:
 - [[_submit_tool_call()]] - `references` [EXTRACTED]
 - [[enhanced_mfa_queue()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_70
+#graphify/code #graphify/INFERRED #community/Community_1239

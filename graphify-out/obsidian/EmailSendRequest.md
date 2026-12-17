@@ -1,24 +1,22 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "ForwardRequest"
+community: "Community 131"
 location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ForwardRequest
+  - community/Community_131
 ---
 
 # EmailSendRequest
 
 ## Connections
-- [[dot-body_not_empty()]] - `method` [EXTRACTED]
-- [[dot-subject_not_empty()]] - `method` [EXTRACTED]
-- [[BaseModel_10]] - `inherits` [EXTRACTED]
-- [[Request to send an email through the gateway (P3 channel ownership). The bot…]] - `rationale_for` [EXTRACTED]
-- [[email_send()]] - `uses` [INFERRED]
-- [[email_send_owner()]] - `uses` [INFERRED]
+- [[.body_not_empty()]] - `method` [EXTRACTED]
+- [[.subject_not_empty()]] - `method` [EXTRACTED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[Request to send an email through the gateway (P3 channel ownership).      The b]] - `rationale_for` [EXTRACTED]
 - [[forward.py]] - `imports` [EXTRACTED]
-- [[ingest_apimodels.py]] - `contains` [EXTRACTED]
+- [[models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ForwardRequest
+#graphify/code #graphify/EXTRACTED #community/Community_131
