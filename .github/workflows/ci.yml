@@ -225,6 +225,13 @@ jobs:
         run: flake8 gateway/ --max-line-length 100 --extend-ignore=E501,E203,E226,E228,E231,E304,E402,E704,E712,E741,W291,W293,W503,F401,F541,F811,F821,F824,F841
 
   benchmark:
+    # Runs after merge (push to main), not on pull requests. GitHub's macOS
+    # runners are scarce: on PRs this job sat queued and was cancelled with no
+    # runner and 0 steps (12-15..12-16, #608/#652/#660), holding merges
+    # for a check that never ran. The arm64/macOS latency baseline (CLAUDE.md
+    # section 7.9) is still enforced on every main commit, so a regression is
+    # caught on the merge that introduced it.
+    if: github.event_name != 'pull_request'
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7
