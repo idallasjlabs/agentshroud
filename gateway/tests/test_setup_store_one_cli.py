@@ -84,3 +84,90 @@ def test_dispatch_accepts_the_name_argument(tmp_path):
     assert out.returncode == 2
     assert "Unknown argument" not in out.stderr
     assert "no_such_secret" in out.stderr
+
+
+# ---------------------------------------------------------------------------
+# get_secret: an exact 1Password mapping beats a stale Keychain copy
+# ---------------------------------------------------------------------------
+# Found 2026-12-15 (the PodcastIndex key): the owner replaced a key in
+# 1Password, but get_secret() checks the Keychain first, so extract kept
+# writing the old copy. For a secret with an exact op_ref_for() mapping,
+# 1Password is the source of truth whenever it is reachable, and the Keychain
+# copy is refreshed. With 1Password unreachable (headless, not signed in)
+# the Keychain still answers, so unattended runs keep working.
+
+
+def _cascade(tmp_path: Path, name: str, *, keychain: str, op_up: bool, op_value: str = ""):
+    stored = tmp_path / "kc-stores.log"
+    script = (
+        f'. "{SETUP}"; '
+        "uname() { echo Darwin; }; "
+        "ensure_keychain() { :; }; "
+        f"keychain_get() {{ printf '%s' '{keychain}'; }}; "
+        f"keychain_store() {{ printf '%s=%s\\n' \"$1\" \"$2\" >> '{stored}'; }}; "
+        "op() { :; }; "
+        'op_bounded() { case "$1" in '
+        f"account) {'return 0' if op_up else 'return 1'} ;; "
+        f"read) printf '%s' '{op_value}' ;; "
+        "item) printf '%s' 'FUZZY-ITEM-VALUE' ;; "
+        "esac; }; "
+        f"get_secret {name}"
+    )
+    out = subprocess.run(
+        ["bash", "-c", script],
+        capture_output=True,
+        text=True,
+        env={"PATH": "/usr/bin:/bin:/opt/homebrew/bin", "HOME": str(tmp_path)},
+        check=False,
+    )
+    stores = stored.read_text().splitlines() if stored.exists() else []
+    out.stdout = out.stdout.rstrip("\n")  # get_secret echoes the value with a newline
+    return out, stores
+
+
+def test_mapped_secret_prefers_1password_over_stale_keychain(tmp_path):
+    out, stores = _cascade(
+        tmp_path, "feedbin_password", keychain="OLD-KC", op_up=True, op_value="NEW-OP"
+    )
+    assert out.returncode == 0, out.stderr
+    assert out.stdout == "NEW-OP"
+    assert stores == ["feedbin_password=NEW-OP"], "the stale Keychain copy must be refreshed"
+
+
+def test_refresh_never_prints_either_value(tmp_path):
+    out, _ = _cascade(
+        tmp_path, "feedbin_password", keychain="OLD-KC", op_up=True, op_value="NEW-OP"
+    )
+    assert "OLD-KC" not in out.stderr and "NEW-OP" not in out.stderr
+    assert "feedbin_password" in out.stderr, "the refresh must be reported by name"
+
+
+def test_matching_keychain_copy_is_not_rewritten(tmp_path):
+    out, stores = _cascade(
+        tmp_path, "feedbin_password", keychain="SAME", op_up=True, op_value="SAME"
+    )
+    assert out.stdout == "SAME"
+    assert stores == []
+
+
+def test_mapped_secret_falls_back_to_keychain_when_1password_unreachable(tmp_path):
+    out, stores = _cascade(
+        tmp_path, "feedbin_password", keychain="OLD-KC", op_up=False, op_value="NEW-OP"
+    )
+    assert out.stdout == "OLD-KC"
+    assert stores == []
+
+
+def test_mapped_secret_keeps_keychain_when_1password_read_is_empty(tmp_path):
+    out, stores = _cascade(tmp_path, "feedbin_password", keychain="OLD-KC", op_up=True, op_value="")
+    assert out.stdout == "OLD-KC"
+    assert stores == []
+
+
+def test_unmapped_secret_still_reads_keychain_first(tmp_path):
+    """Only an EXACT ref may override the Keychain. The fuzzy per-host item
+    lookup once returned a masked-field placeholder (2026-09-16), so it must
+    never replace a Keychain value."""
+    out, stores = _cascade(tmp_path, "openai_api_key", keychain="KC-VALUE", op_up=True)
+    assert out.stdout == "KC-VALUE"
+    assert stores == []

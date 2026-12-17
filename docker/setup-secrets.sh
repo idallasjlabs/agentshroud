@@ -170,25 +170,37 @@ op_bounded() {
     fi
 }
 
-op_get() {
-    local name="$1"
-    command -v op &>/dev/null || return 0
-    # op_get runs in a $(...) subshell per secret, so "op is down" is kept in
-    # OP_STATE_DIR (set by dispatch) to pay the timeout once per run, not once
-    # per secret (2026-11-16 prod: extract hung 07:26-09:08).
-    [[ -n "${OP_STATE_DIR:-}" && -e "$OP_STATE_DIR/unavailable" ]] && return 0
+# op_available: is 1Password signed in and answering? Runs in a $(...)
+# subshell per secret, so "op is down" is kept in OP_STATE_DIR (set by
+# dispatch) to pay the timeout once per run, not once per secret (2026-11-16
+# prod: extract hung 07:26-09:08).
+op_available() {
+    command -v op &>/dev/null || return 1
+    [[ -n "${OP_STATE_DIR:-}" && -e "$OP_STATE_DIR/unavailable" ]] && return 1
     if ! op_bounded account list &>/dev/null; then
         [[ -n "${OP_STATE_DIR:-}" ]] && : > "$OP_STATE_DIR/unavailable"
-        return 0
+        return 1
     fi
+}
 
-    local val ref
+# op_get_exact NAME: the value behind NAME's exact op_ref_for() mapping, or
+# nothing (no mapping, 1Password unreachable, or an empty read).
+op_get_exact() {
+    local name="$1" ref
+    ref="$(op_ref_for "$name")" || return 0
+    op_available || return 0
+    op_bounded read "$ref" 2>/dev/null || true
+}
+
+op_get() {
+    local name="$1"
+    op_available || return 0
+
+    local val
     # Dedicated-item refs first — these are exact, so prefer them over the
     # fuzzy field-name guessing below.
-    if ref="$(op_ref_for "$name")"; then
-        val=$(op_bounded read "$ref" 2>/dev/null || true)
-        [[ -n "$val" ]] && { echo "$val"; return; }
-    fi
+    val="$(op_get_exact "$name")"
+    [[ -n "$val" ]] && { echo "$val"; return; }
 
     local item="${AGENTSHROUD_OP_ITEM:-AgentShroud - $(hostname -s) [$(id -un)]}"
     # Try exact canonical name.
@@ -238,9 +250,32 @@ store_secret() {
 
 # get_secret cascades through all tiers: Keychain → secret-tool → 1Password → file.
 # This order guarantees prompt-free reads over SSH once the Keychain is populated.
+#
+# Exception, Tier 0: a secret with an EXACT op_ref_for() mapping reads
+# 1Password first whenever it is reachable, and refreshes a differing Keychain
+# copy. Otherwise a key replaced in 1Password stays hidden behind the old
+# Keychain copy forever (2026-12-15: the PodcastIndex key). Unreachable
+# 1Password (headless, not signed in) falls through to the Keychain as before.
+# The fuzzy per-host item lookup never gets this precedence: it once returned
+# a masked-field placeholder instead of a value (2026-09-16).
 get_secret() {
     local name="$1"
-    local val
+    local val kc
+
+    # Tier 0: exact 1Password mapping, when 1Password answers.
+    val="$(op_get_exact "$name")"
+    if [[ -n "$val" ]]; then
+        if [[ "$(uname)" == "Darwin" ]]; then
+            ensure_keychain
+            kc="$(keychain_get "$name")"
+            if [[ "$kc" != "$val" ]]; then
+                keychain_store "$name" "$val" \
+                    && echo "  [refreshed] ${name}: Keychain copy updated from 1Password (value not shown)" >&2
+            fi
+        fi
+        echo "$val"
+        return
+    fi
 
     # Tier 1: macOS dedicated Keychain (always unlocked, no TTY needed).
     if [[ "$(uname)" == "Darwin" ]]; then
