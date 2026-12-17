@@ -1,27 +1,21 @@
 ---
-source_file: "gateway/soc/router.py"
+source_file: "gateway/web/api.py"
 type: "code"
-community: "soc/router.py"
-location: "L632"
+community: "Community 22"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_22
 ---
 
 # stop_service()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[AuditResult]] - `uses` [INFERRED]
-- [[JSONResponse_1]] - `references` [EXTRACTED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[ServiceActionRequest]] - `references` [EXTRACTED]
-- [[ServiceManager]] - `uses` [INFERRED]
-- [[_confirmation_required()]] - `calls` [EXTRACTED]
-- [[_log_audit()]] - `calls` [EXTRACTED]
-- [[post_9]] - `references` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[HTTPException]] - `calls` [INFERRED]
+- [[Stop a specific service container.]] - `rationale_for` [EXTRACTED]
+- [[_get_engine()]] - `calls` [EXTRACTED]
+- [[_validate_service_name()]] - `calls` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_22

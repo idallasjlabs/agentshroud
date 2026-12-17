@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/telegram.sh"
 type: "code"
-community: "telegram.sh"
+community: "Community 1986"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/telegramsh
+  - community/Community_1986
 ---
 
 # telegram.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[telegram.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/telegramsh
+#graphify/code #graphify/EXTRACTED #community/Community_1986

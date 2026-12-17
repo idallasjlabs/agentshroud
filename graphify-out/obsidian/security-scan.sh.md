@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-scan.sh"
 type: "code"
-community: "Community 1990"
+community: "Community 1195"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1990
+  - community/Community_1195
 ---
 
 # security-scan.sh
@@ -20,4 +20,4 @@ tags:
 - [[run_trivy()]] - `defines` [EXTRACTED]
 - [[security-scan.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1990
+#graphify/code #graphify/EXTRACTED #community/Community_1195

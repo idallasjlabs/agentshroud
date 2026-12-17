@@ -1,26 +1,24 @@
 ---
 source_file: "gateway/skills/scan.py"
 type: "code"
-community: "ScanResult"
+community: "Community 221"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ScanResult
+  - community/Community_221
 ---
 
 # scan.py
 
 ## Connections
 - [[Recommendation]] - `imports` [EXTRACTED]
-- [[ScanResult_1]] - `imports` [EXTRACTED]
+- [[ScanResult_2]] - `imports` [EXTRACTED]
 - [[SkillGuard]] - `imports` [EXTRACTED]
-- [[SkillGuard preflight CLI — ``python -m gateway.skills.scan source``…]] - `rationale_for` [EXTRACTED]
 - [[SkillsManifest]] - `imports` [EXTRACTED]
 - [[_build_tree()]] - `contains` [EXTRACTED]
 - [[_print_findings()]] - `contains` [EXTRACTED]
-- [[main()_21]] - `contains` [EXTRACTED]
-- [[skill_guard.py]] - `imports_from` [EXTRACTED]
+- [[main()_15]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ScanResult
+#graphify/code #graphify/EXTRACTED #community/Community_221

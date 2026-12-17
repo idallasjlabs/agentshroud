@@ -1,12 +1,12 @@
 ---
 source_file: ".cursor/agents/socrates.md"
 type: "document"
-community: "Community 1081"
+community: "Community 583"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1081
+  - community/Community_583
 ---
 
 # socrates.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Socrates — Dialogue Architect_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1081
+#graphify/document #graphify/EXTRACTED #community/Community_583

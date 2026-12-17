@@ -1,18 +1,17 @@
 ---
 source_file: "docs/vault/03 - Configuration/ssh-config.md"
 type: "document"
-community: "SSH Config"
+community: "Community 1269"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SSH_Config
+  - community/Community_1269
 ---
 
 # ssh-config.md
 
 ## Connections
 - [[SSH Config]] - `contains` [EXTRACTED]
-- [[Startup Sequence_1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SSH_Config
+#graphify/document #graphify/EXTRACTED #community/Community_1269

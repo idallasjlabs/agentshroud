@@ -1,21 +1,20 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 24"
-location: "L238"
+community: "Community 54"
+location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_54
 ---
 
 # store_canaries()
 
 ## Connections
-- [[EdgeStore]] - `uses` [INFERRED]
+- [[EdgeStore_3]] - `references` [EXTRACTED]
 - [[Stable per-install canary values, created once and kept in the edge store.]] - `rationale_for` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[service.py]] - `contains` [EXTRACTED]
-- [[test_builds_with_everything_enabled()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_54

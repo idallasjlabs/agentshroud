@@ -1,13 +1,13 @@
 ---
 source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
-community: "start-agentshroud.sh (OpenClaw entrypoint)"
+community: "Community 2577"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/start-agentshroudsh_OpenClaw_entrypoint
+  - community/Community_2577
 ---
 
 # start-agentshroud.sh (OpenClaw entrypoint)
 
-#graphify/code #graphify/EXTRACTED #community/start-agentshroudsh_OpenClaw_entrypoint
+#graphify/code #graphify/EXTRACTED #community/Community_2577

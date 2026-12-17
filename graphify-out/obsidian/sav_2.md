@@ -1,12 +1,12 @@
 ---
 source_file: ".omp/agents/sav.md"
 type: "document"
-community: "Community 359"
+community: "Community 245"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_359
+  - community/Community_245
 ---
 
 # sav.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[System Audit Vault (Obsidian)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_359
+#graphify/document #graphify/EXTRACTED #community/Community_245

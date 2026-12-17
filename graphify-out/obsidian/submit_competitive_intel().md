@@ -1,23 +1,22 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "api.py"
+community: "Community 22"
 location: "L1164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # submit_competitive_intel()
 
 ## Connections
-- [[DraftEntry]] - `uses` [INFERRED]
+- [[DraftEntry]] - `calls` [EXTRACTED]
 - [[IntelDraftRequest]] - `references` [EXTRACTED]
-- [[Verify and persist a draft competitive-intel report (SCRUM-75). Each draft…]] - `rationale_for` [EXTRACTED]
+- [[Verify and persist a draft competitive-intel report (SCRUM-75).      Each draft]] - `rationale_for` [EXTRACTED]
 - [[_intel_store()]] - `calls` [EXTRACTED]
 - [[_intel_verifier()]] - `calls` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
-- [[post_4]] - `references` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_22

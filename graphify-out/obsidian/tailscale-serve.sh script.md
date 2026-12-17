@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/tailscale-serve.sh"
 type: "code"
-community: "tailscale-serve.sh"
+community: "Community 889"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tailscale-servesh
+  - community/Community_889
 ---
 
 # tailscale-serve.sh script
@@ -23,4 +23,4 @@ tags:
 - [[edge_validate_ports()]] - `calls` [EXTRACTED]
 - [[tailscale-serve.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tailscale-servesh
+#graphify/code #graphify/EXTRACTED #community/Community_889

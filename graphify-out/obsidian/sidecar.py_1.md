@@ -1,24 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/sidecar.py.md"
 type: "document"
-community: "sidecar.py"
-location: "L10"
+community: "Community 1021"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/sidecarpy
+  - community/Community_1021
 ---
 
-# sidecar.py
+# sidecar.py.md
 
 ## Connections
-- [[Configuration  Environment Variables_6]] - `contains` [EXTRACTED]
-- [[Function Details_7]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_8]] - `contains` [EXTRACTED]
-- [[Purpose_11]] - `contains` [EXTRACTED]
-- [[Related_9]] - `contains` [EXTRACTED]
-- [[Responsibilities_9]] - `contains` [EXTRACTED]
-- [[Security Limitation Warning]] - `contains` [EXTRACTED]
-- [[sidecar.py]] - `contains` [EXTRACTED]
+- [[sidecar.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/sidecarpy
+#graphify/document #graphify/EXTRACTED #community/Community_1021

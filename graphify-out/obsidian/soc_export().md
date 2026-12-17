@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "ingest_api/main.py"
-location: "L2510"
+community: "Community 1007"
+location: "L2516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/mainpy
+  - community/Community_1007
 ---
 
 # soc_export()
 
 ## Connections
-- [[AuditExportConfig]] - `uses` [INFERRED]
-- [[AuditExporter]] - `uses` [INFERRED]
+- [[AuditExportConfig_1]] - `calls` [EXTRACTED]
+- [[AuditExporter]] - `calls` [EXTRACTED]
 - [[AuthRequired]] - `references` [EXTRACTED]
 - [[Export tamper-evident audit events in SOCSIEM formats.]] - `rationale_for` [EXTRACTED]
-- [[get]] - `references` [EXTRACTED]
-- [[ingest_apimain.py]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy
+#graphify/code #graphify/EXTRACTED #community/Community_1007

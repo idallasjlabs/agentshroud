@@ -1,13 +1,13 @@
 ---
 source_file: "CHANGELOG.md"
 type: "rationale"
-community: "scripts/check-vendor-compat.sh — A2A JSON-RPC smoke check"
+community: "Community 2382"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scripts/check-vendor-compatsh__A2A_JSON-RPC_smoke_check
+  - community/Community_2382
 ---
 
 # scripts/check-vendor-compat.sh — A2A JSON-RPC smoke check
 
-#graphify/rationale #graphify/EXTRACTED #community/scripts/check-vendor-compatsh__A2A_JSON-RPC_smoke_check
+#graphify/rationale #graphify/EXTRACTED #community/Community_2382

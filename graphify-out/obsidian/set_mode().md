@@ -1,25 +1,19 @@
 ---
-source_file: "gateway/web/api.py"
+source_file: "gateway/cli/main.py"
 type: "code"
-community: "test_observatory_mode.py"
-location: "L242"
+community: "Community 72"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/Community_72
 ---
 
 # set_mode()
 
 ## Connections
-- [[dot-test_auto_revert_restores_enforce()]] - `calls` [EXTRACTED]
-- [[dot-test_revert_task_created_on_put()]] - `calls` [EXTRACTED]
-- [[dot-test_second_put_cancels_previous_task()]] - `calls` [EXTRACTED]
-- [[ModeRequest]] - `references` [EXTRACTED]
-- [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - `rationale_for` [EXTRACTED]
-- [[_auto_revert()]] - `contains` [EXTRACTED]
-- [[api.py_2]] - `contains` [EXTRACTED]
-- [[put_2]] - `references` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
+- [[Set collaboration mode for a group.]] - `rationale_for` [EXTRACTED]
+- [[_output()]] - `calls` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/Community_72

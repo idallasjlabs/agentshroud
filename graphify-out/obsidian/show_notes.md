@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/athena.md"
 type: "document"
-community: "Athena — Knowledge Distiller"
+community: "Community 935"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/Community_935
 ---
 
 # show_notes.md
 
 ## Connections
-- [[Output Format_6]] - `contains` [EXTRACTED]
+- [[Output Format]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/document #graphify/EXTRACTED #community/Community_935

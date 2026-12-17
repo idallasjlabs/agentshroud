@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "Community 71"
 location: "L3235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/Community_71
 ---
 
 # soc_websocket()
 
 ## Connections
-- [[socrouter.py]] - `contains` [EXTRACTED]
-- [[websocket_7]] - `references` [EXTRACTED]
+- [[WebSocket_5]] - `references` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_71

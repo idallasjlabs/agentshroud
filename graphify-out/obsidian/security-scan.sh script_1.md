@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/security-scan.sh"
 type: "code"
-community: "scripts/security-scan.sh"
+community: "Community 1529"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scripts/security-scansh
+  - community/Community_1529
 ---
 
 # security-scan.sh script
@@ -15,8 +15,8 @@ tags:
 - [[error()]] - `calls` [EXTRACTED]
 - [[info()_1]] - `calls` [EXTRACTED]
 - [[require_tool()]] - `calls` [EXTRACTED]
-- [[scriptssecurity-scan.sh]] - `contains` [EXTRACTED]
+- [[security-scan.sh_1]] - `contains` [EXTRACTED]
 - [[success()]] - `calls` [EXTRACTED]
-- [[warn()_3]] - `calls` [EXTRACTED]
+- [[warn()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scripts/security-scansh
+#graphify/code #graphify/EXTRACTED #community/Community_1529

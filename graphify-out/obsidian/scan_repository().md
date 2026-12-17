@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "GitGuard"
+community: "Community 403"
 location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GitGuard
+  - community/Community_403
 ---
 
 # scan_repository()
 
 ## Connections
-- [[dot-test_scan_repository_default_enforce()]] - `indirect_call` [INFERRED]
+- [[.scan_git_repository()]] - `calls` [EXTRACTED]
 - [[Convenience function to scan a repository.]] - `rationale_for` [EXTRACTED]
-- [[GitGuard]] - `calls` [EXTRACTED]
+- [[GitGuard]] - `references` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
 - [[test_round2_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GitGuard
+#graphify/code #graphify/EXTRACTED #community/Community_403

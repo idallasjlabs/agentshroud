@@ -1,18 +1,17 @@
 ---
 source_file: "voice_gateway/stt.py"
 type: "code"
-community: "test_voice_stt_model_ab.py"
+community: "Community 142"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_stt_model_abpy
+  - community/Community_142
 ---
 
 # stt.py
 
 ## Connections
-- [[Speech-to-Text using faster-whisper (local CPU inference).]] - `rationale_for` [EXTRACTED]
 - [[_get_model()]] - `contains` [EXTRACTED]
 - [[_resolve_model_size()]] - `contains` [EXTRACTED]
 - [[record_transcription_latency()]] - `contains` [EXTRACTED]
@@ -23,4 +22,4 @@ tags:
 - [[test_voice_stt_model_ab.py]] - `imports` [EXTRACTED]
 - [[transcribe()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy
+#graphify/code #graphify/EXTRACTED #community/Community_142

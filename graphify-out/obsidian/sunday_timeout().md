@@ -1,18 +1,17 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "sunday-scan.sh"
+community: "Community 1497"
 location: "L1406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sunday-scansh
+  - community/Community_1497
 ---
 
 # sunday_timeout()
 
 ## Connections
-- [[_sunday_trivy_json()]] - `calls` [EXTRACTED]
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 - [[sunday_docker_conns()]] - `calls` [EXTRACTED]
 - [[sunday_ensure_vm_network()]] - `calls` [EXTRACTED]
@@ -21,4 +20,4 @@ tags:
 - [[sunday_vm_http_code()]] - `calls` [EXTRACTED]
 - [[sunday_wait_docker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sunday-scansh
+#graphify/code #graphify/EXTRACTED #community/Community_1497

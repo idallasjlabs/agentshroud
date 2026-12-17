@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/i-security-reviewer.md"
+source_file: ".omp/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 2114"
-location: "L8"
+community: "Community 1890"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2114
+  - community/Community_1890
 ---
 
 # security-reviewer
 
 ## Connections
-- [[.cursoragentsi-security-reviewer]] - `contains` [EXTRACTED]
+- [[i-security-reviewer_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2114
+#graphify/document #graphify/EXTRACTED #community/Community_1890

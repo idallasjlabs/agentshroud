@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "Community 50"
+community: "Community 2909"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_2909
 ---
 
 # store.py
@@ -15,4 +15,4 @@ tags:
 - [[EdgeStore_4]] - `contains` [EXTRACTED]
 - [[_h()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_2909

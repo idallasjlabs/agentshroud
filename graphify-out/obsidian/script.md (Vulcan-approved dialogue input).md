@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/openclaw/skills/i-apollo/SKILL.md"
 type: "concept"
-community: "script.md (Vulcan-approved dialogue input)"
+community: "Community 2564"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/scriptmd_Vulcan-approved_dialogue_input
+  - community/Community_2564
 ---
 
 # script.md (Vulcan-approved dialogue input)
 
-#graphify/concept #graphify/EXTRACTED #community/scriptmd_Vulcan-approved_dialogue_input
+#graphify/concept #graphify/EXTRACTED #community/Community_2564

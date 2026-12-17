@@ -12,6 +12,6 @@ tags:
 # show_notes.md
 
 ## Connections
-- [[Output Format_89]] - `contains` [EXTRACTED]
+- [[Output Format_98]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_1074
