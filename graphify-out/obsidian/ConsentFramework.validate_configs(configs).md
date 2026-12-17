@@ -12,6 +12,6 @@ tags:
 # ConsentFramework.validate_configs(configs)
 
 ## Connections
-- [[Function Details_44]] - `contains` [EXTRACTED]
+- [[Function Details_31]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_904

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/pytest.ini.md"
+source_file: ".agents/agents/sec-offense.md"
 type: "document"
-community: "pytest.ini"
-location: "L42"
+community: "Community 576"
+location: "L325"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pytestini
+  - community/Community_576
 ---
 
 # Coverage Requirements
 
 ## Connections
-- [[pytest.ini_1]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pytestini
+#graphify/document #graphify/EXTRACTED #community/Community_576

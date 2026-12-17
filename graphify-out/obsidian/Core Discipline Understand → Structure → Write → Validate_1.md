@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-tw.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
-location: "L14"
+community: "Community 420"
+location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/Community_420
 ---
 
 # Core Discipline: Understand → Structure → Write → Validate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Technical Writer (TW)_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/Community_420

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "rationale"
-community: "_patch_urlopen"
+community: "Community 1394"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/Community_1394
 ---
 
 # Context-manager stand-in for the object urlopen() yields.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeHTTPResponse]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/rationale #graphify/EXTRACTED #community/Community_1394

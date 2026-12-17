@@ -1,32 +1,19 @@
 ---
-source_file: "gateway/runtime/engine.py"
+source_file: "gateway/runtime/apple_engine.py"
 type: "code"
-community: "DockerEngine"
-location: "L17"
+community: "Community 106"
+location: "L121"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/DockerEngine
+  - graphify/INFERRED
+  - community/Community_106
 ---
 
 # ContainerInfo
 
 ## Connections
-- [[dot-ps()]] - `references` [EXTRACTED]
-- [[dot-ps()_1]] - `references` [EXTRACTED]
-- [[dot-ps()_2]] - `references` [EXTRACTED]
-- [[dot-ps()_3]] - `references` [EXTRACTED]
-- [[dot-test_defaults()]] - `calls` [EXTRACTED]
-- [[dot-test_with_data()]] - `calls` [EXTRACTED]
-- [[AppleContainerEngine]] - `uses` [INFERRED]
-- [[DockerEngine]] - `uses` [INFERRED]
-- [[Lightweight container metadata returned by psinspect.]] - `rationale_for` [EXTRACTED]
-- [[PodmanEngine]] - `uses` [INFERRED]
-- [[TestContainerInfo]] - `uses` [INFERRED]
-- [[apple_engine.py]] - `imports` [EXTRACTED]
-- [[docker_engine.py]] - `imports` [EXTRACTED]
-- [[engine.py]] - `contains` [EXTRACTED]
-- [[podman_engine.py]] - `imports` [EXTRACTED]
-- [[test_runtime_engines.py]] - `imports` [EXTRACTED]
+- [[.ps()]] - `references` [EXTRACTED]
+- [[ContainerEngine_2]] - `uses` [INFERRED]
+- [[ContainerInfo_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/DockerEngine
+#graphify/code #graphify/INFERRED #community/Community_106

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-icloud.agent.md"
+source_file: "docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md"
 type: "document"
-community: "iCloud Services"
-location: "L130"
+community: "Community 601"
+location: "L70"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/Community_601
 ---
 
 # Configuration
 
 ## Connections
-- [[iCloud Services_6]] - `contains` [EXTRACTED]
+- [[alert_dispatcher.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services
+#graphify/document #graphify/EXTRACTED #community/Community_601

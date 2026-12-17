@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-ux.md"
+source_file: "docker/config/hermes/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 304"
-location: "L15"
+community: "Community 295"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_295
 ---
 
 # Core Discipline: Discover → Define → Design → Validate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill UX Expert (UX)_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_304
+#graphify/document #graphify/EXTRACTED #community/Community_295

@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-tdd.md"
+source_file: ".omp/agents/i-tdd.md"
 type: "document"
-community: "Community 1047"
+community: "Community 891"
 location: "L15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1047
+  - community/Community_891
 ---
 
 # Core Discipline: Red → Green → Refactor
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Test-Driven Development (TDD)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1047
+#graphify/document #graphify/EXTRACTED #community/Community_891

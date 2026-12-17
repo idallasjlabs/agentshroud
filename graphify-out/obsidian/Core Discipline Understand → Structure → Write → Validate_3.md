@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-tw.md"
+source_file: ".github/agents/i-tw.agent.md"
 type: "document"
-community: "Community 422"
-location: "L14"
+community: "Community 361"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_361
 ---
 
 # Core Discipline: Understand → Structure → Write → Validate
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Technical Writer (TW)_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_422
+#graphify/document #graphify/EXTRACTED #community/Community_361

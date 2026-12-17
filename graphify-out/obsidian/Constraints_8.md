@@ -1,17 +1,17 @@
 ---
-source_file: ".opencode/agents/i-pr.md"
+source_file: "docs/planning/redteam/00-information-disclosure.md"
 type: "document"
-community: "Skill: Pull Request (PR) Generator"
-location: "L50"
+community: "Community 1123"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_Pull_Request_PR_Generator
+  - community/Community_1123
 ---
 
 # Constraints
 
 ## Connections
-- [[Skill Pull Request (PR) Generator_7]] - `contains` [EXTRACTED]
+- [[Add information filtering to prevent agent self-disclosure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator
+#graphify/document #graphify/EXTRACTED #community/Community_1123

@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ti.md"
+source_file: ".omp/agents/i-ti.md"
 type: "document"
-community: "Community 534"
-location: "L15"
+community: "Community 445"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_534
+  - community/Community_445
 ---
 
 # Core Discipline: Understand → Diagram → Validate → Export
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Technical Illustrator (TI)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_534
+#graphify/document #graphify/EXTRACTED #community/Community_445

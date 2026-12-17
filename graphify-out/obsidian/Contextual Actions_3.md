@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-ux.md"
+source_file: ".github/agents/i-ux.agent.md"
 type: "document"
-community: "Community 293"
-location: "L98"
+community: "Community 232"
+location: "L101"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_232
 ---
 
 # Contextual Actions
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Interaction Design Patterns_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_293
+#graphify/document #graphify/EXTRACTED #community/Community_232

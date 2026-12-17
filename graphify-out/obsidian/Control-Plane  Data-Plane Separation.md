@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/HEXSTRIKE_PROXY_PLAN.md"
 type: "rationale"
-community: "Control-Plane / Data-Plane Separation"
+community: "Community 2094"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Control-Plane_/_Data-Plane_Separation
+  - community/Community_2094
 ---
 
 # Control-Plane / Data-Plane Separation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[HexStrike MCP Proxy Plan]] - `implements` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Control-Plane_/_Data-Plane_Separation
+#graphify/rationale #graphify/EXTRACTED #community/Community_2094

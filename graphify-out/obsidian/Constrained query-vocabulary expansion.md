@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/skills/graphify/references/query.md"
 type: "rationale"
-community: "Constrained query-vocabulary expansion"
+community: "Community 2121"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Constrained_query-vocabulary_expansion
+  - community/Community_2121
 ---
 
 # Constrained query-vocabulary expansion
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[save-result Feedback Loop]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Constrained_query-vocabulary_expansion
+#graphify/rationale #graphify/EXTRACTED #community/Community_2121

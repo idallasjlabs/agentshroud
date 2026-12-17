@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_security_audit_advanced.py"
 type: "rationale"
-community: "TestAuth"
+community: "Community 278"
 location: "L556"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestAuth
+  - community/Community_278
 ---
 
 # Consent framework should be available for gating.
 
 ## Connections
-- [[dot-test_consent_required_for_sensitive_ops()]] - `rationale_for` [EXTRACTED]
+- [[.test_consent_required_for_sensitive_ops()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestAuth
+#graphify/rationale #graphify/EXTRACTED #community/Community_278

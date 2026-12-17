@@ -1,17 +1,17 @@
 ---
-source_file: "docker/QUICKSTART.md"
+source_file: "docs/operations/raspberry-pi.md"
 type: "document"
-community: "AgentShroud Phase 3 - Quick Start Guide"
-location: "L234"
+community: "Community 597"
+location: "L137"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/Community_597
 ---
 
 # Container Won't Start
 
 ## Connections
-- [[Troubleshooting_63]] - `contains` [EXTRACTED]
+- [[Troubleshooting_39]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_597

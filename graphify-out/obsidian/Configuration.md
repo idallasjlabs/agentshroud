@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
+source_file: "skills/openclaw/himalaya/references/configuration.md"
 type: "document"
-community: "ADR-009: Enforce-by-Default Security Philosophy"
-location: "L51"
+community: "Community 672"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ADR-009_Enforce-by-Default_Security_Philosophy
+  - community/Community_672
 ---
 
-# Configuration
+# configuration.md
 
 ## Connections
-- [[Decision_2]] - `contains` [EXTRACTED]
+- [[Himalaya Configuration Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ADR-009_Enforce-by-Default_Security_Philosophy
+#graphify/document #graphify/EXTRACTED #community/Community_672

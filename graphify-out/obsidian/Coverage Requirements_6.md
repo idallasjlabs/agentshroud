@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-sec-offense.agent.md"
+source_file: "docker/config/hermes/skills/i-sec-offense/SKILL.md"
 type: "document"
-community: "Community 720"
-location: "L328"
+community: "Community 694"
+location: "L323"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/Community_694
 ---
 
 # Coverage Requirements
 
 ## Connections
-- [[Writing Exploit Tests_5]] - `contains` [EXTRACTED]
+- [[Writing Exploit Tests_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/Community_694

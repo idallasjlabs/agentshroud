@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/cron/prompts/collaborator-report-morning.txt"
 type: "concept"
-community: "Report Delivery Format Instructions"
+community: "Community 536"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Report_Delivery_Format_Instructions
+  - community/Community_536
 ---
 
 # Contributor Log Read Path (gateway-data primary, memory fallback)
@@ -15,4 +15,4 @@ tags:
 - [[Collaborator Report (Morning) Cron Prompt]] - `shares_data_with` [EXTRACTED]
 - [[Collaborator Report - Evening Job]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Report_Delivery_Format_Instructions
+#graphify/concept #graphify/EXTRACTED #community/Community_536

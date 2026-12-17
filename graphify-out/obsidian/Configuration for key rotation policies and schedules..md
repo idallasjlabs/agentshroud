@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "rationale"
-community: "KeyRotationManager"
+community: "Community 23"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyRotationManager
+  - community/Community_23
 ---
 
 # Configuration for key rotation policies and schedules.
 
 ## Connections
-- [[KeyRotationConfig]] - `rationale_for` [EXTRACTED]
+- [[KeyRotationConfig_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

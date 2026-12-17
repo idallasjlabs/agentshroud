@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "multi_turn_tracker.py"
+community: "Community 1092"
 location: "L77"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/multi_turn_trackerpy
+  - community/Community_1092
 ---
 
 # Configuration for alert thresholds.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ThresholdConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/multi_turn_trackerpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_1092

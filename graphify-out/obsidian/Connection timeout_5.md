@@ -1,17 +1,17 @@
 ---
-source_file: ".cursor/agents/icloud.md"
+source_file: ".opencode/agents/icloud.md"
 type: "document"
-community: "Community 374"
-location: "L149"
+community: "Community 353"
+location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_353
 ---
 
 # "Connection timeout"
 
 ## Connections
-- [[Troubleshooting_48]] - `contains` [EXTRACTED]
+- [[Troubleshooting_24]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_374
+#graphify/document #graphify/EXTRACTED #community/Community_353

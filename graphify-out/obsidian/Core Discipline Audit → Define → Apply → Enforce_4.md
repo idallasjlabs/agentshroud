@@ -1,12 +1,12 @@
 ---
-source_file: ".cursor/agents/i-bs.md"
+source_file: ".omp/agents/i-bs.md"
 type: "document"
-community: "Community 643"
-location: "L15"
+community: "Community 556"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_643
+  - community/Community_556
 ---
 
 # Core Discipline: Audit → Define → Apply → Enforce
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Skill Branding Specialist (BS)_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_643
+#graphify/document #graphify/EXTRACTED #community/Community_556

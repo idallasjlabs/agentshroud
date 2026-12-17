@@ -1,19 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Architecture Overview.md"
+source_file: "docs/TEAM.md"
 type: "document"
-community: "Architecture Overview"
-location: "L101"
+community: "Community 659"
+location: "L149"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overview
+  - community/Community_659
 ---
 
 # Container Architecture
 
 ## Connections
-- [[Architecture Overview]] - `contains` [EXTRACTED]
-- [[Bot Container (`agentshroud-bot`)]] - `contains` [EXTRACTED]
-- [[Gateway Container (`agentshroud-gateway`)]] - `contains` [EXTRACTED]
+- [[Development Environment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overview
+#graphify/document #graphify/EXTRACTED #community/Community_659
