@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/tests/test_enhanced_approval.py"
 type: "concept"
-community: "Critical/High/Medium/Low tool risk tiers gating approval requirement"
+community: "Community 2463"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Critical/High/Medium/Low_tool_risk_tiers_gating_approval_requirement
+  - community/Community_2463
 ---
 
 # Critical/High/Medium/Low tool risk tiers gating approval requirement
 
-#graphify/concept #graphify/EXTRACTED #community/Critical/High/Medium/Low_tool_risk_tiers_gating_approval_requirement
+#graphify/concept #graphify/EXTRACTED #community/Community_2463

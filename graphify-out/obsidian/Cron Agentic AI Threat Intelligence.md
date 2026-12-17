@@ -1,13 +1,13 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "document"
-community: "Cron: Agentic AI Threat Intelligence"
+community: "Community 2485"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cron_Agentic_AI_Threat_Intelligence
+  - community/Community_2485
 ---
 
 # Cron: Agentic AI Threat Intelligence
 
-#graphify/document #graphify/EXTRACTED #community/Cron_Agentic_AI_Threat_Intelligence
+#graphify/document #graphify/EXTRACTED #community/Community_2485

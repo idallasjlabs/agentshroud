@@ -1,23 +1,20 @@
 ---
-source_file: ".opencode/agents/daedalus.md"
+source_file: "docker/config/hermes/skills/i-daedalus/README.md"
 type: "document"
-community: "Community 1183"
-location: "L7"
+community: "Community 1668"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1183
+  - community/Community_1668
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[.opencodeagentsdaedalus]] - `contains` [EXTRACTED]
-- [[Input Requirements_21]] - `contains` [EXTRACTED]
-- [[Output Format_35]] - `contains` [EXTRACTED]
-- [[Persona_15]] - `contains` [EXTRACTED]
-- [[Quality Checklist_21]] - `contains` [EXTRACTED]
-- [[Role_62]] - `contains` [EXTRACTED]
-- [[System Prompt_15]] - `contains` [EXTRACTED]
+- [[Purpose_45]] - `contains` [EXTRACTED]
+- [[README_50]] - `contains` [EXTRACTED]
+- [[Related Skills_63]] - `contains` [EXTRACTED]
+- [[Usage_67]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1183
+#graphify/document #graphify/EXTRACTED #community/Community_1668

@@ -1,26 +1,21 @@
 ---
-source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
+source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: "Architecture Overview.md"
-location: "L1"
+community: "Community 690"
+location: "L76"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_690
 ---
 
-# Crash Recovery.md
+# Crash Recovery
 
 ## Connections
-- [[dot-agentsagentssav]] - `references` [EXTRACTED]
-- [[dot-cursoragentssav]] - `references` [EXTRACTED]
-- [[dot-ompagentssav]] - `references` [EXTRACTED]
-- [[dot-opencodeagentssav]] - `references` [EXTRACTED]
-- [[Crash Recovery_1]] - `contains` [EXTRACTED]
-- [[Shutdown & Recovery]] - `references` [EXTRACTED]
-- [[i-sav SKILL (System Audit Vault, Obsidian)]] - `references` [EXTRACTED]
-- [[i-sav.agent]] - `references` [EXTRACTED]
-- [[openclawskillsi-savSKILL]] - `references` [EXTRACTED]
-- [[savSKILL]] - `references` [EXTRACTED]
+- [[Auto-Restart]] - `contains` [EXTRACTED]
+- [[Detecting a Crash]] - `contains` [EXTRACTED]
+- [[Manual Recovery]] - `contains` [EXTRACTED]
+- [[OOM Recovery]] - `contains` [EXTRACTED]
+- [[Shutdown & Recovery_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Community_690

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/TELEGRAM_GMAIL_SETUP.md"
 type: "document"
-community: "Telegram & Gmail Integration Guide"
+community: "Community 177"
 location: "L341"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Telegram__Gmail_Integration_Guide
+  - community/Community_177
 ---
 
 # Current Status
 
 ## Connections
-- [[Summary_13]] - `contains` [EXTRACTED]
+- [[Summary_43]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide
+#graphify/document #graphify/EXTRACTED #community/Community_177

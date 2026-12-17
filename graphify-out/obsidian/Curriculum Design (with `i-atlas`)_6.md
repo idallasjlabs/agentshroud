@@ -1,12 +1,12 @@
 ---
-source_file: ".omp/agents/i-mm.md"
+source_file: "docker/config/hermes/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 407"
-location: "L255"
+community: "Community 377"
+location: "L253"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_407
+  - community/Community_377
 ---
 
 # Curriculum Design (with `/i-atlas`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_407
+#graphify/document #graphify/EXTRACTED #community/Community_377

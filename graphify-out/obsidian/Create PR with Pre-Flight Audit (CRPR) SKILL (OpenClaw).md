@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/skills/i-crpr/SKILL.md"
 type: "document"
-community: "GIT-GUARD Skill Definition"
+community: "Community 908"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/GIT-GUARD_Skill_Definition
+  - graphify/INFERRED
+  - community/Community_908
 ---
 
 # Create PR with Pre-Flight Audit (CRPR) SKILL (OpenClaw)
@@ -14,4 +14,4 @@ tags:
 - [[Code Review (CR) SKILL (OpenClaw)]] - `conceptually_related_to` [INFERRED]
 - [[pr Skill (referenced, sibling dir)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GIT-GUARD_Skill_Definition
+#graphify/document #graphify/INFERRED #community/Community_908

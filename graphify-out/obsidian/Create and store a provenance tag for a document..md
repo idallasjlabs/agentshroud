@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "rationale"
-community: "deep_security_test"
+community: "Community 137"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_137
 ---
 
 # Create and store a provenance tag for a document.
 
 ## Connections
-- [[dot-tag_document()]] - `rationale_for` [EXTRACTED]
+- [[.tag_document()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/deep_security_test
+#graphify/rationale #graphify/EXTRACTED #community/Community_137

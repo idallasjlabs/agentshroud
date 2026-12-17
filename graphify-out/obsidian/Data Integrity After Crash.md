@@ -1,19 +1,19 @@
 ---
 source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: "Shutdown & Recovery"
+community: "Community 690"
 location: "L152"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shutdown__Recovery
+  - community/Community_690
 ---
 
 # Data Integrity After Crash
 
 ## Connections
-- [[Approval Queue_1]] - `contains` [EXTRACTED]
-- [[Ledger Database_1]] - `contains` [EXTRACTED]
+- [[Approval Queue]] - `contains` [EXTRACTED]
+- [[Ledger Database]] - `contains` [EXTRACTED]
 - [[Shutdown & Recovery_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shutdown__Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_690

@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "deep_security_test"
+community: "Community 278"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/deep_security_test
+  - community/Community_278
 ---
 
 # DNSQuery
 
 ## Connections
-- [[dot-check()_4]] - `calls` [EXTRACTED]
-- [[dot-get_audit_log()_5]] - `references` [EXTRACTED]
-- [[dot-get_flagged_queries()]] - `references` [EXTRACTED]
+- [[.check()_4]] - `calls` [EXTRACTED]
+- [[.get_audit_log()_3]] - `references` [EXTRACTED]
+- [[.get_flagged_queries()]] - `references` [EXTRACTED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/deep_security_test
+#graphify/code #graphify/EXTRACTED #community/Community_278

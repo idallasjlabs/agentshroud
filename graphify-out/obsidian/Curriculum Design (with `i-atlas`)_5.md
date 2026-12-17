@@ -1,12 +1,12 @@
 ---
-source_file: ".github/agents/i-mm.agent.md"
+source_file: ".opencode/agents/i-mm.md"
 type: "document"
-community: "Community 405"
-location: "L259"
+community: "Community 346"
+location: "L255"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_405
+  - community/Community_346
 ---
 
 # Curriculum Design (with `/i-atlas`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Use Case Patterns_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_405
+#graphify/document #graphify/EXTRACTED #community/Community_346

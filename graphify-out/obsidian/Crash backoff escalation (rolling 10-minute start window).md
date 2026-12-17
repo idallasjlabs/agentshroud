@@ -1,18 +1,14 @@
 ---
 source_file: "docker/bots/hermes/start.sh"
 type: "rationale"
-community: "start.sh"
+community: "Community 2234"
 location: "L27-L65"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/startsh
+  - community/Community_2234
 ---
 
 # Crash backoff escalation (rolling 10-minute start window)
 
-## Connections
-- [[_release_telegram_lock()]] - `conceptually_related_to` [INFERRED]
-- [[start.sh]] - `implements` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/startsh
+#graphify/rationale #graphify/EXTRACTED #community/Community_2234

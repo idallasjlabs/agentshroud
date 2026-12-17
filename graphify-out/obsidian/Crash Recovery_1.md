@@ -1,25 +1,17 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
 type: "document"
-community: "Crash Recovery"
-location: "L9"
+community: "Community 495"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Crash_Recovery
+  - community/Community_495
 ---
 
-# Crash Recovery
+# Crash Recovery.md
 
 ## Connections
-- [[Auto-Restart]] - `contains` [EXTRACTED]
-- [[Crash Diagnosis]] - `contains` [EXTRACTED]
-- [[Crash Recovery]] - `contains` [EXTRACTED]
-- [[Data Recovery]] - `contains` [EXTRACTED]
-- [[Immediate Assessment]] - `contains` [EXTRACTED]
-- [[Post-Recovery Verification]] - `contains` [EXTRACTED]
-- [[Recovery Procedures]] - `contains` [EXTRACTED]
-- [[Recurring Crashes]] - `contains` [EXTRACTED]
-- [[Related Notes_61]] - `contains` [EXTRACTED]
+- [[Crash Recovery_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Crash_Recovery
+#graphify/document #graphify/EXTRACTED #community/Community_495

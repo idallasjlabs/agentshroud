@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "scanner_integration.py"
+community: "Community 176"
 location: "L962"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/Community_176
 ---
 
 # DISA STIG domain map references only valid domain IDs.
 
 ## Connections
-- [[dot-test_disa_stig_domain_map_valid()]] - `rationale_for` [EXTRACTED]
+- [[.test_disa_stig_domain_map_valid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_176

@@ -1,24 +1,23 @@
 ---
-source_file: "docker/config/openclaw/skills/i-daedalus/SKILL.md"
+source_file: ".github/agents/i-daedalus.agent.md"
 type: "document"
-community: "Daedalus — Concept Illustrator"
-location: "L6"
+community: "Community 1005"
+location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/Community_1005
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Input Requirements_12]] - `contains` [EXTRACTED]
-- [[Output Format_19]] - `contains` [EXTRACTED]
-- [[Persona_12]] - `contains` [EXTRACTED]
-- [[Quality Checklist_12]] - `contains` [EXTRACTED]
-- [[Role_25]] - `contains` [EXTRACTED]
-- [[System Prompt_12]] - `contains` [EXTRACTED]
-- [[openclawskillsi-crSKILL]] - `contains` [EXTRACTED]
-- [[openclawskillsi-daedalusSKILL]] - `contains` [EXTRACTED]
+- [[Input Requirements_33]] - `contains` [EXTRACTED]
+- [[Output Format_46]] - `contains` [EXTRACTED]
+- [[Persona_26]] - `contains` [EXTRACTED]
+- [[Quality Checklist_30]] - `contains` [EXTRACTED]
+- [[Role_120]] - `contains` [EXTRACTED]
+- [[System Prompt_26]] - `contains` [EXTRACTED]
+- [[i-daedalus.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/document #graphify/EXTRACTED #community/Community_1005

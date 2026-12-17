@@ -1,17 +1,17 @@
 ---
-source_file: "docs/requirements/README.md"
+source_file: "docs/setup/IMESSAGE_PERMISSION_FIX.md"
 type: "document"
-community: "Requirements Documentation"
-location: "L14"
+community: "Community 1078"
+location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Requirements_Documentation
+  - community/Community_1078
 ---
 
 # Current Status
 
 ## Connections
-- [[Requirements Documentation]] - `contains` [EXTRACTED]
+- [[iMessage Permission Fix - Step by Step]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Requirements_Documentation
+#graphify/document #graphify/EXTRACTED #community/Community_1078

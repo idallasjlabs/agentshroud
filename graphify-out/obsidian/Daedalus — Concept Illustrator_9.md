@@ -1,23 +1,21 @@
 ---
-source_file: "docker/config/hermes/skills/i-daedalus/SKILL.md"
+source_file: "docker/config/openclaw/skills/i-daedalus/README.md"
 type: "document"
-community: "Community 1145"
-location: "L6"
+community: "Community 1692"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1145
+  - community/Community_1692
 ---
 
 # Daedalus — Concept Illustrator
 
 ## Connections
-- [[Input Requirements_67]] - `contains` [EXTRACTED]
-- [[Output Format_92]] - `contains` [EXTRACTED]
-- [[Persona_51]] - `contains` [EXTRACTED]
-- [[Quality Checklist_59]] - `contains` [EXTRACTED]
-- [[Role_245]] - `contains` [EXTRACTED]
-- [[System Prompt_51]] - `contains` [EXTRACTED]
-- [[hermesskillsi-daedalusSKILL]] - `contains` [EXTRACTED]
+- [[Purpose_82]] - `contains` [EXTRACTED]
+- [[README_87]] - `contains` [EXTRACTED]
+- [[Related Skills_103]] - `contains` [EXTRACTED]
+- [[SKILL_152]] - `contains` [EXTRACTED]
+- [[Usage_107]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1145
+#graphify/document #graphify/EXTRACTED #community/Community_1692

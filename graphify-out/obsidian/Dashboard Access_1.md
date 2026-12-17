@@ -1,17 +1,17 @@
 ---
-source_file: "docs/operations/runbook.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "AgentShroud Operations Runbook"
-location: "L157"
+community: "Community 917"
+location: "L404"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Operations_Runbook
+  - community/Community_917
 ---
 
 # Dashboard Access
 
 ## Connections
-- [[2. Health Monitoring]] - `contains` [EXTRACTED]
+- [[Step 7 Verify Installation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Operations_Runbook
+#graphify/document #graphify/EXTRACTED #community/Community_917
