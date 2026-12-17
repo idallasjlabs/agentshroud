@@ -8,7 +8,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[die()_2]] - code - scripts/update-conduit-push.sh
+- [[die()_3]] - code - scripts/update-conduit-push.sh
 - [[install_ref()]] - code - scripts/update-conduit-push.sh
 - [[installed_ref()]] - code - scripts/update-conduit-push.sh
 - [[installed_status()]] - code - scripts/update-conduit-push.sh

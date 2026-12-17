@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1013
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_all_upstreams_fail_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_failover_to_second_upstream()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[.test_first_upstream_succeeds()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[Build a fake `socket` module namespace driving forward_query without IO. Each…]] - rationale - gateway/tests/test_dns_canvas_coverage.py
-- [[Forward a DNS query to upstream resolvers with failover.]] - rationale - gateway/proxy/dns_forwarder.py
-- [[TestForwardQuery]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[__init__()_19]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[close()_2]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[forward_query()]] - code - gateway/proxy/dns_forwarder.py
-- [[make_fake_socket_module()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[recv()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[sendto()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[settimeout()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[docs]] - code - config/inbound-edge/schema.json
+- [[items]] - code - config/inbound-edge/schema.json
+- [[items_1]] - code - config/inbound-edge/schema.json
+- [[items_2]] - code - config/inbound-edge/schema.json
+- [[maxItems]] - code - config/inbound-edge/schema.json
+- [[maxItems_2]] - code - config/inbound-edge/schema.json
+- [[maxLength_1]] - code - config/inbound-edge/schema.json
+- [[source_cidrs]] - code - config/inbound-edge/schema.json
+- [[type_3]] - code - config/inbound-edge/schema.json
+- [[type_4]] - code - config/inbound-edge/schema.json
+- [[type_12]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 336]]
-- 1 edge to [[_COMMUNITY_Community 1012]]
+- 2 edges to [[_COMMUNITY_Community 707]]
+- 1 edge to [[_COMMUNITY_Community 812]]
 
 ## Top bridge nodes
-- [[forward_query()]] - degree 7, connects to 2 communities
-- [[make_fake_socket_module()]] - degree 10, connects to 1 community
-- [[TestForwardQuery]] - degree 4, connects to 1 community
+- [[docs]] - degree 4, connects to 1 community
+- [[source_cidrs]] - degree 4, connects to 1 community
+- [[items_1]] - degree 3, connects to 1 community

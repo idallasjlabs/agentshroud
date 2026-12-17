@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1202
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[additionalProperties_2]] - code - config/inbound-edge/schema.json
-- [[dlp]] - code - config/inbound-edge/schema.json
-- [[enum_2]] - code - config/inbound-edge/schema.json
-- [[maximum]] - code - config/inbound-edge/schema.json
-- [[min_confidence]] - code - config/inbound-edge/schema.json
-- [[mode]] - code - config/inbound-edge/schema.json
-- [[properties_3]] - code - config/inbound-edge/schema.json
-- [[required_2]] - code - config/inbound-edge/schema.json
-- [[type_16]] - code - config/inbound-edge/schema.json
-- [[type_17]] - code - config/inbound-edge/schema.json
+- [[Test that token verification uses constant-time comparison]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with invalid token]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with valid token]] - rationale - gateway/tests/test_auth.py
+- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
+- [[test_verify_token_constant_time()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_invalid()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_valid()]] - code - gateway/tests/test_auth.py
+- [[verify_token()]] - code - gateway/ingest_api/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 784]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[dlp]] - degree 5, connects to 1 community
-- [[mode]] - degree 3, connects to 1 community
+- [[verify_token()]] - degree 11, connects to 5 communities
+- [[test_verify_token_valid()]] - degree 3, connects to 1 community
+- [[test_verify_token_invalid()]] - degree 3, connects to 1 community
+- [[test_verify_token_constant_time()]] - degree 3, connects to 1 community

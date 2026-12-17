@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-mm.md"
+source_file: "docker/config/openclaw/skills/i-mm/SKILL.md"
 type: "document"
-community: "Community 410"
-location: "L125"
+community: "Community 328"
+location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_410
+  - community/Community_328
 ---
 
 # XMind Generation via MCP
@@ -16,4 +16,4 @@ tags:
 - [[MCP Tool xmind-generator-mcp_7]] - `contains` [EXTRACTED]
 - [[Skill Mindmap Architect (MM)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_410
+#graphify/document #graphify/EXTRACTED #community/Community_328

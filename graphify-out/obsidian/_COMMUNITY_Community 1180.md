@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 1180
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_5]] - document - .github/agents/i-daedalus.agent.md
-- [[Input Requirements_19]] - document - .github/agents/i-daedalus.agent.md
-- [[Output Format_33]] - document - .github/agents/i-daedalus.agent.md
-- [[Persona_13]] - document - .github/agents/i-daedalus.agent.md
-- [[Quality Checklist_19]] - document - .github/agents/i-daedalus.agent.md
-- [[Role_60]] - document - .github/agents/i-daedalus.agent.md
-- [[System Prompt_13]] - document - .github/agents/i-daedalus.agent.md
-- [[architecture.puml (PlantUML)_3]] - document - .github/agents/i-daedalus.agent.md
-- [[diagramsREADME_3]] - document - .github/agents/i-daedalus.agent.md
-- [[flow.mmd (Mermaid)_3]] - document - .github/agents/i-daedalus.agent.md
-- [[i-daedalus.agent]] - document - .github/agents/i-daedalus.agent.md
+- [[Input Requirements_17]] - document - .agents/skills/oracle/SKILL.md
+- [[Oracle — Feedback Analyst_2]] - document - .agents/skills/oracle/SKILL.md
+- [[Output Format_23]] - document - .agents/skills/oracle/SKILL.md
+- [[Persona_13]] - document - .agents/skills/oracle/SKILL.md
+- [[Quality Checklist_15]] - document - .agents/skills/oracle/SKILL.md
+- [[Role_73]] - document - .agents/skills/oracle/SKILL.md
+- [[SKILL_66]] - document - .agents/skills/oracle/SKILL.md
+- [[System Prompt_13]] - document - .agents/skills/oracle/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

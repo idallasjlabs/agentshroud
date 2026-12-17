@@ -1,20 +1,20 @@
 ---
-source_file: ".opencode/agents/i-tw.md"
+source_file: "docker/config/openclaw/skills/i-tw/SKILL.md"
 type: "document"
-community: "Community 440"
-location: "L201"
+community: "Community 363"
+location: "L199"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_440
+  - community/Community_363
 ---
 
 # Writing Style Rules
 
 ## Connections
 - [[Formatting_7]] - `contains` [EXTRACTED]
-- [[Voice & Tone_10]] - `contains` [EXTRACTED]
+- [[Voice & Tone_9]] - `contains` [EXTRACTED]
 - [[What Belongs Where_7]] - `contains` [EXTRACTED]
 - [[→ {site site1, test_mode True, output_prefix _testsite1}_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_440
+#graphify/document #graphify/EXTRACTED #community/Community_363

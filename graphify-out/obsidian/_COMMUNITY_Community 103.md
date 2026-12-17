@@ -1,65 +1,58 @@
 ---
 type: community
-members: 52
+members: 45
 ---
 
 # Community 103
 
-**Members:** 52 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[.test_add_collaborator()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_add_group_member()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_approve()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_default_format_is_json_when_not_tty()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_deny()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_enroll()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_enroll_ttl_bounded()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_freeze_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_freeze_success()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_events_passes_severity_and_limit()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_logs_echoes_lines()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_logs_non_dict_result_prints_nothing()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_get_services()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_kill_each_scope()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_kill_needs_exactly_one_target()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_kill_without_confirm_is_not_success()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_restart_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_restart_service_success()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_scan()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_scan_invalid_scanner_rejected()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_server_error_exits_nonzero()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_set_mode_invalid_choice_rejected()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_set_mode_valid_choice()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_simple_get_subcommands()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_status_disabled_table()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_status_json()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_status_table_lists_vendors_and_recent()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_stop_service_confirmation_required()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_stop_service_success()_1]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_import_error_prints_message()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_keyboard_interrupt_prints_disconnected()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_tail_runs_stream_and_uses_client_token()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_token_falls_back_to_gateway_password_env()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_token_read_from_token_file()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_unkill()]] - code - gateway/tests/test_cli_coverage.py
-- [[.test_unreadable_token_file_is_an_error()]] - code - gateway/tests/test_cli_coverage.py
-- [[AgentShroud SOC CLI — Shared Command Layer.]] - rationale - gateway/cli/main.py
-- [[Replace SCLClient in main with a MagicMock factory; return the instance.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[TestEdgeCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestEgressAndAdminCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestGetCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestLifecycleCommands]] - code - gateway/tests/test_cli_coverage.py
-- [[TestTailCommand]] - code - gateway/tests/test_cli_coverage.py
-- [[_all_output()]] - code - gateway/tests/test_cli_coverage.py
-- [[_invoke()]] - code - gateway/tests/test_cli_coverage.py
-- [[_stub_client()]] - code - gateway/tests/test_cli_coverage.py
-- [[cli()]] - code - gateway/cli/main.py
-- [[fake_tail_ws()]] - code - gateway/tests/test_cli_coverage.py
-- [[interrupted()]] - code - gateway/tests/test_cli_coverage.py
-- [[missing_dep()]] - code - gateway/tests/test_cli_coverage.py
-- [[parametrize_8]] - code
-- [[stdout + stderr regardless of click version (mix_stderr removed in 8.2).]] - rationale - gateway/tests/test_cli_coverage.py
+- [[Closed function_calls block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed function_results block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed invoke block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed parameter block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed system-reminder block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Closed thinking block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Empty string input returns empty string, not filtered.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Large XML block spanning many lines is fully removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Multiple XML blocks in one response are all removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Nested invoke inside function_calls is fully removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Normal text without XML blocks is returned unchanged.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Regular HTML-like tags that are NOT in the block list are not removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Result is stripped of leadingtrailing whitespace.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Return type is always (str, bool).]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Text before and after XML blocks is preserved.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Three or more consecutive newlines are collapsed to two.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed function_calls block (truncated output) is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed function_results block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed system-reminder block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[Unclosed thinking block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[test_collapses_excessive_newlines()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_does_not_filter_normal_text()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_does_not_filter_regular_html_tags()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_empty_string_returns_unchanged()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filter_xml_blocks.py]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_blocks_preserves_surrounding_text()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_function_calls_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_function_results_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_invoke_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_large_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_multiple_blocks()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_nested_invoke_inside_function_calls()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_parameter_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_system_reminder_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_thinking_block()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_function_calls()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_function_results()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_system_reminder()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_filters_unclosed_thinking()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_returns_tuple_of_str_and_bool()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_strips_leading_trailing_whitespace()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_was_filtered_false_when_no_blocks()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[test_was_filtered_true_when_block_present()]] - code - gateway/tests/test_filter_xml_blocks.py
+- [[was_filtered is False when no XML blocks are present.]] - rationale - gateway/tests/test_filter_xml_blocks.py
+- [[was_filtered is True when an XML block is removed.]] - rationale - gateway/tests/test_filter_xml_blocks.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,14 +62,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 206]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 270]]
-- 1 edge to [[_COMMUNITY_Community 622]]
+- 3 edges to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[cli()]] - degree 17, connects to 3 communities
-- [[_stub_client()]] - degree 39, connects to 2 communities
-- [[TestGetCommands]] - degree 11, connects to 2 communities
-- [[_invoke()]] - degree 31, connects to 1 community
-- [[TestEdgeCommands]] - degree 11, connects to 1 community
+- [[test_filter_xml_blocks.py]] - degree 25, connects to 1 community

@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1356
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.agentsagentshermes]] - document - .agents/agents/hermes.md
-- [[Hermes — Reference Verifier]] - document - .agents/agents/hermes.md
-- [[Input Requirements_29]] - document - .agents/agents/hermes.md
-- [[Output Format_44]] - document - .agents/agents/hermes.md
-- [[Persona_23]] - document - .agents/agents/hermes.md
-- [[Quality Checklist_29]] - document - .agents/agents/hermes.md
-- [[Role_94]] - document - .agents/agents/hermes.md
-- [[System Prompt_23]] - document - .agents/agents/hermes.md
+- [[.__init__()_5]] - code - gateway/approval_queue/queue.py
+- [[._load_pending_store()]] - code - gateway/approval_queue/queue.py
+- [[ApprovalQueueConfig_1]] - code - gateway/approval_queue/queue.py
+- [[Initialize approval queue          Args             config Approval queue conf]] - rationale - gateway/approval_queue/queue.py
+- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
+- [[MFAGuard_1]] - code - gateway/approval_queue/queue.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +21,10 @@ members: 8
 TABLE source_file, type FROM #community/Community_1356
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 60]]
+
+## Top bridge nodes
+- [[.__init__()_5]] - degree 5, connects to 1 community
+- [[._load_pending_store()]] - degree 3, connects to 1 community

@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1005
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Configuration  Environment Variables_21]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Default Service Configuration]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Function Details_34]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Key Classes  Functions_36]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Purpose_55]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Related_36]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Responsibilities_36]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[compose_generator.py_2]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[compose_generator.py_1]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[gateway service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[generate_apple_script(services)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[generate_compose(services, runtime)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[openclaw service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Daedalus — Concept Illustrator_4]] - document - .github/agents/i-daedalus.agent.md
+- [[Input Requirements_33]] - document - .github/agents/i-daedalus.agent.md
+- [[Output Format_46]] - document - .github/agents/i-daedalus.agent.md
+- [[Persona_26]] - document - .github/agents/i-daedalus.agent.md
+- [[Quality Checklist_30]] - document - .github/agents/i-daedalus.agent.md
+- [[Role_120]] - document - .github/agents/i-daedalus.agent.md
+- [[System Prompt_26]] - document - .github/agents/i-daedalus.agent.md
+- [[architecture.puml (PlantUML)_3]] - document - .github/agents/i-daedalus.agent.md
+- [[diagramsREADME_3]] - document - .github/agents/i-daedalus.agent.md
+- [[flow.mmd (Mermaid)_3]] - document - .github/agents/i-daedalus.agent.md
+- [[i-daedalus.agent]] - document - .github/agents/i-daedalus.agent.md
 
 ## Live Query (requires Dataview plugin)
 

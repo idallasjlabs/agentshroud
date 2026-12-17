@@ -15,7 +15,7 @@ tags:
 - [[Acceptance_2]] - `contains` [EXTRACTED]
 - [[AgentShroud v1.2.0 — Master Plan]] - `contains` [EXTRACTED]
 - [[Intent_1]] - `contains` [EXTRACTED]
-- [[Source of truth_3]] - `contains` [EXTRACTED]
+- [[Source of truth_2]] - `contains` [EXTRACTED]
 - [[Surface to extend]] - `contains` [EXTRACTED]
 - [[Tests to add_2]] - `contains` [EXTRACTED]
 

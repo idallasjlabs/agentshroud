@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1233
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Alert severity levels.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[AlertLevel]] - code - gateway/security/multi_turn_tracker.py
-- [[Categories of information that contribute to disclosure scoring.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[DisclosureCategory]] - code - gateway/security/multi_turn_tracker.py
-- [[Enum_9]] - code
-- [[Multi-Turn Context Tracker for AgentShroud Gateway Tracks cumulative…]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Tests for Multi-Turn Context Tracker module.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[multi_turn_tracker.py]] - code - gateway/security/multi_turn_tracker.py
-- [[str_6]] - code
-- [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_gives_up_after_attempts_and_reraises_last_error()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_passes_zero_based_attempt_index()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_returns_result_after_transient_failures()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_single_attempt_never_sleeps()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all fa]] - rationale - scripts/discover_upstream_versions.py
+- [[TestRetry]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[Upstream fetches must survive a transient blip.      2026-10-16, dev host marvin]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[_retry()]] - code - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,16 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 543]]
-- 3 edges to [[_COMMUNITY_Community 1170]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 544]]
-- 1 edge to [[_COMMUNITY_Community 1867]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 589]]
+- 1 edge to [[_COMMUNITY_Community 1457]]
 
 ## Top bridge nodes
-- [[multi_turn_tracker.py]] - degree 12, connects to 5 communities
-- [[test_multi_turn_tracker.py]] - degree 9, connects to 3 communities
-- [[AlertLevel]] - degree 7, connects to 2 communities
-- [[DisclosureCategory]] - degree 7, connects to 2 communities
+- [[_retry()]] - degree 10, connects to 4 communities
+- [[TestRetry]] - degree 6, connects to 1 community

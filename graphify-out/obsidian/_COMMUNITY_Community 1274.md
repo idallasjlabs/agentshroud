@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1274
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.agentsagentsvulcan]] - document - .agents/agents/vulcan.md
-- [[Input Requirements_22]] - document - .agents/agents/vulcan.md
-- [[Output Format_37]] - document - .agents/agents/vulcan.md
-- [[Persona_16]] - document - .agents/agents/vulcan.md
-- [[Quality Checklist_22]] - document - .agents/agents/vulcan.md
-- [[Role_78]] - document - .agents/agents/vulcan.md
-- [[System Prompt_16]] - document - .agents/agents/vulcan.md
-- [[User Prompt Template_9]] - document - .agents/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor]] - document - .agents/agents/vulcan.md
+- [[Debug Mode]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Description_6]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[LOG_LEVEL_1]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[LOG_LEVEL]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Related Notes_34]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Set In_2]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Values_3]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
 
 ## Live Query (requires Dataview plugin)
 

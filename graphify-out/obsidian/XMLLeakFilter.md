@@ -1,34 +1,42 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "XMLLeakFilter"
+community: "Community 278"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/XMLLeakFilter
+  - community/Community_278
 ---
 
 # XMLLeakFilter
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_195]] - `method` [EXTRACTED]
-- [[dot-filter_function_calls_only()]] - `method` [EXTRACTED]
-- [[dot-filter_response()]] - `method` [EXTRACTED]
-- [[dot-scan_command_injection()]] - `method` [EXTRACTED]
-- [[dot-setup_method()_6]] - `calls` [EXTRACTED]
-- [[dot-xml_filter()]] - `calls` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_143]] - `method` [EXTRACTED]
+- [[.filter_function_calls_only()]] - `method` [EXTRACTED]
+- [[.filter_response()_2]] - `method` [EXTRACTED]
+- [[.scan_command_injection()]] - `method` [EXTRACTED]
+- [[.setup_method()_38]] - `calls` [EXTRACTED]
+- [[.xml_filter()]] - `calls` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
 - [[Filter to remove sensitive XML and path information from outbound responses.]] - `rationale_for` [EXTRACTED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
 - [[TestCommandInjectionScan]] - `uses` [INFERRED]
 - [[TestXMLLeakFilter]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
 - [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[lifespan()]] - `uses` [INFERRED]
+- [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
 - [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/XMLLeakFilter
+#graphify/code #graphify/EXTRACTED #community/Community_278

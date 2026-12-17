@@ -1,64 +1,58 @@
 ---
 type: community
-members: 51
+members: 45
 ---
 
 # Community 104
 
-**Members:** 51 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[A HERMES_MAIN_MODEL naming the anchor model directly (not via the…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[An unrecognized mode value is treated conservatively as cloud.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[CLI `resolve_model.py modelprovider`. Defaults to 'model'.]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Mode comparison tolerates case and surrounding whitespace from env files.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[No arg → emit the model (start.sh convenience).]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[Resolve (model, provider) for Hermes from the container environment.…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Resolve the model + provider Hermes should use, honouring local-model parity.…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Return the Hermes provider key for a bare model name. Local models…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Strip a known provider prefix from a model ref, leaving the bare model name.…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Tests for the Hermes model resolver (SCRUM-70 — WS-C local-model parity). The…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[_apply_stale_alias_correction()]] - code - docker/bots/hermes/resolve_model.py
-- [[_load_resolver()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[_resolve_from_env()]] - code - docker/bots/hermes/resolve_model.py
-- [[cloud mode with a Claude HERMES_MAIN_MODEL → that model + anthropic provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[cloud mode with an OpenAI HERMES_MAIN_MODEL → openai provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[cloud mode with everything unset → safe Anthropic default, never empty.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[cloud mode, HERMES_MAIN_MODEL empty → use AGENTSHROUD_CLOUD_MODEL_REF.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode must not use a stale cloud HERMES_MAIN_MODEL. Guards against the…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode requested but neither HERMES_MAIN_MODEL nor local ref is local. Must…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode with HERMES_MAIN_MODEL set → bare local model + ollama provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode, HERMES_MAIN_MODEL empty → use AGENTSHROUD_LOCAL_MODEL_REF.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local-multi mode LM Studio dash-style anchor model → ollama provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[main()_6]] - code - docker/bots/hermes/resolve_model.py
-- [[parametrize_9]] - code
-- [[provider_for_model()]] - code - docker/bots/hermes/resolve_model.py
-- [[resolve_model()]] - code - docker/bots/hermes/resolve_model.py
-- [[resolve_model.py]] - code - docker/bots/hermes/resolve_model.py
-- [[strip_provider_prefix()]] - code - docker/bots/hermes/resolve_model.py
-- [[test_cli_default_key_is_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cli_emits_model_line()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cli_emits_provider_line()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cli_unknown_key_returns_nonzero()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_falls_back_to_cloud_ref_when_main_unset()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_no_refs_returns_safe_default()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_openai_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_uses_hermes_main_model_when_claude()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_hermes_model_resolver.py]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_empty_local_ref_falls_back_to_default_local_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_falls_back_to_local_ref_when_main_unset()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_ignores_stale_cloud_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_recognizes_nemotron_as_local()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_uses_hermes_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_multi_mode_uses_lmstudio_dash_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_mode_case_insensitive_and_whitespace_tolerant()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_provider_for_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_resolve_model_corrects_stale_alias_from_hermes_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_resolve_model_corrects_stale_alias_from_local_model_ref()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_stale_qwen3_rapid_alias_corrected_to_nemotron()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_strip_provider_prefix()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_unknown_mode_treated_as_cloud()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_unrelated_model_names_pass_through_uncorrected()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[._time_one_filter()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_admin_private_service_data_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_agentshroud_name_not_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_code_block_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_collaborator_name_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_common_tools_not_filtered()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_comprehensive_attack_scenarios()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_context_aware_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_credential_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_initialization_default()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_internal_url_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_multiple_categories()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_operational_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_partial_xml_tool_tag_is_filtered()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_pattern_overlaps()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_performance()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_private_ip_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_risk_classification()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_security_architecture_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_stats()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_tailnet_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_workspace_internal_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Admin-private service references should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[AgentShroud brand name must pass through unredacted (Fix C).]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Known collaborator names should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Split-fragment XML tags must still be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test against realistic attack scenarios.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test context-aware user ID filtering.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filter initializes with default configuration.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filter statistics.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filtering with multiple information categories.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test handling of overlapping patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test response risk level classification.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test suite for the outbound information filter.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that common English words are not filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that credential paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that filtering performance is acceptable.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that function_calls XML blocks are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that internal URLs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that internal file paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that private IP addresses are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that security module references are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that tailnet IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestOutboundInfoFilter]] - code - gateway/tests/test_outbound_filter.py
+- [[Workspace runtime paths should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,3 +60,16 @@ members: 51
 TABLE source_file, type FROM #community/Community_104
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 2046]]
+- 1 edge to [[_COMMUNITY_Community 2049]]
+- 1 edge to [[_COMMUNITY_Community 2048]]
+- 1 edge to [[_COMMUNITY_Community 2044]]
+- 1 edge to [[_COMMUNITY_Community 2050]]
+- 1 edge to [[_COMMUNITY_Community 2045]]
+- 1 edge to [[_COMMUNITY_Community 2047]]
+
+## Top bridge nodes
+- [[TestOutboundInfoFilter]] - degree 35, connects to 8 communities

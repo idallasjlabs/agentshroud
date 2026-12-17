@@ -1,59 +1,56 @@
 ---
 type: community
-members: 46
+members: 43
 ---
 
 # Community 124
 
-**Members:** 46 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[A non-400 HTTP error (e.g. 500) is a real failure, not the OpenClaw no-…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A single corrupted SSE line logs a warning and is skipped — it must not abort…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A stream that goes straight to 'done' with no sentence events (e.g. everything…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Agents with no streaming-compatible chat_path (OpenClaw) get a 400 from the…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Build a mock httpx.Response usable as the yield value of a mocked…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[LISTEN → binary PCM → END → STT → forwardstream → TTS → PCM + END → idle.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Regression a single-sentence reply still produces exactly one synthesize call.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[SSE keepalive comments (' ...') and blank lines are ignored, not treated as…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Sentence-chunked TTS synthesize() is called once per sentence; all PCM arrives…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[__aenter__()_4]] - code - gateway/tests/test_voice_gateway.py
-- [[__aexit__()_4]] - code - gateway/tests/test_voice_gateway.py
-- [[__init__()_7]] - code - gateway/tests/test_voice_gateway.py
-- [[_aiter_lines()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[_call_agent_stream POSTs to forwardstream and yields each sentence event as…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_agent_stream must POST to forwardstream with streamtrue, not the old…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient. The…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_agent_stream must yield a spoken fallback string and log a WARNING when…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_mock_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_synthesize()]] - code - gateway/tests/test_voice_gateway.py
-- [[_mock_synthesize()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[_sse_body()]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_1]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_2]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_3]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_4]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_5]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_6]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_7]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_12]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_14]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_15]] - code - gateway/tests/test_voice_gateway.py
-- [[mock_stream()_16]] - code - gateway/tests/test_voice_gateway.py
-- [[stream()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_read_timeout_returns_fallback()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_empty_stream_yields_nothing()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_non_400_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_non_streaming_agent_returns_telegram_notice()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_posts_to_forward_stream_endpoint()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_stream_yields_sentences_in_order()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_agent_uses_structured_timeout()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_full_utterance_state_sequence()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_one_sentence_reply_unchanged()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_sentence_chunked_tts_calls_synthesize_per_sentence()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_audit_filterable_by_agent()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_audit_has_timestamps()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_default_mode_is_enforce()_7]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_deregister_frees_slot()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_deregister_logged()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_deregister_subagent()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_enforce_mode_blocks_over_limit()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_enforce_mode_blocks_trust_violation()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_generous_concurrent_default()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_kill_logs_event()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_kill_specific_agent()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_kill_switch_marks_all_for_termination()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_kill_switch_propagates_to_children()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_list_active_subagents()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_monitor_mode_allows_all_tools()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_monitor_mode_allows_over_limit()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_nested_subagent_inherits_chain()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_register_subagent()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_spawn_logged()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_subagent_cannot_exceed_parent()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_subagent_info_has_spawn_time()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_subagent_inherits_parent_trust()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_tool_usage_logged()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_tool_within_trust_allowed()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_trust_inheritance_default_on()]] - code - gateway/tests/test_subagent_monitor.py
+- [[.test_trust_violation_flagged()]] - code - gateway/tests/test_subagent_monitor.py
+- [[Default mode is enforce after v0.8.0 enforcement hardening._2]] - rationale - gateway/tests/test_subagent_monitor.py
+- [[If sub-agent tries tool above its trust, flag it.]] - rationale - gateway/tests/test_subagent_monitor.py
+- [[In monitor mode, even trust violations are allowed (just flagged).]] - rationale - gateway/tests/test_subagent_monitor.py
+- [[Monitor mode flags but allows.]] - rationale - gateway/tests/test_subagent_monitor.py
+- [[TestAuditTrail_2]] - code - gateway/tests/test_subagent_monitor.py
+- [[TestConcurrentLimits]] - code - gateway/tests/test_subagent_monitor.py
+- [[TestKillSwitch]] - code - gateway/tests/test_subagent_monitor.py
+- [[TestPermissionMonitoring]] - code - gateway/tests/test_subagent_monitor.py
+- [[TestSubagentMonitorConfig]] - code - gateway/tests/test_subagent_monitor.py
+- [[TestSubagentTracking]] - code - gateway/tests/test_subagent_monitor.py
+- [[TestTrustInheritance]] - code - gateway/tests/test_subagent_monitor.py
+- [[default_config()_4]] - code - gateway/tests/test_subagent_monitor.py
+- [[monitor()_1]] - code - gateway/tests/test_subagent_monitor.py
+- [[monitor_config()_2]] - code - gateway/tests/test_subagent_monitor.py
+- [[strict_config()_2]] - code - gateway/tests/test_subagent_monitor.py
+- [[strict_monitor()]] - code - gateway/tests/test_subagent_monitor.py
+- [[test_subagent_monitor.py]] - code - gateway/tests/test_subagent_monitor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,15 +60,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 29]]
-- 11 edges to [[_COMMUNITY_Community 33]]
-- 8 edges to [[_COMMUNITY_Community 403]]
-- 7 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 18]]
+- 29 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[test_ws_one_sentence_reply_unchanged()]] - degree 8, connects to 3 communities
-- [[test_call_agent_stream_empty_stream_yields_nothing()]] - degree 7, connects to 3 communities
-- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - degree 7, connects to 3 communities
-- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - degree 7, connects to 3 communities
-- [[test_call_agent_stream_yields_sentences_in_order()]] - degree 7, connects to 3 communities
+- [[test_subagent_monitor.py]] - degree 15, connects to 1 community
+- [[TestTrustInheritance]] - degree 9, connects to 1 community
+- [[TestSubagentTracking]] - degree 8, connects to 1 community
+- [[TestKillSwitch]] - degree 8, connects to 1 community
+- [[TestAuditTrail_2]] - degree 8, connects to 1 community

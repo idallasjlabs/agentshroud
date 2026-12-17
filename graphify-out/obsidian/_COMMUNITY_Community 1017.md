@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1017
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.__init__()_3]] - code - gateway/security/approval_hardening.py
-- [[.test_cooldown_disabled_when_feature_disabled()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_custom_config()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_deception_detection_disabled()]] - code - gateway/tests/test_approval_hardening.py
-- [[.test_default_config()]] - code - gateway/tests/test_approval_hardening.py
-- [[ApprovalHardeningConfig]] - code - gateway/security/approval_hardening.py
-- [[Configuration for approval queue hardening.]] - rationale - gateway/security/approval_hardening.py
-- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test cooldown is disabled when feature is disabled.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test default configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[Test that deception detection can be disabled.]] - rationale - gateway/tests/test_approval_hardening.py
-- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
+- [[Daedalus — Concept Illustrator_5]] - document - .omp/agents/daedalus.md
+- [[Input Requirements_43]] - document - .omp/agents/daedalus.md
+- [[Output Format_59]] - document - .omp/agents/daedalus.md
+- [[Persona_34]] - document - .omp/agents/daedalus.md
+- [[Quality Checklist_39]] - document - .omp/agents/daedalus.md
+- [[Role_151]] - document - .omp/agents/daedalus.md
+- [[System Prompt_34]] - document - .omp/agents/daedalus.md
+- [[architecture.puml (PlantUML)_4]] - document - .omp/agents/daedalus.md
+- [[daedalus_2]] - document - .omp/agents/daedalus.md
+- [[diagramsREADME_4]] - document - .omp/agents/daedalus.md
+- [[flow.mmd (Mermaid)_4]] - document - .omp/agents/daedalus.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,20 +26,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1017
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1095]]
-- 3 edges to [[_COMMUNITY_Community 234]]
-- 3 edges to [[_COMMUNITY_Community 453]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 1740]]
-
-## Top bridge nodes
-- [[ApprovalHardeningConfig]] - degree 16, connects to 7 communities
-- [[.test_cooldown_disabled_when_feature_disabled()]] - degree 4, connects to 2 communities
-- [[.test_deception_detection_disabled()]] - degree 4, connects to 2 communities
-- [[TestApprovalHardeningConfig]] - degree 5, connects to 1 community
-- [[.__init__()_3]] - degree 2, connects to 1 community

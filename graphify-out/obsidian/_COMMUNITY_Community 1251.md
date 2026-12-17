@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1251
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[1. Schema Validation_2]] - document - .github/agents/i-data.agent.md
-- [[2. Partition Coverage_2]] - document - .github/agents/i-data.agent.md
-- [[3. Data Quality Checks_2]] - document - .github/agents/i-data.agent.md
-- [[4. Cross-Site Comparison_2]] - document - .github/agents/i-data.agent.md
-- [[Critical Cost Control_2]] - document - .github/agents/i-data.agent.md
-- [[Role_70]] - document - .github/agents/i-data.agent.md
-- [[Skill Data Validation (DATA-VAL)_2]] - document - .github/agents/i-data.agent.md
-- [[Test Data Validation Pattern_2]] - document - .github/agents/i-data.agent.md
-- [[Validation Layers_2]] - document - .github/agents/i-data.agent.md
-- [[i-data.agent]] - document - .github/agents/i-data.agent.md
+- [[.test_collaborator_always_gets_response_for_generic_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_blocked_command_always_gets_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[A blocked slash command must always produce a protected notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Even a generic message triggers _send_collaborator_safe_info_response (local_inf]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Every collaborator message must produce a response — never a silent drop.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestNoResponseGuarantee]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknown users must always receive either a pending notice or a rate-limit notice]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +23,16 @@ members: 10
 TABLE source_file, type FROM #community/Community_1251
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 12 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+
+## Top bridge nodes
+- [[TestNoResponseGuarantee]] - degree 8, connects to 4 communities
+- [[.test_collaborator_always_gets_response_for_generic_message()]] - degree 7, connects to 2 communities
+- [[.test_collaborator_blocked_command_always_gets_notice()]] - degree 7, connects to 2 communities
+- [[.test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - degree 7, connects to 2 communities

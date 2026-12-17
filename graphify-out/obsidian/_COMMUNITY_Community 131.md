@@ -1,58 +1,51 @@
 ---
 type: community
-members: 45
+members: 38
 ---
 
 # Community 131
 
-**Members:** 45 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[.__init__()_83]] - code - gateway/ssh_proxy/proxy.py
-- [[.is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
-- [[.test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_backtick_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_home_tilde_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_is_auto_approved_no()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_is_auto_approved_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_is_auto_approved_yes()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_pipe_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_relative_path_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_validate_auto_approve_exact_only()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_allowed()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_backslash_n_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_carriage_return_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_denied()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_dollar_brace_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_dollar_var_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_global_denied()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_and()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_backticks()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_dollar_paren()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_or()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_pipe()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_injection_blocked_semicolon()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_newline_injection()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_command_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.test_validate_empty_command()]] - code - gateway/tests/test_ssh_proxy.py
-- [[.validate_command()]] - code - gateway/ssh_proxy/proxy.py
-- [[.validate_cwd()]] - code - gateway/ssh_proxy/proxy.py
-- [[.validate_write_file()]] - code - gateway/ssh_proxy/proxy.py
-- [[Auto-approve must be exact match, not prefix (Finding 3)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Check if a command is auto-approved (no human approval needed). Auto-approve…]] - rationale - gateway/ssh_proxy/proxy.py
-- [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
-- [[SSHProxy]] - code - gateway/ssh_proxy/proxy.py
-- [[Test newline-based injection attempts (Finding 11)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[TestInjectionNewline]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestIsAutoApproved]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestSSHValidateCwd]] - code - gateway/tests/test_ssh_endpoints.py
-- [[TestValidateCommand]] - code - gateway/tests/test_ssh_proxy.py
-- [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Validate a command against allowdeny lists and injection patterns. Returns…]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Validate a remote working-directory path. Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Validate a structured sshwrite_file request (host, path, content). Returns…]] - rationale - gateway/ssh_proxy/proxy.py
+- [[.body_not_empty()]] - code - gateway/ingest_api/models.py
+- [[.subject_not_empty()]] - code - gateway/ingest_api/models.py
+- [[Auth dependency that uses the app state config._2]] - rationale - gateway/ingest_api/routes/forward.py
+- [[AuthRequired_3]] - code - gateway/ingest_api/routes/forward.py
+- [[Email send gateway (P3 channel ownership).      The bot submits email send requ]] - rationale - gateway/ingest_api/routes/forward.py
+- [[EmailSendRequest]] - code - gateway/ingest_api/models.py
+- [[EmailSendRequest_1]] - code - gateway/ingest_api/routes/forward.py
+- [[EmailSendResponse]] - code - gateway/ingest_api/models.py
+- [[Everything the post-routing forwarding steps (blocking or streaming)     need, o]] - rationale - gateway/ingest_api/routes/forward.py
+- [[ForwardRequest_2]] - code - gateway/ingest_api/routes/forward.py
+- [[ForwardResponse]] - code - gateway/ingest_api/models.py
+- [[Main ingest endpoint      Receives data from iOS Shortcuts, browser extension, o]] - rationale - gateway/ingest_api/routes/forward.py
+- [[OwnerEmailRequest]] - code - gateway/ingest_api/routes/forward.py
+- [[Request_5]] - code - gateway/ingest_api/routes/forward.py
+- [[Request to send an email through the gateway (P3 channel ownership).      The b]] - rationale - gateway/ingest_api/models.py
+- [[Response after content is ingested, sanitized, and logged]] - rationale - gateway/ingest_api/models.py
+- [[Response from POST emailsend.]] - rationale - gateway/ingest_api/models.py
+- [[Return True if the email address is on the pre-approved recipient list.]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Send an email to the owner without exposing the recipient address in the request]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Streaming variant of forward for OpenAI-compat agents (Hermes).      Same inbou]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Target resolution + P1 middleware + inbound security pipeline —     shared by th]] - rationale - gateway/ingest_api/routes/forward.py
+- [[Telegram inbound webhook (P3 channel ownership).      All Telegram messages des]] - rationale - gateway/ingest_api/routes/forward.py
+- [[_InboundResult]] - code - gateway/ingest_api/routes/forward.py
+- [[_is_email_recipient_allowed()]] - code - gateway/ingest_api/routes/forward.py
+- [[_process_inbound()]] - code - gateway/ingest_api/routes/forward.py
+- [[auth_dep()_3]] - code - gateway/ingest_api/routes/forward.py
+- [[bypass_auth()]] - code - gateway/tests/test_channel_ownership.py
+- [[bypass_auth()_1]] - code - gateway/tests/test_email_owner_bypasses_pii.py
+- [[client()_2]] - code - gateway/tests/test_channel_ownership.py
+- [[client()_7]] - code - gateway/tests/test_email_owner_bypasses_pii.py
+- [[email_send()]] - code - gateway/ingest_api/routes/forward.py
+- [[email_send_owner()]] - code - gateway/ingest_api/routes/forward.py
+- [[forward.py]] - code - gateway/ingest_api/routes/forward.py
+- [[forward_content()]] - code - gateway/ingest_api/routes/forward.py
+- [[forward_content_stream()]] - code - gateway/ingest_api/routes/forward.py
+- [[telegram_webhook()]] - code - gateway/ingest_api/routes/forward.py
+- [[test_channel_ownership.py]] - code - gateway/tests/test_channel_ownership.py
+- [[test_email_owner_bypasses_pii.py]] - code - gateway/tests/test_email_owner_bypasses_pii.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,20 +55,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 211]]
-- 7 edges to [[_COMMUNITY_Community 348]]
-- 5 edges to [[_COMMUNITY_Community 1604]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 460]]
-- 2 edges to [[_COMMUNITY_Community 1506]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1023]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 301]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 752]]
+- 2 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 208]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 429]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 484]]
+- 1 edge to [[_COMMUNITY_Community 924]]
+- 1 edge to [[_COMMUNITY_Community 1335]]
 
 ## Top bridge nodes
-- [[SSHProxy]] - degree 90, connects to 10 communities
-- [[TestValidateCommand]] - degree 14, connects to 1 community
-- [[TestSSHValidateCwd]] - degree 9, connects to 1 community
-- [[TestInjectionNewline]] - degree 9, connects to 1 community
-- [[TestIsAutoApproved]] - degree 5, connects to 1 community
+- [[forward.py]] - degree 35, connects to 12 communities
+- [[auth_dep()_3]] - degree 8, connects to 3 communities
+- [[test_channel_ownership.py]] - degree 6, connects to 3 communities
+- [[email_send()]] - degree 10, connects to 2 communities
+- [[_process_inbound()]] - degree 9, connects to 2 communities

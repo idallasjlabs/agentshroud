@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1296
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Constraints_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Content Requirements_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Header_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Objective_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Role_83]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Safety_3]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Skill Pull Request (PR) Generator_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[Technical Detail_2]] - document - docker/config/hermes/skills/i-pr/SKILL.md
-- [[hermesskillsi-prSKILL]] - document - docker/config/hermes/skills/i-pr/SKILL.md
+- [[Feedback Guidelines]] - document - .agents/agents/i-cr.md
+- [[Output Format_4]] - document - .agents/agents/i-cr.md
+- [[Production-Specific Review Checks]] - document - .agents/agents/i-cr.md
+- [[Review Principles]] - document - .agents/agents/i-cr.md
+- [[Role_11]] - document - .agents/agents/i-cr.md
+- [[Skill Code Review (CR)]] - document - .agents/agents/i-cr.md
+- [[i-cr]] - document - .agents/agents/i-cr.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1204
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.cursoragentsi-mcpm]] - document - .cursor/agents/i-mcpm.md
-- [[1. GitHub MCP_2]] - document - .cursor/agents/i-mcpm.md
-- [[2. Atlassian MCP (Jira + Confluence)_2]] - document - .cursor/agents/i-mcpm.md
-- [[3. AWS API MCP_2]] - document - .cursor/agents/i-mcpm.md
-- [[Authentication Issues_1]] - document - .cursor/agents/i-mcpm.md
-- [[Available MCP Servers_2]] - document - .cursor/agents/i-mcpm.md
-- [[Common Errors_1]] - document - .cursor/agents/i-mcpm.md
-- [[MCP Troubleshooting_1]] - document - .cursor/agents/i-mcpm.md
-- [[Role_66]] - document - .cursor/agents/i-mcpm.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_2]] - document - .cursor/agents/i-mcpm.md
+- [[deployment-mode.sh]] - code - scripts/lib/deployment-mode.sh
+- [[deployment-mode.sh script]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_edge_funnel_enabled()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_mode_resolve()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_profile_flags()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_runs_edge()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_runs_local_agents()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_up_flags()]] - code - scripts/lib/deployment-mode.sh
 
 ## Live Query (requires Dataview plugin)
 

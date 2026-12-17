@@ -13,7 +13,7 @@ members: 12
 - [[Current State Partially Working]] - document - docs/setup/IMESSAGE_STATUS.md
 - [[Current Status Summary]] - document - docs/setup/IMESSAGE_STATUS.md
 - [[IMESSAGE_STATUS]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[Next Steps_10]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Next Steps_6]] - document - docs/setup/IMESSAGE_STATUS.md
 - [[Option 1 Grant Permissions (NOT RECOMMENDED - Won't Work from Container)]] - document - docs/setup/IMESSAGE_STATUS.md
 - [[Option 2 Use BlueBubbles (RECOMMENDED ✅)]] - document - docs/setup/IMESSAGE_STATUS.md
 - [[Solutions]] - document - docs/setup/IMESSAGE_STATUS.md

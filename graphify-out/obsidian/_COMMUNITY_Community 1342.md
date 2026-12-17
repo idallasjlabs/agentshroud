@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1342
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.opencodeagentsi-pr]] - document - .opencode/agents/i-pr.md
-- [[Constraints_5]] - document - .opencode/agents/i-pr.md
-- [[Content Requirements_5]] - document - .opencode/agents/i-pr.md
-- [[Header_5]] - document - .opencode/agents/i-pr.md
-- [[Objective_5]] - document - .opencode/agents/i-pr.md
-- [[Role_92]] - document - .opencode/agents/i-pr.md
-- [[Safety_6]] - document - .opencode/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator_5]] - document - .opencode/agents/i-pr.md
-- [[Technical Detail_5]] - document - .opencode/agents/i-pr.md
+- [[Endpoints (Inferred)]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[Key Features]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[Purpose_174]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[Related Notes_14]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[When Used]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[installer.py_2]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
+- [[installer.py_1]] - document - docs/vault/02 - Modules/Web & Dashboard/installer.py.md
 
 ## Live Query (requires Dataview plugin)
 

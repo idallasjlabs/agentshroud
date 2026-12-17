@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1220
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Current Status_2]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[How to Fix (5 Minutes)]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[IMESSAGE_PERMISSION_FIX]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[If It Still Doesn't Work]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[Step 1 Switch to agentshroud-bot User]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[Step 2 Grant Automation Permission]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[Step 3 Test It]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[Step 4 Verify from Docker]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[The Error We're Getting]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
-- [[iMessage Permission Fix - Step by Step]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[Hermes — Reference Verifier_5]] - document - .opencode/agents/hermes.md
+- [[Input Requirements_55]] - document - .opencode/agents/hermes.md
+- [[Output Format_74]] - document - .opencode/agents/hermes.md
+- [[Persona_43]] - document - .opencode/agents/hermes.md
+- [[Quality Checklist_49]] - document - .opencode/agents/hermes.md
+- [[Role_188]] - document - .opencode/agents/hermes.md
+- [[System Prompt_43]] - document - .opencode/agents/hermes.md
+- [[hermes_3]] - document - .opencode/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

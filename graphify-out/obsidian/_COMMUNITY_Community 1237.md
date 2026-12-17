@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1237
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_anthropic_default_strips_x_api_key()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_credential_injected_into_request()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_credential_not_injected_for_unknown_domain()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_has_credential_false_for_missing()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_has_credential_true_for_loaded()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_injection_disabled()]] - code - gateway/tests/test_credential_injector.py
-- [[.test_strip_headers_removes_conflicting_header()]] - code - gateway/tests/test_credential_injector.py
-- [[Default Anthropic mapping must strip x-api-key (regression guard).]] - rationale - gateway/tests/test_credential_injector.py
-- [[TestCredentialInjection]] - code - gateway/tests/test_credential_injector.py
-- [[strip_headers must remove x-api-key before injecting Authorization Bearer.]] - rationale - gateway/tests/test_credential_injector.py
+- [[_mode()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[check()_5]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[ensure_keychain()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[get_secret()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[keychain_get()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[run_sourced()]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[test-edge-keygen.sh]] - code - scripts/smoke.d/test-edge-keygen.sh
+- [[test-edge-keygen.sh script]] - code - scripts/smoke.d/test-edge-keygen.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +23,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_1237
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1494]]
-
-## Top bridge nodes
-- [[TestCredentialInjection]] - degree 8, connects to 1 community

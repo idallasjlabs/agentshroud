@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1065
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.cursoragentsathena]] - document - .cursor/agents/athena.md
-- [[description of what this does_2]] - document - .cursor/agents/athena.md
-- [[Athena — Knowledge Distiller_2]] - document - .cursor/agents/athena.md
-- [[Input Requirements_12]] - document - .cursor/agents/athena.md
-- [[Output Format_26]] - document - .cursor/agents/athena.md
-- [[Persona_6]] - document - .cursor/agents/athena.md
-- [[Quality Checklist_12]] - document - .cursor/agents/athena.md
-- [[Role_53]] - document - .cursor/agents/athena.md
-- [[System Prompt_6]] - document - .cursor/agents/athena.md
-- [[User Prompt Template_5]] - document - .cursor/agents/athena.md
-- [[cheatsheet_2]] - document - .cursor/agents/athena.md
-- [[show_notes_2]] - document - .cursor/agents/athena.md
+- [[1. Schema Validation_5]] - document - .opencode/agents/i-data.md
+- [[2. Partition Coverage_5]] - document - .opencode/agents/i-data.md
+- [[3. Data Quality Checks_5]] - document - .opencode/agents/i-data.md
+- [[4. Cross-Site Comparison_5]] - document - .opencode/agents/i-data.md
+- [[Critical Cost Control_5]] - document - .opencode/agents/i-data.md
+- [[Role_194]] - document - .opencode/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)_5]] - document - .opencode/agents/i-data.md
+- [[Test Data Validation Pattern_5]] - document - .opencode/agents/i-data.md
+- [[Validation Layers_5]] - document - .opencode/agents/i-data.md
+- [[i-data_3]] - document - .opencode/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 

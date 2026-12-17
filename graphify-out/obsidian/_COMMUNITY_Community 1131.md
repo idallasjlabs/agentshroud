@@ -13,12 +13,12 @@ members: 11
 - [[Auto-Configuration Features]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
 - [[Configuration Hierarchy]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
 - [[Consequences_6]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Context_9]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Decision_9]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Mitigation_2]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
+- [[Context_7]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
+- [[Decision_8]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
+- [[Mitigation_3]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
 - [[Negative Consequences_5]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
 - [[Positive Consequences_5]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[Status_9]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
+- [[Status_6]] - document - docs/architecture/adr/ADR-007-zero-config-security.md
 
 ## Live Query (requires Dataview plugin)
 

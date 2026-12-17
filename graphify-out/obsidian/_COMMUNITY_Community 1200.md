@@ -8,10 +8,10 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
+- [[IDENTITY_1]] - document - docs/architecture/IDENTITY.md
 - [[Identity Reference - AgentShroud System]] - document - docs/architecture/IDENTITY.md
 - [[Via Control UI_1]] - document - docs/architecture/IDENTITY.md
-- [[Via Telegram_2]] - document - docs/architecture/IDENTITY.md
-- [[architectureIDENTITY]] - document - docs/architecture/IDENTITY.md
+- [[Via Telegram_1]] - document - docs/architecture/IDENTITY.md
 - [[🎯 Bot Identity Configuration]] - document - docs/architecture/IDENTITY.md
 - [[👤 You (The Real Person)]] - document - docs/architecture/IDENTITY.md
 - [[💬 Communication Flow]] - document - docs/architecture/IDENTITY.md

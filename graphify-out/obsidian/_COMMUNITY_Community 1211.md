@@ -14,10 +14,10 @@ members: 10
 - [[4. Cross-Site Comparison_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
 - [[Critical Cost Control_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
 - [[Role_265]] - document - docker/config/openclaw/skills/i-data/SKILL.md
+- [[SKILL_155]] - document - docker/config/openclaw/skills/i-data/SKILL.md
 - [[Skill Data Validation (DATA-VAL)_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
 - [[Test Data Validation Pattern_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
 - [[Validation Layers_7]] - document - docker/config/openclaw/skills/i-data/SKILL.md
-- [[openclawskillsi-dataSKILL]] - document - docker/config/openclaw/skills/i-data/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -15,9 +15,9 @@ members: 10
 - [[Available MCP Servers_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
 - [[Common Errors_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
 - [[MCP Troubleshooting_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[Role_267]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[Role_272]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
+- [[SKILL_171]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
 - [[Skill MCP Tools Usage (MCP-TOOLS)_7]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[openclawskillsi-mcpmSKILL]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

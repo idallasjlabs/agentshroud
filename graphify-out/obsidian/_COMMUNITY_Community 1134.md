@@ -1,24 +1,32 @@
 ---
 type: community
-members: 11
+members: 19
 ---
 
 # Community 1134
 
-**Members:** 11 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[API Reference]] - document - docs/api/api-reference.md
-- [[AgentShroud v0.9.0_1]] - document - docs/api/integration-guide.md
-- [[AgentShroud v1.3.0_1]] - document - docs/api/api-reference.md
-- [[Authentication_2]] - document - docs/api/api-reference.md
-- [[Error responses]] - document - docs/api/api-reference.md
-- [[Example `GET managehealth`]] - document - docs/api/api-reference.md
-- [[Example `POST manageegress{request_id}approve`]] - document - docs/api/api-reference.md
-- [[Overview_18]] - document - docs/api/api-reference.md
-- [[Overview_19]] - document - docs/api/integration-guide.md
-- [[Source of truth_4]] - document - docs/api/api-reference.md
-- [[api-reference]] - document - docs/api/api-reference.md
+- [[0. Preflight (both environments)]] - document - prompts/sunday-upgrade.md
+- [[1. Inventory]] - document - prompts/sunday-upgrade.md
+- [[2. Security findings]] - document - prompts/sunday-upgrade.md
+- [[2b. AgentShroud-side remediation — the vendor's fix is NOT the finish line]] - document - prompts/sunday-upgrade.md
+- [[3. Upgrade DEV]] - document - prompts/sunday-upgrade.md
+- [[4. Promote to PROD]] - document - prompts/sunday-upgrade.md
+- [[5. Cleanup]] - document - prompts/sunday-upgrade.md
+- [[6. Jira tracking (standard procedure, owner directive 2026-08-30)]] - document - prompts/sunday-upgrade.md
+- [[7. Report]] - document - prompts/sunday-upgrade.md
+- [[8. Push notification]] - document - prompts/sunday-upgrade.md
+- [[9. Close the session — the very last action, on every path]] - document - prompts/sunday-upgrade.md
+- [[AgentShroud Weekly Upgrade — Sunday Maintenance Run]] - document - prompts/sunday-upgrade.md
+- [[Cross-account reality (marvin)]] - document - prompts/sunday-upgrade.md
+- [[Ground rules]] - document - prompts/sunday-upgrade.md
+- [[Mission_1]] - document - prompts/sunday-upgrade.md
+- [[Procedure_1]] - document - prompts/sunday-upgrade.md
+- [[THE RUN IS JUDGED ON STATE CHANGE, NOT ON STEPS COMPLETED]] - document - prompts/sunday-upgrade.md
+- [[USE THE DETERMINISTIC SCRIPT — do not improvise these steps]] - document - prompts/sunday-upgrade.md
+- [[sunday-upgrade]] - document - prompts/sunday-upgrade.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +34,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1134
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 417]]
-- 1 edge to [[_COMMUNITY_Community 1135]]
-
-## Top bridge nodes
-- [[API Reference]] - degree 8, connects to 1 community
-- [[AgentShroud v1.3.0_1]] - degree 4, connects to 1 community
-- [[AgentShroud v0.9.0_1]] - degree 2, connects to 1 community

@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1143
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[_dashboard_auth_env_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_dashboard_host_default()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_feedbin_env_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_secret_mount_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_wait_for_gateway_healthy()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_down()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_logs()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_status()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_up()]] - code - docker/bots/hermes/run-standalone.sh
-- [[run-standalone.sh]] - code - docker/bots/hermes/run-standalone.sh
-- [[run-standalone.sh script]] - code - docker/bots/hermes/run-standalone.sh
+- [[How to start a task]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[Monitoring progress]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[Source of truth_4]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[Starting a Development Task via Hermes  OpenClaw]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[Status ready to use, with 4 known gaps (see below)]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[Things that will make a task halt and ask you, not fail silently]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[What happens automatically (confirmed real, in]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[What is not currently automated (the 4 gaps)]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[hermes-openclaw-dev-workflow]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
 
 ## Live Query (requires Dataview plugin)
 

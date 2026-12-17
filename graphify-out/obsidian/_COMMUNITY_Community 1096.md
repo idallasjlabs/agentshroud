@@ -1,25 +1,30 @@
 ---
 type: community
-members: 12
+members: 17
 ---
 
 # Community 1096
 
-**Members:** 12 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[.test_setup_resource_guard_returns_real_guard_with_default_limits()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_setup_with_custom_limits_overrides_defaults()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[.test_stop_cancels_monitor_task_and_idempotent()]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[ResourceGuard is instantiated at startup and reachable on app_state.]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[ResourceGuard ↔ AlertDispatcher wiring tests. Covers the post-review fix where…]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[Setup resource guard with custom limits.]] - rationale - gateway/security/resource_guard.py
-- [[TestResourceGuardLifecycle]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[TestResourceGuardWiring]] - code - gateway/tests/test_resource_guard_wiring.py
-- [[The lifespan must stop the background monitor task on shutdown.]] - rationale - gateway/tests/test_resource_guard_wiring.py
-- [[asyncio_62]] - code
-- [[setup_resource_guard()]] - code - gateway/security/resource_guard.py
-- [[test_resource_guard_wiring.py]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[._format_alert_message()]] - code - gateway/security/alert_dispatcher.py
+- [[._is_duplicate()]] - code - gateway/security/alert_dispatcher.py
+- [[._is_rate_limited()]] - code - gateway/security/alert_dispatcher.py
+- [[._log_alert()]] - code - gateway/security/alert_dispatcher.py
+- [[._send_notification()]] - code - gateway/security/alert_dispatcher.py
+- [[.dispatch()]] - code - gateway/security/alert_dispatcher.py
+- [[.get_digest()]] - code - gateway/security/alert_dispatcher.py
+- [[.get_stats()_12]] - code - gateway/security/alert_dispatcher.py
+- [[Any_41]] - code - gateway/security/alert_dispatcher.py
+- [[Append alert to JSONL log file.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Check if alert was already seen within dedup window.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Check if we've exceeded the rate limit.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Dispatch an alert based on severity.          Args             alert Alert dic]] - rationale - gateway/security/alert_dispatcher.py
+- [[Format alert as human-readable message.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Get buffered alerts for daily digest.          Args             clear Clear bu]] - rationale - gateway/security/alert_dispatcher.py
+- [[Get dispatcher statistics.]] - rationale - gateway/security/alert_dispatcher.py
+- [[POST alert to apialerts with bounded retry + backoff.          Returns True on]] - rationale - gateway/security/alert_dispatcher.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,15 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 1173]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 8 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[setup_resource_guard()]] - degree 9, connects to 4 communities
-- [[test_resource_guard_wiring.py]] - degree 7, connects to 2 communities
-- [[TestResourceGuardWiring]] - degree 6, connects to 1 community
-- [[TestResourceGuardLifecycle]] - degree 5, connects to 1 community
-- [[.test_setup_with_custom_limits_overrides_defaults()]] - degree 3, connects to 1 community
+- [[.dispatch()]] - degree 7, connects to 1 community
+- [[._send_notification()]] - degree 5, connects to 1 community
+- [[._log_alert()]] - degree 4, connects to 1 community
+- [[._format_alert_message()]] - degree 4, connects to 1 community
+- [[._is_duplicate()]] - degree 3, connects to 1 community

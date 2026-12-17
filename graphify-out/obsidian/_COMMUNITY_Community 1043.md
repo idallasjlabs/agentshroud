@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1043
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.ompagentsi-tdd]] - document - .omp/agents/i-tdd.md
-- [[Anti-Patterns to Flag_8]] - document - .omp/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor_3]] - document - .omp/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark_3]] - document - .omp/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_3]] - document - .omp/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`_3]] - document - .omp/agents/i-tdd.md
-- [[Role_47]] - document - .omp/agents/i-tdd.md
-- [[Rules_8]] - document - .omp/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)_3]] - document - .omp/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns_3]] - document - .omp/agents/i-tdd.md
-- [[Step Function Input Validation_3]] - document - .omp/agents/i-tdd.md
-- [[Test Structure_3]] - document - .omp/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`_3]] - document - .omp/agents/i-tdd.md
+- [[1. GitHub MCP_3]] - document - .github/agents/i-mcpm.agent.md
+- [[2. Atlassian MCP (Jira + Confluence)_3]] - document - .github/agents/i-mcpm.agent.md
+- [[3. AWS API MCP_3]] - document - .github/agents/i-mcpm.agent.md
+- [[Authentication Issues_4]] - document - .github/agents/i-mcpm.agent.md
+- [[Available MCP Servers_3]] - document - .github/agents/i-mcpm.agent.md
+- [[Common Errors_3]] - document - .github/agents/i-mcpm.agent.md
+- [[MCP Troubleshooting_3]] - document - .github/agents/i-mcpm.agent.md
+- [[Role_128]] - document - .github/agents/i-mcpm.agent.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_3]] - document - .github/agents/i-mcpm.agent.md
+- [[i-mcpm.agent]] - document - .github/agents/i-mcpm.agent.md
 
 ## Live Query (requires Dataview plugin)
 

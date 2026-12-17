@@ -10,7 +10,7 @@ members: 9
 ## Members
 - [[Additional Controls Checklist]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
 - [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
-- [[Context_7]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
+- [[Context_12]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
 - [[Critical Files (v0.8.0 Changes)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
 - [[DELIVERABLE 2 — Maturity Scorecard]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
 - [[Implementation Sequence (v0.8.0 Execution Order)]] - document - docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md
@@ -26,10 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1197]]
 - 1 edge to [[_COMMUNITY_Community 443]]
 - 1 edge to [[_COMMUNITY_Community 1532]]
 - 1 edge to [[_COMMUNITY_Community 1945]]
-- 1 edge to [[_COMMUNITY_Community 1197]]
 
 ## Top bridge nodes
 - [[AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]] - degree 11, connects to 3 communities

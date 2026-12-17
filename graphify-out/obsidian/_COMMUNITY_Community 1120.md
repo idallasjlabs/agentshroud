@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1120
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.opencodeagentsathena]] - document - .opencode/agents/athena.md
-- [[description of what this does_5]] - document - .opencode/agents/athena.md
-- [[Athena — Knowledge Distiller_5]] - document - .opencode/agents/athena.md
-- [[Input Requirements_15]] - document - .opencode/agents/athena.md
-- [[Output Format_29]] - document - .opencode/agents/athena.md
-- [[Persona_9]] - document - .opencode/agents/athena.md
-- [[Quality Checklist_15]] - document - .opencode/agents/athena.md
-- [[Role_56]] - document - .opencode/agents/athena.md
-- [[System Prompt_9]] - document - .opencode/agents/athena.md
-- [[User Prompt Template_8]] - document - .opencode/agents/athena.md
-- [[cheatsheet_5]] - document - .opencode/agents/athena.md
-- [[show_notes_5]] - document - .opencode/agents/athena.md
+- [[Input Requirements_79]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Output Format_110]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Persona_63]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Quality Checklist_71]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Role_291]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[SKILL_199]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[System Prompt_63]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[User Prompt Template_31]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Vulcan — Subject Matter Auditor_10]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

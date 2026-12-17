@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1330
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[._make_proxy()_4]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_400_retry_no_loop()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_400_retry_succeeds_when_text_strippable()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[B1 one-shot 400-retry for unbalanced HTML parse errors.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[First sendMessage returns 400 'can't parse entities'; retry with plain text…]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Persistent 400 returns the error after exactly one retry (no infinite loop).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestTelegram400Retry]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_fake_urlopen()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_fake_urlopen()_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Regression don't break the existing v1messages path.]] - rationale - gateway/tests/test_chat_completions_alias.py
+- [[client()_3]] - code - gateway/tests/test_chat_completions_alias.py
+- [[test_chat_completions_alias.py]] - code - gateway/tests/test_chat_completions_alias.py
+- [[test_chat_completions_alias_passes_correct_path_to_proxy()]] - code - gateway/tests/test_chat_completions_alias.py
+- [[test_chat_completions_alias_routes_to_v1_path()]] - code - gateway/tests/test_chat_completions_alias.py
+- [[test_get_chat_completions_alias_also_routes()]] - code - gateway/tests/test_chat_completions_alias.py
+- [[test_root_v1_messages_still_works_unchanged()]] - code - gateway/tests/test_chat_completions_alias.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[TestTelegram400Retry]] - degree 6, connects to 2 communities
-- [[._make_proxy()_4]] - degree 5, connects to 2 communities
-- [[.test_400_retry_no_loop()]] - degree 6, connects to 1 community
-- [[.test_400_retry_succeeds_when_text_strippable()]] - degree 5, connects to 1 community
+- [[client()_3]] - degree 2, connects to 1 community

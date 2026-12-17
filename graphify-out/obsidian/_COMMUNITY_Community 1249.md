@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1249
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_export_config_delegates_to_get()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_config_reads_yaml()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_get_config_when_file_missing()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_import_config_delegates_to_update()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
-- [[.test_update_config_writes_yaml_and_backs_up()]] - code - gateway/tests/test_web_api_coverage.py
-- [[SCRUM-107 the `bots` top-level key must be allowed through PUT apiconfig,…]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[TestConfig]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_empty()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_keeps_last_n_lines()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_only_newlines()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_shorter_than_n()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_strips_trailing_newline()_1]] - code - gateway/tests/test_multi_host_test.py
+- [[Return the last ``lines`` non-trailing-empty lines of ``text``.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestTail]] - code - gateway/tests/test_multi_host_test.py
+- [[tail()_1]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 549]]
+- 2 edges to [[_COMMUNITY_Community 877]]
+- 2 edges to [[_COMMUNITY_Community 572]]
+- 1 edge to [[_COMMUNITY_Community 1248]]
+- 1 edge to [[_COMMUNITY_Community 1090]]
+- 1 edge to [[_COMMUNITY_Community 1027]]
 
 ## Top bridge nodes
-- [[TestConfig]] - degree 9, connects to 1 community
+- [[TestTail]] - degree 9, connects to 3 communities
+- [[tail()_1]] - degree 9, connects to 3 communities

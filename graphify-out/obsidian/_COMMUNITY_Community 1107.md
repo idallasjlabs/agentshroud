@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1107
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_dashboard_has_csp_meta()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_dashboard_html_exists()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_dashboard_no_inline_secrets()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_no_mixed_content()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_xss_in_dashboard_inputs()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[Dashboard should escape user inputs (no raw innerHTML from API).]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Dashboard should have Content-Security-Policy or mention it.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Dashboard should have an HTML file.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Dashboard should not contain hardcoded secrets.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Dashboard should not load HTTP resources.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test web dashboard and API security headers.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[TestWebSecurity]] - code - gateway/tests/test_security_audit_advanced.py
+- [[Branch Naming]] - document - .agents/agents/i-gg.md
+- [[Commit Messages  (Conventional Commits)]] - document - .agents/agents/i-gg.md
+- [[Emergency Hotfix]] - document - .agents/agents/i-gg.md
+- [[Mandatory Workflow  (10 steps)]] - document - .agents/agents/i-gg.md
+- [[Protected Branch]] - document - .agents/agents/i-gg.md
+- [[REFUSE These]] - document - .agents/agents/i-gg.md
+- [[Role_14]] - document - .agents/agents/i-gg.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)]] - document - .agents/agents/i-gg.md
+- [[i-gg]] - document - .agents/agents/i-gg.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +24,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1107
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 6]]
-
-## Top bridge nodes
-- [[TestWebSecurity]] - degree 7, connects to 1 community

@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1108
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_all_modules_have_copyright()]] - code - gateway/tests/test_security_audit.py
-- [[.test_all_security_modules_importable()]] - code - gateway/tests/test_security_audit.py
-- [[.test_dockerfile_exists()]] - code - gateway/tests/test_security_audit.py
-- [[.test_no_eval_or_exec_in_security()]] - code - gateway/tests/test_security_audit.py
-- [[.test_no_hardcoded_secrets_in_source()]] - code - gateway/tests/test_security_audit.py
-- [[All security modules should have copyright header.]] - rationale - gateway/tests/test_security_audit.py
-- [[Dockerfile should be present for reproducible builds.]] - rationale - gateway/tests/test_security_audit.py
-- [[Every security module should import without error.]] - rationale - gateway/tests/test_security_audit.py
-- [[No hardcoded secrets in Python source files.]] - rationale - gateway/tests/test_security_audit.py
-- [[Security modules should not call eval() or exec(). Uses AST analysis so the…]] - rationale - gateway/tests/test_security_audit.py
-- [[Test supply chain security measures.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestSupplyChain]] - code - gateway/tests/test_security_audit.py
+- [[Constraints]] - document - .agents/agents/i-pr.md
+- [[Content Requirements]] - document - .agents/agents/i-pr.md
+- [[Header]] - document - .agents/agents/i-pr.md
+- [[Objective]] - document - .agents/agents/i-pr.md
+- [[Role_24]] - document - .agents/agents/i-pr.md
+- [[Safety]] - document - .agents/agents/i-pr.md
+- [[Skill Pull Request (PR) Generator]] - document - .agents/agents/i-pr.md
+- [[Technical Detail]] - document - .agents/agents/i-pr.md
+- [[i-pr]] - document - .agents/agents/i-pr.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +24,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1108
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 105]]
-
-## Top bridge nodes
-- [[TestSupplyChain]] - degree 7, connects to 1 community

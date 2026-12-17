@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1242
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.client()_4]] - code - gateway/tests/test_report_store.py
-- [[.test_create_list_get_roundtrip()]] - code - gateway/tests/test_report_store.py
-- [[.test_cross_bot_visibility()]] - code - gateway/tests/test_report_store.py
-- [[.test_missing_content_422()]] - code - gateway/tests/test_report_store.py
-- [[.test_traversal_id_rejected_not_500()]] - code - gateway/tests/test_report_store.py
-- [[.test_unknown_report_404()]] - code - gateway/tests/test_report_store.py
-- [[Route-level POSTGET apireports through the FastAPI app (SCRUM-79).]] - rationale - gateway/tests/test_report_store.py
-- [[TestReportAPI]] - code - gateway/tests/test_report_store.py
-- [[fixture_37]] - code
-- [[store()]] - code - gateway/tests/test_report_store.py
+- [[.test_concurrent_log_event_single_store_keeps_linear_chain()]] - code - gateway/tests/test_audit_export.py
+- [[.test_concurrent_log_event_two_connections_keeps_linear_chain()]] - code - gateway/tests/test_audit_export.py
+- [[Concurrent log_event calls must not fork the SHA-256 chain (SCRUM-204).]] - rationale - gateway/tests/test_audit_export.py
+- [[TestAuditStoreConcurrentAppend]] - code - gateway/tests/test_audit_export.py
+- [[Two stores sharing one SQLite file (e.g. two workers) must not fork the chain.]] - rationale - gateway/tests/test_audit_export.py
+- [[_assert_linear_chain()]] - code - gateway/tests/test_audit_export.py
+- [[_chain_rows()]] - code - gateway/tests/test_audit_export.py
+- [[test_audit_export.py]] - code - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1162]]
-- 2 edges to [[_COMMUNITY_Community 1491]]
+- 4 edges to [[_COMMUNITY_Community 392]]
+- 3 edges to [[_COMMUNITY_Community 510]]
+- 3 edges to [[_COMMUNITY_Community 436]]
+- 2 edges to [[_COMMUNITY_Community 1007]]
+- 1 edge to [[_COMMUNITY_Community 981]]
+- 1 edge to [[_COMMUNITY_Community 986]]
+- 1 edge to [[_COMMUNITY_Community 1083]]
 
 ## Top bridge nodes
-- [[TestReportAPI]] - degree 9, connects to 2 communities
-- [[store()]] - degree 3, connects to 2 communities
-- [[.client()_4]] - degree 3, connects to 1 community
+- [[test_audit_export.py]] - degree 12, connects to 7 communities
+- [[TestAuditStoreConcurrentAppend]] - degree 8, connects to 4 communities
+- [[.test_concurrent_log_event_two_connections_keeps_linear_chain()]] - degree 5, connects to 1 community
+- [[.test_concurrent_log_event_single_store_keeps_linear_chain()]] - degree 4, connects to 1 community

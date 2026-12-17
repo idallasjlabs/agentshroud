@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1257
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.opencodeagentsi-mcpm]] - document - .opencode/agents/i-mcpm.md
-- [[1. GitHub MCP_5]] - document - .opencode/agents/i-mcpm.md
-- [[2. Atlassian MCP (Jira + Confluence)_5]] - document - .opencode/agents/i-mcpm.md
-- [[3. AWS API MCP_5]] - document - .opencode/agents/i-mcpm.md
-- [[Authentication Issues_4]] - document - .opencode/agents/i-mcpm.md
-- [[Available MCP Servers_5]] - document - .opencode/agents/i-mcpm.md
-- [[Common Errors_4]] - document - .opencode/agents/i-mcpm.md
-- [[MCP Troubleshooting_4]] - document - .opencode/agents/i-mcpm.md
-- [[Role_75]] - document - .opencode/agents/i-mcpm.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_5]] - document - .opencode/agents/i-mcpm.md
+- [[AgentShroud — Collaborator Knowledge Base]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Collaboration Guidelines]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Contact_1]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[PUBLIC-INFO]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Project Goals]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[What Does It Do]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[What is AgentShroud]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
+- [[Who Can Use It]] - document - docker/bots/openclaw/config/workspace/PUBLIC-INFO.md
 
 ## Live Query (requires Dataview plugin)
 

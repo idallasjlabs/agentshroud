@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1129
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AgentShroud Text Chat Console - Chat with OpenClaw as Admin Usage python3…]] - rationale - src/interfaces/chat_console.py
-- [[Check gateway and bot status]] - rationale - src/interfaces/chat_console.py
-- [[Display chat console banner]] - rationale - src/interfaces/chat_console.py
-- [[Read gateway password from secrets file or environment.]] - rationale - src/interfaces/chat_console.py
-- [[Send message to OpenClaw via gateway]] - rationale - src/interfaces/chat_console.py
-- [[_read_auth_token()]] - code - src/interfaces/chat_console.py
-- [[chat_console.py]] - code - src/interfaces/chat_console.py
-- [[check_status()]] - code - src/interfaces/chat_console.py
-- [[main()_4]] - code - src/interfaces/chat_console.py
-- [[print_banner()]] - code - src/interfaces/chat_console.py
-- [[print_help()]] - code - src/interfaces/chat_console.py
-- [[send_message()]] - code - src/interfaces/chat_console.py
+- [[Input Requirements_49]] - document - .omp/agents/vulcan.md
+- [[Output Format_70]] - document - .omp/agents/vulcan.md
+- [[Persona_39]] - document - .omp/agents/vulcan.md
+- [[Quality Checklist_44]] - document - .omp/agents/vulcan.md
+- [[Role_183]] - document - .omp/agents/vulcan.md
+- [[System Prompt_39]] - document - .omp/agents/vulcan.md
+- [[User Prompt Template_19]] - document - .omp/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor_5]] - document - .omp/agents/vulcan.md
+- [[vulcan_2]] - document - .omp/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 

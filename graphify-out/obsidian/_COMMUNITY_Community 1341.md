@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1341
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.opencodeagentsi-gg]] - document - .opencode/agents/i-gg.md
-- [[Branch Naming_4]] - document - .opencode/agents/i-gg.md
-- [[Commit Messages  (Conventional Commits)_4]] - document - .opencode/agents/i-gg.md
-- [[Emergency Hotfix_11]] - document - .opencode/agents/i-gg.md
-- [[Mandatory Workflow  (10 steps)_4]] - document - .opencode/agents/i-gg.md
-- [[Protected Branch_4]] - document - .opencode/agents/i-gg.md
-- [[REFUSE These_4]] - document - .opencode/agents/i-gg.md
-- [[Role_91]] - document - .opencode/agents/i-gg.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)_4]] - document - .opencode/agents/i-gg.md
+- [[AgentShroud Post-v1.0.0 Roadmap]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Apple Platform Integration]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Apple Watch Support]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Control Center Widget (iPhone + macOS)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Implementation Notes_1]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[Push Notifications (iPhone + Mac + Apple Watch)]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
+- [[ROADMAP-POST-v1.0]] - document - docs/planning/v1.0/ROADMAP-POST-v1.0.md
 
 ## Live Query (requires Dataview plugin)
 

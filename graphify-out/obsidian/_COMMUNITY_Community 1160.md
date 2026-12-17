@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1160
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.from_dict()_5]] - code - gateway/security/memory_integrity.py
-- [[.get_integrity_status()]] - code - gateway/security/memory_integrity.py
-- [[.get_recent_alerts()]] - code - gateway/security/memory_integrity.py
-- [[.to_dict()_6]] - code - gateway/security/memory_integrity.py
-- [[Any_18]] - code
-- [[Convert to dictionary for JSON serialization.]] - rationale - gateway/security/memory_integrity.py
-- [[Create from dictionary for JSON deserialization.]] - rationale - gateway/security/memory_integrity.py
-- [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py
-- [[Get alerts from the last N hours.]] - rationale - gateway/security/memory_integrity.py
-- [[Get current integrity monitoring status.]] - rationale - gateway/security/memory_integrity.py
-- [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
+- [[Input Requirements_19]] - document - .agents/skills/vulcan/SKILL.md
+- [[Output Format_28]] - document - .agents/skills/vulcan/SKILL.md
+- [[Persona_15]] - document - .agents/skills/vulcan/SKILL.md
+- [[Quality Checklist_17]] - document - .agents/skills/vulcan/SKILL.md
+- [[Role_75]] - document - .agents/skills/vulcan/SKILL.md
+- [[SKILL_73]] - document - .agents/skills/vulcan/SKILL.md
+- [[System Prompt_15]] - document - .agents/skills/vulcan/SKILL.md
+- [[User Prompt Template_7]] - document - .agents/skills/vulcan/SKILL.md
+- [[Vulcan — Subject Matter Auditor_2]] - document - .agents/skills/vulcan/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +24,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1160
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 343]]
-
-## Top bridge nodes
-- [[FileIntegrityRecord]] - degree 5, connects to 2 communities
-- [[.from_dict()_5]] - degree 5, connects to 2 communities
-- [[.get_integrity_status()]] - degree 4, connects to 1 community
-- [[.get_recent_alerts()]] - degree 4, connects to 1 community

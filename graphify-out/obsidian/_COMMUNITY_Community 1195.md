@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1195
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[author_1]] - code - .agents/skills/browser/package.json
-- [[browserpackage.json]] - code - .agents/skills/browser/package.json
-- [[description_1]] - code - .agents/skills/browser/package.json
-- [[keywords_1]] - code - .agents/skills/browser/package.json
-- [[license]] - code - .agents/skills/browser/package.json
-- [[main]] - code - .agents/skills/browser/package.json
-- [[name_1]] - code - .agents/skills/browser/package.json
-- [[scripts]] - code - .agents/skills/browser/package.json
-- [[test]] - code - .agents/skills/browser/package.json
-- [[version_1]] - code - .agents/skills/browser/package.json
+- [[alert_if_critical()]] - code - docker/scripts/security-scan.sh
+- [[log()_4]] - code - docker/scripts/security-scan.sh
+- [[run_clamav()]] - code - docker/scripts/security-scan.sh
+- [[run_oscap()]] - code - docker/scripts/security-scan.sh
+- [[run_sbom()]] - code - docker/scripts/security-scan.sh
+- [[run_trivy()]] - code - docker/scripts/security-scan.sh
+- [[security-scan.sh]] - code - docker/scripts/security-scan.sh
+- [[security-scan.sh script]] - code - docker/scripts/security-scan.sh
 
 ## Live Query (requires Dataview plugin)
 

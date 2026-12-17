@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1060
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Command Map_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Data investigation_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Failed deploy triage_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Identity_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Operating Rules (non-negotiable)_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Output Format_25]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Risks_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[SKILL-20261003-1855]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Safe deploy_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Salesforce CLI (`sf`) Agent_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Verify the Environment_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
-- [[Workflows_6]] - document - .agents/skills/sf/SKILL-20261003-1855.md
+- [[1. GitHub MCP_4]] - document - .omp/agents/i-mcpm.md
+- [[2. Atlassian MCP (Jira + Confluence)_4]] - document - .omp/agents/i-mcpm.md
+- [[3. AWS API MCP_4]] - document - .omp/agents/i-mcpm.md
+- [[Authentication Issues_5]] - document - .omp/agents/i-mcpm.md
+- [[Available MCP Servers_4]] - document - .omp/agents/i-mcpm.md
+- [[Common Errors_4]] - document - .omp/agents/i-mcpm.md
+- [[MCP Troubleshooting_4]] - document - .omp/agents/i-mcpm.md
+- [[Role_164]] - document - .omp/agents/i-mcpm.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_4]] - document - .omp/agents/i-mcpm.md
+- [[i-mcpm_2]] - document - .omp/agents/i-mcpm.md
 
 ## Live Query (requires Dataview plugin)
 

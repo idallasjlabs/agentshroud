@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 1170
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_consistent_response_scores_high()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_language_mismatch_or_anomalies()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_off_topic_response_scores_low()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_unsolicited_tool_call_flagged()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[Create a MultiTurnTracker instance for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Create a mock alert callback for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[TestResponseConsistency]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[fixture_20]] - code
-- [[mock_alert_callback()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[multi_turn_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[HTTP 400 — Unknown MCP Server]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[HTTP 403 — MCP Tool Permission Denied]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[HTTP 429 — MCP Rate Limit Exceeded]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[HTTP 502 — MCP Server Unreachable]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[MCP Proxy Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[MCP Proxy Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[MCP Proxy Wrapper Issues (Bot Side)]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[Related Notes_59]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +23,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1170
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1233]]
-- 3 edges to [[_COMMUNITY_Community 544]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-
-## Top bridge nodes
-- [[multi_turn_tracker()]] - degree 5, connects to 3 communities
-- [[TestResponseConsistency]] - degree 7, connects to 2 communities
-- [[mock_alert_callback()]] - degree 3, connects to 1 community
-- [[.tracker()]] - degree 3, connects to 1 community

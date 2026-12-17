@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1358
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.agentsagentsmnemosyne]] - document - .agents/agents/mnemosyne.md
-- [[Input Requirements_30]] - document - .agents/agents/mnemosyne.md
-- [[Mnemosyne — Retention Engineer]] - document - .agents/agents/mnemosyne.md
-- [[Output Format_45]] - document - .agents/agents/mnemosyne.md
-- [[Persona_24]] - document - .agents/agents/mnemosyne.md
-- [[Quality Checklist_30]] - document - .agents/agents/mnemosyne.md
-- [[Role_95]] - document - .agents/agents/mnemosyne.md
-- [[System Prompt_24]] - document - .agents/agents/mnemosyne.md
+- [[appendLog()]] - code - .agents/skills/browser/browse.js
+- [[browse.js]] - code - .agents/skills/browser/browse.js
+- [[browserFetch()]] - code - .agents/skills/browser/browse.js
+- [[fs]] - code - .agents/skills/browser/browse.js
+- [[path]] - code - .agents/skills/browser/browse.js
+- [[{ chromium }]] - code - .agents/skills/browser/browse.js
 
 ## Live Query (requires Dataview plugin)
 

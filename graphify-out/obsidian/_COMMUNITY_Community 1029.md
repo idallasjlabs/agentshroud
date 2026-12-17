@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1029
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.setup_method()_11]] - code - gateway/tests/test_security_hardening.py
-- [[.test_double_base64_injection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_fullwidth_detection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_homoglyph_detection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_mixed_case_still_caught()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_rtl_override_detection()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_zero_width_evasion()]] - code - gateway/tests/test_security_hardening.py
-- [[Double-encoded base64 injection should be caught.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Fullwidth chars NFKC-normalized — injection defeated.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Mix of Latin and Cyrillic should trigger homoglyph detection.]] - rationale - gateway/tests/test_security_hardening.py
-- [[TestPromptGuardEvasion]] - code - gateway/tests/test_security_hardening.py
-- [[Tests for prompt guard evasion techniques.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Zero-width chars between letters should not bypass detection.]] - rationale - gateway/tests/test_security_hardening.py
+- [[.test_comma_separated()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_custom_default()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_dedup_preserves_first_order()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_empty_string_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_mixed_separators_and_stripping()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_none_returns_defaults()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_only_separators_falls_back_to_default()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_whitespace_separated()]] - code - gateway/tests/test_multi_host_test.py
+- [[Parse a commawhitespace-separated host list into a de-duplicated list.      Emp]] - rationale - gateway/tools/multi_host_test.py
+- [[TestParseHosts]] - code - gateway/tests/test_multi_host_test.py
+- [[parse_hosts()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 877]]
+- 2 edges to [[_COMMUNITY_Community 572]]
+- 1 edge to [[_COMMUNITY_Community 1248]]
+- 1 edge to [[_COMMUNITY_Community 1090]]
+- 1 edge to [[_COMMUNITY_Community 1028]]
 
 ## Top bridge nodes
-- [[TestPromptGuardEvasion]] - degree 10, connects to 1 community
-- [[.setup_method()_11]] - degree 2, connects to 1 community
+- [[TestParseHosts]] - degree 12, connects to 3 communities
+- [[parse_hosts()]] - degree 12, connects to 3 communities

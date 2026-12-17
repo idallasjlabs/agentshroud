@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1109
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_ai_security_research_domains_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_duckduckgo_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_failover_search_engines_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_hc_ping_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[.test_nousresearch_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[AI-security researchcompetitive-intel domains must be allowlisted. These…]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Hermes base image is from nousresearch.com — must be in egress allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Hermes ddgs-based web search requires duckduckgo.com.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[Hermes heartbeat uses hc-ping.com for dead-man's switch.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[PR190 failover search engines must be allowlisted.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
-- [[TestHermesEgressAllowlist]] - code - gateway/tests/test_security_regressions_v1_2.py
-- [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Input Requirements_9]] - document - .agents/agents/vulcan.md
+- [[Output Format_13]] - document - .agents/agents/vulcan.md
+- [[Persona_7]] - document - .agents/agents/vulcan.md
+- [[Quality Checklist_8]] - document - .agents/agents/vulcan.md
+- [[Role_38]] - document - .agents/agents/vulcan.md
+- [[System Prompt_7]] - document - .agents/agents/vulcan.md
+- [[User Prompt Template_3]] - document - .agents/agents/vulcan.md
+- [[Vulcan — Subject Matter Auditor]] - document - .agents/agents/vulcan.md
+- [[vulcan]] - document - .agents/agents/vulcan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +24,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1109
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 347]]
-
-## Top bridge nodes
-- [[TestHermesEgressAllowlist]] - degree 7, connects to 1 community

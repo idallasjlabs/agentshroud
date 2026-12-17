@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1198
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CONFIG]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[args]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[createEvent()]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[getCredentials()]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[https_2]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[listEvents()]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[makeRequest()]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[parseCalendarData()]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[skillsicloudscriptscalendar.js]] - code - .agents/skills/icloud/scripts/calendar.js
-- [[{ execSync }]] - code - .agents/skills/icloud/scripts/calendar.js
+- [[Hermes — Reference Verifier_1]] - document - .agents/skills/hermes/SKILL.md
+- [[Input Requirements_15]] - document - .agents/skills/hermes/SKILL.md
+- [[Output Format_17]] - document - .agents/skills/hermes/SKILL.md
+- [[Persona_11]] - document - .agents/skills/hermes/SKILL.md
+- [[Quality Checklist_13]] - document - .agents/skills/hermes/SKILL.md
+- [[Role_43]] - document - .agents/skills/hermes/SKILL.md
+- [[SKILL_8]] - document - .agents/skills/hermes/SKILL.md
+- [[System Prompt_11]] - document - .agents/skills/hermes/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1245
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
-- [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
-- [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
+- [[.test_dedup_is_per_agent()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_failed_send_is_retried()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_patched_versions_carried_into_result()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_second_check_does_not_resend()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_unreadable_state_file_means_alert_again()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_unwritable_state_file_is_logged_not_raised()]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestUpstreamAlertDedup]] - code - gateway/tests/test_daily_cve_report.py
+- [[The 0605 check and the 0700 GHSA ingest share one diff; an advisory     still]] - rationale - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 519]]
 
 ## Top bridge nodes
-- [[TestManagementWSTokenScoping]] - degree 6, connects to 1 community
-- [[.test_scoped_ws_token_is_single_use()]] - degree 3, connects to 1 community
-- [[.test_ws_activity_accepts_scoped_token()]] - degree 3, connects to 1 community
+- [[TestUpstreamAlertDedup]] - degree 8, connects to 1 community
+- [[.test_patched_versions_carried_into_result()]] - degree 2, connects to 1 community

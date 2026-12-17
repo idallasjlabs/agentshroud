@@ -1,57 +1,54 @@
 ---
 type: community
-members: 44
+members: 41
 ---
 
 # Community 135
 
-**Members:** 44 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[.__init__()_169]] - code - gateway/security/alert_dispatcher.py
-- [[._format_alert_message()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_duplicate()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_rate_limited()]] - code - gateway/security/alert_dispatcher.py
-- [[._log_alert()]] - code - gateway/security/alert_dispatcher.py
-- [[._send_notification()]] - code - gateway/security/alert_dispatcher.py
-- [[.cleanup_seen()]] - code - gateway/security/alert_dispatcher.py
-- [[.dispatch()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_digest()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_stats()_12]] - code - gateway/security/alert_dispatcher.py
-- [[.test_alert_dedup()]] - code - gateway/tests/test_security_audit.py
-- [[.test_alert_dispatcher_concurrent_dispatch()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[AlertDispatcher]] - code - gateway/security/alert_dispatcher.py
-- [[Any_68]] - code
-- [[Append alert to JSONL log file.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if alert was already seen within dedup window.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if we've exceeded the rate limit.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Concurrent alert dispatch shouldn't lose or corrupt alerts.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Dispatch an alert based on severity. Args alert Alert dict with at least…]] - rationale - gateway/security/alert_dispatcher.py
-- [[Dispatches security alerts with dedup and rate limiting.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Duplicate alerts should be deduplicated.]] - rationale - gateway/tests/test_security_audit.py
-- [[Format alert as human-readable message.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get buffered alerts for daily digest. Args clear Clear buffer after…]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get dispatcher statistics.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Middleware Manager - P1 Security Hardening Orchestrates security modules for…]] - rationale - gateway/ingest_api/middleware.py
-- [[POST alert to apialerts with bounded retry + backoff. Returns True on first…]] - rationale - gateway/security/alert_dispatcher.py
-- [[Path_3]] - code
-- [[Path_41]] - code
-- [[Remove expired entries from seen IDs cache. Returns Number of entries removed.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Retry behavior of AlertDispatcher._send_notification (kaizen fix). Before this…]] - rationale - gateway/tests/test_alert_dispatcher_retry.py
-- [[The alert must already be in alert_log before notification runs. Before the…]] - rationale - gateway/tests/test_alert_dispatcher_retry.py
-- [[_alert()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[alert_dispatcher.py]] - code - gateway/security/alert_dispatcher.py
-- [[dispatch()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dispatcher()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[fixture_6]] - code
-- [[flaky()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[middleware.py_2]] - code - gateway/ingest_api/middleware.py
-- [[test_alert_dispatcher_retry.py]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[test_all_attempts_fail_logs_warning_not_error()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[test_backoff_called_between_attempts()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[test_dispatch_persists_alert_even_if_notification_fails()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[test_succeeds_after_one_transient_failure()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[test_succeeds_on_first_attempt()]] - code - gateway/tests/test_alert_dispatcher_retry.py
+- [[.__init__()_202]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.__init__()_203]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.get_item()_2]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.submit_tool_request()_4]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_approved_decision_allows()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_async_egress_filter_deny_uses_rule_as_reason()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_denied_decision_blocks_with_item_status()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_denied_decision_with_missing_item_defaults_denied()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_egress_filter_allow_passes_through()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_emit_swallows_bus_errors()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_emits_event_to_bus()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_execution_redacts_admin_private_content()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_execution_with_none_content_skips_result_inspection()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_generic_exception()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_get_stats_after_allowed_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_get_stats_zero_and_after_calls()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_no_patterns_returns_unchanged()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_no_queue_allows_by_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_owner_bypasses_redaction()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_process_tool_call_blocks_on_denial()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_process_tool_result_handles_none_content()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_process_tool_result_redacts_private_data()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_redacts_nested_dict_list_tuple()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_sanitized_params_preferred_over_originals()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_server_error_response()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_server_error_response_without_message()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_shutdown_stops_all_connections()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_successful_execution_with_result_inspection()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_sync_egress_filter_deny_blocks()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_timeout_error()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_tool_not_requiring_approval_allowed()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.test_unknown_server_returns_error_result()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[.wait_for_decision()_4]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[FakeApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[FakeConn]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[Stand-in connection injected into the proxy's pool.]] - rationale - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestApprovalQueue]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestExecuteToolCall]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[TestResultProcessingAndLifecycle]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[make_call()]] - code - gateway/tests/test_mcp_proxy_coverage.py
+- [[make_proxy()_1]] - code - gateway/tests/test_mcp_proxy_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,63 +58,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 343]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 1030]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Community 621]]
-- 2 edges to [[_COMMUNITY_Community 575]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 1017]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 458]]
-- 1 edge to [[_COMMUNITY_Community 489]]
-- 1 edge to [[_COMMUNITY_Community 396]]
-- 1 edge to [[_COMMUNITY_Community 453]]
-- 1 edge to [[_COMMUNITY_Community 490]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 544]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 517]]
-- 1 edge to [[_COMMUNITY_Community 945]]
-- 1 edge to [[_COMMUNITY_Community 1095]]
-- 1 edge to [[_COMMUNITY_Community 1233]]
-- 1 edge to [[_COMMUNITY_Community 276]]
-- 1 edge to [[_COMMUNITY_Community 394]]
-- 1 edge to [[_COMMUNITY_Community 209]]
-- 1 edge to [[_COMMUNITY_Community 1399]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 579]]
-- 1 edge to [[_COMMUNITY_Community 712]]
-- 1 edge to [[_COMMUNITY_Community 302]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 59 edges to [[_COMMUNITY_Community 21]]
+- 12 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 305]]
+- 6 edges to [[_COMMUNITY_Community 228]]
+- 6 edges to [[_COMMUNITY_Community 299]]
+- 6 edges to [[_COMMUNITY_Community 79]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[middleware.py_2]] - degree 94, connects to 50 communities
-- [[AlertDispatcher]] - degree 29, connects to 9 communities
-- [[.test_alert_dispatcher_concurrent_dispatch()]] - degree 4, connects to 1 community
-- [[alert_dispatcher.py]] - degree 4, connects to 1 community
-- [[.test_alert_dedup()]] - degree 3, connects to 1 community
+- [[FakeApprovalQueue]] - degree 27, connects to 8 communities
+- [[FakeConn]] - degree 30, connects to 7 communities
+- [[TestExecuteToolCall]] - degree 24, connects to 7 communities
+- [[TestApprovalQueue]] - degree 21, connects to 7 communities
+- [[TestResultProcessingAndLifecycle]] - degree 20, connects to 7 communities

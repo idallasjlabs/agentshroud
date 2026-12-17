@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1324
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alias for hermes v0.16.0's OpenAI client. POST chatcompletions (no v1…]] - rationale - gateway/tests/test_chat_completions_alias.py
-- [[Regression don't break the existing v1messages path.]] - rationale - gateway/tests/test_chat_completions_alias.py
-- [[client()]] - code - gateway/tests/test_chat_completions_alias.py
-- [[fixture_2]] - code
-- [[test_chat_completions_alias.py]] - code - gateway/tests/test_chat_completions_alias.py
-- [[test_chat_completions_alias_passes_correct_path_to_proxy()]] - code - gateway/tests/test_chat_completions_alias.py
-- [[test_chat_completions_alias_routes_to_v1_path()]] - code - gateway/tests/test_chat_completions_alias.py
-- [[test_get_chat_completions_alias_also_routes()]] - code - gateway/tests/test_chat_completions_alias.py
-- [[test_root_v1_messages_still_works_unchanged()]] - code - gateway/tests/test_chat_completions_alias.py
+- [[Deployment Matrix  (Direct to Prod)_5]] - document - .opencode/agents/i-cicd.md
+- [[GitHub Actions Best Practices_5]] - document - .opencode/agents/i-cicd.md
+- [[Quality Gates  (execution order)_5]] - document - .opencode/agents/i-cicd.md
+- [[Review Flags  (block the merge)_5]] - document - .opencode/agents/i-cicd.md
+- [[Role_191]] - document - .opencode/agents/i-cicd.md
+- [[Skill CICD Pipeline Advisor (CICD)_5]] - document - .opencode/agents/i-cicd.md
+- [[i-cicd_3]] - document - .opencode/agents/i-cicd.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +22,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1324
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[client()]] - degree 4, connects to 2 communities
-- [[test_chat_completions_alias.py]] - degree 7, connects to 1 community

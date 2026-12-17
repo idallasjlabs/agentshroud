@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 1182
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.ompagentsdaedalus]] - document - .omp/agents/daedalus.md
-- [[Daedalus — Concept Illustrator_6]] - document - .omp/agents/daedalus.md
-- [[Input Requirements_20]] - document - .omp/agents/daedalus.md
-- [[Output Format_34]] - document - .omp/agents/daedalus.md
-- [[Persona_14]] - document - .omp/agents/daedalus.md
-- [[Quality Checklist_20]] - document - .omp/agents/daedalus.md
-- [[Role_61]] - document - .omp/agents/daedalus.md
-- [[System Prompt_14]] - document - .omp/agents/daedalus.md
-- [[architecture.puml (PlantUML)_4]] - document - .omp/agents/daedalus.md
-- [[diagramsREADME_4]] - document - .omp/agents/daedalus.md
-- [[flow.mmd (Mermaid)_4]] - document - .omp/agents/daedalus.md
+- [[Hermes — Reference Verifier_2]] - document - .cursor/agents/hermes.md
+- [[Input Requirements_25]] - document - .cursor/agents/hermes.md
+- [[Output Format_32]] - document - .cursor/agents/hermes.md
+- [[Persona_19]] - document - .cursor/agents/hermes.md
+- [[Quality Checklist_22]] - document - .cursor/agents/hermes.md
+- [[Role_80]] - document - .cursor/agents/hermes.md
+- [[System Prompt_19]] - document - .cursor/agents/hermes.md
+- [[hermes_1]] - document - .cursor/agents/hermes.md
 
 ## Live Query (requires Dataview plugin)
 

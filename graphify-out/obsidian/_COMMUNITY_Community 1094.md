@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1094
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.__init__()_15]] - code - gateway/proxy/url_analyzer.py
-- [[._is_private_ip()]] - code - gateway/proxy/url_analyzer.py
-- [[._is_ssrf()]] - code - gateway/proxy/url_analyzer.py
-- [[._resolve_host()]] - code - gateway/proxy/url_analyzer.py
-- [[.analyze()]] - code - gateway/proxy/url_analyzer.py
-- [[Analyze URLs for SSRF, data exfiltration, and suspicious patterns.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Analyze a URL for security issues. Returns URLAnalysisResult with verdict and…]] - rationale - gateway/proxy/url_analyzer.py
-- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check if an IP address is privatereservedloopback.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check if hostname is a privatereserved address (SSRF attempt).]] - rationale - gateway/proxy/url_analyzer.py
-- [[Resolve hostname to IP. Returns None on failure. NOTE DNS rebinding attacks…]] - rationale - gateway/proxy/url_analyzer.py
-- [[URLAnalyzer]] - code - gateway/proxy/url_analyzer.py
+- [[._make_owner_proxy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_parse_mode_preserved_and_placeholder_escaped_email_fallback_path()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_parse_mode_preserved_and_placeholder_escaped_phone_fallback_path()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_parse_mode_preserved_and_placeholder_escaped_pipeline_path()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_parse_mode_preserved_when_no_pii_detected()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[PII redaction must not strip parse_mode for the whole message (owner, fallback p]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[PII redaction must not strip parse_mode for the whole message (owner, fallback p_1]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[PII redaction via the pipeline path must not strip parse_mode either (owner, pip]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Return a TelegramAPIProxy configured with a mock owner RBAC.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[parse_mode=HTML must be preserved for owner when text contains no PII.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1093]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 1248]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[URLAnalyzer]] - degree 13, connects to 4 communities
-- [[.analyze()]] - degree 8, connects to 1 community
+- [[._make_owner_proxy()]] - degree 7, connects to 2 communities
+- [[.test_parse_mode_preserved_and_placeholder_escaped_email_fallback_path()]] - degree 4, connects to 2 communities
+- [[.test_parse_mode_preserved_and_placeholder_escaped_phone_fallback_path()]] - degree 4, connects to 2 communities
+- [[.test_parse_mode_preserved_when_no_pii_detected()]] - degree 4, connects to 2 communities
+- [[.test_parse_mode_preserved_and_placeholder_escaped_pipeline_path()]] - degree 4, connects to 2 communities

@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1032
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_bad_scope_422()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_confirm_required()_1]] - code - gateway/tests/test_soc_edge.py
-- [[.test_disabled_edge_is_503()_1]] - code - gateway/tests/test_soc_edge.py
-- [[.test_kill_client_must_exist()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_kill_jti_must_be_issued()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_kill_unknown_vendor_404()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_kill_vendor_writes_store_and_audits()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_kill_write_that_did_not_land_is_500()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_unkill_removes_and_noop_is_404()]] - code - gateway/tests/test_soc_edge.py
-- [[.test_unkill_write_that_did_not_land_is_500()]] - code - gateway/tests/test_soc_edge.py
-- [[TestEdgeKill]] - code - gateway/tests/test_soc_edge.py
-- [[_lost_write()]] - code - gateway/tests/test_soc_edge.py
-- [[_lost_write()_1]] - code - gateway/tests/test_soc_edge.py
+- [[A competitive-intel body with multiple CVEs is not collapsed into redaction tags]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
+- [[CVE IDs with 5-digit suffix must also be excluded.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
+- [[CVE identifiers must NOT be treated as US_SSN.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
+- [[Real SSNs (not preceded by uppercase) must still be detected.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
+- [[SSN at the very start of a string (no preceding character) is still flagged.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
+- [[test_cve_dense_report_body_preserved()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[test_cve_pattern_not_flagged_as_ssn()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[test_cve_with_five_digit_suffix_not_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[test_real_ssn_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[test_ssn_at_start_of_string_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[test_us_ssn_regex_tightened.py]] - code - gateway/tests/test_us_ssn_regex_tightened.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +26,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1032
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 1418]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-
-## Top bridge nodes
-- [[TestEdgeKill]] - degree 15, connects to 3 communities

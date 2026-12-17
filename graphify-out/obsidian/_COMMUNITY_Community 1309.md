@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1309
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Integration]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Network Enforcement]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Priority Levels]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Purpose_73]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Related Notes_35]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Rules Defined]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[Shell Spawning Exceptions]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[falco-rules]] - document - docs/vault/03 - Configuration/falco-rules.md
-- [[falco-rules.yaml]] - document - docs/vault/03 - Configuration/falco-rules.md
+- [[Feedback Guidelines_2]] - document - .cursor/agents/i-cr.md
+- [[Output Format_33]] - document - .cursor/agents/i-cr.md
+- [[Production-Specific Review Checks_2]] - document - .cursor/agents/i-cr.md
+- [[Review Principles_2]] - document - .cursor/agents/i-cr.md
+- [[Role_84]] - document - .cursor/agents/i-cr.md
+- [[Skill Code Review (CR)_2]] - document - .cursor/agents/i-cr.md
+- [[i-cr_1]] - document - .cursor/agents/i-cr.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +22,3 @@ members: 9
 TABLE source_file, type FROM #community/Community_1309
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[falco-rules]] - degree 2, connects to 1 community

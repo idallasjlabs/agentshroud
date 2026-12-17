@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1310
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Contents]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Coverage Requirements]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Purpose_74]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Related Notes_36]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Test Execution]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Test Locations]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[Why `tmppytest_cache`]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[pytest.ini_1]] - document - docs/vault/03 - Configuration/pytest.ini.md
-- [[pytest.ini]] - document - docs/vault/03 - Configuration/pytest.ini.md
+- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
+- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
+- [[.generate_canary()]] - code - gateway/security/output_canary.py
+- [[Create an invisible version of the canary using various techniques.          Arg]] - rationale - gateway/security/output_canary.py
+- [[Create regex patterns to detect the canary in responses.          Args]] - rationale - gateway/security/output_canary.py
+- [[Generate and store a canary for this session.          Args             session]] - rationale - gateway/security/output_canary.py
+- [[Pattern_2]] - code - gateway/security/output_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +22,11 @@ members: 9
 TABLE source_file, type FROM #community/Community_1310
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 278]]
+
+## Top bridge nodes
+- [[.generate_canary()]] - degree 4, connects to 1 community
+- [[._create_detection_patterns()]] - degree 4, connects to 1 community
+- [[._create_invisible_canary()]] - degree 3, connects to 1 community

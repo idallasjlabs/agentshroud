@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 1114
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.test_10_x_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_127_0_0_1_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_169_254_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_decimal_ip_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_hex_ip_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv4_mapped_ipv6_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv6_loopback_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_localhost_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_public_ip_allowed()_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestSSRFBlocking]] - code - gateway/tests/test_web_proxy.py
+- [[ColimaDocker VM Storage Exhaustion]] - concept - reports/upgrade-2026-09-06-prod.md
+- [[Sunday Upgrade Report 2026-08-30 (0734 first-pass abort)]] - document - reports/upgrade-2026-08-30-20260830-2009.md
+- [[Sunday Upgrade Report 2026-08-30 (final)]] - document - reports/upgrade-2026-08-30.md
+- [[Sunday Upgrade Report 2026-08-30 (local-llms upgrade requested)]] - document - reports/upgrade-2026-08-30-20260830-2010.md
+- [[Sunday Upgrade Report 2026-09-06 (prod read-only, pre-crisis)]] - document - reports/upgrade-2026-09-06-20260906-0808.md
+- [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - document - reports/upgrade-2026-09-06-prod.md
+- [[Wazuh-Agent Sidecar Split (SIDECAR-GAP-001 resolution)]] - concept - reports/upgrade-2026-09-06-prod.md
+- [[op-to-keychain.sh]] - code - scripts/op-to-keychain.sh
+- [[op-to-keychain.sh script]] - code - scripts/op-to-keychain.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 113]]
 
 ## Top bridge nodes
-- [[TestSSRFBlocking]] - degree 12, connects to 1 community
+- [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - degree 5, connects to 1 community
+- [[Sunday Upgrade Report 2026-08-30 (final)]] - degree 3, connects to 1 community

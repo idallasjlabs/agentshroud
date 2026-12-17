@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1079
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ADR-009-enforce-by-default]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[ADR-009 Enforce-by-Default Security Philosophy]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Configuration_6]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Consequences]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Context_1]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Decision_2]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Migration from ADR-002]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Negative Consequences]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Policy Table]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Positive Consequences]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Related_38]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Status]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[1. Provision Your Secrets (API Keys & Tokens)]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[2. Apply Configuration & Restart]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[3. Switching Models in OpenClaw]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[4. Local Ollama Integration]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[5. Verification & Troubleshooting]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[AgentShroud™ LLM Provider Setup & Switching Guide]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[How to Switch via Telegram]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[LLM_PROVIDER_SETUP]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[Provider Model Strings]] - document - docs/setup/LLM_PROVIDER_SETUP.md
+- [[Setup Commands]] - document - docs/setup/LLM_PROVIDER_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

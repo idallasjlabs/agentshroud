@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 1011
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[After Disconnect]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[After Freeze]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[After Shutdown]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Actions]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Monitoring]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 1 Dashboard (Recommended)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 2 API]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 3 Script]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 4 Docker Direct (Last Resort)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Post-Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Related Notes_14]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[When to Use]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[_dashboard_auth_env_args()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_dashboard_host_default()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_feedbin_env_args()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_secret_mount_args()]] - code - docker/bots/hermes/run-standalone.sh
+- [[_wait_for_gateway_healthy()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_down()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_logs()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_status()]] - code - docker/bots/hermes/run-standalone.sh
+- [[cmd_up()]] - code - docker/bots/hermes/run-standalone.sh
+- [[run-standalone.sh]] - code - docker/bots/hermes/run-standalone.sh
+- [[run-standalone.sh script]] - code - docker/bots/hermes/run-standalone.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +26,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_1011
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[Kill Switch Procedure]] - degree 10, connects to 1 community

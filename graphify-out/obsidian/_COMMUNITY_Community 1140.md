@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1140
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[docs]] - code - config/inbound-edge/schema.json
-- [[items]] - code - config/inbound-edge/schema.json
-- [[items_1]] - code - config/inbound-edge/schema.json
-- [[items_2]] - code - config/inbound-edge/schema.json
-- [[maxItems_1]] - code - config/inbound-edge/schema.json
-- [[maxItems_2]] - code - config/inbound-edge/schema.json
-- [[maxLength_2]] - code - config/inbound-edge/schema.json
-- [[source_cidrs]] - code - config/inbound-edge/schema.json
-- [[type_13]] - code - config/inbound-edge/schema.json
-- [[type_14]] - code - config/inbound-edge/schema.json
-- [[type_15]] - code - config/inbound-edge/schema.json
+- [[Configured Hosts_1]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Key Class `SSHProxy`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Purpose_125]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Related Notes_11]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Responsibilities_10]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Security Notes_5]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[`execute(host str, command str, session_id str) → SSHExecResult`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[ssh_proxy.py_1]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[ssh_proxy.py]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +24,3 @@ members: 11
 TABLE source_file, type FROM #community/Community_1140
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 784]]
-- 1 edge to [[_COMMUNITY_Community 915]]
-
-## Top bridge nodes
-- [[docs]] - degree 4, connects to 1 community
-- [[source_cidrs]] - degree 4, connects to 1 community
-- [[items_1]] - degree 3, connects to 1 community

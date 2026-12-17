@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1307
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Configured Hosts]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Key Class `SSHProxy`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Purpose_71]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Related Notes_33]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Responsibilities_44]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Security Notes]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[`execute(host str, command str, session_id str) → SSHExecResult`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[ssh_proxy.py_1]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[ssh_proxy.py]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Added_12]] - document - CHANGELOG.md
+- [[Changed_7]] - document - CHANGELOG.md
+- [[Fixed_15]] - document - CHANGELOG.md
+- [[Security_16]] - document - CHANGELOG.md
+- [[Summary_18]] - document - CHANGELOG.md
+- [[Tests_4]] - document - CHANGELOG.md
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +22,11 @@ members: 9
 TABLE source_file, type FROM #community/Community_1307
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 839]]
+- 2 edges to [[_COMMUNITY_Community 532]]
+- 1 edge to [[_COMMUNITY_Community 688]]
+
+## Top bridge nodes
+- [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - degree 14, connects to 3 communities

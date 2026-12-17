@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1272
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.agentsagentsi-gg]] - document - .agents/agents/i-gg.md
-- [[Branch Naming]] - document - .agents/agents/i-gg.md
-- [[Commit Messages  (Conventional Commits)]] - document - .agents/agents/i-gg.md
-- [[Emergency Hotfix_7]] - document - .agents/agents/i-gg.md
-- [[Mandatory Workflow  (10 steps)]] - document - .agents/agents/i-gg.md
-- [[Protected Branch]] - document - .agents/agents/i-gg.md
-- [[REFUSE These]] - document - .agents/agents/i-gg.md
-- [[Role_76]] - document - .agents/agents/i-gg.md
-- [[Skill Git Workflow Guardian (GIT-GUARD)]] - document - .agents/agents/i-gg.md
+- [[AGENTSHROUD_CONFIG_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[AGENTSHROUD_CONFIG]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Default Search Order (when NOT set)]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Description]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Related Notes_28]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Usage_141]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[When to Set]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
 
 ## Live Query (requires Dataview plugin)
 

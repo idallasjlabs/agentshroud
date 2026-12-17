@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 1236
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_hash_chain_integrity()]] - code - gateway/tests/test_audit_export.py
-- [[.test_log_event()]] - code - gateway/tests/test_audit_export.py
-- [[.test_query_events()]] - code - gateway/tests/test_audit_export.py
-- [[.test_stats()_1]] - code - gateway/tests/test_audit_export.py
-- [[Test AuditStore functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test audit store statistics.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test hash chain maintains integrity.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test logging audit events.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test querying events with filters.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditStore]] - code - gateway/tests/test_audit_export.py
+- [[Approval Queue Control]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
+- [[Approval Queue — Core Security Value]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[DEVICE_PAIRING]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Defense in Depth (Bot Instructions + Gateway + Audit Log)]] - rationale - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - rationale - docs/setup/DEVICE_PAIRING.md
+- [[MVP Recommendation (Option A)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Multi-Layer .gitignore Secret Protection]] - rationale - docs/security/SECURITY_VERIFICATION.md
+- [[Multi-UserMulti-Tenant Threat Model (Reversal Driver)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
+- [[SECURITY-POLICY-FINAL]] - document - docs/security/SECURITY-POLICY-FINAL.md
+- [[SECURITY_VALUE_PROPOSITION]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[SECURITY_VERIFICATION]] - document - docs/security/SECURITY_VERIFICATION.md
+- [[Ultra-Conservative Credential Display Policy]] - rationale - docs/security/SECURITY-POLICY-FINAL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +30,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 581]]
-- 2 edges to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 541]]
+- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 421]]
+- 1 edge to [[_COMMUNITY_Community 526]]
+- 1 edge to [[_COMMUNITY_Community 631]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 480]]
+- 1 edge to [[_COMMUNITY_Community 319]]
+- 1 edge to [[_COMMUNITY_Community 527]]
+- 1 edge to [[_COMMUNITY_Community 821]]
+- 1 edge to [[_COMMUNITY_Community 331]]
 
 ## Top bridge nodes
-- [[TestAuditStore]] - degree 8, connects to 2 communities
-- [[.test_hash_chain_integrity()]] - degree 3, connects to 1 community
-- [[.test_log_event()]] - degree 3, connects to 1 community
-- [[.test_query_events()]] - degree 3, connects to 1 community
-- [[.test_stats()_1]] - degree 3, connects to 1 community
+- [[SECURITY_VALUE_PROPOSITION]] - degree 7, connects to 3 communities
+- [[SECURITY-POLICY-FINAL]] - degree 4, connects to 3 communities
+- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - degree 4, connects to 1 community
+- [[SECURITY_VERIFICATION]] - degree 3, connects to 1 community
+- [[DEVICE_PAIRING]] - degree 3, connects to 1 community

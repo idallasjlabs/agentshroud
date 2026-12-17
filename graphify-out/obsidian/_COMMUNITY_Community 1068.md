@@ -13,8 +13,8 @@ members: 12
 - [[Credential Management - 1Password Integration]] - document - docker/bot-capabilities.md
 - [[Security Decision Tree]] - document - docker/bot-capabilities.md
 - [[Security Rules (Ultra-Conservative)]] - document - docker/bot-capabilities.md
-- [[Troubleshooting_57]] - document - docker/bot-capabilities.md
-- [[Usage Examples_2]] - document - docker/bot-capabilities.md
+- [[Troubleshooting_27]] - document - docker/bot-capabilities.md
+- [[Usage Examples]] - document - docker/bot-capabilities.md
 - [[Vault Access]] - document - docker/bot-capabilities.md
 - [[Why Ultra-Conservative]] - document - docker/bot-capabilities.md
 - [[🔴 Chat Interfaces (NEVER display credentials)]] - document - docker/bot-capabilities.md

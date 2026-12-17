@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1148
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Access OpenClaw Dashboard Remotely]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Current Status_1]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Next Steps_2]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Option 1 OpenClaw Control UI on Port 18790]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Option 2 Gateway Dashboard on Port 8080]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Option 3 Both Services]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Security Tailscale ACLs]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Stop Tailscale Serve]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[TAILSCALE_COMMANDS]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Tailscale Remote Access Setup]] - document - docs/reference/TAILSCALE_COMMANDS.md
-- [[Verify Tailscale Serve Status]] - document - docs/reference/TAILSCALE_COMMANDS.md
+- [[_connectionHtml()]] - code - gateway/soc/static/soc.js
+- [[_deploymentHtml()]] - code - gateway/soc/static/soc.js
+- [[_edgeKillBtn()]] - code - gateway/soc/static/soc.js
+- [[_edgeUnkillBtn()]] - code - gateway/soc/static/soc.js
+- [[_esc()_1]] - code - gateway/soc/static/soc.js
+- [[_loadAgents()]] - code - gateway/soc/static/soc.js
+- [[_loadEdge()]] - code - gateway/soc/static/soc.js
+- [[_renderActivityLog()]] - code - gateway/soc/static/soc.js
+- [[_statusBadge()]] - code - gateway/soc/static/soc.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +26,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 9 edges to [[_COMMUNITY_Community 180]]
+- 3 edges to [[_COMMUNITY_Community 1025]]
+- 2 edges to [[_COMMUNITY_Community 790]]
+- 1 edge to [[_COMMUNITY_Community 1545]]
 
 ## Top bridge nodes
-- [[TAILSCALE_COMMANDS]] - degree 2, connects to 1 community
+- [[_esc()_1]] - degree 11, connects to 3 communities
+- [[_loadAgents()]] - degree 5, connects to 3 communities
+- [[_loadEdge()]] - degree 5, connects to 3 communities
+- [[_deploymentHtml()]] - degree 4, connects to 1 community
+- [[_renderActivityLog()]] - degree 2, connects to 1 community

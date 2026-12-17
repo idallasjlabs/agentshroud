@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1223
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Abstract Method Reference]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Configuration  Environment Variables_26]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[ContainerEngine._run(cmd, check, capture, timeout)]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Function Details_39]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Key Classes  Functions_42]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Purpose_64]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Related_43]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[Responsibilities_43]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[engine.py_1]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
-- [[engine.py]] - document - docs/vault/02 - Modules/Runtime/engine.py.md
+- [[Input Requirements_57]] - document - .opencode/agents/oracle.md
+- [[Oracle — Feedback Analyst_6]] - document - .opencode/agents/oracle.md
+- [[Output Format_80]] - document - .opencode/agents/oracle.md
+- [[Persona_45]] - document - .opencode/agents/oracle.md
+- [[Quality Checklist_51]] - document - .opencode/agents/oracle.md
+- [[Role_217]] - document - .opencode/agents/oracle.md
+- [[System Prompt_45]] - document - .opencode/agents/oracle.md
+- [[oracle_3]] - document - .opencode/agents/oracle.md
 
 ## Live Query (requires Dataview plugin)
 

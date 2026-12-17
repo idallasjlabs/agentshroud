@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1038
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Auth Preflight (run FIRST, before any other `sf` command)_3]] - document - .github/agents/i-sf.agent.md
-- [[Command Map_3]] - document - .github/agents/i-sf.agent.md
-- [[Data investigation_3]] - document - .github/agents/i-sf.agent.md
-- [[Failed deploy triage_3]] - document - .github/agents/i-sf.agent.md
-- [[Identity_3]] - document - .github/agents/i-sf.agent.md
-- [[Operating Rules (non-negotiable)_3]] - document - .github/agents/i-sf.agent.md
-- [[Output Format_18]] - document - .github/agents/i-sf.agent.md
-- [[Risks_3]] - document - .github/agents/i-sf.agent.md
-- [[Safe deploy_3]] - document - .github/agents/i-sf.agent.md
-- [[Salesforce CLI (`sf`) Agent_3]] - document - .github/agents/i-sf.agent.md
-- [[Verify the Environment_3]] - document - .github/agents/i-sf.agent.md
-- [[Workflows_3]] - document - .github/agents/i-sf.agent.md
-- [[i-sf.agent]] - document - .github/agents/i-sf.agent.md
+- [[ADR-003-two-network-container-isolation]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[ADR-003 Two-Network Container Isolation]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Consequences_2]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Context_3]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Decision_4]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Mitigation]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Negative Consequences_2]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Network Configuration]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Positive Consequences_2]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
+- [[Status_2]] - document - docs/architecture/adr/ADR-003-two-network-container-isolation.md
 
 ## Live Query (requires Dataview plugin)
 

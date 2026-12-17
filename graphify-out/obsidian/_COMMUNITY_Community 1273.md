@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1273
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.agentsagentsi-pr]] - document - .agents/agents/i-pr.md
-- [[Constraints]] - document - .agents/agents/i-pr.md
-- [[Content Requirements]] - document - .agents/agents/i-pr.md
-- [[Header]] - document - .agents/agents/i-pr.md
-- [[Objective]] - document - .agents/agents/i-pr.md
-- [[Role_77]] - document - .agents/agents/i-pr.md
-- [[Safety_1]] - document - .agents/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator]] - document - .agents/agents/i-pr.md
-- [[Technical Detail]] - document - .agents/agents/i-pr.md
+- [[Configuration_22]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Description_4]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[GATEWAY_URL_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[GATEWAY_URL]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Related Notes_32]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Typical Value]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Usage Contexts]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
 
 ## Live Query (requires Dataview plugin)
 

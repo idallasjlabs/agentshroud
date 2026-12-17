@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Community 1343
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.opencodeagentsvulcan]] - document - .opencode/agents/vulcan.md
-- [[Input Requirements_28]] - document - .opencode/agents/vulcan.md
-- [[Output Format_43]] - document - .opencode/agents/vulcan.md
-- [[Persona_22]] - document - .opencode/agents/vulcan.md
-- [[Quality Checklist_28]] - document - .opencode/agents/vulcan.md
-- [[Role_93]] - document - .opencode/agents/vulcan.md
-- [[System Prompt_22]] - document - .opencode/agents/vulcan.md
-- [[User Prompt Template_15]] - document - .opencode/agents/vulcan.md
-- [[Vulcan — Subject Matter Auditor_6]] - document - .opencode/agents/vulcan.md
+- [[FastAPI_4]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Key FastAPI Features Used]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Purpose_186]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Related Notes_41]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Where Used_1]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[fastapi]] - document - docs/vault/05 - Dependencies/fastapi.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1045
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.opencodeagentsi-sec]] - document - .opencode/agents/i-sec.md
-- [[Anti-Patterns to Flag_9]] - document - .opencode/agents/i-sec.md
-- [[Core Principle_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 1 Application Security_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 2 Container Security_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 3 Network Security_5]] - document - .opencode/agents/i-sec.md
-- [[Layer 4 Data Flow Security_5]] - document - .opencode/agents/i-sec.md
-- [[Output Format_21]] - document - .opencode/agents/i-sec.md
-- [[Review Layers_5]] - document - .opencode/agents/i-sec.md
-- [[Role_48]] - document - .opencode/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model_5]] - document - .opencode/agents/i-sec.md
-- [[Skill Security Review (SEC)_5]] - document - .opencode/agents/i-sec.md
-- [[Verification Commands_5]] - document - .opencode/agents/i-sec.md
+- [[author_3]] - code - skills/custom/browser-fetch/package.json
+- [[description_5]] - code - skills/custom/browser-fetch/package.json
+- [[keywords_3]] - code - skills/custom/browser-fetch/package.json
+- [[license_4]] - code - skills/custom/browser-fetch/package.json
+- [[main_3]] - code - skills/custom/browser-fetch/package.json
+- [[name_5]] - code - skills/custom/browser-fetch/package.json
+- [[package.json_4]] - code - skills/custom/browser-fetch/package.json
+- [[scripts_4]] - code - skills/custom/browser-fetch/package.json
+- [[test_4]] - code - skills/custom/browser-fetch/package.json
+- [[version_7]] - code - skills/custom/browser-fetch/package.json
 
 ## Live Query (requires Dataview plugin)
 

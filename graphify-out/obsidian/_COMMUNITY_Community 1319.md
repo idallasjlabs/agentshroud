@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 1319
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_auto_detect_priority()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_invalid_runtime()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_no_runtime_available()]] - code - gateway/tests/test_runtime_engines.py
-- [[Return an appropriate container engine instance. Args preference Explicit…]] - rationale - gateway/runtime/__init__.py
-- [[TestGetEngine]] - code - gateway/tests/test_runtime_engines.py
-- [[get_engine()]] - code - gateway/runtime/__init__.py
+- [[AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)]] - document - reports/upgrade-2026-09-27.md
+- [[Summary line_8]] - document - reports/upgrade-2026-09-27.md
+- [[§0 Preflight_1]] - document - reports/upgrade-2026-09-27.md
+- [[§1 Environment mapping_1]] - document - reports/upgrade-2026-09-27.md
+- [[§2 Inventory & versions checked_1]] - document - reports/upgrade-2026-09-27.md
+- [[§3 Bugs found and fixed this run (code changes, per owner directive — a needed fix is not grounds to skip)_1]] - document - reports/upgrade-2026-09-27.md
+- [[§4 Build  apply  verify (dev)_1]] - document - reports/upgrade-2026-09-27.md
+- [[§5 Security findings_1]] - document - reports/upgrade-2026-09-27.md
+- [[§6 Breaking changes  manual follow-ups_1]] - document - reports/upgrade-2026-09-27.md
+- [[§7 Rollback instructions_1]] - document - reports/upgrade-2026-09-27.md
+- [[§8 Time spent_1]] - document - reports/upgrade-2026-09-27.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,20 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 275]]
-- 2 edges to [[_COMMUNITY_Community 514]]
-- 2 edges to [[_COMMUNITY_Community 487]]
-- 2 edges to [[_COMMUNITY_Community 391]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 488]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 351]]
 
 ## Top bridge nodes
-- [[get_engine()]] - degree 19, connects to 9 communities
-- [[TestGetEngine]] - degree 10, connects to 4 communities
-- [[.test_auto_detect_priority()]] - degree 3, connects to 1 community
-- [[.test_explicit_apple()]] - degree 3, connects to 1 community
-- [[.test_explicit_docker()]] - degree 3, connects to 1 community
+- [[AgentShroud Sunday Upgrade — 2026-09-27 (DEV run)]] - degree 11, connects to 1 community

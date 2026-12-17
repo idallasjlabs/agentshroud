@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1078
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[check_container()]] - code - docker/scripts/workspace.sh
-- [[cmd_cat()]] - code - docker/scripts/workspace.sh
-- [[cmd_cp_from()]] - code - docker/scripts/workspace.sh
-- [[cmd_cp_to()]] - code - docker/scripts/workspace.sh
-- [[cmd_ls()]] - code - docker/scripts/workspace.sh
-- [[cmd_mkdir()]] - code - docker/scripts/workspace.sh
-- [[cmd_rm()]] - code - docker/scripts/workspace.sh
-- [[cmd_shell()]] - code - docker/scripts/workspace.sh
-- [[cmd_tree()]] - code - docker/scripts/workspace.sh
-- [[usage()_1]] - code - docker/scripts/workspace.sh
-- [[workspace.sh]] - code - docker/scripts/workspace.sh
-- [[workspace.sh script]] - code - docker/scripts/workspace.sh
+- [[Current Status_8]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[How to Fix (5 Minutes)]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[IMESSAGE_PERMISSION_FIX]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[If It Still Doesn't Work]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[Step 1 Switch to agentshroud-bot User]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[Step 2 Grant Automation Permission]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[Step 3 Test It]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[Step 4 Verify from Docker]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[The Error We're Getting]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
+- [[iMessage Permission Fix - Step by Step]] - document - docs/setup/IMESSAGE_PERMISSION_FIX.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,20 +1,20 @@
 ---
-source_file: ".agents/agents/i-tw.md"
+source_file: ".agents/skills/i-tw/SKILL.md"
 type: "document"
-community: ".agents/agents/i-tw.md"
-location: "L202"
+community: "Community 420"
+location: "L200"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/agents/i-twmd
+  - community/Community_420
 ---
 
 # Writing Style Rules
 
 ## Connections
 - [[Formatting_1]] - `contains` [EXTRACTED]
-- [[Voice & Tone_2]] - `contains` [EXTRACTED]
+- [[Voice & Tone_1]] - `contains` [EXTRACTED]
 - [[What Belongs Where_1]] - `contains` [EXTRACTED]
 - [[→ {site site1, test_mode True, output_prefix _testsite1}_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/agents/i-twmd
+#graphify/document #graphify/EXTRACTED #community/Community_420

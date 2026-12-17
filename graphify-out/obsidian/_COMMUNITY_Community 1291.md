@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1291
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[.cursoragentsi-pr]] - document - .cursor/agents/i-pr.md
-- [[Constraints_1]] - document - .cursor/agents/i-pr.md
-- [[Content Requirements_1]] - document - .cursor/agents/i-pr.md
-- [[Header_1]] - document - .cursor/agents/i-pr.md
-- [[Objective_1]] - document - .cursor/agents/i-pr.md
-- [[Role_81]] - document - .cursor/agents/i-pr.md
-- [[Safety_2]] - document - .cursor/agents/i-pr.md
-- [[Skill Pull Request (PR) Generator_1]] - document - .cursor/agents/i-pr.md
-- [[Technical Detail_1]] - document - .cursor/agents/i-pr.md
+- [[ARM64 Support]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Gateway Usage_1]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Purpose_195]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Related Notes_50]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Script Usage]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[Trivy]] - document - docs/vault/05 - Dependencies/trivy.md
+- [[trivy]] - document - docs/vault/05 - Dependencies/trivy.md
 
 ## Live Query (requires Dataview plugin)
 

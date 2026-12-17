@@ -1,13 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Zero-Trust Architecture"
+community: "Community 2613"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zero-Trust_Architecture
+  - community/Community_2613
 ---
 
 # Zero-Trust Architecture
 
-#graphify/concept #graphify/EXTRACTED #community/Zero-Trust_Architecture
+#graphify/concept #graphify/EXTRACTED #community/Community_2613

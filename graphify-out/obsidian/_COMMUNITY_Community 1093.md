@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1093
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[._check_base64()]] - code - gateway/proxy/url_analyzer.py
-- [[.flagged()_1]] - code - gateway/proxy/url_analyzer.py
-- [[A single finding from URL analysis.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check for base64-encoded data in URL path and query values.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Enum_6]] - code
-- [[Result of analyzing a URL.]] - rationale - gateway/proxy/url_analyzer.py
-- [[URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…]] - rationale - gateway/proxy/url_analyzer.py
-- [[URLAnalysisResult]] - code - gateway/proxy/url_analyzer.py
-- [[URLFinding]] - code - gateway/proxy/url_analyzer.py
-- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
-- [[str_5]] - code
-- [[url_analyzer.py_2]] - code - gateway/proxy/url_analyzer.py
+- [[.test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_stranger_rate_limit_cooldown_suppresses_repeated_notices()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_stranger_rate_limit_notice_includes_reset_time()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_stranger_within_limit_triggers_approval_workflow()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[First message from unknown user (within limit) queues approval flow.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Once stranger exhausts rate limit, they get a rate-limit notice; owner is NOT no]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Repeated rate-limited messages within the cooldown window send at most one notic]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestStrangerRateLimit]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unknownunapproved users have stricter rate limits than collaborators.      Afte]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_send_stranger_rate_limit_notice must include a reset time in HHMM UTC format.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,17 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 1094]]
-- 3 edges to [[_COMMUNITY_Community 1248]]
-- 2 edges to [[_COMMUNITY_Community 1396]]
-- 1 edge to [[_COMMUNITY_Community 1333]]
-- 1 edge to [[_COMMUNITY_Community 1332]]
-- 1 edge to [[_COMMUNITY_Community 548]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[url_analyzer.py_2]] - degree 9, connects to 4 communities
-- [[URLVerdict]] - degree 8, connects to 4 communities
-- [[._check_base64()]] - degree 6, connects to 2 communities
-- [[URLAnalysisResult]] - degree 5, connects to 1 community
-- [[URLFinding]] - degree 4, connects to 1 community
+- [[TestStrangerRateLimit]] - degree 9, connects to 4 communities
+- [[.test_stranger_within_limit_triggers_approval_workflow()]] - degree 7, connects to 2 communities
+- [[.test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice()]] - degree 7, connects to 2 communities
+- [[.test_stranger_rate_limit_cooldown_suppresses_repeated_notices()]] - degree 7, connects to 2 communities
+- [[.test_stranger_rate_limit_notice_includes_reset_time()]] - degree 5, connects to 1 community

@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1059
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[description of what this does_1]] - document - .agents/skills/athena/SKILL.md
-- [[Athena — Knowledge Distiller_1]] - document - .agents/skills/athena/SKILL.md
-- [[Input Requirements_11]] - document - .agents/skills/athena/SKILL.md
-- [[Output Format_24]] - document - .agents/skills/athena/SKILL.md
-- [[Persona_5]] - document - .agents/skills/athena/SKILL.md
-- [[Quality Checklist_11]] - document - .agents/skills/athena/SKILL.md
-- [[Role_52]] - document - .agents/skills/athena/SKILL.md
-- [[System Prompt_5]] - document - .agents/skills/athena/SKILL.md
-- [[User Prompt Template_4]] - document - .agents/skills/athena/SKILL.md
-- [[athenaSKILL]] - document - .agents/skills/athena/SKILL.md
-- [[cheatsheet_1]] - document - .agents/skills/athena/SKILL.md
-- [[show_notes_1]] - document - .agents/skills/athena/SKILL.md
+- [[1. Schema Validation_4]] - document - .omp/agents/i-data.md
+- [[2. Partition Coverage_4]] - document - .omp/agents/i-data.md
+- [[3. Data Quality Checks_4]] - document - .omp/agents/i-data.md
+- [[4. Cross-Site Comparison_4]] - document - .omp/agents/i-data.md
+- [[Critical Cost Control_4]] - document - .omp/agents/i-data.md
+- [[Role_158]] - document - .omp/agents/i-data.md
+- [[Skill Data Validation (DATA-VAL)_4]] - document - .omp/agents/i-data.md
+- [[Test Data Validation Pattern_4]] - document - .omp/agents/i-data.md
+- [[Validation Layers_4]] - document - .omp/agents/i-data.md
+- [[i-data_2]] - document - .omp/agents/i-data.md
 
 ## Live Query (requires Dataview plugin)
 

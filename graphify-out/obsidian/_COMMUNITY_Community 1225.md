@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1225
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Allowed Syscall Categories]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Applied By]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Architecture Support]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Blocked Syscalls (Notable)]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Default Action]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Gateway vs Bot Profile Differences]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Purpose_65]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Related Notes_26]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Seccomp Profiles]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[seccomp-profiles]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[.test_all_upstreams_fail_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_failover_to_second_upstream()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_first_upstream_succeeds()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Build a fake `socket` module namespace driving forward_query without IO.      E]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[Forward a DNS query to upstream resolvers with failover.]] - rationale - gateway/proxy/dns_forwarder.py
+- [[TestForwardQuery]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[forward_query()]] - code - gateway/proxy/dns_forwarder.py
+- [[make_fake_socket_module()]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 3 edges to [[_COMMUNITY_Community 671]]
+- 2 edges to [[_COMMUNITY_Community 1012]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 897]]
 
 ## Top bridge nodes
-- [[seccomp-profiles]] - degree 2, connects to 1 community
+- [[forward_query()]] - degree 7, connects to 3 communities
+- [[TestForwardQuery]] - degree 6, connects to 3 communities
+- [[make_fake_socket_module()]] - degree 5, connects to 1 community

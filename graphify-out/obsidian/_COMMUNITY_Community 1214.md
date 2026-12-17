@@ -17,7 +17,7 @@ members: 10
 - [[SECTION 2 COMPETITIVE ANALYSIS — AGENT SECURITY TOOLS_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
 - [[SECTION 3 AUTONOMOUS AGENT ECOSYSTEM UPDATE_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
 - [[SECTION 4 NEXT STEPS TO STAY AHEAD_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
-- [[openclawworkspacecompetitive-analysis]] - document - docker/config/openclaw/workspace/competitive-analysis.md
+- [[competitive-analysis_1]] - document - docker/config/openclaw/workspace/competitive-analysis.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Input Requirements_73]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Output Format_107]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Persona_57]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Quality Checklist_65]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Role_279]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[System Prompt_57]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[User Prompt Template_25]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[Vulcan — Subject Matter Auditor_10]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
-- [[hermesskillsi-vulcanSKILL]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[Input Requirements_69]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[Output Format_97]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[Persona_55]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[Quality Checklist_62]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[Role_255]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[SKILL_136]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[System Prompt_55]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[User Prompt Template_27]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
+- [[Vulcan — Subject Matter Auditor_8]] - document - docker/config/hermes/skills/i-vulcan/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,4 +29,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[Vulcan — Subject Matter Auditor_10]] - degree 9, connects to 1 community
+- [[Vulcan — Subject Matter Auditor_8]] - degree 9, connects to 1 community

@@ -13,11 +13,11 @@ members: 10
 - [[3. Data Quality Checks_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
 - [[4. Cross-Site Comparison_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
 - [[Critical Cost Control_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[Role_262]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[Role_229]] - document - docker/config/hermes/skills/i-data/SKILL.md
+- [[SKILL_92]] - document - docker/config/hermes/skills/i-data/SKILL.md
 - [[Skill Data Validation (DATA-VAL)_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
 - [[Test Data Validation Pattern_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
 - [[Validation Layers_6]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[hermesskillsi-dataSKILL]] - document - docker/config/hermes/skills/i-data/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1133
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_3]] - document - .agents/skills/daedalus/SKILL.md
-- [[Input Requirements_17]] - document - .agents/skills/daedalus/SKILL.md
-- [[Output Format_31]] - document - .agents/skills/daedalus/SKILL.md
-- [[Persona_11]] - document - .agents/skills/daedalus/SKILL.md
-- [[Quality Checklist_17]] - document - .agents/skills/daedalus/SKILL.md
-- [[Role_58]] - document - .agents/skills/daedalus/SKILL.md
-- [[System Prompt_11]] - document - .agents/skills/daedalus/SKILL.md
-- [[architecture.puml (PlantUML)_1]] - document - .agents/skills/daedalus/SKILL.md
-- [[daedalusSKILL]] - document - .agents/skills/daedalus/SKILL.md
-- [[diagramsREADME_1]] - document - .agents/skills/daedalus/SKILL.md
-- [[flow.mmd (Mermaid)_1]] - document - .agents/skills/daedalus/SKILL.md
+- [[Constraints_5]] - document - .opencode/agents/i-pr.md
+- [[Content Requirements_5]] - document - .opencode/agents/i-pr.md
+- [[Header_5]] - document - .opencode/agents/i-pr.md
+- [[Objective_10]] - document - .opencode/agents/i-pr.md
+- [[Role_205]] - document - .opencode/agents/i-pr.md
+- [[Safety_5]] - document - .opencode/agents/i-pr.md
+- [[Skill Pull Request (PR) Generator_5]] - document - .opencode/agents/i-pr.md
+- [[Technical Detail_5]] - document - .opencode/agents/i-pr.md
+- [[i-pr_3]] - document - .opencode/agents/i-pr.md
 
 ## Live Query (requires Dataview plugin)
 

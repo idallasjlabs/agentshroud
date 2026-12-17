@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 1359
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.agentsagentsoracle]] - document - .agents/agents/oracle.md
-- [[Input Requirements_31]] - document - .agents/agents/oracle.md
-- [[Oracle — Feedback Analyst_1]] - document - .agents/agents/oracle.md
-- [[Output Format_46]] - document - .agents/agents/oracle.md
-- [[Persona_25]] - document - .agents/agents/oracle.md
-- [[Quality Checklist_31]] - document - .agents/agents/oracle.md
-- [[Role_96]] - document - .agents/agents/oracle.md
-- [[System Prompt_25]] - document - .agents/agents/oracle.md
+- [[appendLog()_3]] - code - skills/custom/browser-fetch/browser-fetch.js
+- [[browser-fetch.js]] - code - skills/custom/browser-fetch/browser-fetch.js
+- [[browserFetch()_3]] - code - skills/custom/browser-fetch/browser-fetch.js
+- [[fs_4]] - code - skills/custom/browser-fetch/browser-fetch.js
+- [[path_4]] - code - skills/custom/browser-fetch/browser-fetch.js
+- [[{ chromium }_3]] - code - skills/custom/browser-fetch/browser-fetch.js
 
 ## Live Query (requires Dataview plugin)
 

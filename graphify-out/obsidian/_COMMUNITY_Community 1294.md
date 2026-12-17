@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1294
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Apply inline Markdown spans to plain text (no recursive nesting).]] - rationale - docker/bots/hermes/render_md_email.py
-- [[Markdown → HTML email renderer (Python stdlib only, no pip installs). Pre-…]] - rationale - docker/bots/hermes/render_md_email.py
-- [[_esc()]] - code - docker/bots/hermes/render_md_email.py
-- [[_inline()]] - code - docker/bots/hermes/render_md_email.py
-- [[_render_table()]] - code - docker/bots/hermes/render_md_email.py
-- [[_save_fence()]] - code - docker/bots/hermes/render_md_email.py
-- [[main()_8]] - code - docker/bots/hermes/render_md_email.py
-- [[render()]] - code - docker/bots/hermes/render_md_email.py
-- [[render_md_email.py]] - code - docker/bots/hermes/render_md_email.py
+- [[Deployment Matrix  (Direct to Prod)]] - document - .agents/agents/i-cicd.md
+- [[GitHub Actions Best Practices]] - document - .agents/agents/i-cicd.md
+- [[Quality Gates  (execution order)]] - document - .agents/agents/i-cicd.md
+- [[Review Flags  (block the merge)]] - document - .agents/agents/i-cicd.md
+- [[Role_10]] - document - .agents/agents/i-cicd.md
+- [[Skill CICD Pipeline Advisor (CICD)]] - document - .agents/agents/i-cicd.md
+- [[i-cicd]] - document - .agents/agents/i-cicd.md
 
 ## Live Query (requires Dataview plugin)
 

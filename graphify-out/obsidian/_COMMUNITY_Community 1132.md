@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 1132
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.agentsagentsdaedalus]] - document - .agents/agents/daedalus.md
-- [[Daedalus — Concept Illustrator_2]] - document - .agents/agents/daedalus.md
-- [[Input Requirements_16]] - document - .agents/agents/daedalus.md
-- [[Output Format_30]] - document - .agents/agents/daedalus.md
-- [[Persona_10]] - document - .agents/agents/daedalus.md
-- [[Quality Checklist_16]] - document - .agents/agents/daedalus.md
-- [[Role_57]] - document - .agents/agents/daedalus.md
-- [[System Prompt_10]] - document - .agents/agents/daedalus.md
-- [[architecture.puml (PlantUML)]] - document - .agents/agents/daedalus.md
-- [[diagramsREADME]] - document - .agents/agents/daedalus.md
-- [[flow.mmd (Mermaid)]] - document - .agents/agents/daedalus.md
+- [[Branch Naming_5]] - document - .opencode/agents/i-gg.md
+- [[Commit Messages  (Conventional Commits)_5]] - document - .opencode/agents/i-gg.md
+- [[Emergency Hotfix_10]] - document - .opencode/agents/i-gg.md
+- [[Mandatory Workflow  (10 steps)_5]] - document - .opencode/agents/i-gg.md
+- [[Protected Branch_5]] - document - .opencode/agents/i-gg.md
+- [[REFUSE These_5]] - document - .opencode/agents/i-gg.md
+- [[Role_195]] - document - .opencode/agents/i-gg.md
+- [[Skill Git Workflow Guardian (GIT-GUARD)_5]] - document - .opencode/agents/i-gg.md
+- [[i-gg_3]] - document - .opencode/agents/i-gg.md
 
 ## Live Query (requires Dataview plugin)
 

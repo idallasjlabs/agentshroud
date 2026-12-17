@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 1304
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[How to start a task]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Monitoring progress]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Source of truth]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Starting a Development Task via Hermes  OpenClaw]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Status ready to use, with 4 known gaps (see below)]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[Things that will make a task halt and ask you, not fail silently]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[What happens automatically (confirmed real, in]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[What is not currently automated (the 4 gaps)]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
-- [[hermes-openclaw-dev-workflow]] - document - docs/runbooks/hermes-openclaw-dev-workflow.md
+- [[Feedback Guidelines_3]] - document - .github/agents/i-cr.agent.md
+- [[Output Format_45]] - document - .github/agents/i-cr.agent.md
+- [[Production-Specific Review Checks_3]] - document - .github/agents/i-cr.agent.md
+- [[Review Principles_3]] - document - .github/agents/i-cr.agent.md
+- [[Role_118]] - document - .github/agents/i-cr.agent.md
+- [[Skill Code Review (CR)_3]] - document - .github/agents/i-cr.agent.md
+- [[i-cr.agent]] - document - .github/agents/i-cr.agent.md
 
 ## Live Query (requires Dataview plugin)
 

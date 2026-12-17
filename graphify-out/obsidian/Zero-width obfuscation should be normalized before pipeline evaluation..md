@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "BlockingPipeline"
+community: "Community 626"
 location: "L360"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/BlockingPipeline
+  - community/Community_626
 ---
 
 # Zero-width obfuscation should be normalized before pipeline evaluation.
 
 ## Connections
-- [[dot-test_inbound_text_normalized_before_pipeline()]] - `rationale_for` [EXTRACTED]
+- [[.test_inbound_text_normalized_before_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/BlockingPipeline
+#graphify/rationale #graphify/EXTRACTED #community/Community_626

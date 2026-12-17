@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1087
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Config Keys Read_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Environment Variables Used_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Imports From  Exports To_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Key Classes  Functions_38]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Known Issues  Notes_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Purpose_58]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Related_39]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[Responsibilities_38]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[SSHConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[SSHHostConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[ssh_config.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
-- [[ssh_config.py]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[.test_clean_code_passes()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_clean_content_passes()_1]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_detect_1password_token()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_detect_aws_key()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_detect_github_token()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_detect_google_oauth_secret()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_detect_jwt_token()]] - code - gateway/tests/test_credential_isolation.py
+- [[.test_detect_openai_key()]] - code - gateway/tests/test_credential_isolation.py
+- [[Test that credential patterns are detected in outbound content.]] - rationale - gateway/tests/test_credential_isolation.py
+- [[TestCredentialLeakDetection]] - code - gateway/tests/test_credential_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 2 edges to [[_COMMUNITY_Community 733]]
+- 1 edge to [[_COMMUNITY_Community 1334]]
 
 ## Top bridge nodes
-- [[ssh_config.py]] - degree 2, connects to 1 community
+- [[TestCredentialLeakDetection]] - degree 12, connects to 2 communities

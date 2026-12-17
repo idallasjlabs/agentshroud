@@ -1,67 +1,59 @@
 ---
 type: community
-members: 54
+members: 46
 ---
 
 # Community 100
 
-**Members:** 54 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[.__init__()_11]] - code - gateway/security/encrypted_store.py
-- [[._derive_key()]] - code - gateway/security/encrypted_store.py
-- [[._resolve_secret()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_b64()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_json()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_str()]] - code - gateway/security/encrypted_store.py
-- [[.encrypt()]] - code - gateway/security/encrypted_store.py
-- [[.encrypt_b64()]] - code - gateway/security/encrypted_store.py
-- [[.get_blob_key_id()]] - code - gateway/security/encrypted_store.py
-- [[.rotate()]] - code - gateway/security/encrypted_store.py
-- [[.setup_method()_4]] - code - gateway/tests/test_security_hardening.py
-- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_still_works_after_zeroing()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypted_store_constant_time()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation_with_zeroing()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_secure_zero_bytearray()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_secure_zero_empty()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wrong_key_fails()]] - code - gateway/tests/test_security_hardening.py
-- [[AES-256-GCM encrypted storage with key derivation and rotation support.]] - rationale - gateway/security/encrypted_store.py
-- [[Best-effort zeroing of key material using ctypes.memset. Works on bytearray and…]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt a base64-encoded blob.]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt an AES-256-GCM encrypted blob. Args blob The encrypted blob from…]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt and return as UTF-8 string.]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt and return as parsed JSON dict.]] - rationale - gateway/security/encrypted_store.py
-- [[Derive a 256-bit key from master secret using PBKDF2-HMAC-SHA256.]] - rationale - gateway/security/encrypted_store.py
-- [[Encrypt and return as base64-encoded string.]] - rationale - gateway/security/encrypted_store.py
-- [[Encrypt data using AES-256-GCM. Args data String, bytes, or dict (JSON-…]] - rationale - gateway/security/encrypted_store.py
-- [[EncryptedStore]] - code - gateway/security/encrypted_store.py
-- [[Encryptiondecryption time should not leak plaintext length.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Ensure zeroing doesn't break normal encryptdecrypt flow.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Extract the key_id from an encrypted blob without decrypting.]] - rationale - gateway/security/encrypted_store.py
-- [[Initialize the encrypted store. Args master_secret The master secret string.…]] - rationale - gateway/security/encrypted_store.py
-- [[Re-encrypt blobs with a new master secret. Args blobs List of encrypted blobs…]] - rationale - gateway/security/encrypted_store.py
-- [[Resolve master secret from args, file, or environment.]] - rationale - gateway/security/encrypted_store.py
-- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
-- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
-- [[TestSecureZero]] - code - gateway/tests/test_security_hardening.py
-- [[Tests for key material zeroing (C2 fix).]] - rationale - gateway/tests/test_security_hardening.py
-- [[_secure_zero()]] - code - gateway/security/encrypted_store.py
+- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,18 +63,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 276]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 1175]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[EncryptedStore]] - degree 37, connects to 8 communities
-- [[_secure_zero()]] - degree 9, connects to 2 communities
-- [[TestEncryptedStore]] - degree 19, connects to 1 community
-- [[TestSecureZero]] - degree 7, connects to 1 community
-- [[.test_encrypted_store_constant_time()]] - degree 3, connects to 1 community
+- [[TestMultiTurnTracker_1]] - degree 27, connects to 2 communities
+- [[.test_disabled_tracker()]] - degree 3, connects to 1 community

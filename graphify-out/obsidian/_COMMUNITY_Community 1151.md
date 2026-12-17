@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[AgentShroud -- USPTO Provisional Patent Application]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
 - [[Combined Filing Costs (Patent + Trademark)]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Filing Reference_1]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[Filing Reference]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
 - [[Patent Center Filing Steps]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
 - [[Post-Filing]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
 - [[Pre-Filing Preparation]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
@@ -31,8 +31,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1384]]
 - 1 edge to [[_COMMUNITY_Community 1385]]
 - 1 edge to [[_COMMUNITY_Community 1733]]
-- 1 edge to [[_COMMUNITY_Community 928]]
 - 1 edge to [[_COMMUNITY_Community 1152]]
+- 1 edge to [[_COMMUNITY_Community 928]]
 
 ## Top bridge nodes
 - [[AgentShroud -- USPTO Provisional Patent Application]] - degree 9, connects to 3 communities

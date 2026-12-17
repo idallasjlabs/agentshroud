@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 1077
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[PATH_3]] - code - docker/scripts/colima-health-check.sh
-- [[_colima_vm_flags()]] - code - docker/scripts/colima-health-check.sh
-- [[_dead_dns_servers()]] - code - docker/scripts/colima-health-check.sh
-- [[_upgrade_in_progress()]] - code - docker/scripts/colima-health-check.sh
-- [[_wait_healthy()]] - code - docker/scripts/colima-health-check.sh
-- [[colima-health-check.sh]] - code - docker/scripts/colima-health-check.sh
-- [[colima-health-check.sh script]] - code - docker/scripts/colima-health-check.sh
-- [[log()_3]] - code - docker/scripts/colima-health-check.sh
-- [[notify()_3]] - code - docker/scripts/colima-health-check.sh
-- [[read_state()]] - code - docker/scripts/colima-health-check.sh
-- [[resolve_docker_host()]] - code - docker/scripts/colima-health-check.sh
-- [[write_state()]] - code - docker/scripts/colima-health-check.sh
+- [[Current Setup (CORRECT)]] - document - docs/setup/IMESSAGE_FIX.md
+- [[IMESSAGE_FIX]] - document - docs/setup/IMESSAGE_FIX.md
+- [[Next Steps_5]] - document - docs/setup/IMESSAGE_FIX.md
+- [[Option 1 Grant Automation Permission (REQUIRED)]] - document - docs/setup/IMESSAGE_FIX.md
+- [[Option 2 Check if Messages.app is Signed In]] - document - docs/setup/IMESSAGE_FIX.md
+- [[Status_10]] - document - docs/setup/IMESSAGE_FIX.md
+- [[The Fix]] - document - docs/setup/IMESSAGE_FIX.md
+- [[The Problem_1]] - document - docs/setup/IMESSAGE_FIX.md
+- [[Verification_18]] - document - docs/setup/IMESSAGE_FIX.md
+- [[iMessage Integration Fix - Using imsg + imessage-exporter]] - document - docs/setup/IMESSAGE_FIX.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 1048
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.opencodeagentssf]] - document - .opencode/agents/sf.md
-- [[Auth Preflight (run FIRST, before any other `sf` command)_5]] - document - .opencode/agents/sf.md
-- [[Command Map_5]] - document - .opencode/agents/sf.md
-- [[Data investigation_5]] - document - .opencode/agents/sf.md
-- [[Failed deploy triage_5]] - document - .opencode/agents/sf.md
-- [[Identity_5]] - document - .opencode/agents/sf.md
-- [[Operating Rules (non-negotiable)_5]] - document - .opencode/agents/sf.md
-- [[Output Format_22]] - document - .opencode/agents/sf.md
-- [[Risks_5]] - document - .opencode/agents/sf.md
-- [[Safe deploy_5]] - document - .opencode/agents/sf.md
-- [[Salesforce CLI (`sf`) Agent_5]] - document - .opencode/agents/sf.md
-- [[Verify the Environment_5]] - document - .opencode/agents/sf.md
-- [[Workflows_5]] - document - .opencode/agents/sf.md
+- [[1. GitHub MCP_2]] - document - .cursor/agents/i-mcpm.md
+- [[2. Atlassian MCP (Jira + Confluence)_2]] - document - .cursor/agents/i-mcpm.md
+- [[3. AWS API MCP_2]] - document - .cursor/agents/i-mcpm.md
+- [[Authentication Issues_2]] - document - .cursor/agents/i-mcpm.md
+- [[Available MCP Servers_2]] - document - .cursor/agents/i-mcpm.md
+- [[Common Errors_2]] - document - .cursor/agents/i-mcpm.md
+- [[MCP Troubleshooting_2]] - document - .cursor/agents/i-mcpm.md
+- [[Role_92]] - document - .cursor/agents/i-mcpm.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_2]] - document - .cursor/agents/i-mcpm.md
+- [[i-mcpm_1]] - document - .cursor/agents/i-mcpm.md
 
 ## Live Query (requires Dataview plugin)
 
