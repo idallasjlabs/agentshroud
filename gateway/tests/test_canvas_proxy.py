@@ -69,3 +69,96 @@ def test_client_forwarding_headers_are_never_forwarded():
 def test_forwarding_headers_dropped_in_any_case():
     out = canvas_proxy._build_proxy_headers({"x-forwarded-for": "1.2.3.4", "X-REAL-IP": "5.6.7.8"})
     assert {k.lower() for k in out} == {"host"}
+
+
+def test_every_tailscale_header_is_dropped():
+    # Tailscale Serve always sends Tailscale-Headers-Info; OpenClaw answered it
+    # with 403 "proxy_attribution_required" on prod (2026-12-17).
+    out = canvas_proxy._build_proxy_headers(
+        {
+            "Tailscale-Headers-Info": "https://tailscale.com/s/serve-headers",
+            "Tailscale-App-Capabilities": "{}",
+            "tailscale-future-header": "x",
+            "Accept": "text/html",
+        }
+    )
+    assert {k.lower() for k in out} == {"accept", "host"}
+
+
+def _run_http(monkeypatch, upstream_response, method="GET"):
+    """Drive _handle_http against a mocked upstream; return (start, body) events."""
+    import asyncio
+
+    import httpx
+
+    real_client = httpx.AsyncClient
+    transport = httpx.MockTransport(lambda request: upstream_response)
+    monkeypatch.setattr(
+        canvas_proxy.httpx,
+        "AsyncClient",
+        lambda **kw: real_client(transport=transport, **kw),
+    )
+    monkeypatch.setattr(canvas_proxy, "_SKIP_BASIC_AUTH", True)
+    sent = []
+
+    async def receive():
+        return {"type": "http.request", "body": b"", "more_body": False}
+
+    async def send(event):
+        sent.append(event)
+
+    scope = {"type": "http", "method": method, "path": "/", "query_string": b"", "headers": []}
+    asyncio.run(canvas_proxy._handle_http(scope, receive, send))
+    return sent[0], sent[1]
+
+
+def test_gzip_upstream_body_matches_content_length(monkeypatch):
+    import gzip
+
+    import httpx
+
+    page = b"<html>" + b"openclaw " * 500 + b"</html>"
+    packed = gzip.compress(page)
+    start, body = _run_http(
+        monkeypatch,
+        httpx.Response(
+            200,
+            content=packed,
+            headers={
+                "content-encoding": "gzip",
+                "content-length": str(len(packed)),
+                "content-type": "text/html",
+            },
+        ),
+    )
+    headers = {k.decode(): v.decode() for k, v in start["headers"]}
+    assert body["body"] == page
+    assert "content-encoding" not in headers
+    assert headers["content-length"] == str(len(page))
+    assert headers["content-type"] == "text/html"
+
+
+def test_plain_upstream_keeps_exact_content_length(monkeypatch):
+    import httpx
+
+    start, body = _run_http(
+        monkeypatch,
+        httpx.Response(200, content=b"ok", headers={"content-type": "text/plain"}),
+    )
+    pairs = [(k.decode(), v.decode()) for k, v in start["headers"]]
+    assert body["body"] == b"ok"
+    assert [v for k, v in pairs if k == "content-length"] == ["2"]
+
+
+def test_head_response_headers_pass_through(monkeypatch):
+    import httpx
+
+    start, body = _run_http(
+        monkeypatch,
+        httpx.Response(200, headers={"content-encoding": "gzip", "content-length": "1234"}),
+        method="HEAD",
+    )
+    headers = {k.decode(): v.decode() for k, v in start["headers"]}
+    assert headers["content-length"] == "1234"
+    assert headers["content-encoding"] == "gzip"
+    assert body["body"] == b""
