@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 863
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Configuration  Environment Variables_9]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Function Details_17]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Injection Pattern Weights]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Key Classes  Functions_19]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Purpose_20]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Related_19]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[Responsibilities_19]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_encoded_payloads(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_hidden_content(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_pii(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_prompt_injection(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner._scan_zero_width(content, result)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[WebContentScanner.scan(content, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[web_content_scanner.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
-- [[web_content_scanner.py]] - document - docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md
+- [[Approval Queue Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Connectivity Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Container Stability Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Debugging Commands]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Egress  Network Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[PII  Sanitization Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Prompt Injection Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Quick Diagnosis Flow]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Related Notes_64]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Security Module Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Startup Issues]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Troubleshooting Matrix_1]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
+- [[Troubleshooting Matrix]] - document - docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md
 
 ## Live Query (requires Dataview plugin)
 

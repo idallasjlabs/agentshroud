@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 884
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Check A — Substantive change on the losing side_2]] - document - .github/agents/i-ab.agent.md
-- [[Check B — Tied to a real ticket_2]] - document - .github/agents/i-ab.agent.md
-- [[Check C — Still broken at HEAD (not self-healed)_2]] - document - .github/agents/i-ab.agent.md
-- [[Guardrails_4]] - document - .github/agents/i-ab.agent.md
-- [[Invocation Forms_2]] - document - .github/agents/i-ab.agent.md
-- [[Jira  PR Comment Format_2]] - document - .github/agents/i-ab.agent.md
-- [[Role_19]] - document - .github/agents/i-ab.agent.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection_2]] - document - .github/agents/i-ab.agent.md
-- [[Step 1 — Verify the script exists_2]] - document - .github/agents/i-ab.agent.md
-- [[Step 2 — Determine the target_2]] - document - .github/agents/i-ab.agent.md
-- [[Step 3 — Run the audit script_2]] - document - .github/agents/i-ab.agent.md
-- [[Step 4 — Triage each finding_2]] - document - .github/agents/i-ab.agent.md
-- [[Step 5 — Classify findings_2]] - document - .github/agents/i-ab.agent.md
-- [[Step 6 — Output the report_2]] - document - .github/agents/i-ab.agent.md
-- [[i-ab.agent]] - document - .github/agents/i-ab.agent.md
+- [[Re-injection Command (for reference)_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Role_284]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Rules_61]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[SKILL_190]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 1 — Survey the Repo_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 2 — Answer Six Questions_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 3 — Write SESSION_PROMPT_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 4 — Write the File_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 5 — Inject into All Three LLMs_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Step 6 — Confirm_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Trigger_8]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[Workflow Survey → Draft → Inject → Confirm_7]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,8 +12,8 @@ tags:
 # _edge_target()
 
 ## Connections
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[edge_kill()_1]] - `calls` [EXTRACTED]
-- [[edge_unkill()_1]] - `calls` [EXTRACTED]
+- [[edge_kill()]] - `calls` [EXTRACTED]
+- [[edge_unkill()]] - `calls` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_72

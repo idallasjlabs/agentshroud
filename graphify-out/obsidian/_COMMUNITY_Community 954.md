@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 954
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[API Call Structure_3]] - document - .github/agents/i-apollo.agent.md
-- [[Apollo — Audio Systems Producer_3]] - document - .github/agents/i-apollo.agent.md
-- [[Audio Quality Settings_3]] - document - .github/agents/i-apollo.agent.md
-- [[Error Handling_4]] - document - .github/agents/i-apollo.agent.md
-- [[Input Requirements_7]] - document - .github/agents/i-apollo.agent.md
-- [[Output_3]] - document - .github/agents/i-apollo.agent.md
-- [[Primary API Text-to-Dialogue_3]] - document - .github/agents/i-apollo.agent.md
-- [[Quality Checklist_7]] - document - .github/agents/i-apollo.agent.md
-- [[Quick Mode Create Podcast API_3]] - document - .github/agents/i-apollo.agent.md
-- [[Role_31]] - document - .github/agents/i-apollo.agent.md
-- [[Script Parsing_3]] - document - .github/agents/i-apollo.agent.md
-- [[Technical Specification_3]] - document - .github/agents/i-apollo.agent.md
-- [[Voice Configuration_3]] - document - .github/agents/i-apollo.agent.md
-- [[i-apollo.agent]] - document - .github/agents/i-apollo.agent.md
+- [[Emergency Hotfix_11]] - document - .opencode/agents/i-mc.md
+- [[GSDE&G Development Master Checklist_5]] - document - .opencode/agents/i-mc.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`_5]] - document - .opencode/agents/i-mc.md
+- [[Phase 2 · TDD  → `tddSKILL.md`_5]] - document - .opencode/agents/i-mc.md
+- [[Phase 3 · QA  → `qaSKILL.md`_5]] - document - .opencode/agents/i-mc.md
+- [[Phase 4 · Code Review  → `crSKILL.md`_5]] - document - .opencode/agents/i-mc.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`_5]] - document - .opencode/agents/i-mc.md
+- [[Phase 6 · CI  → `cicdSKILL.md`_5]] - document - .opencode/agents/i-mc.md
+- [[Phase 7 · Deploy  → `psSKILL.md`_5]] - document - .opencode/agents/i-mc.md
+- [[Quick Commands_5]] - document - .opencode/agents/i-mc.md
+- [[Skill Index_5]] - document - .opencode/agents/i-mc.md
+- [[i-mc_3]] - document - .opencode/agents/i-mc.md
 
 ## Live Query (requires Dataview plugin)
 

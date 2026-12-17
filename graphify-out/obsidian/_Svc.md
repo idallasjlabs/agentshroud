@@ -1,21 +1,24 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "Community 10"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/Community_10
 ---
 
 # _Svc
 
 ## Connections
-- [[dot-__init__()_227]] - `method` [EXTRACTED]
-- [[dot-model_dump()_1]] - `method` [EXTRACTED]
+- [[.__init__()_218]] - `method` [EXTRACTED]
+- [[.model_dump()]] - `method` [EXTRACTED]
+- [[ApprovalMode]] - `uses` [INFERRED]
+- [[ApprovalQueueItem_3]] - `uses` [INFERRED]
+- [[Role_1]] - `uses` [INFERRED]
 - [[test_health_healthy_and_degraded()]] - `calls` [EXTRACTED]
 - [[test_list_services_and_bot_filter()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/code #graphify/EXTRACTED #community/Community_10

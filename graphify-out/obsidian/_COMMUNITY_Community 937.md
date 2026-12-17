@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 937
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Bot Container Startup Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Bot Exits Before Gateway Is Healthy]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Gateway Container Startup Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Gateway Health Check Never Passes]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[OpenClaw Not Starting]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Related Notes_9]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Startup Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[Startup Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`Could not load Claude OAuth token after retries`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`FileNotFoundError No agentshroud.yaml found`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`No auth_token found in secret file`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`ValueError Invalid YAML structure`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[`startup Warning Gateway password file not found`]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
-- [[spaCy Model Not Loading]] - document - docs/vault/07 - Errors & Troubleshooting/Startup Errors.md
+- [[description of what this does_3]] - document - .github/agents/i-athena.agent.md
+- [[Athena — Knowledge Distiller_4]] - document - .github/agents/i-athena.agent.md
+- [[Input Requirements_31]] - document - .github/agents/i-athena.agent.md
+- [[Output Format_43]] - document - .github/agents/i-athena.agent.md
+- [[Persona_24]] - document - .github/agents/i-athena.agent.md
+- [[Quality Checklist_28]] - document - .github/agents/i-athena.agent.md
+- [[Role_114]] - document - .github/agents/i-athena.agent.md
+- [[System Prompt_24]] - document - .github/agents/i-athena.agent.md
+- [[User Prompt Template_12]] - document - .github/agents/i-athena.agent.md
+- [[cheatsheet_3]] - document - .github/agents/i-athena.agent.md
+- [[i-athena.agent]] - document - .github/agents/i-athena.agent.md
+- [[show_notes_3]] - document - .github/agents/i-athena.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_937
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[Startup Errors]] - degree 2, connects to 1 community

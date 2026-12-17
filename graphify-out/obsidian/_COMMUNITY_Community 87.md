@@ -1,73 +1,63 @@
 ---
 type: community
-members: 60
+members: 50
 ---
 
 # Community 87
 
-**Members:** 60 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[.test_owner_addcollab_accepts_known_name_alias()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_addcollab_adds_target_and_notifies()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_addcollab_requires_target()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_approve_ambiguous_multiple_pending_shows_usage()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_approve_command_grants_pending_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_approve_command_requires_pending_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_approve_command_resolves_pending_username_alias()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_approve_without_target_auto_selects_single_pending()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_bare_approve_with_no_pending_falls_through_to_agent()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_bare_deny_with_no_pending_falls_through_to_agent()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_deny_ambiguous_multiple_pending_shows_usage()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_deny_command_denies_pending_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_deny_command_requires_pending_request()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_deny_command_resolves_pending_username_alias()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_deny_without_target_auto_selects_single_pending()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_restorecollabs_restores_defaults()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_revoked_user_messages_require_owner_reapproval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_unknown_user_message_triggers_owner_approval_workflow()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_unknown_user_repeated_start_still_gets_pending_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner addcollab should accept known collaborator short-name aliases.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner addcollab should add collaborator and clear revoked state.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner addcollab without target should return usage guidance.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner approve username should resolve pending username and grant access.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner approve should fail closed when target has no pending request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner approve should grant pending collaborator and notify both parties.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner approve with no target and NO pending collaborator request must not be…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner approve with one pending request should approve that request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner approve without target, with 2+ pending collaborator requests, is…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner deny username should resolve pending username and deny access.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner deny should deny pending collaborator and notify both parties.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner deny should fail closed when target has no pending request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner deny with no target and NO pending collaborator request must not be…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner deny with one pending request should deny that request.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner deny without target, with 2+ pending collaborator requests, is genuinely…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner restorecollabs should restore baseline collaborator IDs.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Revoked users should be routed into owner re-approval workflow.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unknown non-owner user should trigger pending approval workflow and not forward.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Unknown users should still receive pending notice on repeated start during…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_6]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_7]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_8]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_9]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_10]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_11]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_12]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_14]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_15]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_16]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_17]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_owner_notice()_18]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_pending_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_pending_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_pending_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.__call__()_11]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__enter__()]] - code - gateway/tests/test_citation_verifier.py
+- [[.__enter__()_3]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__exit__()]] - code - gateway/tests/test_citation_verifier.py
+- [[.__exit__()_3]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__init__()_157]] - code - gateway/tests/test_citation_verifier.py
+- [[.__init__()_189]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__init__()_190]] - code - gateway/tests/test_intel_endpoint.py
+- [[._patch_stream()]] - code - gateway/tests/test_citation_verifier.py
+- [[.iter_bytes()]] - code - gateway/tests/test_citation_verifier.py
+- [[.iter_bytes()_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[.ok()_1]] - code - gateway/security/citation_verifier.py
+- [[.test_2xx_with_body_hashes_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_2xx_with_body_is_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_all_unverified_yields_empty_report()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_byte_budget_caps_reads()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_empty_body_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_empty_body_yields_no_hash()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_keeps_verified_drops_unverified()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_missing_required_field_returns_422()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_network_error_maps_to_599()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_network_error_maps_to_599()_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_non_2xx_status_passed_through()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_oversize_body_is_capped()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_persisted_report_is_retrievable_and_chain_valid()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_redirect_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_requires_auth()_2]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_secure_stream_kwargs_are_pinned()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_too_many_candidate_urls_rejected()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_too_many_entries_rejected()]] - code - gateway/tests/test_intel_endpoint.py
+- [[A source counts as proven only on a 2xx with non-empty content.]] - rationale - gateway/security/citation_verifier.py
+- [[Fake httpx.stream context manager yielding a body in chunks.]] - rationale - gateway/tests/test_intel_endpoint.py
+- [[FetchOutcome]] - code - gateway/security/citation_verifier.py
+- [[Patch httpx.stream; return a list that records the call kwargs.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[Point the endpoint's verifier at a deterministic fake fetcher.]] - rationale - gateway/tests/test_intel_endpoint.py
+- [[Production fetcher stream the URL and hash the body as proof-of-source.      SE]] - rationale - gateway/security/citation_verifier.py
+- [[Result of re-fetching a candidate citation URL through the web proxy.]] - rationale - gateway/security/citation_verifier.py
+- [[Stand-in for the object httpx.stream() yields as a context manager.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[TestHttpxFetcher]] - code - gateway/tests/test_intel_endpoint.py
+- [[TestMakeHttpxFetcher]] - code - gateway/tests/test_citation_verifier.py
+- [[TestSubmitAuth]] - code - gateway/tests/test_intel_endpoint.py
+- [[TestSubmitEndpoint]] - code - gateway/tests/test_intel_endpoint.py
+- [[_FakeFetcher_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[_FakeStreamResponse]] - code - gateway/tests/test_citation_verifier.py
+- [[_StreamResp]] - code - gateway/tests/test_intel_endpoint.py
+- [[_draft()]] - code - gateway/tests/test_intel_endpoint.py
+- [[_inject_fetcher()]] - code - gateway/tests/test_intel_endpoint.py
+- [[client()_8]] - code - gateway/tests/test_intel_endpoint.py
+- [[make_httpx_fetcher()]] - code - gateway/security/citation_verifier.py
+- [[test_intel_endpoint.py]] - code - gateway/tests/test_intel_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,15 +67,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_Community 4]]
-- 19 edges to [[_COMMUNITY_Community 11]]
-- 19 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 670]]
-- 1 edge to [[_COMMUNITY_Community 1111]]
+- 25 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 269]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[.test_revoked_user_messages_require_owner_reapproval()]] - degree 11, connects to 3 communities
-- [[.test_unknown_user_repeated_start_still_gets_pending_notice()]] - degree 11, connects to 3 communities
-- [[.test_unknown_user_message_triggers_owner_approval_workflow()]] - degree 10, connects to 3 communities
-- [[.test_owner_addcollab_accepts_known_name_alias()]] - degree 9, connects to 3 communities
-- [[.test_owner_addcollab_adds_target_and_notifies()]] - degree 9, connects to 3 communities
+- [[FetchOutcome]] - degree 21, connects to 2 communities
+- [[make_httpx_fetcher()]] - degree 18, connects to 2 communities
+- [[_FakeStreamResponse]] - degree 16, connects to 2 communities
+- [[TestMakeHttpxFetcher]] - degree 13, connects to 2 communities
+- [[test_intel_endpoint.py]] - degree 12, connects to 2 communities

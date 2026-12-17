@@ -1,24 +1,25 @@
 ---
-source_file: "gateway/tests/test_http_proxy.py"
+source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "HTTPConnectProxy"
-location: "L110"
+community: "Community 930"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/Community_930
 ---
 
 # _DummyTargetWriter
 
 ## Connections
-- [[dot-close()_21]] - `method` [EXTRACTED]
-- [[dot-drain()_2]] - `method` [EXTRACTED]
-- [[dot-write()_2]] - `method` [EXTRACTED]
-- [[_open_conn()_3]] - `calls` [EXTRACTED]
-- [[_open_conn()_4]] - `calls` [EXTRACTED]
-- [[_open_conn()_5]] - `calls` [EXTRACTED]
-- [[_open_conn()_6]] - `calls` [EXTRACTED]
-- [[test_http_proxy.py]] - `contains` [EXTRACTED]
+- [[.__init__()_187]] - `method` [EXTRACTED]
+- [[.close()_19]] - `method` [EXTRACTED]
+- [[.drain()_3]] - `method` [EXTRACTED]
+- [[.write()_3]] - `method` [EXTRACTED]
+- [[HTTPConnectProxy]] - `uses` [INFERRED]
+- [[WebProxy_1]] - `uses` [INFERRED]
+- [[WebProxyConfig]] - `uses` [INFERRED]
+- [[_CloseRaisesTargetWriter]] - `inherits` [EXTRACTED]
+- [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/code #graphify/EXTRACTED #community/Community_930

@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 900
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
-- [[author]] - code - skills/custom/browser-fetch/skill.json
-- [[dependencies]] - code - skills/custom/browser-fetch/skill.json
-- [[description]] - code - skills/custom/browser-fetch/skill.json
-- [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[keywords]] - code - skills/custom/browser-fetch/skill.json
-- [[name]] - code - skills/custom/browser-fetch/skill.json
-- [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright_1]] - concept - skills/custom/browser-fetch/skill.json
-- [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
-- [[security]] - code - skills/custom/browser-fetch/skill.json
-- [[skill.json]] - code - skills/custom/browser-fetch/skill.json
-- [[tools]] - code - skills/custom/browser-fetch/skill.json
-- [[version]] - code - skills/custom/browser-fetch/skill.json
+- [[Configuration  Environment Variables_3]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Function Details_9]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPProxyConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPServerConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[PermissionLevel Ordering]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[PermissionLevel comparison operators]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Purpose_130]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Related_15]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Responsibilities_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[mcp_config.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[mcp_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 
 ## Live Query (requires Dataview plugin)
 

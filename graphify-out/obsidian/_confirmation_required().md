@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "soc/router.py"
+community: "Community 8"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/soc/routerpy
+  - community/Community_8
 ---
 
 # _confirmation_required()
 
 ## Connections
+- [[JSONResponse_1]] - `calls` [EXTRACTED]
 - [[SCLConfirmationRequired]] - `calls` [EXTRACTED]
 - [[edge_enroll()_1]] - `calls` [EXTRACTED]
 - [[edge_kill()_1]] - `calls` [EXTRACTED]
@@ -21,13 +22,13 @@ tags:
 - [[killswitch_freeze()]] - `calls` [EXTRACTED]
 - [[killswitch_shutdown()]] - `calls` [EXTRACTED]
 - [[rebuild_all_services()]] - `calls` [EXTRACTED]
-- [[restart_service()_2]] - `calls` [EXTRACTED]
+- [[restart_service()_1]] - `calls` [EXTRACTED]
 - [[rollback_gateway()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
-- [[stop_service()_2]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
+- [[stop_service()_1]] - `calls` [EXTRACTED]
 - [[update_service()]] - `calls` [EXTRACTED]
-- [[upgrade_bot()_1]] - `calls` [EXTRACTED]
+- [[upgrade_bot()]] - `calls` [EXTRACTED]
 - [[upgrade_gateway()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/soc/routerpy
+#graphify/code #graphify/EXTRACTED #community/Community_8

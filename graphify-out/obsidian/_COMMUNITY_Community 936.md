@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 936
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Configuration  Environment Variables_18]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Function Details_30]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Key Classes  Functions_32]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Purpose_40]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Related_32]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Responsibilities_32]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Severity Order (for ranking)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Threat Model_14]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[generate_summary(report)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[parse_trivy_output(raw)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[run_trivy_scan(target, scan_type, severity, timeout, trivy_bin)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[save_report(report, log_dir)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[trivy_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[trivy_report.py]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Emergency Hotfix_1]] - document - .agents/agents/i-mc.md
+- [[GSDE&G Development Master Checklist]] - document - .agents/agents/i-mc.md
+- [[Phase 1 · Plan & Branch  → `ggSKILL.md`]] - document - .agents/agents/i-mc.md
+- [[Phase 2 · TDD  → `tddSKILL.md`]] - document - .agents/agents/i-mc.md
+- [[Phase 3 · QA  → `qaSKILL.md`]] - document - .agents/agents/i-mc.md
+- [[Phase 4 · Code Review  → `crSKILL.md`]] - document - .agents/agents/i-mc.md
+- [[Phase 5 · Pull Request  → `prSKILL.md`]] - document - .agents/agents/i-mc.md
+- [[Phase 6 · CI  → `cicdSKILL.md`]] - document - .agents/agents/i-mc.md
+- [[Phase 7 · Deploy  → `psSKILL.md`]] - document - .agents/agents/i-mc.md
+- [[Quick Commands]] - document - .agents/agents/i-mc.md
+- [[Skill Index]] - document - .agents/agents/i-mc.md
+- [[i-mc]] - document - .agents/agents/i-mc.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -12,7 +12,7 @@ tags:
 # _bash()
 
 ## Connections
-- [[CompletedProcess_7]] - `references` [EXTRACTED]
+- [[CompletedProcess_3]] - `references` [EXTRACTED]
 - [[test_compose_flags_per_mode()]] - `calls` [EXTRACTED]
 - [[test_default_is_local_so_existing_hosts_are_unchanged()]] - `calls` [EXTRACTED]
 - [[test_deployment_mode.py]] - `contains` [EXTRACTED]

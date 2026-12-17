@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[AgentShroud Blue Team Security Auditor_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Audit Procedure_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Critical Rules_12]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Heat Map Legend_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Infrastructure_13]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Loss Categories_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Methodology_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Output Format_84]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 1 Code-Level Module Audit_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 2 Heat Map Reconstruction_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 3 Integration Gap Analysis_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 4 Configuration Audit_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Phase 5 Steve Hay's Specific Probes_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[Unsafe Control Actions (UCAs)_8]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
-- [[openclawskillsi-sec-defenseSKILL]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[AgentShroud Blue Team Security Auditor_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Audit Procedure_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Critical Rules_22]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Heat Map Legend_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Infrastructure_15]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Loss Categories_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Methodology_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Output Format_107]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Phase 1 Code-Level Module Audit_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Phase 2 Heat Map Reconstruction_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Phase 3 Integration Gap Analysis_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Phase 4 Configuration Audit_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Phase 5 Steve Hay's Specific Probes_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[SKILL_187]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
+- [[Unsafe Control Actions (UCAs)_7]] - document - docker/config/openclaw/skills/i-sec-defense/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,4 +35,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[AgentShroud Blue Team Security Auditor_8]] - degree 7, connects to 1 community
+- [[AgentShroud Blue Team Security Auditor_7]] - degree 7, connects to 1 community

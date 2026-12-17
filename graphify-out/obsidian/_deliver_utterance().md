@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/app_main.c"
 type: "code"
-community: "ws_client.c"
+community: "Community 618"
 location: "L624"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ws_clientc
+  - community/Community_618
 ---
 
 # _deliver_utterance()
@@ -23,4 +23,4 @@ tags:
 - [[ws_client_send_listen_resume()]] - `calls` [INFERRED]
 - [[ws_client_send_pcm()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ws_clientc
+#graphify/code #graphify/INFERRED #community/Community_618

@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 956
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.ompagentsapollo]] - document - .omp/agents/apollo.md
-- [[API Call Structure_4]] - document - .omp/agents/apollo.md
-- [[Apollo — Audio Systems Producer_4]] - document - .omp/agents/apollo.md
-- [[Audio Quality Settings_4]] - document - .omp/agents/apollo.md
-- [[Error Handling_5]] - document - .omp/agents/apollo.md
-- [[Input Requirements_8]] - document - .omp/agents/apollo.md
-- [[Output_4]] - document - .omp/agents/apollo.md
-- [[Primary API Text-to-Dialogue_4]] - document - .omp/agents/apollo.md
-- [[Quality Checklist_8]] - document - .omp/agents/apollo.md
-- [[Quick Mode Create Podcast API_4]] - document - .omp/agents/apollo.md
-- [[Role_32]] - document - .omp/agents/apollo.md
-- [[Script Parsing_4]] - document - .omp/agents/apollo.md
-- [[Technical Specification_4]] - document - .omp/agents/apollo.md
-- [[Voice Configuration_4]] - document - .omp/agents/apollo.md
+- [[Check Current Version]] - document - docs/operations/updating.md
+- [[Checking the Changelog]] - document - docs/operations/updating.md
+- [[Database Migrations]] - document - docs/operations/updating.md
+- [[Rollback Procedure]] - document - docs/operations/updating.md
+- [[Tracking Main Branch]] - document - docs/operations/updating.md
+- [[Tracking a Tagged Release]] - document - docs/operations/updating.md
+- [[Update from Git]] - document - docs/operations/updating.md
+- [[Update from Release Tarball]] - document - docs/operations/updating.md
+- [[Updating AgentShroud]] - document - docs/operations/updating.md
+- [[With Git]] - document - docs/operations/updating.md
+- [[Without Git]] - document - docs/operations/updating.md
+- [[updating]] - document - docs/operations/updating.md
 
 ## Live Query (requires Dataview plugin)
 

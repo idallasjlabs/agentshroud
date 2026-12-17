@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 856
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Advanced Telegram Commands]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Bot doesn't respond]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Cannot find bot]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[How Messages Flow]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Important Notes]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Messages delayed]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Multi-Device Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Next Steps]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Optional Restrict Bot Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Security Considerations]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 1 Create a Telegram Bot]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 2 Configure OpenClaw to Use Telegram]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 3 Start Chatting]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Telegram Bot Setup for OpenClaw]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Troubleshooting_1]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[.test_forward_file_download_returns_raw_body_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_oversized_document_update_is_dropped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_api_path_still_json_parsed()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_file_download_error_returns_502()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_within_limit_document_update_passes()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Inbound update with document.file_size  limit must be dropped (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Inbound update with document.file_size within limit must pass (CVE-2026-32049).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestFileDownload]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Tests for _forward_file_download() and proxy_request() binary path.      Regress]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[_forward_file_download returns dict with _raw_body, _content_type, _status_code.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request returns 502 sentinel when file download raises.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request with path_prefix='file' returns _raw_body sentinel (no JSON parse]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[proxy_request without file prefix still JSON-parses the response.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[Telegram Bot Setup for OpenClaw]] - degree 10, connects to 1 community
+- [[TestFileDownload]] - degree 12, connects to 5 communities
+- [[.test_oversized_document_update_is_dropped()]] - degree 6, connects to 2 communities
+- [[.test_within_limit_document_update_passes()]] - degree 6, connects to 2 communities
+- [[.test_forward_file_download_returns_raw_body_sentinel()]] - degree 3, connects to 1 community
+- [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - degree 3, connects to 1 community

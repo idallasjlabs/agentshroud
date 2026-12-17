@@ -1,19 +1,25 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "._filter_outbound"
+community: "Community 31"
 location: "L393"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_filter_outbound
+  - graphify/INFERRED
+  - community/Community_31
 ---
 
 # _OutboundScan
 
 ## Connections
-- [[dot-_scan_outbound_text()]] - `calls` [EXTRACTED]
-- [[Result of the shared outbound text security scan. processed a scan path…]] - `rationale_for` [EXTRACTED]
+- [[._scan_outbound_text()]] - `references` [EXTRACTED]
+- [[ApprovalMode]] - `uses` [INFERRED]
+- [[DelegationPrivilege]] - `uses` [INFERRED]
+- [[GroupWorkspaceManager]] - `uses` [INFERRED]
+- [[ProgressiveLockdown]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
+- [[RateLimiter]] - `uses` [INFERRED]
+- [[Result of the shared outbound text security scan.      processed a scan path (c]] - `rationale_for` [EXTRACTED]
 - [[telegram_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_filter_outbound
+#graphify/code #graphify/INFERRED #community/Community_31

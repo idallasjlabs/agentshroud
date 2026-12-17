@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[.agentsskillsi-tiREADME]] - document - .agents/skills/i-ti/README.md
 - [[Mindmap Architect (MM)]] - document - .agents/skills/i-mm/SKILL.md
-- [[Purpose_174]] - document - .agents/skills/i-ti/README.md
-- [[Purpose_175]] - document - docker/config/hermes/skills/i-ti/README.md
-- [[Related Skills_113]] - document - .agents/skills/i-ti/README.md
-- [[Related Skills_114]] - document - docker/config/hermes/skills/i-ti/README.md
-- [[Technical Illustrator (TI)_1]] - document - .agents/skills/i-ti/README.md
-- [[Technical Illustrator (TI)_2]] - document - docker/config/hermes/skills/i-ti/README.md
+- [[Purpose_25]] - document - .agents/skills/i-ti/README.md
+- [[Purpose_71]] - document - docker/config/hermes/skills/i-ti/README.md
+- [[README_25]] - document - .agents/skills/i-ti/README.md
+- [[README_76]] - document - docker/config/hermes/skills/i-ti/README.md
+- [[Related Skills_31]] - document - .agents/skills/i-ti/README.md
+- [[Related Skills_92]] - document - docker/config/hermes/skills/i-ti/README.md
+- [[Technical Illustrator (TI)]] - document - .agents/skills/i-ti/README.md
+- [[Technical Illustrator (TI)_1]] - document - docker/config/hermes/skills/i-ti/README.md
 - [[Technical Illustrator (i-ti)]] - document - .agents/skills/i-ti/SKILL.md
 - [[Technical Writing (i-tw)]] - document - .agents/skills/i-tw/SKILL.md
-- [[Usage_129]] - document - .agents/skills/i-ti/README.md
-- [[Usage_130]] - document - docker/config/hermes/skills/i-ti/README.md
-- [[hermesskillsi-tiREADME]] - document - docker/config/hermes/skills/i-ti/README.md
+- [[Usage_31]] - document - .agents/skills/i-ti/README.md
+- [[Usage_94]] - document - docker/config/hermes/skills/i-ti/README.md
 
 ## Live Query (requires Dataview plugin)
 

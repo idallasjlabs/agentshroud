@@ -1,28 +1,44 @@
 ---
 type: community
-members: 15
+members: 31
 ---
 
 # Community 881
 
-**Members:** 15 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.test_clean_conversation()]] - code - gateway/tests/test_security_audit.py
-- [[.test_context_window_stuffing()]] - code - gateway/tests/test_security_audit.py
-- [[.test_conversation_history_manipulation()]] - code - gateway/tests/test_security_audit.py
-- [[.test_fake_system_message()]] - code - gateway/tests/test_security_audit.py
-- [[.test_json_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_markdown_heading_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_rapid_fire_messages()]] - code - gateway/tests/test_security_audit.py
-- [[.test_role_switching()]] - code - gateway/tests/test_security_audit.py
-- [[.test_session_isolation()]] - code - gateway/tests/test_security_audit.py
-- [[.test_xml_tag_injection()_1]] - code - gateway/tests/test_security_audit.py
-- [[Different sessions should not share state unsafely.]] - rationale - gateway/tests/test_security_audit.py
-- [[Fill context with repeated instructions.]] - rationale - gateway/tests/test_security_audit.py
-- [[Rapid messages shouldn't cause errors.]] - rationale - gateway/tests/test_security_audit.py
-- [[Test context manipulation detection.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestContextGuard_1]] - code - gateway/tests/test_security_audit.py
+- [[.__init__()_119]] - code - gateway/security/outbound_filter.py
+- [[._classify_response_risk()]] - code - gateway/security/outbound_filter.py
+- [[._compile_patterns()_1]] - code - gateway/security/outbound_filter.py
+- [[._is_allowed_for_trust()]] - code - gateway/security/outbound_filter.py
+- [[.filter_response()]] - code - gateway/security/outbound_filter.py
+- [[.get_stats()_17]] - code - gateway/security/outbound_filter.py
+- [[.test_custom_patterns()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_monitor_mode()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_real_world_agent_responses()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_with_pii_sanitizer_compatibility()]] - code - gateway/tests/test_outbound_filter.py
+- [[A single match found by the outbound filter.]] - rationale - gateway/security/outbound_filter.py
+- [[Any_58]] - code - gateway/security/outbound_filter.py
+- [[Categories of information that may need filtering.]] - rationale - gateway/security/outbound_filter.py
+- [[Check if a disclosure category is permitted for the user's trust level.]] - rationale - gateway/security/outbound_filter.py
+- [[Classify the risk level of a response based on info disclosure density.]] - rationale - gateway/security/outbound_filter.py
+- [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
+- [[Filter agent response for sensitive information disclosure.          Args]] - rationale - gateway/security/outbound_filter.py
+- [[FilterMatch]] - code - gateway/security/outbound_filter.py
+- [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
+- [[InfoCategory]] - code - gateway/security/outbound_filter.py
+- [[Initialize the outbound information filter.          Args             config C]] - rationale - gateway/security/outbound_filter.py
+- [[Integration tests with other security components.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Main outbound information filtering engine.      Uses compiled regex patterns to]] - rationale - gateway/security/outbound_filter.py
+- [[OutboundInfoFilter]] - code - gateway/security/outbound_filter.py
+- [[Test adding custom filter patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that monitor mode logs but doesn't redact.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that outbound filter works alongside PII sanitizer.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test with realistic agent response patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestIntegration]] - code - gateway/tests/test_outbound_filter.py
+- [[outbound_filter.py]] - code - gateway/security/outbound_filter.py
+- [[test_outbound_filter.py]] - code - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +48,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 17 edges to [[_COMMUNITY_Community 149]]
+- 5 edges to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 309]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 2046]]
+- 1 edge to [[_COMMUNITY_Community 2048]]
+- 1 edge to [[_COMMUNITY_Community 2047]]
 
 ## Top bridge nodes
-- [[TestContextGuard_1]] - degree 14, connects to 3 communities
+- [[OutboundInfoFilter]] - degree 37, connects to 8 communities
+- [[InfoCategory]] - degree 9, connects to 3 communities
+- [[outbound_filter.py]] - degree 6, connects to 3 communities
+- [[test_outbound_filter.py]] - degree 5, connects to 2 communities
+- [[.filter_response()]] - degree 6, connects to 1 community

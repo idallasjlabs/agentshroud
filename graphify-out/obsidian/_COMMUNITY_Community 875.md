@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 875
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_run_binary_not_found()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_empty_stdout_is_error_not_clean()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_image_scan_type()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_nonzero_exit_code_is_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_parse_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_success()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_timeout()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_run_whitespace_only_stdout_is_error()]] - code - gateway/tests/test_security_toolchain.py
-- [[A 0-byteempty stdout means the scan failed to produce output -- it must never…]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Run a Trivy scan and return parsed results. Args target Scan target…]] - rationale - gateway/security/trivy_report.py
-- [[TestTrivyRun]] - code - gateway/tests/test_security_toolchain.py
-- [[patch_1]] - code
-- [[returncode 0 = clean, 1 = vulns found (both expected); anything else means…]] - rationale - gateway/tests/test_security_toolchain.py
-- [[run_trivy_scan()]] - code - gateway/security/trivy_report.py
-- [[scan_type='image' is passed correctly to the trivy binary.]] - rationale - gateway/tests/test_security_toolchain.py
+- [[Anti-Patterns to Flag_27]] - document - .github/agents/i-tdd.agent.md
+- [[Core Discipline Red → Green → Refactor_3]] - document - .github/agents/i-tdd.agent.md
+- [[Glue Job Logic  →  test transformations outside Spark_3]] - document - .github/agents/i-tdd.agent.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_3]] - document - .github/agents/i-tdd.agent.md
+- [[Python  Boto3  AWS  →  `moto`_3]] - document - .github/agents/i-tdd.agent.md
+- [[Role_142]] - document - .github/agents/i-tdd.agent.md
+- [[Rules_27]] - document - .github/agents/i-tdd.agent.md
+- [[Skill Test-Driven Development (TDD)_3]] - document - .github/agents/i-tdd.agent.md
+- [[Stack-Specific Testing Patterns_3]] - document - .github/agents/i-tdd.agent.md
+- [[Step Function Input Validation_3]] - document - .github/agents/i-tdd.agent.md
+- [[Test Structure_7]] - document - .github/agents/i-tdd.agent.md
+- [[Zabbix API  →  `unittest.mock`_3]] - document - .github/agents/i-tdd.agent.md
+- [[i-tdd.agent]] - document - .github/agents/i-tdd.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +28,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_875
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Community 277]]
-- 2 edges to [[_COMMUNITY_Community 872]]
-- 1 edge to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 454]]
-
-## Top bridge nodes
-- [[run_trivy_scan()]] - degree 17, connects to 6 communities
-- [[patch_1]] - degree 10, connects to 1 community
-- [[TestTrivyRun]] - degree 9, connects to 1 community

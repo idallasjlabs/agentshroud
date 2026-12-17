@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "_patch_urlopen"
+community: "Community 1394"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_patch_urlopen
+  - community/Community_1394
 ---
 
 # _FakeHTTPResponse
 
 ## Connections
-- [[dot-__enter__()_3]] - `method` [EXTRACTED]
-- [[dot-__exit__()_3]] - `method` [EXTRACTED]
-- [[dot-__init__()_198]] - `method` [EXTRACTED]
-- [[dot-read()_3]] - `method` [EXTRACTED]
+- [[.__enter__()_1]] - `method` [EXTRACTED]
+- [[.__exit__()_1]] - `method` [EXTRACTED]
+- [[.__init__()_158]] - `method` [EXTRACTED]
+- [[.read()]] - `method` [EXTRACTED]
 - [[Context-manager stand-in for the object urlopen() yields.]] - `rationale_for` [EXTRACTED]
-- [[fake_urlopen()_78]] - `calls` [EXTRACTED]
+- [[SCLClient]] - `uses` [INFERRED]
 - [[test_cli_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_urlopen
+#graphify/code #graphify/EXTRACTED #community/Community_1394

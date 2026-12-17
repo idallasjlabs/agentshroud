@@ -13,10 +13,9 @@ tags:
 
 ## Connections
 - [[A sequence tagged ``!override`` — replaces instead of merging.]] - `rationale_for` [EXTRACTED]
-- [[Any_8]] - `references` [EXTRACTED]
+- [[Any_75]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[SafeLoader]] - `references` [EXTRACTED]
-- [[_Override]] - `calls` [EXTRACTED]
 - [[list]] - `inherits` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 

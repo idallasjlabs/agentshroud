@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 907
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[API Call Structure_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Apollo — Audio Systems Producer_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Audio Quality Settings_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Error Handling_2]] - document - .agents/skills/apollo/SKILL.md
-- [[Input Requirements_5]] - document - .agents/skills/apollo/SKILL.md
-- [[Output_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Primary API Text-to-Dialogue_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Quality Checklist_5]] - document - .agents/skills/apollo/SKILL.md
-- [[Quick Mode Create Podcast API_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Role_27]] - document - .agents/skills/apollo/SKILL.md
-- [[Script Parsing_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Technical Specification_1]] - document - .agents/skills/apollo/SKILL.md
-- [[Voice Configuration_1]] - document - .agents/skills/apollo/SKILL.md
-- [[apolloSKILL]] - document - .agents/skills/apollo/SKILL.md
+- [[Configuration  Environment Variables_14]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Default Service Configuration]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Function Details_20]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Key Classes  Functions_23]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Purpose_141]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Related_27]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Responsibilities_25]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[compose_generator.py_2]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[compose_generator.py_1]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[gateway service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[generate_apple_script(services)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[generate_compose(services, runtime)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[openclaw service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 
 ## Live Query (requires Dataview plugin)
 

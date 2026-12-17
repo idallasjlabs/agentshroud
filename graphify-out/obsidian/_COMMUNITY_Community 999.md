@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 999
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Approval Queue Control]] - rationale - docs/security/SECURITY_ARCHITECTURE.md
-- [[Approval Queue — Core Security Value]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[DEVICE_PAIRING]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Defense in Depth (Bot Instructions + Gateway + Audit Log)]] - rationale - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
-- [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - rationale - docs/setup/DEVICE_PAIRING.md
-- [[MVP Recommendation (Option A)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Multi-Layer .gitignore Secret Protection]] - rationale - docs/security/SECURITY_VERIFICATION.md
-- [[Multi-UserMulti-Tenant Threat Model (Reversal Driver)]] - rationale - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - document - docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md
-- [[SECURITY-POLICY-FINAL]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[SECURITY_VALUE_PROPOSITION]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[SECURITY_VERIFICATION]] - document - docs/security/SECURITY_VERIFICATION.md
-- [[Ultra-Conservative Credential Display Policy]] - rationale - docs/security/SECURITY-POLICY-FINAL.md
+- [[1. Owner & Governance Context]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[2. Project]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[3. Prime Directive]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[4. Development Rules (TDD)]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[5. Language & Tooling Standards]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[6. Runtime Environment (CRITICAL)]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[7. SSH Development Workflow]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[8. Agent Orchestration]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[9. Repository Guardrails]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[9. Skill Lookup]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[DEVELOPER]] - document - docker/config/openclaw/workspace/DEVELOPER.md
+- [[DEVELOPER.md — Development Context for AgentShroud]] - document - docker/config/openclaw/workspace/DEVELOPER.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,22 +27,3 @@ members: 13
 TABLE source_file, type FROM #community/Community_999
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 526]]
-- 1 edge to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 421]]
-- 1 edge to [[_COMMUNITY_Community 631]]
-- 1 edge to [[_COMMUNITY_Community 844]]
-- 1 edge to [[_COMMUNITY_Community 319]]
-- 1 edge to [[_COMMUNITY_Community 527]]
-- 1 edge to [[_COMMUNITY_Community 821]]
-- 1 edge to [[_COMMUNITY_Community 331]]
-- 1 edge to [[_COMMUNITY_Community 171]]
-
-## Top bridge nodes
-- [[SECURITY_VALUE_PROPOSITION]] - degree 7, connects to 3 communities
-- [[SECURITY-POLICY-FINAL]] - degree 4, connects to 3 communities
-- [[SECURITY-IMPLEMENTATION-VERIFICATION]] - degree 4, connects to 1 community
-- [[SECURITY_VERIFICATION]] - degree 3, connects to 1 community
-- [[DEVICE_PAIRING]] - degree 3, connects to 1 community

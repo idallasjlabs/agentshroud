@@ -12,7 +12,7 @@ tags:
 # _edge_snapshot()
 
 ## Connections
-- [[Any_1]] - `references` [EXTRACTED]
+- [[Any_73]] - `references` [EXTRACTED]
 - [[Per-vendor view of profiles, process counters, clients and kills.]] - `rationale_for` [EXTRACTED]
 - [[VendorStats]] - `calls` [EXTRACTED]
 - [[_app_state()]] - `calls` [EXTRACTED]
@@ -20,6 +20,6 @@ tags:
 - [[_profile_catalog()]] - `calls` [EXTRACTED]
 - [[_worst_lockdown()]] - `calls` [EXTRACTED]
 - [[get_edge_status()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

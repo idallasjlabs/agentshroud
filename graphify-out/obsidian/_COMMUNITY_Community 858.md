@@ -1,20 +1,20 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 858
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[API Endpoints (`gatewayingest_apimain.py`)]] - document - docs/ssh-capability.md
 - [[Approval-Required Commands]] - document - docs/ssh-capability.md
-- [[Architecture_10]] - document - docs/ssh-capability.md
+- [[Architecture_11]] - document - docs/ssh-capability.md
 - [[Auto-Approved Commands]] - document - docs/ssh-capability.md
 - [[Components_1]] - document - docs/ssh-capability.md
 - [[Denied Commands]] - document - docs/ssh-capability.md
-- [[Overview_26]] - document - docs/ssh-capability.md
+- [[Overview_23]] - document - docs/ssh-capability.md
 - [[Request Flow]] - document - docs/ssh-capability.md
 - [[RequestResponse Models (`gatewayingest_apimodels.py`)]] - document - docs/ssh-capability.md
 - [[SSH Capability Architecture Document]] - document - docs/ssh-capability.md
@@ -23,6 +23,7 @@ members: 15
 - [[Security Layers]] - document - docs/ssh-capability.md
 - [[`SSHConfig`  `SSHHostConfig` (`gatewayingest_apissh_config.py`)]] - document - docs/ssh-capability.md
 - [[`SSHProxy` (`gatewayssh_proxyproxy.py`)]] - document - docs/ssh-capability.md
+- [[ssh-capability]] - document - docs/ssh-capability.md
 
 ## Live Query (requires Dataview plugin)
 

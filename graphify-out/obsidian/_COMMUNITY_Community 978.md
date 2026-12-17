@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[.agentsskillsi-secSKILL]] - document - .agents/skills/i-sec/SKILL.md
-- [[Anti-Patterns to Flag_49]] - document - .agents/skills/i-sec/SKILL.md
-- [[Core Principle_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 1 Application Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 2 Container Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 3 Network Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Layer 4 Data Flow Security_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Output Format_85]] - document - .agents/skills/i-sec/SKILL.md
-- [[Review Layers_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Role_221]] - document - .agents/skills/i-sec/SKILL.md
-- [[SecureClaw-Specific Threat Model_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Skill Security Review (SEC)_6]] - document - .agents/skills/i-sec/SKILL.md
-- [[Verification Commands_6]] - document - .agents/skills/i-sec/SKILL.md
+- [[Anti-Patterns to Flag_10]] - document - .agents/skills/i-sec/SKILL.md
+- [[Core Principle_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Layer 1 Application Security_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Layer 2 Container Security_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Layer 3 Network Security_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Layer 4 Data Flow Security_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Output Format_21]] - document - .agents/skills/i-sec/SKILL.md
+- [[Review Layers_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Role_65]] - document - .agents/skills/i-sec/SKILL.md
+- [[SKILL_50]] - document - .agents/skills/i-sec/SKILL.md
+- [[SecureClaw-Specific Threat Model_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Skill Security Review (SEC)_1]] - document - .agents/skills/i-sec/SKILL.md
+- [[Verification Commands_1]] - document - .agents/skills/i-sec/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,4 +33,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[Skill Security Review (SEC)_6]] - degree 9, connects to 1 community
+- [[Skill Security Review (SEC)_1]] - degree 9, connects to 1 community

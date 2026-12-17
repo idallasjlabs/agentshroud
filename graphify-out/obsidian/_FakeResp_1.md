@@ -1,20 +1,23 @@
 ---
-source_file: "gateway/tests/test_scanner_integration_coverage.py"
+source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "TestIsContainerRunning"
-location: "L144"
+community: "Community 54"
+location: "L5408"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/TestIsContainerRunning
+  - graphify/INFERRED
+  - community/Community_54
 ---
 
 # _FakeResp
 
 ## Connections
-- [[dot-__init__()_17]] - `method` [EXTRACTED]
-- [[dot-_patch_http()]] - `calls` [EXTRACTED]
-- [[dot-read()_1]] - `method` [EXTRACTED]
-- [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
+- [[.__init__()_225]] - `method` [EXTRACTED]
+- [[.read()_3]] - `method` [EXTRACTED]
+- [[CollaboratorActivityTracker]] - `uses` [INFERRED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[TelegramAPIProxy]] - `uses` [INFERRED]
+- [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestIsContainerRunning
+#graphify/code #graphify/INFERRED #community/Community_54

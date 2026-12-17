@@ -1,215 +1,238 @@
 ---
 type: community
-members: 202
+members: 225
 ---
 
 # Community 9
 
-**Members:** 202 nodes
+**Members:** 225 nodes
 
 ## Members
-- [[.__init__()_32]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_33]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_34]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_35]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.__init__()_36]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.get_recent_entries()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.is_group_admin()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.is_owner()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.model_dump()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.model_dump()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[.require()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[Bug 1 fix 'ok' must reflect whether the removal actually took effect, not be…]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[Coverage tests for gatewaysocrouter.py — SCL REST endpoints. Strategy a…]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[FakeAuditStore]] - code - gateway/tests/test_soc_router_coverage.py
-- [[FakeCaller]] - code - gateway/tests/test_soc_router_coverage.py
-- [[FakeGroup]] - code - gateway/tests/test_soc_router_coverage.py
-- [[Launch security-scan.sh for the given scanner and discard the handle (fire-and-…]] - rationale - gateway/soc/router.py
-- [[Mirrors EnhancedApprovalQueue's public surface…]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[Mock container engine + two configured bots for the shared kill switch.]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[Query GitHub releases API. Returns {tag_name ..., html_url ...} or…]] - rationale - gateway/soc/router.py
-- [[Run a command inside the agentshroud-openclaw container via the Docker socket.…]] - rationale - gateway/soc/router.py
-- [[SOC agent-cves surfaces auto-registered under_review advisories honestly.]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[Stands in for SCLCaller RBAC require() is a no-op, owner is switchable.]] - rationale - gateway/tests/test_soc_router_coverage.py
-- [[_FakeDecideQueue]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_Svc]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__init__()_4]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__init__()_5]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__init__()_6]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__init__()_10]] - code - gateway/tests/test_soc_router_coverage.py
-- [[__truediv__()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_3]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_4]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_5]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_6]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_7]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_8]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_9]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_10]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_11]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_12]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_13]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_boom()_14]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_docker_exec_bot()]] - code - gateway/soc/router.py
-- [[_fake_ssh()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_fetch_latest_release()]] - code - gateway/soc/router.py
-- [[_file_hash()]] - code - gateway/soc/router.py
-- [[_launch_scan_background()]] - code - gateway/soc/router.py
-- [[_make_service_manager()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_no_engine()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_pending_item()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[_unix_call()]] - code - gateway/soc/router.py
-- [[client()_5]] - code - gateway/tests/test_soc_router_coverage.py
-- [[connect()]] - code - gateway/soc/router.py
-- [[exists()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[fake_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[fixture_28]] - code
-- [[get_group_memory()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[get_logs()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[holder()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[ks_engine()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[list_services()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[parametrize_5]] - code
-- [[parent()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[restart_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[start_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[state()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[stop_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_add_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_add_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_agent_cves_known_and_unknown()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_agent_cves_registry_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_agent_cves_reports_under_review()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_approve_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_body_optional()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_deny_calls_decide()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_mfa_required_is_403()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_missing_queue_is_503()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_pending_no_queue_is_empty()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_pending_queue_error_is_not_empty_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_pending_uses_get_pending()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_unexpected_error_is_500()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_approvals_unknown_id_is_404()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_export_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_verify_chain_raises()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_verify_chain_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_verify_chain_valid()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_dev_mode_omits_secure_flag()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_no_configured_token()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_success_sets_secure_cookie()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_login_wrong_token()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_auth_ws_token()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_collaborator_activity_filters()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_collaborator_activity_no_tracker()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_collaborator_activity_pairing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_command_center_has_approvals_tab()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_config_integrity_acknowledge()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_correlation_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_correlation_unavailable_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_correlation_via_engine()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_create_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_create_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_cve_report_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_dashboard_fallback_when_template_missing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_dashboard_serves_template_with_cache_busting()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_delete_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_docker_exec_bot_create_failures()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_docker_exec_bot_socket_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_docker_exec_bot_success_and_frame_parsing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_deny()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_deny_missing_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_history_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_history_revoke_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_log_filters_egress_events()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rule_override_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rule_remove_no_queue()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_emergency_block_confirmed()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_emergency_block_filter_raises_still_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_emergency_block_requires_confirmation()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_fetch_latest_release_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_fetch_latest_release_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_file_hash_existing_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_config_variants()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_group()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_modules_modes()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_modules_unavailable()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_get_updates_variants()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_group_memory_clear()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_group_memory_clear_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_group_memory_read()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_health_healthy_and_degraded()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_disconnect_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_disconnect_owner_gate()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_disconnect_stops_and_removes_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_engine_unavailable_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_failure_is_audited_as_failed()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_freeze_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_freeze_pauses_every_bot()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_freeze_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_shutdown_engine_failure_is_not_ok()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_shutdown_requires_confirm()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_killswitch_shutdown_runs_compose_down()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_launch_scan_background_exec_failure()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_launch_scan_background_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_bots_default_and_configured()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_delegations()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_groups_empty_and_populated()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_list_services_and_bot_filter()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_llm_failover_stats()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_log_audit_survives_app_state_failure()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_pause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_privacy_policies()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_remove_group_member_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_rename_group_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_revoke_collaborator()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_revoke_collaborator_ok_reflects_actual_result()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_revoke_delegation_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_defaults_low_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_fallback_builder()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_level_label_boundaries()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_summary()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_summary_fallback_on_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_risk_via_engine_critical()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_rollback_gateway_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_sbom_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scan_results()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scanners_aggregate()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scanners_aggregate_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scanners_recent()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_scorecard_global_bot_and_error()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_alerts_dispatcher_raises()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_alerts_no_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_alerts_with_dispatcher()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_events_no_store()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_security_events_with_filters()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_logs()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_restart()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_start()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_stop_confirmation_then_stop()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_service_update()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_services_rebuild()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_group_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_log_level()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_module_mode_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_collab_mode()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_role_invalid()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_role_non_owner_denied()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_set_user_role_owner_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_soc_router_coverage.py]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ssh_compose_no_host()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_tool_acl()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_trivy_summary()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_unpause_collaborator_endpoint()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_update_display_name()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_upgrade_hermes_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_upgrade_hermes_restarts_the_real_container_name()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_websocket_route_dispatch()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[update_service()_1]] - code - gateway/tests/test_soc_router_coverage.py
-- [[update_service()_2]] - code - gateway/tests/test_soc_router_coverage.py
-- [[update_service() must be called with the real container name (agentshroud-…]] - rationale - gateway/tests/test_soc_router_coverage.py
+- [[.__init__()_99]] - code - gateway/security/group_rbac.py
+- [[.__init__()_136]] - code - gateway/security/tool_acl.py
+- [[._can_use_tool_impl()]] - code - gateway/security/tool_acl.py
+- [[._get_group_tool_allowlist()]] - code - gateway/security/tool_acl.py
+- [[._get_role()]] - code - gateway/security/tool_acl.py
+- [[.can_use_high_risk()]] - code - gateway/security/group_rbac.py
+- [[.can_use_tool()]] - code - gateway/security/tool_acl.py
+- [[.can_use_tool_from_origin()]] - code - gateway/security/tool_acl.py
+- [[.can_use_tool_in_group_context()]] - code - gateway/security/tool_acl.py
+- [[.check_tool_rate_limit()]] - code - gateway/security/tool_acl.py
+- [[.effective_admin()]] - code - gateway/security/tool_acl.py
+- [[.effective_collaborator_allowed()]] - code - gateway/security/tool_acl.py
+- [[.effective_private()]] - code - gateway/security/tool_acl.py
+- [[.enforcer()]] - code - gateway/tests/test_tool_acl.py
+- [[.get_all_roles()]] - code - gateway/security/group_rbac.py
+- [[.get_allowed_tools()]] - code - gateway/security/tool_acl.py
+- [[.get_denial_counts()]] - code - gateway/security/tool_acl.py
+- [[.get_denied_tools()]] - code - gateway/security/tool_acl.py
+- [[.get_role()]] - code - gateway/security/group_rbac.py
+- [[.get_user_groups_by_id()]] - code - gateway/security/rbac_config.py
+- [[.get_user_role()_1]] - code - gateway/security/rbac_config.py
+- [[.get_users_by_role()]] - code - gateway/security/rbac_config.py
+- [[.is_admin_or_higher()]] - code - gateway/security/rbac_config.py
+- [[.is_collaborator_or_higher()]] - code - gateway/security/rbac_config.py
+- [[.is_high_risk_tool()]] - code - gateway/security/group_rbac.py
+- [[.is_member_or_higher()]] - code - gateway/security/group_rbac.py
+- [[.is_owner()]] - code - gateway/security/group_rbac.py
+- [[.is_owner()_1]] - code - gateway/security/rbac_config.py
+- [[.rank()]] - code - gateway/security/group_rbac.py
+- [[.remove_role()]] - code - gateway/security/group_rbac.py
+- [[.set_role()]] - code - gateway/security/group_rbac.py
+- [[.set_user_role()_1]] - code - gateway/security/rbac_config.py
+- [[.test_admin_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_admin_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_admin_can_use_collaborator_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_admin_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_admin_denied_tools_contains_private()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_applies_to_any_agent_not_just_openclaw()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_can_use_high_risk_member()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_can_use_high_risk_owner()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_can_use_high_risk_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_collaborator_allowed_tools_does_not_include_private()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_can_use_allowed_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_can_use_unknown_tool_when_not_denied()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_denied_tools_includes_admin_and_private()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_collaborator_denied_unknown_by_default()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_denial_is_counted_for_soc_correlation()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_enforcer_without_trust_manager_unchanged()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_get_all_roles_empty_for_unknown_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_get_all_roles_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_get_all_roles_returns_all_entries()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_get_role_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_group_allowlist_grants_extra_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_is_high_risk_false_for_web_search()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_email_sending()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_external_api_calls()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_file_deletion()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_high_risk_true_for_skill_installation()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_member_or_higher_false_for_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_member_or_higher_for_member()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_member_or_higher_for_owner()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_owner_false_for_member()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_is_owner_true()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_member_allowed_read_write_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_member_allowed_web_search_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_member_denied_gmail_private_tool_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_member_denied_high_risk_tools_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_member_denied_ssh_private_tool_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_member_resolves_to_member_role()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_no_rbac_allows_read()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_no_rbac_defaults_to_viewer()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_non_member_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_non_owner_over_unverified_origin_is_unchanged()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_allowed_all_tools_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_owner_allowed_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_can_use_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_can_use_any_unknown_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_can_use_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_claim_over_unverified_origin_is_refused_elevation()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_denied_tools_is_empty()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_over_verified_origin_keeps_full_authority()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_owner_resolves_to_owner_role()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_owner_unrestricted_matches_dm_behavior()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_per_minute_limit_exceeded_blocks()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_per_user_isolation()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_private_and_admin_do_not_overlap()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_private_and_admin_do_not_overlap_with_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_private_tool_still_blocked_even_when_deny_unknown_false()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_project_allowed_tools_grant_access()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_rank_member_middle()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_rank_owner_highest()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_rank_readonly_lowest()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_allowed_read_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_allowed_web_search_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_email_sending_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_external_api_calls_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_file_deletion_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_skill_installation_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_user_resolves_to_readonly_role()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_remove_role_falls_back_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_remove_role_noop_for_missing_user()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_set_role_creates_new_entry()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_set_role_updates_existing_entry()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_terminal_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_terminal_tool_in_private_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_terminal_tool_not_in_collab_allowed()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_under_threshold_passes()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_unknown_group_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_unknown_origin_defaults_to_unverified()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_unlisted_tool_always_passes()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_unverified_origin_still_allows_public_tools()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_viewer_blocked_from_admin_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_viewer_blocked_from_private_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.test_viewer_denied_terminal_tool()]] - code - gateway/tests/test_tool_acl.py
+- [[.wire_teams_config()]] - code - gateway/security/rbac_config.py
+- [[A non-owner gains nothing and loses nothing from origin checking.]] - rationale - gateway/tests/test_tool_acl.py
+- [[AgentShroud-side mitigation for the 'channel skips the check' CVE class.      Up]] - rationale - gateway/tests/test_tool_acl.py
+- [[An invalid role string in the map falls back to READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Authorize a tool call, refusing owner elevation over an unverified origin.]] - rationale - gateway/security/tool_acl.py
+- [[Calls within limits should pass.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Check if user has admin privileges or higher.]] - rationale - gateway/security/rbac_config.py
+- [[Check if user has collaborator privileges or higher.]] - rationale - gateway/security/rbac_config.py
+- [[Check if user is the owner (any platform).]] - rationale - gateway/security/rbac_config.py
+- [[Check whether user_id may invoke the named tool.          Returns             (]] - rationale - gateway/security/tool_acl.py
+- [[Check whether user_id may invoke tool_name when acting inside a group workspace.]] - rationale - gateway/security/tool_acl.py
+- [[Collect additional tools granted to the user via their group memberships.]] - rationale - gateway/security/tool_acl.py
+- [[Configuration for Role-Based Access Control.]] - rationale - gateway/security/rbac_config.py
+- [[Enforces tool-level access control based on user role and group membership.]] - rationale - gateway/security/tool_acl.py
+- [[Exceeding per-minute limit should return False.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Fail closed an origin nobody vouched for is not trusted.          A caller that]] - rationale - gateway/tests/test_tool_acl.py
+- [[Get all users with a specific role.]] - rationale - gateway/security/rbac_config.py
+- [[Get role for a user ID.]] - rationale - gateway/security/rbac_config.py
+- [[GroupRole]] - code - gateway/security/group_rbac.py
+- [[GroupRoleResolver]] - code - gateway/security/group_rbac.py
+- [[GroupRoleResolver correctly maps Telegram user IDs to per-group roles.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Merge group membership and admin IDs from TeamsConfig into RBAC.          Called]] - rationale - gateway/security/rbac_config.py
+- [[Numeric rank for comparison — higher is more privileged.]] - rationale - gateway/security/group_rbac.py
+- [[Owner group-context check must match standard can_use_tool result.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Owner is allowed ALL tools in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Owner must have unrestricted access even in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Per-group roles for Telegram group workspace members.      Hierarchy (highest to]] - rationale - gateway/security/group_rbac.py
+- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
+- [[Policy configuration for tool ACL enforcement.      Loaded from agentshroud.yaml]] - rationale - gateway/security/tool_acl.py
+- [[Public entry — records the decision for the SOC heat-map (SCRUM-80),         the_1]] - rationale - gateway/security/tool_acl.py
+- [[RBACConfig_1]] - code - gateway/security/rbac_config.py
+- [[RBACConfig_4]] - code - gateway/tests/test_tool_acl.py
+- [[Rate limits are tracked independently per user.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Read-only member IS allowed read tool in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member IS allowed web_search (low-risk) in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied email_sending even when called from group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied external_api_calls in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied file_deletion in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied skill_installation in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only members must be denied high-risk tools in any group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only user resolves to GroupRole.READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Refusing ELEVATION is not the same as blanket denial — an unverified         ori]] - rationale - gateway/tests/test_tool_acl.py
+- [[Regular member (non-owner group role) is denied high-risk tools that require app]] - rationale - gateway/tests/test_group_rbac.py
+- [[Regular member IS allowed readwrite in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Regular member IS allowed web_search in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Regular member denied gmail (private tool) even in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Regular member denied ssh (private tool) in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Regular member resolves to GroupRole.MEMBER.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Regular members can use medium-risk tools but not privateadmin tools.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
+- [[Resolve per-group roles for Telegram group workspace members.      Args]] - rationale - gateway/security/group_rbac.py
+- [[Return True if the tool is classified as high-risk.          High-risk tools req]] - rationale - gateway/security/group_rbac.py
+- [[Return True if the user is within rate limits for the given tool.          Side-]] - rationale - gateway/security/tool_acl.py
+- [[Return True if this role is permitted to REQUEST high-risk tools.          OWNER]] - rationale - gateway/security/group_rbac.py
+- [[Return True if user_id is at least a member (member or owner).]] - rationale - gateway/security/group_rbac.py
+- [[Return True if user_id is the owner in group_chat_id.]] - rationale - gateway/security/group_rbac.py
+- [[Return all user→role mappings for a group.]] - rationale - gateway/security/group_rbac.py
+- [[Return member IDs of a group, or empty list if no teams config.]] - rationale - gateway/security/rbac_config.py
+- [[Return per-user tool denial counts since last restart (V9-2 SOC correlation).]] - rationale - gateway/security/tool_acl.py
+- [[Return the GroupRole for user_id in group_chat_id.          Returns GroupRole.RE]] - rationale - gateway/security/group_rbac.py
+- [[Return the list of tools the user is allowed to use (union of all sets).]] - rationale - gateway/security/tool_acl.py
+- [[Return tools explicitly denied for this user.]] - rationale - gateway/security/tool_acl.py
+- [[Set or update the role for a user in a specific group.]] - rationale - gateway/security/group_rbac.py
+- [[Set role for a user ID (owner-only operation).]] - rationale - gateway/security/rbac_config.py
+- [[TeamsConfig_2]] - code - gateway/tests/test_tool_acl.py
+- [[Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers.]] - rationale - gateway/tests/test_group_rbac.py
+- [[TestAdminAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestCVE2026_9367TerminalToolDenied]] - code - gateway/tests/test_tool_acl.py
+- [[TestClassificationSets]] - code - gateway/tests/test_tool_acl.py
+- [[TestCollaboratorAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestDenyUnknownFalse]] - code - gateway/tests/test_tool_acl.py
+- [[TestGroupRoleProperties]] - code - gateway/tests/test_group_rbac.py
+- [[TestGroupRoleResolver]] - code - gateway/tests/test_group_rbac.py
+- [[TestGroupToolAllowlist]] - code - gateway/tests/test_tool_acl.py
+- [[TestMemberGroupContext]] - code - gateway/tests/test_group_rbac.py
+- [[TestNoRBACConfig]] - code - gateway/tests/test_tool_acl.py
+- [[TestOriginAwareAuthorization]] - code - gateway/tests/test_tool_acl.py
+- [[TestOwnerAccess]] - code - gateway/tests/test_tool_acl.py
+- [[TestOwnerGroupContext]] - code - gateway/tests/test_group_rbac.py
+- [[TestReadOnlyMemberGroupContext]] - code - gateway/tests/test_group_rbac.py
+- [[TestToolRateLimiting]] - code - gateway/tests/test_tool_acl.py
+- [[TestViewerAccess]] - code - gateway/tests/test_tool_acl.py
+- [[The control is agent-agnostic by construction it takes an origin and         an]] - rationale - gateway/tests/test_tool_acl.py
+- [[The core of the CVE class a side channel claiming to be the owner.          ter]] - rationale - gateway/tests/test_tool_acl.py
+- [[The legitimate path must not regress.]] - rationale - gateway/tests/test_tool_acl.py
+- [[ToolACLConfig]] - code - gateway/security/tool_acl.py
+- [[ToolACLEnforcer]] - code - gateway/security/tool_acl.py
+- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
+- [[Tools not in the rate-limit map should always pass.]] - rationale - gateway/tests/test_tool_acl.py
+- [[Unknown group_chat_id defaults to GroupRole.READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
+- [[User not in role map defaults to GroupRole.READ_ONLY (deny-by-default).]] - rationale - gateway/tests/test_group_rbac.py
+- [[_make_rbac()_1]] - code - gateway/tests/test_tool_acl.py
+- [[acl_config()]] - code - gateway/tests/test_group_rbac.py
+- [[email_sending is recognized as a high-risk tool.]] - rationale - gateway/tests/test_group_rbac.py
+- [[enforcer()]] - code - gateway/tests/test_group_rbac.py
+- [[enforcer()_3]] - code - gateway/tests/test_tool_acl.py
+- [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
+- [[group_rbac.py]] - code - gateway/security/group_rbac.py
+- [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
+- [[owner_in_group resolves to GroupRole.OWNER.]] - rationale - gateway/tests/test_group_rbac.py
+- [[rbac()_1]] - code - gateway/tests/test_group_rbac.py
+- [[rbac()_6]] - code - gateway/tests/test_tool_acl.py
+- [[remove_role on a user not in map is a no-op (no exception).]] - rationale - gateway/tests/test_group_rbac.py
+- [[terminal_tool must be in PRIVATE_TOOLS and blocked for non-owner principals.]] - rationale - gateway/tests/test_tool_acl.py
+- [[test_group_rbac.py]] - code - gateway/tests/test_group_rbac.py
+- [[test_tool_acl.py]] - code - gateway/tests/test_tool_acl.py
+- [[tool_acl.py]] - code - gateway/security/tool_acl.py
+- [[web_search is NOT a high-risk tool.]] - rationale - gateway/tests/test_group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -219,19 +242,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 27]]
-- 14 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 1020]]
-- 1 edge to [[_COMMUNITY_Community 1582]]
+- 59 edges to [[_COMMUNITY_Community 301]]
+- 22 edges to [[_COMMUNITY_Community 12]]
+- 19 edges to [[_COMMUNITY_Community 6]]
+- 15 edges to [[_COMMUNITY_Community 278]]
+- 15 edges to [[_COMMUNITY_Community 29]]
+- 13 edges to [[_COMMUNITY_Community 42]]
+- 13 edges to [[_COMMUNITY_Community 28]]
+- 12 edges to [[_COMMUNITY_Community 55]]
+- 12 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 79]]
+- 8 edges to [[_COMMUNITY_Community 131]]
+- 7 edges to [[_COMMUNITY_Community 149]]
+- 7 edges to [[_COMMUNITY_Community 252]]
+- 7 edges to [[_COMMUNITY_Community 199]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 5 edges to [[_COMMUNITY_Community 752]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 208]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 374]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[test_soc_router_coverage.py]] - degree 175, connects to 9 communities
-- [[FakeCaller]] - degree 11, connects to 1 community
-- [[_docker_exec_bot()]] - degree 7, connects to 1 community
-- [[_fetch_latest_release()]] - degree 5, connects to 1 community
-- [[_launch_scan_background()]] - degree 5, connects to 1 community
+- [[RBACConfig_1]] - degree 221, connects to 27 communities
+- [[ToolACLEnforcer]] - degree 71, connects to 5 communities
+- [[test_tool_acl.py]] - degree 19, connects to 2 communities
+- [[TestCVE2026_9367TerminalToolDenied]] - degree 14, connects to 2 communities
+- [[TestOriginAwareAuthorization]] - degree 14, connects to 2 communities

@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 868
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Configuration  Environment Variables_13]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Function Details_22]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Key Classes  Functions_24]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Priority Mapping]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Purpose_25]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Related_24]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Responsibilities_24]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[Threat Model_10]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[categorize_alerts(alerts)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[falco_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[falco_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[generate_summary(alerts)_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[is_agentshroud_rule(rule_name)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[parse_alert(raw)_1]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
-- [[read_alerts(alert_dir, since, agentshroud_only)]] - document - docs/vault/02 - Modules/Security Modules/falco_monitor.py.md
+- [[Anti-Patterns to Flag_3]] - document - .agents/agents/i-tdd.md
+- [[Core Discipline Red → Green → Refactor]] - document - .agents/agents/i-tdd.md
+- [[Glue Job Logic  →  test transformations outside Spark]] - document - .agents/agents/i-tdd.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`]] - document - .agents/agents/i-tdd.md
+- [[Python  Boto3  AWS  →  `moto`]] - document - .agents/agents/i-tdd.md
+- [[Role_30]] - document - .agents/agents/i-tdd.md
+- [[Rules_3]] - document - .agents/agents/i-tdd.md
+- [[Skill Test-Driven Development (TDD)]] - document - .agents/agents/i-tdd.md
+- [[Stack-Specific Testing Patterns]] - document - .agents/agents/i-tdd.md
+- [[Step Function Input Validation]] - document - .agents/agents/i-tdd.md
+- [[Test Structure]] - document - .agents/agents/i-tdd.md
+- [[Zabbix API  →  `unittest.mock`]] - document - .agents/agents/i-tdd.md
+- [[i-tdd]] - document - .agents/agents/i-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

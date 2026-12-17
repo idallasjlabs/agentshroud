@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "ServiceManager"
+community: "Community 90"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Community_90
 ---
 
 # _engine_status_to_service_status()
 
 ## Connections
-- [[dot-_describe_service()]] - `calls` [EXTRACTED]
-- [[ServiceStatus]] - `uses` [INFERRED]
+- [[._describe_service()]] - `calls` [EXTRACTED]
+- [[ServiceStatus_1]] - `references` [EXTRACTED]
 - [[services.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Community_90

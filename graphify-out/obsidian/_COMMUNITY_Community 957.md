@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 957
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.opencodeagentsapollo]] - document - .opencode/agents/apollo.md
-- [[API Call Structure_5]] - document - .opencode/agents/apollo.md
-- [[Apollo — Audio Systems Producer_5]] - document - .opencode/agents/apollo.md
-- [[Audio Quality Settings_5]] - document - .opencode/agents/apollo.md
-- [[Error Handling_6]] - document - .opencode/agents/apollo.md
-- [[Input Requirements_9]] - document - .opencode/agents/apollo.md
-- [[Output_5]] - document - .opencode/agents/apollo.md
-- [[Primary API Text-to-Dialogue_5]] - document - .opencode/agents/apollo.md
-- [[Quality Checklist_9]] - document - .opencode/agents/apollo.md
-- [[Quick Mode Create Podcast API_5]] - document - .opencode/agents/apollo.md
-- [[Role_33]] - document - .opencode/agents/apollo.md
-- [[Script Parsing_5]] - document - .opencode/agents/apollo.md
-- [[Technical Specification_5]] - document - .opencode/agents/apollo.md
-- [[Voice Configuration_5]] - document - .opencode/agents/apollo.md
+- [[Configuration  Environment Variables]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Function Details_6]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.forward(path, body, headers, method)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.health_check()]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[HTTPForwarder.set_response_handler(handler)]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Key Classes  Functions_9]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Purpose_127]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Related_11]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[Responsibilities_11]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[forwarder.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
+- [[forwarder.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/forwarder.py.md
 
 ## Live Query (requires Dataview plugin)
 

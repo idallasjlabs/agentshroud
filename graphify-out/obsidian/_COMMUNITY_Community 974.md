@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 974
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.agentsagentsi-tdd]] - document - .agents/agents/i-tdd.md
-- [[Anti-Patterns to Flag_1]] - document - .agents/agents/i-tdd.md
-- [[Core Discipline Red → Green → Refactor]] - document - .agents/agents/i-tdd.md
-- [[Glue Job Logic  →  test transformations outside Spark]] - document - .agents/agents/i-tdd.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`]] - document - .agents/agents/i-tdd.md
-- [[Python  Boto3  AWS  →  `moto`]] - document - .agents/agents/i-tdd.md
-- [[Role_36]] - document - .agents/agents/i-tdd.md
-- [[Rules_1]] - document - .agents/agents/i-tdd.md
-- [[Skill Test-Driven Development (TDD)]] - document - .agents/agents/i-tdd.md
-- [[Stack-Specific Testing Patterns]] - document - .agents/agents/i-tdd.md
-- [[Step Function Input Validation]] - document - .agents/agents/i-tdd.md
-- [[Test Structure]] - document - .agents/agents/i-tdd.md
-- [[Zabbix API  →  `unittest.mock`]] - document - .agents/agents/i-tdd.md
+- [[Collaborator Setup Checklist]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Executive Summary_9]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Files intentionally not for collaborators]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Optional local tooling]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required for local model-profile persistence]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required for standard Docker runtime]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required if using 1Password-backed secret retrieval]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Required if using external LLM providers]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Restore Priority After Clean Build]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Root `.env`]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
+- [[Secrets Usage and Collaborator Checklist]] - document - docs/security/SECRETS_USAGE_AND_COLLABORATOR_CHECKLIST.md
 
 ## Live Query (requires Dataview plugin)
 

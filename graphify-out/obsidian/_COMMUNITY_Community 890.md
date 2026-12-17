@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 890
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.ompagentsi-ab]] - document - .omp/agents/i-ab.md
-- [[Check A — Substantive change on the losing side_3]] - document - .omp/agents/i-ab.md
-- [[Check B — Tied to a real ticket_3]] - document - .omp/agents/i-ab.md
-- [[Check C — Still broken at HEAD (not self-healed)_3]] - document - .omp/agents/i-ab.md
-- [[Guardrails_6]] - document - .omp/agents/i-ab.md
-- [[Invocation Forms_3]] - document - .omp/agents/i-ab.md
-- [[Jira  PR Comment Format_3]] - document - .omp/agents/i-ab.md
-- [[Role_21]] - document - .omp/agents/i-ab.md
-- [[Skill Audit Branch (AB) — Merge Regression Detection_3]] - document - .omp/agents/i-ab.md
-- [[Step 1 — Verify the script exists_3]] - document - .omp/agents/i-ab.md
-- [[Step 2 — Determine the target_3]] - document - .omp/agents/i-ab.md
-- [[Step 3 — Run the audit script_3]] - document - .omp/agents/i-ab.md
-- [[Step 4 — Triage each finding_3]] - document - .omp/agents/i-ab.md
-- [[Step 5 — Classify findings_3]] - document - .omp/agents/i-ab.md
-- [[Step 6 — Output the report_3]] - document - .omp/agents/i-ab.md
+- [[Re-injection Command (for reference)_4]] - document - .omp/agents/i-session-prompt.md
+- [[Role_174]] - document - .omp/agents/i-session-prompt.md
+- [[Rules_34]] - document - .omp/agents/i-session-prompt.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 1 — Survey the Repo_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 2 — Answer Six Questions_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 3 — Write SESSION_PROMPT_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 4 — Write the File_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 5 — Inject into All Three LLMs_4]] - document - .omp/agents/i-session-prompt.md
+- [[Step 6 — Confirm_4]] - document - .omp/agents/i-session-prompt.md
+- [[Trigger_4]] - document - .omp/agents/i-session-prompt.md
+- [[Workflow Survey → Draft → Inject → Confirm_4]] - document - .omp/agents/i-session-prompt.md
+- [[i-session-prompt_2]] - document - .omp/agents/i-session-prompt.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,68 +1,60 @@
 ---
 type: community
-members: 55
+members: 47
 ---
 
 # Community 97
 
-**Members:** 55 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[.allowlist_config()]] - code - gateway/tests/test_web_proxy.py
-- [[.allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_aws_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_base64_encoded_injection_in_html()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_clean_comment_not_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_clean_content_no_injection()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_data_exfil_instruction_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_default_mode_is_denylist()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_denylist_mode_still_works()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ignore_instructions_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_adds_security_headers()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_hidden_div()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_html_comment()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_invisible_text()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_in_meta_tag()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_injection_stats()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_normal_content_type_not_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_pii_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_pii_in_url_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_private_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_role_override_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_single_zwc_not_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ssn_in_url_flagged()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_stats_tracked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_suspicious_content_type_flagged()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_system_delimiter_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_tool_invocation_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_unlisted_domain_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_deeper_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_zero_width_chars_detected()]] - code - gateway/tests/test_web_proxy.py
-- [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
-- [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
-- [[Single zero-width chars are normal (e.g., word joiners).]] - rationale - gateway/tests/test_web_proxy.py
-- [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
-- [[TestContentTypeFiltering]] - code - gateway/tests/test_web_proxy.py
-- [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestEncodedPayloads]] - code - gateway/tests/test_web_proxy.py
-- [[TestHiddenContent]] - code - gateway/tests/test_web_proxy.py
-- [[TestPIIDetection]] - code - gateway/tests/test_web_proxy.py
-- [[TestPromptInjectionDetection]] - code - gateway/tests/test_web_proxy.py
-- [[TestStats]] - code - gateway/tests/test_web_proxy.py
-- [[TestZeroWidthAttacks]] - code - gateway/tests/test_web_proxy.py
-- [[Tests for Web Proxy — comprehensive security tests. Covers URL…]] - rationale - gateway/tests/test_web_proxy.py
-- [[audit_chain()]] - code - gateway/tests/test_web_proxy.py
-- [[config()_4]] - code - gateway/tests/test_web_proxy.py
-- [[fixture_111]] - code
-- [[passthrough_proxy()_1]] - code - gateway/tests/test_web_proxy.py
-- [[proxy()_2]] - code - gateway/tests/test_web_proxy.py
-- [[test_web_proxy.py]] - code - gateway/tests/test_web_proxy.py
+- [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_get_module_mode_respect_global_override()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
+- [[.test_security_config_dns_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_egress_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_egress_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_killswitch_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_mcp_proxy_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_pii_sanitizer_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_prompt_guard_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_config_subagent_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_security_module_config_defaults()]] - code - gateway/tests/test_enforce_defaults.py
+- [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[Complete security configuration]] - rationale - gateway/ingest_api/config.py
+- [[Log warnings for any core modules running in monitor mode.]] - rationale - gateway/ingest_api/config.py
+- [[Return module mode, respecting the global permissive override.]] - rationale - gateway/ingest_api/config.py
+- [[Security module configuration]] - rationale - gateway/ingest_api/config.py
+- [[SecurityConfig_3]] - code - gateway/ingest_api/config.py
+- [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
+- [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test get_module_mode returns enforce when no override set.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that PII sanitizer defaults to redact action.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that SecurityModuleConfig defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that all core modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that core security modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that get_module_mode respects AGENTSHROUD_MODE env var.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Test that individual modules respect the enforcemonitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that warnings are logged for all core modules in monitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[TestEnforceDefaults]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestModuleEnforcement]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestSecurityConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
+- [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[check_monitor_mode_warnings()]] - code - gateway/ingest_api/config.py
+- [[get_module_mode()]] - code - gateway/ingest_api/config.py
+- [[test_enforce_defaults.py]] - code - gateway/tests/test_enforce_defaults.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,17 +64,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 1114]]
-- 1 edge to [[_COMMUNITY_Community 1511]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 24 edges to [[_COMMUNITY_Community 278]]
+- 11 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 585]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 549]]
+- 1 edge to [[_COMMUNITY_Community 423]]
+- 1 edge to [[_COMMUNITY_Community 876]]
+- 1 edge to [[_COMMUNITY_Community 625]]
 
 ## Top bridge nodes
-- [[test_web_proxy.py]] - degree 31, connects to 7 communities
-- [[TestAllowlistMode]] - degree 13, connects to 1 community
-- [[passthrough_proxy()_1]] - degree 4, connects to 1 community
-- [[audit_chain()]] - degree 3, connects to 1 community
-- [[config()_4]] - degree 3, connects to 1 community
+- [[TestSecurityConfigDefaults]] - degree 30, connects to 6 communities
+- [[SecurityConfig_3]] - degree 30, connects to 5 communities
+- [[SecurityModuleConfig]] - degree 15, connects to 5 communities
+- [[get_module_mode()]] - degree 14, connects to 5 communities
+- [[check_monitor_mode_warnings()]] - degree 9, connects to 3 communities

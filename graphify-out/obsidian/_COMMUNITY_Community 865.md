@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 865
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Configuration  Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Default Allowlist]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Default Denylist Categories]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig._matches_any_pattern(domain, patterns)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.from_environment()]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.get_effective_allowlist(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.is_denylisted(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Function Details_19]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Key Classes  Functions_21]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Purpose_22]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Related_21]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Responsibilities_21]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Threat Model_7]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[egress_config.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[egress_config.py]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[Approval Queue Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Basic Status (No Auth)]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Bot Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Container Health Check]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Full Health Report (Auth Required)]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Gateway Health Endpoints]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Health Check Intervals (Docker)]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Health Checks_2]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Health Checks_1]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Ledger Health]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Monitoring Script]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Related Notes_67]] - document - docs/vault/08 - Runbooks/Health Checks.md
+- [[Security Health Report]] - document - docs/vault/08 - Runbooks/Health Checks.md
 
 ## Live Query (requires Dataview plugin)
 

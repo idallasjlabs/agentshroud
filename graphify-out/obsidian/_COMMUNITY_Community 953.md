@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 953
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.test_downgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_downgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_full_workflow()]] - code - gateway/tests/test_version_routes.py
-- [[.test_get_available()]] - code - gateway/tests/test_version_routes.py
-- [[.test_get_current_version()]] - code - gateway/tests/test_version_routes.py
-- [[.test_get_history_empty()]] - code - gateway/tests/test_version_routes.py
-- [[.test_review_version()]] - code - gateway/tests/test_version_routes.py
-- [[.test_rollback_no_history()]] - code - gateway/tests/test_version_routes.py
-- [[.test_rollback_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_dry_run()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_invalid_version()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[.test_upgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
-- [[TestVersionRoutes]] - code - gateway/tests/test_version_routes.py
+- [[description of what this does_5]] - document - .opencode/agents/athena.md
+- [[Athena — Knowledge Distiller_6]] - document - .opencode/agents/athena.md
+- [[Input Requirements_51]] - document - .opencode/agents/athena.md
+- [[Output Format_71]] - document - .opencode/agents/athena.md
+- [[Persona_40]] - document - .opencode/agents/athena.md
+- [[Quality Checklist_46]] - document - .opencode/agents/athena.md
+- [[Role_185]] - document - .opencode/agents/athena.md
+- [[System Prompt_40]] - document - .opencode/agents/athena.md
+- [[User Prompt Template_20]] - document - .opencode/agents/athena.md
+- [[athena_3]] - document - .opencode/agents/athena.md
+- [[cheatsheet_5]] - document - .opencode/agents/athena.md
+- [[show_notes_5]] - document - .opencode/agents/athena.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +27,3 @@ members: 14
 TABLE source_file, type FROM #community/Community_953
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[TestVersionRoutes]] - degree 14, connects to 1 community

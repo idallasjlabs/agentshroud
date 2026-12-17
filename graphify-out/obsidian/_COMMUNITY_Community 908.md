@@ -18,7 +18,7 @@ members: 14
 - [[Mandatory 10-Step Git Workflow]] - concept - docker/config/openclaw/skills/i-gg/SKILL.md
 - [[Protected Branch Policy (main)]] - concept - docker/config/openclaw/skills/i-gg/SKILL.md
 - [[devsecops SKILL stub (OpenClaw)]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
-- [[gitops Skill (stub)_1]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
+- [[gitops Skill (stub)]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
 - [[i-gg README (Git Workflow Guardian)]] - document - docker/config/openclaw/skills/i-gg/README.md
 - [[i-mc README (Development Master Checklist)]] - document - docker/config/openclaw/skills/i-mc/README.md
 - [[pr Skill (referenced, sibling dir)]] - document - docker/config/openclaw/skills/i-pr/SKILL.md

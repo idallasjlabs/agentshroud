@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "MCPPolicyEngine"
+community: "Community 28"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPPolicyEngine
+  - community/Community_28
 ---
 
 # _base_config()
 
 ## Connections
-- [[dot-from_dict()_7]] - `calls` [EXTRACTED]
-- [[A representative policy two allowlisted servers, one denylisted server, a per-…]] - `rationale_for` [EXTRACTED]
-- [[MCPPolicyConfig]] - `uses` [INFERRED]
-- [[_run()_3]] - `calls` [EXTRACTED]
-- [[_run()_4]] - `calls` [EXTRACTED]
+- [[A representative policy two allowlisted servers, one denylisted server,     a p]] - `rationale_for` [EXTRACTED]
+- [[MCPPolicyConfig_1]] - `references` [EXTRACTED]
 - [[engine()_1]] - `calls` [EXTRACTED]
 - [[test_decision_records_soc_heatmap()]] - `calls` [EXTRACTED]
 - [[test_enforce_allows_allowlisted_safe_tool()]] - `calls` [EXTRACTED]
@@ -29,4 +26,4 @@ tags:
 - [[test_mcp_proxy_allows_policy_permitted_call()]] - `calls` [EXTRACTED]
 - [[test_mcp_proxy_blocks_policy_denied_call()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPPolicyEngine
+#graphify/code #graphify/EXTRACTED #community/Community_28

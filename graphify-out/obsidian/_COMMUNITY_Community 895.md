@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 895
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.opencodeagentsi-crpr]] - document - .opencode/agents/i-crpr.md
-- [[Guardrails_9]] - document - .opencode/agents/i-crpr.md
-- [[Invocation_4]] - document - .opencode/agents/i-crpr.md
-- [[Role_24]] - document - .opencode/agents/i-crpr.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 0 — Pre-flight checks_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 1 — Check for an in-progress merge_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 2 — Merge without committing_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 3 — Audit the pending merge_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 3a — Present and resolve confirmed regressions_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 3b — Re-audit to confirm clean_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 3c — Commit the merge_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 4 — Push the branch_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 5 — Generate the PR description_4]] - document - .opencode/agents/i-crpr.md
-- [[Step 6 — Create the PR_4]] - document - .opencode/agents/i-crpr.md
+- [[Anti-Patterns to Flag_43]] - document - .opencode/agents/i-tdd.md
+- [[Core Discipline Red → Green → Refactor_5]] - document - .opencode/agents/i-tdd.md
+- [[Glue Job Logic  →  test transformations outside Spark_5]] - document - .opencode/agents/i-tdd.md
+- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`_5]] - document - .opencode/agents/i-tdd.md
+- [[Python  Boto3  AWS  →  `moto`_5]] - document - .opencode/agents/i-tdd.md
+- [[Role_211]] - document - .opencode/agents/i-tdd.md
+- [[Rules_43]] - document - .opencode/agents/i-tdd.md
+- [[Skill Test-Driven Development (TDD)_5]] - document - .opencode/agents/i-tdd.md
+- [[Stack-Specific Testing Patterns_5]] - document - .opencode/agents/i-tdd.md
+- [[Step Function Input Validation_5]] - document - .opencode/agents/i-tdd.md
+- [[Test Structure_10]] - document - .opencode/agents/i-tdd.md
+- [[Zabbix API  →  `unittest.mock`_5]] - document - .opencode/agents/i-tdd.md
+- [[i-tdd_3]] - document - .opencode/agents/i-tdd.md
 
 ## Live Query (requires Dataview plugin)
 

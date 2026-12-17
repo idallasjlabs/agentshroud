@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[.agentsskillsi-session-promptSKILL]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Re-injection Command (for reference)_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Role_222]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Rules_51]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 1 — Survey the Repo_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 2 — Answer Six Questions_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 3 — Write SESSION_PROMPT_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 4 — Write the File_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 5 — Inject into All Three LLMs_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Step 6 — Confirm_6]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Trigger_7]] - document - .agents/skills/i-session-prompt/SKILL.md
-- [[Workflow Survey → Draft → Inject → Confirm_6]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Re-injection Command (for reference)_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Role_66]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Rules_10]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[SKILL_52]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Step 1 — Survey the Repo_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Step 2 — Answer Six Questions_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Step 3 — Write SESSION_PROMPT_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Step 4 — Write the File_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Step 5 — Inject into All Three LLMs_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Step 6 — Confirm_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Trigger_1]] - document - .agents/skills/i-session-prompt/SKILL.md
+- [[Workflow Survey → Draft → Inject → Confirm_1]] - document - .agents/skills/i-session-prompt/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

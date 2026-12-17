@@ -12,12 +12,10 @@ tags:
 # _compose()
 
 ## Connections
-- [[Any_8]] - `references` [EXTRACTED]
-- [[_compose()]] - `calls` [EXTRACTED]
-- [[_load()]] - `calls` [EXTRACTED]
+- [[Any_75]] - `references` [EXTRACTED]
+- [[_load()_1]] - `calls` [EXTRACTED]
 - [[_merge()]] - `calls` [EXTRACTED]
 - [[_strip()]] - `calls` [EXTRACTED]
-- [[fixture_7]] - `references` [EXTRACTED]
 - [[test_dev_and_prod_dmz_subnets_differ()]] - `calls` [EXTRACTED]
 - [[test_dev_override_renames_edge_and_retargets_forwarder()]] - `calls` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]

@@ -1,19 +1,21 @@
 ---
-source_file: "gateway/tests/test_differential_pii_detector.py"
+source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 1101"
-location: "L209"
+community: "Community 122"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1101
+  - community/Community_122
 ---
 
 # _FakeRecognizerResult
 
 ## Connections
-- [[.__init__()_47]] - `method` [EXTRACTED]
-- [[.test_presidio_result_becomes_pii_hit()]] - `calls` [EXTRACTED]
-- [[TestPresidioPathContract]] - `contains` [EXTRACTED]
+- [[.__init__()_208]] - `method` [EXTRACTED]
+- [[.analyze()_2]] - `calls` [EXTRACTED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[PIISanitizer]] - `uses` [INFERRED]
+- [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1101
+#graphify/code #graphify/EXTRACTED #community/Community_122

@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 879
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_cpu_limit_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cpu_limit_fails_closed_on_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cpu_limit_ok_when_under()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disk_write_limit_allows_when_no_baseline()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disk_write_limit_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disk_write_limit_under_threshold()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_get_usage_stats_for_agent()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_get_usage_stats_system_wide()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_memory_limit_fails_closed_on_error()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_memory_limit_ok_and_exceeded()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_start_request_tracking_records_baseline()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_start_request_tracking_survives_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestCpuMemoryDiskLimits]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestUsageStatsAndTracking]] - code - gateway/tests/test_resource_guard_limits.py
-- [[patch_2]] - code
+- [[Re-injection Command (for reference)_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Role_102]] - document - .cursor/agents/i-session-prompt.md
+- [[Rules_18]] - document - .cursor/agents/i-session-prompt.md
+- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 1 — Survey the Repo_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 2 — Answer Six Questions_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 3 — Write SESSION_PROMPT_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 4 — Write the File_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 5 — Inject into All Three LLMs_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Step 6 — Confirm_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Trigger_2]] - document - .cursor/agents/i-session-prompt.md
+- [[Workflow Survey → Draft → Inject → Confirm_2]] - document - .cursor/agents/i-session-prompt.md
+- [[i-session-prompt_1]] - document - .cursor/agents/i-session-prompt.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +28,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_879
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 344]]
-
-## Top bridge nodes
-- [[TestCpuMemoryDiskLimits]] - degree 9, connects to 1 community
-- [[TestUsageStatsAndTracking]] - degree 5, connects to 1 community

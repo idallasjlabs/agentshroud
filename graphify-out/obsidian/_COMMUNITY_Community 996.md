@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 996
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Re-injection Command (for reference)_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Role_41]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Rules_4]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 1 — Survey the Repo_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 2 — Answer Six Questions_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 3 — Write SESSION_PROMPT_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 4 — Write the File_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 5 — Inject into All Three LLMs_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Step 6 — Confirm_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Trigger_3]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[Workflow Survey → Draft → Inject → Confirm_2]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
-- [[openclawskillsi-session-promptSKILL]] - document - docker/config/openclaw/skills/i-session-prompt/SKILL.md
+- [[.test_10_x_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_127_0_0_1_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_169_254_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_192_168_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_decimal_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_hex_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv4_mapped_ipv6_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv4_mapped_ipv6_blocked()_2]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ipv6_loopback_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_localhost_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_public_ip_allowed()_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestSSRFBlocking]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +27,11 @@ members: 13
 TABLE source_file, type FROM #community/Community_996
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 714]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+
+## Top bridge nodes
+- [[TestSSRFBlocking]] - degree 18, connects to 3 communities

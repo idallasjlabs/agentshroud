@@ -12,8 +12,6 @@ tags:
 # _edge_target_options()
 
 ## Connections
-- [[climain.py]] - `contains` [EXTRACTED]
-- [[edge_kill()_1]] - `references` [EXTRACTED]
-- [[edge_unkill()_1]] - `references` [EXTRACTED]
+- [[main.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_72

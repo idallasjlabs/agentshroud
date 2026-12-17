@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 870
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Combination with Other Settings]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Description_2]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Description_3]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Effect]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[OPENCLAW_DISABLE_HOST_FILESYSTEM_1]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[OPENCLAW_DISABLE_HOST_FILESYSTEM]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[OPENCLAW_SANDBOX_MODE_1]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[OPENCLAW_SANDBOX_MODE]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Production Setting]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Related Notes_6]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Related Notes_7]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Set In_1]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Set In_2]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
-- [[Value_1]] - document - docs/vault/04 - Environment Variables/OPENCLAW_DISABLE_HOST_FILESYSTEM.md
-- [[Values]] - document - docs/vault/04 - Environment Variables/OPENCLAW_SANDBOX_MODE.md
+- [[Anti-Patterns to Flag_26]] - document - .github/agents/i-sec.agent.md
+- [[Core Principle_3]] - document - .github/agents/i-sec.agent.md
+- [[Layer 1 Application Security_3]] - document - .github/agents/i-sec.agent.md
+- [[Layer 2 Container Security_3]] - document - .github/agents/i-sec.agent.md
+- [[Layer 3 Network Security_3]] - document - .github/agents/i-sec.agent.md
+- [[Layer 4 Data Flow Security_3]] - document - .github/agents/i-sec.agent.md
+- [[Output Format_53]] - document - .github/agents/i-sec.agent.md
+- [[Review Layers_3]] - document - .github/agents/i-sec.agent.md
+- [[Role_139]] - document - .github/agents/i-sec.agent.md
+- [[SecureClaw-Specific Threat Model_3]] - document - .github/agents/i-sec.agent.md
+- [[Skill Security Review (SEC)_3]] - document - .github/agents/i-sec.agent.md
+- [[Verification Commands_3]] - document - .github/agents/i-sec.agent.md
+- [[i-sec.agent]] - document - .github/agents/i-sec.agent.md
 
 ## Live Query (requires Dataview plugin)
 

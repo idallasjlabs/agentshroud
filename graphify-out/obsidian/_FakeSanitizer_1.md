@@ -1,21 +1,25 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "_make_proxy"
+community: "Community 192"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_proxy
+  - community/Community_192
 ---
 
 # _FakeSanitizer
 
 ## Connections
-- [[dot-block_credentials()_2]] - `method` [EXTRACTED]
-- [[dot-filter_xml_blocks()_2]] - `method` [EXTRACTED]
-- [[dot-sanitize()_2]] - `method` [EXTRACTED]
-- [[_make_proxy()_4]] - `calls` [EXTRACTED]
+- [[.block_credentials()_2]] - `method` [EXTRACTED]
+- [[.filter_xml_blocks()_2]] - `method` [EXTRACTED]
+- [[.sanitize()_4]] - `method` [EXTRACTED]
+- [[LLMProxy]] - `uses` [INFERRED]
+- [[ResourceGuard]] - `uses` [INFERRED]
+- [[ResourceLimits]] - `uses` [INFERRED]
+- [[VRAMHeadroomError]] - `uses` [INFERRED]
+- [[_make_proxy()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_proxy
+#graphify/code #graphify/EXTRACTED #community/Community_192

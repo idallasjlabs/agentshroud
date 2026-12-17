@@ -1,71 +1,209 @@
 ---
 type: community
-members: 58
+members: 196
 ---
 
 # Community 90
 
-**Members:** 58 nodes
+**Members:** 196 nodes
 
 ## Members
-- [[ASH-OCLAW-113 auth_bypass partially_mitigated (running 2026.9.8, fixed_in None)]] - concept - docs/security/cve-triage-gaps.md
-- [[ASH-OCLAW-230 dos under_review (running 2026.9.8, fixed_in None)]] - concept - docs/security/cve-triage-gaps.md
+- [[.__init__()_147]] - code - gateway/soc/websocket.py
+- [[._describe_service()]] - code - gateway/soc/services.py
+- [[._event_fan_out()]] - code - gateway/soc/websocket.py
+- [[._get_engine()]] - code - gateway/soc/services.py
+- [[._keepalive_loop()]] - code - gateway/soc/websocket.py
+- [[._send_event()]] - code - gateway/soc/websocket.py
+- [[.get_service()]] - code - gateway/soc/services.py
+- [[.list_services()]] - code - gateway/soc/services.py
+- [[.restart_service()_1]] - code - gateway/soc/services.py
+- [[.run()_10]] - code - gateway/soc/websocket.py
+- [[.score_response_consistency()]] - code - gateway/security/multi_turn_tracker.py
+- [[.start_service()]] - code - gateway/soc/services.py
+- [[.stop_service()_1]] - code - gateway/soc/services.py
+- [[.test_approved_status()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
+- [[.test_consistent_response_scores_high()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_construction()]] - code - gateway/tests/test_soc_models.py
+- [[.test_construction()_1]] - code - gateway/tests/test_soc_models.py
+- [[.test_construction()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
+- [[.test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_error_model()]] - code - gateway/tests/test_soc_models.py
+- [[.test_import()]] - code - gateway/tests/test_soc_services.py
+- [[.test_import()_1]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_instantiate_without_engine()]] - code - gateway/tests/test_soc_services.py
+- [[.test_language_mismatch_or_anomalies()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_minimal_construction()]] - code - gateway/tests/test_soc_models.py
+- [[.test_off_topic_response_scores_low()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_optional_fields_default_none()]] - code - gateway/tests/test_soc_models.py
+- [[.test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
+- [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_severity_ordering()_1]] - code - gateway/tests/test_soc_models.py
+- [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_unsolicited_tool_call_flagged()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
+- [[.tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.update_service()]] - code - gateway/soc/services.py
 - [[AgentShroud's stance on one vulnerability class.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Any_6]] - code
+- [[Alert severity levels.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[AlertLevel]] - code - gateway/security/multi_turn_tracker.py
+- [[Any_72]] - code - gateway/soc/event_adapter.py
+- [[Any_74]] - code - gateway/soc/services.py
+- [[Any_87]] - code - scripts/triage-cve-mitigations.py
+- [[Best-effort conversion of arbitrary event dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Best-effort mapping of arbitrary severity strings to Severity enum.]] - rationale - gateway/soc/event_adapter.py
 - [[Best-effort repo-relative path string for display (falls back to str).]] - rationale - scripts/triage-cve-mitigations.py
-- [[CLI entry point. Args argv Optional argv override (for tests). Returns…]] - rationale - scripts/triage-cve-mitigations.py
-- [[CVE Triage — Gaps & Development Plan (OpenClaw), 891 triaged]] - document - docs/security/cve-triage-gaps.md
-- [[CVE gap report built from invocation delta, not registry state]] - concept - reports/upgrade-2026-09-24.md
+- [[CLI entry point.      Args         argv Optional argv override (for tests).]] - rationale - scripts/triage-cve-mitigations.py
+- [[Categories of information that contribute to disclosure scoring.]] - rationale - gateway/security/multi_turn_tracker.py
 - [[ClassProfile]] - code - scripts/triage-cve-mitigations.py
-- [[Classify an advisory into its vulnerability class from title+description.…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Compute resulting-status counts and gap themes from triage results. Args…]] - rationale - scripts/triage-cve-mitigations.py
+- [[Classify an advisory into its vulnerability class from title+description.      D]] - rationale - scripts/triage-cve-mitigations.py
+- [[Collect recent SecurityEvents from AuditStore (async-safe read).]] - rationale - gateway/soc/event_adapter.py
+- [[Compute a heuristic consistency score between query and response.          Retur]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Compute resulting-status counts and gap themes from triage results.      Args]] - rationale - scripts/triage-cve-mitigations.py
+- [[ConsistencyScore]] - code - gateway/security/multi_turn_tracker.py
+- [[ContributorRecord_1]] - code - gateway/soc/models.py
+- [[Convert AuditEvent (from AuditStore) to SecurityEvent.      AuditEvent fields e]] - rationale - gateway/soc/event_adapter.py
+- [[Convert a PipelineResult to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Convert an AnomalyAlert (from EgressMonitorSOCCorrelation) to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
+- [[Convert an EgressAttempt or egress dict to SecurityEvent.]] - rationale - gateway/soc/event_adapter.py
 - [[Coverage]] - code - scripts/triage-cve-mitigations.py
-- [[Enum_2]] - code
+- [[Create a MultiTurnTracker instance for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Create a mock alert callback for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Decision]] - code - gateway/security/module_stats.py
+- [[DisclosureCategory]] - code - gateway/security/multi_turn_tracker.py
+- [[EgressRequest_1]] - code - gateway/soc/models.py
+- [[EgressStatus]] - code - gateway/soc/models.py
+- [[Enum]] - code
+- [[FindingSeverity]] - code - gateway/proxy/web_content_scanner.py
 - [[Fixed taxonomy of advisory vulnerability classes.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Parse a dotted numeric version (e.g. ``2026.4.11`` or ``2026.7.1-2``) to a…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Path_1]] - code
-- [[Per-agent gap report path. This used to be the single constant…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Phase 2 — Mitigation-triage engine for upstream agent advisories. Turns…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Produce an honest mitigation verdict for a single advisory entry. Combines the…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Re-derive a verdict for EVERY entry in agent_id's registry. ``triage_agent``…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Read the raw pinned ``OPENCLAW_VERSION`` string from dockerversions.env.…]] - rationale - scripts/triage-cve-mitigations.py
+- [[HealthStatus]] - code - gateway/soc/models.py
+- [[HealthStatus_1]] - code - gateway/soc/services.py
+- [[Heuristic consistency score between a query and its response.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Main connection loop.]] - rationale - gateway/soc/websocket.py
+- [[Manages a single wssoc client connection.]] - rationale - gateway/soc/websocket.py
+- [[Parse a dotted numeric version (e.g. ``2026.4.11`` or ``2026.7.1-2``)     to]] - rationale - scripts/triage-cve-mitigations.py
+- [[Path_59]] - code - scripts/triage-cve-mitigations.py
+- [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - rationale - scripts/triage-cve-mitigations.py
+- [[Platform]] - code - gateway/soc/models.py
+- [[Produce an honest mitigation verdict for a single advisory entry.      Combines]] - rationale - scripts/triage-cve-mitigations.py
+- [[Pull the latest image then restart the container.]] - rationale - gateway/soc/services.py
+- [[Query Docker daemon directly via Unix socket — no CLI needed.]] - rationale - gateway/soc/services.py
+- [[Re-derive a verdict for EVERY entry in agent_id's registry.      ``triage_agen]] - rationale - scripts/triage-cve-mitigations.py
+- [[Read the raw pinned ``OPENCLAW_VERSION`` string from dockerversions.env.      R]] - rationale - scripts/triage-cve-mitigations.py
 - [[Render a Python list-of-strings literal matching the file's style.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Render the gap report markdown (development plan). Args agent_id The agent id…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Return the index just past a field value that may span multiple lines. Tracks…]] - rationale - scripts/triage-cve-mitigations.py
-- [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place. For each…]] - rationale - scripts/triage-cve-mitigations.py
-- [[The status that will actually be written for a result. Unapplied verdicts fall…]] - rationale - scripts/triage-cve-mitigations.py
+- [[Render the gap report markdown (development plan).      Args         agent_id]] - rationale - scripts/triage-cve-mitigations.py
+- [[ResourceUsage_1]] - code - gateway/soc/models.py
+- [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
+- [[Return ServiceDescriptor for each known container plus internal gateway services]] - rationale - gateway/soc/services.py
+- [[Return the container engine from app_state if not injected.]] - rationale - gateway/soc/services.py
+- [[Return the gateway's own container plus each configured bot's real     container]] - rationale - gateway/soc/services.py
+- [[Return the index just past a field value that may span multiple lines.      Trac]] - rationale - scripts/triage-cve-mitigations.py
+- [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place.      For each]] - rationale - scripts/triage-cve-mitigations.py
+- [[RiskLevel_5]] - code - gateway/soc/models.py
+- [[SCLError]] - code - gateway/soc/models.py
+- [[SOCWebSocketHandler]] - code - gateway/soc/websocket.py
+- [[STANDBY = binary installed but cannot run in this environment; should be healthy]] - rationale - gateway/tests/test_soc_services.py
+- [[SecurityEvent]] - code - gateway/soc/event_adapter.py
+- [[SecurityEvent_1]] - code - gateway/soc/models.py
+- [[ServiceDescriptor]] - code - gateway/soc/models.py
+- [[ServiceDescriptor_1]] - code - gateway/soc/services.py
+- [[ServiceStatus]] - code - gateway/soc/models.py
+- [[ServiceStatus_1]] - code - gateway/soc/services.py
+- [[Severity_1]] - code - gateway/soc/event_adapter.py
+- [[Severity_2]] - code - gateway/soc/models.py
+- [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
+- [[TestConfirmationModel]] - code - gateway/tests/test_soc_egress.py
+- [[TestContributorRecord]] - code - gateway/tests/test_soc_models.py
+- [[TestEgressRequest]] - code - gateway/tests/test_soc_models.py
+- [[TestEgressRequestModel]] - code - gateway/tests/test_soc_egress.py
+- [[TestResponseConsistency]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[TestSCLError]] - code - gateway/tests/test_soc_models.py
+- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
+- [[TestSecurityEvent]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
+- [[TestServiceManagerImport]] - code - gateway/tests/test_soc_services.py
+- [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
+- [[The status that will actually be written for a result.      Unapplied verdicts f]] - rationale - scripts/triage-cve-mitigations.py
 - [[The verdict for one advisory.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Triage every ``under_review`` entry for agent_id (per-agent isolated). Reads…]] - rationale - scripts/triage-cve-mitigations.py
+- [[Threat levels for detected issues.]] - rationale - gateway/security/git_guard.py
+- [[ThreatLevel_2]] - code - gateway/security/git_guard.py
+- [[Triage every ``under_review`` entry for agent_id (per-agent isolated).      Re]] - rationale - scripts/triage-cve-mitigations.py
 - [[TriageResult]] - code - scripts/triage-cve-mitigations.py
-- [[True when ``fixed_in`` version is = the running image (already patched). Args…]] - rationale - scripts/triage-cve-mitigations.py
+- [[True when ``fixed_in`` version is = the running image (already patched).      A]] - rationale - scripts/triage-cve-mitigations.py
+- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
+- [[UserRole]] - code - gateway/soc/contributors.py
+- [[UserRole_1]] - code - gateway/soc/models.py
+- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
+- [[Verify ServiceManager can be imported without a running container engine.]] - rationale - gateway/tests/test_soc_services.py
 - [[VulnClass]] - code - scripts/triage-cve-mitigations.py
+- [[WSEvent]] - code - gateway/soc/models.py
+- [[WSEvent_1]] - code - gateway/soc/websocket.py
+- [[WSEventType]] - code - gateway/soc/models.py
+- [[WebSocket_6]] - code - gateway/soc/websocket.py
 - [[Why agent_id cannot be triaged, or None if it can.]] - rationale - scripts/triage-cve-mitigations.py
-- [[_AGENT_CVE_REGISTRIES]] - code - gateway/security/agent_cve_registry.py
-- [[_HERMES_CVE_REGISTRY]] - code - gateway/security/agent_cve_registry.py
-- [[_OPENCLAW_CVE_REGISTRY]] - code - gateway/security/agent_cve_registry.py
+- [[_check_clamd()]] - code - gateway/soc/services.py
+- [[_check_fluent_bit()]] - code - gateway/soc/services.py
+- [[_check_openscap()]] - code - gateway/soc/services.py
+- [[_check_wazuh_agent()]] - code - gateway/soc/services.py
 - [[_consume_field]] - code - scripts/triage-cve-mitigations.py
 - [[_consume_field()]] - code - scripts/triage-cve-mitigations.py
-- [[_nl()]] - code - scripts/triage-cve-mitigations.py
+- [[_engine_health_to_health()]] - code - gateway/soc/services.py
+- [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
+- [[_inspect_via_socket()]] - code - gateway/soc/services.py
+- [[_known_services()]] - code - gateway/soc/services.py
+- [[_map_severity()]] - code - gateway/soc/event_adapter.py
+- [[_new_uuid()]] - code - gateway/soc/models.py
+- [[_now_iso()]] - code - gateway/soc/models.py
 - [[_py_list_literal()]] - code - scripts/triage-cve-mitigations.py
 - [[_read_running_version_str()]] - code - scripts/triage-cve-mitigations.py
 - [[_rel()]] - code - scripts/triage-cve-mitigations.py
-- [[classify()]] - code - scripts/triage-cve-mitigations.py
+- [[_role_enum()]] - code - gateway/soc/contributors.py
+- [[classify()_2]] - code - scripts/triage-cve-mitigations.py
+- [[collect_recent_events()]] - code - gateway/soc/event_adapter.py
+- [[contributors.py]] - code - gateway/soc/contributors.py
+- [[event_adapter.py]] - code - gateway/soc/event_adapter.py
 - [[final_status()]] - code - scripts/triage-cve-mitigations.py
+- [[from_anomaly_alert()]] - code - gateway/soc/event_adapter.py
+- [[from_audit_chain_entry()]] - code - gateway/soc/event_adapter.py
+- [[from_dict()]] - code - gateway/soc/event_adapter.py
+- [[from_egress_attempt()]] - code - gateway/soc/event_adapter.py
+- [[from_pipeline_result()]] - code - gateway/soc/event_adapter.py
 - [[gap_report_path()]] - code - scripts/triage-cve-mitigations.py
 - [[is_source_fixed()]] - code - scripts/triage-cve-mitigations.py
-- [[main()]] - code - scripts/triage-cve-mitigations.py
-- [[parse_version()]] - code - scripts/triage-cve-mitigations.py
+- [[main()_30]] - code - scripts/triage-cve-mitigations.py
+- [[mock_alert_callback()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[models.py_1]] - code - gateway/soc/models.py
+- [[module_stats.py]] - code - gateway/security/module_stats.py
+- [[multi_turn_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[multi_turn_tracker.py]] - code - gateway/security/multi_turn_tracker.py
+- [[parse_version()_1]] - code - scripts/triage-cve-mitigations.py
 - [[render_gap_report()]] - code - scripts/triage-cve-mitigations.py
-- [[rewrite_registry_text()]] - code - scripts/triage-cve-mitigations.py
-- [[str_1]] - code
+- [[rewrite_registry_text()_1]] - code - scripts/triage-cve-mitigations.py
+- [[services.py]] - code - gateway/soc/services.py
+- [[str]] - code
 - [[summarize()]] - code - scripts/triage-cve-mitigations.py
-- [[test_no_entry_id_looks_like_a_cve]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_real_registry_plan_is_internally_consistent]] - code - gateway/tests/test_auto_remediate_cves.py
+- [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
+- [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
+- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
+- [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
 - [[triage-cve-mitigations.py]] - code - scripts/triage-cve-mitigations.py
 - [[triage_agent()]] - code - scripts/triage-cve-mitigations.py
 - [[triage_agent_full()]] - code - scripts/triage-cve-mitigations.py
 - [[triage_entry()]] - code - scripts/triage-cve-mitigations.py
 - [[untriageable_reason()]] - code - scripts/triage-cve-mitigations.py
+- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
+- [[web_content_scanner.py]] - code - gateway/proxy/web_content_scanner.py
+- [[websocket.py]] - code - gateway/soc/websocket.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,14 +213,68 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 86]]
+- 48 edges to [[_COMMUNITY_Community 8]]
+- 37 edges to [[_COMMUNITY_Community 301]]
+- 16 edges to [[_COMMUNITY_Community 278]]
+- 15 edges to [[_COMMUNITY_Community 212]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 10 edges to [[_COMMUNITY_Community 29]]
+- 9 edges to [[_COMMUNITY_Community 250]]
+- 8 edges to [[_COMMUNITY_Community 149]]
+- 8 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 252]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 714]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 450]]
+- 4 edges to [[_COMMUNITY_Community 427]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 300]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 299]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 403]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 881]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 1248]]
+- 2 edges to [[_COMMUNITY_Community 167]]
+- 2 edges to [[_COMMUNITY_Community 585]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 683]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 481]]
+- 1 edge to [[_COMMUNITY_Community 973]]
+- 1 edge to [[_COMMUNITY_Community 1090]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 1092]]
+- 1 edge to [[_COMMUNITY_Community 1157]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 
 ## Top bridge nodes
-- [[triage-cve-mitigations.py]] - degree 27, connects to 3 communities
-- [[CVE gap report built from invocation delta, not registry state]] - degree 4, connects to 2 communities
-- [[triage_agent_full()]] - degree 7, connects to 1 community
-- [[triage_agent()]] - degree 6, connects to 1 community
-- [[is_source_fixed()]] - degree 5, connects to 1 community
+- [[Enum]] - degree 105, connects to 39 communities
+- [[str]] - degree 43, connects to 18 communities
+- [[websocket.py]] - degree 13, connects to 5 communities
+- [[SOCWebSocketHandler]] - degree 49, connects to 4 communities
+- [[SecurityEvent_1]] - degree 19, connects to 3 communities

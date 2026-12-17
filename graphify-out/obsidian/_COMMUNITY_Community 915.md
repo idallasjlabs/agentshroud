@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 915
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[additionalProperties_1]] - code - config/inbound-edge/schema.json
-- [[auth]] - code - config/inbound-edge/schema.json
-- [[dynamic_registration]] - code - config/inbound-edge/schema.json
-- [[maxItems]] - code - config/inbound-edge/schema.json
-- [[oauth]] - code - config/inbound-edge/schema.json
-- [[properties_2]] - code - config/inbound-edge/schema.json
-- [[redirect_uris]] - code - config/inbound-edge/schema.json
-- [[required_1]] - code - config/inbound-edge/schema.json
-- [[static_bearer]] - code - config/inbound-edge/schema.json
-- [[type_8]] - code - config/inbound-edge/schema.json
-- [[type_9]] - code - config/inbound-edge/schema.json
-- [[type_10]] - code - config/inbound-edge/schema.json
-- [[type_11]] - code - config/inbound-edge/schema.json
-- [[type_12]] - code - config/inbound-edge/schema.json
+- [[.__init__()_141]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[.setup_method()_37]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_convenience_function()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_custom_config()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_default_config()_7]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Configuration for tool result markdown sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
+- [[Set up test fixtures._3]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test ToolResultSanitizerConfig.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test custom configuration.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test default configuration values._5]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test the convenience sanitize_tool_result function.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestToolResultSanitizerConfig]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[ToolResultSanitizerConfig]] - code - gateway/security/tool_result_sanitizer_enhanced.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 784]]
-- 1 edge to [[_COMMUNITY_Community 1140]]
+- 10 edges to [[_COMMUNITY_Community 278]]
+- 8 edges to [[_COMMUNITY_Community 513]]
+- 3 edges to [[_COMMUNITY_Community 1406]]
+- 3 edges to [[_COMMUNITY_Community 227]]
+- 1 edge to [[_COMMUNITY_Community 2217]]
 
 ## Top bridge nodes
-- [[auth]] - degree 5, connects to 1 community
-- [[redirect_uris]] - degree 4, connects to 1 community
+- [[ToolResultSanitizerConfig]] - degree 25, connects to 5 communities
+- [[.setup_method()_37]] - degree 4, connects to 2 communities
+- [[.test_convenience_function()]] - degree 4, connects to 2 communities
+- [[TestToolResultSanitizerConfig]] - degree 6, connects to 1 community
+- [[.__init__()_141]] - degree 2, connects to 1 community

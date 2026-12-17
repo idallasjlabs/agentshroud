@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "_bash"
+community: "Community 939"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_bash
+  - community/Community_939
 ---
 
 # _bash()
 
 ## Connections
-- [[CompletedProcess_8]] - `references` [EXTRACTED]
-- [[Path_33]] - `references` [EXTRACTED]
+- [[CompletedProcess_4]] - `references` [EXTRACTED]
+- [[Path_32]] - `references` [EXTRACTED]
 - [[_built_gate()]] - `calls` [EXTRACTED]
 - [[_prepare()]] - `calls` [EXTRACTED]
 - [[_run_apply_guard()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[test_only_this_accounts_lazydocker_is_considered()]] - `calls` [EXTRACTED]
 - [[test_pre_build_scan_records_critical_ids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_bash
+#graphify/code #graphify/EXTRACTED #community/Community_939

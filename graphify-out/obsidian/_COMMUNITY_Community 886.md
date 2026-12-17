@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 886
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[SECTION 1 — SYSTEM OVERVIEW (Plain English)_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 10 — SHUTDOWN & RECOVERY SEQUENCE_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 11 — KNOWN FAILURE MODES & TROUBLESHOOTING MATRIX_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 12 — MERMAID FLOWCHART (Complete System Map)_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 13 — QUICK REFERENCE CARD_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 2 — COMPLETE FILE & DIRECTORY MAP_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 3 — EVERY ENVIRONMENT VARIABLE_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 4 — ALL EXTERNAL DEPENDENCIES_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 5 — PREREQUISITE SETUP (Step-by-Step)_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 6 — STARTUP SEQUENCE (Exact Order of Operations)_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 7 — EVERY MODULE & FUNCTION REFERENCE_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 8 — DATA FLOW_5]] - document - .github/agents/i-sad.agent.md
-- [[SECTION 9 — ERROR CATALOG_5]] - document - .github/agents/i-sad.agent.md
-- [[System Audit & Documentation_5]] - document - .github/agents/i-sad.agent.md
-- [[i-sad.agent]] - document - .github/agents/i-sad.agent.md
+- [[._mock_websocket()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_encoded_slash_in_query_value_is_relayed()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_relays_text_and_bytes_both_directions()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_traversal_in_path_closes_without_connecting()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_traversal_in_query_closes_without_connecting()]] - code - gateway/tests/test_main_endpoints.py
+- [[.test_upstream_connect_failure_closes_gracefully()]] - code - gateway/tests/test_main_endpoints.py
+- [[A deadunreachable bridge must not raise out of the route --         it closes t]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Relay the Hermes dashboard's WebSocket channels (apiws, apipub)     through]] - rationale - gateway/ingest_api/main.py
+- [[TestHermesDashboardWsProxy]] - code - gateway/tests/test_main_endpoints.py
+- [[Upstream URL must be ws (not http) at the bridge port, with         the cl]] - rationale - gateway/tests/test_main_endpoints.py
+- [[hermes_dashboard_ws_proxy()]] - code - gateway/ingest_api/main.py
+- [[hermes_dashboard_ws_proxy WebSocket counterpart of hermes_dashboard_proxy.]] - rationale - gateway/tests/test_main_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +28,17 @@ members: 15
 TABLE source_file, type FROM #community/Community_886
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+
+## Top bridge nodes
+- [[hermes_dashboard_ws_proxy()]] - degree 10, connects to 3 communities
+- [[TestHermesDashboardWsProxy]] - degree 11, connects to 2 communities
+- [[._mock_websocket()]] - degree 8, connects to 1 community
+- [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - degree 5, connects to 1 community
+- [[.test_encoded_slash_in_query_value_is_relayed()]] - degree 4, connects to 1 community

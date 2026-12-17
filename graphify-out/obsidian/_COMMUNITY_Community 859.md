@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 859
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Approval Queue]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Auto-Restart]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Crash Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Data Integrity After Crash]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Detecting a Crash]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Graceful Shutdown]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Kill Switch (Emergency Stop)]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Ledger Database]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Manual Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Normal Stop]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[OOM Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Related Notes_5]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Shutdown & Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[Shutdown Sequence]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
-- [[State After Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[AgentShroud™ Brand Guidelines_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[BRAND_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Brand Identity_2]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Colors_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Communication Templates_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Elevator pitch_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Key Messaging_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[License_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Logo Usage_3]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[One-liner_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Social Handles_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Trademark_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Voice & Tone_10]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[What it is NOT_1]] - document - docker/config/openclaw/workspace/BRAND.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +29,3 @@ members: 15
 TABLE source_file, type FROM #community/Community_859
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[Shutdown & Recovery]] - degree 7, connects to 1 community

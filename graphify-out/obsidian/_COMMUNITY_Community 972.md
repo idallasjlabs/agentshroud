@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 972
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.agentsagentsi-sec]] - document - .agents/agents/i-sec.md
-- [[Anti-Patterns to Flag]] - document - .agents/agents/i-sec.md
-- [[Core Principle]] - document - .agents/agents/i-sec.md
-- [[Layer 1 Application Security]] - document - .agents/agents/i-sec.md
-- [[Layer 2 Container Security]] - document - .agents/agents/i-sec.md
-- [[Layer 3 Network Security]] - document - .agents/agents/i-sec.md
-- [[Layer 4 Data Flow Security]] - document - .agents/agents/i-sec.md
-- [[Output Format_11]] - document - .agents/agents/i-sec.md
-- [[Review Layers]] - document - .agents/agents/i-sec.md
-- [[Role_34]] - document - .agents/agents/i-sec.md
-- [[SecureClaw-Specific Threat Model]] - document - .agents/agents/i-sec.md
-- [[Skill Security Review (SEC)]] - document - .agents/agents/i-sec.md
-- [[Verification Commands]] - document - .agents/agents/i-sec.md
+- [[check_container()]] - code - docker/scripts/workspace.sh
+- [[cmd_cat()]] - code - docker/scripts/workspace.sh
+- [[cmd_cp_from()]] - code - docker/scripts/workspace.sh
+- [[cmd_cp_to()]] - code - docker/scripts/workspace.sh
+- [[cmd_ls()]] - code - docker/scripts/workspace.sh
+- [[cmd_mkdir()]] - code - docker/scripts/workspace.sh
+- [[cmd_rm()]] - code - docker/scripts/workspace.sh
+- [[cmd_shell()]] - code - docker/scripts/workspace.sh
+- [[cmd_tree()]] - code - docker/scripts/workspace.sh
+- [[usage()_2]] - code - docker/scripts/workspace.sh
+- [[workspace.sh]] - code - docker/scripts/workspace.sh
+- [[workspace.sh script]] - code - docker/scripts/workspace.sh
 
 ## Live Query (requires Dataview plugin)
 
