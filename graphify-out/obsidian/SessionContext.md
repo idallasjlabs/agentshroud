@@ -1,26 +1,20 @@
 ---
-source_file: "gateway/security/multi_turn_tracker.py"
+source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "SessionContext"
-location: "L60"
+community: "Community 840"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionContext
+  - community/Community_840
 ---
 
 # SessionContext
 
 ## Connections
-- [[dot-_add_disclosure_event()]] - `references` [EXTRACTED]
-- [[dot-_analyze_agent_response()]] - `references` [EXTRACTED]
-- [[dot-_analyze_user_message()]] - `references` [EXTRACTED]
-- [[dot-_check_thresholds()]] - `references` [EXTRACTED]
-- [[dot-_score_message_patterns()]] - `references` [EXTRACTED]
-- [[dot-_score_response_patterns()]] - `references` [EXTRACTED]
-- [[dot-_trigger_alert()]] - `references` [EXTRACTED]
-- [[dot-track_message()]] - `calls` [EXTRACTED]
-- [[Context tracking for a single session.]] - `rationale_for` [EXTRACTED]
-- [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
+- [[._detect_rapid_context_growth()]] - `references` [EXTRACTED]
+- [[.analyze_message()]] - `calls` [EXTRACTED]
+- [[Context tracking for a session.]] - `rationale_for` [EXTRACTED]
+- [[context_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionContext
+#graphify/code #graphify/EXTRACTED #community/Community_840

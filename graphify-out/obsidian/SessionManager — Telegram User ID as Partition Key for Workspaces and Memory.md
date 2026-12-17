@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/redteam/03-session-isolation.md"
 type: "concept"
-community: "Red Team Finding 02: No Human Approval for High-Risk Tool Calls"
+community: "Community 1854"
 location: "Remediation Step 1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Red_Team_Finding_02_No_Human_Approval_for_High-Risk_Tool_Calls
+  - community/Community_1854
 ---
 
 # SessionManager — Telegram User ID as Partition Key for Workspaces and Memory
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Red Team Finding 03 All Users Share Agent Context and File System]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Red_Team_Finding_02_No_Human_Approval_for_High-Risk_Tool_Calls
+#graphify/concept #graphify/EXTRACTED #community/Community_1854

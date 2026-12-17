@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: ".opencode/agents/icloud.md"
 type: "document"
-community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-PROFILE)"
-location: "L300"
+community: "Community 353"
+location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+  - community/Community_353
 ---
 
 # Security
 
 ## Connections
-- [[Best Practices_6]] - `contains` [EXTRACTED]
+- [[iCloud Services_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-PROFILE
+#graphify/document #graphify/EXTRACTED #community/Community_353

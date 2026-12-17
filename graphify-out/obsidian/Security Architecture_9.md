@@ -1,17 +1,18 @@
 ---
-source_file: ".omp/agents/browser.md"
+source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 327"
-location: "L24"
+community: "Community 604"
+location: "L404"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_604
 ---
 
 # Security Architecture
 
 ## Connections
-- [[Browser — Secure Browser Automation_9]] - `contains` [EXTRACTED]
+- [[Defense in Depth]] - `contains` [EXTRACTED]
+- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_327
+#graphify/document #graphify/EXTRACTED #community/Community_604

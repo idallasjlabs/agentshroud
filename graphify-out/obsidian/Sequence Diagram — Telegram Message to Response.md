@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/05-behavior.md"
 type: "concept"
-community: "03-data.md"
+community: "Community 535"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/03-datamd
+  - community/Community_535
 ---
 
 # Sequence Diagram — Telegram Message to Response
@@ -14,4 +14,4 @@ tags:
 - [[05-behavior]] - `conceptually_related_to` [EXTRACTED]
 - [[Logic Flow — Request Execution]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/03-datamd
+#graphify/concept #graphify/EXTRACTED #community/Community_535

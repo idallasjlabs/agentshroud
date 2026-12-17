@@ -1,17 +1,17 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 215"
-location: "L300"
+community: "Community 532"
+location: "L1134"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_532
 ---
 
 # Security
 
 ## Connections
-- [[Best Practices_9]] - `contains` [EXTRACTED]
+- [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_215
+#graphify/document #graphify/EXTRACTED #community/Community_532

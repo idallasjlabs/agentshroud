@@ -1,23 +1,23 @@
 ---
 source_file: ".agents/skills/browser/scripts/browse.py"
 type: "code"
-community: "SecureBrowser"
+community: "Community 125"
 location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/Community_125
 ---
 
 # SecurityError
 
 ## Connections
-- [[dot-click()]] - `calls` [EXTRACTED]
-- [[dot-extract()]] - `calls` [EXTRACTED]
-- [[dot-fill_field()]] - `calls` [EXTRACTED]
-- [[dot-navigate()]] - `calls` [EXTRACTED]
-- [[Exception_5]] - `inherits` [EXTRACTED]
+- [[.click()]] - `calls` [EXTRACTED]
+- [[.extract()]] - `calls` [EXTRACTED]
+- [[.fill_field()]] - `calls` [EXTRACTED]
+- [[.navigate()]] - `calls` [EXTRACTED]
+- [[Exception]] - `inherits` [EXTRACTED]
 - [[Raised when security policy is violated]] - `rationale_for` [EXTRACTED]
-- [[browserscriptsbrowse.py]] - `contains` [EXTRACTED]
+- [[browse.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SecureBrowser
+#graphify/code #graphify/EXTRACTED #community/Community_125

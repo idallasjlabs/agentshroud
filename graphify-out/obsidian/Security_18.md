@@ -1,17 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
+source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 214"
-location: "L304"
+community: "Community 839"
+location: "L1083"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_839
 ---
 
 # Security
 
 ## Connections
-- [[Best Practices_8]] - `contains` [EXTRACTED]
+- [[Fixed_18]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_214
+#graphify/document #graphify/EXTRACTED #community/Community_839

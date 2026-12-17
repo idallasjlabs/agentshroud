@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "Community 588"
+community: "Community 54"
 location: "L303"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_588
+  - community/Community_54
 ---
 
 # Single message through SecurityPipeline.process_outbound < 200ms.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_single_outbound_under_200ms()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_588
+#graphify/rationale #graphify/EXTRACTED #community/Community_54

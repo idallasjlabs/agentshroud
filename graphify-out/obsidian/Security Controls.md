@@ -1,17 +1,26 @@
 ---
-source_file: "docs/vault/05 - Dependencies/playwright.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Playwright"
-location: "L32"
+community: "Community 726"
+location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Playwright
+  - community/Community_726
 ---
 
 # Security Controls
 
 ## Connections
-- [[Playwright_1]] - `contains` [EXTRACTED]
+- [[1. Container Isolation]] - `contains` [EXTRACTED]
+- [[2. Capability Dropping]] - `contains` [EXTRACTED]
+- [[2. Network Isolation]] - `contains` [EXTRACTED]
+- [[3. Resource Limits]] - `contains` [EXTRACTED]
+- [[4. Network Isolation]] - `contains` [EXTRACTED]
+- [[5. Audit Ledger]] - `contains` [EXTRACTED]
+- [[6. Approval Queue]] - `contains` [EXTRACTED]
+- [[7. Secrets Management]] - `contains` [EXTRACTED]
+- [[8. Bot Identity Separation]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Playwright
+#graphify/document #graphify/EXTRACTED #community/Community_726

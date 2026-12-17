@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_tool_injection_scan.py"
+source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "test_ws_e_rt2_inbound_encoding.py"
-location: "L24"
+community: "Community 714"
+location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_ws_e_rt2_inbound_encodingpy
+  - community/Community_714
 ---
 
 # Set up test fixtures.
 
 ## Connections
-- [[dot-setup_method()_25]] - `rationale_for` [EXTRACTED]
+- [[.setUp()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_ws_e_rt2_inbound_encodingpy
+#graphify/rationale #graphify/EXTRACTED #community/Community_714

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_rbac.py"
+source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "Role"
-location: "L342"
+community: "Community 36"
+location: "L193"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_36
 ---
 
 # Set up test environment.
 
 ## Connections
-- [[dot-setup_method()_21]] - `rationale_for` [EXTRACTED]
+- [[.setup_method()_10]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

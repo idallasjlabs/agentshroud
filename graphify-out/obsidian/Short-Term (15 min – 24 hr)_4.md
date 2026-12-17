@@ -1,12 +1,12 @@
 ---
-source_file: "docker/config/openclaw/skills/i-ps/SKILL.md"
+source_file: ".omp/agents/i-ps.md"
 type: "document"
-community: "Community 567"
-location: "L161"
+community: "Community 473"
+location: "L163"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_567
+  - community/Community_473
 ---
 
 # Short-Term (15 min – 24 hr)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Post-Deployment Verification_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_567
+#graphify/document #graphify/EXTRACTED #community/Community_473

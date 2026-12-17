@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "rationale"
-community: "BaseModel"
+community: "Community 301"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/BaseModel
+  - community/Community_301
 ---
 
 # Single entry from the data ledger
 
 ## Connections
-- [[LedgerEntry]] - `rationale_for` [EXTRACTED]
+- [[LedgerEntry_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/BaseModel
+#graphify/rationale #graphify/EXTRACTED #community/Community_301

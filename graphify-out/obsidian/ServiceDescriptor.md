@@ -1,37 +1,35 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "ServiceManager"
+community: "Community 90"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ServiceManager
+  - community/Community_90
 ---
 
 # ServiceDescriptor
 
 ## Connections
-- [[dot-_describe_service()]] - `references` [EXTRACTED]
-- [[dot-get_service()]] - `references` [EXTRACTED]
-- [[dot-list_services()]] - `references` [EXTRACTED]
-- [[dot-test_defaults()_1]] - `calls` [EXTRACTED]
-- [[dot-test_filters_services_by_bot_image()]] - `calls` [EXTRACTED]
-- [[dot-test_no_bot_id_returns_all_services()]] - `calls` [EXTRACTED]
-- [[dot-test_running_service()]] - `calls` [EXTRACTED]
-- [[dot-test_standby_service()]] - `calls` [EXTRACTED]
-- [[dot-test_stopped_service()]] - `calls` [EXTRACTED]
-- [[dot-test_unhealthy_service()]] - `calls` [EXTRACTED]
-- [[dot-test_with_resource_usage()]] - `calls` [EXTRACTED]
-- [[BaseModel_8]] - `inherits` [EXTRACTED]
+- [[.test_defaults()_2]] - `calls` [EXTRACTED]
+- [[.test_filters_services_by_bot_image()]] - `calls` [EXTRACTED]
+- [[.test_no_bot_id_returns_all_services()]] - `calls` [EXTRACTED]
+- [[.test_running_service()]] - `calls` [EXTRACTED]
+- [[.test_standby_service()]] - `calls` [EXTRACTED]
+- [[.test_stopped_service()]] - `calls` [EXTRACTED]
+- [[.test_unhealthy_service()]] - `calls` [EXTRACTED]
+- [[.test_with_resource_usage()]] - `calls` [EXTRACTED]
+- [[Any_74]] - `uses` [INFERRED]
+- [[BaseModel]] - `inherits` [EXTRACTED]
+- [[HealthStatus_1]] - `uses` [INFERRED]
+- [[ServiceDescriptor_1]] - `uses` [INFERRED]
 - [[ServiceManager]] - `uses` [INFERRED]
-- [[TestServiceDescriptor]] - `uses` [INFERRED]
-- [[TestServiceDescriptorDefaults]] - `uses` [INFERRED]
-- [[TestServicesBotFilter]] - `uses` [INFERRED]
+- [[ServiceStatus_1]] - `uses` [INFERRED]
+- [[models.py_1]] - `contains` [EXTRACTED]
 - [[services.py]] - `imports` [EXTRACTED]
-- [[socmodels.py]] - `contains` [EXTRACTED]
 - [[test_soc_bots.py]] - `imports` [EXTRACTED]
 - [[test_soc_models.py]] - `imports` [EXTRACTED]
 - [[test_soc_services.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ServiceManager
+#graphify/code #graphify/EXTRACTED #community/Community_90

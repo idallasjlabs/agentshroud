@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/browser/SKILL.md"
+source_file: ".opencode/agents/browser.md"
 type: "document"
-community: "Community 309"
-location: "L298"
+community: "Community 280"
+location: "L299"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_280
 ---
 
 # Security Guarantees
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_309
+#graphify/document #graphify/EXTRACTED #community/Community_280

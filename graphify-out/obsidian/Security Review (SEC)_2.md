@@ -1,21 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec/README.md"
+source_file: "docker/config/openclaw/skills/i-sec/README.md"
 type: "document"
-community: "hermes/skills/i-bs/README.md"
+community: "Community 1481"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/hermes/skills/i-bs/READMEmd
+  - community/Community_1481
 ---
 
 # Security Review (SEC)
 
 ## Connections
-- [[Purpose_166]] - `contains` [EXTRACTED]
-- [[Related Skills_125]] - `contains` [EXTRACTED]
-- [[Usage_137]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
-- [[hermesskillsi-secREADME]] - `contains` [EXTRACTED]
+- [[Purpose_105]] - `contains` [EXTRACTED]
+- [[README_110]] - `contains` [EXTRACTED]
+- [[Related Skills_129]] - `contains` [EXTRACTED]
+- [[Usage_131]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd
+#graphify/document #graphify/EXTRACTED #community/Community_1481

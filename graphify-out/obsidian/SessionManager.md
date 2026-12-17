@@ -1,42 +1,53 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "SessionManager"
+community: "Community 485"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/Community_485
 ---
 
 # SessionManager
 
 ## Connections
-- [[dot-__init__()_185]] - `calls` [EXTRACTED]
-- [[dot-__init__()_162]] - `method` [EXTRACTED]
-- [[dot-_fingerprint()]] - `method` [EXTRACTED]
-- [[dot-cleanup_expired()_2]] - `method` [EXTRACTED]
-- [[dot-create_session()]] - `method` [EXTRACTED]
-- [[dot-destroy_session()]] - `method` [EXTRACTED]
-- [[dot-generate_instruction_nonce()]] - `method` [EXTRACTED]
-- [[dot-manager()_1]] - `calls` [INFERRED]
-- [[dot-register_event_source()]] - `method` [EXTRACTED]
-- [[dot-rotate_session()]] - `method` [EXTRACTED]
-- [[dot-test_cleanup_expired()]] - `calls` [INFERRED]
-- [[dot-test_different_ips_not_rate_limited()]] - `calls` [INFERRED]
-- [[dot-test_expired_session_rejected()]] - `calls` [INFERRED]
-- [[dot-test_rate_limit_exceeded()]] - `calls` [INFERRED]
-- [[dot-test_rate_limit_resets_after_window()]] - `calls` [INFERRED]
-- [[dot-validate_event()]] - `method` [EXTRACTED]
-- [[dot-validate_nonce()]] - `method` [EXTRACTED]
-- [[dot-validate_session()]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `calls` [EXTRACTED]
+- [[.__init__()_132]] - `method` [EXTRACTED]
+- [[._fingerprint()]] - `method` [EXTRACTED]
+- [[.cleanup_expired()_3]] - `method` [EXTRACTED]
+- [[.create_session()]] - `method` [EXTRACTED]
+- [[.destroy_session()]] - `method` [EXTRACTED]
+- [[.generate_instruction_nonce()]] - `method` [EXTRACTED]
+- [[.manager()_2]] - `calls` [EXTRACTED]
+- [[.register_event_source()]] - `method` [EXTRACTED]
+- [[.rotate_session()]] - `method` [EXTRACTED]
+- [[.test_cleanup_expired()]] - `calls` [EXTRACTED]
+- [[.test_different_ips_not_rate_limited()]] - `calls` [EXTRACTED]
+- [[.test_expired_session_rejected()]] - `calls` [EXTRACTED]
+- [[.test_rate_limit_exceeded()]] - `calls` [EXTRACTED]
+- [[.test_rate_limit_resets_after_window()]] - `calls` [EXTRACTED]
+- [[.validate_event()]] - `method` [EXTRACTED]
+- [[.validate_nonce()]] - `method` [EXTRACTED]
+- [[.validate_session()]] - `method` [EXTRACTED]
+- [[Action]] - `uses` [INFERRED]
+- [[Any_18]] - `uses` [INFERRED]
+- [[Exception_2]] - `uses` [INFERRED]
+- [[LogSanitizer]] - `uses` [INFERRED]
 - [[MiddlewareManager]] - `uses` [INFERRED]
+- [[MiddlewareResult]] - `uses` [INFERRED]
+- [[RBACManager]] - `uses` [INFERRED]
+- [[Resource]] - `uses` [INFERRED]
+- [[TestEventInjection]] - `uses` [INFERRED]
 - [[TestInstructionNonce]] - `uses` [INFERRED]
-- [[TestRateLimiting]] - `uses` [INFERRED]
+- [[TestRateLimiting_2]] - `uses` [INFERRED]
 - [[TestSessionCleanup]] - `uses` [INFERRED]
+- [[TestSessionCreation]] - `uses` [INFERRED]
+- [[TestSessionRotation]] - `uses` [INFERRED]
 - [[TestSessionValidation]] - `uses` [INFERRED]
-- [[manager()_4]] - `uses` [INFERRED]
+- [[ToolTier]] - `uses` [INFERRED]
+- [[manager()_3]] - `calls` [EXTRACTED]
 - [[middleware.py]] - `imports` [EXTRACTED]
 - [[session_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/Community_485
