@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/06 - Containers & Services/networks.md"
+source_file: "docs/vault/05 - Dependencies/trivy.md"
 type: "document"
-community: "Docker Networks"
-location: "L72"
+community: "Community 1291"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Docker_Networks
+  - community/Community_1291
 ---
 
 # Related Notes
 
 ## Connections
-- [[Docker Networks]] - `contains` [EXTRACTED]
+- [[Trivy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Docker_Networks
+#graphify/document #graphify/EXTRACTED #community/Community_1291

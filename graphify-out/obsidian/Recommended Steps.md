@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Migration Notes"
-location: "L1216"
+community: "Community 839"
+location: "L1217"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Migration_Notes
+  - community/Community_839
 ---
 
 # Recommended Steps
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Migration Notes]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Migration_Notes
+#graphify/document #graphify/EXTRACTED #community/Community_839

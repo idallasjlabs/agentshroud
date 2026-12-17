@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "Role"
+community: "Community 31"
 location: "L400"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Role
+  - community/Community_31
 ---
 
 # Read dynamically approved collaborator IDs from disk.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[load_persisted_collaborators()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Role
+#graphify/rationale #graphify/EXTRACTED #community/Community_31

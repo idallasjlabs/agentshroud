@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/00 - START HERE/System Overview.md"
+source_file: "docs/vault/07 - Errors & Troubleshooting/SSH Proxy Errors.md"
 type: "document"
-community: "AgentShroud — System Overview"
-location: "L114"
+community: "Community 1172"
+location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud__System_Overview
+  - community/Community_1172
 ---
 
 # Related Notes
 
 ## Connections
-- [[AgentShroud — System Overview]] - `contains` [EXTRACTED]
+- [[SSH Proxy Errors_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud__System_Overview
+#graphify/document #graphify/EXTRACTED #community/Community_1172

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Full System Flowchart.md"
+source_file: "docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md"
 type: "document"
-community: "Architecture Overview.md"
-location: "L129"
+community: "Community 1170"
+location: "L104"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_1170
 ---
 
 # Related Notes
 
 ## Connections
-- [[Full System Flowchart_1]] - `contains` [EXTRACTED]
+- [[MCP Proxy Errors_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/document #graphify/EXTRACTED #community/Community_1170

@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-22.md"
 type: "rationale"
-community: "upgrade-2026-09-21.md"
+community: "Community 108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/Community_108
 ---
 
 # Refuse to build with uncommitted changes in build context
@@ -15,4 +15,4 @@ tags:
 - [[sunday-upgrade-apply.sh]] - `rationale_for` [EXTRACTED]
 - [[upgrade-2026-09-22]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/rationale #graphify/EXTRACTED #community/Community_108

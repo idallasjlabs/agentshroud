@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-atlas/README.md"
+source_file: "docker/config/openclaw/skills/i-mnemosyne/README.md"
 type: "document"
-community: "Community 1666"
+community: "Community 1459"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1666
+  - community/Community_1459
 ---
 
 # Related Skills
 
 ## Connections
-- [[Atlas — Curriculum Architect_7]] - `contains` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1666
+#graphify/document #graphify/EXTRACTED #community/Community_1459

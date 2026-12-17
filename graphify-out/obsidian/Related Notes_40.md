@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/09 - Diagrams/Security Pipeline Flow.md"
+source_file: "docs/vault/05 - Dependencies/clamav.md"
 type: "document"
-community: "Security Pipeline Flow"
-location: "L117"
+community: "Community 1284"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Pipeline_Flow
+  - community/Community_1284
 ---
 
 # Related Notes
 
 ## Connections
-- [[Security Pipeline Flow_1]] - `contains` [EXTRACTED]
+- [[ClamAV]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Pipeline_Flow
+#graphify/document #graphify/EXTRACTED #community/Community_1284

@@ -1,17 +1,17 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
 type: "document"
-community: "auth.py"
+community: "Community 702"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/authpy
+  - community/Community_702
 ---
 
 # RateLimiter.check(client_id)
 
 ## Connections
-- [[Function Details_23]] - `contains` [EXTRACTED]
+- [[Function Details]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/authpy
+#graphify/document #graphify/EXTRACTED #community/Community_702

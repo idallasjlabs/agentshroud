@@ -1,19 +1,23 @@
 ---
-source_file: "gateway/security/prompt_protection.py"
+source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "run"
-location: "L39"
+community: "Community 0"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_0
 ---
 
 # RedactionResult
 
 ## Connections
-- [[dot-scan_response()_2]] - `calls` [EXTRACTED]
-- [[Result of scanning and redacting content.]] - `rationale_for` [EXTRACTED]
-- [[prompt_protection.py]] - `contains` [EXTRACTED]
+- [[._apply_enforcement()]] - `references` [EXTRACTED]
+- [[._sanitize_presidio()]] - `references` [EXTRACTED]
+- [[._sanitize_regex()]] - `references` [EXTRACTED]
+- [[.sanitize()]] - `references` [EXTRACTED]
+- [[PIIConfig]] - `uses` [INFERRED]
+- [[RedactionDetail]] - `uses` [INFERRED]
+- [[RedactionResult]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "FileIntegrityRecord"
+community: "Community 344"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileIntegrityRecord
+  - community/Community_344
 ---
 
 # Record of a file's integrity state.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FileIntegrityRecord]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileIntegrityRecord
+#graphify/rationale #graphify/EXTRACTED #community/Community_344

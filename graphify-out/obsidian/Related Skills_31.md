@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/skills/socrates/README.md"
+source_file: ".agents/skills/i-ti/README.md"
 type: "document"
-community: "Socrates — Dialogue Architect"
+community: "Community 977"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Community_977
 ---
 
 # Related Skills
 
 ## Connections
-- [[Socrates — Dialogue Architect]] - `contains` [EXTRACTED]
+- [[Technical Illustrator (TI)]] - `contains` [EXTRACTED]
+- [[Technical Illustrator (i-ti)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/document #graphify/EXTRACTED #community/Community_977

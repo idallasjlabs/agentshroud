@@ -1,19 +1,23 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "PermissionCheck"
+community: "Community 79"
 location: "L144"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PermissionCheck
+  - graphify/INFERRED
+  - community/Community_79
 ---
 
 # RateLimitEntry
 
 ## Connections
-- [[dot-check_rate_limit()]] - `calls` [EXTRACTED]
+- [[.check_rate_limit()]] - `calls` [EXTRACTED]
+- [[MCPProxyConfig]] - `uses` [INFERRED]
+- [[MCPServerConfig]] - `uses` [INFERRED]
+- [[PermissionLevel]] - `uses` [INFERRED]
+- [[RBACConfig_1]] - `uses` [INFERRED]
 - [[Track rate limit state for a tool+agent combo.]] - `rationale_for` [EXTRACTED]
 - [[mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionCheck
+#graphify/code #graphify/INFERRED #community/Community_79

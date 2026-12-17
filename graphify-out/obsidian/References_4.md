@@ -1,21 +1,17 @@
 ---
-source_file: ".llm_settings/docs/AI_TOOLS_CONFIGURATION_GUIDE.md"
+source_file: "skills/openclaw/himalaya/SKILL.md"
 type: "document"
-community: "References"
-location: "L674"
+community: "Community 786"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/References
+  - community/Community_786
 ---
 
 # References
 
 ## Connections
-- [[AI Tools Configuration Guide]] - `contains` [EXTRACTED]
-- [[Claude Code_1]] - `contains` [EXTRACTED]
-- [[Codex CLI]] - `contains` [EXTRACTED]
-- [[Gemini CLI]] - `contains` [EXTRACTED]
-- [[GitHub Copilot CLI]] - `contains` [EXTRACTED]
+- [[Himalaya Email CLI]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/References
+#graphify/document #graphify/EXTRACTED #community/Community_786

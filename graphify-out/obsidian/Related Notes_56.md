@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/httpx.md"
+source_file: "docs/vault/07 - Errors & Troubleshooting/Container Errors.md"
 type: "document"
-community: "httpx"
-location: "L42"
+community: "Community 1105"
+location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/httpx
+  - community/Community_1105
 ---
 
 # Related Notes
 
 ## Connections
-- [[httpx]] - `contains` [EXTRACTED]
+- [[Container Errors_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/httpx
+#graphify/document #graphify/EXTRACTED #community/Community_1105

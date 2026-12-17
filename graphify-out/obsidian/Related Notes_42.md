@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/ci-workflows.md"
+source_file: "docs/vault/05 - Dependencies/httpx.md"
 type: "document"
-community: "CI Workflows"
-location: "L47"
+community: "Community 1286"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CI_Workflows
+  - community/Community_1286
 ---
 
 # Related Notes
 
 ## Connections
-- [[CI Workflows]] - `contains` [EXTRACTED]
+- [[httpx_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CI_Workflows
+#graphify/document #graphify/EXTRACTED #community/Community_1286

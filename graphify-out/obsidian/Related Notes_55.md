@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/05 - Dependencies/fastapi.md"
+source_file: "docs/vault/07 - Errors & Troubleshooting/Auth Errors.md"
 type: "document"
-community: "FastAPI"
-location: "L46"
+community: "Community 1036"
+location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FastAPI
+  - community/Community_1036
 ---
 
 # Related Notes
 
 ## Connections
-- [[FastAPI_1]] - `contains` [EXTRACTED]
+- [[Auth Errors_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FastAPI
+#graphify/document #graphify/EXTRACTED #community/Community_1036

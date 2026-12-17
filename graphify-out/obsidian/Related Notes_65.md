@@ -1,18 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/All Environment Variables.md"
+source_file: "docs/vault/08 - Runbooks/Crash Recovery.md"
 type: "document"
-community: "All Environment Variables"
-location: "L114"
+community: "Community 495"
+location: "L197"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/All_Environment_Variables
+  - community/Community_495
 ---
 
 # Related Notes
 
 ## Connections
-- [[4. Environment Variables]] - `contains` [EXTRACTED]
-- [[All Environment Variables_1]] - `contains` [EXTRACTED]
+- [[Crash Recovery_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/All_Environment_Variables
+#graphify/document #graphify/EXTRACTED #community/Community_495

@@ -1,17 +1,17 @@
 ---
 source_file: "skills/custom/agentshroud-redteam/references/steve-hay-plan.md"
 type: "document"
-community: "agentshroud-blueteam/SKILL.md"
+community: "Community 334"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/agentshroud-blueteam/SKILLmd
+  - graphify/INFERRED
+  - community/Community_334
 ---
 
 # Red Team Assessment Plan (Steve Hay Plan, Red Team copy)
 
 ## Connections
+- [[SKILL_200]] - `references` [INFERRED]
 - [[STPA-Sec Methodology_1]] - `references` [EXTRACTED]
-- [[agentshroud-blueteamSKILL]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd
+#graphify/document #graphify/INFERRED #community/Community_334

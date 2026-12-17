@@ -1,21 +1,20 @@
 ---
-source_file: "docker/config/hermes/skills/i-sec-offense/README.md"
+source_file: "docker/config/openclaw/skills/i-sec-offense/README.md"
 type: "document"
-community: "Community 83"
+community: "Community 1480"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_1480
 ---
 
 # Red Team Adversarial Tester (SEC-OFFENSE)
 
 ## Connections
-- [[Purpose_186]] - `contains` [EXTRACTED]
+- [[Purpose_104]] - `contains` [EXTRACTED]
+- [[README_109]] - `contains` [EXTRACTED]
 - [[Related Skills_128]] - `contains` [EXTRACTED]
-- [[Usage_144]] - `contains` [EXTRACTED]
-- [[hermesskillsi-bsREADME]] - `contains` [EXTRACTED]
-- [[hermesskillsi-sec-offenseREADME]] - `contains` [EXTRACTED]
+- [[Usage_130]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_83
+#graphify/document #graphify/EXTRACTED #community/Community_1480

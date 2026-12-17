@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/03 - Configuration/docker-compose.yml.md"
+source_file: "docs/vault/02 - Modules/Other/text_control_center.py.md"
 type: "document"
-community: "docker-compose.yml"
-location: "L166"
+community: "Community 1379"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docker-composeyml
+  - community/Community_1379
 ---
 
 # Related Notes
 
 ## Connections
-- [[docker-compose.yml_1]] - `contains` [EXTRACTED]
+- [[text_control_center.py  agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/docker-composeyml
+#graphify/document #graphify/EXTRACTED #community/Community_1379

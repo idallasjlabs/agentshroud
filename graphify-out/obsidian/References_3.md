@@ -1,17 +1,17 @@
 ---
-source_file: "skills/openclaw/1password/SKILL.md"
+source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "1Password CLI"
-location: "L29"
+community: "Community 222"
+location: "L329"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1Password_CLI
+  - community/Community_222
 ---
 
 # References
 
 ## Connections
-- [[1Password CLI]] - `contains` [EXTRACTED]
+- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1Password_CLI
+#graphify/document #graphify/EXTRACTED #community/Community_222
