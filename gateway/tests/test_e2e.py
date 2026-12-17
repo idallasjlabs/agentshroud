@@ -80,8 +80,12 @@ async def test_forward_pii_sanitized_and_ledger_entry(client):
         },
         headers=AUTH,
     )
-    assert resp.status_code in (200, 201)
+    # No agent runs in this test, so delivery fails: 502 with the ledgered,
+    # sanitized record (never a 201 that claims delivery).
+    assert resp.status_code in (201, 502)
     body = resp.json()
+    if resp.status_code == 502:
+        assert body["delivered"] is False
 
     # PII should be redacted
     assert "555-123-4567" not in body.get("sanitized_content", body.get("content", ""))
