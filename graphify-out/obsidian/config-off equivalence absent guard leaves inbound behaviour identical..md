@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "rationale"
-community: "RateLimitGuard"
+community: "Community 154"
 location: "L288"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/Community_154
 ---
 
 # config-off equivalence: absent guard leaves inbound behaviour identical.
 
 ## Connections
-- [[test_pipeline_no_guard_is_unchanged()]] - `rationale_for` [EXTRACTED]
+- [[test_pipeline_no_guard_is_unchanged()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/rationale #graphify/EXTRACTED #community/Community_154

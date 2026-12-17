@@ -1,19 +1,19 @@
 ---
-source_file: "gateway/tests/test_privacy_policy.py"
+source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "PrivacyPolicyEnforcer"
-location: "L56"
+community: "Community 9"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrivacyPolicyEnforcer
+  - community/Community_9
 ---
 
 # enforcer()
 
 ## Connections
-- [[PrivacyPolicyEnforcer]] - `uses` [INFERRED]
-- [[fixture_120]] - `references` [EXTRACTED]
-- [[test_privacy_policy.py]] - `contains` [EXTRACTED]
+- [[ToolACLConfig]] - `calls` [EXTRACTED]
+- [[ToolACLEnforcer]] - `calls` [EXTRACTED]
+- [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer
+#graphify/code #graphify/EXTRACTED #community/Community_9

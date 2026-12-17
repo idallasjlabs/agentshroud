@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
 type: "document"
-community: "Community 784"
+community: "Community 912"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_784
+  - community/Community_912
 ---
 
 # config.py
@@ -22,4 +22,4 @@ tags:
 - [[Rootless Resolution Table]] - `contains` [EXTRACTED]
 - [[config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_784
+#graphify/document #graphify/EXTRACTED #community/Community_912

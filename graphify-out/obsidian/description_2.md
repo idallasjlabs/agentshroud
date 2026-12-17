@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-browser/package.json"
-type: "code"
-community: "openclaw/skills/i-browser/package.json"
-location: "L4"
+source_file: "docs/vault/04 - Environment Variables/ANTHROPIC_BASE_URL.md"
+type: "document"
+community: "Community 1103"
+location: "L11"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-browser/packagejson
+  - community/Community_1103
 ---
 
-# description
+# Description
 
 ## Connections
-- [[openclawskillsi-browserpackage.json]] - `contains` [EXTRACTED]
+- [[ANTHROPIC_BASE_URL_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-browser/packagejson
+#graphify/document #graphify/EXTRACTED #community/Community_1103

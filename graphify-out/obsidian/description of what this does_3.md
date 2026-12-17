@@ -1,21 +1,21 @@
 ---
 source_file: ".github/agents/i-athena.agent.md"
 type: "document"
-community: "Community 1115"
+community: "Community 937"
 location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1115
+  - community/Community_937
 ---
 
 # <description of what this does>
 
 ## Connections
-- [[Quality Checklist_13]] - `contains` [EXTRACTED]
-- [[System Prompt_7]] - `contains` [EXTRACTED]
-- [[User Prompt Template_6]] - `contains` [EXTRACTED]
+- [[Quality Checklist_28]] - `contains` [EXTRACTED]
+- [[System Prompt_24]] - `contains` [EXTRACTED]
+- [[User Prompt Template_12]] - `contains` [EXTRACTED]
 - [[cheatsheet_3]] - `contains` [EXTRACTED]
 - [[i-athena.agent]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1115
+#graphify/document #graphify/EXTRACTED #community/Community_937

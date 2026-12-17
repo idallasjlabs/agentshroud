@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/package.json"
-type: "code"
-community: "browser/package.json"
-location: "L4"
+source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md"
+type: "document"
+community: "Community 1272"
+location: "L11"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/browser/packagejson
+  - community/Community_1272
 ---
 
-# description
+# Description
 
 ## Connections
-- [[browserpackage.json]] - `contains` [EXTRACTED]
+- [[AGENTSHROUD_CONFIG_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser/packagejson
+#graphify/document #graphify/EXTRACTED #community/Community_1272

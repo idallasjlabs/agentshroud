@@ -1,25 +1,18 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
-type: "document"
-community: "config.py"
-location: "L10"
+source_file: "gateway/runtime/config.py"
+type: "code"
+community: "Community 969"
+location: "L1"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/configpy
+  - community/Community_969
 ---
 
 # config.py
 
 ## Connections
-- [[Configuration  Environment Variables_3]] - `contains` [EXTRACTED]
-- [[Environment Variables]] - `contains` [EXTRACTED]
-- [[Function Details_4]] - `contains` [EXTRACTED]
-- [[Key Classes  Functions_4]] - `contains` [EXTRACTED]
-- [[Purpose_4]] - `contains` [EXTRACTED]
-- [[Related_4]] - `contains` [EXTRACTED]
-- [[Responsibilities_4]] - `contains` [EXTRACTED]
-- [[Rootless Resolution Table]] - `contains` [EXTRACTED]
-- [[config.py]] - `contains` [EXTRACTED]
+- [[RuntimeConfig]] - `contains` [EXTRACTED]
+- [[api.py]] - `imports_from` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_969

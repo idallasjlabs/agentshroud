@@ -12,15 +12,12 @@ tags:
 # execute_killswitch()
 
 ## Connections
-- [[.from_env()_1]] - `calls` [EXTRACTED]
 - [[KillSwitchError]] - `calls` [EXTRACTED]
-- [[Perform a kill switch action against the container engine. Shared by ``POST…]] - `rationale_for` [EXTRACTED]
-- [[RuntimeConfig]] - `uses` [INFERRED]
+- [[Perform a kill switch action against the container engine.      Shared by ``POST]] - `rationale_for` [EXTRACTED]
 - [[_bot_service_names()]] - `calls` [EXTRACTED]
 - [[_get_engine()]] - `calls` [EXTRACTED]
-- [[_run_killswitch()]] - `indirect_call` [INFERRED]
-- [[api.py_2]] - `contains` [EXTRACTED]
-- [[killswitch()_1]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `imports` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
+- [[killswitch()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

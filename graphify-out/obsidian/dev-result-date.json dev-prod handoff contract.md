@@ -1,11 +1,11 @@
 ---
 source_file: "reports/upgrade-2026-09-21.md"
 type: "concept"
-community: "upgrade-2026-09-21.md"
+community: "Community 108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/upgrade-2026-09-21md
+  - community/Community_108
 ---
 
 # dev-result-<date>.json dev->prod handoff contract
@@ -22,4 +22,4 @@ tags:
 - [[upgrade-2026-09-27]] - `references` [EXTRACTED]
 - [[upgrade-2026-10-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/upgrade-2026-09-21md
+#graphify/concept #graphify/EXTRACTED #community/Community_108

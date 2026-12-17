@@ -1,18 +1,17 @@
 ---
-source_file: "config/inbound-edge/schema.json"
+source_file: "opencode.json"
 type: "code"
-community: "properties"
-location: "L14"
+community: "Community 143"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/properties
+  - community/Community_143
 ---
 
 # enabled
 
 ## Connections
-- [[properties_2]] - `contains` [EXTRACTED]
-- [[type_21]] - `contains` [EXTRACTED]
+- [[devonthink_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/properties
+#graphify/code #graphify/EXTRACTED #community/Community_143

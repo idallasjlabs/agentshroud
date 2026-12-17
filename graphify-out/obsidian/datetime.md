@@ -1,19 +1,18 @@
 ---
-source_file: ""
+source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "code"
-community: "export-email-reports.py"
+community: "Community 296"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/export-email-reportspy
+  - community/Community_296
 ---
 
 # datetime
 
 ## Connections
-- [[_parse_since()]] - `references` [EXTRACTED]
-- [[_report_date()]] - `references` [EXTRACTED]
-- [[export-email-reports.py]] - `imports_from` [EXTRACTED]
-- [[export_bot()]] - `references` [EXTRACTED]
+- [[build_weekly_summary()]] - `references` [EXTRACTED]
+- [[jira_weekly_review.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/export-email-reportspy
+#graphify/code #graphify/EXTRACTED #community/Community_296

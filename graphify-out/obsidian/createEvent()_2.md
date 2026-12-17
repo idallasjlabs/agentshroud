@@ -1,18 +1,18 @@
 ---
 source_file: "docker/config/openclaw/skills/i-icloud/scripts/calendar.js"
 type: "code"
-community: "openclaw/skills/i-icloud/scripts/calendar.js"
+community: "Community 1057"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/openclaw/skills/i-icloud/scripts/calendarjs
+  - community/Community_1057
 ---
 
 # createEvent()
 
 ## Connections
+- [[calendar.js_2]] - `contains` [EXTRACTED]
 - [[makeRequest()_2]] - `calls` [EXTRACTED]
-- [[openclawskillsi-icloudscriptscalendar.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-icloud/scripts/calendarjs
+#graphify/code #graphify/EXTRACTED #community/Community_1057

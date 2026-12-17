@@ -1,21 +1,21 @@
 ---
 source_file: ".cursor/agents/athena.md"
 type: "document"
-community: "Community 1065"
+community: "Community 941"
 location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1065
+  - community/Community_941
 ---
 
 # <description of what this does>
 
 ## Connections
-- [[.cursoragentsathena]] - `contains` [EXTRACTED]
-- [[Quality Checklist_12]] - `contains` [EXTRACTED]
-- [[System Prompt_6]] - `contains` [EXTRACTED]
-- [[User Prompt Template_5]] - `contains` [EXTRACTED]
+- [[Quality Checklist_19]] - `contains` [EXTRACTED]
+- [[System Prompt_16]] - `contains` [EXTRACTED]
+- [[User Prompt Template_8]] - `contains` [EXTRACTED]
+- [[athena_1]] - `contains` [EXTRACTED]
 - [[cheatsheet_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1065
+#graphify/document #graphify/EXTRACTED #community/Community_941

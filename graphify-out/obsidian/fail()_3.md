@@ -1,18 +1,19 @@
 ---
-source_file: "tests/startup_smoke/test_sunday_prompt_unattended.sh"
+source_file: "scripts/check-vendor-compat.sh"
 type: "code"
-community: "test_sunday_prompt_unattended.sh"
-location: "L12"
+community: "Community 113"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_sunday_prompt_unattendedsh
+  - community/Community_113
 ---
 
 # fail()
 
 ## Connections
-- [[test_sunday_prompt_unattended.sh]] - `defines` [EXTRACTED]
-- [[test_sunday_prompt_unattended.sh script]] - `calls` [EXTRACTED]
+- [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
+- [[check_hermes()]] - `calls` [EXTRACTED]
+- [[check_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_sunday_prompt_unattendedsh
+#graphify/code #graphify/EXTRACTED #community/Community_113

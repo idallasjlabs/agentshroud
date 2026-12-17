@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/deployment-mode.sh"
 type: "code"
-community: "Community 902"
+community: "Community 1204"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_902
+  - community/Community_1204
 ---
 
 # deployment_runs_edge()
@@ -14,6 +14,5 @@ tags:
 ## Connections
 - [[deployment-mode.sh]] - `defines` [EXTRACTED]
 - [[deployment_profile_flags()]] - `calls` [EXTRACTED]
-- [[post-deploy-check.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_902
+#graphify/code #graphify/EXTRACTED #community/Community_1204

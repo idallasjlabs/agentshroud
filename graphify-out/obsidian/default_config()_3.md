@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_file_sandbox.py"
 type: "code"
-community: "FileSandbox"
+community: "Community 52"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/Community_52
 ---
 
 # default_config()
 
 ## Connections
-- [[FileSandboxConfig]] - `uses` [INFERRED]
-- [[fixture_105]] - `references` [EXTRACTED]
+- [[FileSandboxConfig]] - `calls` [EXTRACTED]
 - [[test_file_sandbox.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/Community_52

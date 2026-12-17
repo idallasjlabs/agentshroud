@@ -1,12 +1,12 @@
 ---
 source_file: ".opencode/agents/daedalus.md"
 type: "document"
-community: "Community 1921"
+community: "Community 1018"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1921
+  - community/Community_1018
 ---
 
 # daedalus.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Daedalus — Concept Illustrator_6]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1921
+#graphify/document #graphify/EXTRACTED #community/Community_1018

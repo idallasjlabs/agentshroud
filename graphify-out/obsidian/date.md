@@ -1,16 +1,18 @@
 ---
-source_file: ""
+source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "EnvelopeSigner"
+community: "Community 54"
+location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnvelopeSigner
+  - community/Community_54
 ---
 
 # date
 
 ## Connections
-- [[dot-__init__()_30]] - `references` [EXTRACTED]
+- [[.__init__()_22]] - `references` [EXTRACTED]
+- [[EnvelopeSigner_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EnvelopeSigner
+#graphify/code #graphify/EXTRACTED #community/Community_54

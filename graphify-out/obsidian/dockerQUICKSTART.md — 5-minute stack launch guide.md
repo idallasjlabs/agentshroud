@@ -1,13 +1,13 @@
 ---
 source_file: "docker/QUICKSTART.md"
 type: "document"
-community: "docker/QUICKSTART.md — 5-minute stack launch guide"
+community: "Community 2568"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docker/QUICKSTARTmd__5-minute_stack_launch_guide
+  - community/Community_2568
 ---
 
 # docker/QUICKSTART.md — 5-minute stack launch guide
 
-#graphify/document #graphify/EXTRACTED #community/docker/QUICKSTARTmd__5-minute_stack_launch_guide
+#graphify/document #graphify/EXTRACTED #community/Community_2568
