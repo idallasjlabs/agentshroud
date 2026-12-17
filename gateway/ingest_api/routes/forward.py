@@ -613,6 +613,7 @@ async def forward_content(request: ForwardRequest, req: Request, auth: AuthRequi
     # Step 3: Forward to agent
     forwarded_to = target.name
     agent_response = None
+    forward_error: Optional[str] = None
     try:
         agent_response = await app_state.router.forward_to_agent(
             target=target,
@@ -628,9 +629,11 @@ async def forward_content(request: ForwardRequest, req: Request, auth: AuthRequi
         logger.debug(f"agent_response type={type(agent_response).__name__}")
 
     except ForwardError as e:
-        # Agent offline - log but continue (graceful degradation)
+        # Not delivered. The content is still ledgered below, but the caller
+        # gets 502 (not 201) so a failed delivery never reads as success.
         logger.warning(f"Forward failed: {e}. Content logged but not delivered.")
         forwarded_to = f"{target.name} (offline)"
+        forward_error = str(e)
 
     # Step 4: Record in ledger
     try:
@@ -691,6 +694,11 @@ async def forward_content(request: ForwardRequest, req: Request, auth: AuthRequi
         "audit_hash": audit_hash or None,
         "prompt_score": prompt_score if prompt_score > 0.0 else None,
     }
+    if forward_error is not None:
+        return JSONResponse(
+            status_code=status.HTTP_502_BAD_GATEWAY,
+            content={**response_data, "delivered": False, "error": forward_error},
+        )
 
     # Include agent response if available
     if agent_response:

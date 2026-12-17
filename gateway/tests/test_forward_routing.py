@@ -557,3 +557,19 @@ class TestOwnerTrustElevation:
             "Spoofed owner ID without a trusted header must NOT receive FULL trust; "
             f"got {captor.captured_trust_levels[-1]}"
         )
+
+
+def test_example_openclaw_hostname_matches_compose_container_hostname():
+    # Prod 2026-12-17: hostname "agentshroud" does not resolve on agentshroud-isolated;
+    # the OpenClaw container's hostname is agentshroud-openclaw.
+    from pathlib import Path
+
+    import yaml
+
+    root = Path(__file__).resolve().parents[2]
+    example = yaml.safe_load((root / "agentshroud.yaml.example").read_text())
+    compose = yaml.safe_load((root / "docker" / "docker-compose.yml").read_text())
+    compose_hostnames = {
+        svc.get("hostname") for svc in compose["services"].values() if svc.get("hostname")
+    }
+    assert example["bots"]["openclaw"]["hostname"] in compose_hostnames

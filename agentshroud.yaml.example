@@ -158,7 +158,7 @@ bots:
   openclaw:
     name: "OpenClaw"
     runtime: node
-    hostname: agentshroud          # Docker service hostname (matches docker-compose.yml)
+    hostname: agentshroud-openclaw # container hostname on agentshroud-isolated (docker-compose.yml)
     port: 18789
     health_path: /health
     chat_path: /chat

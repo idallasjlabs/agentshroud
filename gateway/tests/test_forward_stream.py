@@ -488,3 +488,56 @@ def test_forward_stream_ledger_failure_still_emits_done_event():
     done_events = [e for e in events if e.get("done")]
     assert len(done_events) == 1
     assert done_events[0]["id"] == "ledger-unavailable"
+
+
+# ── /forward (non-streaming) must not report success when nothing was delivered ──
+
+
+def _post_forward(mock_state, content="hi"):
+    from fastapi.testclient import TestClient
+
+    from gateway.ingest_api.main import app
+    from gateway.ingest_api.main import auth_dep as main_auth_dep
+    from gateway.ingest_api.routes.forward import auth_dep as forward_auth_dep
+
+    with patch("gateway.ingest_api.routes.forward.app_state", mock_state):
+        app.dependency_overrides[main_auth_dep] = lambda: None
+        app.dependency_overrides[forward_auth_dep] = lambda: None
+        try:
+            client = TestClient(app, raise_server_exceptions=True)
+            return client.post(
+                "/forward", json={"content": content, "source": "shortcut", "content_type": "text"}
+            )
+        finally:
+            app.dependency_overrides.clear()
+
+
+def test_forward_undelivered_returns_502_and_still_records_ledger():
+    # Prod 2026-12-17: "Ask OpenClaw" got 201 while the agent was unreachable.
+    from gateway.ingest_api.router import ForwardError
+
+    mock_state = _make_stream_app_state([])
+    mock_state.router.forward_to_agent = AsyncMock(
+        side_effect=ForwardError("Agent hermes offline. Content saved to ledger.")
+    )
+
+    resp = _post_forward(mock_state)
+
+    assert resp.status_code == 502
+    body = resp.json()
+    assert body["delivered"] is False
+    assert body["forwarded_to"] == "hermes (offline)"
+    assert body["id"] == "ledger-id"
+    assert "offline" in body["error"]
+    mock_state.ledger.record.assert_awaited_once()
+    assert mock_state.ledger.record.await_args.kwargs["forwarded_to"] == "hermes (offline)"
+
+
+def test_forward_delivered_returns_201():
+    mock_state = _make_stream_app_state([])
+    mock_state.router.forward_to_agent = AsyncMock(return_value="Hello there.")
+
+    resp = _post_forward(mock_state)
+
+    assert resp.status_code == 201
+    assert resp.json()["forwarded_to"] == "hermes"
