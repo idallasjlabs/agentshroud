@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_colima_firewall_route.py"
 type: "code"
-community: "test_colima_firewall_route.py"
+community: "Community 926"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_colima_firewall_routepy
+  - community/Community_926
 ---
 
 # test_probes_col0_even_without_a_default_route_on_it()
 
 ## Connections
-- [[_active()_1]] - `calls` [EXTRACTED]
-- [[run()_7]] - `calls` [EXTRACTED]
+- [[_active()]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[test_colima_firewall_route.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_colima_firewall_routepy
+#graphify/code #graphify/EXTRACTED #community/Community_926

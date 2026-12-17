@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "make_event"
+community: "Community 298"
 location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_298
 ---
 
 # test_manage_scan_all_endpoint()
 
 ## Connections
-- [[asyncio_39]] - `references` [EXTRACTED]
-- [[run_clamscan()]] - `contains` [EXTRACTED]
-- [[run_trivy_scan()_1]] - `contains` [EXTRACTED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_298

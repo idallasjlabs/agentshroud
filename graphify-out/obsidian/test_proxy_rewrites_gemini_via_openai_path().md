@@ -1,22 +1,19 @@
 ---
 source_file: "gateway/tests/test_gemini_via_openai_path.py"
 type: "code"
-community: "test_proxy_gemini_translation_failure_falls_through_gracefully"
+community: "Community 30"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_proxy_gemini_translation_failure_falls_through_gracefully
+  - community/Community_30
 ---
 
 # test_proxy_rewrites_gemini_via_openai_path()
 
 ## Connections
-- [[LLMProxy]] - `uses` [INFERRED]
-- [[The combined path v1chatcompletions with model=gemini- must end up POSTing…]] - `rationale_for` [EXTRACTED]
-- [[asyncio_10]] - `references` [EXTRACTED]
-- [[fake_open()]] - `indirect_call` [INFERRED]
-- [[mock_forward()_1]] - `indirect_call` [INFERRED]
+- [[LLMProxy]] - `calls` [EXTRACTED]
+- [[The combined path v1chatcompletions with model=gemini- must end     up POST]] - `rationale_for` [EXTRACTED]
 - [[test_gemini_via_openai_path.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_proxy_gemini_translation_failure_falls_through_gracefully
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "_is_op_reference_allowed"
+community: "Community 303"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_is_op_reference_allowed
+  - community/Community_303
 ---
 
 # test_op_proxy.py
@@ -15,10 +15,9 @@ tags:
 - [[TestIsOpReferenceAllowed]] - `contains` [EXTRACTED]
 - [[TestOpProxyEndpoint]] - `contains` [EXTRACTED]
 - [[TestOpRefAllowlistCoverage]] - `contains` [EXTRACTED]
-- [[Tests for POST credentialsop-proxy endpoint (P2 credential isolation).]] - `rationale_for` [EXTRACTED]
 - [[_is_op_reference_allowed()]] - `imports` [EXTRACTED]
-- [[auth_dep()_4]] - `imports` [EXTRACTED]
-- [[client()_9]] - `contains` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
+- [[auth_dep()]] - `imports` [EXTRACTED]
+- [[client()_12]] - `contains` [EXTRACTED]
+- [[test_podcastindex_allowlist_is_exact_fields_only()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_is_op_reference_allowed
+#graphify/code #graphify/EXTRACTED #community/Community_303

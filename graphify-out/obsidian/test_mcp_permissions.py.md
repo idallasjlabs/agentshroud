@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "PermissionLevel"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PermissionLevel
+  - community/Community_82
 ---
 
 # test_mcp_permissions.py
@@ -23,12 +23,9 @@ tags:
 - [[TestRateLimiting_1]] - `contains` [EXTRACTED]
 - [[TestServerAccess]] - `contains` [EXTRACTED]
 - [[TestToolPermission]] - `contains` [EXTRACTED]
-- [[TestTrustLevels_1]] - `contains` [EXTRACTED]
+- [[TestTrustLevels]] - `contains` [EXTRACTED]
 - [[TestTrustMapping]] - `contains` [EXTRACTED]
-- [[Tests for MCP permission system.]] - `rationale_for` [EXTRACTED]
-- [[config()_3]] - `contains` [EXTRACTED]
-- [[mcp_config.py_2]] - `imports_from` [EXTRACTED]
-- [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
-- [[mgr()_2]] - `contains` [EXTRACTED]
+- [[config()_2]] - `contains` [EXTRACTED]
+- [[mgr()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PermissionLevel
+#graphify/code #graphify/EXTRACTED #community/Community_82

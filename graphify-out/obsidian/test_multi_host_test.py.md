@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "test_multi_host_test.py"
+community: "Community 877"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_multi_host_testpy
+  - community/Community_877
 ---
 
 # test_multi_host_test.py
@@ -16,9 +16,9 @@ tags:
 - [[HostStatus]] - `imports` [EXTRACTED]
 - [[MultiHostResult]] - `imports` [EXTRACTED]
 - [[TestBuildSshArgv]] - `contains` [EXTRACTED]
-- [[TestClassify_1]] - `contains` [EXTRACTED]
+- [[TestClassify]] - `contains` [EXTRACTED]
 - [[TestHostResult]] - `contains` [EXTRACTED]
-- [[TestMain_1]] - `contains` [EXTRACTED]
+- [[TestMain]] - `contains` [EXTRACTED]
 - [[TestMultiHostResultProperties]] - `contains` [EXTRACTED]
 - [[TestParseHosts]] - `contains` [EXTRACTED]
 - [[TestParserAndCommandResolution]] - `contains` [EXTRACTED]
@@ -26,18 +26,16 @@ tags:
 - [[TestSshRunner]] - `contains` [EXTRACTED]
 - [[TestTail]] - `contains` [EXTRACTED]
 - [[TestWrapperSubprocess]] - `contains` [EXTRACTED]
-- [[Tests for multi_host_test — host parsing + result aggregation (no real SSH).]] - `rationale_for` [EXTRACTED]
 - [[_fake_runner()]] - `contains` [EXTRACTED]
 - [[_run_wrapper()]] - `contains` [EXTRACTED]
 - [[_write_exec()]] - `contains` [EXTRACTED]
 - [[build_parser()]] - `imports` [EXTRACTED]
 - [[build_ssh_argv()]] - `imports` [EXTRACTED]
-- [[classify()_1]] - `imports` [EXTRACTED]
-- [[main()_35]] - `imports` [EXTRACTED]
-- [[multi_host_test.py]] - `imports_from` [EXTRACTED]
+- [[classify()]] - `imports` [EXTRACTED]
+- [[main()_16]] - `imports` [EXTRACTED]
 - [[parse_hosts()]] - `imports` [EXTRACTED]
 - [[run_multi_host()]] - `imports` [EXTRACTED]
 - [[ssh_runner()]] - `imports` [EXTRACTED]
-- [[tail()]] - `imports` [EXTRACTED]
+- [[tail()_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_multi_host_testpy
+#graphify/code #graphify/EXTRACTED #community/Community_877

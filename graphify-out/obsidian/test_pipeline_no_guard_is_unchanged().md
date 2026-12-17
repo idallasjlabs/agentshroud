@@ -1,21 +1,19 @@
 ---
-source_file: "gateway/tests/test_rate_limit_guard.py"
+source_file: "gateway/tests/test_data_exfil_volume_guard.py"
 type: "code"
-community: "RateLimitGuard"
-location: "L287"
+community: "Community 153"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/RateLimitGuard
+  - community/Community_153
 ---
 
 # test_pipeline_no_guard_is_unchanged()
 
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
-- [[SecurityPipeline]] - `uses` [INFERRED]
-- [[asyncio_21]] - `references` [EXTRACTED]
-- [[config-off equivalence absent guard leaves inbound behaviour identical.]] - `rationale_for` [EXTRACTED]
-- [[test_rate_limit_guard.py]] - `contains` [EXTRACTED]
+- [[SecurityPipeline]] - `calls` [EXTRACTED]
+- [[test_data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/RateLimitGuard
+#graphify/code #graphify/EXTRACTED #community/Community_153

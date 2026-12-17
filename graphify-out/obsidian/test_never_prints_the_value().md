@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_setup_store_one_cli.py"
 type: "code"
-community: "test_setup_store_one_cli.py"
+community: "Community 1110"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_setup_store_one_clipy
+  - community/Community_1110
 ---
 
 # test_never_prints_the_value()
 
 ## Connections
-- [[_run()_1]] - `calls` [EXTRACTED]
+- [[_run()_4]] - `calls` [EXTRACTED]
 - [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy
+#graphify/code #graphify/EXTRACTED #community/Community_1110

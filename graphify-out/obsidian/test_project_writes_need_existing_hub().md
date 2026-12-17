@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "test_edge_obsidian_vault.py"
+community: "Community 74"
 location: "L534"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_obsidian_vaultpy
+  - community/Community_74
 ---
 
 # test_project_writes_need_existing_hub()
 
 ## Connections
 - [[FakeVault]] - `calls` [EXTRACTED]
-- [[_run()_14]] - `calls` [EXTRACTED]
+- [[_run()_3]] - `calls` [EXTRACTED]
 - [[_vault()]] - `calls` [EXTRACTED]
 - [[test_edge_obsidian_vault.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_obsidian_vaultpy
+#graphify/code #graphify/EXTRACTED #community/Community_74

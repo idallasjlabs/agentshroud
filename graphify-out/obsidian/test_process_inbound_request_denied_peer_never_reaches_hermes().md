@@ -1,24 +1,21 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 58"
 location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_58
 ---
 
 # test_process_inbound_request_denied_peer_never_reaches_hermes()
 
 ## Connections
-- [[dot-from_dict()_9]] - `calls` [EXTRACTED]
-- [[A2APolicyConfig]] - `uses` [INFERRED]
-- [[A2APolicyEngine]] - `uses` [INFERRED]
-- [[A2AProxy]] - `uses` [INFERRED]
-- [[_StubForwarder_1]] - `references` [EXTRACTED]
-- [[_jsonrpc()]] - `calls` [EXTRACTED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[A2APolicyEngine_3]] - `calls` [EXTRACTED]
+- [[A2AProxy_1]] - `calls` [EXTRACTED]
+- [[_StubForwarder]] - `references` [EXTRACTED]
+- [[_jsonrpc()_1]] - `calls` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/Community_58

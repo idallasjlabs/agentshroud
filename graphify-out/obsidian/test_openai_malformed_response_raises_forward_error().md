@@ -1,23 +1,19 @@
 ---
 source_file: "gateway/tests/test_router_openai_translation.py"
 type: "code"
-community: "AgentTarget"
+community: "Community 2"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/Community_2
 ---
 
 # test_openai_malformed_response_raises_forward_error()
 
 ## Connections
-- [[AgentTarget]] - `uses` [INFERRED]
-- [[ForwardError]] - `uses` [INFERRED]
+- [[AgentTarget]] - `calls` [EXTRACTED]
 - [[Malformed OpenAI response (missing choices) raises ForwardError, not KeyError.]] - `rationale_for` [EXTRACTED]
-- [[asyncio_31]] - `references` [EXTRACTED]
-- [[mock_post()_3]] - `contains` [EXTRACTED]
-- [[mock_post()_6]] - `indirect_call` [INFERRED]
 - [[test_router_openai_translation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentTarget
+#graphify/code #graphify/EXTRACTED #community/Community_2

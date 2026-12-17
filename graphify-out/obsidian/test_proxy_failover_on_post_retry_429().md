@@ -1,21 +1,19 @@
 ---
 source_file: "gateway/tests/test_rate_limit_failover.py"
 type: "code"
-community: "is_quota_exhausted"
+community: "Community 1226"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/is_quota_exhausted
+  - community/Community_1226
 ---
 
 # test_proxy_failover_on_post_retry_429()
 
 ## Connections
 - [[A 429 that escaped the retry loop must trigger local failover.]] - `rationale_for` [EXTRACTED]
-- [[LLMProxy]] - `uses` [INFERRED]
-- [[asyncio_69]] - `references` [EXTRACTED]
-- [[mock_forward()_5]] - `indirect_call` [INFERRED]
+- [[LLMProxy]] - `calls` [EXTRACTED]
 - [[test_rate_limit_failover.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/is_quota_exhausted
+#graphify/code #graphify/EXTRACTED #community/Community_1226

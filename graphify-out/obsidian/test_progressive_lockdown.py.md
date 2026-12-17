@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "test_progressive_lockdown.py"
+community: "Community 358"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_progressive_lockdownpy
+  - community/Community_358
 ---
 
 # test_progressive_lockdown.py
@@ -16,12 +16,12 @@ tags:
 - [[FakePipelineResult]] - `contains` [EXTRACTED]
 - [[FakeRBAC]] - `contains` [EXTRACTED]
 - [[FalcoAlertWatcher]] - `imports` [EXTRACTED]
-- [[LockdownLevel]] - `imports` [EXTRACTED]
+- [[LockdownLevel_1]] - `imports` [EXTRACTED]
 - [[PassthroughPipeline]] - `contains` [EXTRACTED]
 - [[ProgressiveLockdown]] - `imports` [EXTRACTED]
 - [[TelegramAPIProxy]] - `imports` [EXTRACTED]
 - [[TestCollabLockdownNotifications]] - `contains` [EXTRACTED]
-- [[TestConcurrency_1]] - `contains` [EXTRACTED]
+- [[TestConcurrency]] - `contains` [EXTRACTED]
 - [[TestDecay]] - `contains` [EXTRACTED]
 - [[TestEscalateTo]] - `contains` [EXTRACTED]
 - [[TestLifespanWiring]] - `contains` [EXTRACTED]
@@ -31,13 +31,9 @@ tags:
 - [[TestSuspendedDropNotice]] - `contains` [EXTRACTED]
 - [[TestTelegramProxyInjection]] - `contains` [EXTRACTED]
 - [[TestUnlockCommand]] - `contains` [EXTRACTED]
-- [[Tests for progressive lockdown UX fixes. Covers 1. ProgressiveLockdown unit…]] - `rationale_for` [EXTRACTED]
 - [[_make_proxy()_1]] - `contains` [EXTRACTED]
 - [[_make_update()]] - `contains` [EXTRACTED]
 - [[_wrap()]] - `contains` [EXTRACTED]
-- [[asyncio_7]] - `imports` [EXTRACTED]
-- [[ingest_apimain.py]] - `imports_from` [EXTRACTED]
-- [[progressive_lockdown.py]] - `imports_from` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_progressive_lockdownpy
+#graphify/code #graphify/EXTRACTED #community/Community_358

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: "run"
+community: "Community 120"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run
+  - community/Community_120
 ---
 
 # test_prompt_protection.py
@@ -14,9 +14,7 @@ tags:
 ## Connections
 - [[PromptProtection]] - `imports` [EXTRACTED]
 - [[TestPromptProtection]] - `contains` [EXTRACTED]
-- [[Tests for System Prompt Protection module.]] - `rationale_for` [EXTRACTED]
 - [[prompt_protection()]] - `contains` [EXTRACTED]
-- [[prompt_protection.py]] - `imports_from` [EXTRACTED]
 - [[sample_protected_content()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run
+#graphify/code #graphify/EXTRACTED #community/Community_120

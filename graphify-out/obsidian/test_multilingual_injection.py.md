@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multilingual_injection.py"
 type: "code"
-community: "TestMultilingualInjection"
+community: "Community 158"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMultilingualInjection
+  - community/Community_158
 ---
 
 # test_multilingual_injection.py
@@ -14,7 +14,5 @@ tags:
 ## Connections
 - [[PromptGuard]] - `imports` [EXTRACTED]
 - [[TestMultilingualInjection]] - `contains` [EXTRACTED]
-- [[Tests for multilingual prompt injection detection.]] - `rationale_for` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMultilingualInjection
+#graphify/code #graphify/EXTRACTED #community/Community_158

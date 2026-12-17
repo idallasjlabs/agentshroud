@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "make_event"
+community: "Community 298"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Community_298
 ---
 
 # test_manage_egress_pending_endpoint_includes_summary()
 
 ## Connections
-- [[asyncio_39]] - `references` [EXTRACTED]
-- [[cleanup_expired()]] - `contains` [EXTRACTED]
-- [[get_pending_requests()]] - `contains` [EXTRACTED]
 - [[test_soc_egress_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Community_298

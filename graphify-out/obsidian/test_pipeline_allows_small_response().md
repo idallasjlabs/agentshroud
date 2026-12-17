@@ -1,22 +1,21 @@
 ---
 source_file: "gateway/tests/test_data_exfil_volume_guard.py"
 type: "code"
-community: "DataExfilVolumeGuard"
+community: "Community 153"
 location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DataExfilVolumeGuard
+  - community/Community_153
 ---
 
 # test_pipeline_allows_small_response()
 
 ## Connections
 - [[AsyncMock]] - `calls` [INFERRED]
-- [[DataExfilVolumeConfig]] - `uses` [INFERRED]
-- [[DataExfilVolumeGuard]] - `uses` [INFERRED]
-- [[_make_pipeline()_3]] - `calls` [EXTRACTED]
-- [[asyncio_27]] - `references` [EXTRACTED]
+- [[DataExfilVolumeConfig]] - `calls` [EXTRACTED]
+- [[DataExfilVolumeGuard]] - `calls` [EXTRACTED]
+- [[_make_pipeline()_1]] - `calls` [EXTRACTED]
 - [[test_data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DataExfilVolumeGuard
+#graphify/code #graphify/EXTRACTED #community/Community_153

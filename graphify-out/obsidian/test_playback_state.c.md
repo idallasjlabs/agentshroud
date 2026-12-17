@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_playback_state/test_playback_state.c"
 type: "code"
-community: "test_playback_state.c"
+community: "Community 320"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_playback_statec
+  - community/Community_320
 ---
 
 # test_playback_state.c
@@ -14,8 +14,7 @@ tags:
 ## Connections
 - [[String]] - `imports` [EXTRACTED]
 - [[face_set_state()]] - `contains` [EXTRACTED]
-- [[main()_24]] - `contains` [EXTRACTED]
-- [[playback_logic.h]] - `imports` [EXTRACTED]
+- [[main()_9]] - `contains` [EXTRACTED]
 - [[playback_step()]] - `contains` [EXTRACTED]
 - [[reset_all()]] - `contains` [EXTRACTED]
 - [[test_drain_clears_playing_and_returns_idle()]] - `contains` [EXTRACTED]
@@ -29,7 +28,7 @@ tags:
 - [[test_resume_offset_first_attempt_is_zero()]] - `contains` [EXTRACTED]
 - [[test_resume_offset_rewinds_8kb()]] - `contains` [EXTRACTED]
 - [[test_track_sent_ok_is_monotonic()]] - `contains` [EXTRACTED]
-- [[vt_agent_count()_2]] - `contains` [EXTRACTED]
-- [[vt_remote_log()_2]] - `contains` [EXTRACTED]
+- [[vt_agent_count()_1]] - `contains` [EXTRACTED]
+- [[vt_remote_log()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_playback_statec
+#graphify/code #graphify/EXTRACTED #community/Community_320

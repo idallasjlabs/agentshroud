@@ -1,21 +1,19 @@
 ---
 source_file: "gateway/tests/test_log_sanitizer.py"
 type: "code"
-community: "LogSanitizer"
+community: "Community 512"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LogSanitizer
+  - community/Community_512
 ---
 
 # test_log_sanitizer.py
 
 ## Connections
-- [[LogSanitizer]] - `imports` [EXTRACTED]
-- [[Test Log Sanitizer - verify PII and credential scrubbing from log output.]] - `rationale_for` [EXTRACTED]
+- [[LogSanitizer_1]] - `imports` [EXTRACTED]
 - [[TestLogSanitizer]] - `contains` [EXTRACTED]
 - [[install_log_sanitizer()]] - `imports` [EXTRACTED]
-- [[log_sanitizer.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LogSanitizer
+#graphify/code #graphify/EXTRACTED #community/Community_512

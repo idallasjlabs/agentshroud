@@ -1,25 +1,24 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "A2AProxy"
+community: "Community 58"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AProxy
+  - community/Community_58
 ---
 
 # test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()
 
 ## Connections
-- [[A SendMessage containing PII must have it redacted in what's forwarded to…]] - `rationale_for` [EXTRACTED]
-- [[A2AProxy]] - `uses` [INFERRED]
-- [[DifferentialPIIConfig]] - `uses` [INFERRED]
-- [[DifferentialPIIDetector]] - `uses` [INFERRED]
-- [[_StubForwarder_1]] - `references` [EXTRACTED]
+- [[A SendMessage containing PII must have it redacted in what's forwarded     to He]] - `rationale_for` [EXTRACTED]
+- [[A2AProxy_1]] - `calls` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `calls` [EXTRACTED]
+- [[DifferentialPIIDetector]] - `calls` [EXTRACTED]
+- [[_StubForwarder]] - `references` [EXTRACTED]
 - [[_base_policy_engine()]] - `calls` [EXTRACTED]
-- [[_jsonrpc()]] - `calls` [EXTRACTED]
-- [[asyncio_51]] - `references` [EXTRACTED]
+- [[_jsonrpc()_1]] - `calls` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AProxy
+#graphify/code #graphify/EXTRACTED #community/Community_58

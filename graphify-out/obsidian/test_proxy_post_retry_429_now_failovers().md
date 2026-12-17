@@ -1,23 +1,20 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_failover.py"
 type: "code"
-community: "test_llm_proxy_failover.py"
+community: "Community 188"
 location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxy_failoverpy
+  - community/Community_188
 ---
 
 # test_proxy_post_retry_429_now_failovers()
 
 ## Connections
-- [[Updated 2026-06-15 a plain 429 that escaped the upstream retry loop NOW…]] - `rationale_for` [EXTRACTED]
+- [[Updated 2026-06-15 a plain 429 that escaped the upstream retry loop     NOW tri]] - `rationale_for` [EXTRACTED]
 - [[_call_proxy()]] - `calls` [EXTRACTED]
-- [[asyncio_84]] - `references` [EXTRACTED]
-- [[make_proxy()_1]] - `calls` [EXTRACTED]
-- [[mock_forward()_21]] - `contains` [EXTRACTED]
-- [[mock_forward()_12]] - `indirect_call` [INFERRED]
+- [[make_proxy()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_failover.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy
+#graphify/code #graphify/EXTRACTED #community/Community_188
