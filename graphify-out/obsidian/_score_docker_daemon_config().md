@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "scanner_integration.py"
+community: "Community 1097"
 location: "L1630"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/Community_1097
 ---
 
 # _score_docker_daemon_config()
 
 ## Connections
-- [[Score domain 20 Docker Daemon Configuration (0-5). CIS Sections 2 & 3.…]] - `rationale_for` [EXTRACTED]
+- [[Score domain 20 Docker Daemon Configuration (0-5). CIS Sections 2 & 3.      0=d]] - `rationale_for` [EXTRACTED]
 - [[_is_containerized()]] - `calls` [EXTRACTED]
 - [[_read_compose_text()]] - `calls` [EXTRACTED]
 - [[_read_docker_daemon_config()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_1097

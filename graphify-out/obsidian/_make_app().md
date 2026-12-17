@@ -1,21 +1,21 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "test_observatory_mode.py"
+community: "Community 549"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_observatory_modepy
+  - community/Community_549
 ---
 
 # _make_app()
 
 ## Connections
-- [[dot-test_revert_task_created_on_put()]] - `calls` [EXTRACTED]
-- [[FastAPI_4]] - `references` [EXTRACTED]
+- [[.test_revert_task_created_on_put()]] - `calls` [EXTRACTED]
+- [[FastAPI_2]] - `references` [EXTRACTED]
 - [[Minimal FastAPI app that mounts the management router with auth bypassed.]] - `rationale_for` [EXTRACTED]
-- [[client()_13]] - `calls` [EXTRACTED]
+- [[client()_11]] - `calls` [EXTRACTED]
 - [[test_observatory_mode.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy
+#graphify/code #graphify/EXTRACTED #community/Community_549

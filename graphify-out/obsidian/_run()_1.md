@@ -1,24 +1,30 @@
 ---
-source_file: "gateway/tests/test_setup_store_one_cli.py"
+source_file: "gateway/tests/test_check_benchmark_regression.py"
 type: "code"
-community: "test_setup_store_one_cli.py"
-location: "L21"
+community: "Community 570"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_setup_store_one_clipy
+  - community/Community_570
 ---
 
 # _run()
 
 ## Connections
-- [[CompletedProcess_1]] - `references` [EXTRACTED]
-- [[Path_9]] - `references` [EXTRACTED]
-- [[test_empty_value_refuses_and_stores_nothing()]] - `calls` [EXTRACTED]
-- [[test_missing_name_is_a_usage_error()]] - `calls` [EXTRACTED]
-- [[test_never_prints_the_value()]] - `calls` [EXTRACTED]
-- [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]
-- [[test_stores_only_the_named_secret()]] - `calls` [EXTRACTED]
-- [[test_unknown_name_refuses_and_stores_nothing()]] - `calls` [EXTRACTED]
+- [[test_baseline_missing_mean_key_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_batch_metric_regression_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_check_benchmark_regression.py]] - `contains` [EXTRACTED]
+- [[test_empty_current_file_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_baseline_file_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_current_file_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_expected_metric_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_missing_percentile_metric_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_non_numeric_metric_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_percentile_regression_against_recorded_baseline_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_percentiles_without_baseline_are_reported_not_failed()]] - `calls` [EXTRACTED]
+- [[test_regression_beyond_threshold_exits_nonzero()]] - `calls` [EXTRACTED]
+- [[test_regression_just_under_threshold_exits_zero()]] - `calls` [EXTRACTED]
+- [[test_within_threshold_exits_zero()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_setup_store_one_clipy
+#graphify/code #graphify/EXTRACTED #community/Community_570

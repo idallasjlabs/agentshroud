@@ -1,21 +1,22 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "scanner_integration.py"
+community: "Community 1097"
 location: "L1085"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scanner_integrationpy
+  - community/Community_1097
 ---
 
 # _read_docker_daemon_config()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
+- [[Any_64]] - `references` [EXTRACTED]
+- [[Path_19]] - `calls` [EXTRACTED]
 - [[Read and return the Docker daemon config from daemon.json, or {} if unavailable.]] - `rationale_for` [EXTRACTED]
 - [[_score_docker_daemon_config()]] - `calls` [EXTRACTED]
 - [[_score_network_segmentation()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scanner_integrationpy
+#graphify/code #graphify/EXTRACTED #community/Community_1097

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[HTTPException]] - `references` [EXTRACTED]
-- [[edge_enroll()]] - `calls` [EXTRACTED]
-- [[edge_kill()]] - `calls` [EXTRACTED]
-- [[edge_unkill()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[edge_enroll()_1]] - `calls` [EXTRACTED]
+- [[edge_kill()_1]] - `calls` [EXTRACTED]
+- [[edge_unkill()_1]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

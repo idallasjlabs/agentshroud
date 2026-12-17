@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "test_forward_stream.py"
+community: "Community 93"
 location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_forward_streampy
+  - community/Community_93
 ---
 
 # _post_stream()
 
 ## Connections
-- [[app()]] - `indirect_call` [INFERRED]
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 - [[test_forward_stream_503_when_no_pipeline_configured()]] - `calls` [EXTRACTED]
 - [[test_forward_stream_drops_credential_bearing_sentence()]] - `calls` [EXTRACTED]
@@ -24,4 +23,4 @@ tags:
 - [[test_forward_stream_returns_early_response_when_queued_for_approval()]] - `calls` [EXTRACTED]
 - [[test_forward_stream_unexpected_error_still_emits_done_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_forward_streampy
+#graphify/code #graphify/EXTRACTED #community/Community_93

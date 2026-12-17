@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "soc.js"
+community: "Community 1545"
 location: "L389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/socjs
+  - community/Community_1545
 ---
 
 # _loadScanners()
@@ -17,6 +17,6 @@ tags:
 - [[_renderSbom()]] - `calls` [EXTRACTED]
 - [[_renderScanners()]] - `calls` [EXTRACTED]
 - [[_setText()]] - `calls` [EXTRACTED]
-- [[soc.js]] - `indirect_call` [INFERRED]
+- [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/socjs
+#graphify/code #graphify/EXTRACTED #community/Community_1545

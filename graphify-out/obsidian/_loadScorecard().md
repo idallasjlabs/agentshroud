@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "soc.js"
+community: "Community 790"
 location: "L605"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/socjs
+  - community/Community_790
 ---
 
 # _loadScorecard()
@@ -15,6 +15,6 @@ tags:
 - [[_botParam()]] - `calls` [EXTRACTED]
 - [[_get()]] - `calls` [EXTRACTED]
 - [[_renderScorecard()]] - `calls` [EXTRACTED]
-- [[soc.js]] - `indirect_call` [INFERRED]
+- [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/socjs
+#graphify/code #graphify/EXTRACTED #community/Community_790

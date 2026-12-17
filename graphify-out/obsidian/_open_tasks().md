@@ -1,21 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "facades.py"
+community: "Community 88"
 location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/facadespy
+  - community/Community_88
 ---
 
 # _open_tasks()
 
 ## Connections
-- [[dot-_tasks()]] - `calls` [EXTRACTED]
+- [[._tasks()]] - `calls` [EXTRACTED]
 - [[Unchecked ``-  `` lines that sit outside ``%% … %%`` comment blocks.]] - `rationale_for` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
-- [[test_open_tasks_skips_comment_blocks()]] - `calls` [EXTRACTED]
-- [[test_project_add_task_line_and_provenance()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/facadespy
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 9"
+community: "Community 10"
 location: "L1521"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_10
 ---
 
 # _pending_item()
 
 ## Connections
-- [[ApprovalQueueItem]] - `calls` [EXTRACTED]
+- [[ApprovalQueueItem_3]] - `calls` [EXTRACTED]
 - [[test_approvals_pending_uses_get_pending()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_10

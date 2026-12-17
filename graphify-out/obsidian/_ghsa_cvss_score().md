@@ -1,20 +1,20 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "sync-cve-registry.py"
+community: "Community 64"
 location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sync-cve-registrypy
+  - community/Community_64
 ---
 
 # _ghsa_cvss_score()
 
 ## Connections
-- [[Any_70]] - `references` [EXTRACTED]
-- [[Extract a numeric CVSS base score from an advisory, else None. GitHub…]] - `rationale_for` [EXTRACTED]
+- [[Any_86]] - `references` [EXTRACTED]
+- [[Extract a numeric CVSS base score from an advisory, else None.      GitHub advis]] - `rationale_for` [EXTRACTED]
 - [[process_ghsa_advisories()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,18 +1,20 @@
 ---
-source_file: "scripts/discover_upstream_versions.py"
+source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "_retry"
-location: "L224"
+community: "Community 804"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_retry
+  - community/Community_804
 ---
 
 # _run()
 
 ## Connections
-- [[_call_with_deadline()]] - `contains` [EXTRACTED]
-- [[fn()]] - `calls` [INFERRED]
+- [[Path_29]] - `references` [EXTRACTED]
+- [[_run_hc()]] - `calls` [EXTRACTED]
+- [[_run_pd()]] - `calls` [EXTRACTED]
+- [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_retry
+#graphify/code #graphify/EXTRACTED #community/Community_804

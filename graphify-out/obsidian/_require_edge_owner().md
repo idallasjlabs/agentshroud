@@ -12,12 +12,11 @@ tags:
 # _require_edge_owner()
 
 ## Connections
-- [[Action]] - `uses` [INFERRED]
-- [[Resource]] - `uses` [INFERRED]
-- [[SCLCaller]] - `uses` [INFERRED]
-- [[edge_enroll()]] - `calls` [EXTRACTED]
-- [[edge_kill()]] - `calls` [EXTRACTED]
-- [[edge_unkill()]] - `calls` [EXTRACTED]
-- [[socrouter.py]] - `contains` [EXTRACTED]
+- [[HTTPException]] - `calls` [EXTRACTED]
+- [[SCLCaller_1]] - `references` [EXTRACTED]
+- [[edge_enroll()_1]] - `calls` [EXTRACTED]
+- [[edge_kill()_1]] - `calls` [EXTRACTED]
+- [[edge_unkill()_1]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

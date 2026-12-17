@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_check_benchmark_regression.py"
 type: "code"
-community: "Community 583"
+community: "Community 570"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_583
+  - community/Community_570
 ---
 
 # _load_checker()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_check_benchmark_regression.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_583
+#graphify/code #graphify/EXTRACTED #community/Community_570

@@ -1,26 +1,26 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "_retry"
+community: "Community 1233"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_retry
+  - community/Community_1233
 ---
 
 # _retry()
 
 ## Connections
-- [[dot-_run()_2]] - `calls` [EXTRACTED]
-- [[dot-test_gives_up_after_attempts_and_reraises_last_error()]] - `calls` [INFERRED]
-- [[dot-test_passes_zero_based_attempt_index()]] - `calls` [INFERRED]
-- [[dot-test_returns_result_after_transient_failures()]] - `calls` [INFERRED]
-- [[dot-test_single_attempt_never_sleeps()]] - `calls` [INFERRED]
-- [[Any_49]] - `references` [EXTRACTED]
-- [[Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all…]] - `rationale_for` [EXTRACTED]
+- [[._run()_4]] - `calls` [EXTRACTED]
+- [[.test_gives_up_after_attempts_and_reraises_last_error()]] - `calls` [INFERRED]
+- [[.test_passes_zero_based_attempt_index()]] - `calls` [INFERRED]
+- [[.test_returns_result_after_transient_failures()]] - `calls` [INFERRED]
+- [[.test_single_attempt_never_sleeps()]] - `calls` [INFERRED]
+- [[Any_83]] - `references` [EXTRACTED]
+- [[Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all fa]] - `rationale_for` [EXTRACTED]
 - [[_T]] - `references` [EXTRACTED]
 - [[discover()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_retry
+#graphify/code #graphify/EXTRACTED #community/Community_1233

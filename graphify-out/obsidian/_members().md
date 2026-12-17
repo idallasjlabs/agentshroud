@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "test_edge_network_isolation.py"
+community: "Community 76"
 location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_edge_network_isolationpy
+  - community/Community_76
 ---
 
 # _members()
@@ -17,4 +17,4 @@ tags:
 - [[check_ingress_internal_edge_and_funnel_only()]] - `calls` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_edge_network_isolationpy
+#graphify/code #graphify/EXTRACTED #community/Community_76

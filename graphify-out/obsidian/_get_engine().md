@@ -1,33 +1,31 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "api.py"
+community: "Community 22"
 location: "L1238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/Community_22
 ---
 
 # _get_engine()
 
 ## Connections
-- [[dot-from_env()_1]] - `calls` [EXTRACTED]
 - [[Get the active container engine.]] - `rationale_for` [EXTRACTED]
-- [[RuntimeConfig]] - `uses` [INFERRED]
-- [[api.py_2]] - `contains` [EXTRACTED]
+- [[api.py]] - `contains` [EXTRACTED]
 - [[check_bot_updates()]] - `calls` [EXTRACTED]
 - [[execute_killswitch()]] - `calls` [EXTRACTED]
 - [[get_engine()]] - `calls` [EXTRACTED]
-- [[get_logs()]] - `calls` [EXTRACTED]
+- [[get_logs()_1]] - `calls` [EXTRACTED]
 - [[rebuild()]] - `calls` [EXTRACTED]
-- [[restart_service()]] - `calls` [EXTRACTED]
+- [[restart_service()_2]] - `calls` [EXTRACTED]
 - [[rollback_agentshroud()]] - `calls` [EXTRACTED]
 - [[security_report()]] - `calls` [EXTRACTED]
-- [[start_service()]] - `calls` [EXTRACTED]
-- [[stop_service()]] - `calls` [EXTRACTED]
+- [[start_service()_1]] - `calls` [EXTRACTED]
+- [[stop_service()_2]] - `calls` [EXTRACTED]
 - [[upgrade_agentshroud()]] - `calls` [EXTRACTED]
-- [[upgrade_bot()]] - `calls` [EXTRACTED]
+- [[upgrade_bot()_1]] - `calls` [EXTRACTED]
 - [[ws_logs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/Community_22

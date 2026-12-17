@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "code"
-community: "ingest_api/config.py"
+community: "Community 26"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ingest_api/configpy
+  - community/Community_26
 ---
 
 # _load_config()
 
 ## Connections
-- [[Load the real agentshroud.yaml when present (deployment host), else the…]] - `rationale_for` [EXTRACTED]
+- [[Load the real agentshroud.yaml when present (deployment host), else the     comm]] - `rationale_for` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[test_config.py]] - `contains` [EXTRACTED]
 - [[test_load_config()]] - `calls` [EXTRACTED]
 - [[test_load_config_has_bots()]] - `calls` [EXTRACTED]
 - [[test_load_config_registers_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ingest_api/configpy
+#graphify/code #graphify/EXTRACTED #community/Community_26
