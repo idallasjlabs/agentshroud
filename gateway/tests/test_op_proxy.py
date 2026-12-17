@@ -196,3 +196,17 @@ class TestOpProxyEndpoint:
         finally:
             if saved is not None:
                 real_app.dependency_overrides[auth_dep] = saved
+
+
+def test_podcastindex_allowlist_is_exact_fields_only():
+    """The Podcastindex item also holds the account's login; only its two API
+    fields may pass the op-proxy."""
+    from fnmatch import fnmatch
+
+    from gateway.ingest_api.main import _ALLOWED_OP_PATHS
+
+    item = "op://Agent Shroud Bot Credentials/j3rv3dwwbtro7zsov4wplipe7a"
+    for field in ("api key", "api secret"):
+        assert any(fnmatch(f"{item}/{field}", p) for p in _ALLOWED_OP_PATHS)
+    for field in ("username", "password", "notesPlain"):
+        assert not any(fnmatch(f"{item}/{field}", p) for p in _ALLOWED_OP_PATHS)
