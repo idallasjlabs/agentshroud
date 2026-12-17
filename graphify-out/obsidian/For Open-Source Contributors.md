@@ -1,19 +1,19 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "AgentShroud Security Architecture"
+community: "Community 171"
 location: "L506"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/Community_171
 ---
 
 # For Open-Source Contributors
 
 ## Connections
 - [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
-- [[Contributing_2]] - `contains` [EXTRACTED]
+- [[Contributing]] - `contains` [EXTRACTED]
 - [[Project Goals_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/document #graphify/EXTRACTED #community/Community_171

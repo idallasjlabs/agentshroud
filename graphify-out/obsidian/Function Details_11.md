@@ -1,21 +1,24 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md"
 type: "document"
-community: "alert_dispatcher.py"
-location: "L43"
+community: "Community 712"
+location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/alert_dispatcherpy
+  - community/Community_712
 ---
 
 # Function Details
 
 ## Connections
-- [[AlertDispatcher._send_notification(alert)]] - `contains` [EXTRACTED]
-- [[AlertDispatcher.cleanup_seen()]] - `contains` [EXTRACTED]
-- [[AlertDispatcher.dispatch(alert)]] - `contains` [EXTRACTED]
-- [[AlertDispatcher.get_digest(clear)]] - `contains` [EXTRACTED]
-- [[alert_dispatcher.py_1]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_agent_server_access(agent_id, server_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_all(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_rate_limit(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.check_tool_permission(agent_id, server_name, tool_name)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.get_trust_level(agent_id)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.infer_permission_level(tool_name, server_config)]] - `contains` [EXTRACTED]
+- [[MCPPermissionManager.set_trust_level(agent_id, level)]] - `contains` [EXTRACTED]
+- [[mcp_permissions.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/alert_dispatcherpy
+#graphify/document #graphify/EXTRACTED #community/Community_712

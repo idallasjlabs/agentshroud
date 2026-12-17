@@ -1,17 +1,17 @@
 ---
 source_file: "skills/openclaw/weather/SKILL.md"
 type: "document"
-community: "Weather Skill"
+community: "Community 998"
 location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Weather_Skill
+  - community/Community_998
 ---
 
 # Format Options
 
 ## Connections
-- [[Commands]] - `contains` [EXTRACTED]
+- [[Commands_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Weather_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_998

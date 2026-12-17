@@ -1,13 +1,13 @@
 ---
 source_file: "gateway/openapi.json"
 type: "document"
-community: "Gateway OpenAPI Spec"
+community: "Community 2654"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gateway_OpenAPI_Spec
+  - community/Community_2654
 ---
 
 # Gateway OpenAPI Spec
 
-#graphify/document #graphify/EXTRACTED #community/Gateway_OpenAPI_Spec
+#graphify/document #graphify/EXTRACTED #community/Community_2654

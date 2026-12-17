@@ -1,20 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: "docs/reference/QUICK_REFERENCE.md"
 type: "document"
-community: "AgentShroud Docker Configuration"
-location: "L90"
+community: "Community 1072"
+location: "L125"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Docker_Configuration
+  - community/Community_1072
 ---
 
 # Files
 
 ## Connections
-- [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
-- [[Core Configuration]] - `contains` [EXTRACTED]
-- [[Documentation_11]] - `contains` [EXTRACTED]
-- [[Secrets_1]] - `contains` [EXTRACTED]
+- [[Quick Reference Card]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration
+#graphify/document #graphify/EXTRACTED #community/Community_1072

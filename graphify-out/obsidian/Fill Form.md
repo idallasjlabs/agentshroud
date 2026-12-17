@@ -1,17 +1,17 @@
 ---
 source_file: ".agents/agents/browser.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
+community: "Community 260"
 location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/Community_260
 ---
 
 # Fill Form
 
 ## Connections
-- [[Usage_100]] - `contains` [EXTRACTED]
+- [[Usage]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/Community_260

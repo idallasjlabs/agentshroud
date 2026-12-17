@@ -1,21 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/forwarder.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/version_routes.py.md"
 type: "document"
-community: "forwarder.py"
-location: "L31"
+community: "Community 705"
+location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/forwarderpy
+  - community/Community_705
 ---
 
 # Function Details
 
 ## Connections
-- [[HTTPForwarder.forward(path, body, headers, method)]] - `contains` [EXTRACTED]
-- [[HTTPForwarder.get_stats()]] - `contains` [EXTRACTED]
-- [[HTTPForwarder.health_check()]] - `contains` [EXTRACTED]
-- [[HTTPForwarder.set_response_handler(handler)]] - `contains` [EXTRACTED]
-- [[forwarder.py_1]] - `contains` [EXTRACTED]
+- [[downgrade_version(request)]] - `contains` [EXTRACTED]
+- [[get_version_history()_1]] - `contains` [EXTRACTED]
+- [[rollback_version(request)]] - `contains` [EXTRACTED]
+- [[upgrade_version(request)]] - `contains` [EXTRACTED]
+- [[version_routes.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/forwarderpy
+#graphify/document #graphify/EXTRACTED #community/Community_705

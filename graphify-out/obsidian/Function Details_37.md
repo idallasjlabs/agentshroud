@@ -1,23 +1,22 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/docker_engine.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/encrypted_store.py.md"
 type: "document"
-community: "docker_engine.py"
-location: "L28"
+community: "Community 613"
+location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/docker_enginepy
+  - community/Community_613
 ---
 
 # Function Details
 
 ## Connections
-- [[DockerEngine._cmd(args, kwargs)]] - `contains` [EXTRACTED]
-- [[DockerEngine.compose_up(file, detach)]] - `contains` [EXTRACTED]
-- [[DockerEngine.health_check()]] - `contains` [EXTRACTED]
-- [[DockerEngine.inspect(name)]] - `contains` [EXTRACTED]
-- [[DockerEngine.ps(all)]] - `contains` [EXTRACTED]
-- [[DockerEngine.run(image, name, , ports, volumes, networks, env, privileged, caps, seccomp, detach, read_only, no_new_privileges)]] - `contains` [EXTRACTED]
-- [[docker_engine.py_2]] - `contains` [EXTRACTED]
+- [[EncryptedStore.__init__(master_secret, secret_path, iterations, key_id)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.decrypt(blob)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.encrypt(data)]] - `contains` [EXTRACTED]
+- [[EncryptedStore.rotate(blobs, new_secret, new_key_id)]] - `contains` [EXTRACTED]
+- [[_secure_zero(buffer)]] - `contains` [EXTRACTED]
+- [[encrypted_store.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/docker_enginepy
+#graphify/document #graphify/EXTRACTED #community/Community_613

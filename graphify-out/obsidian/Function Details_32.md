@@ -1,22 +1,20 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/wazuh_client.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/dns_filter.py.md"
 type: "document"
-community: "wazuh_client.py"
-location: "L41"
+community: "Community 717"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/wazuh_clientpy
+  - community/Community_717
 ---
 
 # Function Details
 
 ## Connections
-- [[generate_summary(alerts)]] - `contains` [EXTRACTED]
-- [[get_fim_events(alerts)  get_rootkit_events(alerts)]] - `contains` [EXTRACTED]
-- [[level_to_severity(level)]] - `contains` [EXTRACTED]
-- [[parse_alert(raw)]] - `contains` [EXTRACTED]
-- [[read_alerts(alert_dir, since)]] - `contains` [EXTRACTED]
-- [[wazuh_client.py_2]] - `contains` [EXTRACTED]
+- [[DNSFilter._detect_tunneling(domain)]] - `contains` [EXTRACTED]
+- [[DNSFilter.check(domain, agent_id)]] - `contains` [EXTRACTED]
+- [[EntropyCalculator.shannon_entropy(s)]] - `contains` [EXTRACTED]
+- [[dns_filter.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy
+#graphify/document #graphify/EXTRACTED #community/Community_717

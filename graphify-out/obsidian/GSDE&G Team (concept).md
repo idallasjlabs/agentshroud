@@ -1,13 +1,13 @@
 ---
 source_file: "docker/config/hermes/skills/i-mc/SKILL.md"
 type: "concept"
-community: "GSDE&G Team (concept)"
+community: "Community 2774"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GSDEG_Team_concept
+  - community/Community_2774
 ---
 
 # GSDE&G Team (concept)
 
-#graphify/concept #graphify/EXTRACTED #community/GSDEG_Team_concept
+#graphify/concept #graphify/EXTRACTED #community/Community_2774

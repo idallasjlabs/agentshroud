@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 986"
-location: "L161"
+community: "Community 1880"
+location: "L927"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_986
+  - community/Community_1880
 ---
 
 # Fixed
 
 ## Connections
-- [[1.5.2 (2026-08-23)]] - `contains` [EXTRACTED]
+- [[Unreleased — featv0.8.0-enforcement-hardening (session 2 — 2026-03-14)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_986
+#graphify/document #graphify/EXTRACTED #community/Community_1880

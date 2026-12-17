@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "rationale"
-community: "AgentRegistry"
+community: "Community 7"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentRegistry
+  - community/Community_7
 ---
 
 # Full shared-nothing verification: network + volume + security settings.
 
 ## Connections
-- [[dot-verify_shared_nothing()]] - `rationale_for` [EXTRACTED]
+- [[.verify_shared_nothing()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentRegistry
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

@@ -1,21 +1,25 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/egress_monitor.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/health_report.py.md"
 type: "document"
-community: "egress_monitor.py"
-location: "L39"
+community: "Community 678"
+location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/egress_monitorpy
+  - community/Community_678
 ---
 
 # Function Details
 
 ## Connections
-- [[EgressMonitor.check_anomalies(agent_id)]] - `contains` [EXTRACTED]
-- [[EgressMonitor.daily_summary(agent_id)]] - `contains` [EXTRACTED]
-- [[EgressMonitor.get_events(agent_id, channel)]] - `contains` [EXTRACTED]
-- [[EgressMonitor.record(event)]] - `contains` [EXTRACTED]
-- [[egress_monitor.py_2]] - `contains` [EXTRACTED]
+- [[calculate_overall_score(summaries)]] - `contains` [EXTRACTED]
+- [[calculate_tool_score(summary)]] - `contains` [EXTRACTED]
+- [[format_report(report)]] - `contains` [EXTRACTED]
+- [[generate_report(summaries, db_path, save_history)]] - `contains` [EXTRACTED]
+- [[get_trend(days, db_path)]] - `contains` [EXTRACTED]
+- [[health_report.py_2]] - `contains` [EXTRACTED]
+- [[init_db(db_path)]] - `contains` [EXTRACTED]
+- [[save_to_history(score, grade, details, db_path)]] - `contains` [EXTRACTED]
+- [[score_to_grade(score)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/egress_monitorpy
+#graphify/document #graphify/EXTRACTED #community/Community_678

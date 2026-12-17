@@ -1,21 +1,24 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/podman_engine.py.md"
 type: "document"
-community: "ledger.py"
-location: "L39"
+community: "Community 715"
+location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ledgerpy
+  - community/Community_715
 ---
 
 # Function Details
 
 ## Connections
-- [[enforce_retention()]] - `contains` [EXTRACTED]
-- [[initialize()]] - `contains` [EXTRACTED]
-- [[ledger.py_1]] - `contains` [EXTRACTED]
-- [[query(page, page_size, source, since, until, forwarded_to)]] - `contains` [EXTRACTED]
-- [[record(source, content, original_content, sanitized, redaction_count, redaction_types, forwarded_to, content_type, metadata)]] - `contains` [EXTRACTED]
+- [[PodmanEngine.__init__(cli)]] - `contains` [EXTRACTED]
+- [[PodmanEngine._detect_compose()]] - `contains` [EXTRACTED]
+- [[PodmanEngine.compose_up(file, detach)  compose_down(file)]] - `contains` [EXTRACTED]
+- [[PodmanEngine.generate_systemd(name)]] - `contains` [EXTRACTED]
+- [[PodmanEngine.health_check()]] - `contains` [EXTRACTED]
+- [[PodmanEngine.ps(all)]] - `contains` [EXTRACTED]
+- [[PodmanEngine.run(image, name, , volumes, ...)]] - `contains` [EXTRACTED]
+- [[podman_engine.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ledgerpy
+#graphify/document #graphify/EXTRACTED #community/Community_715

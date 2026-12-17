@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "_make_sanitizer"
+community: "Community 2206"
 location: "L722"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_sanitizer
+  - community/Community_2206
 ---
 
 # Form payload threshold disclosures should normalize to policy-block notice.
 
 ## Connections
-- [[dot-test_collaborator_security_monitoring_threshold_notice_is_normalized_form()]] - `rationale_for` [EXTRACTED]
+- [[.test_collaborator_security_monitoring_threshold_notice_is_normalized_form()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_sanitizer
+#graphify/rationale #graphify/EXTRACTED #community/Community_2206

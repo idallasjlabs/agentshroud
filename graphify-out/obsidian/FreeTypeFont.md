@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "scripts/generate_branding_assets.py"
 type: "code"
-community: "generate_branding_assets.py"
+community: "Community 573"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_branding_assetspy
+  - community/Community_573
 ---
 
 # FreeTypeFont
@@ -13,4 +14,4 @@ tags:
 ## Connections
 - [[get_font()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy
+#graphify/code #graphify/EXTRACTED #community/Community_573

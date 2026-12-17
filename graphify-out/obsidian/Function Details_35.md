@@ -1,22 +1,21 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/egress_filter.py.md"
 type: "document"
-community: "telegram_proxy.py"
-location: "L29"
+community: "Community 774"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/telegram_proxypy
+  - community/Community_774
 ---
 
 # Function Details
 
 ## Connections
-- [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - `contains` [EXTRACTED]
-- [[TelegramAPIProxy._filter_outbound(body, content_type)]] - `contains` [EXTRACTED]
-- [[TelegramAPIProxy._forward_to_telegram(url, body, content_type)]] - `contains` [EXTRACTED]
-- [[TelegramAPIProxy.get_stats()]] - `contains` [EXTRACTED]
-- [[TelegramAPIProxy.proxy_request(bot_token, method, body, content_type)]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py_2]] - `contains` [EXTRACTED]
+- [[EgressFilter._is_private_ip(host)]] - `contains` [EXTRACTED]
+- [[EgressFilter._record(agent_id, dest, port, action, rule)]] - `contains` [EXTRACTED]
+- [[EgressFilter.check(agent_id, destination, port)]] - `contains` [EXTRACTED]
+- [[EgressPolicy.matches_domain(domain)]] - `contains` [EXTRACTED]
+- [[egress_filter.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/telegram_proxypy
+#graphify/document #graphify/EXTRACTED #community/Community_774

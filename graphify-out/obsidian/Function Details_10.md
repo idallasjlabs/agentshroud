@@ -1,23 +1,23 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/env_guard.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md"
 type: "document"
-community: "env_guard.py"
-location: "L47"
+community: "Community 758"
+location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/env_guardpy
+  - community/Community_758
 ---
 
 # Function Details
 
 ## Connections
-- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - `contains` [EXTRACTED]
-- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - `contains` [EXTRACTED]
-- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - `contains` [EXTRACTED]
-- [[EnvironmentGuard.scrub_command_output(output, command)]] - `contains` [EXTRACTED]
-- [[check_command(cmd)]] - `contains` [EXTRACTED]
-- [[env_guard.py_2]] - `contains` [EXTRACTED]
-- [[scrub_output(text)]] - `contains` [EXTRACTED]
+- [[MCPInspector._redact_pii(value)]] - `contains` [EXTRACTED]
+- [[MCPInspector._scan_text(text, path, findings, ...)]] - `contains` [EXTRACTED]
+- [[MCPInspector._scan_value(value, path, findings, ...)]] - `contains` [EXTRACTED]
+- [[MCPInspector._should_block(findings)]] - `contains` [EXTRACTED]
+- [[MCPInspector.inspect_tool_call(tool_name, params, check_injection, check_pii, check_encoding, check_sensitive)]] - `contains` [EXTRACTED]
+- [[MCPInspector.inspect_tool_result(tool_name, result_content, check_pii, check_encoding)]] - `contains` [EXTRACTED]
+- [[mcp_inspector.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/env_guardpy
+#graphify/document #graphify/EXTRACTED #community/Community_758

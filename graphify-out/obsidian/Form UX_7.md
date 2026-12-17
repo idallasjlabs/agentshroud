@@ -1,12 +1,12 @@
 ---
-source_file: ".opencode/agents/i-ux.md"
+source_file: "docker/config/openclaw/skills/i-ux/SKILL.md"
 type: "document"
-community: "Community 305"
-location: "L163"
+community: "Community 240"
+location: "L161"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_305
+  - community/Community_240
 ---
 
 # Form UX
@@ -17,4 +17,4 @@ tags:
 - [[Progressive Form Pattern (for multi-step workflows)_7]] - `contains` [EXTRACTED]
 - [[Skill UX Expert (UX)_7]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_305
+#graphify/document #graphify/EXTRACTED #community/Community_240

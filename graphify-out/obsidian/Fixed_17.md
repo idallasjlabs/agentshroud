@@ -1,17 +1,17 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1817"
-location: "L598"
+community: "Community 839"
+location: "L1058"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1817
+  - community/Community_839
 ---
 
 # Fixed
 
 ## Connections
-- [[1.2.0 — featesp32-s3-hermes-voice (2026-06-24)]] - `contains` [EXTRACTED]
+- [[0.6.0 - 2026-02-23]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1817
+#graphify/document #graphify/EXTRACTED #community/Community_839

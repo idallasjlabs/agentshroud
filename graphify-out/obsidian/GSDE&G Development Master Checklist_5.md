@@ -1,19 +1,18 @@
 ---
-source_file: ".omp/agents/i-mc.md"
+source_file: ".opencode/agents/i-mc.md"
 type: "document"
-community: "Community 1119"
+community: "Community 954"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1119
+  - community/Community_954
 ---
 
 # GSDE&G Development Master Checklist
 
 ## Connections
-- [[.ompagentsi-mc]] - `contains` [EXTRACTED]
-- [[Emergency Hotfix_5]] - `contains` [EXTRACTED]
+- [[Emergency Hotfix_11]] - `contains` [EXTRACTED]
 - [[Phase 1 · Plan & Branch  → `ggSKILL.md`_5]] - `contains` [EXTRACTED]
 - [[Phase 2 · TDD  → `tddSKILL.md`_5]] - `contains` [EXTRACTED]
 - [[Phase 3 · QA  → `qaSKILL.md`_5]] - `contains` [EXTRACTED]
@@ -23,5 +22,6 @@ tags:
 - [[Phase 7 · Deploy  → `psSKILL.md`_5]] - `contains` [EXTRACTED]
 - [[Quick Commands_5]] - `contains` [EXTRACTED]
 - [[Skill Index_5]] - `contains` [EXTRACTED]
+- [[i-mc_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1119
+#graphify/document #graphify/EXTRACTED #community/Community_954

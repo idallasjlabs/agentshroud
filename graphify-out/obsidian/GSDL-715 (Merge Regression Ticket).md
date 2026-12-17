@@ -1,11 +1,11 @@
 ---
 source_file: ".agents/skills/i-ab/SKILL.md"
 type: "concept"
-community: "Audit Branch (Merge Regression Detection)"
+community: "Community 1953"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Audit_Branch_Merge_Regression_Detection
+  - community/Community_1953
 ---
 
 # GSDL-715 (Merge Regression Ticket)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Audit Branch (Merge Regression Detection)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Audit_Branch_Merge_Regression_Detection
+#graphify/concept #graphify/EXTRACTED #community/Community_1953
