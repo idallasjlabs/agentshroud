@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2223
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_private_ip_filtering()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test that private IP addresses are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[First-boot gateway-default s6 service auto-start]] - rationale - docker/bots/hermes/init-config.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2223
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1410]]
-
-## Top bridge nodes
-- [[.test_private_ip_filtering()]] - degree 2, connects to 1 community

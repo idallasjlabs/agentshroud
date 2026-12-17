@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2046
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[usage()_6]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
-- [[wait-for-text.sh]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
-- [[wait-for-text.sh script]] - code - skills/openclaw/tmux/scripts/wait-for-text.sh
+- [[.setup_method()_17]] - code - gateway/tests/test_outbound_filter.py
+- [[Set up test fixtures.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,10 @@ members: 3
 TABLE source_file, type FROM #community/Community_2046
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+
+## Top bridge nodes
+- [[.setup_method()_17]] - degree 3, connects to 2 communities

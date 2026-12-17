@@ -1,47 +1,45 @@
 ---
 type: community
-members: 34
+members: 32
 ---
 
 # Community 227
 
-**Members:** 34 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[A structurally-valid YAML that violates the pydantic schema is rejected.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[Background mtime-poll watcher reload the config when the file changes. Polls…]] - rationale - gateway/ingest_api/config.py
-- [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.…]] - rationale - gateway/ingest_api/config.py
-- [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[File mtime changes but no reloadable field differs — reload still succeeds.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[Path_12]] - code
-- [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.…]] - rationale - gateway/ingest_api/config.py
-- [[Tests for SCRUM-89 config hot-reload (config.py). Covers the validated, fail-…]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[_default_mtime returns the file mtime, and -1.0 when the file is absent.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[_drive()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_drive()_1]] - code - gateway/tests/test_config_hot_reload.py
-- [[_drive()_2]] - code - gateway/tests/test_config_hot_reload.py
-- [[_fake_mtime()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_load()_1]] - code - gateway/tests/test_config_hot_reload.py
-- [[_on_reload()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_write()]] - code - gateway/tests/test_config_hot_reload.py
-- [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
-- [[config_watcher()]] - code - gateway/ingest_api/config.py
-- [[reload_config()]] - code - gateway/ingest_api/config.py
-- [[resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[test_apply_swaps_only_reloadable_fields()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_config_hot_reload.py]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_default_mtime_reads_real_file_and_handles_missing()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_field_partition_is_disjoint_and_covers_model()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_applies_valid_change()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_missing_file_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_no_reloadable_field_changed()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_rejects_invalid_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_resolve_config_path_explicit_and_env()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_ignores_missing_file()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_reloads_on_mtime_change()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_stops_on_event()]] - code - gateway/tests/test_config_hot_reload.py
+- [[.test_blocked_pattern_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_code_blocks_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_domain_matching_patterns()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_edge_cases()_4]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_empty_alt_text_handling()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_empty_or_none_input()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_external_domain_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_internal_link_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_internal_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_is_domain_allowed()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_legitimate_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_logging()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_malicious_image_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_malicious_link_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[.test_mixed_content_sanitization()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test ToolResultSanitizer functionality.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test detection of blocked patterns in URLs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test detection of internalrelative links.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test domain allowlist checking.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test domain pattern matching including wildcards.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test edge cases and malformed inputs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test handling of empty or None input.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test handling of images with empty alt text.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test sanitization of mixed legitimate and malicious content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test stripping of links to non-allowlisted domains.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test stripping of malicious markdown images.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test stripping of malicious markdown links.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that appropriate logging occurs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that code blocks with URLs are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that internalrelative links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Test that legitimate links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[TestToolResultSanitizer_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,13 +49,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 915]]
+- 2 edges to [[_COMMUNITY_Community 513]]
+- 1 edge to [[_COMMUNITY_Community 2217]]
 
 ## Top bridge nodes
-- [[config_watcher()]] - degree 14, connects to 3 communities
-- [[test_config_hot_reload.py]] - degree 23, connects to 2 communities
-- [[reload_config()]] - degree 13, connects to 2 communities
-- [[_load()_1]] - degree 13, connects to 2 communities
-- [[apply_reloadable_config()]] - degree 6, connects to 2 communities
+- [[TestToolResultSanitizer_1]] - degree 22, connects to 3 communities

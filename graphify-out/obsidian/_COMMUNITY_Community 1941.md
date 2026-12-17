@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1941
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Notes_5]] - document - skills/openclaw/video-frames/SKILL.md
-- [[Quick start_3]] - document - skills/openclaw/video-frames/SKILL.md
-- [[Video Frames (ffmpeg)]] - document - skills/openclaw/video-frames/SKILL.md
-- [[video-framesSKILL]] - document - skills/openclaw/video-frames/SKILL.md
+- [[logs.sh]] - code - docker/scripts/logs.sh
+- [[logs.sh script]] - code - docker/scripts/logs.sh
 
 ## Live Query (requires Dataview plugin)
 

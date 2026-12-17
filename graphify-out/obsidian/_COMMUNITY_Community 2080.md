@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.agentsskillsi-devsecopsSKILL]] - document - .agents/skills/i-devsecops/SKILL.md
-- [[Skill devsecops]] - document - .agents/skills/i-devsecops/SKILL.md
+- [[SKILL_23]] - document - .agents/skills/i-devsecops/SKILL.md
+- [[Skill devsecops_1]] - document - .agents/skills/i-devsecops/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2013
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Whitespace in leaked URL should queue approval using first URL token.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_51]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[get_activity_summary returns empty by_bot when no log file exists.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[.test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token()]] - degree 5, connects to 3 communities
+- [[test_get_activity_summary_by_bot_empty_when_no_file()]] - degree 2, connects to 1 community

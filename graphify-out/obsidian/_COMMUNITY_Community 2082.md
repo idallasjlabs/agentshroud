@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.agentsskillsi-kanbanSKILL]] - document - .agents/skills/i-kanban/SKILL.md
-- [[Skill kanban]] - document - .agents/skills/i-kanban/SKILL.md
+- [[SKILL_30]] - document - .agents/skills/i-kanban/SKILL.md
+- [[Skill kanban_1]] - document - .agents/skills/i-kanban/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

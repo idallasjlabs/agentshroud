@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AgentShroud SOC CLI — agentshroud-soc command (Python implementation). Wraps…]] - rationale - gateway/cli/__init__.py
-- [[cli__init__.py]] - code - gateway/cli/__init__.py
+- [[.test_long_outbound_message_quarantined()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Blocked outbound messages should be stored in outbound quarantine.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,11 @@ members: 2
 TABLE source_file, type FROM #community/Community_2179
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+
+## Top bridge nodes
+- [[.test_long_outbound_message_quarantined()]] - degree 4, connects to 3 communities

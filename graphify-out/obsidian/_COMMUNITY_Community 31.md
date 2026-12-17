@@ -1,118 +1,98 @@
 ---
 type: community
-members: 105
+members: 85
 ---
 
 # Community 31
 
-**Members:** 105 nodes
+**Members:** 85 nodes
 
 ## Members
-- [[.__init__()_88]] - code - gateway/security/shared_memory.py
-- [[._is_authorized_group_writer()]] - code - gateway/security/shared_memory.py
-- [[._strip_private_content()]] - code - gateway/security/shared_memory.py
-- [[.append_to_group_memory()]] - code - gateway/security/shared_memory.py
-- [[.append_to_user_memory()]] - code - gateway/security/shared_memory.py
-- [[.contains_private_content()]] - code - gateway/security/shared_memory.py
-- [[.get_group_memory()]] - code - gateway/security/shared_memory.py
-- [[.get_merged_memory_for_user()]] - code - gateway/security/shared_memory.py
-- [[.get_topic_scoped_memory()]] - code - gateway/security/shared_memory.py
-- [[.get_user_groups_by_id()]] - code - gateway/security/rbac_config.py
-- [[.get_user_memory()]] - code - gateway/security/shared_memory.py
-- [[.is_owner()_3]] - code - gateway/security/rbac_config.py
-- [[.test_active_group_appears_first()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_append_to_group_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_append_to_user_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_empty_author_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_foreign_writer_blocked()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_get_group_memory_empty_initially()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_get_user_memory_returns_string()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_group_write_invisible_from_user_dm()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_legacy_no_author_write_still_appends()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_member_authorized()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_merged_memory_separates_group_and_dm()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_missing_rbac_is_denied()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_multiple_appends_accumulate()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_owner_sees_all_groups()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_owner_write_into_user_memory_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_self_write_succeeds()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[.test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_topic_scoped_excludes_non_matching_project_scoped_group()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_topic_scoped_includes_local_only_group()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_topic_scoped_returns_matching_group()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_unknown_user_sees_only_private_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_user_dm_write_invisible_from_group()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_user_dm_write_invisible_from_other_group()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_user_does_not_see_other_group_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_user_memory_isolated_between_users()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_user_sees_own_private_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_user_sees_their_group_memory()]] - code - gateway/tests/test_shared_memory.py
-- [[.test_user_write_io_failure_returns_false()]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[A non-owner author cannot write into another user's private memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[A user may write into their own private memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[An emptyNone author is never authorized.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[Append a timestamped entry to the group shared memory file. Authorization…]] - rationale - gateway/security/shared_memory.py
-- [[Append content to user's private memory file. Authorization (RT-5, WS-E HIGH)…]] - rationale - gateway/security/shared_memory.py
-- [[Back-compat existing callers that pass no author_idrbac_config keep working.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[Build merged memory context for bot prompt injection. Includes 1. User's own…]] - rationale - gateway/security/shared_memory.py
-- [[Check if user is the owner (any platform).]] - rationale - gateway/security/rbac_config.py
-- [[Content written to a group must not appear in any user's private DM memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Content written to a user DM must not appear in any group memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Group workspace content must not leak into any user's DM workspace.]] - rationale - gateway/tests/test_group_isolation.py
-- [[High-level shared-memory API wrapping UserSessionManager storage.]] - rationale - gateway/security/shared_memory.py
-- [[If the underlying session store raises, the authorized write reports failure…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[No RBAC principal → cannot authorize → deny (fail-closed).]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[Read raw group shared memory. Returns empty string if not yet created.]] - rationale - gateway/security/shared_memory.py
-- [[Read raw private memory for a user. Args user_id The user whose memory to…]] - rationale - gateway/security/shared_memory.py
-- [[Remove private-looking content from shared memory before serving to non-owner…]] - rationale - gateway/security/shared_memory.py
-- [[Return True if ``author_id`` may WRITE to ``group_id`` shared memory. RT-5…]] - rationale - gateway/security/shared_memory.py
-- [[Return True if text contains patterns matching privatesensitive content.]] - rationale - gateway/security/shared_memory.py
-- [[Return member IDs of a group, or empty list if no teams config.]] - rationale - gateway/security/rbac_config.py
-- [[Return memory from groups whose focus_topics match the query text. For…]] - rationale - gateway/security/shared_memory.py
-- [[SharedMemoryManager]] - code - gateway/security/shared_memory.py
-- [[TDD — WS-E finding RT-5 (HIGH) shared-memory write access control. Before this…]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[TDD — Workstream A (v1.2.0) Group memory namespace isolation. Tests that -…]] - rationale - gateway/tests/test_group_isolation.py
-- [[TestAuthorizationHelper]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[TestGroupMemoryInvisibleFromDM]] - code - gateway/tests/test_group_isolation.py
-- [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
-- [[TestMergedMemory]] - code - gateway/tests/test_shared_memory.py
-- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
-- [[TestTopicScopedMemory]] - code - gateway/tests/test_shared_memory.py
-- [[TestUserMemoryWriteACL]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[TestUserPrivateMemory]] - code - gateway/tests/test_shared_memory.py
-- [[TestWriteFailurePath]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[Tests for gatewaysecurityshared_memory.py — V9-T1 Group shared memory +…]] - rationale - gateway/tests/test_shared_memory.py
-- [[The owner may write into any user's private memory.]] - rationale - gateway/tests/test_shared_memory_write_acl.py
-- [[User DM content must not leak into a group the user is NOT a member of.]] - rationale - gateway/tests/test_group_isolation.py
-- [[_boom()_18]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[_boom()_19]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[fixture_65]] - code
-- [[fixture_68]] - code
-- [[fixture_69]] - code
-- [[get_merged_memory_for_user returns group section and private section separately.]] - rationale - gateway/tests/test_group_isolation.py
-- [[rbac()_2]] - code - gateway/tests/test_group_isolation.py
-- [[rbac()_3]] - code - gateway/tests/test_shared_memory.py
-- [[rbac()_4]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[session_manager()_1]] - code - gateway/tests/test_group_isolation.py
-- [[session_manager()_3]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
-- [[shared_memory()_1]] - code - gateway/tests/test_group_isolation.py
-- [[shared_memory()_2]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
-- [[teams()_3]] - code - gateway/tests/test_group_isolation.py
-- [[test_group_isolation.py]] - code - gateway/tests/test_group_isolation.py
-- [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
-- [[test_shared_memory_write_acl.py]] - code - gateway/tests/test_shared_memory_write_acl.py
-- [[tmp_workspace()]] - code - gateway/tests/test_group_isolation.py
-- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
+- [[.__post_init__()_8]] - code - gateway/security/rbac_config.py
+- [[._build_record()]] - code - gateway/soc/contributors.py
+- [[._ensure_rbac()]] - code - gateway/soc/contributors.py
+- [[._ensure_teams()]] - code - gateway/soc/contributors.py
+- [[._load_paused_ids()]] - code - gateway/soc/contributors.py
+- [[._make_rbac()]] - code - gateway/tests/test_rbac.py
+- [[.add_member()]] - code - gateway/security/rbac_config.py
+- [[.create_group()]] - code - gateway/security/rbac_config.py
+- [[.delete_group()]] - code - gateway/security/rbac_config.py
+- [[.get_contributor()]] - code - gateway/soc/contributors.py
+- [[.get_group()]] - code - gateway/security/rbac_config.py
+- [[.init_auto_groups()]] - code - gateway/security/rbac_config.py
+- [[.is_member()_1]] - code - gateway/security/rbac_config.py
+- [[.list_contributors()]] - code - gateway/soc/contributors.py
+- [[.list_groups()]] - code - gateway/security/rbac_config.py
+- [[.remove_member()]] - code - gateway/security/rbac_config.py
+- [[.test_add_remove_member()]] - code - gateway/tests/test_rbac.py
+- [[.test_auto_groups_created()]] - code - gateway/tests/test_rbac.py
+- [[.test_cannot_create_reserved_group_id()]] - code - gateway/tests/test_rbac.py
+- [[.test_cannot_delete_auto_group()]] - code - gateway/tests/test_rbac.py
+- [[.test_create_custom_group()]] - code - gateway/tests/test_rbac.py
+- [[.test_delete_custom_group()]] - code - gateway/tests/test_rbac.py
+- [[.test_everyone_group_contains_all_users()]] - code - gateway/tests/test_rbac.py
+- [[.test_is_member_unknown_group_returns_false()]] - code - gateway/tests/test_rbac.py
+- [[.test_slack_group_contains_slack_ids()]] - code - gateway/tests/test_rbac.py
+- [[.test_telegram_group_contains_numeric_ids()]] - code - gateway/tests/test_rbac.py
+- [[A named group of users.]] - rationale - gateway/security/rbac_config.py
+- [[Add a user to a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
+- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[ContributorRecord]] - code - gateway/soc/contributors.py
+- [[Create or replace a custom group and persist it.]] - rationale - gateway/security/rbac_config.py
+- [[Delete a custom group. Returns True if deleted, False if not found.]] - rationale - gateway/security/rbac_config.py
+- [[Derive and reset auto-groups from current RBAC user list, then load custom group]] - rationale - gateway/security/rbac_config.py
+- [[Ensure the persistence store's parent directory exists. Returns False on failure]] - rationale - gateway/security/rbac_config.py
+- [[Group]] - code - gateway/security/rbac_config.py
+- [[GroupRegistry]] - code - gateway/security/rbac_config.py
+- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
+- [[Manages user groups including auto-groups and custom groups.]] - rationale - gateway/security/rbac_config.py
+- [[Pause a collaborator's bot access without removing their record (file-locked).]] - rationale - gateway/security/rbac_config.py
+- [[Persist a per-user collab mode override set via the SOC dashboard.      Stored u]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
+- [[Read custom groups from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix).      Appli]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted paused-collaborator IDs from disk.      Owner-initiated manual pa]] - rationale - gateway/security/rbac_config.py
+- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Remove a collaborator from effective access (file-locked).      Strips the UID f]] - rationale - gateway/security/rbac_config.py
+- [[Remove a user from a group (auto-groups are updated in-memory only).]] - rationale - gateway/security/rbac_config.py
+- [[Result of the shared outbound text security scan.      processed a scan path (c]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resume a paused collaborator's bot access (file-locked).      Removes the UID fr]] - rationale - gateway/security/rbac_config.py
+- [[Return True if user_id is in the group.]] - rationale - gateway/security/rbac_config.py
+- [[Return group by ID, or None.]] - rationale - gateway/security/rbac_config.py
+- [[TestGroupRegistry]] - code - gateway/tests/test_rbac.py
+- [[Tests for GroupRegistry auto-groups and custom group management.]] - rationale - gateway/tests/test_rbac.py
+- [[Write only custom groups to disk (auto-groups are derived at runtime).]] - rationale - gateway/security/rbac_config.py
+- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
+- [[_OutboundScan]] - code - gateway/proxy/telegram_proxy.py
+- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
+- [[_ipv4_first_getaddrinfo()]] - code - gateway/proxy/telegram_proxy.py
+- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
+- [[_load_overrides()]] - code - gateway/security/group_config.py
+- [[_load_persisted_groups()]] - code - gateway/security/rbac_config.py
+- [[_persist_groups()]] - code - gateway/security/rbac_config.py
+- [[_save_overrides()]] - code - gateway/security/group_config.py
+- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
+- [[group_config.py]] - code - gateway/security/group_config.py
+- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
+- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
+- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
+- [[persist_group_create()]] - code - gateway/security/group_config.py
+- [[persist_group_delete()]] - code - gateway/security/group_config.py
+- [[persist_group_member_add()]] - code - gateway/security/group_config.py
+- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
+- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
+- [[rbac_config.py]] - code - gateway/security/rbac_config.py
+- [[revoke_approved_collaborator()]] - code - gateway/security/rbac_config.py
+- [[telegram_proxy.py]] - code - gateway/proxy/telegram_proxy.py
+- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -122,19 +102,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 5]]
-- 9 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 347]]
-- 1 edge to [[_COMMUNITY_Community 1031]]
-- 1 edge to [[_COMMUNITY_Community 1102]]
+- 28 edges to [[_COMMUNITY_Community 8]]
+- 22 edges to [[_COMMUNITY_Community 12]]
+- 17 edges to [[_COMMUNITY_Community 301]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 90]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 208]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 973]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 374]]
 
 ## Top bridge nodes
-- [[test_group_isolation.py]] - degree 20, connects to 5 communities
-- [[SharedMemoryManager]] - degree 27, connects to 4 communities
-- [[test_shared_memory_write_acl.py]] - degree 16, connects to 4 communities
-- [[test_shared_memory.py]] - degree 18, connects to 3 communities
-- [[.is_owner()_3]] - degree 7, connects to 2 communities
+- [[telegram_proxy.py]] - degree 30, connects to 11 communities
+- [[_OutboundScan]] - degree 9, connects to 7 communities
+- [[GroupRegistry]] - degree 34, connects to 6 communities
+- [[rbac_config.py]] - degree 23, connects to 5 communities
+- [[TestGroupRegistry]] - degree 21, connects to 3 communities

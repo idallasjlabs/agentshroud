@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 382
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_35]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Brainstorming Session Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Core Discipline Frame → Structure → Generate → Validate_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Curriculum Design (with `i-atlas`)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Decision Tree Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Dependencies_26]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Example FODL Pipeline Overview_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Export and Sharing Conventions_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Hierarchy Design — Outline First_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Invocation Pattern_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Knowledge Map (PKE  OKE integration)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[MCP Tool markmap-mcp-server_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[MCP Tool xmind-generator-mcp_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markdown-to-Mindmap Conversion_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markmap Generation via MCP_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markmap Invocation Pattern_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Markmap Source Format_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Outline Template_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Project Planning Map_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Role_183]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Rules_37]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Skill Mindmap Architect (MM)_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Use Case Patterns_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[Validation Checklist_9]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[When to Use Mindmaps vs Other Formats_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[XMind Generation via MCP_4]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
-- [[openclawskillsi-mmSKILL]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation_3]] - document - .github/agents/i-eightd.agent.md
+- [[Agent Interaction Protocol_3]] - document - .github/agents/i-eightd.agent.md
+- [[Architecture Context_3]] - document - .github/agents/i-eightd.agent.md
+- [[Critical Rules_9]] - document - .github/agents/i-eightd.agent.md
+- [[D0 — Planning & Scoping_3]] - document - .github/agents/i-eightd.agent.md
+- [[D1 — Team & Expertise Identification_3]] - document - .github/agents/i-eightd.agent.md
+- [[D2 — Problem Description (Data Collection & Characterization)_3]] - document - .github/agents/i-eightd.agent.md
+- [[D3 — Interim Containment Assessment_3]] - document - .github/agents/i-eightd.agent.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)_3]] - document - .github/agents/i-eightd.agent.md
+- [[D5 — Permanent Corrective Action Definition_3]] - document - .github/agents/i-eightd.agent.md
+- [[D6 — Implementation Verification_3]] - document - .github/agents/i-eightd.agent.md
+- [[D7 — Systemic Prevention_3]] - document - .github/agents/i-eightd.agent.md
+- [[D8 — Documentation & Recognition_3]] - document - .github/agents/i-eightd.agent.md
+- [[How to Collaborate with the AWS Agent_3]] - document - .github/agents/i-eightd.agent.md
+- [[How to Interact with the Human Investigator_3]] - document - .github/agents/i-eightd.agent.md
+- [[Input Requirements_34]] - document - .github/agents/i-eightd.agent.md
+- [[Learning System and XML Configuration Parsing_3]] - document - .github/agents/i-eightd.agent.md
+- [[Overview_4]] - document - .github/agents/i-eightd.agent.md
+- [[Step 1 Collect the Error Event Data_3]] - document - .github/agents/i-eightd.agent.md
+- [[Step 2 Collect ALL Data in the Time Window_3]] - document - .github/agents/i-eightd.agent.md
+- [[Step 3 Collect Alarms and Events_3]] - document - .github/agents/i-eightd.agent.md
+- [[Step 4 Build the IS  IS NOT Matrix_3]] - document - .github/agents/i-eightd.agent.md
+- [[Step 5 Establish Baseline_3]] - document - .github/agents/i-eightd.agent.md
+- [[The 8D Investigation Process_3]] - document - .github/agents/i-eightd.agent.md
+- [[i-eightd.agent]] - document - .github/agents/i-eightd.agent.md
 
 ## Live Query (requires Dataview plugin)
 

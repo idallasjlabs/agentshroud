@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 205
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Bot was blocked by user Error]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[IMAP not enabled Error]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Invalid credentials Error]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[1. Backup Configuration]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[2. Regular Health Checks]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[3. Auto-Restart on Reboot]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[4. Monitor Logs]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[5. Test Regularly]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Bot Not Responding]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Bot Responds Slowly]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Current Status_10]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Documentation Created]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Gmail Not Detecting New Emails]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Gmail Not Receiving Emails from Bot]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[If Bot Doesn't Respond]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Monthly Checklist]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Part 1 Test Telegram Bot]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Part 2 Set Up Gmail Integration]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Part 3 Ensure Functionality Remains]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Part 4 Gmail Troubleshooting]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Part 5 Telegram Troubleshooting]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Part 6 Complete System Test]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Part 7 Maintaining Functionality]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Prerequisites_6]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Quick Start Commands]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Step 1 Enable IMAP in Gmail]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Step 2 Create Gmail App Password]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Step 3 Add Gmail to OpenClaw]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Step 4 Verify Gmail Channel]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Step 5 Test Gmail]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Summary_33]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[TELEGRAM_GMAIL_SETUP]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Telegram & Gmail Integration Guide]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[Test Now]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[When Upgrading macOS]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
-- [[✅ Current Status]] - document - docs/setup/TELEGRAM_GMAIL_SETUP.md
+- [[1. GitHub MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[2. Atlassian MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[3. AWS API MCP Authentication Reset_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[AWS Credentials_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[AWS Token expired (SSO)_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[AWS Unable to locate credentials_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Atlassian OAuth_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Atlassian OAuth flow failed_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Authentication Reset Procedures_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[GitHub PAT_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[GitHub Bad credentials_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[GitHub Docker image not found_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[If Using SSO_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Manual Re-authentication_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Option A Default AWS Profile_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Option B Named Profile_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Related Skills_46]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Role_125]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Security Best Practices_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 1 Generate New Personal Access Token_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 2 Update .env File_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 3 Verify Authentication_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Step 4 Restart Claude Code_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Troubleshooting_15]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Usage_48]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Verification Checklist_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Verify Authentication_6]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[Verify Authentication_7]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[When Authentication Expires_3]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[When to Invoke_9]] - document - .github/agents/i-mcpm-auth-reset.agent.md
+- [[i-mcpm-auth-reset.agent]] - document - .github/agents/i-mcpm-auth-reset.agent.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,9 +47,3 @@ members: 36
 TABLE source_file, type FROM #community/Community_205
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
-
-## Top bridge nodes
-- [[TELEGRAM_GMAIL_SETUP]] - degree 2, connects to 1 community

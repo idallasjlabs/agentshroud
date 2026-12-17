@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill chaos-engineering_2]] - document - docker/config/openclaw/skills/i-chaos-engineering/SKILL.md
-- [[openclawskillsi-chaos-engineeringSKILL]] - document - docker/config/openclaw/skills/i-chaos-engineering/SKILL.md
+- [[SKILL_149]] - document - docker/config/openclaw/skills/i-chaos-engineering/SKILL.md
+- [[Skill chaos-engineering_7]] - document - docker/config/openclaw/skills/i-chaos-engineering/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

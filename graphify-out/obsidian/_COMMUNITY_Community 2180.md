@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Inbound MCP Edge — the one governed boundary hosted personal AI agents may…]] - rationale - gateway/inbound_edge/__init__.py
-- [[inbound_edge__init__.py]] - code - gateway/inbound_edge/__init__.py
+- [[.test_raw_web_fetch_json_url_with_control_character_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Control characters in leaked URL should be rejected before queueing approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,11 @@ members: 2
 TABLE source_file, type FROM #community/Community_2180
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+
+## Top bridge nodes
+- [[.test_raw_web_fetch_json_url_with_control_character_does_not_queue_approval()]] - degree 4, connects to 3 communities

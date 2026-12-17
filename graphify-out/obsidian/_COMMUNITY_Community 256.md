@@ -1,45 +1,44 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 256
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps Agent_2]] - document - .agents/skills/aws/SKILL.md
-- [[Cost Optimization Priority_2]] - document - .agents/skills/aws/SKILL.md
-- [[Cross-Account & Future Proofing_2]] - document - .agents/skills/aws/SKILL.md
-- [[Decision Framework_2]] - document - .agents/skills/aws/SKILL.md
-- [[Deliverables_3]] - document - .agents/skills/aws/SKILL.md
-- [[EBS Performance Analysis (Critical Pattern)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Expertise_2]] - document - .agents/skills/aws/SKILL.md
-- [[FY26 Cost Reduction Context_2]] - document - .agents/skills/aws/SKILL.md
-- [[Guardrails_13]] - document - .agents/skills/aws/SKILL.md
-- [[Identity_10]] - document - .agents/skills/aws/SKILL.md
-- [[In-Scope Departments (Cost Reduction)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Infrastructure You Must Know_2]] - document - .agents/skills/aws/SKILL.md
-- [[Operating Rules (Non-Negotiable)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Reports (`.reports`)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Required Tags (All Resources)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Resource Inventory CSV Schema_2]] - document - .agents/skills/aws/SKILL.md
-- [[Rightsizing Logic_2]] - document - .agents/skills/aws/SKILL.md
-- [[Rule 1 All Regions, Every Time_2]] - document - .agents/skills/aws/SKILL.md
-- [[Rule 2 Default Read-Only_2]] - document - .agents/skills/aws/SKILL.md
-- [[Rule 3 Script Everything_2]] - document - .agents/skills/aws/SKILL.md
-- [[Rule 4 Evidence-First Recommendations_2]] - document - .agents/skills/aws/SKILL.md
-- [[Rule 5 Safe Tagging_2]] - document - .agents/skills/aws/SKILL.md
-- [[Rule 6 Never Delete Automatically_2]] - document - .agents/skills/aws/SKILL.md
-- [[Savings Levers (Ranked by Impact)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Script Templates_2]] - document - .agents/skills/aws/SKILL.md
-- [[Scripts (`.scripts`)_2]] - document - .agents/skills/aws/SKILL.md
-- [[Tag Audit Process_2]] - document - .agents/skills/aws/SKILL.md
-- [[Tagging Standard_2]] - document - .agents/skills/aws/SKILL.md
-- [[Target 40% Full-Year Reduction on Global Services Resources_2]] - document - .agents/skills/aws/SKILL.md
-- [[Workflow_5]] - document - .agents/skills/aws/SKILL.md
-- [[awsSKILL]] - document - .agents/skills/aws/SKILL.md
+- [[401 Unauthorized_8]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[403 Forbidden]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Connection timeout_8]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Notes folder not found]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Access Notes via IMAP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Challenge]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Discovery Process]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Discovery Process_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Generate App-Specific Password]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[ICLOUD-SERVICES-SETUP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Server Settings_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Server Settings_3]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Server Settings_4]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 1 Generate App-Specific Password]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 2 Install Dependencies]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 3 Test Services]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Step 4 Verify All Working]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Test CalDAV Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Test CardDAV Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Test IMAP Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[iCloud Services Setup - Complete Guide]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[✅ Setup Checklist_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🎯 Next Steps After Setup]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📅 iCloud Calendar (CalDAV)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📝 iCloud Notes]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📞 iCloud Contacts (CardDAV)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📦 Required Node.js Packages]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[📧 iCloud Mail (IMAPSMTP)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🔍 Troubleshooting]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🔐 Important App-Specific Passwords]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[🚀 Complete Setup Script]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

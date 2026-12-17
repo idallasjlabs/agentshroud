@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.agentsskillsi-architecture-reviewSKILL]] - document - .agents/skills/i-architecture-review/SKILL.md
-- [[Skill architecture-review]] - document - .agents/skills/i-architecture-review/SKILL.md
+- [[SKILL_11]] - document - .agents/skills/i-architecture-review/SKILL.md
+- [[Skill architecture-review_1]] - document - .agents/skills/i-architecture-review/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

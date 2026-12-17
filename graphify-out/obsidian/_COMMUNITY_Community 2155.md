@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[colima-firewall.sh]] - code - docker/scripts/colima-firewall.sh
-- [[colima-firewall.sh script]] - code - docker/scripts/colima-firewall.sh
+- [[.test_proxy_request_suppresses_duplicate_starting_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Starting notices should be deduplicated in cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,11 @@ members: 2
 TABLE source_file, type FROM #community/Community_2155
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+
+## Top bridge nodes
+- [[.test_proxy_request_suppresses_duplicate_starting_notice()]] - degree 4, connects to 3 communities

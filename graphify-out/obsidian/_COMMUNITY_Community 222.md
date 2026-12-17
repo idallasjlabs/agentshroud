@@ -52,9 +52,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 507]]
 - 1 edge to [[_COMMUNITY_Community 1435]]
 - 1 edge to [[_COMMUNITY_Community 1524]]
-- 1 edge to [[_COMMUNITY_Community 507]]
 
 ## Top bridge nodes
 - [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - degree 13, connects to 3 communities

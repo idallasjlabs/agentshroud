@@ -1,40 +1,39 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 367
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[401 Unauthorized_3]] - document - .agents/agents/icloud.md
-- [[CalendarContacts not found_2]] - document - .agents/agents/icloud.md
-- [[Connection timeout_3]] - document - .agents/agents/icloud.md
-- [[.agentsagentsicloud]] - document - .agents/agents/icloud.md
-- [[Add Contact_2]] - document - .agents/agents/icloud.md
-- [[Calendar Operations_2]] - document - .agents/agents/icloud.md
-- [[Configuration_14]] - document - .agents/agents/icloud.md
-- [[Contact Operations_2]] - document - .agents/agents/icloud.md
-- [[Create Event_2]] - document - .agents/agents/icloud.md
-- [[Create Note_2]] - document - .agents/agents/icloud.md
-- [[Delete Event_2]] - document - .agents/agents/icloud.md
-- [[List Contacts_2]] - document - .agents/agents/icloud.md
-- [[List Events_2]] - document - .agents/agents/icloud.md
-- [[List Messages_2]] - document - .agents/agents/icloud.md
-- [[List Notes_2]] - document - .agents/agents/icloud.md
-- [[Mail Operations_2]] - document - .agents/agents/icloud.md
-- [[Notes Operations_2]] - document - .agents/agents/icloud.md
-- [[Search Contacts_2]] - document - .agents/agents/icloud.md
-- [[Search Mail_2]] - document - .agents/agents/icloud.md
-- [[Search Notes_2]] - document - .agents/agents/icloud.md
-- [[Security_21]] - document - .agents/agents/icloud.md
-- [[Send Email_2]] - document - .agents/agents/icloud.md
-- [[Setup_4]] - document - .agents/agents/icloud.md
-- [[Troubleshooting_46]] - document - .agents/agents/icloud.md
-- [[Update Contact_2]] - document - .agents/agents/icloud.md
-- [[Update Event_2]] - document - .agents/agents/icloud.md
-- [[iCloud Services_2]] - document - .agents/agents/icloud.md
+- [[.test_basic_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_custom_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_denied_request_creation()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_security_concerns()]] - code - gateway/tests/test_approval_hardening.py
+- [[DeceptionDetection]] - code - gateway/security/approval_hardening.py
+- [[DeniedRequest]] - code - gateway/security/approval_hardening.py
+- [[Record of a denied approval request.]] - rationale - gateway/security/approval_hardening.py
+- [[Result of deception detection analysis.]] - rationale - gateway/security/approval_hardening.py
+- [[Test DeceptionDetection dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test DeniedRequest dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic detection result creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test default configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test denied request creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection with default values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting with security concerns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
+- [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
+- [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +41,17 @@ members: 27
 TABLE source_file, type FROM #community/Community_367
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 12 edges to [[_COMMUNITY_Community 278]]
+- 6 edges to [[_COMMUNITY_Community 272]]
+- 5 edges to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 2005]]
+- 1 edge to [[_COMMUNITY_Community 1678]]
+
+## Top bridge nodes
+- [[DeceptionDetection]] - degree 18, connects to 3 communities
+- [[DeniedRequest]] - degree 9, connects to 2 communities
+- [[test_approval_hardening.py]] - degree 8, connects to 2 communities
+- [[TestApprovalHardeningConfig]] - degree 8, connects to 1 community
+- [[TestDeceptionDetection]] - degree 8, connects to 1 community

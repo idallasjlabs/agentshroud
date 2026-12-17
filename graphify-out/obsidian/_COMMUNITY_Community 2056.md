@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.agentsagentsi-agile]] - document - .agents/agents/i-agile.md
-- [[Skill agile_1]] - document - .agents/agents/i-agile.md
+- [[.test_self_diagnostic_with_fullwidth_chars_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unicode fullwidth self-diagnostic command should still be local-handled.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,10 @@ members: 2
 TABLE source_file, type FROM #community/Community_2056
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+
+## Top bridge nodes
+- [[.test_self_diagnostic_with_fullwidth_chars_is_handled_locally()]] - degree 7, connects to 2 communities

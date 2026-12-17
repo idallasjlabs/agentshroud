@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 240
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[1. Starting and Stopping AgentShroud]] - document - docs/operations/runbook.md
-- [[2. Health Monitoring]] - document - docs/operations/runbook.md
-- [[3. Viewing Audit Logs]] - document - docs/operations/runbook.md
-- [[4. Handling Alerts]] - document - docs/operations/runbook.md
-- [[5. API Key Rotation]] - document - docs/operations/runbook.md
-- [[6. System Updates]] - document - docs/operations/runbook.md
-- [[7. Backup and Restore Procedures]] - document - docs/operations/runbook.md
-- [[8. Common Troubleshooting Scenarios]] - document - docs/operations/runbook.md
-- [[Admin API Token]] - document - docs/operations/runbook.md
-- [[AgentShroud Operations Runbook]] - document - docs/operations/runbook.md
-- [[AgentShroud Updates]] - document - docs/operations/runbook.md
-- [[Alert Severity Levels]] - document - docs/operations/runbook.md
-- [[Backup Procedures]] - document - docs/operations/runbook.md
-- [[Command-Line Access]] - document - docs/operations/runbook.md
-- [[Configuration Updates]] - document - docs/operations/runbook.md
-- [[Critical Alert Response]] - document - docs/operations/runbook.md
-- [[Dashboard Access_1]] - document - docs/operations/runbook.md
-- [[Database Locked Errors]] - document - docs/operations/runbook.md
-- [[High Alert Response]] - document - docs/operations/runbook.md
-- [[High Memory Usage]] - document - docs/operations/runbook.md
-- [[OpenClaw API Key]] - document - docs/operations/runbook.md
-- [[Performance Issues_1]] - document - docs/operations/runbook.md
-- [[Restart Procedure_2]] - document - docs/operations/runbook.md
-- [[Restore Procedures]] - document - docs/operations/runbook.md
-- [[SSL Certificates]] - document - docs/operations/runbook.md
-- [[SSLTLS Certificate Issues]] - document - docs/operations/runbook.md
-- [[Service Won't Start]] - document - docs/operations/runbook.md
-- [[Starting the System]] - document - docs/operations/runbook.md
-- [[Stopping the System]] - document - docs/operations/runbook.md
-- [[System Architecture Overview]] - document - docs/operations/runbook.md
-- [[System Health Checks]] - document - docs/operations/runbook.md
-- [[Web Interface Access]] - document - docs/operations/runbook.md
-- [[runbook]] - document - docs/operations/runbook.md
+- [[Alert Prioritization Display_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Anti-Patterns to Flag_63]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[CLI  TUI UX_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[CLI UX Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Confirmation Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Content Organization Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Contextual Actions_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Core Discipline Discover → Define → Design → Validate_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Dashboard UX_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Data Density Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Dependencies_47]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Drill-Down Pattern_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Error Message Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Feedback Loops (response time standards)_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Field Design Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Form UX_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Generic Task Flow Template_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Information Architecture_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Interaction Design Patterns_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Navigation Hierarchy Rules_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Nielsen's 10 Heuristics — GSDE&G Application_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Progressive Disclosure_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Progressive Form Pattern (for multi-step workflows)_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Role_290]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Rules_66]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[SKILL_197]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Site Alarm Acknowledgment Flow_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Skill UX Expert (UX)_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Usability Audit Checklist_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[User Flow Diagrams_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[Wayfinding_7]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

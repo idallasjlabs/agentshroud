@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2267
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill gitops_4]] - document - .github/agents/i-gitops.agent.md
-- [[i-gitops.agent]] - document - .github/agents/i-gitops.agent.md
+- [[__init__.py_16]] - code - gateway/utils/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

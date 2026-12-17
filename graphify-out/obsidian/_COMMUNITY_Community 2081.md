@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.agentsskillsi-incident-responseSKILL]] - document - .agents/skills/i-incident-response/SKILL.md
-- [[Skill incident-response]] - document - .agents/skills/i-incident-response/SKILL.md
+- [[SKILL_27]] - document - .agents/skills/i-incident-response/SKILL.md
+- [[Skill incident-response_1]] - document - .agents/skills/i-incident-response/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

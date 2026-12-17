@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2263
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill cd_4]] - document - .github/agents/i-cd.agent.md
-- [[i-cd.agent]] - document - .github/agents/i-cd.agent.md
+- [[__init__.py_12]] - code - gateway/soc/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

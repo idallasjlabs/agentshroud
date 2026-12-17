@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2055
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[extract_fn()]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
-- [[test_sunday_upgrade_session_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
-- [[test_sunday_upgrade_session_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
+- [[.test_self_diagnose_plain_word_with_punctuation_is_handled_locally()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Plain-word self-diagnose punctuation variant should still route locally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,10 @@ members: 3
 TABLE source_file, type FROM #community/Community_2055
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+
+## Top bridge nodes
+- [[.test_self_diagnose_plain_word_with_punctuation_is_handled_locally()]] - degree 7, connects to 2 communities

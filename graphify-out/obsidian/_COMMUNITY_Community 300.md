@@ -1,44 +1,34 @@
 ---
 type: community
-members: 31
+members: 21
 ---
 
 # Community 300
 
-**Members:** 31 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[.__init__()_99]] - code - gateway/security/skill_guard.py
-- [[._scan_opaque_blobs()]] - code - gateway/security/skill_guard.py
-- [[.extend()]] - code - gateway/security/skill_guard.py
-- [[.recommendation()]] - code - gateway/security/skill_guard.py
-- [[.scan_file()_1]] - code - gateway/security/skill_guard.py
-- [[.scan_skill_tree()]] - code - gateway/security/skill_guard.py
-- [[A single supply-chain finding within a scanned skill artefact.]] - rationale - gateway/security/skill_guard.py
-- [[ALLOW below MEDIUM, FLAG at MEDIUMHIGH, BLOCK at CRITICAL.]] - rationale - gateway/security/skill_guard.py
-- [[Aggregated result of scanning a skill file or an entire skill tree.]] - rationale - gateway/security/skill_guard.py
-- [[Finding]] - code - gateway/security/skill_guard.py
-- [[Flag long opaque base64hex runs as probable obfuscated payloads.]] - rationale - gateway/security/skill_guard.py
-- [[IntEnum_4]] - code
-- [[Path_28]] - code
-- [[Raised when SkillGuard is handed content it cannot scan.]] - rationale - gateway/security/skill_guard.py
-- [[Read every manifest entry under source, failing CLOSED on unreadable files.…]] - rationale - gateway/skills/scan.py
-- [[Recommendation]] - code - gateway/security/skill_guard.py
-- [[Scan every file in a skillMCPagent tree and aggregate findings. ``files``…]] - rationale - gateway/security/skill_guard.py
-- [[Scan one skill artefact (``name`` = relative path, ``content`` = text).]] - rationale - gateway/security/skill_guard.py
-- [[ScanResult]] - code - gateway/security/skill_guard.py
-- [[SkillGuard preflight CLI — ``python -m gateway.skills.scan source``…]] - rationale - gateway/skills/scan.py
-- [[SkillGuard — skill supply-chain scanning (SCRUM-97). Agents in AgentShroud can…]] - rationale - gateway/security/skill_guard.py
-- [[SkillScanError]] - code - gateway/security/skill_guard.py
-- [[ValueError_1]] - code
-- [[What the caller should do with the scanned skill.]] - rationale - gateway/security/skill_guard.py
-- [[_Rule]] - code - gateway/security/skill_guard.py
-- [[_build_tree()]] - code - gateway/skills/scan.py
-- [[_c()]] - code - gateway/security/skill_guard.py
-- [[_print_findings()]] - code - gateway/skills/scan.py
-- [[main()_17]] - code - gateway/skills/scan.py
-- [[scan.py]] - code - gateway/skills/scan.py
-- [[skill_guard.py]] - code - gateway/security/skill_guard.py
+- [[NOTE gatewaysecurityegress_filter.py_is_private_ip has the same class]] - rationale - gateway/security/a2a_policy.py
+- [[.__post_init__()_2]] - code - gateway/security/a2a_policy.py
+- [[._decide()]] - code - gateway/security/a2a_policy.py
+- [[._tier_for()]] - code - gateway/security/a2a_policy.py
+- [[.enforce()]] - code - gateway/security/a2a_policy.py
+- [[.evaluate()]] - code - gateway/security/a2a_policy.py
+- [[A2AMethod]] - code - gateway/security/a2a_policy.py
+- [[Accept either the enum or its string value (JSON-RPC payloads arrive     as plai]] - rationale - gateway/security/a2a_policy.py
+- [[Best-effort canonicalization of alternate IPv4 encodings that     ``ipaddress.ip]] - rationale - gateway/security/a2a_policy.py
+- [[Canonical (v1.0 PascalCase) A2A JSON-RPC methods this engine governs.]] - rationale - gateway/security/a2a_policy.py
+- [[Evaluate a single A2A request. Pure — no IO, no side effects         beyond bes]] - rationale - gateway/security/a2a_policy.py
+- [[Evaluate and resolve the decision to a terminal ALLOWDENY.          Identical f]] - rationale - gateway/security/a2a_policy.py
+- [[IPv4Address]] - code - gateway/security/a2a_policy.py
+- [[Normalize a peer-id reference for robust, evasion-resistant matching.      Same]] - rationale - gateway/security/a2a_policy.py
+- [[_BaseAddress]] - code - gateway/security/a2a_policy.py
+- [[_address_is_public()]] - code - gateway/security/a2a_policy.py
+- [[_canonicalize_ip_literal()]] - code - gateway/security/a2a_policy.py
+- [[_int_to_ipv4()]] - code - gateway/security/a2a_policy.py
+- [[_method_of()]] - code - gateway/security/a2a_policy.py
+- [[_norm()]] - code - gateway/security/a2a_policy.py
+- [[a2a_policy.py]] - code - gateway/security/a2a_policy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,14 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 116]]
-- 5 edges to [[_COMMUNITY_Community 221]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 101]]
+- 16 edges to [[_COMMUNITY_Community 1608]]
+- 15 edges to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[ScanResult]] - degree 14, connects to 3 communities
-- [[scan.py]] - degree 10, connects to 3 communities
-- [[skill_guard.py]] - degree 11, connects to 2 communities
-- [[Recommendation]] - degree 9, connects to 2 communities
-- [[SkillScanError]] - degree 6, connects to 2 communities
+- [[A2AMethod]] - degree 29, connects to 4 communities
+- [[a2a_policy.py]] - degree 14, connects to 4 communities
+- [[.evaluate()]] - degree 8, connects to 3 communities
+- [[._decide()]] - degree 6, connects to 2 communities
+- [[.enforce()]] - degree 6, connects to 2 communities

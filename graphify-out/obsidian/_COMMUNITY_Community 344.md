@@ -1,42 +1,45 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 344
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.check_vram_headroom()]] - code - gateway/security/resource_guard.py
-- [[.test_cleanup_keeps_fresh_agents()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cleanup_removes_stale_agents()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cleanup_tolerates_missing_file()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_cleanup_unlinks_existing_and_clears_registry()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_disabled_when_threshold_zero()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_get_resource_guard_is_lazy_singleton()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_passes_with_sufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_register_blocks_over_limit()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_register_under_limit()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[.test_rejects_insufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
-- [[Behavior tests for ResourceGuard per-agent limit checks and VRAM pre-flight.…]] - rationale - gateway/tests/test_resource_guard_limits.py
-- [[Exception_15]] - code
-- [[Get the global resource guard instance, creating it lazily on first call.]] - rationale - gateway/security/resource_guard.py
-- [[Pre-flight VRAM headroom check before dispatching a long-context local-model…]] - rationale - gateway/security/resource_guard.py
-- [[Raised when a local-model call is rejected because estimated VRAM usage would…]] - rationale - gateway/security/resource_guard.py
-- [[Resource Exhaustion Guard - Security Hardening Module Monitor and limit…]] - rationale - gateway/security/resource_guard.py
-- [[TestExpiredUsageCleanup]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestGlobalAccessor]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestTempFiles]] - code - gateway/tests/test_resource_guard_limits.py
-- [[TestVramHeadroom]] - code - gateway/tests/test_resource_guard_limits.py
-- [[VRAMHeadroomError]] - code - gateway/security/resource_guard.py
-- [[VRAMHeadroomError must be a distinct exception, not a subclass of…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[fixture_108]] - code
-- [[get_resource_guard()]] - code - gateway/security/resource_guard.py
-- [[guard()_4]] - code - gateway/tests/test_resource_guard_limits.py
-- [[resource_guard.py]] - code - gateway/security/resource_guard.py
-- [[test_resource_guard_limits.py]] - code - gateway/tests/test_resource_guard_limits.py
-- [[test_vram_headroom_error_is_not_resource_warning()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__init__()_111]] - code - gateway/security/memory_integrity.py
+- [[._compute_file_hash()]] - code - gateway/security/memory_integrity.py
+- [[._detect_modification_source()]] - code - gateway/security/memory_integrity.py
+- [[._is_in_write_window()]] - code - gateway/security/memory_integrity.py
+- [[._load_integrity_database()]] - code - gateway/security/memory_integrity.py
+- [[._load_write_windows()]] - code - gateway/security/memory_integrity.py
+- [[._save_integrity_database()]] - code - gateway/security/memory_integrity.py
+- [[._save_write_windows()]] - code - gateway/security/memory_integrity.py
+- [[.from_dict()_8]] - code - gateway/security/memory_integrity.py
+- [[.get_integrity_status()]] - code - gateway/security/memory_integrity.py
+- [[.get_recent_alerts()]] - code - gateway/security/memory_integrity.py
+- [[.scan_all_monitored_files()]] - code - gateway/security/memory_integrity.py
+- [[.scan_file()]] - code - gateway/security/memory_integrity.py
+- [[.to_dict()_10]] - code - gateway/security/memory_integrity.py
+- [[Any_54]] - code - gateway/security/memory_integrity.py
+- [[Attempt to detect the source of a file modification.          Detection strategy]] - rationale - gateway/security/memory_integrity.py
+- [[Check if a file is currently in a write grace window.]] - rationale - gateway/security/memory_integrity.py
+- [[Compute SHA-256 hash of a file.]] - rationale - gateway/security/memory_integrity.py
+- [[Convert to dictionary for JSON serialization.]] - rationale - gateway/security/memory_integrity.py
+- [[Create from dictionary for JSON deserialization.]] - rationale - gateway/security/memory_integrity.py
+- [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py
+- [[Get alerts from the last N hours.]] - rationale - gateway/security/memory_integrity.py
+- [[Get current integrity monitoring status.]] - rationale - gateway/security/memory_integrity.py
+- [[Load active write windows from disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
+- [[MemoryIntegrityConfig_1]] - code - gateway/security/memory_integrity.py
+- [[Path_17]] - code - gateway/security/memory_integrity.py
+- [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
+- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Scan a single file for integrity changes.]] - rationale - gateway/security/memory_integrity.py
+- [[Scan all configured monitored files and directories.]] - rationale - gateway/security/memory_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,17 +49,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 147]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 879]]
-- 1 edge to [[_COMMUNITY_Community 545]]
-- 1 edge to [[_COMMUNITY_Community 1096]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 362]]
+- 20 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
 
 ## Top bridge nodes
-- [[resource_guard.py]] - degree 11, connects to 6 communities
-- [[test_resource_guard_limits.py]] - degree 13, connects to 2 communities
-- [[VRAMHeadroomError]] - degree 10, connects to 2 communities
-- [[get_resource_guard()]] - degree 5, connects to 1 community
-- [[guard()_4]] - degree 4, connects to 1 community
+- [[.from_dict()_8]] - degree 6, connects to 2 communities
+- [[.scan_file()]] - degree 9, connects to 1 community
+- [[FileIntegrityRecord]] - degree 6, connects to 1 community
+- [[._detect_modification_source()]] - degree 6, connects to 1 community
+- [[Any_54]] - degree 5, connects to 1 community

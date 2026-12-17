@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1994
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_form_outbound_pipeline_sanitized_text_applied()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Pipeline-sanitized text must replace the original in form payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[process_outbound()_12]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[eval-run.sh]] - code - scripts/testing/eval-run.sh
+- [[eval-run.sh script]] - code - scripts/testing/eval-run.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,11 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1994
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_form_outbound_pipeline_sanitized_text_applied()]] - degree 5, connects to 3 communities

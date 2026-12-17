@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1940
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[find-sessions.sh]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[find-sessions.sh script]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[list_sessions()]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
-- [[usage()_4]] - code - skills/openclaw/tmux/scripts/find-sessions.sh
+- [[list_registry_ghsa_ids.py]] - code - scripts/list_registry_ghsa_ids.py
+- [[main()_26]] - code - scripts/list_registry_ghsa_ids.py
 
 ## Live Query (requires Dataview plugin)
 

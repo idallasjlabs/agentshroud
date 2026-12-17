@@ -1,45 +1,44 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 255
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.agentsagentsi-mcpm-auth-reset]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[1. GitHub MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[2. Atlassian MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[3. AWS API MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[AWS Credentials]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[AWS Token expired (SSO)_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[AWS Unable to locate credentials_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Atlassian OAuth flow failed_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Authentication Reset Procedures]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[GitHub PAT]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[GitHub Bad credentials_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[GitHub Docker image not found_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[If Using SSO]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Manual Re-authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Option A Default AWS Profile]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Option B Named Profile]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Related Skills_94]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Role_144]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Security Best Practices_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 1 Generate New Personal Access Token]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 2 Update .env File]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 3 Verify Authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Step 4 Restart Claude Code]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Troubleshooting_28]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Usage_101]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Verification Checklist_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[Verify Authentication_1]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[When Authentication Expires]] - document - .agents/agents/i-mcpm-auth-reset.md
-- [[When to Invoke_8]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[.__init__()_121]] - code - gateway/security/output_schema.py
+- [[._register_default_schema()]] - code - gateway/security/output_schema.py
+- [[.register_schema()]] - code - gateway/security/output_schema.py
+- [[.test_custom_schema_enforced()]] - code - gateway/tests/test_output_schema.py
+- [[.test_default_schema_used_when_unknown()]] - code - gateway/tests/test_output_schema.py
+- [[.test_large_base64_stripped()]] - code - gateway/tests/test_output_schema.py
+- [[.test_output_exceeding_max_length_trimmed()]] - code - gateway/tests/test_output_schema.py
+- [[.test_raw_file_path_stripped()]] - code - gateway/tests/test_output_schema.py
+- [[.test_raw_tool_payload_stripped()]] - code - gateway/tests/test_output_schema.py
+- [[.test_valid_output_passes()]] - code - gateway/tests/test_output_schema.py
+- [[.validate()_1]] - code - gateway/security/output_schema.py
+- [[A custom schema with a stricter max_length is applied correctly.]] - rationale - gateway/tests/test_output_schema.py
+- [[Absolute file paths should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
+- [[Base64 blobs  1 KB encoded (≈ 1370 chars) should be redacted.]] - rationale - gateway/tests/test_output_schema.py
+- [[Definition for a named output schema.]] - rationale - gateway/security/output_schema.py
+- [[JSON tool call payloads should be flagged and redacted.]] - rationale - gateway/tests/test_output_schema.py
+- [[Normal short text should pass without violations.]] - rationale - gateway/tests/test_output_schema.py
+- [[Output longer than 100 000 chars should be trimmed.]] - rationale - gateway/tests/test_output_schema.py
+- [[OutputSchemaEnforcer]] - code - gateway/security/output_schema.py
+- [[Register or replace a named schema.]] - rationale - gateway/security/output_schema.py
+- [[Register the built-in default schema.]] - rationale - gateway/security/output_schema.py
+- [[Result of validating output against a schema.]] - rationale - gateway/security/output_schema.py
+- [[SchemaRule]] - code - gateway/security/output_schema.py
+- [[SchemaValidationResult]] - code - gateway/security/output_schema.py
+- [[TestOutputSchemaEnforcer]] - code - gateway/tests/test_output_schema.py
+- [[Unknown schema names fall back to 'default'.]] - rationale - gateway/tests/test_output_schema.py
+- [[Validate output against the named schema.          Args             output The]] - rationale - gateway/security/output_schema.py
+- [[Validates outbound responses against structural schemas.      Usage          e]] - rationale - gateway/security/output_schema.py
+- [[enforcer()_1]] - code - gateway/tests/test_output_schema.py
+- [[output_schema.py]] - code - gateway/security/output_schema.py
+- [[test_output_schema.py]] - code - gateway/tests/test_output_schema.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +46,10 @@ members: 32
 TABLE source_file, type FROM #community/Community_255
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+
+## Top bridge nodes
+- [[OutputSchemaEnforcer]] - degree 11, connects to 2 communities

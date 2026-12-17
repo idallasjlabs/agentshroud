@@ -1,108 +1,96 @@
 ---
 type: community
-members: 95
+members: 83
 ---
 
 # Community 34
 
-**Members:** 95 nodes
+**Members:** 83 nodes
 
 ## Members
-- [[.__init__()_173]] - code - gateway/security/path_isolation.py
-- [[._apply_path_rewriting()]] - code - gateway/security/path_isolation.py
-- [[._check_cross_user_access()]] - code - gateway/security/path_isolation.py
-- [[._cleanup_user_directory()]] - code - gateway/security/path_isolation.py
-- [[._ensure_base_directory()]] - code - gateway/security/path_isolation.py
-- [[._ensure_user_directory()]] - code - gateway/security/path_isolation.py
-- [[._get_user_temp_dir()]] - code - gateway/security/path_isolation.py
-- [[._is_base_directory_access()]] - code - gateway/security/path_isolation.py
-- [[._sanitize_user_id()]] - code - gateway/security/path_isolation.py
-- [[.cleanup_abandoned_directories()]] - code - gateway/security/path_isolation.py
-- [[.config()_3]] - code - gateway/tests/test_path_isolation.py
-- [[.end_user_session()]] - code - gateway/security/path_isolation.py
-- [[.get_active_users()]] - code - gateway/security/path_isolation.py
-- [[.get_stats()_13]] - code - gateway/security/path_isolation.py
-- [[.get_user_temp_path()]] - code - gateway/security/path_isolation.py
-- [[.manager()]] - code - gateway/tests/test_path_isolation.py
-- [[.register_user_session()]] - code - gateway/security/path_isolation.py
-- [[.rewrite_path()]] - code - gateway/security/path_isolation.py
-- [[.temp_dir()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_allow_own_namespace_access()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_already_isolated_paths_not_rewritten()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_basic_result()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_block_base_directory_access()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_block_cross_user_access()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_blocked_result()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_custom_config()_1]] - code - gateway/tests/test_path_isolation.py
-- [[.test_default_config()_3]] - code - gateway/tests/test_path_isolation.py
-- [[.test_dont_cleanup_active_user_directories()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_end_user_session()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_get_active_users()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_get_stats()_1]] - code - gateway/tests/test_path_isolation.py
-- [[.test_get_user_temp_path()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_initialization()_2]] - code - gateway/tests/test_path_isolation.py
-- [[.test_path_isolation_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_path_rewriting_nested_paths()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_path_rewriting_no_rewrite_needed()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_path_rewriting_temp_files()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_register_user_session()]] - code - gateway/tests/test_path_isolation.py
-- [[.test_user_id_sanitization()]] - code - gateway/tests/test_path_isolation.py
-- [[Apply path rewriting rules to isolate paths per user.]] - rationale - gateway/security/path_isolation.py
-- [[Check if path is trying to access another user's isolated namespace. Returns…]] - rationale - gateway/security/path_isolation.py
-- [[Check if path is trying to access the base AgentShroud directory.]] - rationale - gateway/security/path_isolation.py
-- [[Clean up a user's isolated directory.]] - rationale - gateway/security/path_isolation.py
-- [[Clean up abandoned user directories based on max age.]] - rationale - gateway/security/path_isolation.py
-- [[Configuration for path isolation system.]] - rationale - gateway/security/path_isolation.py
-- [[Create base agentshroud temp directory if it doesn't exist.]] - rationale - gateway/security/path_isolation.py
-- [[Create path isolation manager for testing.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Create temporary directory for testing.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Create test configuration.]] - rationale - gateway/tests/test_path_isolation.py
-- [[End a user session and optionally clean up their isolated directory.]] - rationale - gateway/security/path_isolation.py
-- [[Ensure user's isolated directory exists.]] - rationale - gateway/security/path_isolation.py
-- [[Get a path within the user's isolated temp directory.]] - rationale - gateway/security/path_isolation.py
-- [[Get set of currently active users.]] - rationale - gateway/security/path_isolation.py
-- [[Get statistics about path isolation manager.]] - rationale - gateway/security/path_isolation.py
-- [[Get the isolated temp directory path for a user.]] - rationale - gateway/security/path_isolation.py
-- [[Manages per-user path isolation for temporary files and directories.]] - rationale - gateway/security/path_isolation.py
-- [[PathIsolationConfig]] - code - gateway/security/path_isolation.py
-- [[PathIsolationManager]] - code - gateway/security/path_isolation.py
-- [[PathRewriteResult]] - code - gateway/security/path_isolation.py
-- [[Register a new user session and create their isolated directory.]] - rationale - gateway/security/path_isolation.py
-- [[Result of path rewriting operation.]] - rationale - gateway/security/path_isolation.py
-- [[Rewrite a path to isolate it to the user's namespace. Args path Original file…]] - rationale - gateway/security/path_isolation.py
-- [[Sanitize user ID to prevent path traversal attacks.]] - rationale - gateway/security/path_isolation.py
-- [[Test PathRewriteResult dataclass.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test allowing access to own namespace.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test basic result creation.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test blocked result creation.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test blocking cross-user namespace access.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test blocking direct access to base agentshroud directory.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test custom configuration values._1]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test default configuration values._2]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test ending user session.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test getting active users.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test getting statistics.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test getting user temp path.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test manager initialization.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path isolation configuration.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path isolation manager.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path rewriting for tmp files.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test path rewriting for nested tmp paths.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test paths that don't need rewriting.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test that active user directories are not cleaned up.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test that already isolated paths are not double-rewritten.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
-- [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
-- [[TestPathIsolationConfig]] - code - gateway/tests/test_path_isolation.py
-- [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
-- [[TestPathRewriteResult]] - code - gateway/tests/test_path_isolation.py
-- [[any]] - code
-- [[fixture_51]] - code
-- [[patch_5]] - code
-- [[path_isolation.py]] - code - gateway/security/path_isolation.py
-- [[test_path_isolation.py]] - code - gateway/tests/test_path_isolation.py
+- [[.__init__()_87]] - code - gateway/security/differential_pii_detector.py
+- [[.__init__()_163]] - code - gateway/tests/test_differential_pii_detector.py
+- [[._deduplicate()]] - code - gateway/security/differential_pii_detector.py
+- [[._detect_pii()]] - code - gateway/security/differential_pii_detector.py
+- [[._detect_presidio()]] - code - gateway/security/differential_pii_detector.py
+- [[._detect_regex()]] - code - gateway/security/differential_pii_detector.py
+- [[._detector_with_fake()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[._init_presidio()_1]] - code - gateway/security/differential_pii_detector.py
+- [[._redact()]] - code - gateway/security/differential_pii_detector.py
+- [[._scan()]] - code - gateway/security/differential_pii_detector.py
+- [[.from_confidence()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_prompt()]] - code - gateway/security/differential_pii_detector.py
+- [[.scan_tool_result()_1]] - code - gateway/security/differential_pii_detector.py
+- [[.test_bare_city_name_not_flagged_but_street_address_is()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_cannot_set_tool_floor_above_prompt_floor()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_cannot_set_tool_floor_below_minimum()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_clean_content_no_hits()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_core_ssn_unioned_when_presidio_misses_it()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_default_config_has_correct_floors()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_dotted_email_caught_in_tool_result()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_email_redacted_in_output()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_init_does_not_construct_bare_analyzer_engine()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_init_wires_explicit_nlp_engine_when_model_present()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_pii_hit_fields()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_plain_email_caught_in_prompt()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_plain_email_caught_in_tool_result()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_presidio_analyze_restricted_to_pii_entities()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_presidio_exception_falls_back_to_regex()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_presidio_result_becomes_pii_hit()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_redact_on_hit_false_preserves_original()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_redacted_content_is_original_when_no_pii()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_regex_fallback_when_model_absent()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_report_has_required_fields()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_scan_produces_report_with_correct_floor_used()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_spaced_email_caught_in_tool_result()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_tool_specific_floor_override()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_unknown_tool_uses_default_floor()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_us_ssn_caught_in_tool_result()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_weak_hit_present_in_tool_result_only()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[.test_zero_width_space_injection_caught()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[A single PII detection result.]] - rationale - gateway/security/differential_pii_detector.py
+- [[A weak-confidence hit (0.75) must appear in tool results but not prompts.]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[Asymmetric PII detector lower floor for tool results, 0.9 for prompts.      Thi]] - rationale - gateway/security/differential_pii_detector.py
+- [[Attempt to initialise Presidio deterministically; else regex.          SECURITY]] - rationale - gateway/security/differential_pii_detector.py
+- [[Core scan normalize adversarial patterns, then run PII recognition.]] - rationale - gateway/security/differential_pii_detector.py
+- [[DifferentialPIIConfig_1]] - code - gateway/tests/test_differential_pii_detector.py
+- [[DifferentialPIIDetector]] - code - gateway/security/differential_pii_detector.py
+- [[DifferentialPIIDetector_1]] - code - gateway/tests/test_differential_pii_detector.py
+- [[Email with Unicode dot separators.]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[Email with spaces added to defeat naive regex a l i c e @ e x a m p l e . c o m]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[Exercise the Presidio detection path with an injected fake analyzer.      The re]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[Full scan result for a tool result or prompt.]] - rationale - gateway/security/differential_pii_detector.py
+- [[PII split with zero-width space.]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[PIIHit]] - code - gateway/security/differential_pii_detector.py
+- [[PIIHitSeverity]] - code - gateway/security/differential_pii_detector.py
+- [[Presidio init must be deterministic and must NEVER trigger a runtime     model a]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[Regex-based PII detection (Presidio fallback).]] - rationale - gateway/security/differential_pii_detector.py
+- [[Relative risk of a detected PII entity.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Remove overlapping hits, preferring higher confidence.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Replace detected PII tokens with ENTITY_TYPE placeholders.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Run PII detection, returning hits at or above floor.]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a prompt with the standard (higher) confidence floor.          Args]] - rationale - gateway/security/differential_pii_detector.py
+- [[Scan a tool result with the lower confidence floor.          Args             t]] - rationale - gateway/security/differential_pii_detector.py
+- [[Strip common adversarial encoding tricks, return (normalized, count_removed).]] - rationale - gateway/security/differential_pii_detector.py
+- [[TestAdversarialFormattingCaught]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestAsymmetricFloor]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestDeterministicPresidioInit]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestDifferentialPIIDetectorConstruction]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestPerToolConfiguration]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestPresidioPathContract]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestRedaction]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestStandardPIIAlwaysCaught]] - code - gateway/tests/test_differential_pii_detector.py
+- [[TestToolResultPIIReport]] - code - gateway/tests/test_differential_pii_detector.py
+- [[The default-model auto-download path must never be taken.          If Presidio i]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[ToolResultPIIReport]] - code - gateway/security/differential_pii_detector.py
+- [[Use Presidio (entity-restricted) unioned with the core regex.          Two guara]] - rationale - gateway/security/differential_pii_detector.py
+- [[When the pinned model loads, Presidio is built with an explicit         ``nlp_en]] - rationale - gateway/tests/test_differential_pii_detector.py
+- [[_FakeRecognizerResult]] - code - gateway/tests/test_differential_pii_detector.py
+- [[_normalize_adversarial()]] - code - gateway/security/differential_pii_detector.py
+- [[default_config()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[detector()]] - code - gateway/tests/test_differential_pii_detector.py
+- [[differential_pii_detector.py]] - code - gateway/security/differential_pii_detector.py
+- [[test_differential_pii_detector.py]] - code - gateway/tests/test_differential_pii_detector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -112,14 +100,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 71]]
+- 23 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 221]]
 
 ## Top bridge nodes
-- [[PathIsolationManager]] - degree 29, connects to 5 communities
-- [[PathIsolationConfig]] - degree 17, connects to 5 communities
-- [[path_isolation.py]] - degree 6, connects to 2 communities
-- [[.test_path_isolation_instantiates()]] - degree 3, connects to 1 community
+- [[DifferentialPIIDetector]] - degree 35, connects to 3 communities
+- [[differential_pii_detector.py]] - degree 7, connects to 2 communities
+- [[DifferentialPIIDetector_1]] - degree 31, connects to 1 community
+- [[PIIHitSeverity]] - degree 17, connects to 1 community
+- [[test_differential_pii_detector.py]] - degree 16, connects to 1 community

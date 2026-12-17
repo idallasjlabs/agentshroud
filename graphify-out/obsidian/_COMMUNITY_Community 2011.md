@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2011
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Trailing markdown backtick in leaked URL should normalize for approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[check_async()_49]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[get_activity(bot_id=...) returns only entries matching that bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_filters_by_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 
 ## Top bridge nodes
-- [[.test_raw_web_fetch_json_url_with_trailing_backtick_still_queues_approval()]] - degree 5, connects to 3 communities
+- [[test_get_activity_filters_by_bot_id()]] - degree 2, connects to 1 community

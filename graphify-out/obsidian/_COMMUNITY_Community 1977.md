@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1977
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[bot-access-audit.sh]] - code - docker/scripts/bot-access-audit.sh
-- [[bot-access-audit.sh script]] - code - docker/scripts/bot-access-audit.sh
-- [[run_op()]] - code - docker/scripts/bot-access-audit.sh
+- [[restart.sh]] - code - docker/scripts/restart.sh
+- [[restart.sh script]] - code - docker/scripts/restart.sh
 
 ## Live Query (requires Dataview plugin)
 

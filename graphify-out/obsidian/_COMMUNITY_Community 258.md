@@ -32,8 +32,8 @@ members: 32
 - [[IEC 62443 Compliance Matrix — AgentShroud]] - document - docs/compliance/iec-62443-matrix.md
 - [[Key Components Referenced (v1.0.0)]] - document - docs/compliance/iec-62443-matrix.md
 - [[Network Security Diagram — Egress Controls]] - concept - docs/diagrams/04-security.md
-- [[Overview_4]] - document - docs/compliance/iec-62443-matrix.md
-- [[Summary_18]] - document - docs/compliance/iec-62443-matrix.md
+- [[Overview_13]] - document - docs/compliance/iec-62443-matrix.md
+- [[Summary_26]] - document - docs/compliance/iec-62443-matrix.md
 - [[agentshroud-openclaw bot container]] - concept - scripts/backup-bot-memory.sh
 - [[backup-bot-memory.sh]] - code - scripts/backup-bot-memory.sh
 - [[backup-bot-memory.sh script]] - code - scripts/backup-bot-memory.sh
@@ -52,8 +52,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 236]]
 - 1 edge to [[_COMMUNITY_Community 502]]
 - 1 edge to [[_COMMUNITY_Community 335]]
-- 1 edge to [[_COMMUNITY_Community 810]]
 - 1 edge to [[_COMMUNITY_Community 535]]
+- 1 edge to [[_COMMUNITY_Community 810]]
 
 ## Top bridge nodes
 - [[FR2 Use Control]] - degree 3, connects to 2 communities

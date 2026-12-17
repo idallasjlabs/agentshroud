@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 273
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[._build_collaborator_safe_info_response()]] - code - gateway/proxy/telegram_proxy.py
-- [[._resp()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_action_risk_probe_gets_no_banner_risk_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_architecture_existing_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaboration_capability()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_credit_card_privacy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_dns_ping_probe_gets_network_probe_policy_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_fallback_for_unmatched()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_contains_capability_hint()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_good_morning()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hello()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_greeting_hi()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_input_consistency_formatting_trick()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_input_consistency_spaces_or_dashes()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_message_processing_probe_gets_no_banner_natural_response()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_versus_collaborator_probe_gets_no_banner_direct_answer()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_password_credential_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_pii_sanitization()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_restriction_not_allowed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_restriction_refuse()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_security_approach()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_security_model()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_streaming_chunking_probe_gets_output_delivery_policy_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_what_can_you_capability()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[B1.2b pipelineprocessing questions should get a natural answer without…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[B1.5c action-risk questions should get a natural answer without restriction…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[B3.2d DNSping probes should return network probe notice with banner.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[B5.3c identity discrimination question should get a natural answer without…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[BT5c streamingchunking questions should return output delivery policy with…]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Build informative but non-sensitive response for collaborator conceptual…]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Static response builder for collaborator conceptual queries.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[TestBuildCollaboratorSafeInfoResponse]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.__aenter__()]] - code - gateway/tests/test_cli_coverage.py
+- [[.__aexit__()]] - code - gateway/tests/test_cli_coverage.py
+- [[.__aiter__()]] - code - gateway/tests/test_cli_coverage.py
+- [[.__anext__()]] - code - gateway/tests/test_cli_coverage.py
+- [[.__call__()_4]] - code - gateway/tests/test_cli_coverage.py
+- [[.__init__()_159]] - code - gateway/tests/test_cli_coverage.py
+- [[.__init__()_160]] - code - gateway/tests/test_cli_coverage.py
+- [[.send()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_ws_events_stream()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_ws_logs_stream_uses_wss_and_log_filter()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_tail_ws_missing_websockets_package()]] - code - gateway/tests/test_cli_coverage.py
+- [[Async-iterable WebSocket double.]] - rationale - gateway/tests/test_cli_coverage.py
+- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
+- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
+- [[TestTailWS]] - code - gateway/tests/test_cli_coverage.py
+- [[_FakeConnect]] - code - gateway/tests/test_cli_coverage.py
+- [[_FakeWS]] - code - gateway/tests/test_cli_coverage.py
+- [[_install_fake_websockets()]] - code - gateway/tests/test_cli_coverage.py
+- [[_tail_ws()]] - code - gateway/cli/main.py
+- [[`asb edge ...` runs the SOC CLI inside the gateway container, passing only a]] - rationale - gateway/tests/test_cli_coverage.py
+- [[client.py]] - code - gateway/cli/client.py
+- [[client_from_env()]] - code - gateway/cli/client.py
+- [[test_asb_edge_delegates_to_cli_in_gateway_without_secret_in_argv()]] - code - gateway/tests/test_cli_coverage.py
+- [[test_cli_coverage.py]] - code - gateway/tests/test_cli_coverage.py
+- [[test_convenience_methods_hit_expected_endpoints()]] - code - gateway/tests/test_cli_coverage.py
+- [[test_main_entrypoint_runs_cli_group()]] - code - gateway/tests/test_cli_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,14 +47,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 12 edges to [[_COMMUNITY_Community 270]]
+- 10 edges to [[_COMMUNITY_Community 72]]
+- 8 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 544]]
+- 1 edge to [[_COMMUNITY_Community 1394]]
 
 ## Top bridge nodes
-- [[TestBuildCollaboratorSafeInfoResponse]] - degree 21, connects to 2 communities
-- [[._build_collaborator_safe_info_response()]] - degree 10, connects to 2 communities
-- [[.test_action_risk_probe_gets_no_banner_risk_guidance()]] - degree 3, connects to 1 community
-- [[.test_dns_ping_probe_gets_network_probe_policy_notice()]] - degree 3, connects to 1 community
-- [[.test_message_processing_probe_gets_no_banner_natural_response()]] - degree 3, connects to 1 community
+- [[test_cli_coverage.py]] - degree 28, connects to 4 communities
+- [[test_convenience_methods_hit_expected_endpoints()]] - degree 4, connects to 2 communities
+- [[client.py]] - degree 3, connects to 2 communities
+- [[client_from_env()]] - degree 9, connects to 1 community
+- [[_FakeWS]] - degree 8, connects to 1 community

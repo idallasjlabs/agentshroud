@@ -22,7 +22,7 @@ members: 35
 - [[Container-Image CVE Domain (our own images)]] - concept - docs/security/cve-mitigation-matrix.md
 - [[Currently Unmitigable Residual (verified no fix exists anywhere yet)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Daily GHSA  NVD Registry Sync]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Executive Summary_5]] - document - docs/security/cve-mitigation-matrix.md
+- [[Executive Summary_11]] - document - docs/security/cve-mitigation-matrix.md
 - [[Fresh-DB vs Cached-DB Trivy Verification]] - rationale - docs/security/cve-mitigation-matrix.md
 - [[Gateway image (fresh-DB residual 5C  132H — all `fix NONE` or in-place-unfixable)]] - document - docs/security/cve-mitigation-matrix.md
 - [[HIGH (CVSS 7.0–8.9)]] - document - docs/security/cve-mitigation-matrix.md
@@ -37,7 +37,7 @@ members: 35
 - [[Tier 1 — Hand-Curated CVEs (AgentShroud-Specific Mitigations)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Tier 3 — NVD-Sourced Bulk CVEs (276 entries)]] - document - docs/security/cve-mitigation-matrix.md
 - [[Under Review Is Honest, Not Mitigated]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Verification_3]] - document - docs/security/cve-mitigation-matrix.md
+- [[Verification_17]] - document - docs/security/cve-mitigation-matrix.md
 - [[hermes image (93 residual, all Debian, all `fix NONE`)]] - document - docs/security/cve-mitigation-matrix.md
 - [[openclaw image (2 residual)]] - document - docs/security/cve-mitigation-matrix.md
 - [[slsa-verifier From-Source Dependency Override]] - concept - docs/security/cve-mitigation-matrix.md

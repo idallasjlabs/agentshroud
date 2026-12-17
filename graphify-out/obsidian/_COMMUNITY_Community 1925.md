@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1925
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-release-gate]] - document - .opencode/agents/i-release-gate.md
-- [[Playbook_35]] - document - .opencode/agents/i-release-gate.md
-- [[Testing types owned (priority order)_35]] - document - .opencode/agents/i-release-gate.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_4]] - document - .opencode/agents/i-release-gate.md
+- [[Skill value-stream-mapping_5]] - document - .opencode/agents/i-value-stream-mapping.md
+- [[i-value-stream-mapping_3]] - document - .opencode/agents/i-value-stream-mapping.md
 
 ## Live Query (requires Dataview plugin)
 

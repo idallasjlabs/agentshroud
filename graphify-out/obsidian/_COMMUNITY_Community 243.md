@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 243
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[Alternative Google People API]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[CLI Tool gcalcli]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[For Immediate Use CalDAVCardDAV]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[For Production OAuth2 + Google APIs]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[GOOGLE-SERVICES-SETUP]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Google Services Setup - Calendar, Contacts, Keep]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Option A Quick CalDAV Setup (Recommended)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Option B Full OAuth Setup]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Option C Alternative Notes Solution]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Problem No Public API]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Python Integration]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Python Integration_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Server Settings]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Server Settings_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 1 Create Google Cloud Project]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 1 Enable App Password (Gmail)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 2 Create OAuth Credentials]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 2 Enable CalDAVCardDAV Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 3 Store Credentials]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 3 Test Calendar Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 4 Get Refresh Token]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Step 4 Test Contacts Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[Workarounds]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[✅ Quick Start Command]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[🎯 Next Steps]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📅 Google Calendar (CalDAV)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📊 Comparison CalDAV vs OAuth2]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📝 Google Keep (Notes)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📞 Google Contacts (CardDAV)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[📧 Gmail Already Working]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[🔐 Setup Steps]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[🚀 Recommended Approach]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
-- [[🛠️ OAuth2 Setup (If Needed)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Add security headers to all responses (defense-in-depth).      Also catches Pyth]] - rationale - gateway/ingest_api/main.py
+- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
+- [[Log all incoming requests      Never logs request bodies (may contain PII).]] - rationale - gateway/ingest_api/main.py
+- [[Reject request bodies larger than 1MB before parsing.      Checks Content-Length]] - rationale - gateway/ingest_api/main.py
+- [[Test ApprovalDecision with valid data]] - rationale - gateway/tests/test_main_simple.py
+- [[Test FastAPI lifespan initialization]] - rationale - gateway/tests/test_main_simple.py
+- [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
+- [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
+- [[Test request logging middleware]] - rationale - gateway/tests/test_main_simple.py
+- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
+- [[limit_request_body re-injects a fully-read chunked body and calls downstream.]] - rationale - gateway/tests/test_main_simple.py
+- [[limit_request_body rejects chunked bodies over 1MB with 413.]] - rationale - gateway/tests/test_main_simple.py
+- [[limit_request_body returns a clean 400 when the client drops mid-upload.      Wi]] - rationale - gateway/tests/test_main_simple.py
+- [[limit_request_body()]] - code - gateway/ingest_api/main.py
+- [[log_requests()]] - code - gateway/ingest_api/main.py
+- [[security_headers_middleware adds expected security headers.]] - rationale - gateway/tests/test_main_simple.py
+- [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - rationale - gateway/tests/test_main_simple.py
+- [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is raised.]] - rationale - gateway/tests/test_main_simple.py
+- [[security_headers_middleware()]] - code - gateway/ingest_api/main.py
+- [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
+- [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
+- [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
+- [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
+- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - code - gateway/tests/test_main_simple.py
+- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - code - gateway/tests/test_main_simple.py
+- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - code - gateway/tests/test_main_simple.py
+- [[test_log_requests_middleware()]] - code - gateway/tests/test_main_simple.py
+- [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
+- [[test_security_headers_middleware_catches_exception_group()]] - code - gateway/tests/test_main_simple.py
+- [[test_security_headers_middleware_normal_response()]] - code - gateway/tests/test_main_simple.py
+- [[test_security_headers_middleware_reraises_non_group()]] - code - gateway/tests/test_main_simple.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,7 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 7 edges to [[_COMMUNITY_Community 301]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 208]]
+- 2 edges to [[_COMMUNITY_Community 1239]]
 
 ## Top bridge nodes
-- [[GOOGLE-SERVICES-SETUP]] - degree 2, connects to 1 community
+- [[test_main_simple.py]] - degree 22, connects to 3 communities
+- [[limit_request_body()]] - degree 8, connects to 3 communities
+- [[security_headers_middleware()]] - degree 8, connects to 3 communities
+- [[ApprovalDecision]] - degree 6, connects to 3 communities
+- [[log_requests()]] - degree 5, connects to 2 communities

@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 329
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Action requires approval but none granted_8]] - document - .opencode/agents/browser.md
-- [[Browser timeout_9]] - document - .opencode/agents/browser.md
-- [[CAPTCHA detected_9]] - document - .opencode/agents/browser.md
-- [[Rate limit exceeded_8]] - document - .opencode/agents/browser.md
-- [[URL not in allowlist_9]] - document - .opencode/agents/browser.md
-- [[.opencodeagentsbrowser]] - document - .opencode/agents/browser.md
-- [[1. Always Specify Risk Level_8]] - document - .opencode/agents/browser.md
-- [[2. Use Allowlisting Liberally_8]] - document - .opencode/agents/browser.md
-- [[3. Take Screenshots for Audit Trail_8]] - document - .opencode/agents/browser.md
-- [[4. Handle CAPTCHAs Gracefully_8]] - document - .opencode/agents/browser.md
-- [[5. Never Extract Credentials_8]] - document - .opencode/agents/browser.md
-- [[Approval Integration_8]] - document - .opencode/agents/browser.md
-- [[Audit Logging_9]] - document - .opencode/agents/browser.md
-- [[Best Practices_16]] - document - .opencode/agents/browser.md
-- [[Browser — Secure Browser Automation_10]] - document - .opencode/agents/browser.md
-- [[Click Element_8]] - document - .opencode/agents/browser.md
-- [[Core Security Principles_8]] - document - .opencode/agents/browser.md
-- [[Example Apple ID Creation (Semi-Automated)_8]] - document - .opencode/agents/browser.md
-- [[Extract Data_8]] - document - .opencode/agents/browser.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_7]] - document - .opencode/agents/browser.md
-- [[Fill Form_7]] - document - .opencode/agents/browser.md
-- [[Limitations_9]] - document - .opencode/agents/browser.md
-- [[Navigate to URL_8]] - document - .opencode/agents/browser.md
-- [[Risk Levels_8]] - document - .opencode/agents/browser.md
-- [[Security Architecture_10]] - document - .opencode/agents/browser.md
-- [[Security Configuration_8]] - document - .opencode/agents/browser.md
-- [[Security Guarantees_9]] - document - .opencode/agents/browser.md
-- [[Take Screenshot_8]] - document - .opencode/agents/browser.md
-- [[Troubleshooting_43]] - document - .opencode/agents/browser.md
-- [[Usage_114]] - document - .opencode/agents/browser.md
+- [[Guardrails_40]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Invocation_24]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Jira ticket — every development batch gets one_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Mode A — Single task_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Mode B — Comprehensive review sweep_17]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Reviewers and fixer available to you_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Role_275]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[SKILL_175]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_7]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 1 — One branch + worktree for the whole sweep_5]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 1 — Sync and confirm clean state_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 10 — Notify the owner_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 11 — Merge (only on explicit owner instruction)_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 12 — Clean up_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 2 — Create a branch + worktree_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 2 — Work through directories one at a time_5]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 2b — Create the Jira ticket_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 3 — After the last directory (or a natural stopping point)_5]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 3 — Write and edit code_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 4 — Test and lint_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 5 — Multi-LLM review_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 6 — Build and validate containers_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 7 — Update documentation and website_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 8 — Update the knowledge graph_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 9 — Push and open the PR_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Step 9b — Update the Jira ticket with the PR link_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
+- [[Tools you have for this workflow_15]] - document - docker/config/openclaw/skills/i-odev/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

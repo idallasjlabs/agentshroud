@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 298
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[401 Unauthorized_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[403 Forbidden]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Connection timeout_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Notes folder not found]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Access Notes via IMAP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Challenge]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Discovery Process]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Discovery Process_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Generate App-Specific Password]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[ICLOUD-SERVICES-SETUP]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Server Settings_2]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Server Settings_3]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Server Settings_4]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Step 1 Generate App-Specific Password]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Step 2 Install Dependencies]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Step 3 Test Services]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Step 4 Verify All Working]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Test CalDAV Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Test CardDAV Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[Test IMAP Connection]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[iCloud Services Setup - Complete Guide]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[✅ Setup Checklist_1]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[🎯 Next Steps After Setup]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[📅 iCloud Calendar (CalDAV)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[📝 iCloud Notes]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[📞 iCloud Contacts (CardDAV)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[📦 Required Node.js Packages]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[📧 iCloud Mail (IMAPSMTP)]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[🔍 Troubleshooting]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[🔐 Important App-Specific Passwords]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
-- [[🚀 Complete Setup Script]] - document - docs/setup/ICLOUD-SERVICES-SETUP.md
+- [[Limit param caps the number of returned items.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[Returns empty result when scanner_result_history is empty.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[Returns scanner events from app_state.scanner_result_history.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[Status query param filters by summary.status.]] - rationale - gateway/tests/test_soc_egress_endpoints.py
+- [[client()_15]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_add_remove_rule_and_risk()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_emergency_toggle()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_log_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_pending_endpoint_includes_summary()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_egress_rules_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_privacy_policy_and_audit_endpoints()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_scan_all_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_scanners_history_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_scanners_summary_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_correlation_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_events_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_export_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_export_invalid_format()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_report_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_manage_soc_report_falls_back_to_contributor_logs()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_outbound_quarantine_endpoints()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_quarantine_list_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_quarantine_release_and_discard_flow()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_quarantine_summary_endpoint()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_egress_endpoints.py]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_empty()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_limit()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_returns_history()]] - code - gateway/tests/test_soc_egress_endpoints.py
+- [[test_soc_scanners_recent_status_filter()]] - code - gateway/tests/test_soc_egress_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,7 +46,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 3 edges to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[ICLOUD-SERVICES-SETUP]] - degree 2, connects to 1 community
+- [[test_soc_egress_endpoints.py]] - degree 25, connects to 1 community
+- [[test_manage_soc_events_endpoint()]] - degree 2, connects to 1 community
+- [[test_manage_soc_report_endpoint()]] - degree 2, connects to 1 community

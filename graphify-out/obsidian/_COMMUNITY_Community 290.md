@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[.agentsskillsi-uxSKILL]] - document - .agents/skills/i-ux/SKILL.md
-- [[Alert Prioritization Display]] - document - .agents/skills/i-ux/SKILL.md
-- [[Anti-Patterns to Flag_12]] - document - .agents/skills/i-ux/SKILL.md
-- [[CLI  TUI UX]] - document - .agents/skills/i-ux/SKILL.md
-- [[CLI UX Rules]] - document - .agents/skills/i-ux/SKILL.md
-- [[Confirmation Patterns]] - document - .agents/skills/i-ux/SKILL.md
-- [[Content Organization Patterns]] - document - .agents/skills/i-ux/SKILL.md
-- [[Contextual Actions]] - document - .agents/skills/i-ux/SKILL.md
-- [[Core Discipline Discover → Define → Design → Validate]] - document - .agents/skills/i-ux/SKILL.md
-- [[Dashboard UX]] - document - .agents/skills/i-ux/SKILL.md
-- [[Data Density Rules]] - document - .agents/skills/i-ux/SKILL.md
-- [[Dependencies_2]] - document - .agents/skills/i-ux/SKILL.md
-- [[Drill-Down Pattern]] - document - .agents/skills/i-ux/SKILL.md
-- [[Error Message Patterns]] - document - .agents/skills/i-ux/SKILL.md
-- [[Feedback Loops (response time standards)]] - document - .agents/skills/i-ux/SKILL.md
-- [[Field Design Rules]] - document - .agents/skills/i-ux/SKILL.md
-- [[Form UX]] - document - .agents/skills/i-ux/SKILL.md
-- [[Generic Task Flow Template]] - document - .agents/skills/i-ux/SKILL.md
-- [[Information Architecture]] - document - .agents/skills/i-ux/SKILL.md
-- [[Interaction Design Patterns]] - document - .agents/skills/i-ux/SKILL.md
-- [[Navigation Hierarchy Rules]] - document - .agents/skills/i-ux/SKILL.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application]] - document - .agents/skills/i-ux/SKILL.md
-- [[Progressive Disclosure]] - document - .agents/skills/i-ux/SKILL.md
-- [[Progressive Form Pattern (for multi-step workflows)]] - document - .agents/skills/i-ux/SKILL.md
-- [[Role_128]] - document - .agents/skills/i-ux/SKILL.md
-- [[Rules_13]] - document - .agents/skills/i-ux/SKILL.md
-- [[Site Alarm Acknowledgment Flow]] - document - .agents/skills/i-ux/SKILL.md
-- [[Skill UX Expert (UX)]] - document - .agents/skills/i-ux/SKILL.md
-- [[Usability Audit Checklist]] - document - .agents/skills/i-ux/SKILL.md
-- [[User Flow Diagrams]] - document - .agents/skills/i-ux/SKILL.md
-- [[Wayfinding]] - document - .agents/skills/i-ux/SKILL.md
+- [[Alert Prioritization Display_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Anti-Patterns to Flag_15]] - document - .agents/skills/i-ux/SKILL.md
+- [[CLI  TUI UX_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[CLI UX Rules_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Confirmation Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Content Organization Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Contextual Actions_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Core Discipline Discover → Define → Design → Validate_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Dashboard UX_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Data Density Rules_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Dependencies_11]] - document - .agents/skills/i-ux/SKILL.md
+- [[Drill-Down Pattern_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Error Message Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Feedback Loops (response time standards)_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Field Design Rules_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Form UX_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Generic Task Flow Template_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Information Architecture_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Interaction Design Patterns_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Navigation Hierarchy Rules_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Nielsen's 10 Heuristics — GSDE&G Application_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Progressive Disclosure_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Progressive Form Pattern (for multi-step workflows)_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Role_71]] - document - .agents/skills/i-ux/SKILL.md
+- [[Rules_15]] - document - .agents/skills/i-ux/SKILL.md
+- [[SKILL_61]] - document - .agents/skills/i-ux/SKILL.md
+- [[Site Alarm Acknowledgment Flow_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Skill UX Expert (UX)_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Usability Audit Checklist_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[User Flow Diagrams_1]] - document - .agents/skills/i-ux/SKILL.md
+- [[Wayfinding_1]] - document - .agents/skills/i-ux/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,4 +51,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[Skill UX Expert (UX)]] - degree 15, connects to 1 community
+- [[Skill UX Expert (UX)_1]] - degree 15, connects to 1 community

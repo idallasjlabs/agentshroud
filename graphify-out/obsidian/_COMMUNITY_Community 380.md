@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 380
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Guardrails_20]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Invocation_7]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Jira ticket — every development batch gets one_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Mode A — Single task_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Mode B — Comprehensive review sweep_4]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Reviewers and fixer available to you_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Role_182]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Skill Hermes Dev Workflow (HDEV)_1]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 1 — One branch + worktree for the whole sweep_4]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 1 — Sync and confirm clean state_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 10 — Notify the owner_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 11 — Merge (only on explicit owner instruction)_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 12 — Clean up_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 2 — Create a branch + worktree_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 2 — Work through directories one at a time_4]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 2b — Create the Jira ticket_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 3 — After the last directory (or a natural stopping point)_4]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 3 — Write and edit code_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 4 — Test and lint_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 5 — Multi-LLM review_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 6 — Build and validate containers_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 7 — Update documentation and website_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 8 — Update the knowledge graph_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 9 — Push and open the PR_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Step 9b — Update the Jira ticket with the PR link_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[Tools you have for this workflow_2]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
-- [[openclawskillsi-hdevSKILL]] - document - docker/config/openclaw/skills/i-hdev/SKILL.md
+- [[8D Root Cause Analysis — Data-Driven Control System Investigation]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Agent Interaction Protocol]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Architecture Context]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Critical Rules]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D0 — Planning & Scoping]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D1 — Team & Expertise Identification]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D2 — Problem Description (Data Collection & Characterization)]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D3 — Interim Containment Assessment]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D4 — Root Cause Analysis (Correlated Event Detection)]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D5 — Permanent Corrective Action Definition]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D6 — Implementation Verification]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D7 — Systemic Prevention]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[D8 — Documentation & Recognition]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[How to Collaborate with the AWS Agent]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[How to Interact with the Human Investigator]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Input Requirements_4]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Learning System and XML Configuration Parsing]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Overview]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Step 1 Collect the Error Event Data]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Step 2 Collect ALL Data in the Time Window]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Step 3 Collect Alarms and Events]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Step 4 Build the IS  IS NOT Matrix]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[Step 5 Establish Baseline]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[The 8D Investigation Process]] - document - .agents/agents/eightd-root-cause-analysis.md
+- [[eightd-root-cause-analysis]] - document - .agents/agents/eightd-root-cause-analysis.md
 
 ## Live Query (requires Dataview plugin)
 

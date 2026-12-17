@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2260
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill agile_5]] - document - .github/agents/i-agile.agent.md
-- [[i-agile.agent]] - document - .github/agents/i-agile.agent.md
+- [[feed_hosts.py]] - code - gateway/security/feed_hosts.py
 
 ## Live Query (requires Dataview plugin)
 

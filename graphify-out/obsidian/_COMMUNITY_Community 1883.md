@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1883
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_five_with_icc_disabled_and_validator()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_with_icc_disabled()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_baseline()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Skill incident-response_4]] - document - .omp/agents/i-incident-response.md
+- [[i-incident-response_2]] - document - .omp/agents/i-incident-response.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_1883
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1174]]
-
-## Top bridge nodes
-- [[TestScoreNetworkSegmentation]] - degree 4, connects to 1 community

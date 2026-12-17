@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 203
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_config_dns_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_egress_filter_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_egress_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_killswitch_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_mcp_proxy_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_pii_sanitizer_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_prompt_guard_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_config_subagent_monitor_enforce()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_module_config_defaults()]] - code - gateway/tests/test_enforce_defaults.py
-- [[Complete security configuration]] - rationale - gateway/ingest_api/config.py
-- [[Security module configuration]] - rationale - gateway/ingest_api/config.py
-- [[SecurityConfig_3]] - code - gateway/ingest_api/config.py
-- [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
-- [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test get_module_mode returns enforce when no override set.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that PII sanitizer defaults to redact action.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that SecurityModuleConfig defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that all core modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that core security modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that warnings are logged for all core modules in monitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[TestEnforceDefaults]] - code - gateway/tests/test_enforce_defaults.py
-- [[TestSecurityConfigDefaults]] - code - gateway/tests/test_all_modules_enforce.py
-- [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[dict]] - code
+- [[1. GitHub MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[2. Atlassian MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[3. AWS API MCP Authentication Reset]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[AWS Credentials]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[AWS Token expired (SSO)]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[AWS Unable to locate credentials]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Atlassian OAuth flow failed]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Authentication Reset Procedures]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[GitHub PAT]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[GitHub Bad credentials]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[GitHub Docker image not found]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[If Using SSO]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Manual Re-authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Option A Default AWS Profile]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Option B Named Profile]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Related Skills]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Role_16]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Security Best Practices]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Step 1 Generate New Personal Access Token]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Step 2 Update .env File]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Step 3 Verify Authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Step 4 Restart Claude Code]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Troubleshooting_1]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Usage_2]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Verification Checklist]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[Verify Authentication_1]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[When Authentication Expires]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[When to Invoke]] - document - .agents/agents/i-mcpm-auth-reset.md
+- [[i-mcpm-auth-reset]] - document - .agents/agents/i-mcpm-auth-reset.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,14 +47,3 @@ members: 36
 TABLE source_file, type FROM #community/Community_203
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-
-## Top bridge nodes
-- [[SecurityConfig_3]] - degree 24, connects to 2 communities
-- [[SecurityModuleConfig]] - degree 9, connects to 2 communities
-- [[TestSecurityConfigDefaults]] - degree 13, connects to 1 community
-- [[TestEnforceDefaults]] - degree 13, connects to 1 community
-- [[.test_get_module_mode_enforce_override()]] - degree 5, connects to 1 community

@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 324
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.test_blocked_pattern_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_code_blocks_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_domain_matching_patterns()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_edge_cases()_3]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_empty_alt_text_handling()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_empty_or_none_input()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_external_domain_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_internal_link_detection()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_internal_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_is_domain_allowed()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_legitimate_links_preserved()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_malicious_image_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_malicious_link_stripping()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[.test_mixed_content_sanitization()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test ToolResultSanitizer functionality.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test detection of blocked patterns in URLs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test detection of internalrelative links.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test domain allowlist checking.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test domain pattern matching including wildcards.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test edge cases and malformed inputs.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test handling of empty or None input.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test handling of images with empty alt text.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test sanitization of mixed legitimate and malicious content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test stripping of links to non-allowlisted domains.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test stripping of malicious markdown images.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test stripping of malicious markdown links.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test that code blocks with URLs are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test that internalrelative links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Test that legitimate links are preserved.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[TestToolResultSanitizer_1]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
+- [[Accessibility Requirements_2]] - document - .cursor/agents/i-ui.md
+- [[Anti-Patterns to Flag_22]] - document - .cursor/agents/i-ui.md
+- [[BEM (Block Element Modifier)_2]] - document - .cursor/agents/i-ui.md
+- [[Breakpoints (mobile-first)_2]] - document - .cursor/agents/i-ui.md
+- [[Button_2]] - document - .cursor/agents/i-ui.md
+- [[CSS Architecture Recommendations_2]] - document - .cursor/agents/i-ui.md
+- [[CSS Modules (React  Next.js)_2]] - document - .cursor/agents/i-ui.md
+- [[Component Patterns_2]] - document - .cursor/agents/i-ui.md
+- [[Component contract rules_2]] - document - .cursor/agents/i-ui.md
+- [[Component file structure_2]] - document - .cursor/agents/i-ui.md
+- [[Container Query Pattern (preferred over breakpoints for components)_2]] - document - .cursor/agents/i-ui.md
+- [[Core Discipline Structure → Component → Layout → Validate_2]] - document - .cursor/agents/i-ui.md
+- [[Dark  Light Theme Implementation_2]] - document - .cursor/agents/i-ui.md
+- [[Dashboard Grid_2]] - document - .cursor/agents/i-ui.md
+- [[Data Table_2]] - document - .cursor/agents/i-ui.md
+- [[Dependencies_16]] - document - .cursor/agents/i-ui.md
+- [[Form Field_2]] - document - .cursor/agents/i-ui.md
+- [[Modal  Dialog_2]] - document - .cursor/agents/i-ui.md
+- [[Navigation_2]] - document - .cursor/agents/i-ui.md
+- [[React  Next.js Component Architecture_2]] - document - .cursor/agents/i-ui.md
+- [[Responsive Layout System_2]] - document - .cursor/agents/i-ui.md
+- [[Role_106]] - document - .cursor/agents/i-ui.md
+- [[Rules_22]] - document - .cursor/agents/i-ui.md
+- [[Skill UI Expert (UI)_2]] - document - .cursor/agents/i-ui.md
+- [[UI Validation Checklist_2]] - document - .cursor/agents/i-ui.md
+- [[Utility-First (Tailwind  custom utilities)_2]] - document - .cursor/agents/i-ui.md
+- [[i-ui_1]] - document - .cursor/agents/i-ui.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,12 +42,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_324
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 621]]
-- 2 edges to [[_COMMUNITY_Community 945]]
-- 1 edge to [[_COMMUNITY_Community 2255]]
-- 1 edge to [[_COMMUNITY_Community 2023]]
-
-## Top bridge nodes
-- [[TestToolResultSanitizer_1]] - degree 22, connects to 4 communities

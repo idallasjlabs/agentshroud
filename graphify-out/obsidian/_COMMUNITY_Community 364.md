@@ -1,41 +1,39 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # Community 364
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.__init__()_171]] - code - src/interfaces/text_control_center.py
-- [[.clear_screen()]] - code - src/interfaces/text_control_center.py
-- [[.draw_approvals()]] - code - src/interfaces/text_control_center.py
-- [[.draw_dashboard()]] - code - src/interfaces/text_control_center.py
-- [[.draw_kill_switch()]] - code - src/interfaces/text_control_center.py
-- [[.draw_log()]] - code - src/interfaces/text_control_center.py
-- [[.draw_modules()]] - code - src/interfaces/text_control_center.py
-- [[.draw_ssh_hosts()]] - code - src/interfaces/text_control_center.py
-- [[.get_auth()]] - code - src/interfaces/text_control_center.py
-- [[.get_key()_1]] - code - src/interfaces/text_control_center.py
-- [[.make_api_request()]] - code - src/interfaces/text_control_center.py
-- [[.run()_8]] - code - src/interfaces/text_control_center.py
-- [[ANSI]] - code - src/interfaces/text_control_center.py
-- [[AgentShroud Text Control Center - Full Terminal TUI Dashboard Usage python3…]] - rationale - src/interfaces/text_control_center.py
-- [[Clear screen and position cursor at home]] - rationale - src/interfaces/text_control_center.py
-- [[ControlCenter]] - code - src/interfaces/text_control_center.py
-- [[Draw SSH hosts status screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw approval queue screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw audit log screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw kill switch screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw main dashboard screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw modules list screen]] - rationale - src/interfaces/text_control_center.py
-- [[Get a single keypress (non-blocking)]] - rationale - src/interfaces/text_control_center.py
-- [[Get gateway authentication]] - rationale - src/interfaces/text_control_center.py
-- [[Main control center loop]] - rationale - src/interfaces/text_control_center.py
-- [[Make authenticated API request to gateway]] - rationale - src/interfaces/text_control_center.py
-- [[main()_30]] - code - src/interfaces/text_control_center.py
-- [[text_control_center.py_1]] - code - src/interfaces/text_control_center.py
+- [[API  Function Reference_4]] - document - .omp/agents/i-tw.md
+- [[Anti-Patterns to Flag_37]] - document - .omp/agents/i-tw.md
+- [[Architecture Decision Record (ADR)_4]] - document - .omp/agents/i-tw.md
+- [[Changelog Entry_4]] - document - .omp/agents/i-tw.md
+- [[Core Discipline Understand → Structure → Write → Validate_4]] - document - .omp/agents/i-tw.md
+- [[Dependencies_27]] - document - .omp/agents/i-tw.md
+- [[Document Structure_4]] - document - .omp/agents/i-tw.md
+- [[Document-Type Patterns_4]] - document - .omp/agents/i-tw.md
+- [[Expected output_4]] - document - .omp/agents/i-tw.md
+- [[Expected ok_4]] - document - .omp/agents/i-tw.md
+- [[Expected INFO Re-queued 3 jobs_4]] - document - .omp/agents/i-tw.md
+- [[Formatting_4]] - document - .omp/agents/i-tw.md
+- [[If not → escalate to field team via ops-alerts_4]] - document - .omp/agents/i-tw.md
+- [[Query the control DB_4]] - document - .omp/agents/i-tw.md
+- [[README — Entry Point for a Repo or Service_4]] - document - .omp/agents/i-tw.md
+- [[Role_177]] - document - .omp/agents/i-tw.md
+- [[Rules_37]] - document - .omp/agents/i-tw.md
+- [[Runbook — Operational Decision Tree_4]] - document - .omp/agents/i-tw.md
+- [[Skill Technical Writer (TW)_4]] - document - .omp/agents/i-tw.md
+- [[Validation Checklist_14]] - document - .omp/agents/i-tw.md
+- [[Voice & Tone_4]] - document - .omp/agents/i-tw.md
+- [[What Belongs Where_4]] - document - .omp/agents/i-tw.md
+- [[Writing Style Rules_4]] - document - .omp/agents/i-tw.md
+- [[INFO Extracted 1,204 records → s3my-bucketlanding..._4]] - document - .omp/agents/i-tw.md
+- [[i-tw_2]] - document - .omp/agents/i-tw.md
+- [[→ {site site1, test_mode True, output_prefix _testsite1}_4]] - document - .omp/agents/i-tw.md
 
 ## Live Query (requires Dataview plugin)
 

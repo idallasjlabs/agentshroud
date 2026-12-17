@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 326
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Folder Structure_5]] - document - .github/agents/i-sav.agent.md
-- [[Linking_5]] - document - .github/agents/i-sav.agent.md
-- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_5]] - document - .github/agents/i-sav.agent.md
-- [[OBSIDIAN VAULT RULES (Follow These Exactly)_5]] - document - .github/agents/i-sav.agent.md
-- [[OUTPUT FORMAT_5]] - document - .github/agents/i-sav.agent.md
-- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_5]] - document - .github/agents/i-sav.agent.md
-- [[System Audit Vault (Obsidian)_5]] - document - .github/agents/i-sav.agent.md
-- [[Tags_5]] - document - .github/agents/i-sav.agent.md
-- [[YAML Frontmatter_5]] - document - .github/agents/i-sav.agent.md
-- [[`00 - START HEREHome.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`00 - START HEREQuick Reference.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`00 - START HERESystem Overview.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`01 - ArchitectureArchitecture Overview.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`01 - ArchitectureData Flow.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`01 - ArchitectureShutdown & Recovery.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`01 - ArchitectureStartup Sequence.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_5]] - document - .github/agents/i-sav.agent.md
-- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_5]] - document - .github/agents/i-sav.agent.md
-- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_5]] - document - .github/agents/i-sav.agent.md
-- [[`05 - DependenciesAll Dependencies.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_5]] - document - .github/agents/i-sav.agent.md
-- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_5]] - document - .github/agents/i-sav.agent.md
-- [[`07 - Errors & TroubleshootingError Index.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_5]] - document - .github/agents/i-sav.agent.md
-- [[`08 - RunbooksCrash Recovery.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`08 - RunbooksFirst Time Setup.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`08 - RunbooksRestart Procedure.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`09 - DiagramsFull System Flowchart.md`_5]] - document - .github/agents/i-sav.agent.md
-- [[`09 - DiagramsStartup Flow Diagram.md`_5]] - document - .github/agents/i-sav.agent.md
+- [[Guardrails_35]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Invocation_21]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Jira ticket — every development batch gets one_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Mode A — Single task_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Mode B — Comprehensive review sweep_15]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Reviewers and fixer available to you_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Role_239]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[SKILL_112]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Skill OpenClaw Dev Workflow (ODEV)_6]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 1 — One branch + worktree for the whole sweep_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 1 — Sync and confirm clean state_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 10 — Notify the owner_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 11 — Merge (only on explicit owner instruction)_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 12 — Clean up_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 2 — Create a branch + worktree_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 2 — Work through directories one at a time_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 2b — Create the Jira ticket_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 3 — After the last directory (or a natural stopping point)_3]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 3 — Write and edit code_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 4 — Test and lint_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 5 — Multi-LLM review_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 6 — Build and validate containers_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 7 — Update documentation and website_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 8 — Update the knowledge graph_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 9 — Push and open the PR_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Step 9b — Update the Jira ticket with the PR link_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
+- [[Tools you have for this workflow_13]] - document - docker/config/hermes/skills/i-odev/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,9 +42,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_326
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[System Audit Vault (Obsidian)_5]] - degree 5, connects to 1 community

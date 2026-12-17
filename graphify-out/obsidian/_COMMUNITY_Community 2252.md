@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2252
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_timeout_error_is_sanitized_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Timeout rewrites should apply when JSON payload uses message field.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[patch_telegram_edit_message_date.py]] - code - docker/bots/hermes/patch_telegram_edit_message_date.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2252
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-
-## Top bridge nodes
-- [[.test_timeout_error_is_sanitized_for_json_message_field()]] - degree 4, connects to 3 communities

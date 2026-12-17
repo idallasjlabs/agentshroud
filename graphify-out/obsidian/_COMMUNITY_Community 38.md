@@ -1,99 +1,92 @@
 ---
 type: community
-members: 86
+members: 79
 ---
 
 # Community 38
 
-**Members:** 86 nodes
+**Members:** 79 nodes
 
 ## Members
-- [[.__init__()_192]] - code - gateway/security/agent_isolation.py
-- [[.__init__()_193]] - code - gateway/security/agent_isolation.py
-- [[.from_dict()_10]] - code - gateway/security/agent_isolation.py
-- [[.generate_compose()]] - code - gateway/security/agent_isolation.py
-- [[.get()_1]] - code - gateway/security/agent_isolation.py
-- [[.list_agents()]] - code - gateway/security/agent_isolation.py
-- [[.register()]] - code - gateway/security/agent_isolation.py
-- [[.setup_method()_35]] - code - gateway/tests/test_security_hardening.py
-- [[.test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_container_config_defaults()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_generate_compose()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_missing_returns_none()_1]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_group_agents_are_isolatable()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_group_and_collab_identities_coexist()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_list_agents()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_list_agents()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_network_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_network_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_register_and_get()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_register_and_get()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_register_group_agent_identity()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_register_group_agent_with_chat_type_supergroup()]] - code - gateway/tests/test_group_isolation.py
-- [[.test_separate_networks_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_separate_volumes_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_serialization()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_serialization_roundtrip()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_network_detected()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_network_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_nothing_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_shared_nothing_security_issue()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_shared_volume_detected()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_shared_volume_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_single_agent_fully_secure()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_unregister()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_unregister_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_unregister_removes_agent()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[.to_dict()_11]] - code - gateway/security/agent_isolation.py
-- [[.unregister()]] - code - gateway/security/agent_isolation.py
-- [[.verify_network_isolation()]] - code - gateway/security/agent_isolation.py
-- [[.verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
-- [[.verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
-- [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[AgentRegistry]] - code - gateway/security/agent_isolation.py
-- [[AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.]] - rationale - gateway/tests/test_group_isolation.py
-- [[ContainerConfig]] - code - gateway/security/agent_isolation.py
-- [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
-- [[Enum_36]] - code
-- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
-- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
-- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
-- [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
-- [[IsolationStatus]] - code - gateway/security/agent_isolation.py
-- [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
-- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
-- [[Register a group-{chat_id} identity in AgentRegistry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Register a supergroup-type agent identity.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Register an agent with its container configuration.]] - rationale - gateway/security/agent_isolation.py
-- [[Registry mapping agent IDs to container configurations.]] - rationale - gateway/security/agent_isolation.py
-- [[Remove an agent from the registry.]] - rationale - gateway/security/agent_isolation.py
-- [[Serialize registry to dict.]] - rationale - gateway/security/agent_isolation.py
-- [[TestAgentIsolation]] - code - gateway/tests/test_security_hardening.py
-- [[TestAgentRegistry]] - code - gateway/tests/test_agent_isolation.py
-- [[TestAgentRegistryGroupIdentity]] - code - gateway/tests/test_group_isolation.py
-- [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
-- [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
-- [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
-- [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
-- [[Tests for gatewaysecurityagent_isolation.py — verify shared-nothing isolation.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
-- [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
-- [[agent_isolation.py_2]] - code - gateway/security/agent_isolation.py
-- [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[str_24]] - code
-- [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
+- [[..' escaping the allowed root is rejected — never reaches proxy.write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.__init__()_148]] - code - gateway/ssh_proxy/proxy.py
+- [[.execute()]] - code - gateway/ssh_proxy/proxy.py
+- [[.is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
+- [[.test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_absolute_path_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_backtick_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_content_at_exact_cap_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_dotdot_traversal_from_absolute_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_dotdot_traversal_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_home_tilde_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_null_byte_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_pipe_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_prefix_collision_sibling_dir_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_relative_path_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_relative_path_resolved_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_root_itself_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_unknown_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_whitespace_only_path_rejected_at_proxy_layer()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_absolute_path_prefix_collision_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_denial_is_audited()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_disallowed_host_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_empty_path_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_invalid_base64_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_no_auth()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_non_numeric_stdout_falls_back_to_zero_bytes()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_oserror_from_subprocess()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_path_traversal_dotdot_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_remote_command_is_identical_across_calls()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_remote_failure_returns_200_with_success_false()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_sends_path_and_content_via_stdin()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_ssh_disabled_returns_503()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_success_and_denial_both_create_distinct_ledger_entries()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_success_creates_matching_ledger_entry()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_timeout()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_unknown_host_raises()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.test_write_file_valid_round_trip()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.validate_command()]] - code - gateway/ssh_proxy/proxy.py
+- [[.validate_cwd()]] - code - gateway/ssh_proxy/proxy.py
+- [[.validate_write_file()]] - code - gateway/ssh_proxy/proxy.py
+- [[.write_file()]] - code - gateway/ssh_proxy/proxy.py
+- [[A directory that shares the root as a raw string prefix but is not         actua]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[A host not present in the SSH allowlist is rejected with 404.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[A sibling directory that merely shares the root as a string prefix         (no ']] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Absolute path outside the approved root is rejected.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Both outcomes append to the SAME audit trail — a denial is not         silently]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Check if a command is auto-approved (no human approval needed).          Auto-ap]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Decoded content exceeding the ~500KB cap is rejected with 413, and         proxy]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Denied write attempts are logged to the ledger for audit (no raw         content]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Direct unit coverage of validate_write_file()'s own empty-path guard         (th]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
+- [[If the remote script exits 0 but its stdout isn't a parseable         integer, b]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Malformed base64 is rejected at the Pydantic model layer (422),         never si]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Mirrors sshexec a nonzero remote exit code is surfaced in the 200         res]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
+- [[SSHConfig_1]] - code - gateway/ssh_proxy/proxy.py
+- [[SSHProxy]] - code - gateway/ssh_proxy/proxy.py
+- [[TestSSHProxyValidateWriteFile]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestSSHProxyWriteFileTransport]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestSSHValidateCwd]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHWriteFileEndpoint]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[The remote command string must not vary with request content —         proving i]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Unit tests for SSHProxy.validate_write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Unit tests for SSHProxy.write_file() — verifies pathcontent travel as     DATA]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Valid request SSHProxy.write_file() is invoked with decoded pathcontent]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Validate a command against allowdeny lists and injection patterns.          Ret]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Validate a remote working-directory path.  Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Validate a structured sshwrite_file request (host, path, content).          Re]] - rationale - gateway/ssh_proxy/proxy.py
+- [[Write file content to a remote host via structured (non-shell-string) transport.]] - rationale - gateway/ssh_proxy/proxy.py
+- [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[ssh binary missing  spawn failure surfaces as exit_code=-1 with         the OSE]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -103,19 +96,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 454]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 105]]
+- 51 edges to [[_COMMUNITY_Community 60]]
+- 24 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 141]]
+- 4 edges to [[_COMMUNITY_Community 208]]
+- 4 edges to [[_COMMUNITY_Community 1239]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[AgentRegistry]] - degree 50, connects to 7 communities
-- [[ContainerConfig]] - degree 22, connects to 4 communities
-- [[agent_isolation.py_2]] - degree 11, connects to 4 communities
-- [[IsolationVerifier]] - degree 37, connects to 3 communities
-- [[IsolationStatus]] - degree 11, connects to 3 communities
+- [[SSHProxy]] - degree 78, connects to 6 communities
+- [[TestSSHProxyValidateWriteFile]] - degree 28, connects to 5 communities
+- [[TestSSHWriteFileEndpoint]] - degree 26, connects to 5 communities
+- [[TestSSHValidateCwd]] - degree 21, connects to 5 communities
+- [[TestSSHProxyWriteFileTransport]] - degree 21, connects to 5 communities

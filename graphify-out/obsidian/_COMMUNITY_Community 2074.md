@@ -8,7 +8,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.agentsskillsgraphifyreferencesextraction-spec]] - document - .agents/skills/graphify/references/extraction-spec.md
+- [[extraction-spec]] - document - .agents/skills/graphify/references/extraction-spec.md
 - [[graphify reference extraction subagent prompt]] - document - .agents/skills/graphify/references/extraction-spec.md
 
 ## Live Query (requires Dataview plugin)

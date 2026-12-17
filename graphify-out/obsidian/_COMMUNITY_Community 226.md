@@ -1,47 +1,45 @@
 ---
 type: community
-members: 34
+members: 32
 ---
 
 # Community 226
 
-**Members:** 34 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[1. Build and Start OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[2. Access OpenClaw Control UI]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Architecture Overview_2]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Communication Channels]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Control UI Not Accessible]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Current Security Posture]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Data Locations]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Gateway Can't Reach OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Initial Configuration]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Inside Container]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Next Steps_7]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[On Host (Docker Volumes)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[OpenClaw Features Now Available]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[OpenClaw Won't Start]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Quick Start_2]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Recommendations_1]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[SSH Not Working]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Security Notes_2]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 1 Add Your OpenAI API Key]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 2 Configure Bot Identity]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 3 Load Persona (Optional)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 4 Set Up Channels (Optional)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 5 Configure SSH Access (For Bot to Work on Remote Systems)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Through AgentShroud Gateway (Port 8080)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Through Control UI (Port 18789)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Troubleshooting_27]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Using OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Via CLI]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[What Changed]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ Agents]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ MCP Servers]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ Multi-LLM Support]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ Skills]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[.__init__()_124]] - code - gateway/security/progressive_lockdown.py
+- [[.reset()_2]] - code - gateway/security/progressive_lockdown.py
+- [[.test_accepts_string_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_alert_level_at_3_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_all_statuses_empty_initially()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_all_statuses_excludes_reset_users()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_all_statuses_tracks_all_users()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_arbitrary_string_principals_are_isolated()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_async_gather_record_block_counts_exactly()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_escalated_floor_holds_against_later_low_block_counts()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_escalated_level_at_5_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_jumps_directly_to_requested_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_never_lowers_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_no_notify_below_alert_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_notify_owner_fires_once_per_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_rejects_unknown_level()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_reset_clears_escalation()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_reset_false_for_unknown_user()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_reset_removes_suspended_state()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_reset_true_for_known_user()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_same_level_does_not_renotify()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_suspended_level_at_10_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_threaded_record_block_counts_exactly()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Args             decay_window_seconds When set, only blocks recorded within th]] - rationale - gateway/security/progressive_lockdown.py
+- [[Owner command reset lockdown state for a principal. Returns True if existed.]] - rationale - gateway/security/progressive_lockdown.py
+- [[ProgressiveLockdown]] - code - gateway/security/progressive_lockdown.py
+- [[TestConcurrency]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestEscalateTo]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestPrincipalKeys]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestProgressiveLockdownUnit]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Tracks per-principal block counts and returns escalation actions.      Thread-sa]] - rationale - gateway/security/progressive_lockdown.py
+- [[state()]] - code - gateway/tests/test_soc_edge.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,7 +49,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 23 edges to [[_COMMUNITY_Community 54]]
+- 9 edges to [[_COMMUNITY_Community 358]]
+- 9 edges to [[_COMMUNITY_Community 987]]
+- 9 edges to [[_COMMUNITY_Community 489]]
+- 9 edges to [[_COMMUNITY_Community 250]]
+- 8 edges to [[_COMMUNITY_Community 683]]
+- 8 edges to [[_COMMUNITY_Community 1010]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 541]]
+- 3 edges to [[_COMMUNITY_Community 544]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 1686]]
+- 2 edges to [[_COMMUNITY_Community 1687]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 1030]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - degree 12, connects to 1 community
+- [[ProgressiveLockdown]] - degree 110, connects to 15 communities
+- [[TestProgressiveLockdownUnit]] - degree 16, connects to 4 communities
+- [[TestEscalateTo]] - degree 12, connects to 4 communities
+- [[TestConcurrency]] - degree 7, connects to 4 communities
+- [[TestPrincipalKeys]] - degree 6, connects to 4 communities

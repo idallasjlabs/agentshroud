@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
+- [[SKILL_208]] - document - skills/openclaw/blogwatcher/SKILL.md
 - [[blogwatcher]] - document - skills/openclaw/blogwatcher/SKILL.md
 - [[blogwatcher CLI]] - concept - skills/openclaw/blogwatcher/SKILL.md
-- [[blogwatcherSKILL]] - document - skills/openclaw/blogwatcher/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

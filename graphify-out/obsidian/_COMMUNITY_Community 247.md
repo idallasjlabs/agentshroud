@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 247
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.injector()]] - code - gateway/tests/test_credential_isolation.py
-- [[.injector()_1]] - code - gateway/tests/test_credential_isolation.py
-- [[.injector_with_secrets()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_clean_code_passes()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_clean_content_passes()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_compose_agent_no_gateway_secrets()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_compose_gateway_has_secrets()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_detect_1password_token()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_detect_aws_key()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_detect_github_token()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_detect_google_oauth_secret()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_detect_jwt_token()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_detect_openai_key()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_has_credential()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_inject_anthropic_key()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_inject_openai_key()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_leak_detection_disabled()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_no_injection_unknown_domain()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_no_injection_when_disabled()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_no_secrets_loaded_from_empty_dir()]] - code - gateway/tests/test_credential_isolation.py
-- [[.test_status_report()]] - code - gateway/tests/test_credential_isolation.py
-- [[Agent (agentshroud) service should not have credential secrets.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[Agent container should have no secrets.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[Gateway service should have secrets configured.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[Test that credential patterns are detected in outbound content.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[Test the CredentialInjector module.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[TestCredentialInjector]] - code - gateway/tests/test_credential_isolation.py
-- [[TestCredentialLeakDetection]] - code - gateway/tests/test_credential_isolation.py
-- [[TestDockerSecretIsolation]] - code - gateway/tests/test_credential_isolation.py
-- [[Tests for credential isolation — R-10, R-11, R-12. Verifies - Gateway is the…]] - rationale - gateway/tests/test_credential_isolation.py
-- [[Verify Docker Compose configuration isolates secrets correctly.]] - rationale - gateway/tests/test_credential_isolation.py
-- [[fixture_132]] - code
-- [[test_credential_isolation.py]] - code - gateway/tests/test_credential_isolation.py
+- [[Folder Structure_5]] - document - .opencode/agents/sav.md
+- [[Linking_5]] - document - .opencode/agents/sav.md
+- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_5]] - document - .opencode/agents/sav.md
+- [[OBSIDIAN VAULT RULES (Follow These Exactly)_5]] - document - .opencode/agents/sav.md
+- [[OUTPUT FORMAT_5]] - document - .opencode/agents/sav.md
+- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_5]] - document - .opencode/agents/sav.md
+- [[System Audit Vault (Obsidian)_5]] - document - .opencode/agents/sav.md
+- [[Tags_5]] - document - .opencode/agents/sav.md
+- [[YAML Frontmatter_5]] - document - .opencode/agents/sav.md
+- [[`00 - START HEREHome.md`_5]] - document - .opencode/agents/sav.md
+- [[`00 - START HEREQuick Reference.md`_5]] - document - .opencode/agents/sav.md
+- [[`00 - START HERESystem Overview.md`_5]] - document - .opencode/agents/sav.md
+- [[`01 - ArchitectureArchitecture Overview.md`_5]] - document - .opencode/agents/sav.md
+- [[`01 - ArchitectureData Flow.md`_5]] - document - .opencode/agents/sav.md
+- [[`01 - ArchitectureShutdown & Recovery.md`_5]] - document - .opencode/agents/sav.md
+- [[`01 - ArchitectureStartup Sequence.md`_5]] - document - .opencode/agents/sav.md
+- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_5]] - document - .opencode/agents/sav.md
+- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_5]] - document - .opencode/agents/sav.md
+- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_5]] - document - .opencode/agents/sav.md
+- [[`05 - DependenciesAll Dependencies.md`_5]] - document - .opencode/agents/sav.md
+- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_5]] - document - .opencode/agents/sav.md
+- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_5]] - document - .opencode/agents/sav.md
+- [[`07 - Errors & TroubleshootingError Index.md`_5]] - document - .opencode/agents/sav.md
+- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_5]] - document - .opencode/agents/sav.md
+- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_5]] - document - .opencode/agents/sav.md
+- [[`08 - RunbooksCrash Recovery.md`_5]] - document - .opencode/agents/sav.md
+- [[`08 - RunbooksFirst Time Setup.md`_5]] - document - .opencode/agents/sav.md
+- [[`08 - RunbooksRestart Procedure.md`_5]] - document - .opencode/agents/sav.md
+- [[`09 - DiagramsFull System Flowchart.md`_5]] - document - .opencode/agents/sav.md
+- [[`09 - DiagramsStartup Flow Diagram.md`_5]] - document - .opencode/agents/sav.md
+- [[sav_3]] - document - .opencode/agents/sav.md
 
 ## Live Query (requires Dataview plugin)
 

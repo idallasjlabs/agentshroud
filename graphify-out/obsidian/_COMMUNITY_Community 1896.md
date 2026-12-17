@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1896
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_20]] - document - .github/agents/i-security-scanner.agent.md
-- [[Testing types owned (priority order)_20]] - document - .github/agents/i-security-scanner.agent.md
-- [[i-security-scanner — Security scanner (pre-commit)_2]] - document - .github/agents/i-security-scanner.agent.md
-- [[i-security-scanner.agent]] - document - .github/agents/i-security-scanner.agent.md
+- [[Skill bdd_5]] - document - .opencode/agents/i-bdd.md
+- [[i-bdd_3]] - document - .opencode/agents/i-bdd.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,41 +1,40 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 356
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[04-runbook]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[1. First-time enablement (dev first, then prod on the owner's word)]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[1. Sign the tool descriptors (owner only, interactive terminal)]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[1a. Claude Duet pilot (prod, owner's Claude account)]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[2. Create the edge secrets]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[2. Killswitch]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[3. Rotating keys]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[3. Turn the edge on]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[4. Enable one vendor]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[4. Reading the audit trail]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[5. Backout]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[5. Expose publicly]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[6. Link the vendor]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[6. Troubleshooting]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[Claude Duet]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Descriptor signing key]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[Enabling a vendor]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Gemini Spark]] - document - docs/inbound-mcp-edge/vendors.md
-- [[How each personal agent is covered]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Inbound MCP Edge — Agent Coverage and Vendor Onboarding]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Inbound MCP Edge — Runbook]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[Meta Muse]] - document - docs/inbound-mcp-edge/vendors.md
-- [[OpenAI Dots]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Poke]] - document - docs/inbound-mcp-edge/vendors.md
-- [[Service token (`edge_gateway_token`)]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[Token signing key (`edge_signing_key`)]] - document - docs/inbound-mcp-edge/04-runbook.md
-- [[vendors]] - document - docs/inbound-mcp-edge/vendors.md
-- [[xAI Grok Bot]] - document - docs/inbound-mcp-edge/vendors.md
+- [[.filter_response()_2]] - code - gateway/security/xml_leak_filter.py
+- [[.scan_command_injection()]] - code - gateway/security/xml_leak_filter.py
+- [[.setup_method()_38]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_clean_response_passes_through()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_clean_text_passes()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_empty_text_returns_clean()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_file_path_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_function_calls_xml_removal()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_python_eval_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_quick_function_calls_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_shell_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.test_sql_injection_detected()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[.xml_filter()]] - code - gateway/tests/test_xml_leak_filter.py
+- [[Filter outbound response content to remove sensitive information.          Args]] - rationale - gateway/security/xml_leak_filter.py
+- [[FilterResult_1]] - code - gateway/security/xml_leak_filter.py
+- [[Result from XML leak filtering.]] - rationale - gateway/security/xml_leak_filter.py
+- [[Scan outbound text for command  code injection patterns.          Does NOT modi]] - rationale - gateway/security/xml_leak_filter.py
+- [[Set up test fixtures._5]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test cases for XMLLeakFilter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test removal of file paths from responses.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test removal of function call XML blocks.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test that clean responses pass through unchanged.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[Test the performance-optimized function calls only filter.]] - rationale - gateway/tests/test_xml_leak_filter.py
+- [[TestCommandInjectionScan]] - code - gateway/tests/test_xml_leak_filter.py
+- [[TestXMLLeakFilter]] - code - gateway/tests/test_xml_leak_filter.py
+- [[test_xml_leak_filter.py]] - code - gateway/tests/test_xml_leak_filter.py
+- [[xml_leak_filter.py]] - code - gateway/security/xml_leak_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,3 +42,13 @@ members: 28
 TABLE source_file, type FROM #community/Community_356
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 278]]
+
+## Top bridge nodes
+- [[TestXMLLeakFilter]] - degree 9, connects to 1 community
+- [[TestCommandInjectionScan]] - degree 9, connects to 1 community
+- [[test_xml_leak_filter.py]] - degree 4, connects to 1 community
+- [[.filter_response()_2]] - degree 3, connects to 1 community
+- [[.scan_command_injection()]] - degree 3, connects to 1 community

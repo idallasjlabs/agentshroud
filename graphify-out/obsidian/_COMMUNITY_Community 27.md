@@ -1,122 +1,106 @@
 ---
 type: community
-members: 109
+members: 93
 ---
 
 # Community 27
 
-**Members:** 109 nodes
+**Members:** 93 nodes
 
 ## Members
-- [[.__call__()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.__init__()_13]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_already_in_channel_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_cached_corr_without_colon_falls_back_to_channel()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_cached_inbound_corr_skips_history_lookup()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_cant_kick_self_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_close_stops_resource_guard()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_close_swallows_stop_errors()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_close_with_no_resource_guard()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_collects_and_converts()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_dm_reply_recovers_inbound_via_conversations_history()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_history_error_records_outbound_without_correlation()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_malformed_json_body_forwards_with_empty_payload()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_missing_args_return_false()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_missing_args_return_false()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_missing_channel_or_text_skips_tracking()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_name_truncated_to_80_chars()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_network_error_returns_synthetic_failure()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_no_sanitizer_passthrough()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_no_token_returns_false()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_no_token_returns_false()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_no_token_returns_none()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_none_store_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_not_in_channel_is_idempotent_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_other_error_returns_false()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_other_error_returns_false()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_owner_recipient_body_preserved()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[.test_recovery_exception_is_non_fatal()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_redaction_count_access_error_is_non_fatal()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_sanitized_with_redactions()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_sanitized_without_redactions()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_sanitizer_error_fails_open()]] - code - gateway/tests/test_middleware_coverage.py
-- [[.test_send_owner_endpoint_also_bypasses_pii()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[.test_severity_filter_drops_lower()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_slack_error_returns_none()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_store_error_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_structured_text_serialized_for_preview()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_success_posts_with_bearer_token()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_success_returns_channel_id_with_sanitized_name()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_success_returns_true()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_success_returns_true()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_system_message_not_tracked()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_thread_reply_recovers_inbound_via_conversations_replies()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_tracker_exception_does_not_break_response()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_unknown_content_type_ignored()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[.test_unknown_recipient_body_still_scrubbed()]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[emailsend-owner delegates to email_send and also skips PII for the owner.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
-- [[A dict text payload is JSON-serialized before the 80-char preview.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[AsyncMock]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Bodies with an unrecognized Content-Type are not parsed at all.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Cached correlation for the channel → no Slack history call; outbound is…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Channel name is lowercased, spacesunderscores → hyphens, symbols dropped.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Connection failure → {'ok' False, 'error' exc} (no exception leaks).]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Correlation ID with no '' separator → outbound attributed to channel id.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Coverage tests for SlackAPIProxy — tracker recovery, Slack API call layer,…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Create a SlackAPIProxy with a fake token and no real secretfile IO.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Exception during inbound recovery → swallowed; outbound still recorded.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Happy path POSTs to slack.comapimethod with injected bot token.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[History lookup returns ok=False → no inbound record; outbound still logged,…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Minimal async callable for monkeypatching.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Non-owner channel error reading info_filter_redaction_count is swallowed and…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Non-thread reply → conversations.history lookup; bot and subtype messages are…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Owner-allowlisted recipient receives body verbatim; pii_redacted=False.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
-- [[TestBodyParsing]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestCallSlackApi]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestClose]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestCollectRecentEvents]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestInviteChannelMember]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestKickChannelMember]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestOutboundTracking]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestOwnerEmailBypassesPii]] - code - gateway/tests/test_email_owner_bypasses_pii.py
-- [[TestProcessToolResult]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestProvisionGroupChannel]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[TestRedactionCountErrorSwallow]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[Thread reply with no cached corr → conversations.replies lookup recovers the…]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Tracker errors are non-fatal — Slack response still returned to bot.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Unknown recipient's body is PII-scrubbed before approval queue submission.]] - rationale - gateway/tests/test_email_owner_bypasses_pii.py
-- [[Unparseable JSON body → warning logged, empty payload forwarded (no crash).]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[_make_proxy()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[asyncio_5]] - code
-- [[chat.postMessage without channeltext → nothing recorded, no lookups.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()_1]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()_2]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[fake_api()_3]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[is_system=True chat.postMessage bypasses the tracker entirely.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[mock_create_subprocess()]] - code - gateway/tests/test_security_fixes.py
-- [[test_audit_export_cef()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_export_exporter_raises()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_audit_export_json_dict_payload()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_cve_report_queued()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_approve_missing_or_raises()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_approve_mode_mapping()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_history_revoke()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_history_with_bot_filter()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_pending_non_list_and_missing()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_pending_queue_raises()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_pending_with_bot_filter()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rule_override_scoped()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rule_remove()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rules_fallback_empty()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_egress_rules_source_tagging()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_log_audit_appends_to_audit_store()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_run_scanner_validation_and_launch()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_slack_proxy_coverage.py]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[test_ssh_compose_success()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_ssh_compose_timeout_and_exception()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_upgrade_bot_paths()]] - code - gateway/tests/test_soc_router_coverage.py
-- [[test_upgrade_gateway_paths()]] - code - gateway/tests/test_soc_router_coverage.py
+- [[usetellasktalk toswitch to... modelagent - ('model', gateway     mo]] - rationale - gateway/tests/test_voice_gateway.py
+- [[voice is the one endpoint reachable over the public internet (Tailscale     Fun]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A modelpipeline warm-up failure at startup must NOT down the gateway.      Regr]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A non-400 HTTP error (e.g. 500) is a real failure, not the OpenClaw     no-strea]] - rationale - gateway/tests/test_voice_gateway.py
+- [[After a set, the read query reports the tracked level in percent.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Before any set, the read query reports an unknown-state calibration hint.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build a mock httpx.Response usable as the yield value of a mocked     AsyncClien]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build a mock httpx.Response usable as the yield value of a mocked     AsyncClien_1]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Connection with correct token= query param is accepted and gets idle state.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Connection with no token is rejected when auth is configured.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Connection with wrong token= is closed (server returns no state frame).]] - rationale - gateway/tests/test_voice_gateway.py
+- [[ConnectionClosedError (WS code 1006 — ungraceful ESP disconnect, e.g. device]] - rationale - gateway/tests/test_voice_gateway.py
+- [[ConnectionClosedOK (WS code 10001001 — clean websockets-library close path)]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Default _MODEL_SIZE is 'small.en' when WHISPER_MODEL_SIZE is not set.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Digit, percent, word-number and compound forms; clamping; non-commands.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Directly invoke ``voice_endpoint`` with a mocked WebSocket whose second     ``re]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Each synthesized sentence must ramp inout over ~5 ms so per-sentence     Kokoro]] - rationale - gateway/tests/test_voice_gateway.py
+- [[External uptime monitors (e.g. UptimeRobot) probe with HEAD; a 405     makes a h]] - rationale - gateway/tests/test_voice_gateway.py
+- [[GATEWAY_OWNER_USER_ID is sent as X-AgentShroud-User-Id header (not a body field)]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If a device sends LISTEN but never sends END (crash  stuck firmware), the     s]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If the Kokoro pipeline can't be constructed, synthesize() raises RuntimeError.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If the pipeline raises mid-synthesis, synthesize() raises RuntimeError.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[No agent= param → _DEFAULT_AGENT is used for routing.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[No fabricated version when the env var is genuinely unset — say     'unknown' ra]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Read phrasings match; set commands and unrelated speech do not.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Regression 2026-08-08 the voice assistant answered what version is     AgentSh]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Text that normalises to emptywhitespace returns b'' without invoking Kokoro.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[The very first frame after WS accept must be idle, not listening.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[WHISPER_MODEL_DIR (baked path) beats WHISPER_MODEL_SIZE — preserves offline guar]] - rationale - gateway/tests/test_voice_gateway.py
+- [[WHISPER_MODEL_DIR env var is honoured _MODEL_PATH resolves to the directory]] - rationale - gateway/tests/test_voice_gateway.py
+- [[WHISPER_MODEL_SIZE overrides the default when WHISPER_MODEL_DIR is unset.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When agent= is absent the default agent must be 'direct' (fast local     model)]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When _VG_AUTH_TOKEN is empty, any connection is accepted (dev  backward compat)]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When secret file is absent, _GATEWAY_TOKEN falls back to GATEWAY_AUTH_TOKEN env]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When the LLM raises in the 'direct' agent path       - the user message appende]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When the STT→LLM→TTS pipeline raises, the inner exception handler must       1.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When the WS dirty-closes (code 1006) before the initial _send_state(IDLE) frame]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_GATEWAY_TOKEN is read from the secret file when it exists.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream must POST to forwardstream with streamtrue, not     the ol]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream must pass a structured httpx.Timeout to AsyncClient.      The]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream must yield a spoken fallback string and log a WARNING     whe]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_load_ota_tokens merges env + secret file and falls back to the WS token.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_mock_llm_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
+- [[_mock_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
+- [[_reset_reply_resume()]] - code - gateway/tests/test_voice_gateway.py
+- [[_run_disconnect_test()]] - code - gateway/tests/test_voice_gateway.py
+- [[pcm_chunks must stop growing once _PCM_MAX_BYTES is reached.      A device that]] - rationale - gateway/tests/test_voice_gateway.py
+- [[test_answer_volume_query_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_answer_volume_query_unknown_before_any_set()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_read_timeout_returns_fallback()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_non_400_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_posts_to_forward_stream_endpoint()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_uses_structured_timeout()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_health_returns_ok()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_health_supports_head()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_is_volume_query_forms()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_lifespan_tolerates_warmup_failure()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_without_end_times_out()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_load_ota_tokens_sources()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_owner_user_id_propagated_as_header()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_parse_model_switch_command_forms()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_parse_volume_command_forms()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_pcm_buffer_bounded()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_stt_default_model_size_is_small_en()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_stt_model_dir_wins_over_model_size()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_stt_model_size_env_override()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_stt_transcribe_empty_bytes_returns_empty()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_stt_transcribe_mocked_model()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_stt_uses_local_model_dir_when_env_set()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_token_falls_back_to_env_when_no_file()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_token_loaded_from_secret_file()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_empty_text_returns_empty()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_kokoro_pipeline_load_failure_raises()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_kokoro_synthesis_failure_raises()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_synthesize_fades_sentence_edges()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_synthesize_only_whitespace_after_normalise_returns_empty()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_voice_gateway.py]] - code - gateway/tests/test_voice_gateway.py
+- [[test_voice_system_message_includes_agentshroud_version()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_voice_system_message_version_unknown_when_env_unset()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_accepts_correct_token()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_accepts_when_auth_not_configured()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_agent_query_param_absent_uses_default()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_connect_sends_idle_first()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_default_agent_is_direct()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_dirty_close_before_initial_state_is_handled_cleanly()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_rejects_missing_token()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_rejects_wrong_token()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_token_check_uses_constant_time_comparison()]] - code - gateway/tests/test_voice_gateway.py
+- [[transcribe() calls the model and returns joined segment text.]] - rationale - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -126,67 +110,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 44]]
-- 25 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 402]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 109]]
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 149]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 244]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 486]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 431]]
-- 3 edges to [[_COMMUNITY_Community 582]]
-- 3 edges to [[_COMMUNITY_Community 176]]
-- 3 edges to [[_COMMUNITY_Community 112]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 1604]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 437]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 2 edges to [[_COMMUNITY_Community 1498]]
-- 2 edges to [[_COMMUNITY_Community 542]]
-- 2 edges to [[_COMMUNITY_Community 1593]]
-- 2 edges to [[_COMMUNITY_Community 1405]]
-- 2 edges to [[_COMMUNITY_Community 1594]]
-- 2 edges to [[_COMMUNITY_Community 1499]]
-- 2 edges to [[_COMMUNITY_Community 272]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 401]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 549]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 1324]]
-- 1 edge to [[_COMMUNITY_Community 1325]]
-- 1 edge to [[_COMMUNITY_Community 620]]
-- 1 edge to [[_COMMUNITY_Community 623]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 208]]
-- 1 edge to [[_COMMUNITY_Community 1241]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 1887]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 492]]
-- 1 edge to [[_COMMUNITY_Community 709]]
-- 1 edge to [[_COMMUNITY_Community 1334]]
-- 1 edge to [[_COMMUNITY_Community 1611]]
-- 1 edge to [[_COMMUNITY_Community 1020]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 31 edges to [[_COMMUNITY_Community 56]]
+- 8 edges to [[_COMMUNITY_Community 167]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 990]]
+- 6 edges to [[_COMMUNITY_Community 844]]
+- 5 edges to [[_COMMUNITY_Community 1158]]
+- 4 edges to [[_COMMUNITY_Community 1255]]
+- 4 edges to [[_COMMUNITY_Community 1256]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 995]]
+- 1 edge to [[_COMMUNITY_Community 142]]
 
 ## Top bridge nodes
-- [[AsyncMock]] - degree 235, connects to 50 communities
-- [[test_slack_proxy_coverage.py]] - degree 12, connects to 2 communities
-- [[TestCollectRecentEvents]] - degree 7, connects to 2 communities
-- [[test_egress_approve_mode_mapping()]] - degree 3, connects to 2 communities
-- [[test_log_audit_appends_to_audit_store()]] - degree 3, connects to 2 communities
+- [[test_voice_gateway.py]] - degree 114, connects to 10 communities
+- [[_run_disconnect_test()]] - degree 5, connects to 1 community
+- [[test_call_agent_stream_non_400_http_error_falls_back()]] - degree 3, connects to 1 community
+- [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - degree 3, connects to 1 community
+- [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - degree 3, connects to 1 community

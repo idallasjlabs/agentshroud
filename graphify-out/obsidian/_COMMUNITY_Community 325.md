@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 325
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Action requires approval but none granted_6]] - document - .github/agents/i-browser.agent.md
-- [[Browser timeout_7]] - document - .github/agents/i-browser.agent.md
-- [[CAPTCHA detected_7]] - document - .github/agents/i-browser.agent.md
-- [[Rate limit exceeded_6]] - document - .github/agents/i-browser.agent.md
-- [[URL not in allowlist_7]] - document - .github/agents/i-browser.agent.md
-- [[1. Always Specify Risk Level_6]] - document - .github/agents/i-browser.agent.md
-- [[2. Use Allowlisting Liberally_6]] - document - .github/agents/i-browser.agent.md
-- [[3. Take Screenshots for Audit Trail_6]] - document - .github/agents/i-browser.agent.md
-- [[4. Handle CAPTCHAs Gracefully_6]] - document - .github/agents/i-browser.agent.md
-- [[5. Never Extract Credentials_6]] - document - .github/agents/i-browser.agent.md
-- [[Approval Integration_6]] - document - .github/agents/i-browser.agent.md
-- [[Audit Logging_7]] - document - .github/agents/i-browser.agent.md
-- [[Best Practices_14]] - document - .github/agents/i-browser.agent.md
-- [[Browser — Secure Browser Automation_8]] - document - .github/agents/i-browser.agent.md
-- [[Click Element_6]] - document - .github/agents/i-browser.agent.md
-- [[Core Security Principles_6]] - document - .github/agents/i-browser.agent.md
-- [[Example Apple ID Creation (Semi-Automated)_6]] - document - .github/agents/i-browser.agent.md
-- [[Extract Data_6]] - document - .github/agents/i-browser.agent.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_5]] - document - .github/agents/i-browser.agent.md
-- [[Fill Form_5]] - document - .github/agents/i-browser.agent.md
-- [[Limitations_7]] - document - .github/agents/i-browser.agent.md
-- [[Navigate to URL_6]] - document - .github/agents/i-browser.agent.md
-- [[Risk Levels_6]] - document - .github/agents/i-browser.agent.md
-- [[Security Architecture_8]] - document - .github/agents/i-browser.agent.md
-- [[Security Configuration_6]] - document - .github/agents/i-browser.agent.md
-- [[Security Guarantees_7]] - document - .github/agents/i-browser.agent.md
-- [[Take Screenshot_6]] - document - .github/agents/i-browser.agent.md
-- [[Troubleshooting_41]] - document - .github/agents/i-browser.agent.md
-- [[Usage_112]] - document - .github/agents/i-browser.agent.md
-- [[i-browser.agent]] - document - .github/agents/i-browser.agent.md
+- [[401 Unauthorized_2]] - document - .cursor/agents/icloud.md
+- [[CalendarContacts not found_2]] - document - .cursor/agents/icloud.md
+- [[Connection timeout_2]] - document - .cursor/agents/icloud.md
+- [[Add Contact_2]] - document - .cursor/agents/icloud.md
+- [[Calendar Operations_2]] - document - .cursor/agents/icloud.md
+- [[Configuration_2]] - document - .cursor/agents/icloud.md
+- [[Contact Operations_2]] - document - .cursor/agents/icloud.md
+- [[Create Event_2]] - document - .cursor/agents/icloud.md
+- [[Create Note_2]] - document - .cursor/agents/icloud.md
+- [[Delete Event_2]] - document - .cursor/agents/icloud.md
+- [[List Contacts_2]] - document - .cursor/agents/icloud.md
+- [[List Events_2]] - document - .cursor/agents/icloud.md
+- [[List Messages_2]] - document - .cursor/agents/icloud.md
+- [[List Notes_2]] - document - .cursor/agents/icloud.md
+- [[Mail Operations_2]] - document - .cursor/agents/icloud.md
+- [[Notes Operations_2]] - document - .cursor/agents/icloud.md
+- [[Search Contacts_2]] - document - .cursor/agents/icloud.md
+- [[Search Mail_2]] - document - .cursor/agents/icloud.md
+- [[Search Notes_2]] - document - .cursor/agents/icloud.md
+- [[Security_5]] - document - .cursor/agents/icloud.md
+- [[Send Email_2]] - document - .cursor/agents/icloud.md
+- [[Setup_2]] - document - .cursor/agents/icloud.md
+- [[Troubleshooting_11]] - document - .cursor/agents/icloud.md
+- [[Update Contact_2]] - document - .cursor/agents/icloud.md
+- [[Update Event_2]] - document - .cursor/agents/icloud.md
+- [[iCloud Services_2]] - document - .cursor/agents/icloud.md
+- [[icloud_1]] - document - .cursor/agents/icloud.md
 
 ## Live Query (requires Dataview plugin)
 

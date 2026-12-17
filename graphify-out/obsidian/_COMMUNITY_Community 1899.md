@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1899
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_23]] - document - .github/agents/i-unit-tdd.agent.md
-- [[Testing types owned (priority order)_23]] - document - .github/agents/i-unit-tdd.agent.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_2]] - document - .github/agents/i-unit-tdd.agent.md
-- [[i-unit-tdd.agent]] - document - .github/agents/i-unit-tdd.agent.md
+- [[Skill ci_5]] - document - .opencode/agents/i-ci.md
+- [[i-ci_3]] - document - .opencode/agents/i-ci.md
 
 ## Live Query (requires Dataview plugin)
 

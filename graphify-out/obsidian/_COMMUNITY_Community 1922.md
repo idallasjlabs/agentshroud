@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1922
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-code-reviewer]] - document - .opencode/agents/i-code-reviewer.md
-- [[Playbook_32]] - document - .opencode/agents/i-code-reviewer.md
-- [[Testing types owned (priority order)_32]] - document - .opencode/agents/i-code-reviewer.md
-- [[i-code-reviewer — Code reviewer and change-impact analyst (pre-commit)_4]] - document - .opencode/agents/i-code-reviewer.md
+- [[Skill sdlc_5]] - document - .opencode/agents/i-sdlc.md
+- [[i-sdlc_3]] - document - .opencode/agents/i-sdlc.md
 
 ## Live Query (requires Dataview plugin)
 

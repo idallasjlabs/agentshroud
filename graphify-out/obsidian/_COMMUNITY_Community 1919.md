@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1919
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-unit-tdd]] - document - .omp/agents/i-unit-tdd.md
-- [[Playbook_31]] - document - .omp/agents/i-unit-tdd.md
-- [[Testing types owned (priority order)_31]] - document - .omp/agents/i-unit-tdd.md
-- [[i-unit-tdd — Unit-level TDD owner (implement)_3]] - document - .omp/agents/i-unit-tdd.md
+- [[Skill scrum_5]] - document - .opencode/agents/i-scrum.md
+- [[i-scrum_3]] - document - .opencode/agents/i-scrum.md
 
 ## Live Query (requires Dataview plugin)
 

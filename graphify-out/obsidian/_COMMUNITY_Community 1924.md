@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1924
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-integration-qa]] - document - .opencode/agents/i-integration-qa.md
-- [[Playbook_34]] - document - .opencode/agents/i-integration-qa.md
-- [[Testing types owned (priority order)_34]] - document - .opencode/agents/i-integration-qa.md
-- [[i-integration-qa — Integration and regression QA (PRCI)_4]] - document - .opencode/agents/i-integration-qa.md
+- [[Skill sre_5]] - document - .opencode/agents/i-sre.md
+- [[i-sre_3]] - document - .opencode/agents/i-sre.md
 
 ## Live Query (requires Dataview plugin)
 

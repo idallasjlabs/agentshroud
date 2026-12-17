@@ -1,44 +1,41 @@
 ---
 type: community
-members: 31
+members: 28
 ---
 
 # Community 303
 
-**Members:** 31 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[Alert Prioritization Display_5]] - document - .github/agents/i-ux.agent.md
-- [[Anti-Patterns to Flag_25]] - document - .github/agents/i-ux.agent.md
-- [[CLI  TUI UX_5]] - document - .github/agents/i-ux.agent.md
-- [[CLI UX Rules_5]] - document - .github/agents/i-ux.agent.md
-- [[Confirmation Patterns_5]] - document - .github/agents/i-ux.agent.md
-- [[Content Organization Patterns_5]] - document - .github/agents/i-ux.agent.md
-- [[Contextual Actions_5]] - document - .github/agents/i-ux.agent.md
-- [[Core Discipline Discover → Define → Design → Validate_5]] - document - .github/agents/i-ux.agent.md
-- [[Dashboard UX_5]] - document - .github/agents/i-ux.agent.md
-- [[Data Density Rules_5]] - document - .github/agents/i-ux.agent.md
-- [[Dependencies_16]] - document - .github/agents/i-ux.agent.md
-- [[Drill-Down Pattern_5]] - document - .github/agents/i-ux.agent.md
-- [[Error Message Patterns_5]] - document - .github/agents/i-ux.agent.md
-- [[Feedback Loops (response time standards)_5]] - document - .github/agents/i-ux.agent.md
-- [[Field Design Rules_5]] - document - .github/agents/i-ux.agent.md
-- [[Form UX_5]] - document - .github/agents/i-ux.agent.md
-- [[Generic Task Flow Template_5]] - document - .github/agents/i-ux.agent.md
-- [[Information Architecture_5]] - document - .github/agents/i-ux.agent.md
-- [[Interaction Design Patterns_5]] - document - .github/agents/i-ux.agent.md
-- [[Navigation Hierarchy Rules_5]] - document - .github/agents/i-ux.agent.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_5]] - document - .github/agents/i-ux.agent.md
-- [[Progressive Disclosure_5]] - document - .github/agents/i-ux.agent.md
-- [[Progressive Form Pattern (for multi-step workflows)_5]] - document - .github/agents/i-ux.agent.md
-- [[Role_159]] - document - .github/agents/i-ux.agent.md
-- [[Rules_27]] - document - .github/agents/i-ux.agent.md
-- [[Site Alarm Acknowledgment Flow_5]] - document - .github/agents/i-ux.agent.md
-- [[Skill UX Expert (UX)_5]] - document - .github/agents/i-ux.agent.md
-- [[Usability Audit Checklist_5]] - document - .github/agents/i-ux.agent.md
-- [[User Flow Diagrams_5]] - document - .github/agents/i-ux.agent.md
-- [[Wayfinding_5]] - document - .github/agents/i-ux.agent.md
-- [[i-ux.agent]] - document - .github/agents/i-ux.agent.md
+- [[.test_allowed_path_different_item()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_allowed_path_passes()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_atlassian_token_allowed()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_brave_api_key_reference_allowed()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_disallowed_vault_blocked()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_disallowed_vault_returns_403()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_empty_reference_blocked()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_every_dedicated_op_ref_is_allowlisted()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_malformed_reference_returns_422()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_missing_op_prefix_blocked()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_op_subprocess_failure_returns_502()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_path_traversal_blocked()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_path_traversal_returns_403()]] - code - gateway/tests/test_op_proxy.py
+- [[.test_requires_auth()_4]] - code - gateway/tests/test_op_proxy.py
+- [[.test_valid_reference_returns_value()]] - code - gateway/tests/test_op_proxy.py
+- [[Endpoint returns 401 without auth override._2]] - rationale - gateway/tests/test_op_proxy.py
+- [[Real functional check, not a boot-time smoke test every op reference     doc]] - rationale - gateway/tests/test_op_proxy.py
+- [[Return True if the op reference matches an allowed path pattern.]] - rationale - gateway/ingest_api/main.py
+- [[SCRUM-81 Hermes weekly Jira review needs tokenemaildomain fields.]] - rationale - gateway/tests/test_op_proxy.py
+- [[TestIsOpReferenceAllowed]] - code - gateway/tests/test_op_proxy.py
+- [[TestOpProxyEndpoint]] - code - gateway/tests/test_op_proxy.py
+- [[TestOpRefAllowlistCoverage]] - code - gateway/tests/test_op_proxy.py
+- [[The Podcastindex item also holds the account's login; only its two API     field]] - rationale - gateway/tests/test_op_proxy.py
+- [[The vault has no item literally titled Brave Search API Key —         the real]] - rationale - gateway/tests/test_op_proxy.py
+- [[_is_op_reference_allowed()]] - code - gateway/ingest_api/main.py
+- [[client()_12]] - code - gateway/tests/test_op_proxy.py
+- [[test_op_proxy.py]] - code - gateway/tests/test_op_proxy.py
+- [[test_podcastindex_allowlist_is_exact_fields_only()]] - code - gateway/tests/test_op_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,3 +43,10 @@ members: 31
 TABLE source_file, type FROM #community/Community_303
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[_is_op_reference_allowed()]] - degree 13, connects to 1 community
+- [[test_op_proxy.py]] - degree 7, connects to 1 community

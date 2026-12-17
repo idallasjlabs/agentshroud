@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 308
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[Folder Structure_1]] - document - .agents/agents/sav.md
-- [[Linking_1]] - document - .agents/agents/sav.md
-- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_1]] - document - .agents/agents/sav.md
-- [[OBSIDIAN VAULT RULES (Follow These Exactly)_1]] - document - .agents/agents/sav.md
-- [[OUTPUT FORMAT_1]] - document - .agents/agents/sav.md
-- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_1]] - document - .agents/agents/sav.md
-- [[System Audit Vault (Obsidian)_1]] - document - .agents/agents/sav.md
-- [[Tags_1]] - document - .agents/agents/sav.md
-- [[YAML Frontmatter_1]] - document - .agents/agents/sav.md
-- [[`00 - START HEREHome.md`_1]] - document - .agents/agents/sav.md
-- [[`00 - START HEREQuick Reference.md`_1]] - document - .agents/agents/sav.md
-- [[`00 - START HERESystem Overview.md`_1]] - document - .agents/agents/sav.md
-- [[`01 - ArchitectureArchitecture Overview.md`_1]] - document - .agents/agents/sav.md
-- [[`01 - ArchitectureData Flow.md`_1]] - document - .agents/agents/sav.md
-- [[`01 - ArchitectureShutdown & Recovery.md`_1]] - document - .agents/agents/sav.md
-- [[`01 - ArchitectureStartup Sequence.md`_1]] - document - .agents/agents/sav.md
-- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_1]] - document - .agents/agents/sav.md
-- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_1]] - document - .agents/agents/sav.md
-- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_1]] - document - .agents/agents/sav.md
-- [[`05 - DependenciesAll Dependencies.md`_1]] - document - .agents/agents/sav.md
-- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_1]] - document - .agents/agents/sav.md
-- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_1]] - document - .agents/agents/sav.md
-- [[`07 - Errors & TroubleshootingError Index.md`_1]] - document - .agents/agents/sav.md
-- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_1]] - document - .agents/agents/sav.md
-- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_1]] - document - .agents/agents/sav.md
-- [[`08 - RunbooksCrash Recovery.md`_1]] - document - .agents/agents/sav.md
-- [[`08 - RunbooksFirst Time Setup.md`_1]] - document - .agents/agents/sav.md
-- [[`08 - RunbooksRestart Procedure.md`_1]] - document - .agents/agents/sav.md
-- [[`09 - DiagramsFull System Flowchart.md`_1]] - document - .agents/agents/sav.md
-- [[`09 - DiagramsStartup Flow Diagram.md`_1]] - document - .agents/agents/sav.md
+- [[.test_empty_tool_calls_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_empty_tool_results_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_non_owner_cross_path_plain_message_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_owner_message_mentioning_other_users_file_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_owner_plain_message_with_path_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_chat_not_a_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_config_yaml_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_etc_passwd_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_plain_message_mentioning_memory_not_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_call_with_unauthorized_path_still_blocked()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_calls_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_tool_results_key_detected()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_type_field_message_not_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[.test_type_field_tool_call()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[FileSandbox must NOT block plain chat messages that mention file-like words.]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[MiddlewareManager with real session_manager, all other deps mocked.      Uses __]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[Owner (8096968754) must not be blocked by content-pattern scanning.     They sho]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestFileSandboxSkippedForPlainMessages]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestIsToolCallRequest]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[TestOwnerBypassContentPatternChecks]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[Unit tests for the _is_tool_call_request helper (TDD RED phase).]] - rationale - gateway/tests/test_file_sandbox_message_gate.py
+- [[_plain_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_call_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[_tool_result_msg()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[manager()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[session_manager()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[temp_workspace()]] - code - gateway/tests/test_file_sandbox_message_gate.py
+- [[test_file_sandbox_message_gate.py]] - code - gateway/tests/test_file_sandbox_message_gate.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,7 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
+- 8 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 107]]
 
 ## Top bridge nodes
-- [[System Audit Vault (Obsidian)_1]] - degree 5, connects to 1 community
+- [[test_file_sandbox_message_gate.py]] - degree 12, connects to 2 communities
+- [[TestIsToolCallRequest]] - degree 12, connects to 2 communities
+- [[TestFileSandboxSkippedForPlainMessages]] - degree 9, connects to 2 communities
+- [[TestOwnerBypassContentPatternChecks]] - degree 8, connects to 2 communities
+- [[session_manager()]] - degree 2, connects to 1 community

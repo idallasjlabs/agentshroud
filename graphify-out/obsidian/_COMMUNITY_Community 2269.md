@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2269
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill kaizen_4]] - document - .github/agents/i-kaizen.agent.md
-- [[i-kaizen.agent]] - document - .github/agents/i-kaizen.agent.md
+- [[__init__.py_17]] - code - gateway/web/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

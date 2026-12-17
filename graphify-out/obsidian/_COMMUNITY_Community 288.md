@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 288
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.agentsagentsi-ux]] - document - .agents/agents/i-ux.md
-- [[Alert Prioritization Display_2]] - document - .agents/agents/i-ux.md
-- [[Anti-Patterns to Flag_22]] - document - .agents/agents/i-ux.md
-- [[CLI  TUI UX_2]] - document - .agents/agents/i-ux.md
-- [[CLI UX Rules_2]] - document - .agents/agents/i-ux.md
-- [[Confirmation Patterns_2]] - document - .agents/agents/i-ux.md
-- [[Content Organization Patterns_2]] - document - .agents/agents/i-ux.md
-- [[Contextual Actions_2]] - document - .agents/agents/i-ux.md
-- [[Core Discipline Discover → Define → Design → Validate_2]] - document - .agents/agents/i-ux.md
-- [[Dashboard UX_2]] - document - .agents/agents/i-ux.md
-- [[Data Density Rules_2]] - document - .agents/agents/i-ux.md
-- [[Dependencies_13]] - document - .agents/agents/i-ux.md
-- [[Drill-Down Pattern_2]] - document - .agents/agents/i-ux.md
-- [[Error Message Patterns_2]] - document - .agents/agents/i-ux.md
-- [[Feedback Loops (response time standards)_2]] - document - .agents/agents/i-ux.md
-- [[Field Design Rules_2]] - document - .agents/agents/i-ux.md
-- [[Form UX_2]] - document - .agents/agents/i-ux.md
-- [[Generic Task Flow Template_2]] - document - .agents/agents/i-ux.md
-- [[Information Architecture_2]] - document - .agents/agents/i-ux.md
-- [[Interaction Design Patterns_2]] - document - .agents/agents/i-ux.md
-- [[Navigation Hierarchy Rules_2]] - document - .agents/agents/i-ux.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_2]] - document - .agents/agents/i-ux.md
-- [[Progressive Disclosure_2]] - document - .agents/agents/i-ux.md
-- [[Progressive Form Pattern (for multi-step workflows)_2]] - document - .agents/agents/i-ux.md
-- [[Role_154]] - document - .agents/agents/i-ux.md
-- [[Rules_24]] - document - .agents/agents/i-ux.md
-- [[Site Alarm Acknowledgment Flow_2]] - document - .agents/agents/i-ux.md
-- [[Skill UX Expert (UX)_2]] - document - .agents/agents/i-ux.md
-- [[Usability Audit Checklist_2]] - document - .agents/agents/i-ux.md
-- [[User Flow Diagrams_2]] - document - .agents/agents/i-ux.md
-- [[Wayfinding_2]] - document - .agents/agents/i-ux.md
+- [[Missing auth for a provider]] - document - docs/setup/SETUP_API_KEYS.md
+- [[API Keys Setup Guide]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Bot not responding on Telegram]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Change Default Model]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Check Telegram Channel Status]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Container won't start after adding Anthropic secret]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Create the Anthropic OAuth Token File]] - document - docs/setup/SETUP_API_KEYS.md
+- [[List Available Models]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option 1 Use Anthropic Claude (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option 2 Use OpenAI GPT-4]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option A Via Control UI (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option B Via Command Line]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Overview_22]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Quick Reference_13]] - document - docs/setup/SETUP_API_KEYS.md
+- [[SETUP_API_KEYS]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Security Notes_3]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 1 Save API Keys to Secret Files]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 2 Restart OpenClaw Container]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 3 Configure API Keys in OpenClaw]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 4 Set Default Model]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 5 Verify Configuration]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 6 Add Telegram Bot]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 7 Test the Bot]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Summary Checklist]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Test via Control UI]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Test via Telegram]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Troubleshooting_52]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Verify OpenAI Key Exists]] - document - docs/setup/SETUP_API_KEYS.md
+- [[View Configured Providers]] - document - docs/setup/SETUP_API_KEYS.md
 
 ## Live Query (requires Dataview plugin)
 

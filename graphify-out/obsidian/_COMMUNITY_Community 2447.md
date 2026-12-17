@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[chatbot__init__.py]] - code - chatbot/__init__.py
+- [[__init__.py]] - code - chatbot/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

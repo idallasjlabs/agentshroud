@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1936
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[impact-map.sh]] - code - scripts/testing/impact-map.sh
-- [[impact-map.sh script]] - code - scripts/testing/impact-map.sh
-- [[jarr()]] - code - scripts/testing/impact-map.sh
-- [[list()]] - code - scripts/testing/impact-map.sh
+- [[entrypoint-agentshroud.sh]] - code - docker/scripts/entrypoint-agentshroud.sh
+- [[entrypoint-agentshroud.sh script]] - code - docker/scripts/entrypoint-agentshroud.sh
 
 ## Live Query (requires Dataview plugin)
 

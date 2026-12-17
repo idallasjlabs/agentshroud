@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[401 Unauthorized]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[CalendarContacts not found]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Connection timeout]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Add Contact]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Calendar Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Configuration_10]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Contact Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Create Event]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Create Note]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Delete Event]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[List Contacts]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[List Events]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[List Messages]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[List Notes]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Mail Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Notes Operations]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Search Contacts]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Search Mail]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Search Notes]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Security_13]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Send Email]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Setup_2]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Troubleshooting_18]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Update Contact]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[Update Event]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[hermesskillsi-icloudSKILL]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
-- [[iCloud Services]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[401 Unauthorized_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[CalendarContacts not found_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Connection timeout_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Add Contact_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Calendar Operations_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Configuration_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Contact Operations_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Create Event_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Create Note_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Delete Event_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Contacts_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Events_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Messages_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[List Notes_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Mail Operations_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Notes Operations_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[SKILL_99]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Search Contacts_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Search Mail_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Search Notes_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Security_21]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Send Email_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Setup_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Troubleshooting_29]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Update Contact_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[Update Event_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
+- [[iCloud Services_6]] - document - docker/config/hermes/skills/i-icloud/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,4 +47,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[iCloud Services]] - degree 10, connects to 1 community
+- [[iCloud Services_6]] - degree 10, connects to 1 community

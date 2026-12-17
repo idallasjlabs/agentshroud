@@ -1,45 +1,44 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 259
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[.cursoragentsaws]] - document - .cursor/agents/aws.md
-- [[AWS Cloud Management & FinOps Agent_3]] - document - .cursor/agents/aws.md
-- [[Cost Optimization Priority_3]] - document - .cursor/agents/aws.md
-- [[Cross-Account & Future Proofing_3]] - document - .cursor/agents/aws.md
-- [[Decision Framework_3]] - document - .cursor/agents/aws.md
-- [[Deliverables_4]] - document - .cursor/agents/aws.md
-- [[EBS Performance Analysis (Critical Pattern)_3]] - document - .cursor/agents/aws.md
-- [[Expertise_3]] - document - .cursor/agents/aws.md
-- [[FY26 Cost Reduction Context_3]] - document - .cursor/agents/aws.md
-- [[Guardrails_14]] - document - .cursor/agents/aws.md
-- [[Identity_11]] - document - .cursor/agents/aws.md
-- [[In-Scope Departments (Cost Reduction)_3]] - document - .cursor/agents/aws.md
-- [[Infrastructure You Must Know_3]] - document - .cursor/agents/aws.md
-- [[Operating Rules (Non-Negotiable)_3]] - document - .cursor/agents/aws.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)_3]] - document - .cursor/agents/aws.md
-- [[Reports (`.reports`)_3]] - document - .cursor/agents/aws.md
-- [[Required Tags (All Resources)_3]] - document - .cursor/agents/aws.md
-- [[Resource Inventory CSV Schema_3]] - document - .cursor/agents/aws.md
-- [[Rightsizing Logic_3]] - document - .cursor/agents/aws.md
-- [[Rule 1 All Regions, Every Time_3]] - document - .cursor/agents/aws.md
-- [[Rule 2 Default Read-Only_3]] - document - .cursor/agents/aws.md
-- [[Rule 3 Script Everything_3]] - document - .cursor/agents/aws.md
-- [[Rule 4 Evidence-First Recommendations_3]] - document - .cursor/agents/aws.md
-- [[Rule 5 Safe Tagging_3]] - document - .cursor/agents/aws.md
-- [[Rule 6 Never Delete Automatically_3]] - document - .cursor/agents/aws.md
-- [[Savings Levers (Ranked by Impact)_3]] - document - .cursor/agents/aws.md
-- [[Script Templates_3]] - document - .cursor/agents/aws.md
-- [[Scripts (`.scripts`)_3]] - document - .cursor/agents/aws.md
-- [[Tag Audit Process_3]] - document - .cursor/agents/aws.md
-- [[Tagging Standard_3]] - document - .cursor/agents/aws.md
-- [[Target 40% Full-Year Reduction on Global Services Resources_3]] - document - .cursor/agents/aws.md
-- [[Workflow_6]] - document - .cursor/agents/aws.md
+- [[._time_fn()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.setup_method()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_100_inbound_requests()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_baseline_file_exists()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_baseline_values_are_reasonable()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_percentile_empty_raises()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_percentile_nearest_rank()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_percentile_unsorted_and_single()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_single_inbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_single_outbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_summarize_p99_reflects_tail()]] - code - gateway/tests/test_benchmark_regression.py
+- [[100 sequential inbound requests should stay within baseline.          Baseline k]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Assert measured value is within THRESHOLD of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Baseline file must exist and contain expected keys.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Baseline values should be positive and within expected ranges.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Benchmark regression tests — ensure latency stays within 20% of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Nearest-rank percentile (pct in 0..100) of a non-empty sample list.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Return meanp50p99 of per-iteration latencies (milliseconds).]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Single inbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Single outbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[TestBenchmarkRegression]] - code - gateway/tests/test_benchmark_regression.py
+- [[TestPercentileMath]] - code - gateway/tests/test_benchmark_regression.py
+- [[The P50P99 the gate consumes must be computed correctly.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Time each of N iterations; return meanp50p99 in ms.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[_write_results()]] - code - gateway/tests/test_benchmark_regression.py
+- [[assert_within_threshold()]] - code - gateway/tests/test_benchmark_regression.py
+- [[load_baseline()]] - code - gateway/tests/test_benchmark_regression.py
+- [[percentile()]] - code - gateway/tests/test_benchmark_regression.py
+- [[record()]] - code - gateway/tests/test_benchmark_regression.py
+- [[summarize_ms()]] - code - gateway/tests/test_benchmark_regression.py
+- [[test_benchmark_regression.py]] - code - gateway/tests/test_benchmark_regression.py
 
 ## Live Query (requires Dataview plugin)
 

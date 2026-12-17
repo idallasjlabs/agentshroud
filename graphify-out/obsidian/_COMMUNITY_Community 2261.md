@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 2261
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Skill architecture-review_5]] - document - .github/agents/i-architecture-review.agent.md
-- [[i-architecture-review.agent]] - document - .github/agents/i-architecture-review.agent.md
+- [[__init__.py_10]] - code - gateway/security/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

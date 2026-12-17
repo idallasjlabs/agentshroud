@@ -22,24 +22,24 @@ members: 32
 - [[.test_parse_total_vulnerabilities()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_parse_unknown_severity()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_report_content_persisted()]] - code - gateway/tests/test_security_toolchain.py
-- [[.test_summary_clean()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_summary_clean()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_critical()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_error()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_top_cves_ids()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_summary_warning_high_only()]] - code - gateway/tests/test_security_toolchain.py
-- [[Any_13]] - code
+- [[Any_70]] - code - gateway/security/trivy_report.py
 - [[Custom report_prefix is used verbatim.]] - rationale - gateway/tests/test_security_toolchain.py
 - [[Default report_prefix produces a 'trivy-' filename.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[Parse raw Trivy JSON output into a structured summary. Args raw Raw JSON…]] - rationale - gateway/security/trivy_report.py
-- [[Path_6]] - code
-- [[Save a Trivy report to the log directory. Args report Parsed report dict.…]] - rationale - gateway/security/trivy_report.py
+- [[Parse raw Trivy JSON output into a structured summary.      Args         raw R]] - rationale - gateway/security/trivy_report.py
+- [[Path_21]] - code - gateway/security/trivy_report.py
+- [[Save a Trivy report to the log directory.      Args         report Parsed repo]] - rationale - gateway/security/trivy_report.py
 - [[Saved file is valid JSON containing the report keys.]] - rationale - gateway/tests/test_security_toolchain.py
 - [[TestTrivyParser]] - code - gateway/tests/test_security_toolchain.py
 - [[TestTrivySaveReport]] - code - gateway/tests/test_security_toolchain.py
-- [[TestTrivySummary]] - code - gateway/tests/test_security_toolchain.py
+- [[TestTrivySummary_1]] - code - gateway/tests/test_security_toolchain.py
 - [[parse_trivy_output()]] - code - gateway/security/trivy_report.py
 - [[save_report creates the log directory if it does not exist.]] - rationale - gateway/tests/test_security_toolchain.py
-- [[save_report()]] - code - gateway/security/trivy_report.py
+- [[save_report()_1]] - code - gateway/security/trivy_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,14 +49,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Community 875]]
-- 1 edge to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 580]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 784]]
+- 1 edge to [[_COMMUNITY_Community 675]]
 
 ## Top bridge nodes
-- [[save_report()]] - degree 11, connects to 3 communities
-- [[parse_trivy_output()]] - degree 23, connects to 2 communities
-- [[Any_13]] - degree 4, connects to 2 communities
-- [[TestTrivyParser]] - degree 11, connects to 1 community
-- [[TestTrivySummary]] - degree 6, connects to 1 community
+- [[parse_trivy_output()]] - degree 23, connects to 3 communities
+- [[TestTrivyParser]] - degree 12, connects to 2 communities
+- [[save_report()_1]] - degree 11, connects to 2 communities
+- [[TestTrivySummary_1]] - degree 7, connects to 2 communities
+- [[TestTrivySaveReport]] - degree 6, connects to 2 communities

@@ -20,15 +20,15 @@ members: 31
 - [[Initial Setup]] - document - docker/scripts/README.md
 - [[OpenClaw CLI]] - document - docker/scripts/README.md
 - [[OpenClaw Management Scripts]] - document - docker/scripts/README.md
-- [[Quick Reference_13]] - document - docker/scripts/README.md
-- [[Security Notes_3]] - document - docker/scripts/README.md
+- [[Quick Reference_8]] - document - docker/scripts/README.md
+- [[README_116]] - document - docker/scripts/README.md
+- [[Security Notes]] - document - docker/scripts/README.md
 - [[Telegram bot not responding]] - document - docker/scripts/README.md
-- [[Troubleshooting_38]] - document - docker/scripts/README.md
+- [[Troubleshooting_36]] - document - docker/scripts/README.md
 - [[Updating Telegram Bot Token]] - document - docker/scripts/README.md
 - [[check-status.sh_1]] - document - docker/scripts/README.md
 - [[devices.sh_1]] - document - docker/scripts/README.md
 - [[dockerscripts README]] - document - docker/scripts/README.md
-- [[dockerscriptsREADME]] - document - docker/scripts/README.md
 - [[drift-detector.sh (planned)]] - concept - scripts/README.md
 - [[logs.sh_1]] - document - docker/scripts/README.md
 - [[memory-scrubber.py (planned)]] - concept - scripts/README.md

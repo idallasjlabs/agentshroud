@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill devsecops_1]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
-- [[hermesskillsi-devsecopsSKILL]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
+- [[SKILL_93]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
+- [[Skill devsecops_6]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

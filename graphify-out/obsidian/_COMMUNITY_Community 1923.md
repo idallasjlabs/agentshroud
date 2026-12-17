@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1923
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-data-ai-ot]] - document - .opencode/agents/i-data-ai-ot.md
-- [[Playbook_33]] - document - .opencode/agents/i-data-ai-ot.md
-- [[Testing types owned (priority order)_33]] - document - .opencode/agents/i-data-ai-ot.md
-- [[i-data-ai-ot — Data, AILLM and OTBESS tester (any stage)_4]] - document - .opencode/agents/i-data-ai-ot.md
+- [[i-security-reviewer_3]] - document - .opencode/agents/i-security-reviewer.md
+- [[security-reviewer_4]] - document - .opencode/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

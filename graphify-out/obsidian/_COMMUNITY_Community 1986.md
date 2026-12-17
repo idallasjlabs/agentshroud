@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1986
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[asyncio_37]] - code
-- [[process_webhook passes agent_id as bot_id to record_activity.]] - rationale - gateway/tests/test_collaborator_tracker.py
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[telegram.sh]] - code - docker/scripts/telegram.sh
+- [[telegram.sh script]] - code - docker/scripts/telegram.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,10 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_1986
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 432]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-
-## Top bridge nodes
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - degree 4, connects to 2 communities

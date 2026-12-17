@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill kanban_1]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
-- [[hermesskillsi-kanbanSKILL]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
+- [[SKILL_102]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
+- [[Skill kanban_6]] - document - docker/config/hermes/skills/i-kanban/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 309
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[Action requires approval but none granted_4]] - document - .agents/skills/browser/SKILL.md
-- [[Browser timeout_5]] - document - .agents/skills/browser/SKILL.md
-- [[CAPTCHA detected_5]] - document - .agents/skills/browser/SKILL.md
-- [[Rate limit exceeded_4]] - document - .agents/skills/browser/SKILL.md
-- [[URL not in allowlist_5]] - document - .agents/skills/browser/SKILL.md
-- [[1. Always Specify Risk Level_4]] - document - .agents/skills/browser/SKILL.md
-- [[2. Use Allowlisting Liberally_4]] - document - .agents/skills/browser/SKILL.md
-- [[3. Take Screenshots for Audit Trail_4]] - document - .agents/skills/browser/SKILL.md
-- [[4. Handle CAPTCHAs Gracefully_4]] - document - .agents/skills/browser/SKILL.md
-- [[5. Never Extract Credentials_4]] - document - .agents/skills/browser/SKILL.md
-- [[Approval Integration_4]] - document - .agents/skills/browser/SKILL.md
-- [[Audit Logging_5]] - document - .agents/skills/browser/SKILL.md
-- [[Best Practices_12]] - document - .agents/skills/browser/SKILL.md
-- [[Browser — Secure Browser Automation_6]] - document - .agents/skills/browser/SKILL.md
-- [[Click Element_4]] - document - .agents/skills/browser/SKILL.md
-- [[Core Security Principles_4]] - document - .agents/skills/browser/SKILL.md
-- [[Example Apple ID Creation (Semi-Automated)_4]] - document - .agents/skills/browser/SKILL.md
-- [[Extract Data_4]] - document - .agents/skills/browser/SKILL.md
-- [[Fetch JavaScript-Heavy Page (Node.js)_3]] - document - .agents/skills/browser/SKILL.md
-- [[Fill Form_3]] - document - .agents/skills/browser/SKILL.md
-- [[Limitations_5]] - document - .agents/skills/browser/SKILL.md
-- [[Navigate to URL_4]] - document - .agents/skills/browser/SKILL.md
-- [[Risk Levels_4]] - document - .agents/skills/browser/SKILL.md
-- [[Security Architecture_6]] - document - .agents/skills/browser/SKILL.md
-- [[Security Configuration_4]] - document - .agents/skills/browser/SKILL.md
-- [[Security Guarantees_5]] - document - .agents/skills/browser/SKILL.md
-- [[Take Screenshot_4]] - document - .agents/skills/browser/SKILL.md
-- [[Troubleshooting_39]] - document - .agents/skills/browser/SKILL.md
-- [[Usage_110]] - document - .agents/skills/browser/SKILL.md
-- [[browserSKILL]] - document - .agents/skills/browser/SKILL.md
+- [[._has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
+- [[.setup_method()_18]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_case_insensitive()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_flagging_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_legitimate_responses_not_matched()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_possessive_flagging()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_present_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_prevents_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_progressive_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_redaction_applied()]] - code - gateway/tests/test_outbound_filter.py
+- [[Matched text is replaced with RESPONSE_FILTERED.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Normal helpful responses must NOT trigger the pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Original pattern exact past-tense form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Pattern is case-insensitive.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Pattern is in the OPERATIONAL category.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Possessive form AGENTSHROUD's behavioral analysis flagging.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test cases for the widened fabricated_security_notice pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestFabricatedSecurityNotice]] - code - gateway/tests/test_outbound_filter.py
+- [[blocking suspicious code execution' variant.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[blocking' continuous form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[continues blocking' — adverb + gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[flagging' gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,3 +43,10 @@ members: 30
 TABLE source_file, type FROM #community/Community_309
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 881]]
+
+## Top bridge nodes
+- [[TestFabricatedSecurityNotice]] - degree 19, connects to 1 community
+- [[.setup_method()_18]] - degree 2, connects to 1 community

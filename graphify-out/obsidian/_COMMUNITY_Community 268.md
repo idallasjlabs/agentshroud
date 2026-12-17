@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 268
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[Active Protections]] - document - docs/README.md
@@ -16,6 +16,7 @@ members: 32
 - [[For New Users]] - document - docs/README.md
 - [[Naming Conventions]] - document - docs/README.md
 - [[Personal AI Assistant]] - document - docs/README.md
+- [[README_117]] - document - docs/README.md
 - [[Secure Development]] - document - docs/README.md
 - [[Security Tools]] - document - docs/README.md
 - [[Service Status]] - document - docs/README.md
@@ -49,7 +50,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 508]]
+- 1 edge to [[_COMMUNITY_Community 319]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[AgentShroud Documentation]] - degree 9, connects to 1 community
+- [[README_117]] - degree 3, connects to 2 communities

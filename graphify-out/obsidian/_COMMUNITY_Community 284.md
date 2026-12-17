@@ -1,45 +1,42 @@
 ---
 type: community
-members: 32
+members: 29
 ---
 
 # Community 284
 
-**Members:** 32 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[.opencodeagentsaws]] - document - .opencode/agents/aws.md
-- [[AWS Cloud Management & FinOps Agent_6]] - document - .opencode/agents/aws.md
-- [[Cost Optimization Priority_6]] - document - .opencode/agents/aws.md
-- [[Cross-Account & Future Proofing_6]] - document - .opencode/agents/aws.md
-- [[Decision Framework_6]] - document - .opencode/agents/aws.md
-- [[Deliverables_7]] - document - .opencode/agents/aws.md
-- [[EBS Performance Analysis (Critical Pattern)_6]] - document - .opencode/agents/aws.md
-- [[Expertise_6]] - document - .opencode/agents/aws.md
-- [[FY26 Cost Reduction Context_6]] - document - .opencode/agents/aws.md
-- [[Guardrails_17]] - document - .opencode/agents/aws.md
-- [[Identity_14]] - document - .opencode/agents/aws.md
-- [[In-Scope Departments (Cost Reduction)_6]] - document - .opencode/agents/aws.md
-- [[Infrastructure You Must Know_6]] - document - .opencode/agents/aws.md
-- [[Operating Rules (Non-Negotiable)_6]] - document - .opencode/agents/aws.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)_6]] - document - .opencode/agents/aws.md
-- [[Reports (`.reports`)_6]] - document - .opencode/agents/aws.md
-- [[Required Tags (All Resources)_6]] - document - .opencode/agents/aws.md
-- [[Resource Inventory CSV Schema_6]] - document - .opencode/agents/aws.md
-- [[Rightsizing Logic_6]] - document - .opencode/agents/aws.md
-- [[Rule 1 All Regions, Every Time_6]] - document - .opencode/agents/aws.md
-- [[Rule 2 Default Read-Only_6]] - document - .opencode/agents/aws.md
-- [[Rule 3 Script Everything_6]] - document - .opencode/agents/aws.md
-- [[Rule 4 Evidence-First Recommendations_6]] - document - .opencode/agents/aws.md
-- [[Rule 5 Safe Tagging_6]] - document - .opencode/agents/aws.md
-- [[Rule 6 Never Delete Automatically_6]] - document - .opencode/agents/aws.md
-- [[Savings Levers (Ranked by Impact)_6]] - document - .opencode/agents/aws.md
-- [[Script Templates_6]] - document - .opencode/agents/aws.md
-- [[Scripts (`.scripts`)_6]] - document - .opencode/agents/aws.md
-- [[Tag Audit Process_6]] - document - .opencode/agents/aws.md
-- [[Tagging Standard_6]] - document - .opencode/agents/aws.md
-- [[Target 40% Full-Year Reduction on Global Services Resources_6]] - document - .opencode/agents/aws.md
-- [[Workflow_9]] - document - .opencode/agents/aws.md
+- [[About the Creator]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[AgentShroud™ — Project Knowledge Base]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Architecture_2]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Architecture Review]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Current Status]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Design Philosophy]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Development Phases]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Documentation & Ideas]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Egress Pipeline (Agent → Internet)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Frequently Asked Questions]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[How He Works]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[How to Contribute]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Inbound Pipeline (User → Agent)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Infrastructure_12]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Multi-Platform Support]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Outbound Pipeline (Agent → User)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[PUBLIC-INFO_1]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Red Team Testing (Most Valuable!)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Security Modules]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Technology Stack]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Conjecture]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Problem]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Security Pipeline]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Solution]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[The Thesis]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[What He Builds]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[What Is AgentShroud]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Why AgentShroud Exists]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[v0.8.0 Focus Areas]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
 
 ## Live Query (requires Dataview plugin)
 

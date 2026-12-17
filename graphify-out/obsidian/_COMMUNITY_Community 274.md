@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 274
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[.__init__()_133]] - code - gateway/proxy/web_content_scanner.py
-- [[.setUp()_1]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_billion_laughs_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_case_insensitive()_1]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_detected_in_svg()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_detected_when_mislabelled_as_text()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_doctype_internal_subset_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_entity_declaration_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_external_dtd_reference_detected()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_finding_severity_is_critical()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_json_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_plain_html_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_plain_xml_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[.test_web_proxy_blocks_on_dangerous_xml()]] - code - gateway/tests/test_xml_dtd_control.py
-- [[A document with no DTD is untouched — this must not break feeds.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[An attacker controls the Content-Type header, so sniff the body.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[Entity declarations carry both XXE and billion-laughs.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[Enum_29]] - code
-- [[FindingSeverity]] - code - gateway/proxy/web_content_scanner.py
-- [[Gateway XML DTDentity control — CLAUDE.md 0.05 arm 2. CVE-2026-6653 is a use-…]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[HTML5's bare !DOCTYPE html has no internal subset and is harmless.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[No internal subset, but still pulls a remote DTD.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[Proves enforcement, not just detection.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[Scan web content for prompt injection, PII, and hidden payloads. All findings…]] - rationale - gateway/proxy/web_content_scanner.py
-- [[TestDangerousXMLDetection]] - code - gateway/tests/test_xml_dtd_control.py
-- [[TestDangerousXMLIsBlockedNotFlagged]] - code - gateway/tests/test_xml_dtd_control.py
-- [[The '' block inside DOCTYPE is what xmlParseInternalSubset parses.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[The distinction this whole control rests on.]] - rationale - gateway/tests/test_xml_dtd_control.py
-- [[WebContentScanner]] - code - gateway/proxy/web_content_scanner.py
-- [[str_17]] - code
-- [[test_xml_dtd_control.py]] - code - gateway/tests/test_xml_dtd_control.py
-- [[web_content_scanner.py_2]] - code - gateway/proxy/web_content_scanner.py
+- [[Action requires approval but none granted_2]] - document - .cursor/agents/browser.md
+- [[Browser timeout_2]] - document - .cursor/agents/browser.md
+- [[CAPTCHA detected_2]] - document - .cursor/agents/browser.md
+- [[Rate limit exceeded_2]] - document - .cursor/agents/browser.md
+- [[URL not in allowlist_2]] - document - .cursor/agents/browser.md
+- [[1. Always Specify Risk Level_2]] - document - .cursor/agents/browser.md
+- [[2. Use Allowlisting Liberally_2]] - document - .cursor/agents/browser.md
+- [[3. Take Screenshots for Audit Trail_2]] - document - .cursor/agents/browser.md
+- [[4. Handle CAPTCHAs Gracefully_2]] - document - .cursor/agents/browser.md
+- [[5. Never Extract Credentials_2]] - document - .cursor/agents/browser.md
+- [[Approval Integration_2]] - document - .cursor/agents/browser.md
+- [[Audit Logging_2]] - document - .cursor/agents/browser.md
+- [[Best Practices_4]] - document - .cursor/agents/browser.md
+- [[Browser — Secure Browser Automation_3]] - document - .cursor/agents/browser.md
+- [[Click Element_2]] - document - .cursor/agents/browser.md
+- [[Core Security Principles_2]] - document - .cursor/agents/browser.md
+- [[Example Apple ID Creation (Semi-Automated)_2]] - document - .cursor/agents/browser.md
+- [[Extract Data_2]] - document - .cursor/agents/browser.md
+- [[Fetch JavaScript-Heavy Page (Node.js)_2]] - document - .cursor/agents/browser.md
+- [[Fill Form_2]] - document - .cursor/agents/browser.md
+- [[Limitations_2]] - document - .cursor/agents/browser.md
+- [[Navigate to URL_2]] - document - .cursor/agents/browser.md
+- [[Risk Levels_2]] - document - .cursor/agents/browser.md
+- [[Security Architecture_2]] - document - .cursor/agents/browser.md
+- [[Security Configuration_2]] - document - .cursor/agents/browser.md
+- [[Security Guarantees_2]] - document - .cursor/agents/browser.md
+- [[Take Screenshot_2]] - document - .cursor/agents/browser.md
+- [[Troubleshooting_8]] - document - .cursor/agents/browser.md
+- [[Usage_43]] - document - .cursor/agents/browser.md
+- [[browser_1]] - document - .cursor/agents/browser.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,16 +45,3 @@ members: 32
 TABLE source_file, type FROM #community/Community_274
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 661]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 1423]]
-- 1 edge to [[_COMMUNITY_Community 1759]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-
-## Top bridge nodes
-- [[WebContentScanner]] - degree 20, connects to 5 communities
-- [[web_content_scanner.py_2]] - degree 7, connects to 2 communities
-- [[test_xml_dtd_control.py]] - degree 7, connects to 1 community

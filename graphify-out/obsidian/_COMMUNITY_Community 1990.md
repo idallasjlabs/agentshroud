@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1990
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_returns_false_on_import_error()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_returns_true_when_attr_set()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestAppStateHas]] - code - gateway/tests/test_scorecard_scoring.py
+- [[AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[BOT_DEVELOPMENT_TEAM_RPI_SETUP]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1174]]
+- 1 edge to [[_COMMUNITY_Community 514]]
 
 ## Top bridge nodes
-- [[TestAppStateHas]] - degree 3, connects to 1 community
+- [[BOT_DEVELOPMENT_TEAM_RPI_SETUP]] - degree 2, connects to 1 community

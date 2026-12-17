@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_stats()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test filter statistics.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[SKILL_248]] - document - skills/openclaw/wacli/SKILL.md
+- [[wacli]] - document - skills/openclaw/wacli/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_2219
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1410]]
-
-## Top bridge nodes
-- [[.test_stats()]] - degree 2, connects to 1 community

@@ -19,7 +19,7 @@ members: 29
 - [[Core Development_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Data Operations_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Emergency Contacts_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Emergency Procedures_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Emergency Procedures_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[GSDE&G Skills Reference_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[GitHub Workflow Integration_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Investigation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
@@ -30,13 +30,13 @@ members: 29
 - [[Quick Reference When to Use Each Skill_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Reference_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Related Documentation_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[SKILLS_GUIDE_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[SecureClaw (Project-Specific)_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Skill Directory Structure_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Skill Invocation Examples_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[Skills by Category_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 - [[System Utilities_1]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[Workflow_2]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
-- [[openclawskillsi-referenceSKILLS_GUIDE]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[Workflow_9]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
 
 ## Live Query (requires Dataview plugin)
 

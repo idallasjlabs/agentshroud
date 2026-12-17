@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1928
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-test-architect]] - document - .opencode/agents/i-test-architect.md
-- [[Playbook_38]] - document - .opencode/agents/i-test-architect.md
-- [[Testing types owned (priority order)_38]] - document - .opencode/agents/i-test-architect.md
-- [[i-test-architect — Test architect (planning)_4]] - document - .opencode/agents/i-test-architect.md
+- [[colima-firewall.sh]] - code - docker/scripts/colima-firewall.sh
+- [[colima-firewall.sh script]] - code - docker/scripts/colima-firewall.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2047
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[frame.sh]] - code - skills/openclaw/video-frames/scripts/frame.sh
-- [[frame.sh script]] - code - skills/openclaw/video-frames/scripts/frame.sh
-- [[usage()_7]] - code - skills/openclaw/video-frames/scripts/frame.sh
+- [[.test_trust_level_overrides()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that trust level overrides work correctly.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,10 @@ members: 3
 TABLE source_file, type FROM #community/Community_2047
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+
+## Top bridge nodes
+- [[.test_trust_level_overrides()]] - degree 3, connects to 2 communities

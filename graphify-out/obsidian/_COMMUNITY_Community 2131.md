@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Skill kaizen_1]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
-- [[hermesskillsi-kaizenSKILL]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
+- [[SKILL_101]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
+- [[Skill kaizen_6]] - document - docker/config/hermes/skills/i-kaizen/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 297
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[Alert Prioritization Display_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Anti-Patterns to Flag_24]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[CLI  TUI UX_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[CLI UX Rules_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Confirmation Patterns_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Content Organization Patterns_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Contextual Actions_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Core Discipline Discover → Define → Design → Validate_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Dashboard UX_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Data Density Rules_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Dependencies_15]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Drill-Down Pattern_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Error Message Patterns_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Feedback Loops (response time standards)_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Field Design Rules_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Form UX_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Generic Task Flow Template_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Information Architecture_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Interaction Design Patterns_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Navigation Hierarchy Rules_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Progressive Disclosure_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Progressive Form Pattern (for multi-step workflows)_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Role_158]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Rules_26]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Site Alarm Acknowledgment Flow_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Skill UX Expert (UX)_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Usability Audit Checklist_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[User Flow Diagrams_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[Wayfinding_4]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
-- [[openclawskillsi-uxSKILL]] - document - docker/config/openclaw/skills/i-ux/SKILL.md
+- [[.__call__()_13]] - code - gateway/tests/test_jira_weekly_review.py
+- [[.__init__()_192]] - code - gateway/tests/test_jira_weekly_review.py
+- [[Records POSTs; returns op-proxy secrets then a 201 for the comment.]] - rationale - gateway/tests/test_jira_weekly_review.py
+- [[_MockTransport_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[_get_fn_stub()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[_load_module()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_basic_auth_header_is_base64_email_colon_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_basic_auth_header_rejects_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_payload_is_valid_adf_doc()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_payload_never_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_url_rejects_empty_cloud_id()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_url_targets_scrum_81_rest_v3()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_extract_scrum_items_from_commits()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_jira_weekly_review.py]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_op_proxy_request_has_bearer_and_system_header()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_op_refs_target_the_atlassian_item()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_parses_response()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_raises_on_non_200()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_raises_when_field_missing()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_aborts_without_gateway_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_posts_comment_with_basic_auth()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_returns_1_on_jira_rejection()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_returns_1_when_op_proxy_denies()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_old_activity_flags_stale_even_with_commits()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_with_commits_flags_active()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_with_no_commits_flags_stale()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_accepts_full_https_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_rejects_empty_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_targets_edge_endpoint()_1]] - code - gateway/tests/test_jira_weekly_review.py
 
 ## Live Query (requires Dataview plugin)
 

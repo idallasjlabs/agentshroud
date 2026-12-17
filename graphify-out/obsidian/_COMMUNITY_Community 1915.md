@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1915
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.ompagentsi-release-gate]] - document - .omp/agents/i-release-gate.md
-- [[Playbook_27]] - document - .omp/agents/i-release-gate.md
-- [[Testing types owned (priority order)_27]] - document - .omp/agents/i-release-gate.md
-- [[i-release-gate — Release gate and operational readiness (release  post-deploy)_3]] - document - .omp/agents/i-release-gate.md
+- [[Skill kaizen_5]] - document - .opencode/agents/i-kaizen.md
+- [[i-kaizen_3]] - document - .opencode/agents/i-kaizen.md
 
 ## Live Query (requires Dataview plugin)
 

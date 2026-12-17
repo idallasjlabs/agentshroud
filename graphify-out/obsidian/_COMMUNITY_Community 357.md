@@ -1,41 +1,40 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 357
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AgentShroud Incident Response Plan]] - document - docs/operations/incident-response.md
-- [[Audit Chain Tampering]] - document - docs/operations/incident-response.md
-- [[Configuration Drift]] - document - docs/operations/incident-response.md
-- [[Contact Information]] - document - docs/operations/incident-response.md
-- [[Container Escape Attempt]] - document - docs/operations/incident-response.md
-- [[Data Exfiltration Detected]] - document - docs/operations/incident-response.md
-- [[Emergency Contacts_2]] - document - docs/operations/incident-response.md
-- [[Escalation Chain]] - document - docs/operations/incident-response.md
-- [[Evidence Preservation]] - document - docs/operations/incident-response.md
-- [[External Contacts]] - document - docs/operations/incident-response.md
-- [[Incident Classification System]] - document - docs/operations/incident-response.md
-- [[Incident Response Team Structure]] - document - docs/operations/incident-response.md
-- [[Kill Switch Triggered]] - document - docs/operations/incident-response.md
-- [[Lessons Learned Integration]] - document - docs/operations/incident-response.md
-- [[P1 Critical Incidents]] - document - docs/operations/incident-response.md
-- [[P2 High Priority Incidents]] - document - docs/operations/incident-response.md
-- [[P3 Medium Priority Incidents]] - document - docs/operations/incident-response.md
-- [[P4 Low Priority Incidents]] - document - docs/operations/incident-response.md
-- [[PII Leak Incident]] - document - docs/operations/incident-response.md
-- [[Post-Incident Activities]] - document - docs/operations/incident-response.md
-- [[Post-Incident Review Template]] - document - docs/operations/incident-response.md
-- [[Primary Roles]] - document - docs/operations/incident-response.md
-- [[Priority Levels_1]] - document - docs/operations/incident-response.md
-- [[Prompt Injection Detected]] - document - docs/operations/incident-response.md
-- [[Severity Assessment Matrix]] - document - docs/operations/incident-response.md
-- [[Trust Level Anomaly]] - document - docs/operations/incident-response.md
-- [[Unauthorized SSH Access Attempt]] - document - docs/operations/incident-response.md
-- [[operationsincident-response]] - document - docs/operations/incident-response.md
+- [[APPLE-SERVICES-SETUP]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Access Pattern]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[App-Specific Password (if 2FA enabled)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Apple ID Creation]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Apple Services Setup Guide]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[CalDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[CardDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Credential Storage]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[IMAP Settings (Incoming Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Notes Access Options]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 1 Email]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 2 Calendar]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 3 Contacts]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[SMTP Settings (Outgoing Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Test Access]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Two-Factor Authentication]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[iCloud Services_8]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🎯 Next Steps]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📅 Calendar (CalDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📋 Setup Checklist]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📚 Documentation Links]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📝 Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📞 Contacts (CardDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📧 Apple Mail (IMAPSMTP)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🔐 App-Specific Passwords]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🚨 Security Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🤖 Bot Integration Plan]] - document - docs/setup/APPLE-SERVICES-SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

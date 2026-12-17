@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 271
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[LLMProxy._apply_filters]] - code - gateway/proxy/llm_proxy.py
@@ -38,8 +38,6 @@ members: 32
 - [[Rapid-MLX host.docker.internal trusted-hosts fix (local-llms repo)]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
 - [[Root cause Nemotron in-band reasoning + Qwen-only no_think suffix]] - concept - INCIDENT-2026-10-16-conduit-and-stability.md
 - [[_LOCAL_BACKEND_HINTS]] - code - gateway/proxy/llm_proxy.py
-- [[oMLX's own v1models only recognizes the exact-cased, exact-suffixed ID…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_omlx_deepseek_renamed_to_real_catalog_id()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,17 +45,3 @@ members: 32
 TABLE source_file, type FROM #community/Community_271
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 257]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-
-## Top bridge nodes
-- [[LLMProxy.proxy_messages (non-streaming)]] - degree 25, connects to 2 communities
-- [[LLMProxy.proxy_messages_streaming]] - degree 17, connects to 2 communities
-- [[LLMProxy._local_secondary_failover_request]] - degree 7, connects to 1 community
-- [[LLMProxy._strip_fieldflare_unsupported_fields]] - degree 7, connects to 1 community
-- [[LLMProxy._normalize_local_model]] - degree 6, connects to 1 community

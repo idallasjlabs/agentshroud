@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1926
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.opencodeagentsi-security-scanner]] - document - .opencode/agents/i-security-scanner.md
-- [[Playbook_36]] - document - .opencode/agents/i-security-scanner.md
-- [[Testing types owned (priority order)_36]] - document - .opencode/agents/i-security-scanner.md
-- [[i-security-scanner — Security scanner (pre-commit)_4]] - document - .opencode/agents/i-security-scanner.md
+- [[SKILL_234]] - document - skills/openclaw/ordercli/SKILL.md
+- [[ordercli]] - document - skills/openclaw/ordercli/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,50 +1,46 @@
 ---
 type: community
-members: 37
+members: 33
 ---
 
 # Community 199
 
-**Members:** 37 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[.test_allows_file_named_environ_elsewhere()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_allows_plain_command()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_allows_unrelated_file()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_base64_padding_is_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_cat_proc_environ_pattern()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_env_command()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_exact_proc_self_environ()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_indirect_var_expansion()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_printenv()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_blocks_wildcard_proc_pid_environ()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_clean_output_unchanged_and_no_leakage()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_clear_resets_leakages()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_critical_leakage_yields_critical_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_empty_command_is_allowed()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_export_writes_valid_json_report()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_long_alphanumeric_is_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_many_medium_yields_medium_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_multiple_high_yields_high_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_named_var_with_short_value_uses_redacted_marker()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_no_activity_is_low_risk()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_plain_word_is_not_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_scrubs_credential_looking_value_for_unknown_var()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_scrubs_named_credential_env_var()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_scrubs_openai_key_pattern()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_short_value_is_not_credential()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_summary_aggregates_by_severity_and_method()]] - code - gateway/tests/test_env_guard_class.py
-- [[.test_unparseable_text_is_allowed()_1]] - code - gateway/tests/test_env_guard_class.py
-- [[Behavior tests for the EnvironmentGuard class (gatewaysecurityenv_guard.py).…]] - rationale - gateway/tests/test_env_guard_class.py
-- [[TestCheckCommandExecution]] - code - gateway/tests/test_env_guard_class.py
-- [[TestCheckFileAccess]] - code - gateway/tests/test_env_guard_class.py
-- [[TestLooksLikeCredential]] - code - gateway/tests/test_env_guard_class.py
-- [[TestMonitorEnvironmentAccess]] - code - gateway/tests/test_env_guard_class.py
-- [[TestScrubCommandOutput]] - code - gateway/tests/test_env_guard_class.py
-- [[TestSummaryAndExport]] - code - gateway/tests/test_env_guard_class.py
-- [[fixture_91]] - code
-- [[guard()_3]] - code - gateway/tests/test_env_guard_class.py
-- [[test_env_guard_class.py]] - code - gateway/tests/test_env_guard_class.py
+- [[.test_active_group_appears_first()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_append_to_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_append_to_user_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_get_group_memory_empty_initially()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_get_user_memory_returns_string()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_multiple_appends_accumulate()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_sees_all_groups()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_excludes_non_matching_project_scoped_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_includes_local_only_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_returns_matching_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_unknown_user_sees_only_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_does_not_see_other_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_memory_isolated_between_users()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_own_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_their_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
+- [[TestMergedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
+- [[TestTopicScopedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestUserPrivateMemory]] - code - gateway/tests/test_shared_memory.py
+- [[rbac()_4]] - code - gateway/tests/test_shared_memory.py
+- [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
+- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
+- [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
+- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,9 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 394]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 107]]
+- 7 edges to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[test_env_guard_class.py]] - degree 10, connects to 2 communities
-- [[guard()_3]] - degree 3, connects to 1 community
+- [[test_shared_memory.py]] - degree 13, connects to 4 communities
+- [[TestPrivateContentDetection]] - degree 13, connects to 4 communities
+- [[TestMergedMemory]] - degree 11, connects to 4 communities
+- [[TestGroupMemoryReadWrite]] - degree 8, connects to 4 communities
+- [[TestUserPrivateMemory]] - degree 8, connects to 4 communities

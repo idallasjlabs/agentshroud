@@ -1,40 +1,39 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 370
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[401 Unauthorized_4]] - document - .agents/skills/icloud/SKILL.md
-- [[CalendarContacts not found_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Connection timeout_4]] - document - .agents/skills/icloud/SKILL.md
-- [[Add Contact_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Calendar Operations_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Configuration_15]] - document - .agents/skills/icloud/SKILL.md
-- [[Contact Operations_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Create Event_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Create Note_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Delete Event_3]] - document - .agents/skills/icloud/SKILL.md
-- [[List Contacts_3]] - document - .agents/skills/icloud/SKILL.md
-- [[List Events_3]] - document - .agents/skills/icloud/SKILL.md
-- [[List Messages_3]] - document - .agents/skills/icloud/SKILL.md
-- [[List Notes_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Mail Operations_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Notes Operations_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Search Contacts_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Search Mail_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Search Notes_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Security_22]] - document - .agents/skills/icloud/SKILL.md
-- [[Send Email_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Setup_5]] - document - .agents/skills/icloud/SKILL.md
-- [[Troubleshooting_47]] - document - .agents/skills/icloud/SKILL.md
-- [[Update Contact_3]] - document - .agents/skills/icloud/SKILL.md
-- [[Update Event_3]] - document - .agents/skills/icloud/SKILL.md
-- [[iCloud Services_3]] - document - .agents/skills/icloud/SKILL.md
-- [[skillsicloudSKILL]] - document - .agents/skills/icloud/SKILL.md
+- [[.test_add_and_remove_blacklist()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_add_and_remove_whitelist()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_blacklisted_command_rejected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_empty_command_rejected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_env_with_path_manipulation()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_env_with_secrets_in_value_warned()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_known_dangerous_patterns_detected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_multiple_configs_validated()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_safe_env_no_warnings()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_shell_injection_backtick_detected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_shell_injection_curl_detected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_shell_injection_dollar_paren()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_shell_injection_pipe_to_sh()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_shell_injection_rm_rf_detected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_shell_injection_wget_detected()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_valid_config_passes()]] - code - gateway/tests/test_consent_framework.py
+- [[.test_whitelisted_command_auto_approved()]] - code - gateway/tests/test_consent_framework.py
+- [[ConfigValidationError]] - code - gateway/security/consent_framework.py
+- [[ServerConfig]] - code - gateway/security/consent_framework.py
+- [[ShellInjectionDetected]] - code - gateway/security/consent_framework.py
+- [[TestEnvironmentValidation]] - code - gateway/tests/test_consent_framework.py
+- [[TestServerConfigValidation]] - code - gateway/tests/test_consent_framework.py
+- [[TestWhitelistBlacklist]] - code - gateway/tests/test_consent_framework.py
+- [[consent_framework.py]] - code - gateway/security/consent_framework.py
+- [[framework()]] - code - gateway/tests/test_consent_framework.py
+- [[test_consent_framework.py]] - code - gateway/tests/test_consent_framework.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +41,14 @@ members: 27
 TABLE source_file, type FROM #community/Community_370
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 15 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+
+## Top bridge nodes
+- [[ServerConfig]] - degree 22, connects to 1 community
+- [[TestServerConfigValidation]] - degree 13, connects to 1 community
+- [[TestEnvironmentValidation]] - degree 10, connects to 1 community
+- [[TestWhitelistBlacklist]] - degree 9, connects to 1 community
+- [[ShellInjectionDetected]] - degree 7, connects to 1 community

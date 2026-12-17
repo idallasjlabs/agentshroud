@@ -1,40 +1,39 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 373
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.cursoragentsi-ui]] - document - .cursor/agents/i-ui.md
-- [[Accessibility Requirements_3]] - document - .cursor/agents/i-ui.md
-- [[Anti-Patterns to Flag_34]] - document - .cursor/agents/i-ui.md
-- [[BEM (Block Element Modifier)_3]] - document - .cursor/agents/i-ui.md
-- [[Breakpoints (mobile-first)_3]] - document - .cursor/agents/i-ui.md
-- [[Button_3]] - document - .cursor/agents/i-ui.md
-- [[CSS Architecture Recommendations_3]] - document - .cursor/agents/i-ui.md
-- [[CSS Modules (React  Next.js)_3]] - document - .cursor/agents/i-ui.md
-- [[Component Patterns_3]] - document - .cursor/agents/i-ui.md
-- [[Component contract rules_3]] - document - .cursor/agents/i-ui.md
-- [[Component file structure_3]] - document - .cursor/agents/i-ui.md
-- [[Container Query Pattern (preferred over breakpoints for components)_3]] - document - .cursor/agents/i-ui.md
-- [[Core Discipline Structure → Component → Layout → Validate_3]] - document - .cursor/agents/i-ui.md
-- [[Dark  Light Theme Implementation_3]] - document - .cursor/agents/i-ui.md
-- [[Dashboard Grid_3]] - document - .cursor/agents/i-ui.md
-- [[Data Table_3]] - document - .cursor/agents/i-ui.md
-- [[Dependencies_25]] - document - .cursor/agents/i-ui.md
-- [[Form Field_3]] - document - .cursor/agents/i-ui.md
-- [[Modal  Dialog_3]] - document - .cursor/agents/i-ui.md
-- [[Navigation_3]] - document - .cursor/agents/i-ui.md
-- [[React  Next.js Component Architecture_3]] - document - .cursor/agents/i-ui.md
-- [[Responsive Layout System_3]] - document - .cursor/agents/i-ui.md
-- [[Role_180]] - document - .cursor/agents/i-ui.md
-- [[Rules_36]] - document - .cursor/agents/i-ui.md
-- [[Skill UI Expert (UI)_3]] - document - .cursor/agents/i-ui.md
-- [[UI Validation Checklist_3]] - document - .cursor/agents/i-ui.md
-- [[Utility-First (Tailwind  custom utilities)_3]] - document - .cursor/agents/i-ui.md
+- [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_collaborator_entry_has_is_owner_false()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_collaborator_tracker.py]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_correlation_id_absent_when_not_provided()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_correlation_id_included_when_provided()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_ignores_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_respects_limit()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_respects_since()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_returns_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_get_activity_returns_entries_newest_first()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_message_preview_newlines_normalized()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_message_preview_truncated()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_multiple_entries_appended()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_owner_correlation_id_is_stored()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirror_handles_delimiter_chars_in_username()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirror_is_single_line_for_multiline_message()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_record_activity_mirrors_to_contributor_daily_log()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_records_known_collaborator()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_counts()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_empty_when_no_file()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_handles_non_numeric_timestamps()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_summary_last_activity_is_latest_timestamp()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_unknown_user_is_skipped()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[test_username_is_normalized_for_log_safety()]] - code - gateway/tests/test_collaborator_tracker.py
+- [[tracker()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +41,25 @@ members: 27
 TABLE source_file, type FROM #community/Community_373
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 752]]
+- 1 edge to [[_COMMUNITY_Community 2017]]
+- 1 edge to [[_COMMUNITY_Community 2011]]
+- 1 edge to [[_COMMUNITY_Community 2013]]
+- 1 edge to [[_COMMUNITY_Community 2012]]
+- 1 edge to [[_COMMUNITY_Community 2020]]
+- 1 edge to [[_COMMUNITY_Community 2021]]
+- 1 edge to [[_COMMUNITY_Community 2016]]
+- 1 edge to [[_COMMUNITY_Community 2015]]
+- 1 edge to [[_COMMUNITY_Community 2018]]
+- 1 edge to [[_COMMUNITY_Community 2010]]
+- 1 edge to [[_COMMUNITY_Community 2009]]
+- 1 edge to [[_COMMUNITY_Community 2019]]
+- 1 edge to [[_COMMUNITY_Community 2014]]
+
+## Top bridge nodes
+- [[test_collaborator_tracker.py]] - degree 40, connects to 15 communities
+- [[tracker()]] - degree 2, connects to 1 community
+- [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - degree 2, connects to 1 community

@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 330
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Folder Structure_7]] - document - .opencode/agents/sav.md
-- [[Linking_7]] - document - .opencode/agents/sav.md
-- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_7]] - document - .opencode/agents/sav.md
-- [[OBSIDIAN VAULT RULES (Follow These Exactly)_7]] - document - .opencode/agents/sav.md
-- [[OUTPUT FORMAT_7]] - document - .opencode/agents/sav.md
-- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_7]] - document - .opencode/agents/sav.md
-- [[System Audit Vault (Obsidian)_7]] - document - .opencode/agents/sav.md
-- [[Tags_7]] - document - .opencode/agents/sav.md
-- [[YAML Frontmatter_7]] - document - .opencode/agents/sav.md
-- [[`00 - START HEREHome.md`_7]] - document - .opencode/agents/sav.md
-- [[`00 - START HEREQuick Reference.md`_7]] - document - .opencode/agents/sav.md
-- [[`00 - START HERESystem Overview.md`_7]] - document - .opencode/agents/sav.md
-- [[`01 - ArchitectureArchitecture Overview.md`_7]] - document - .opencode/agents/sav.md
-- [[`01 - ArchitectureData Flow.md`_7]] - document - .opencode/agents/sav.md
-- [[`01 - ArchitectureShutdown & Recovery.md`_7]] - document - .opencode/agents/sav.md
-- [[`01 - ArchitectureStartup Sequence.md`_7]] - document - .opencode/agents/sav.md
-- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_7]] - document - .opencode/agents/sav.md
-- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_7]] - document - .opencode/agents/sav.md
-- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_7]] - document - .opencode/agents/sav.md
-- [[`05 - DependenciesAll Dependencies.md`_7]] - document - .opencode/agents/sav.md
-- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_7]] - document - .opencode/agents/sav.md
-- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_7]] - document - .opencode/agents/sav.md
-- [[`07 - Errors & TroubleshootingError Index.md`_7]] - document - .opencode/agents/sav.md
-- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_7]] - document - .opencode/agents/sav.md
-- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_7]] - document - .opencode/agents/sav.md
-- [[`08 - RunbooksCrash Recovery.md`_7]] - document - .opencode/agents/sav.md
-- [[`08 - RunbooksFirst Time Setup.md`_7]] - document - .opencode/agents/sav.md
-- [[`08 - RunbooksRestart Procedure.md`_7]] - document - .opencode/agents/sav.md
-- [[`09 - DiagramsFull System Flowchart.md`_7]] - document - .opencode/agents/sav.md
-- [[`09 - DiagramsStartup Flow Diagram.md`_7]] - document - .opencode/agents/sav.md
+- [[Accessibility Requirements_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Anti-Patterns to Flag_62]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[BEM (Block Element Modifier)_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Breakpoints (mobile-first)_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Button_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[CSS Architecture Recommendations_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[CSS Modules (React  Next.js)_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Component Patterns_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Component contract rules_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Component file structure_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Container Query Pattern (preferred over breakpoints for components)_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Core Discipline Structure → Component → Layout → Validate_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Dark  Light Theme Implementation_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Dashboard Grid_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Data Table_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Dependencies_46]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Form Field_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Modal  Dialog_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Navigation_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[React  Next.js Component Architecture_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Responsive Layout System_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Role_289]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Rules_65]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[SKILL_196]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Skill UI Expert (UI)_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[UI Validation Checklist_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
+- [[Utility-First (Tailwind  custom utilities)_7]] - document - docker/config/openclaw/skills/i-ui/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,9 +42,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_330
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[System Audit Vault (Obsidian)_7]] - degree 5, connects to 1 community

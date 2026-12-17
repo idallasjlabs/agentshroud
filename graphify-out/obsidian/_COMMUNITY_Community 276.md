@@ -1,45 +1,58 @@
 ---
 type: community
-members: 32
+members: 45
 ---
 
 # Community 276
 
-**Members:** 32 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[Clean message flows through entire pipeline without issues.]] - rationale - gateway/tests/test_security_integration.py
-- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
-- [[Drift Detection — detect unauthorized container config changes. Snapshots…]] - rationale - gateway/security/drift_detector.py
-- [[Encrypted Memory Store — AES-256-GCM encryption for data at rest. Provides…]] - rationale - gateway/security/encrypted_store.py
-- [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
-- [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
-- [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
-- [[Security Module Integration Tests — full pipeline end-to-end.]] - rationale - gateway/tests/test_security_integration.py
-- [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
-- [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
-- [[approval_queue()_1]] - code - gateway/tests/test_security_integration.py
-- [[asyncio_82]] - code
-- [[drift_detector.py]] - code - gateway/security/drift_detector.py
-- [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
-- [[encrypted_store.py]] - code - gateway/security/encrypted_store.py
-- [[fixture_78]] - code
-- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
-- [[ledger()_2]] - code - gateway/tests/test_security_integration.py
-- [[parametrize_27]] - code
-- [[process_message()]] - code - gateway/tests/test_security_integration.py
-- [[prompt_guard()]] - code - gateway/tests/test_security_integration.py
-- [[sanitizer()_3]] - code - gateway/tests/test_security_integration.py
-- [[sk- key families with hyphensunderscores were missed by a-zA-Z0-9{20,}.]] - rationale - gateway/tests/test_security_integration.py
-- [[test_encrypted_store_in_pipeline()]] - code - gateway/tests/test_security_integration.py
-- [[test_full_pipeline_clean_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
-- [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
-- [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
-- [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
-- [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
-- [[trust_manager()_2]] - code - gateway/tests/test_security_integration.py
+- [[0) PRIME DIRECTIVE (NON-NEGOTIABLE)_1]] - document - CLAUDE.md
+- [[0.0) PROVE THE OUTCOME, NEVER THE STEPS (NON-NEGOTIABLE)]] - document - CLAUDE.md
+- [[0.05) WEEKLY UPGRADES — UNATTENDED, AND ON DEMAND]] - document - CLAUDE.md
+- [[0.1) MULTI-AGENT HIERARCHY]] - document - CLAUDE.md
+- [[1) PROJECT IDENTITY_1]] - document - CLAUDE.md
+- [[10) CLAUDE CODE OPERATIONAL RULES]] - document - CLAUDE.md
+- [[2) ⚠️ NO SECURITY THEATER (NON-NEGOTIABLE)]] - document - CLAUDE.md
+- [[3) SDLC — HOW TO WORK IN THIS REPO]] - document - CLAUDE.md
+- [[4) TEST-DRIVEN DEVELOPMENT (DEFAULT)]] - document - CLAUDE.md
+- [[5) LANGUAGE & TOOLING STANDARDS]] - document - CLAUDE.md
+- [[6) SECURITY & SAFETY REQUIREMENTS_1]] - document - CLAUDE.md
+- [[7) AGENTSHROUD-SPECIFIC CONSTRAINTS]] - document - CLAUDE.md
+- [[75 Active Security Modules — No Stubs]] - document - CLAUDE.md
+- [[8) OUTPUT FORMATTING CONTRACT]] - document - CLAUDE.md
+- [[9) GOVERNANCE & DECISION-MAKING]] - document - CLAUDE.md
+- [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - document - CLAUDE.md
+- [[Avoid_1]] - document - CLAUDE.md
+- [[CLAUDE_1]] - document - CLAUDE.md
+- [[CLAUDE_2]] - document - CLAUDE.md
+- [[Cross-platform requirement]] - document - CLAUDE.md
+- [[Development commands]] - document - CLAUDE.md
+- [[EVERYTHING MEANS EVERYTHING (owner directive 2026-09-15, verbatim intent)]] - document - CLAUDE.md
+- [[GRAPHIFY — QUERY IT FIRST, THEN KEEP IT CURRENT]] - document - CLAUDE.md
+- [[Guidance for Claude Code (claude.aicode) when working in this repository._1]] - document - CLAUDE.md
+- [[Hard constraints]] - document - CLAUDE.md
+- [[KNOWLEDGE MAP — READ THIS FIRST_1]] - document - CLAUDE.md
+- [[Keep actions deterministic, minimal, and aligned with how this repo is actually run._1]] - document - CLAUDE.md
+- [[Key source directories]] - document - CLAUDE.md
+- [[MCP tools available]] - document - CLAUDE.md
+- [[Network-looking failures on marvin are NOT DNS until proven (owner rule, 2026-10-24)_1]] - document - CLAUDE.md
+- [[Preferred workflow]] - document - CLAUDE.md
+- [[Provisioning philosophy]] - document - CLAUDE.md
+- [[Python]] - document - CLAUDE.md
+- [[RULE A — NO STUBS. NO PLACEHOLDERS. NO FAKE GREEN.]] - document - CLAUDE.md
+- [[RULE B — VERIFY BEFORE CLAIMING. CITE FILES AND LINES.]] - document - CLAUDE.md
+- [[RULE C — INTEGRATION PROOF FORMAT]] - document - CLAUDE.md
+- [[RULE D — TEST TABLE FORMAT FOR STATUS REPORTS]] - document - CLAUDE.md
+- [[RULE E — DEFINITION OF DONE]] - document - CLAUDE.md
+- [[Red → Green → Refactor]] - document - CLAUDE.md
+- [[Session start checklist]] - document - CLAUDE.md
+- [[Test quality rules]] - document - CLAUDE.md
+- [[These instructions are authoritative. Follow them strictly._1]] - document - CLAUDE.md
+- [[When to act]] - document - CLAUDE.md
+- [[When to clarify]] - document - CLAUDE.md
+- [[When to defer]] - document - CLAUDE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,24 +60,3 @@ members: 32
 TABLE source_file, type FROM #community/Community_276
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 95]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-
-## Top bridge nodes
-- [[test_security_integration.py]] - degree 50, connects to 10 communities
-- [[drift_detector.py]] - degree 7, connects to 3 communities
-- [[full_pipeline_config()]] - degree 8, connects to 2 communities
-- [[encrypted_store.py]] - degree 5, connects to 2 communities
-- [[approval_queue()_1]] - degree 4, connects to 2 communities

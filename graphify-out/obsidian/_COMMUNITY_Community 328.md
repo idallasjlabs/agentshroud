@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 328
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Folder Structure_6]] - document - .omp/agents/sav.md
-- [[Linking_6]] - document - .omp/agents/sav.md
-- [[NOW ANALYZE THE FOLLOWING CODEBASE AND PRODUCE THE COMPLETE OBSIDIAN VAULT_6]] - document - .omp/agents/sav.md
-- [[OBSIDIAN VAULT RULES (Follow These Exactly)_6]] - document - .omp/agents/sav.md
-- [[OUTPUT FORMAT_6]] - document - .omp/agents/sav.md
-- [[REQUIRED NOTES — PRODUCE EVERY ONE OF THESE_6]] - document - .omp/agents/sav.md
-- [[System Audit Vault (Obsidian)_6]] - document - .omp/agents/sav.md
-- [[Tags_6]] - document - .omp/agents/sav.md
-- [[YAML Frontmatter_6]] - document - .omp/agents/sav.md
-- [[`00 - START HEREHome.md`_6]] - document - .omp/agents/sav.md
-- [[`00 - START HEREQuick Reference.md`_6]] - document - .omp/agents/sav.md
-- [[`00 - START HERESystem Overview.md`_6]] - document - .omp/agents/sav.md
-- [[`01 - ArchitectureArchitecture Overview.md`_6]] - document - .omp/agents/sav.md
-- [[`01 - ArchitectureData Flow.md`_6]] - document - .omp/agents/sav.md
-- [[`01 - ArchitectureShutdown & Recovery.md`_6]] - document - .omp/agents/sav.md
-- [[`01 - ArchitectureStartup Sequence.md`_6]] - document - .omp/agents/sav.md
-- [[`02 - ModulesFileName.md` — ONE PER SOURCE FILE_6]] - document - .omp/agents/sav.md
-- [[`03 - ConfigurationConfigFile.md` — ONE PER CONFIG FILE_6]] - document - .omp/agents/sav.md
-- [[`04 - Environment VariablesVAR_NAME.md` — ONE PER ENV VAR_6]] - document - .omp/agents/sav.md
-- [[`05 - DependenciesAll Dependencies.md`_6]] - document - .omp/agents/sav.md
-- [[`05 - DependenciesPackageName.md` — ONE PER MAJOR DEPENDENCY_6]] - document - .omp/agents/sav.md
-- [[`06 - Containers & ServicesContainerName.md` — ONE PER CONTAINERSERVICE_6]] - document - .omp/agents/sav.md
-- [[`07 - Errors & TroubleshootingError Index.md`_6]] - document - .omp/agents/sav.md
-- [[`07 - Errors & TroubleshootingTroubleshooting Matrix.md`_6]] - document - .omp/agents/sav.md
-- [[`07 - Errors & TroubleshootingErrorName.md` — ONE PER ERROR CATEGORY_6]] - document - .omp/agents/sav.md
-- [[`08 - RunbooksCrash Recovery.md`_6]] - document - .omp/agents/sav.md
-- [[`08 - RunbooksFirst Time Setup.md`_6]] - document - .omp/agents/sav.md
-- [[`08 - RunbooksRestart Procedure.md`_6]] - document - .omp/agents/sav.md
-- [[`09 - DiagramsFull System Flowchart.md`_6]] - document - .omp/agents/sav.md
-- [[`09 - DiagramsStartup Flow Diagram.md`_6]] - document - .omp/agents/sav.md
+- [[Anti-Patterns to Flag_57]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Brainstorming Session Map_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Core Discipline Frame → Structure → Generate → Validate_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Curriculum Design (with `i-atlas`)_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Decision Tree Map_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Dependencies_43]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Example FODL Pipeline Overview_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Export and Sharing Conventions_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Hierarchy Design — Outline First_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Invocation Pattern_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Knowledge Map (PKE  OKE integration)_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[MCP Tool markmap-mcp-server_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[MCP Tool xmind-generator-mcp_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markdown-to-Mindmap Conversion_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markmap Generation via MCP_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markmap Invocation Pattern_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Markmap Source Format_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Outline Template_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Project Planning Map_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Role_273]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Rules_60]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[SKILL_172]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Skill Mindmap Architect (MM)_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Use Case Patterns_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[Validation Checklist_21]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[When to Use Mindmaps vs Other Formats_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
+- [[XMind Generation via MCP_7]] - document - docker/config/openclaw/skills/i-mm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,9 +42,3 @@ members: 30
 TABLE source_file, type FROM #community/Community_328
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 307]]
-
-## Top bridge nodes
-- [[System Audit Vault (Obsidian)_6]] - degree 5, connects to 1 community

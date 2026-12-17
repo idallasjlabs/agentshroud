@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 2044
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[transcribe.sh]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
-- [[transcribe.sh script]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
-- [[usage()_5]] - code - skills/openclaw/openai-whisper-api/scripts/transcribe.sh
+- [[.test_mcp_tool_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that sensitive MCP tool names are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,9 @@ members: 3
 TABLE source_file, type FROM #community/Community_2044
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 104]]
+
+## Top bridge nodes
+- [[.test_mcp_tool_filtering()]] - degree 2, connects to 1 community

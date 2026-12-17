@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 212
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[.test_proxy_request_allows_delayed_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_allows_distinct_system_notices()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_allows_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_duplicate_no_reply_messages_return_deterministic_reply()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_sends_no_reply_wait_message_once()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_delayed_starting_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_duplicate_delayed_starting_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_duplicate_starting_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_duplicate_startup_notice_without_system_flag()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_duplicate_system_startup_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_starting_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_suppresses_startup_notice_emoji_variants()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Delayed-starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Delayed-starting dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Delayed-starting notices should also be deduplicated in cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Different system notices should both be forwarded.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[First NO_REPLY payload should send safe wait guidance to Telegram.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Repeated NO_REPLY payloads should still return deterministic non-empty replies.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Starting notice dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Starting notices should be deduplicated in cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Startup notice dedupe should still apply when sender forgets system header.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Startup notice dedupe should tolerate emoji variation drift.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[System startup notice should be deduplicated in a short cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_1]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_2]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_3]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_4]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_5]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_6]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_7]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_8]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_9]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_10]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[_mock_forward()_11]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
+- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_fan_out_honours_edge_subscription()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
+- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
+- [[SOCWebSocketHandler_2]] - code - gateway/tests/test_soc_websocket.py
+- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEvent]] - code - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEventExtra]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestEdgeEventOverWebSocket]] - code - gateway/tests/test_soc_edge.py
+- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
+- [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,13 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 35]]
-- 12 edges to [[_COMMUNITY_Community 52]]
-- 12 edges to [[_COMMUNITY_Community 53]]
+- 15 edges to [[_COMMUNITY_Community 90]]
+- 9 edges to [[_COMMUNITY_Community 301]]
+- 5 edges to [[_COMMUNITY_Community 250]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[.test_proxy_request_allows_delayed_starting_then_online_sequence()]] - degree 6, connects to 3 communities
-- [[.test_proxy_request_allows_distinct_system_notices()]] - degree 6, connects to 3 communities
-- [[.test_proxy_request_allows_starting_then_online_sequence()]] - degree 6, connects to 3 communities
-- [[.test_proxy_request_duplicate_no_reply_messages_return_deterministic_reply()]] - degree 6, connects to 3 communities
-- [[.test_proxy_request_suppresses_delayed_starting_notice_emoji_variants()]] - degree 6, connects to 3 communities
+- [[TestEdgeEventOverWebSocket]] - degree 13, connects to 5 communities
+- [[_coerce_to_ws_event()]] - degree 24, connects to 3 communities
+- [[TestCoerceToWSEventExtra]] - degree 15, connects to 3 communities
+- [[.test_fan_out_honours_edge_subscription()]] - degree 4, connects to 3 communities
+- [[TestSubscriptionFilter]] - degree 9, connects to 1 community

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 1897
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Playbook_21]] - document - .github/agents/i-system-nfr.agent.md
-- [[Testing types owned (priority order)_21]] - document - .github/agents/i-system-nfr.agent.md
-- [[i-system-nfr — System and non-functional tester (pre-release)_2]] - document - .github/agents/i-system-nfr.agent.md
-- [[i-system-nfr.agent]] - document - .github/agents/i-system-nfr.agent.md
+- [[Skill cd_5]] - document - .opencode/agents/i-cd.md
+- [[i-cd_3]] - document - .opencode/agents/i-cd.md
 
 ## Live Query (requires Dataview plugin)
 
